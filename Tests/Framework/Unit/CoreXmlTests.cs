@@ -103,7 +103,6 @@ namespace ProjectRimFactory.Tests
         [InlineData("VanillaBrewingExpanded", "VanillaExpanded.VBrewE", null, null, "Brew_VBE_Gin.label")]
         [InlineData("VanillaBrewingAndPlants", null, "VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE", null, "Brew_VBE_Cider.label")]
         [InlineData("VanillaFishingExpanded", "VanillaExpanded.VCEF", null, "Ludeon.RimWorld.Odyssey", "PRF_MiniHelperFishing.label")]
-        [InlineData("Fridges", "rimfridge.kv.rw,Owlchemist.FridgeUtilities", null, null, "PRFCoolDSU.label")]
         [InlineData("Insanity", "com.spdskatr.projectrimfactory.insanity", null, null, "PaperclipProduction.label")]
         [InlineData("Drones", "spdskatr.projectrimfactory.drones", null, null, "CaretakerDroneStation.label")]
         public void CompatibilityTranslationsRequireTheSameModsAsTheirDefs(

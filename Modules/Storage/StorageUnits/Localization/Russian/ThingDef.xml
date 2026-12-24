@@ -5,6 +5,9 @@
   <PRF_DigitalStorageUnit_I.label>цифровое хранилище</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Вмещает {capacity} стопок и потребляет {powerPerStack} Вт на стопку. Вместимость можно изменить в настройках мода. При отключении питания предметы внутри сохраняются.</PRF_DigitalStorageUnit_I.description>
 
+  <PRFCoolDSU.label>охлаждаемое цифровое хранилище</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Цифровое хранилище с охлаждением для еды. Вмещает до {capacity} стопок и потребляет {powerPerStack} Вт на стопку. При отключении питания предметы остаются внутри, но медленно нагреваются.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>архивное хранилище</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Вмещает до {capacity} стопок и потребляет {powerPerStack} Вт на стопку. При отключении питания предметы внутри сохраняются. Поселенцы пользуются портами ввода-вывода для доступа к архиву.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>толкатель ввода-вывода</PRF_IOPPusher_I.label>

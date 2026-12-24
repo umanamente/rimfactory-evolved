@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>цифрове сховище</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Зберігає {capacity} стосів і споживає {powerPerStack} Вт на кожен збережений стос. Місткість можна змінити в налаштуваннях мода. Збережені предмети в безпеці й під час відключення енергії.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>охолоджуване цифрове сховище</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Охолоджуване цифрове сховище для їжі. Вміщує до {capacity} стосів і споживає {powerPerStack} Вт на стос. Під час відключення енергії предмети залишаються всередині, але повільно нагріваються.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>архівне сховище</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Зберігає до {capacity} стосів і споживає {powerPerStack} Вт на кожен збережений стос. Збережені предмети в безпеці й під час відключення енергії. Колоністи дістають предмети з архіву через порти введення-виведення.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>виштовхувач введення-виведення</PRF_IOPPusher_I.label>

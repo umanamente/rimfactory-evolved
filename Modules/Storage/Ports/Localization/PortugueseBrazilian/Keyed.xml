@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Vincule a porta a uma unidade de armazenamento, escolha "Para o depósito" ou "Do depósito" e, se precisar, configure os filtros e os limites de saída.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta E/S.\nA compatibilidade com o RimFridge às vezes é caprichosa. Se a porta não trabalhar, confira os ajustes e troque uma vez de entrada para saída e de volta.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta E/S.\nMantém frio o item na sua célula enquanto há energia.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Ajustes de saída…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>

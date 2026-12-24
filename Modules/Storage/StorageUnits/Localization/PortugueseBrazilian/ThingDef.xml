@@ -8,6 +8,9 @@
   
   
 
+  <PRFCoolDSU.label>armazenamento digital refrigerado</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Um armazenamento digital refrigerado para comida. Guarda até {capacity} pilhas e consome {powerPerStack} W por pilha. Durante uma queda de energia, os itens continuam guardados, mas esquentam aos poucos.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>depósito de arquivo</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Armazena até {capacity} pilhas e consome {powerPerStack} W por pilha guardada. Os itens guardados ficam seguros durante uma queda de energia. Os colonos acessam os itens do arquivo pelas portas E/S.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>empurrador E/S</PRF_IOPPusher_I.label>

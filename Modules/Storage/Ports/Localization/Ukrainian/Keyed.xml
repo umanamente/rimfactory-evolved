@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Під'єднайте порт до сховища, виберіть «До сховища» або «Зі сховища» й за потреби налаштуйте фільтри та обмеження виходу.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Працює як порт введення-виведення.\nСумісність із RimFridge часом вередлива. Якщо порт не працює, перевірте налаштування й один раз перемкніть його з приймання на видачу й назад.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Працює як порт введення-виведення.\nПоки є енергія, охолоджує предмет на своїй клітинці.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Налаштування виходу…</PRFIOOutputSettings>
   <PRFIOMode>Режим введення-виведення</PRFIOMode>
   <PRFIOInput>Вхід</PRFIOInput>

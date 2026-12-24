@@ -9,7 +9,7 @@ RimFactory stores many stacks in little space. Colonists, transfer arms and belt
 | [Small wooden crate](Crates/PRF_WoodCrate_I.md) | First compact storage |
 | [Steel crate](Crates/PRF_SteelCrate_II.md) | A large local supply without power |
 | [Digital storage unit](PRF_DigitalStorageUnit_I.md) | The main warehouse |
-| [Refrigerated unit](PRFCoolDSU.md) | Food, with a supported fridge mod |
+| [Refrigerated unit](PRFCoolDSU.md) | Food |
 | [Archival unit](PRF_ColdStorageUnit_I.md) | A huge stock used through ports |
 | [Item chute](PRF_ItemSlide.md) | Loading a belt by hand |
 

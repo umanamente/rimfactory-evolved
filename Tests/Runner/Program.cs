@@ -150,7 +150,7 @@ internal static class Program
         if (args is ["--help"])
         {
             Console.WriteLine("Run all three headless machine tests or select one issue.\n" +
-                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|890|1|2|3|4|5|6 | --restart | --logistics | --recovery [R01|D01]] " +
+                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|890|895|1|2|3|4|5|6 | --restart | --logistics | --recovery [R01|D01]] " +
                 "[--package DIR_OR_ZIP] [--dll-sha256 HEX] [--game DIR] [--harmony DIR] [--timeout SECONDS]\n" +
                 "dotnet run --project Tests/Runner -c Release -- --pair 938 --before DIR_OR_ZIP --after DIR_OR_ZIP " +
                 "[--before-sha256 HEX] [--after-sha256 HEX] [--repeat N] [--baseline RUN_ID]\n" +

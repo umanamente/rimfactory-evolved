@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>digitaalinen varasto</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Varastoi {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Kapasiteettia voi muuttaa modin asetuksissa. Varastoidut tavarat ovat turvassa myös sähkökatkon aikana.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>jäähdytetty digitaalinen varasto</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Jäähdytetty digitaalinen varasto ruoalle. Varastoi enintään {capacity} pinoa ja kuluttaa {powerPerStack} W pinoa kohti. Sähkökatkon aikana tavarat pysyvät varastossa, mutta lämpenevät hitaasti.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>arkistovarasto</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Varastoi enintään {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Tavarat ovat turvassa sähkökatkon aikana. Yhdyskuntalaiset pääsevät arkiston tavaroihin tulo-/lähtöporttien kautta.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>työntöportti</PRF_IOPPusher_I.label>

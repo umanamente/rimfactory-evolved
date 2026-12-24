@@ -21,7 +21,7 @@ internal sealed class ColonyRunner(string root,string folder,Options options)
 
         var fixture = new Fixture(root,folder,options,"colony");
         var request = fixture.Prepare() with { Profile = Path.Combine(folder,"colony"), Issues = [0] };
-        // The toxalope comes from Biotech. RimFridge adds the refrigerated storage unit.
+        // The toxalope comes from Biotech. RimFridge cools the refrigerated storage unit.
         if (options.Promo) request = request with { Active = [Mods[0],Mods[1],"ludeon.rimworld.biotech",..Mods[2..^2],"rimfridge.kv.rw",..Mods[^2..]] };
         if (zip != null && Hash(options.Package) != zip) throw new InvalidDataException("Package changed while staging.");
         var files = fixture.Manifest();

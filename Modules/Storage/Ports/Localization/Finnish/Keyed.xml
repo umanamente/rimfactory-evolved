@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Linkitä portti varastoon, valitse "Varastoon" tai "Varastosta" ja aseta tarvittaessa lähdön suodattimet ja rajat.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nYhteistyö RimFridgen kanssa oikuttelee joskus. Jos portti ei toimi, tarkista asetukset ja vaihda kerran tulosta lähtöön ja takaisin.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nPitää ruudussaan olevan tavaran kylmänä, kun sähköä on.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Lähtöasetukset…</PRFIOOutputSettings>
   <PRFIOMode>Tulo-/lähtötila</PRFIOMode>
   <PRFIOInput>Tulo</PRFIOInput>

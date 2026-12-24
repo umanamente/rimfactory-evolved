@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>把端口连接到存储单元，选择存入仓库或从仓库取出，然后按需设置物品筛选和输出上限。</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>用法与 I/O 端口相同。\n与 RimFridge 搭配时可能表现异常。如果端口不工作，请检查设置，并在输入和输出模式之间切换。可能需要多试几次。</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>用法与 I/O 端口相同。\n通电时会冷藏其格子上的物品。</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>输出设置……</PRFIOOutputSettings>
   <PRFIOMode>I/O 模式</PRFIOMode>
   <PRFIOInput>输入</PRFIOInput>

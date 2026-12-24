@@ -4,9 +4,8 @@
        item filter, and output limits. -->
   <PRF_IOPort_I_HelpText>Link the port to a storage unit, choose To storage or From storage, then set the item filter and output limits as needed.</PRF_IOPort_I_HelpText>
 
-  <!-- Translators: Note that this device behaves like an I/O port but may interact oddly with RimFridge; advises
-       checking settings and toggling input/output mode if not functioning. -->
-  <PRF_IOPort_IFridge_HelpText>This works like an I/O port.\nBehavior with RimFridge can be strange. If the port is not working, double-check the settings and toggle it between input and output mode. It may be a bit fiddly.</PRF_IOPort_IFridge_HelpText>
+  <!-- Translators: Help text of the fridge I/O port. -->
+  <PRF_IOPort_IFridge_HelpText>This works like an I/O port.\nIt keeps the item on its cell cold while it has power.</PRF_IOPort_IFridge_HelpText>
   <!-- Translators: Label on a settings panel indicating output configuration options for a storage unit; used in
        the UI where users adjust port behavior. -->
   <PRFIOOutputSettings>Output settings...</PRFIOOutputSettings>

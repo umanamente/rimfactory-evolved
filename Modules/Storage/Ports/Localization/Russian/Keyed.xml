@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Подключите порт к складу, выберите направление «На склад» или «Со склада», при необходимости задайте фильтр предметов и ограничения выдачи.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода. Если подключение к RimFridge не сработало, проверьте настройки и попробуйте переключить режим между приёмом и выгрузкой.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода.\nПока есть питание, охлаждает предмет на своей клетке.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Настройки выдачи…</PRFIOOutputSettings>
   <PRFIOMode>Режим порта</PRFIOMode>
   <PRFIOInput>Ввод</PRFIOInput>

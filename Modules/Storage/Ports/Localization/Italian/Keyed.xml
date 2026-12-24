@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Collega la porta a un'unità di deposito, scegli «Al deposito» o «Dal deposito» e, se serve, imposta filtri e limiti di uscita.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funziona come una porta I/O.\nL'intesa con RimFridge a volte è capricciosa. Se la porta non lavora, controlla le impostazioni e passa una volta da ingresso a uscita e viceversa.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funziona come una porta I/O.\nTiene al freddo l'oggetto sulla sua casella finché è alimentata.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Impostazioni di uscita…</PRFIOOutputSettings>
   <PRFIOMode>Modalità I/O</PRFIOMode>
   <PRFIOInput>Ingresso</PRFIOInput>
