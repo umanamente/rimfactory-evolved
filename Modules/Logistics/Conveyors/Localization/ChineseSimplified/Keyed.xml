@@ -29,7 +29,7 @@
   <RFE_Belt_Clash>请旋转这一段。否则两条传送带会迎面相对，无法传递物品。</RFE_Belt_Clash>
   <RFE_Belt_Drag>按住鼠标左键并拖动可延长传送带。沿原路返回可缩短。松开即放置蓝图，按 Esc 取消。</RFE_Belt_Drag>
   <RFE_Belt_Count>传送带 ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>路线受阻。请回到上一个有效的格子。</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>路线受阻。传送带将在此处结束。</RFE_Belt_Blocked>
   <RFE_Belt_Unfinished>请将传送带拉到障碍物另一侧的空闲格子，否则不会建造隧道。</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>撤销路线</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>取消上次拖动放置的全部 {0} 个蓝图（Ctrl+Z）。</RFE_Belt_UndoTip>

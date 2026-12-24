@@ -26,7 +26,7 @@
   <RFE_Belt_Clash>Gira este tramo. Las cintas chocarán de frente y no podrán pasarse nada.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Mantén presionado el botón izquierdo sobre el «+» y arrastra para alargar la cinta. Retrocede para acortarla. Suelta para colocar los planos; Esc para cancelar.</RFE_Belt_Drag>
   <RFE_Belt_Count>Tramos de cinta ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Recorrido bloqueado. Vuelve a la última celda libre.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Recorrido bloqueado. La cinta terminará aquí.</RFE_Belt_Blocked>
   <RFE_Belt_Unfinished>Lleva la cinta hasta una celda libre al otro lado del obstáculo. Si no, el túnel no se construirá.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Deshacer el trazado</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Deshace los {0} planos del último trazado (Ctrl+Z).</RFE_Belt_UndoTip>

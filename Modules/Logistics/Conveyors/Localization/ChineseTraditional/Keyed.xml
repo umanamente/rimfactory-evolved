@@ -27,7 +27,7 @@
   <RFE_Belt_Clash>請旋轉這一段。否則兩條輸送帶會迎面相對，無法傳遞物品。</RFE_Belt_Clash>
   <RFE_Belt_Drag>按住滑鼠左鍵並拖動可延長輸送帶。沿原路返回可縮短。鬆開即放置預定地，按 Esc 取消。</RFE_Belt_Drag>
   <RFE_Belt_Count>輸送帶 ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>路線受阻。請回到上一個有效的格子。</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>路線受阻。輸送帶將在此處結束。</RFE_Belt_Blocked>
   <RFE_Belt_Unfinished>請將輸送帶拉到障礙物另一側的空閒格子，否則不會建造隧道。</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>復原路線</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>取消上次拖動放置的全部 {0} 個預定地（Ctrl+Z）。</RFE_Belt_UndoTip>

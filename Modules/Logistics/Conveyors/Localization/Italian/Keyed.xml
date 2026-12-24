@@ -26,7 +26,7 @@
   <RFE_Belt_Clash>Gira questo tratto. I nastri si scontreranno e non potranno passarsi nulla.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Tieni premuto il tasto sinistro sul «+» e trascina per allungare il nastro. Torna indietro per accorciarlo. Rilascia per piazzare i progetti, Esc per annullare.</RFE_Belt_Drag>
   <RFE_Belt_Count>Tratti di nastro ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Percorso bloccato. Torna all'ultima cella libera.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Percorso bloccato. Il nastro finirà qui.</RFE_Belt_Blocked>
   <RFE_Belt_Unfinished>Porta il nastro fino a una cella libera oltre l'ostacolo. Altrimenti il tunnel non viene costruito.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Annulla il tracciato</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Annulla tutti i {0} progetti dell'ultimo tracciato (Ctrl+Z).</RFE_Belt_UndoTip>

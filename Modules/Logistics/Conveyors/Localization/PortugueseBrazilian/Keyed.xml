@@ -29,7 +29,7 @@
   <RFE_Belt_Clash>Gire este trecho. As esteiras vão se chocar de frente e não poderão passar nada uma à outra.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Segure o botão esquerdo sobre o "+" e arraste para prolongar a esteira. Volte para encurtá-la. Solte para colocar os projetos; Esc para cancelar.</RFE_Belt_Drag>
   <RFE_Belt_Count>Trechos de esteira ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Percurso bloqueado. Volte à última célula livre.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Percurso bloqueado. A esteira terminará aqui.</RFE_Belt_Blocked>
   <RFE_Belt_Unfinished>Leve a esteira até uma célula livre depois do obstáculo. Caso contrário, o túnel não será construído.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Desfazer o traçado</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Desfaz os {0} projetos do último traçado (Ctrl+Z).</RFE_Belt_UndoTip>
