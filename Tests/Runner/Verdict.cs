@@ -21,6 +21,7 @@ internal static class Verdict
         [729] = ("Belt cargo in bills with a target count", 16, 816),
         [464] = ("Slaughterhouse with colony rules", 14, 1800),
         [740] = ("Batches of transfer arms and belts", 24, 9600),
+        [890] = ("Deep drill taken away from a S.A.L. miner", 54, 81000),
         // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
         [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431),
         // The archival storage unit. Not a reported issue either.
