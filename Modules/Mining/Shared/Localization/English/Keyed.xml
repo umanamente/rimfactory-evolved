@@ -2,4 +2,11 @@
 <LanguageData>
   <!-- Translators: Help text for a tier 3 plasma drill: produces resources on demand via the Bills tab, does not
        attract insectoid infestations. -->
-  <PRF_BillTypeMiner_I_HelpText>The tier 3 plasma drill will produce specific resources by demand. Select what you'd like using the "Bills" tab. The plasma drill will not draw insectoid infestations to you.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>The tier 3 plasma drill will produce specific resources by demand. Select what you'd like using the "Bills" tab. The plasma drill will not draw insectoid infestations to you.</PRF_BillTypeMiner_I_HelpText>
+  <!-- Translators: Toggle button on a drill. Chunks are both rock chunks and steel slag chunks. Keep it short.
+       Reference: CompChunkHauling.cs. -->
+  <RFE_DrillHaulChunks>Haul chunks</RFE_DrillHaulChunks>
+  <!-- Translators: Tooltip of the "Haul chunks" toggle. "Haul things" is the vanilla order
+       (DesignatorHaulThings); use its name from the game's own translation. -->
+  <RFE_DrillHaulChunksDesc>Marks new chunks from this drill for hauling, like the "Haul things" order. Colonists carry them to storage that accepts chunks. Chunks already on the ground are not marked.</RFE_DrillHaulChunksDesc>
+</LanguageData>

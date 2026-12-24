@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>Плазмовий бур рівня 3 видобуває саме ті ресурси, які вам потрібні. Виберіть їх у вкладці «Замовлення». Не приманює комах.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>Плазмовий бур рівня 3 видобуває саме ті ресурси, які вам потрібні. Виберіть їх у вкладці «Замовлення». Не приманює комах.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Переносити уламки</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Позначає нові уламки з цього бура для перенесення, як наказ «Перенести речі». Колоністи відносять їх на склад, де дозволено уламки. Уламки, які вже лежать на землі, не позначаються.</RFE_DrillHaulChunksDesc>
+</LanguageData>

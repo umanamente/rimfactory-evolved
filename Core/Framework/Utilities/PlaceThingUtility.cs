@@ -24,10 +24,11 @@ namespace ProjectRimFactory.Common
             return true;
         }
 
-        internal static bool TryPlaceNear(Thing item, IntVec3 cell, Map map, Predicate<IntVec3> valid = null)
+        internal static bool TryPlaceNear(Thing item, IntVec3 cell, Map map, Predicate<IntVec3> valid = null,
+            Action<Thing, int> placed = null)
         {
             if (StockReservations.Busy(map, item)) return false;
-            return GenPlace.TryPlaceThing(item, cell, map, ThingPlaceMode.Near, null,
+            return GenPlace.TryPlaceThing(item, cell, map, ThingPlaceMode.Near, placed,
                 c => (valid == null || valid(c)) && CanStackAt(c, map, item));
         }
 

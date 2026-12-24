@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>Выберите нужный ресурс на вкладке заданий. Плазменный бур III уровня не привлекает насекомых.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>Выберите нужный ресурс на вкладке заданий. Плазменный бур III уровня не привлекает насекомых.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Переносить обломки</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Помечает новые обломки из этого бура для переноски, как приказ «Перенести». Колонисты относят их на склад, где разрешены обломки. Обломки, которые уже лежат на земле, не помечаются.</RFE_DrillHaulChunksDesc>
+</LanguageData>

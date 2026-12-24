@@ -24,7 +24,7 @@ See the [device catalog](../README.md) for size, cost and power. The object can 
 
 ## Configuration
 
-The drill has no bills because its output is random. Use **Output** to choose the output cell.
+The drill has no bills because its output is random. Use **Output** to choose the output cell. Turn on **Haul chunks** to mark every new chunk for hauling, so colonists carry it to storage that accepts chunks. It is off by default.
 
 ## Example
 

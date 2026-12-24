@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>El taladro de plasma de nivel 3 extrae justo los recursos que quieres. Elígelos en la pestaña «Proyectos». No causa infestaciones.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>El taladro de plasma de nivel 3 extrae justo los recursos que quieres. Elígelos en la pestaña «Proyectos». No causa infestaciones.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Transportar trozos</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Marca para transportar los nuevos trozos que extrae este taladro, como la orden «Transportar cosas». Los colonos los llevan a un almacén que acepte trozos. Los que ya están en el suelo no se marcan.</RFE_DrillHaulChunksDesc>
+</LanguageData>

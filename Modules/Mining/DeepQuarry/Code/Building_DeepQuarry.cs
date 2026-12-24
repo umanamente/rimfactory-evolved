@@ -105,7 +105,8 @@ namespace ProjectRimFactory.Industry
         {
             var product = GetChunkThingToPlace();
             var cell = GetComp<CompOutputAdjustable>().CurrentCell;
-            if (!PlaceThingUtility.TryPlaceNear(product, cell, Map))
+            if (!PlaceThingUtility.TryPlaceNear(product, cell, Map,
+                    placed: (item, _) => GetComp<CompChunkHauling>()?.Delivered(item)))
                 Map.GetComponent<PRFMapComponent>().KeepProduct(this, product, cell);
             producedChunksTotal++;
         }
