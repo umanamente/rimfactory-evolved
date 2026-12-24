@@ -12,13 +12,13 @@ Brațele pot ține o mașină aprovizionată, iar benzile pot traversa o bază d
 
 ### Principalele noutăți
 
-**Stoc lângă mașină**
+**Stoc lângă mașină**\
 Un braț de transfer (transfer arm) poate completa stocul din locul unde depune obiectele până la un număr ales din fiecare, apoi se oprește. De exemplu, ține 20 de bucăți dintr-un ingredient lângă o mașină. În „Arm settings”, alegeți „Keep stocked” sau, ca să mute de fiecare dată un număr ales de obiecte, „Batches”. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Benzi care trec de obstacole**
+**Benzi care trec de obstacole**\
 Trageți o bandă printr-un perete sau pe sub o mașină ori o altă bandă, până la o celulă liberă. Jocul planifică banda în perete sau tunelul. Săpați mai întâi roca naturală și conectați la curent linia de după tunel. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Depozitul așteaptă să alegeți**
+**Depozitul așteaptă să alegeți**\
 Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă acum până când acesta se golește. Țineți cursorul pe semnul de pauză de deasupra lui și alegeți dacă așteptați, descărcați obiectele în jurul lui sau le distrugeți. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Alte noutăți

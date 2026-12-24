@@ -12,13 +12,13 @@ Os braços podem manter uma máquina abastecida e os tapetes podem atravessar um
 
 ### Destaques
 
-**Stock junto a uma máquina**
+**Stock junto a uma máquina**\
 Um braço de transferência (transfer arm) pode repor na saída a quantidade que escolheres de cada item e depois parar. Por exemplo, mantém 20 unidades de um ingrediente junto a uma máquina. Escolhe «Keep stocked» em «Arm settings», ou «Batches» para mover a quantidade que quiseres de cada vez. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Tapetes que passam obstáculos**
+**Tapetes que passam obstáculos**\
 Arrasta um tapete rolante (conveyor belt) através de uma parede, ou por baixo de uma máquina ou de outro tapete, até uma célula livre. O jogo planeia o tapete de parede ou o túnel. Se houver rocha natural, escava-a primeiro. Depois de um túnel, liga a continuação da linha à energia. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**O armazém espera pela tua escolha**
+**O armazém espera pela tua escolha**\
 Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver vazio. Aponta para o sinal de pausa por cima dele e escolhe entre esperar, descarregar os itens à volta ou destruí-los. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Outras novidades

@@ -34,7 +34,10 @@ def commits(entry):
 
 
 def markdown(notes, version="0.0.0", words={}):
-    """The text for GitHub. steam_text() takes the parts for developers out of it. The words replace the headings in a translation."""
+    """The text for GitHub. steam_text() takes the parts for developers out of it. The words replace the headings in a translation.
+
+    The backslash after the title of a highlight keeps the line break. Without it, GitHub joins both lines when it shows the file.
+    """
     def note(entry, indent=""):
         return f"\n\n{indent}> {entry['developers']} {commits(entry)}".rstrip() if entry["developers"] else ""
 
@@ -47,7 +50,7 @@ def markdown(notes, version="0.0.0", words={}):
         for entry in notes[part]:
             if part == "highlights":
                 more = f" [{words.get('more', 'Read more')}]({PAGES.format(version=version, path=entry['guide'])})" if entry["guide"] else ""
-                lines.append(f"**{entry['name'].rstrip('.')}**\n{entry['text']}{more}{note(entry)}")
+                lines.append(f"**{entry['name'].rstrip('.')}**\\\n{entry['text']}{more}{note(entry)}")
             else:
                 name = entry["name"]
                 lines.append(f"- {f'**{name}**' if name else ''}{entry['text'][len(name):]}{note(entry, '  ')}")
@@ -85,7 +88,7 @@ def parse(text):
                 raise ValueError(f"line {number}: a note for developers must stand below an entry")
             place = notes[part][-1], "developers"
             place[0]["developers"] += " " + line[1:].strip()
-        elif part == "highlights" and (name := re.fullmatch(r"\*\*([^*]+)\*\*", line)):
+        elif part == "highlights" and (name := re.fullmatch(r"\*\*([^*]+)\*\*\\?", line)):
             place = add(part, name[1])
         elif part and part != "highlights" and line.startswith("- "):
             name = re.match(r"\*\*([^*]+)\*\*", line[2:])

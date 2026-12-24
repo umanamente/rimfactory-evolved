@@ -12,13 +12,13 @@ Lengan pemindah bisa menjaga stok bahan di mesin, dan konveyor bisa melintasi ma
 
 ### Sorotan
 
-**Stok di samping mesin**
+**Stok di samping mesin**\
 Lengan pemindah (transfer arm) bisa mengisi ulang tempat output-nya sampai jumlah yang kamu tentukan untuk tiap barang, lalu berhenti. Misalnya, lengan menjaga agar selalu ada 20 unit suatu bahan di mesin. Pilih “Keep stocked” di “Arm settings”, atau “Batches” untuk memindahkan barang dalam jumlah tertentu sekali jalan. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Konveyor melewati rintangan**
+**Konveyor melewati rintangan**\
 Tarik jalur konveyor (conveyor belt) menembus dinding atau lewat di bawah mesin dan konveyor lain, sampai ke petak kosong. Game akan merencanakan konveyor dinding atau terowongannya. Kalau ada batu alam, tambang dulu. Jalur setelah terowongan perlu disambungkan ke listrik. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Gudang menunggu pilihanmu**
+**Gudang menunggu pilihanmu**\
 Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menunggu sampai gudang itu kosong. Arahkan kursor ke tanda jeda di atasnya, lalu pilih: tunggu, keluarkan isinya ke sekitar gudang, atau hancurkan isinya. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Hal baru lainnya

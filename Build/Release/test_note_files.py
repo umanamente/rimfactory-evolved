@@ -26,7 +26,8 @@ class Text(unittest.TestCase):
 
     def test_people_may_break_lines_as_they_like(self):
         text = markdown(NOTES, "1.1.0")
-        for old, new in (("\n\n- ", "\n- "), ("\n\n  > ", "\n  > "), ("\n", "\r\n"), ("Arms do", "Arms\ndo"), ("Saved as", "Saved\n  > as"), ("## Better", "\ufeff## Better"), ("Check 2", "Check\n> 2")):
+        for old, new in (("**\\\n", "**\n"), ("**\\\n", "**\n\n"), ("\n\n- ", "\n- "), ("\n\n  > ", "\n  > "), ("\n", "\r\n"), ("Arms do", "Arms\ndo"), ("Saved as", "Saved\n  > as"), ("## Better", "\ufeff## Better"), ("Check 2", "Check\n> 2")):
+            self.assertIn(old, text)
             self.assertEqual(parse(text.replace(old, new)), NOTES | {"for_translators": []}, old)
 
     def test_own_formatting_stays(self):

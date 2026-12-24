@@ -12,13 +12,13 @@ Armar kan hålla ett förråd vid en maskin, och band kan dras tvärs genom en f
 
 ### Höjdpunkter
 
-**Förråd intill maskinen**
+**Förråd intill maskinen**\
 En överföringsarm (transfer arm) kan fylla på målplatsen tills där finns ett valt antal av varje föremål och sedan stanna. Den kan till exempel se till att det ligger 20 av en ingrediens vid en maskin. Välj ”Keep stocked” i ”Arm settings”, eller ”Batches” om du vill flytta ett valt antal åt gången. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Band förbi hinder**
+**Band förbi hinder**\
 Dra ett band genom en vägg, eller under en maskin eller ett annat band, till en ledig ruta. Spelet planerar väggbandet (wall belt) eller tunnelbandet (underground belt) åt dig. Naturligt berg måste du bryta först, och banden efter en tunnel måste anslutas till ström. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Lagret väntar på ditt val**
+**Lagret väntar på ditt val**\
 Om du demonterar, packar ihop eller flyttar ett lager väntar arbetet nu tills lagret är tomt. Peka på pausskylten ovanför lagret och välj om du vill vänta, lägga ut föremålen runt det eller förstöra dem. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Även nytt

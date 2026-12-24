@@ -12,13 +12,13 @@ RimFactory Evolved 1.1.0
 
 ### 重点更新
 
-**机器旁常备库存**
+**机器旁常备库存**\
 物品提取器可以把输出格的每种物品补到指定数量，然后停下。比如，让机器旁保持 20 个某种原料。在“提取器设置”里选择“保持库存”即可。如果想每次搬运指定数量，就选“分批搬运”。 [查看详情](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**传送带穿过障碍**
+**传送带穿过障碍**\
 拖动铺设传送带时，可以直接穿过墙壁，也可以从机器或其他传送带下方穿过，拖到空格子就行。游戏会自动规划壁内传送带或地下传送带。天然岩石要先挖开，地下传送带后面的线路要接上电力。 [查看详情](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**存储单元等你决定**
+**存储单元等你决定**\
 拆除、打包或移动存储单元时，现在会等到它清空再进行。把鼠标移到它上方的暂停标志上，可以选择继续等待、把物品卸到周围，或者销毁物品。 [查看详情](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### 其他新增
