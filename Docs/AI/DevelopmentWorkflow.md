@@ -39,7 +39,7 @@ Game scenarios need Windows, RimWorld 1.7 and Harmony. If you cannot run them, s
 - Stage explicit paths. Review `git diff --cached --name-status` and the diff.
 - Use a Conventional Commit message in English, such as `fix(storage): keep reserved stacks in place`. Common types are `feat`, `fix`, `perf`, `refactor`, `docs`, `test`, `build` and `chore`.
 - Keep unrelated changes in separate commits.
-- Commit or push only when the task calls for it. Never rewrite shared history.
+- Commit or push only when the task calls for it. Rewrite shared history only in `develop` and only when the owner asks for it.
 - Open pull requests against `develop`, not `main`. See [branches and releases](../maintainers/Releases/README.md#branches).
 
 ## Report
