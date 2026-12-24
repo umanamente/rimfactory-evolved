@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>Odotetaan, että {0} hakee esineen.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Odotetaan, että {0} saa työnsä valmiiksi.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Odotetaan, että esineet haetaan.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Laske hihnoilla olevat esineet</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Tavoitemäärään pysähtyvät työtilaukset laskevat hihnoilla olevat esineet varastoon. Myös resurssiluettelo ja kaikki esineet laskevat koneiden rajat sisältävät ne. Vain yhden varaston laskevat työtilaukset eivät huomioi niitä.</RFE_CountBeltCargoTip>
 </LanguageData>

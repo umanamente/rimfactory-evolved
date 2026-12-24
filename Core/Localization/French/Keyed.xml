@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>Attend que {0} prenne l'objet.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Attend que {0} ait fini.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Attend que les objets soient pris.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Compter les objets sur les convoyeurs</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Les commandes qui s'arrêtent à une quantité cible comptent les objets sur les convoyeurs dans le stock. La liste des ressources et les limites des machines qui comptent tous les objets les incluent aussi. Les commandes qui ne comptent qu'un seul stockage les ignorent.</RFE_CountBeltCargoTip>
 </LanguageData>

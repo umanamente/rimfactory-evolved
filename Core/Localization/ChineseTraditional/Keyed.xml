@@ -499,4 +499,6 @@
   <RFE.Pickup.Wait.Single>正在等待{0}取走物品。</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>正在等待{0}用完。</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>正在等待物品被取走。</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>計入輸送帶上的物品</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>達到目標數量即停止的清單會把輸送帶上的物品計為庫存。資源列表以及統計全部物品的機器上限也會計入。只統計單一儲存區的清單不計入。</RFE_CountBeltCargoTip>
 </LanguageData>

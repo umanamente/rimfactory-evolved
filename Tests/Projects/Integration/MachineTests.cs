@@ -104,6 +104,7 @@ public sealed partial class MachineTests : GameComponent
                 QuarryFuel();
                 ChunkHauling();
                 BeltObstacles();
+                BeltCargoInBills();
                 RecipeProducts();
                 FeedDisplay();
             }

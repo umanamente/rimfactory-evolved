@@ -534,4 +534,6 @@
   <RFE.Pickup.Wait.Single>Aguardando {0} pegar o item.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Aguardando {0} terminar.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Aguardando a retirada dos itens.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Contar os itens nas esteiras</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>As tarefas que param ao atingir uma quantidade contam os itens nas esteiras como estoque. A lista de recursos e os limites das máquinas que contam todos os itens também os incluem. As tarefas que contam um único armazenamento não os incluem.</RFE_CountBeltCargoTip>
 </LanguageData>
