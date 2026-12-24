@@ -27,7 +27,7 @@ The manifest beside the package records the source path and SHA-256 hash of each
 
 ## Contents that must be present
 
-`LICENSE`, `LICENSES/`, `CREDITS.md` and `THIRD_PARTY_NOTICES.md` ship with the mod. The package holds two assemblies: the mod and the conflict dialog. Keep both paths, the conflict translations and `LoadFolders.xml` intact. Keep development builds private until a release review. Source artwork, export scripts, tests and documentation do not. The [module guide](../Modules/README.md) describes the manifest format in full.
+`LICENSE`, `LICENSES/`, `CREDITS.md` and `THIRD_PARTY_NOTICES.md` ship with the mod. The package holds two assemblies: the mod and the conflict dialog. Keep both paths, the conflict translations and `LoadFolders.xml` intact. Source artwork, export scripts, tests and documentation do not. The [module guide](../Modules/README.md) describes the manifest format in full.
 
 ## Workshop preview
 
