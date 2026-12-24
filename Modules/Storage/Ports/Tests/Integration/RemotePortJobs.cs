@@ -7,11 +7,11 @@ using Verse.AI;
 
 namespace RimFactory.MachineTests;
 
-// Meals supplied by a storage unit the pawn can only use through a port.
+// Bills and meals supplied by a storage unit the pawn can only use through a port.
 // The game chooses and runs the jobs. Expectations describe the intended behavior.
 // Add -ports-case=<group>[,<group>] to -ports-probe to run some groups only:
-// reach, food, near, denied.
-internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action<string> report)
+// reach, food, near, denied, bill1, bill2, ports, interrupted, bypass.
+internal sealed partial class RemotePortJobs(Map map, Action<bool, string> check, Action<string> report)
 {
     private const string FoodPatch = "ProjectRimFactory.Common.HarmonyPatches.Patch_FoodUtility_SpawnedFoodSearchInnerScan";
 
@@ -20,6 +20,11 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
         // The nearest port in a straight line is walled in or belongs to another storage unit.
         public bool NearSealed, NearForeign;
         public string PortFault;
+        // Build the bill job without the ingredient search.
+        public bool Bypass;
+        // A second free port of the same unit, a bench next to the port, two stacks of one kind.
+        public bool SecondPort, BenchAtPort, TwoStacks;
+        public string Interrupt;
         // A less preferred food that the search visits after the meal.
         public bool ExtraFood;
     }
@@ -62,6 +67,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
         DebugSettings.unlimitedPower = true;
         try
         {
+            RunBills();
             if (Selected("food"))
             {
                 Injected();
@@ -115,6 +121,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
     }
 
     private void Check(bool condition, string text) => check(condition, $"[{setup.Name}] {text}");
+    private void Note(string text) => report($"NOTE [{setup.Name}] {text}");
 
     // --- Map ---------------------------------------------------------------
 
@@ -179,11 +186,15 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
         ends.Clear();
         deliveries.Clear();
         near = null;
+        second = null;
+        stove = null;
+        bill = null;
         lastJob = null;
         started = Find.TickManager.TicksGame;
 
         store = Store(At(20, 0), allowed);
-        port = Port(setup.NearSealed || setup.NearForeign ? At(0, -9) : At(3, 0), store);
+        port = Port(setup.NearSealed || setup.NearForeign ? At(0, -9) : setup.TwoStacks ? At(13, 0) : At(3, 0), store);
+        if (setup.SecondPort) second = Port(At(0, -9), store);
         if (setup.NearSealed || setup.NearForeign)
             near = Port(At(3, 0), setup.NearForeign ? Store(At(-20, 0), allowed) : store);
     }
@@ -264,7 +275,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
 
     private static RemotePortJobs active;
 
-    private bool Uses(Job job) => job != null && stock.Contains(job.targetA.Thing);
+    private bool Uses(Job job) => job != null && (bill != null && job.bill == bill || stock.Contains(job.targetA.Thing));
 
     // A job can start and fail within one tick, so watch the tracker itself.
     private static void JobStarts(Pawn ___pawn, Job newJob)
@@ -286,7 +297,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
     {
         if (active is not { } test || !test.stock.Contains(thing)) return;
         string by = job == null ? "search" : "job";
-        string to = __instance == test.near ? "near port" : "port";
+        string to = __instance == test.near ? "near port" : __instance == test.second ? "second port" : "port";
         test.deliveries.Add($"{by} -> {to}");
         test.Trace($"DELIVER {thing.def.defName} x{thing.stackCount} by {by} to {to}, free={__instance.CanGetNewItem}");
     }
@@ -301,7 +312,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
 
     private string Where(ThingDef def)
     {
-        string Place(Thing t) => t.Position == port.Position ? "port" : near != null && t.Position == near.Position ? "near port" :
+        string Place(Thing t) => t.Position == port.Position ? "port" : second != null && t.Position == second.Position ? "second port" : near != null && t.Position == near.Position ? "near port" :
             store.StoredItems.Contains(t) ? "store" : $"ground {t.Position - map.Center}";
         var parts = map.listerThings.ThingsOfDef(def).Select(t => $"{t.stackCount} {Place(t)}").ToList();
         if (pawn.carryTracker.CarriedThing is { } held && held.def == def) parts.Add($"{held.stackCount} carried");
@@ -313,9 +324,9 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
     private void Tick()
     {
         Find.TickManager.DoSingleTick();
-        foreach (var p in new[] { near, port })
+        foreach (var p in new[] { near, port, second })
             if (p != null && p.Position.GetFirstItem(map) is { } item && stocked.ContainsKey(item.def.defName) && visited.Add(p))
-                Trace($"{item.def.defName} x{item.stackCount} on {(p == near ? "near port" : "port")}");
+                Trace($"{item.def.defName} x{item.stackCount} on {(p == near ? "near port" : p == second ? "second port" : "port")}");
         var job = pawn.CurJob;
         string name = job == null ? "none" : $"{job.def.defName}#{job.loadID} toil={pawn.jobs.curDriver?.CurToilString} A={job.targetA} B={job.targetB}";
         if (name == lastJob) return;
@@ -330,7 +341,7 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
     }
 
     private bool InStore => stock.All(t => t.Spawned && store.StoredItems.Contains(t));
-    private bool Granted => setup.PortFault == null && (setup.Option || !setup.Sealed);
+    private bool Granted => (setup.PortFault == null || setup.SecondPort) && (setup.Option || !setup.Sealed);
 
     private void CheckDenied(int ticks)
     {
@@ -350,7 +361,8 @@ internal sealed class RemotePortJobs(Map map, Action<bool, string> check, Action
         for (int i = 0; i < 60; i++) Tick();
         Check(expected.All(e => Count(e.Def) == e.Expected),
             $"balance: {string.Join(", ", expected.Select(e => $"{Where(e.Def)} (expected {e.Expected})"))}");
-        bool trays = new[] { near, port }.All(p => p?.Position.GetFirstItem(map) == null);
+        bool trays = new[] { near, port, second }.All(p =>
+            p?.Position.GetFirstItem(map) is not { } left || !stocked.ContainsKey(left.def.defName));
         Check(trays && !stock.Any(t => t.Spawned && map.reservationManager.IsReserved(t)), "trays are empty and the stock is unclaimed");
     }
 

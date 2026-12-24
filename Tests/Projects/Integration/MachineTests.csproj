@@ -77,6 +77,7 @@
     <Compile Include="../../Scenarios/Recovery/RecoveryRun.cs" />
     <Compile Include="../../Scenarios/Production/Regressions.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/RemotePortJobs.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/RemotePortBills.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/RemotePortReachability.cs" />
     <Compile Include="../../Scenarios/Recovery/RepairScenario.cs" />
     <Compile Include="../../Framework/Protocols/RestartProtocol.cs" />
