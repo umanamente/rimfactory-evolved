@@ -11,10 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="Docs/Gamers/GettingStarted.md">Build your first line</a> ·
-  <a href="Docs/Gamers/Devices/README.md">Device catalog</a> ·
-  <a href="Docs/Gamers/README.md">Player guide</a> ·
-  <a href="Docs/Gamers/Troubleshooting.md">Troubleshooting</a> ·
+  <a href="https://umanamente.github.io/rfe/guide/">Live demos</a> ·
+  <a href="https://umanamente.github.io/rfe/help/getting-started/">Build your first line</a> ·
+  <a href="https://umanamente.github.io/rfe/devices/">Device catalog</a> ·
+  <a href="https://umanamente.github.io/rfe/help/">Player guide</a> ·
+  <a href="https://umanamente.github.io/rfe/help/troubleshooting/">Troubleshooting</a> ·
   <a href="Docs/maintainers/README.md">For developers</a>
 </p>
 
@@ -26,28 +27,28 @@ RimFactory Evolved lets a colony run its own workshops. Goods travel by belt, st
 
 <table>
   <tr>
-    <td width="50%"><img src="Docs/images/sorting.jpg" alt="A turntable sends wood, stone blocks and steel to different stores"><br><b><a href="Docs/Gamers/Devices/Logistics/Conveyors/README.md">Conveyors</a></b> move and sort items on the floor, in walls and underground. <a href="Docs/Gamers/Devices/Logistics/TransferArms/README.md">Transfer arms</a> load and unload them.</td>
-    <td width="50%"><img src="Docs/images/storage.jpg" alt="A digital storage unit receives goods from an express belt"><br><b><a href="Docs/Gamers/Devices/Storage/README.md">Digital storage</a></b> keeps hundreds of stacks in one building and serves them through ports.</td>
+    <td width="50%"><img src="Docs/images/sorting.jpg" alt="A turntable sends wood, stone blocks and steel to different stores"><br><b><a href="https://umanamente.github.io/rfe/guide/belts/">Conveyors</a></b> move and sort items on the floor, in walls and underground. <a href="https://umanamente.github.io/rfe/guide/pullers/">Transfer arms</a> load and unload them.</td>
+    <td width="50%"><img src="Docs/images/storage.jpg" alt="A digital storage unit receives goods from an express belt"><br><b><a href="https://umanamente.github.io/rfe/guide/ports/">Digital storage</a></b> keeps hundreds of stacks in one building and serves them through ports.</td>
   </tr>
   <tr>
-    <td><img src="Docs/images/production.jpg" alt="An assembler makes components from steel that arrives through a tunnel"><br><b><a href="Docs/Gamers/Devices/Production/README.md">Automatic production</a></b> works at your benches or runs learned recipes without a colonist.</td>
-    <td><img src="Docs/images/fields.jpg" alt="Drones harvest corn and rice"><br><b><a href="Docs/Gamers/Devices/Drones/README.md">Drones</a></b> farm, haul, clean and fight fires.</td>
+    <td><img src="Docs/images/production.jpg" alt="An assembler makes components from steel that arrives through a tunnel"><br><b><a href="https://umanamente.github.io/rfe/guide/assemblers/">Automatic production</a></b> works at your benches or runs learned recipes without a colonist.</td>
+    <td><img src="Docs/images/fields.jpg" alt="Drones harvest corn and rice"><br><b><a href="https://umanamente.github.io/rfe/guide/drones/">Drones</a></b> farm, haul, clean and fight fires.</td>
   </tr>
   <tr>
-    <td><img src="Docs/images/mining.jpg" alt="A pulse drill sends steel slag to a furnace"><br><b><a href="Docs/Gamers/Tutorials/Mining.md">Drills</a></b> and furnaces turn the ground below into metal.</td>
-    <td><img src="Docs/images/research.jpg" alt="A colonist works at a research terminal"><br><b><a href="Docs/Gamers/Research.md">Research</a></b> opens the next step, from a first belt to a large factory.</td>
+    <td><img src="Docs/images/mining.jpg" alt="A pulse drill sends steel slag to a furnace"><br><b><a href="https://umanamente.github.io/rfe/guide/drills/">Drills</a></b> and furnaces turn the ground below into metal.</td>
+    <td><img src="Docs/images/research.jpg" alt="A colonist works at a research terminal"><br><b><a href="https://umanamente.github.io/rfe/help/research/">Research</a></b> opens the next step, from a first belt to a large factory.</td>
   </tr>
 </table>
 
-[Construction wagons](Docs/Gamers/Devices/Logistics/Wagons/README.md) carry materials to building sites. Kitchens and animal stations complete the set. Every device has an article with settings, an example and common problems.
+[Construction wagons](https://umanamente.github.io/rfe/guide/wagons/) carry materials to building sites. Kitchens and animal stations complete the set. Every device has an article with settings, an example and common problems. The [live demos](https://umanamente.github.io/rfe/guide/) run the mod's own code in your browser, so you can try the machines before you build them.
 
 ## Getting started
 
 1. Subscribe to [RimFactory Evolved on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116) and to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077), which it requires.
 2. Enable both in the game's mod list, with Harmony first. Disable Project RimFactory Revived and Lite.
-3. Build a [first production line](Docs/Gamers/GettingStarted.md).
+3. Build a [first production line](https://umanamente.github.io/rfe/help/getting-started/).
 
-The package ID is `umanamente.rimfactoryevolved`. DLC are optional. See the [installation guide](Docs/Gamers/Installation.md) for more details.
+The package ID is `umanamente.rimfactoryevolved`. DLC are optional. See the [installation guide](https://umanamente.github.io/rfe/help/installation/) for more details.
 
 ## Switching from Revived
 
@@ -71,13 +72,14 @@ For Project RimFactory - Materials, load Evolved first. Evolved adapts legacy XM
 
 </details>
 
-The [compatibility page](Docs/Gamers/Compatibility.md) lists devices that appear with other mods.
+The [compatibility page](https://umanamente.github.io/rfe/help/compatibility/) lists devices that appear with other mods.
 
 ## Documentation
 
 | For | Start here |
 |---|---|
-| Players | [Player guide](Docs/Gamers/README.md) |
+| Players | [Player guide](https://umanamente.github.io/rfe/help/), [live demos](https://umanamente.github.io/rfe/guide/) and [device catalog](https://umanamente.github.io/rfe/devices/) |
+| Curious readers | [Behind the Scenes](https://umanamente.github.io/rfe/decisions/), the stories of how the mod was made |
 | Developers and translators | [Maintainer documentation](Docs/maintainers/README.md) |
 | AI agents | [Instructions for agents](Docs/AI/README.md) |
 
