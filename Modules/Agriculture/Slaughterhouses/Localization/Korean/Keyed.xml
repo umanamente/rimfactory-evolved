@@ -3,7 +3,6 @@
 
   <!-- Slaughterhouse SettingTab -->
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>설정</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>이 기계의 도축 대상을 정하세요.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>이 기계로 동물을 도축할까요?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>정착민과 각별한 사이인 동물도 도축할까요?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>임신한 동물도 도축할까요?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -28,4 +27,16 @@
   <RFE.Slaughter.DropsTip>이 동물은 추가 물품을 떨어뜨릴 수 있습니다. 모드가 정한 확률은 그대로 적용됩니다.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>이 동물이 죽으면 새로운 생물이 나타날 수 있습니다.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>이 효과는 사체를 없앨 수 있습니다. 도축장이 사체를 내놓지 못할 수 있습니다.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>정착지 자동 도축 규칙</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>이 기계의 자체 규칙</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>한도는 동물 탭에서 가져옵니다. 훈련된 동물은 보호하지 않습니다.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>종마다 남겨 둘 동물 수를 정하세요. 초과분은 기계가 도축합니다.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>정착지 규칙 편집</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>여기서는 이 규칙을 볼 수만 있습니다. 바꾸려면 "{0}" 버튼을 누르세요.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>전체</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>현재</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>현재 / 최대</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>현재 / 유지</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>도축 규칙: 정착지</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>도축 규칙: 자체</RFE.Slaughter.OwnState>
 </LanguageData>

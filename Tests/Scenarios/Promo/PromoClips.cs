@@ -231,12 +231,12 @@ public sealed partial class MachineTests
                 bunker.Settings.Clear();
                 foreach (var animal in herd.Select(e => e.Pawn.def).Distinct()) house.Settings[animal] = NoReserve(animal,false);
             }),
-            Begin("ui-slaughter",-27,2.5f,8),
+            Begin("ui-slaughter",house.Position.x - Origin.x - 3,house.Position.z - Origin.z - 2.5f,8),
             Film(.8f),
-            Click(() => OnMap(-24,5),.6f),
+            Click(() => OnMap(house.Position.x - Origin.x,house.Position.z - Origin.z),.6f),
             Click(() => PlayerHand.Text("Slaughter"),1.2f),
             Then(() => Note("quota")),
-            Click(() => { var row = PlayerHand.Area("sheep"); return new Vector2(row.x + 668 * .444f + 12,row.center.y); },.1f),
+            Click(() => { var row = PlayerHand.Area("sheep"); return new Vector2(row.x + 352,row.center.y); },.1f),
             Then(() => house.Settings[ThingDef.Named("Sheep")].doSlaughter = true),
             Film(9));
 

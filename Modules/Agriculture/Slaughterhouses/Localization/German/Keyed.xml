@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Einstellungen</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Lege fest, welche Tiere diese Maschine schlachten darf.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Soll diese Maschine Tiere schlachten?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Sollen Tiere mit Bindung zu Kolonisten geschlachtet werden?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Sollen trächtige Tiere geschlachtet werden?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>Das Tier kann zusätzliche Gegenstände hinterlassen. Die im Mod festgelegte Wahrscheinlichkeit gilt weiterhin.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Neue Kreaturen können erscheinen, wenn dieses Tier stirbt.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Dieser Effekt kann den Körper zerstören. Das Schlachthaus liefert dann möglicherweise keinen Kadaver.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Schlachtregeln der Kolonie</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Eigene Regeln der Maschine</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Die Grenzwerte stammen aus dem Tiere-Tab. Sie schützen keine trainierten Tiere.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Lege fest, wie viele Tiere jeder Art bleiben. Die Maschine nimmt die übrigen.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Kolonieregeln ändern</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Diese Regeln werden hier nur angezeigt. Klicke auf „{0}“, um sie zu ändern.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Gesamt</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>aktuell</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>Ist / max.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>Ist / Soll</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Schlachtregeln: Kolonie</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Schlachtregeln: eigene</RFE.Slaughter.OwnState>
 </LanguageData>

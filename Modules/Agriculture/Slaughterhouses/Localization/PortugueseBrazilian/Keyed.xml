@@ -3,7 +3,6 @@
   
   <!-- Slaughterhouse SettingTab -->
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Ajustes</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Defina quais animais esta máquina pode abater.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Esta máquina deve abater animais?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Abater animais com vínculo com um colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Abater fêmeas prenhes?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -28,4 +27,16 @@
   <RFE.Slaughter.DropsTip>O animal pode largar outros itens. Continua valendo a probabilidade definida pelo mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Novas criaturas podem surgir quando o animal morre.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Este efeito pode destruir o corpo. Nesse caso, o matadouro talvez não entregue nenhum cadáver.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Regras de abate da colônia</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Regras próprias da máquina</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Os limites vêm da aba Animais. Eles não protegem animais treinados.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Defina quantos animais de cada espécie manter. A máquina abate o excedente.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Editar regras da colônia</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Aqui estas regras são somente leitura. Clique em "{0}" para alterá-las.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Total</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>agora</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>há / máx.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>há / manter</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Regras de abate: colônia</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Regras de abate: próprias</RFE.Slaughter.OwnState>
 </LanguageData>
