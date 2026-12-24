@@ -11,10 +11,12 @@
   <Map From="Graphics/Textures/MachineGroup.png" To="Textures/PRFUi/MachineGroup.png" />
   <Map From="Graphics/Textures/Modules.png" To="Textures/RFE/Signals/Modules.png" />
   <Map From="Graphics/Textures/Output.png" To="Textures/RFE/Signals/Output.png" />
+  <Map From="Graphics/Textures/Pause.png" To="Textures/RFE/Signals/Pause.png" />
   <Map From="Graphics/Textures/Rim.png" To="Textures/RFE/Signals/Rim.png" />
   <Map From="Graphics/Textures/Seeds.png" To="Textures/RFE/Signals/Seeds.png" />
   <Map From="Graphics/Textures/Skill.png" To="Textures/RFE/Signals/Skill.png" />
   <Map From="Graphics/Textures/StockPickup.png" To="Textures/PRFUi/StockPickup.png" />
   <Map From="Graphics/Textures/Strip.png" To="Textures/RFE/Signals/Strip.png" />
   <Map From="Graphics/Textures/Toggle.png" To="Textures/RFE/Signals/Toggle.png" />
+  <Map From="Graphics/Textures/Unload.png" To="Textures/RFE/Signals/Unload.png" />
 </Module>

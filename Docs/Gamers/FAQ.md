@@ -25,7 +25,7 @@ Items in an archival storage unit now count as colony stock. An arm with **Activ
 No. Digital storage, belts and arms keep their items. Refrigerated storage stops cooling, so food can spoil.
 
 **Do I lose items when I deconstruct digital storage?**
-Yes, by default. Empty it first or change the option in the [mod settings](ModSettings.md).
+No. The work waits until the unit is empty. Point at the pause sign above it and choose whether to wait, unload the items or destroy them. Read more in the [storage guide](Devices/Storage/README.md#before-you-deconstruct-storage).
 
 **Can ports work between maps?**
 No. The port and storage unit must be on the same map. A port keeps its link while they are apart and works again when both are on one map.

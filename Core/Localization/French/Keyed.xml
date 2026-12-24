@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Désactive les sons de travail et les effets comme les particules de cuisine au-dessus des machines.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Désactiver les filtres de stockage par défaut</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Les caisses et autres bâtiments de stockage acceptent tous les objets par défaut.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conserver les objets au démontage des stockages</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Si activé, les objets tombent au sol quand vous démontez un stockage numérique, d'archives ou réfrigéré. Par défaut, ils sont détruits.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Vider les stockages avant le démontage</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Quand vous ordonnez de démonter ou d'emballer un stockage numérique, d'archives ou réfrigéré, son contenu est posé peu à peu autour. Si l'option est désactivée, le stockage attend et demande quoi en faire.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Modifier la capacité du stockage numérique</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Cochez pour régler la capacité avec le curseur de droite.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Modifier la portée des recettes</PRF.Settings.recipeDB.Label>

@@ -30,4 +30,37 @@
   <RFE_DisplayReset>기본값</RFE_DisplayReset>
   <RFE_DisplayCopied>저장고 외형을 복사했습니다.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>같은 종류 저장 장치의 색상과 효과를 붙여넣습니다. 저장 필터와 내용물은 바뀌지 않습니다.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>안에 {0}더미가 남아 있음</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>철거가 보류되었습니다. 안에 {0}더미가 있습니다.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>포장이 보류되었습니다. 안에 {0}더미가 있습니다.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>비워질 때까지 기다리기</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>새 물품을 받지 않습니다. 나머지는 포트로 꺼낼 수 있습니다.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>주변에 꺼내 놓기</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>물품을 바닥에 조금씩 내려놓습니다.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>빈 칸을 찾는 중…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>주변 약 {0}칸까지 차지</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>지붕 아래 {0}</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>실외 {0}, 손상될 수 있음</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>{0}더미는 놓을 자리가 없어 안에 남습니다.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>내용물 파괴</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>한 번 더 확인합니다.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>{0}더미를 파괴할까요? 되돌릴 수 없습니다.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>모두 파괴</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>그다음 저장 장치를 철거합니다.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>그다음 저장 장치를 포장합니다.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>돌아가기</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>아무것도 바뀌지 않습니다.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>철거 취소</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>포장 취소</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>저장 장치와 내용물을 유지합니다.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>주변에 꺼내는 중</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>{0}더미 남음</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>꺼내기 중지</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>이미 꺼낸 물품은 그대로 둡니다.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>내용물을 파괴하는 중</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>파괴 중지</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>남은 물품은 안에 그대로 있습니다.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>저장 장치가 비어 있지 않음: {0}더미</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>저장 장치 비우는 중: {0}더미</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>철거하거나 포장할 저장 장치 안에 아직 물품이 있습니다. 클릭해서 어떻게 할지 선택하세요.</RFE_Clearing_AlertDesc>
 </LanguageData>

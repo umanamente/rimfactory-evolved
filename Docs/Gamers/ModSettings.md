@@ -26,7 +26,7 @@ Archived items always count as colony wealth, and more wealth makes raids strong
 | Disable audiovisual effects for recipes | Turns off sounds and small effects of recipes |
 | Override recipe range | Changes the recipe range of the [portable recipe database](Devices/Production/PRF_RecipeDatabase.md) and the assemblers |
 | Disable default storage settings | Lets new storage accept every item by default |
-| Keep items when deconstructing storage units | Drops the contents of a [digital](Devices/Storage/PRF_DigitalStorageUnit_I.md), [archival](Devices/Storage/PRF_ColdStorageUnit_I.md) or [refrigerated](Devices/Storage/PRFCoolDSU.md) storage unit instead of destroying them |
+| Unload storage units before deconstruction | Starts to put the contents on the ground as soon as you order to deconstruct or pack a [digital](Devices/Storage/PRF_DigitalStorageUnit_I.md), [archival](Devices/Storage/PRF_ColdStorageUnit_I.md) or [refrigerated](Devices/Storage/PRFCoolDSU.md) storage unit. Without it, the unit waits for [your choice](Devices/Storage/README.md#before-you-deconstruct-storage) |
 | Override DSU storage limit | Changes the number of stacks in a digital storage unit |
 | Disable infestation for T1/T2 miners | Stops the first two drills from attracting insects |
 | Miners can mine all ore types | Removes the ore limits of all drills |

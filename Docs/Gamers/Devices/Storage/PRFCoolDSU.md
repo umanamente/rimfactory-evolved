@@ -46,7 +46,7 @@ Set it to accept raw food. Link an output port near an automatic cooker.
 |---|---|
 | Items do not arrive | Check power, the stack limit, filter and priority |
 | A port does not transfer | Check that the port is linked and both buildings have power |
-| Items disappear after deconstruction | By default, deconstruction destroys the contents. Empty the unit first or enable **Keep items when deconstructing the DSU** in the [mod settings](../../ModSettings.md) |
+| Nobody deconstructs or packs the unit | It still holds items. Point at the pause sign above it and [choose what to do with them](README.md#before-you-deconstruct-storage) |
 | Food spoils during an outage | Cooling needs power. Add batteries |
 
 ## Related devices

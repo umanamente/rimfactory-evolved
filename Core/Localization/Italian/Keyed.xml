@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Disattiva i suoni di lavoro e gli effetti come le particelle di cucina sopra le macchine.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Disattiva i filtri di deposito predefiniti</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Le casse e gli altri edifici di deposito accettano di norma tutti gli oggetti.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conserva gli oggetti allo smontaggio dei depositi</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Se attivo, quando smonti un deposito digitale, d'archivio o refrigerato gli oggetti cadono a terra. Di norma vengono distrutti.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Svuota i depositi prima dello smontaggio</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Quando ordini di smontare o imballare un deposito digitale, d'archivio o refrigerato, il contenuto viene posato poco a poco lì intorno. Se l'opzione è disattivata, il deposito aspetta e chiede cosa farne.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Cambia la capacità del deposito digitale</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Spunta per impostare la capacità con il cursore a destra.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Cambia il raggio delle ricette</PRF.Settings.recipeDB.Label>

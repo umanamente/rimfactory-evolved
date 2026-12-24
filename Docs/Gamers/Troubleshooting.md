@@ -29,7 +29,7 @@ Select the device that has stopped. Its inspection panel usually names the reaso
 |---|---|
 | A storage unit accepts nothing | Check power, filter, priority and the stack limit |
 | A port is offline | Its unit was removed, lost power, is packed or is on another map. The port says when the unit is too far away |
-| Items disappeared after deconstruction | See the option **Keep items when deconstructing the DSU** in the [mod settings](ModSettings.md) |
+| Nobody deconstructs a storage unit | It still holds items. [Choose what to do with them](Devices/Storage/README.md#before-you-deconstruct-storage) |
 | Power use rises over time | Digital storage uses power for each stack |
 
 ## Drones and wagons

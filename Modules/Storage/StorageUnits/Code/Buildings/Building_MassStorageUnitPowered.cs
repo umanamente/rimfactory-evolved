@@ -3,15 +3,19 @@ using ProjectRimFactory.Common.HarmonyPatches;
 using ProjectRimFactory.Storage.Editables;
 using RimWorld;
 using System.Collections.Generic;
-using System.Linq;
 using Verse;
 
 namespace ProjectRimFactory.Storage
 {
     // ReSharper disable once ClassNeverInstantiated.Global
-    public class Building_MassStorageUnitPowered : Building_MassStorageUnit
+    public class Building_MassStorageUnitPowered : Building_MassStorageUnit, IClearableStorage
     {
         private CompPowerTrader compPowerTrader;
+
+        private readonly StorageClearing clearing;
+        StorageClearing IClearableStorage.Clearing => clearing;
+
+        public Building_MassStorageUnitPowered() => clearing = new StorageClearing(this);
 
         public override void PostMake()
         {
@@ -23,7 +27,7 @@ namespace ProjectRimFactory.Storage
 
         protected override int MaxNumberItemsInternal => (ModExtensionCrate?.limit ?? int.MaxValue);
 
-        protected override bool CanStoreMoreItems => (Powered) && Spawned &&
+        protected override bool CanStoreMoreItems => (Powered) && Spawned && !clearing.Ordered &&
                                                      (ModExtensionCrate == null || StoredItemsCount + PendingIntakeCount < MaxNumberItemsInternal);
         public override bool CanReceiveIO => base.CanReceiveIO && Powered && Spawned;
 
@@ -61,6 +65,7 @@ namespace ProjectRimFactory.Storage
         public override void ExposeData()
         {
             base.ExposeData();
+            clearing.ExposeData();
             Scribe_Values.Look(ref pawnAccess, "pawnAccess", true);
             compPowerTrader ??= GetComp<CompPowerTrader>();
         }
@@ -131,14 +136,14 @@ namespace ProjectRimFactory.Storage
 
         public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
         {
-            if (mode == DestroyMode.Deconstruct)
-            {
-                if (ModExtensionCrate?.destroyContainsItems ?? false)
-                {
-                    StoredItems.Where(t => !t.Destroyed).ToList().ForEach(x => x.Destroy());
-                }
-            }
+            StorageClearings.On(Map).Deregister(clearing);
             base.DeSpawn(mode);
+        }
+
+        public override void SpawnSetup(Map map, bool respawningAfterLoad)
+        {
+            base.SpawnSetup(map, respawningAfterLoad);
+            StorageClearings.On(map).Register(clearing);
         }
 
         protected virtual IEnumerable<FloatMenuOption> DebugActions()

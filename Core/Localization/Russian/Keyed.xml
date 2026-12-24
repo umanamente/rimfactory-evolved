@@ -168,8 +168,8 @@
   <PRF.Settings.StorageMessage>Настройки хранения</PRF.Settings.StorageMessage>
   <PRF.Settings.TurnOffStorageDefault.Label>Отключить стандартные ограничения хранения</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Если включить, ящики и другие хранилища по умолчанию будут принимать любые предметы.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Сохранять предметы при разборке хранилища</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Если включить, при разборке цифрового, архивного или охлаждаемого хранилища предметы из него выпадут на землю. По умолчанию они уничтожаются.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Освобождать хранилища перед разборкой</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Если приказать разобрать или упаковать цифровое, архивное или охлаждаемое хранилище, предметы из него будут постепенно выложены вокруг. Если выключить, хранилище подождёт и спросит, что с ними делать.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Задать вместимость цифрового хранилища</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Включите, чтобы задать вместимость ползунком справа.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.OtherMessage>Прочие настройки</PRF.Settings.OtherMessage>

@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Desactiva los sonidos de trabajo y los efectos, como las partículas de cocina sobre las máquinas.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Desactivar los filtros de almacenamiento predeterminados</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Las cajas y otros edificios de almacenamiento aceptan por defecto todos los objetos.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conservar los objetos al desmontar almacenes</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Si está activado, al desmontar un almacén digital, de archivo o refrigerado los objetos caen al piso. Si no, se destruyen.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Vaciar los almacenes antes de desmontarlos</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Cuando ordenas desmontar o empaquetar un almacén digital, de archivo o refrigerado, su contenido se deja poco a poco alrededor. Si se desactiva, el almacén espera y pregunta qué hacer con él.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Cambiar la capacidad del almacén digital</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Marca la casilla para fijar la capacidad con el control deslizante de la derecha.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Cambiar el alcance de las recetas</PRF.Settings.recipeDB.Label>

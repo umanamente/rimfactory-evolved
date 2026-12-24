@@ -214,8 +214,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>关闭默认存储筛选</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>储存箱和其他存储建筑默认接受所有物品。</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>拆除存储单元时保留物品</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>启用后，拆除数字、归档或冷藏存储单元时，物品会掉在地上。否则物品会被销毁。</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>拆除前先清空存储单元</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>下令拆除或打包数字、归档或冷藏存储单元时，会把其中的物品逐步放到周围。关闭后，存储单元会等待并询问如何处理。</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>更改数字存储单元的容量</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>勾选后，可用右侧的滑块设置容量。</PRF.Settings.DsuLimit.Desc>
