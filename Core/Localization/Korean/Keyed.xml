@@ -551,4 +551,6 @@
   <RFE.Pickup.Wait.Single>대기 중: {0} — 물품 수거 예정.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>대기 중: {0} — 사용 중.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>물품 수거를 기다리는 중.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>컨베이어 위의 물품 계산</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>목표 수량에서 멈추는 작업이 컨베이어 벨트 위의 물품도 재고로 계산합니다. 자원 목록과 모든 물품을 세는 기계 제한에도 포함됩니다. 한 저장 구역만 세는 작업에는 포함되지 않습니다.</RFE_CountBeltCargoTip>
 </LanguageData>

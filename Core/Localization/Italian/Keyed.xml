@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>In attesa che {0} prenda l'oggetto.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>In attesa che {0} finisca.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>In attesa che gli oggetti vengano presi.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Conta gli oggetti sui nastri</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Gli ordini che si fermano a una quantità prefissata contano gli oggetti sui nastri come scorte. Anche la lista delle risorse e i limiti delle macchine che contano tutti gli oggetti li includono. Gli ordini che contano un solo deposito li ignorano.</RFE_CountBeltCargoTip>
 </LanguageData>

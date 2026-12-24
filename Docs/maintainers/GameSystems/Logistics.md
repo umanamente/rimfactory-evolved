@@ -14,6 +14,8 @@ One belt holds one stack. When its travel finishes, the belt offers the stack to
 
 The last belt of a line has no receiver. It places the item on the ground, in a stockpile or a building. Belts have no item filter.
 
+Cargo is not spawned, so the game does not see it. Two patches add it to the stock when **Count items on belts** is on. [UpdateResourceCounts](../../../Modules/Storage/Shared/Code/Harmony/UpdateResourceCountsPatch.cs) adds it to the resource counter every 204 ticks, together with the stock in storage. A stack that leaves a belt between two updates is therefore neither lost nor counted twice. [CountProducts](../../../Core/Runtime/Harmony/Patch_RecipeWorkerCounter_CountProducts.cs) adds it only to bills that do not read that counter, such as bills with a quality range. A bill for a single storage area ignores belts, because the destination of a stack is unknown.
+
 Tunnel segments use separate Defs. An underground belt accepts items only from an entrance connector, another underground belt or an arm. [TunnelConnections](../../../Modules/Logistics/Conveyors/Code/Routing/TunnelConnections.cs) finds the matching pieces, and [TunnelRepair](../../../Modules/Logistics/Conveyors/Code/Construction/TunnelRepair.cs) fills a gap.
 
 ## Splitters
@@ -41,6 +43,7 @@ A splitter is a belt subclass. Code that searches for belts must decide whether 
 | Motion, turns and clocks | [TransitTests](../../../Modules/Logistics/Conveyors/Tests/Unit/TransitTests.cs) |
 | Drag placement | [BeltStrokeTests](../../../Modules/Logistics/Conveyors/Tests/Unit/BeltStrokeTests.cs) |
 | Walls and obstacles on the way | [BeltObstacles](../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs) |
+| Cargo in bills | [BeltCargoInBills](../../../Modules/Logistics/Conveyors/Tests/Integration/BeltCargoInBills.cs) |
 | Buffer reuse | [TransitPoolTests](../../../Modules/Logistics/Shared/Tests/Performance/TransitPoolTests.cs) |
 | Timing in the game | [Conveyor timing](../Testing/Integration.md#conveyor-timing) |
 | Full belt after an arm | [Puller delivery](../Testing/Integration.md#puller-delivery-to-a-full-belt) |

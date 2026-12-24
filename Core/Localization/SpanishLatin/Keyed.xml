@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>Esperando a que {0} tome el objeto.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Esperando a que {0} termine.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Esperando a que se recojan los objetos.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Contar los objetos de las cintas</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Las tareas que se detienen al alcanzar una cantidad cuentan los objetos de las cintas como existencias. También los incluyen la lista de recursos y los límites de las máquinas que cuentan todos los objetos. Las tareas que cuentan un solo almacén no los incluyen.</RFE_CountBeltCargoTip>
 </LanguageData>

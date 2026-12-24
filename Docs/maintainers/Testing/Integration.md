@@ -17,6 +17,7 @@ The runner looks for a single RimWorld installation under Steam in Program Files
 | #935 | The auger uses fuel only while operating, including shutdown, breakdown, partial fuel and refilling. | 83,250 |
 | #215 | Drills mark new chunks for hauling only when the button is on. Copied settings, the forbid output setting, stored chunks, a delayed product and reinstalling are included. | 120 |
 | #183 | One mouse stroke crosses a wall, batteries and another belt. Undo, strokes that stop under a battery and at natural rock, and a stack that travels the whole line are included. | 1,500 |
+| #729 | Bills with a target count stacks on belts once, also while a stack moves into storage. The setting, a single storage area, stone blocks, quality, tainted apparel, a removed belt and the queue of an assembler are included. | 816 |
 | #1 | Turntables and wall belts take the speed of the fastest belt at their chain. The number is not a reported issue. | 1,231 |
 
 The command builds the probe and Evolved in a new workspace. It copies the game runtime, Core, Harmony and mod content to a disposable installation and creates a fresh save data folder. No installed mods, saves or settings are updated. The tests share one new quick-test map in a single headless process. They use controlled power and the quarry test changes the drop probability. These scenarios do not cover normal pawn AI, graphics or save migration.

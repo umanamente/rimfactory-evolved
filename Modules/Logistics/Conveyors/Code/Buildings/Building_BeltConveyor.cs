@@ -286,6 +286,7 @@ namespace ProjectRimFactory.AutoMachineTool
             component.NextBeltCache.Clear();
             FollowsNeighbors = BeltSpeeds.Follows(def);
             component.BeltSpeeds.Add(this);
+            component.Belts.Add(this);
             InvalidateConnections(Map);
         }
 
@@ -464,6 +465,7 @@ namespace ProjectRimFactory.AutoMachineTool
             var component = PatchStorageUtil.GetPRFMapComponent(Map);
             component.NextBeltCache.Clear();
             component.BeltSpeeds.Remove(this);
+            component.Belts.Remove(this);
             InvalidateConnections(Map);
             base.DeSpawn(mode);
 
@@ -1117,6 +1119,10 @@ namespace ProjectRimFactory.AutoMachineTool
         }
 
         public Thing Carrying() => CarryingThing();
+
+        // Stock on the way. Belts of other factions do not belong to the colony.
+        internal List<Thing> CountedCargo => Faction == Faction.OfPlayer ? thingOwnerInt.InnerListForReading : NoCargo;
+        private static readonly List<Thing> NoCargo = [];
 
         // Static Constructor: rgister with Settings ITab:
         static Building_BeltConveyor()

@@ -11,6 +11,7 @@ Open **Options**, then **Mod options**, and choose RimFactory Evolved. Changes t
 | Fuzzy item search | Shows similar names when no item matches the search exactly |
 | Include cold storage in the colony wealth calculation | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as colony wealth |
 | Auto place cable with conveyor belt | Places a cable while you build surface belts |
+| Count items on belts | Counts items on [belts](Devices/Logistics/Conveyors/README.md) as stock in **Do until you have X** bills, in the resource list and in machine limits without a zone. Bills that count a single storage area ignore belts. It is on by default |
 | Device warnings | Chooses how each kind of problem is shown |
 
 More wealth makes raids stronger. Keep that in mind before you exclude or include archived items.

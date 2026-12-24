@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>Wartet, bis {0} den Gegenstand abgeholt hat.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Wartet, bis {0} fertig ist.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Wartet, bis die Gegenstände abgeholt sind.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Gegenstände auf Förderbändern mitzählen</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Aufträge, die bei einer Zielmenge anhalten, zählen Gegenstände auf Förderbändern zum Vorrat. Auch die Ressourcenliste und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Aufträge, die nur ein Lager zählen, berücksichtigen sie nicht.</RFE_CountBeltCargoTip>
 </LanguageData>
