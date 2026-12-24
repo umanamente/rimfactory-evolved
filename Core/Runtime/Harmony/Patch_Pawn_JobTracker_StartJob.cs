@@ -120,9 +120,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                 foreach (var port in ports)
                 {
                     if (port.Key >= distanceToTarget) break;
-                    if (remoteAccess && !pawnMap.reachability.CanReach(pawnPos, port.Value.Position,
-                        PathEndMode.Touch, traverse)) continue;
-                    if (!AdvancedIO_PatchHelper.CanMoveItem(port.Value, target.Cell)) continue;
+                    if (!AdvancedIO_PatchHelper.CanMoveItem(port.Value, target.Cell) ||
+                        !AdvancedIO_PatchHelper.CanUse(port.Value, ___pawn, pawnPos, traverse)) continue;
 
                     // StartJob has not installed newJob yet. Only subsequent
                     // requests have to wait for the current delivery.

@@ -2,6 +2,8 @@ using ProjectRimFactory.Storage;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
+using Verse.AI;
+using RimWorld;
 
 namespace ProjectRimFactory.Common.HarmonyPatches
 {
@@ -38,32 +40,51 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         }
 
         /// <summary>
-        /// Returns The Closest Port
+        /// Whether the pawn may take items from the port and can walk to it
         /// </summary>
-        /// <param name="map"></param>
-        /// <param name="referencePos"></param>
-        /// <returns></returns>
-        public static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(Map map, IntVec3 referencePos)
+        internal static bool CanUse(Building_AdvancedStorageUnitIOPort port, Pawn pawn, IntVec3 start,
+            TraverseParms traverse)
         {
-            return ClosestCandidate.Find(GetAdvancedIOPorts(map), port => port.Key.DistanceTo(referencePos),
-                _ => true, port => port.Value, float.PositiveInfinity);
+            return port.Spawned && port.Map == pawn.Map && port.Faction == pawn.Faction && !port.IsBurning() &&
+                   !port.IsForbidden(pawn) && !port.Position.IsForbidden(pawn) &&
+                   CanWalkTo(pawn.Map, port.Position, start, traverse);
         }
 
         /// <summary>
-        /// Returns the Closest Port that can transport a specific thing
+        /// Whether there is a physical path. The optional remote access applies to items, never to cells.
+        /// </summary>
+        internal static bool CanWalkTo(Map map, IntVec3 cell, IntVec3 start, TraverseParms traverse)
+        {
+            return map.reachability.CanReach(start, cell, PathEndMode.Touch, traverse);
+        }
+
+        /// <summary>
+        /// Returns the port of a storage unit closest to start among those the pawn can use
+        /// </summary>
+        internal static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(
+            Building_MassStorageUnit store, Pawn pawn, IntVec3 start, TraverseParms traverse)
+        {
+            return ClosestCandidate.Find(GetAdvancedIOPorts(pawn.Map), port => port.Key.DistanceTo(start),
+                port => port.Value.BoundStorageUnit == store && CanUse(port.Value, pawn, start, traverse),
+                port => port.Value, float.PositiveInfinity);
+        }
+
+        /// <summary>
+        /// Returns the Closest Port that can transport a specific thing and that the pawn can use
         /// While being closer than a defined maxDistance
         /// </summary>
-        /// <param name="map"></param>
-        /// <param name="pawnPos"></param>
+        /// <param name="pawn"></param>
         /// <param name="targetPos"></param>
         /// <param name="thing"></param>
         /// <param name="maxDistance"></param>
         /// <returns></returns>
-        public static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(Map map, IntVec3 pawnPos,
+        public static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(Pawn pawn,
             IntVec3 targetPos, Thing thing, float maxDistance)
         {
-            return ClosestCandidate.Find(GetAdvancedIOPorts(map), port => CalculatePath(pawnPos, port.Key, targetPos),
-                port => CanMoveItem(port.Value, thing), port => port.Value, maxDistance);
+            return ClosestCandidate.Find(GetAdvancedIOPorts(pawn.Map),
+                port => CalculatePath(pawn.Position, port.Key, targetPos),
+                port => CanMoveItem(port.Value, thing) &&
+                        CanUse(port.Value, pawn, pawn.Position, TraverseParms.For(pawn)), port => port.Value, maxDistance);
         }
 
 
