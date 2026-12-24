@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>A broca de plasma de nível 3 extrai exatamente os recursos que você quer. Escolha-os na aba "Tarefas". Não causa infestações.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>A broca de plasma de nível 3 extrai exatamente os recursos que você quer. Escolha-os na aba "Tarefas". Não causa infestações.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Transportar pedaços</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Marca para transporte os novos pedaços extraídos por esta broca, como a ordem "Transportar coisas". Os colonos os levam a um estoque que aceite pedaços. Os que já estão no chão não são marcados.</RFE_DrillHaulChunksDesc>
+</LanguageData>

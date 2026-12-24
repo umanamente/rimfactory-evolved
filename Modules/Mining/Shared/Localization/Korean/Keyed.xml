@@ -2,4 +2,7 @@
 <LanguageData>
 
   <!--================================ Miners ==============================-->
-  <PRF_BillTypeMiner_I_HelpText>3단계 플라스마 드릴은 요청한 자원을 생산합니다. ‘계획서’ 탭에서 원하는 자원을 고르세요. 플라스마 드릴은 곤충 군락을 부르지 않습니다.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>3단계 플라스마 드릴은 요청한 자원을 생산합니다. ‘계획서’ 탭에서 원하는 자원을 고르세요. 플라스마 드릴은 곤충 군락을 부르지 않습니다.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>덩어리 운반</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>이 드릴에서 새로 나온 덩어리에 ‘운반’ 명령처럼 운반 표시를 합니다. 정착민이 덩어리를 받는 저장 구역으로 옮깁니다. 이미 바닥에 있는 덩어리에는 표시하지 않습니다.</RFE_DrillHaulChunksDesc>
+</LanguageData>

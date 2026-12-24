@@ -82,6 +82,9 @@
       <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
         <SupportDiagonal>true</SupportDiagonal>
       </li>
+      <li>
+        <compClass>ProjectRimFactory.Industry.CompChunkHauling</compClass>
+      </li>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>3000</basePowerConsumption>

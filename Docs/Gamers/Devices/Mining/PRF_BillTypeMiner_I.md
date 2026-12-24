@@ -24,7 +24,7 @@ See the [device catalog](../README.md) for size, cost and power. The object can 
 
 ## Configuration
 
-Add a bill for the ore you need. Choose the output cell with **Output** and trade power for speed on **Overclock**.
+Add a bill for the ore you need. Choose the output cell with **Output** and trade power for speed on **Overclock**. Turn on **Haul chunks** if you mine stone chunks and want colonists to carry them to storage. It is off by default.
 
 ## Example
 

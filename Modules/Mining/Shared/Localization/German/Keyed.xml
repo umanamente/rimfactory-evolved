@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>Der Plasmabohrer der Stufe 3 fördert gezielt die gewünschten Ressourcen. Wähle sie im Reiter „Aufträge“. Er löst keine Insektenplagen aus.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>Der Plasmabohrer der Stufe 3 fördert gezielt die gewünschten Ressourcen. Wähle sie im Reiter „Aufträge“. Er löst keine Insektenplagen aus.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Brocken wegtragen</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Markiert neue Brocken aus diesem Bohrer zum Wegtragen, wie der Befehl „Objekte wegtragen“. Kolonisten bringen sie in ein Lager, das Brocken annimmt. Brocken, die schon am Boden liegen, werden nicht markiert.</RFE_DrillHaulChunksDesc>
+</LanguageData>

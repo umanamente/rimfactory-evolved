@@ -102,6 +102,7 @@ public sealed partial class MachineTests : GameComponent
                 RecipeImport(assemblerFirst: true);
                 RecipeImport(assemblerFirst: false);
                 QuarryFuel();
+                ChunkHauling();
                 RecipeProducts();
                 FeedDisplay();
             }

@@ -1,4 +1,5 @@
 using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.Industry;
 using System.Collections.Generic;
 using ProjectRimFactory.SAL3.Things;
 using ProjectRimFactory.SAL3.Things.Assemblers;
@@ -93,13 +94,22 @@ namespace ProjectRimFactory.Common
                 map.GetComponent<MapTickManager>().AfterAction(60, RetryCargoDrop);
         }
 
+        // The drill may have been removed or packed while its product waited.
+        private void NotifyDelivered(Thing product, Thing placed)
+        {
+            if (deliverySources?.TryGetValue(product.thingIDNumber, out int id) != true) return;
+            map.listerBuildings.allBuildingsColonist.Find(b => b.thingIDNumber == id)
+                ?.GetComp<CompChunkHauling>()?.Delivered(placed);
+        }
+
         private void RetryCargoDrop()
         {
             for (int i = unplacedCargo.Count - 1; i >= 0; i--)
             {
                 var item = unplacedCargo[i];
                 bool refund = pendingRefunds?.Contains(item.thingIDNumber) == true;
-                if (PlaceThingUtility.TryPlaceNear(item, item.Position, map, refund ? CanReturnIngredientAt : null))
+                if (PlaceThingUtility.TryPlaceNear(item, item.Position, map, refund ? CanReturnIngredientAt : null,
+                    (placed, _) => NotifyDelivered(item, placed)))
                 {
                     if (refund) pendingRefunds.Remove(item.thingIDNumber);
                     deliverySources?.Remove(item.thingIDNumber);

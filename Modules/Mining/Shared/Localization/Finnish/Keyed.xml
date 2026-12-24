@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>Tason 3 plasmapora louhii juuri haluamiasi resursseja. Valitse ne Tilaukset-välilehdellä. Ei aiheuta loishyökkäyksiä.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>Tason 3 plasmapora louhii juuri haluamiasi resursseja. Valitse ne Tilaukset-välilehdellä. Ei aiheuta loishyökkäyksiä.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Kanna lohkareet</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Merkitsee tämän poran uudet lohkareet kannettaviksi. Siirtokuntalaiset vievät ne varastoon, joka hyväksyy lohkareita. Maassa jo olevia lohkareita ei merkitä.</RFE_DrillHaulChunksDesc>
+</LanguageData>
