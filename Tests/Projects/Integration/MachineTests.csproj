@@ -27,6 +27,7 @@
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneZones.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/DsuLimits.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveStorage.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/PortsOnAnotherMap.cs" />
     <Compile Include="../../../Modules/Agriculture/Slaughterhouses/Tests/Integration/SlaughterRules.cs" />
     <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Integration/FeedDisplay.cs" />
     <Compile Include="../../Scenarios/Recovery/FieldObserver.cs" />

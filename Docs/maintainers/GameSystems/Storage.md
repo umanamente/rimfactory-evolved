@@ -32,6 +32,8 @@ Code that handles both must go through `ILinkableStorageParent`.
 
 The port refreshes periodically and after a relevant change. It saves a reference to the unit. Because a port can load before its unit, the link is completed after spawning. When storage closes or loses power, the port stops its transfer and keeps the item on its cell.
 
+A port reaches its unit only when both are spawned on the same map. [PortLinks](../../../Modules/Storage/Ports/Code/Logic/PortLinks.cs) holds this rule, and every transfer uses `ReachableStorage` instead of the saved link. Otherwise the link sleeps. The port keeps it, moves nothing, attracts no haulers and tells the player that the unit is too far away. Nothing has to be linked again after a move, a gravship flight or packing. The link ends only when the unit is destroyed or its map is removed. The EMC duplicator follows the same rule.
+
 The advanced port also accepts deliveries from colonists and lets machines draw ingredients directly. [RemotePortSearch](../../../Modules/Storage/Ports/Code/Harmony/RemotePortSearch.cs) and the related Harmony patches present stored items at a reachable port. [RemoteBillIngredients](../../../Modules/Storage/Ports/Code/Harmony/RemoteBillIngredients.cs) does the same for bills when the storage unit is closed off. A machine reads the same stock through `MachineStock`. The wall pusher is a one-way port that places an item in front of itself.
 
 ## Crates and chutes
@@ -49,6 +51,7 @@ The Items tab groups thousands of stacks for display. [StockIndex](../../../Modu
 | Stack index and merging | [StorageStackIndexTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackIndexTests.cs), [StorageStackMergerTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackMergerTests.cs) |
 | Port choice | [PortChoiceTests](../../../Modules/Storage/Ports/Tests/Performance/PortChoiceTests.cs) |
 | Archival unit: delivery, limit, trade and bills | Case 2 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
+| Ports and a unit on different maps | Case 3 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Quantity limits | [Digital storage quantity limits](../Testing/Integration.md#digital-storage-quantity-limits) |
 | Reachability | [Remote port reachability](../Testing/Integration.md#remote-port-reachability) |
 | Placement and cancel | [Mass storage placement](../Testing/Integration.md#mass-storage-placement) |

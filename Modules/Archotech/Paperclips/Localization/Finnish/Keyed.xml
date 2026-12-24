@@ -10,6 +10,7 @@
   <SetPaperclipProductionPerSecond_Desc>Muuta sekunnissa tuotettavan EMC:n määrää.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>Monistaja</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC:tä monistimessa: {0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>Varasto on liian kaukana. Monistin ei ulotu siihen.</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>EMC ei riitä.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>Talletettu {0} EMC:tä.</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>Nostettu {0} EMC:tä.</SuccessfullyWithdrawnPaperclips></LanguageData>

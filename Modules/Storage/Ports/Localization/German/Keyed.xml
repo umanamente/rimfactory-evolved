@@ -66,6 +66,7 @@
   <RFE_Ports_Pusher>Schieber</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Gekühlter Port</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Wartet auf den Bau des Lagers</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Das Lager ist zu weit entfernt. Der Port kann es nicht erreichen.</RFE_Ports_Far>
   <RFE_Ports_PendingLinks>Ports werden nach dem Bau verbunden</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Auf Abruf</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Kolonistenannahme und Maschinenzugriff</RFE_Ports_Smart>

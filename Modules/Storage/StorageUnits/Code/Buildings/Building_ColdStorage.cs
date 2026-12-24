@@ -26,7 +26,7 @@ namespace ProjectRimFactory.Storage
 
         private List<Thing> Items => thingOwner.InnerListForReading;
 
-        private List<Building_StorageUnitIOBase> ports = [];
+        private readonly PortLinks ports;
 
         public override void Notify_ThingSelected()
         {
@@ -82,6 +82,8 @@ namespace ProjectRimFactory.Storage
         public bool CanUseIOPort => true;
 
         private StorageOutputUtil outputUtil;
+
+        protected Building_ColdStorage() => ports = new PortLinks(this);
 
         public void DeregisterPort(Building_StorageUnitIOBase port)
         {
@@ -175,7 +177,7 @@ namespace ProjectRimFactory.Storage
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_Collections.Look(ref ports, "ports", LookMode.Reference);
+            ports.ExposeData();
             Scribe_Deep.Look(ref thingOwner, "thingowner", this);
             Scribe_Values.Look(ref uniqueName, "uniqueName");
             Scribe_Deep.Look(ref settings, "settings", this);
@@ -211,6 +213,18 @@ namespace ProjectRimFactory.Storage
             base.DeSpawn(mode);
         }
 
+        public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
+        {
+            base.Destroy(mode);
+            if (Destroyed) ports.Release();
+        }
+
+        public override void Notify_MyMapRemoved()
+        {
+            base.Notify_MyMapRemoved();
+            if (Destroyed) ports.Release();
+        }
+
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             if (!respawningAfterLoad) StorageConstruction.Apply(this, map, settings);
@@ -219,17 +233,6 @@ namespace ProjectRimFactory.Storage
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
             ApplyLimit();
             outputUtil = new StorageOutputUtil(this);
-            foreach (var port in ports)
-            {
-                if (port?.Spawned ?? false)
-                {
-                    if (port.Map != map)
-                    {
-                        port.BoundStorageUnit = null;
-                    }
-                }
-            }
-
         }
 
         public float GetItemWealth()

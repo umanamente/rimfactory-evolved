@@ -66,6 +66,7 @@
   <RFE_Ports_Pusher>Työntöportti</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Jäähdytetty portti</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Odottaa varaston valmistumista</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Varasto on liian kaukana. Portti ei ulotu siihen.</RFE_Ports_Far>
   <RFE_Ports_PendingLinks>Portit linkitetään rakentamisen jälkeen</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Tarpeen mukaan</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Yhdyskuntalaisten toimitukset ja koneiden pääsy</RFE_Ports_Smart>

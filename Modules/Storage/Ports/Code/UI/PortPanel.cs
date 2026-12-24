@@ -101,18 +101,19 @@ internal sealed partial class PortWindow
         Chevron(new Vector2(rr.xMax - 21, rr.center.y), Sub, true);
         Hit("stores", rr, () => { LoadStores(); page = Page.Storage; Layout(); });
         int eligible = hover == null ? count : batch.Count(p => p.Accepts(hover));
+        bool far = !preview && batch.Any(p => p.Owner is Building_StorageUnitIOBase { Asleep: true });
         var hint = eligible < count ? T("Compatible") + "  " + CountOf(eligible) : preview ? T("Preview") + "   ·   " + T("MapOver") :
           common is Blueprint_Build or Frame ? T("Waiting") :
-          stores.Count == 0 ? T("NoneAvailable") : T("Direct");
+          far ? T("Far") : stores.Count == 0 ? T("NoneAvailable") : T("Direct");
         var marker = new Vector2(x + 10, y + 60);
-        int tint = preview ? Mint : Teal;
+        int tint = preview ? Mint : far ? Gold : Teal;
         Outline(new Rect(marker.x - 5, marker.y - 5, 10, 10), tint, 1.5f);
         for (int j = -1; j <= 1; j += 2)
         {
             Fill(new Rect(marker.x + j * 7 - 2, marker.y - 1, 4, 2), tint);
             Fill(new Rect(marker.x - 1, marker.y + j * 7 - 2, 2, 4), tint);
         }
-        LabelAt(new Rect(x + 30, y + 45, w - 30, 28), hint, tint);
+        PortNameAt(new Rect(x + 30, y + 45, w - 30, 28), hint, tint);
         y += 88;
         float half = (w - 8) / 2;
         int flexible = batch.Count(p => p.CanChangeDirection);

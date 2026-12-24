@@ -66,6 +66,7 @@
   <RFE_Ports_Pusher>Empujador</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Puerto refrigerado</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Esperando a que se construya el almacén</RFE_Ports_Waiting>
+  <RFE_Ports_Far>El almacén está demasiado lejos. El puerto no puede alcanzarlo.</RFE_Ports_Far>
   <RFE_Ports_PendingLinks>Los puertos se vincularán después de la construcción</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>A demanda</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Entregas de los colonos y acceso de las máquinas</RFE_Ports_Smart>
