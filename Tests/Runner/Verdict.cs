@@ -9,6 +9,8 @@ namespace RimFactory.MachineTests;
 
 internal static class Verdict
 {
+    public const int Timing = 5;
+
     public static readonly Dictionary<int, (string Name, int Checks, int Ticks)> Cases = new()
     {
         [938] = ("S.A.L. stonecutting", 10, 6500),
@@ -23,7 +25,10 @@ internal static class Verdict
         [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431),
         // The archival storage unit. Not a reported issue either.
         [2] = ("Archive: delivery, capacity, trade and bills", 40, 1260),
-        [3] = ("Ports and a storage unit on different maps", 97, 1980)
+        [3] = ("Ports and a storage unit on different maps", 97, 1980),
+        [4] = ("Archive: contents live as in any container", 45, 17310),
+        // Only on request: it measures and has nothing to compare with.
+        [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720)
     };
 
     public static GameResult Read(string profile, RunRequest request, int pid)

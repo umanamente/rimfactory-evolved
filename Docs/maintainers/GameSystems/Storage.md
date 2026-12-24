@@ -11,7 +11,9 @@
 
 The limit counts stacks, not item units. Input is refused when the stacks reach the limit, but merging can still add units.
 
-[Building_ColdStorage](../../../Modules/Storage/StorageUnits/Code/Buildings/Building_ColdStorage.cs) works differently. The archival unit removes stored items from the map and keeps them in its own `ThingOwner`. They are saved deeply, do not tick with the map and are not visible to vanilla searches. Use a port to reach them.
+[Building_ColdStorage](../../../Modules/Storage/StorageUnits/Code/Buildings/Building_ColdStorage.cs) works differently. The archival unit removes stored items from the map and keeps them in its own `ThingOwner`. They are saved deeply and are not visible to vanilla searches. Use a port to reach them.
+
+[StoredContents](../../../Modules/Storage/StorageUnits/Code/Logic/StoredContents.cs) ticks these items. The game would visit every item in a container on every tick. The archival unit turns this off through `ShouldTickContents` and visits only the items that are due: items with a normal ticker and items that hold other things every tick, items with a rare or long ticker at the moment that their hash gives. Each visit goes through `Thing.DoTick`, so rot, hatching and other comps work as in any container. The class also keeps the index by kind that ports and new deliveries use. The `ThingOwner` reports each change through `IThingHolderEvents`. The lists are not saved. After loading they are built again.
 
 - Colonists deliver with the vanilla job for containers. The job puts items straight into the `ThingOwner`, so the owner holds the stack limit as well. The unit implements `IHaulEnroute`, which lets several colonists deliver at once.
 - A full unit still fills partial stacks. A remainder that lies on the map or belongs to another holder stays there. A part that a port has split off has no other place, so it goes in even above the limit.
@@ -50,6 +52,7 @@ The Items tab groups thousands of stacks for display. [StockIndex](../../../Modu
 |---|---|
 | Stack index and merging | [StorageStackIndexTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackIndexTests.cs), [StorageStackMergerTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackMergerTests.cs) |
 | Port choice | [PortChoiceTests](../../../Modules/Storage/Ports/Tests/Performance/PortChoiceTests.cs) |
+| Archival unit: ticks, rot, eggs and choice of stacks | Case 4 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Archival unit: delivery, limit, trade and bills | Case 2 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Ports and a unit on different maps | Case 3 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Quantity limits | [Digital storage quantity limits](../Testing/Integration.md#digital-storage-quantity-limits) |

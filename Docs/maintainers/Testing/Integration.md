@@ -23,8 +23,11 @@ The runner looks for a single RimWorld installation under Steam in Program Files
 | #1 | Turntables and wall belts take the speed of the fastest belt at their chain. The number is not a reported issue. | 1,231 |
 | #2 | The archival storage unit takes deliveries only with power, access and room. Two colonists deliver at once, the limit is exact, and an older save above the limit loads. Silver in storage units and near a beacon pays together. Bills count the contents once. The number is not a reported issue. | 1,260 |
 | #3 | A port sleeps while its storage unit is on another map or packed, and works again when both are together. Both storage units, the pusher, the smart port, the duplicator, a saved link, a destroyed unit, a removed map and a ship with 500 stacks are included. The number is not a reported issue. | 1,980 |
+| #4 | Items in the archival storage unit live as in any container. Every tick call is compared with a plain container, with and without power. Rot before and after a save, food that rots away, hatching eggs, a corpse, a packed unit with food, the stack that a port takes and 3,000 random changes are included. The number is not a reported issue. | 17,310 |
 
 The command builds the probe and Evolved in a new workspace. It copies the game runtime, Core, Harmony and mod content to a disposable installation and creates a fresh save data folder. No installed mods, saves or settings are updated. The tests share one new quick-test map in a single headless process. They use controlled power and the quarry test changes the drop probability. These scenarios do not cover normal pawn AI, graphics or save migration.
+
+Case 5 measures the archival storage unit with 10,000 stacks and one or ten idle ports. It runs only with `--issue 5`. Compare the `MEASURE` lines in results.txt over several runs of both versions, in turns. The lines with `alone` leave out the rest of the map.
 
 ### Storage and pawn logistics
 
