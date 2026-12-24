@@ -8,7 +8,7 @@ internal sealed record Options
     public string Game = Environment.GetEnvironmentVariable("RIMWORLD_DIR");
     public string Harmony = Environment.GetEnvironmentVariable("HARMONY_DIR");
     public string Package, ExpectedHash;
-    public int[] Issues = Verdict.Cases.Keys.Where(k => k is not (Verdict.Timing or Verdict.Gravship)).ToArray();
+    public int[] Issues = Verdict.Cases.Keys.Where(k => k is not (Verdict.Timing or Verdict.Gravship or Verdict.ClearingTiming)).ToArray();
     public bool SeparateMaps => Issues.Contains(Recovery.Repair) && Issues.Contains(Recovery.Field);
     public bool Gravship => Issues is [Verdict.Gravship];
     public int[] InitialIssues => SeparateMaps ? Recovery.Initial("R01") : Issues;

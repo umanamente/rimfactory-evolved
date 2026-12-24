@@ -28,7 +28,7 @@ namespace ProjectRimFactory.SAL3.Things
 
         public IPowerSupplyMachine RangePowerSupplyMachine => compPowerWorkSetting ?? GetComp<CompPowerWorkSetting>();
 
-        private IEnumerable<IntVec3> CellsToTarget
+        internal IEnumerable<IntVec3> CellsToTarget
         {
             get
             {

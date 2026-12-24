@@ -188,8 +188,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>Desativar os filtros de armazenamento padrão</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Caixotes e outros edifícios de armazenamento aceitam todos os itens por padrão.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conservar os itens ao desmontar depósitos</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Se ativado, ao desmontar um armazenamento digital, de arquivo ou refrigerado, os itens caem no chão. Caso contrário, são destruídos.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Esvaziar os depósitos antes de desmontar</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Quando você manda desmontar ou embalar um armazenamento digital, de arquivo ou refrigerado, o conteúdo é colocado aos poucos ao redor. Com a opção desativada, o depósito espera e pergunta o que fazer com ele.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>Mudar a capacidade do armazenamento digital</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Marque para definir a capacidade com o controle deslizante à direita.</PRF.Settings.DsuLimit.Desc>

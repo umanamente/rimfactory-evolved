@@ -124,6 +124,7 @@ namespace ProjectRimFactory.Common
         {
             base.ExposeData();
             Quantum.ExposeData();
+            Clearings.ExposeData();
             Scribe_Collections.Look(ref unplacedCargo, "unplacedDroneCargo", LookMode.Deep);
             Scribe_Collections.Look(ref pendingRefunds, "rfePendingRefunds", LookMode.Value);
             Scribe_Collections.Look(ref deliverySources, "rfeDeliverySources", LookMode.Value, LookMode.Value);
@@ -170,6 +171,7 @@ namespace ProjectRimFactory.Common
         {
             base.MapComponentTick();
             tickers.ForEach(t => t.Tick());
+            Clearings.Tick();
             BeltSpeeds.Refresh();
         }
 

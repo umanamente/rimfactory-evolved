@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Restablecer</RFE_DisplayReset>
   <RFE_DisplayCopied>Aspecto del almacén copiado.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Pega los colores y efectos de un almacén del mismo tipo. Los filtros y el contenido no cambian.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>aún quedan {0} pilas dentro</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Desmontaje en espera. {0} pilas dentro.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Empaquetado en espera. {0} pilas dentro.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Esperar a que se vacíe</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>No admite más objetos. Los puertos pueden sacar el resto.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Vaciar alrededor</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Deja los objetos en el piso poco a poco.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Buscando casillas libres…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Abarca unas {0} casillas alrededor</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} bajo techo</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} al aire libre, pueden deteriorarse</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>No hay espacio para {0} pilas. Se quedan dentro.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Destruir el contenido</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Pide confirmación.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>¿Destruir {0} pilas? No se puede deshacer.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Destruir todo</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Después se desmonta el almacén.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Después se empaqueta el almacén.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Volver</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>No cambia nada.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Cancelar el desmontaje</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Cancelar el empaquetado</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Conserva el almacén y su contenido.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Vaciando alrededor</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>Quedan {0} pilas</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Dejar de vaciar</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Lo que ya está fuera se queda allí.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Destruyendo el contenido</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Dejar de destruir</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Lo que queda se conserva dentro.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Almacén no vacío: {0} pilas</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Almacén vaciándose: {0} pilas</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Estos almacenes se van a desmontar o empaquetar, pero aún tienen objetos dentro. Haz clic para elegir qué hacer con ellos.</RFE_Clearing_AlertDesc>
 </LanguageData>

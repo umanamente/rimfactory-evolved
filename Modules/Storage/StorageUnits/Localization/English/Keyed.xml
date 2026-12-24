@@ -91,4 +91,87 @@
   <!-- Translators: Tooltip explaining that the paste action transfers colors and effects from another storage
        unit of the same type, preserving filters and contents. Reference: Dialog_StorageAppearance.cs. -->
   <RFE_DisplayPasteTip>Paste colors and effects from a storage unit of the same type. Storage filters and contents stay unchanged.</RFE_DisplayPasteTip>
+  <!-- Translators: Reason why a colonist cannot deconstruct or pack a storage unit, after "Cannot prioritize
+       ...: ". No capital letter or full stop. {0} is a number of stacks. Reference: ClearingPatches.cs. -->
+  <RFE_Clearing_NotEmpty>{0} stacks are still inside</RFE_Clearing_NotEmpty>
+  <!-- Translators: First line of the card of a storage unit that has an order to deconstruct it. {0} is a
+       number of stacks. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Hold>Deconstruction is on hold. {0} stacks inside.</RFE_Clearing_Hold>
+  <!-- Translators: Same as the line above for an order to pack the building or to move it to another place.
+       Reference: ClearingCard.cs. -->
+  <RFE_Clearing_HoldPack>Packing is on hold. {0} stacks inside.</RFE_Clearing_HoldPack>
+  <!-- Translators: Button on the card. The order waits until the storage unit has nothing inside. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_Wait>Wait until empty</RFE_Clearing_Wait>
+  <!-- Translators: Small line under "Wait until empty". A port is the I/O port. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_WaitDesc>Takes no new items. Ports can carry the rest away.</RFE_Clearing_WaitDesc>
+  <!-- Translators: Button on the card. The contents go to free cells around the storage unit. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_Unload>Unload around it</RFE_Clearing_Unload>
+  <!-- Translators: Small line under "Unload around it". Reference: ClearingCard.cs. -->
+  <RFE_Clearing_UnloadDesc>Puts items on the ground little by little.</RFE_Clearing_UnloadDesc>
+  <!-- Translators: Replaces the line with the radius for a moment, until the area is known. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_Searching>Looking for free cells…</RFE_Clearing_Searching>
+  <!-- Translators: Small line under "Unload around it". {0} is the radius of the area in map cells. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_Radius>Covers about {0} cells around</RFE_Clearing_Radius>
+  <!-- Translators: Next to a green square under "Unload around it". {0} is the number of stacks that will lie
+       under a roof. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Roofed>{0} under a roof</RFE_Clearing_Roofed>
+  <!-- Translators: Next to a yellow square. {0} is the number of stacks that will lie without a roof. Weather
+       damages them. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Outdoors>{0} outdoors, may deteriorate</RFE_Clearing_Outdoors>
+  <!-- Translators: Warning when the free cells around are not enough. {0} is a number of stacks. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_NoRoom>No room for {0} stacks. They stay inside.</RFE_Clearing_NoRoom>
+  <!-- Translators: Button on the card. The next step asks for a confirmation. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Destroy>Destroy contents</RFE_Clearing_Destroy>
+  <!-- Translators: Small line under "Destroy contents". Reference: ClearingCard.cs. -->
+  <RFE_Clearing_DestroyDesc>Asks once more.</RFE_Clearing_DestroyDesc>
+  <!-- Translators: Question after a click on "Destroy contents". {0} is a number of stacks. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_DestroyAsk>Destroy {0} stacks? This cannot be undone.</RFE_Clearing_DestroyAsk>
+  <!-- Translators: Button that confirms the destruction. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_DestroyYes>Destroy everything</RFE_Clearing_DestroyYes>
+  <!-- Translators: Small line under "Destroy everything". A colonist deconstructs the empty storage unit as
+       usual. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_DestroyYesDesc>Then deconstruct the storage.</RFE_Clearing_DestroyYesDesc>
+  <!-- Translators: Same as the line above for an order to pack the building. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_DestroyYesDescPack>Then pack the storage.</RFE_Clearing_DestroyYesDescPack>
+  <!-- Translators: Button that returns to the choice without destroying anything. Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_Back>Go back</RFE_Clearing_Back>
+  <!-- Translators: Small line under "Go back". Reference: ClearingCard.cs. -->
+  <RFE_Clearing_BackDesc>Nothing changes.</RFE_Clearing_BackDesc>
+  <!-- Translators: Button on the card. It removes the order. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Cancel>Cancel deconstruction</RFE_Clearing_Cancel>
+  <!-- Translators: Same as the button above for an order to pack the building. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_CancelPack>Cancel packing</RFE_Clearing_CancelPack>
+  <!-- Translators: Small line under "Cancel deconstruction" and "Cancel packing". Reference:
+       ClearingCard.cs. -->
+  <RFE_Clearing_CancelDesc>Keeps the storage and its contents.</RFE_Clearing_CancelDesc>
+  <!-- Translators: First line of the card while the contents go to the ground. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Unloading>Unloading around it</RFE_Clearing_Unloading>
+  <!-- Translators: Under the progress bar. {0} is a number of stacks. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Left>{0} stacks left</RFE_Clearing_Left>
+  <!-- Translators: Button on the card during unloading. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Stop>Stop unloading</RFE_Clearing_Stop>
+  <!-- Translators: Small line under "Stop unloading". Reference: ClearingCard.cs. -->
+  <RFE_Clearing_StopDesc>Items already outside stay there.</RFE_Clearing_StopDesc>
+  <!-- Translators: First line of the card while the contents are destroyed, which takes a few seconds.
+       Reference: ClearingCard.cs. -->
+  <RFE_Clearing_Destroying>Destroying contents</RFE_Clearing_Destroying>
+  <!-- Translators: Button on the card during the destruction. Reference: ClearingCard.cs. -->
+  <RFE_Clearing_StopDestroy>Stop destroying</RFE_Clearing_StopDestroy>
+  <!-- Translators: Small line under "Stop destroying". Reference: ClearingCard.cs. -->
+  <RFE_Clearing_StopDestroyDesc>Items that are left stay inside.</RFE_Clearing_StopDestroyDesc>
+  <!-- Translators: Alert on the right side of the screen. Keep it short. {0} is the number of stacks in all
+       storage units that wait. Reference: Alert_StorageClearing.cs. -->
+  <RFE_Clearing_Alert>Storage not empty: {0} stacks</RFE_Clearing_Alert>
+  <!-- Translators: Same alert when all of them are being unloaded. Reference: Alert_StorageClearing.cs. -->
+  <RFE_Clearing_AlertUnload>Storage unloading: {0} stacks</RFE_Clearing_AlertUnload>
+  <!-- Translators: Tooltip of the alert. A list of the storage units follows. Reference:
+       Alert_StorageClearing.cs. -->
+  <RFE_Clearing_AlertDesc>These storage units are to be deconstructed or packed, but there are still items inside. Click to choose what to do with them.</RFE_Clearing_AlertDesc>
 </LanguageData>

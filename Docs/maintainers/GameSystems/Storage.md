@@ -40,7 +40,21 @@ The advanced port also accepts deliveries from colonists and lets machines draw 
 
 ## Crates and chutes
 
-[Building_Crate](../../../Modules/Storage/Crates/Code/Building_Crate.cs) extends the storage unit with a small limit. [Building_ItemSlide](../../../Modules/Storage/ItemSlides/Code/Building_ItemSlide.cs) extends the crate. Each tick it offers its first free stack to the building or cell in front. Deconstructing a powered unit follows the `destroyContainsItems` value of its Def. The mod setting changes that value for digital storage.
+[Building_Crate](../../../Modules/Storage/Crates/Code/Building_Crate.cs) extends the storage unit with a small limit. [Building_ItemSlide](../../../Modules/Storage/ItemSlides/Code/Building_ItemSlide.cs) extends the crate. Each tick it offers its first free stack to the building or cell in front.
+
+## Taking a storage unit apart
+
+Powered units implement `IClearableStorage`. Each has a [StorageClearing](../../../Modules/Storage/StorageUnits/Code/Clearing/StorageClearing.cs) with the answer of the player: wait, unload or destroy. An order to deconstruct, pack or move the building closes it for new items through `Ordered`. Output continues. [ClearingPatches](../../../Modules/Storage/StorageUnits/Code/Clearing/ClearingPatches.cs) refuse the work while something is inside. The order itself is not touched, so other tools can add and remove it as usual.
+
+[StorageClearings](../../../Modules/Storage/StorageUnits/Code/Clearing/StorageClearings.cs) belongs to the map and does the work in portions. A portion is a number of stacks and cells, not a time, so that the simulation stays the same on every computer. All units of a map share one portion.
+
+[ClearingCells](../../../Modules/Storage/StorageUnits/Code/Clearing/ClearingCells.cs) finds the free cells, the nearest first, by walking outwards from the building. `GenPlace` cannot be used, because it ends after 13 cells. Each cell is checked again when a stack arrives.
+
+A unit can also go in other ways: damage, developer mode, another mod or an instant deconstruction. Then its contents become a [ClearingPile](../../../Modules/Storage/StorageUnits/Code/Clearing/ClearingPile.cs). The map saves the pile and lays it out in the same portions. A flight with a gravship or a ship of Save Our Ship 2 keeps the contents in the building.
+
+`destroyContainsItems` in the Def of a powered unit keeps its name for old settings and other mods. True waits for an answer. False, which the mod setting selects, starts to unload with every order. Nothing destroys the contents without the confirmation in [ClearingCard](../../../Modules/Storage/StorageUnits/Code/Clearing/ClearingCard.cs).
+
+The card is laid out for its longest state in the current language, so that nothing moves in it. [ClearingPreview](../../../Modules/Storage/StorageUnits/Code/Clearing/ClearingPreview.cs) searches for one millisecond in each frame while the card is open.
 
 ## Storage tab
 
@@ -55,6 +69,7 @@ The Items tab groups thousands of stacks for display. [StockIndex](../../../Modu
 | Archival unit: ticks, rot, eggs and choice of stacks | Case 4 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Archival unit: delivery, limit, trade and bills | Case 2 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Ports and a unit on different maps | Case 3 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
+| Contents of a unit that is taken apart | Case 9 in [Run the machine regressions](../Testing/Integration.md#run-the-machine-regressions). Case 10 measures it |
 | Quantity limits | [Digital storage quantity limits](../Testing/Integration.md#digital-storage-quantity-limits) |
 | Reachability | [Remote port reachability](../Testing/Integration.md#remote-port-reachability) |
 | Placement and cancel | [Mass storage placement](../Testing/Integration.md#mass-storage-placement) |

@@ -14,7 +14,7 @@ using Verse;
 namespace ProjectRimFactory.Storage
 {
     [StaticConstructorOnStartup]
-    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolderTickable, IThingHolderEvents<Thing>, IHaulEnroute
+    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolderTickable, IThingHolderEvents<Thing>, IHaulEnroute, IClearableStorage
     {
         private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
 
@@ -29,6 +29,9 @@ namespace ProjectRimFactory.Storage
         private readonly PortLinks ports;
 
         private readonly StoredContents contents;
+
+        private readonly StorageClearing clearing;
+        StorageClearing IClearableStorage.Clearing => clearing;
 
         // The game would visit every stored item every tick. The archive visits those that are due.
         bool IThingHolderTickable.ShouldTickContents => false;
@@ -84,7 +87,7 @@ namespace ProjectRimFactory.Storage
         IntVec3 IHaulDestination.Position => Position;
 
         Map IHaulDestination.Map => Map;
-        public virtual bool HaulDestinationEnabled => Spawned && CanReceiveIO && !ForbidPawnAccess;
+        public virtual bool HaulDestinationEnabled => Spawned && CanReceiveIO && !ForbidPawnAccess && !clearing.Ordered;
 
         bool IStoreSettingsParent.StorageTabVisible => true;
 
@@ -104,6 +107,7 @@ namespace ProjectRimFactory.Storage
         {
             ports = new PortLinks(this);
             contents = new StoredContents(this);
+            clearing = new StorageClearing(this);
         }
 
         public void DeregisterPort(Building_StorageUnitIOBase port)
@@ -155,6 +159,7 @@ namespace ProjectRimFactory.Storage
 
             // A part that a port split off lies nowhere. It must not get lost, even above the limit.
             bool loose = !newItem.Spawned && newItem.holdingOwner == null;
+            if (!loose && clearing.Ordered) return;
             if (newItem.stackCount < newItem.def.stackLimit)
                 foreach (var item in contents.Index.OfDef(newItem.def))
                 {
@@ -182,12 +187,13 @@ namespace ProjectRimFactory.Storage
             if (thingOwner != null) OwnerLimit(thingOwner) = MaxNumberItemsInternal;
         }
 
-        private bool HasRoomFor(Thing item) => item is { stackCount: > 0 } && (FreeSlots > 0 ||
+        private bool HasRoomFor(Thing item) => item is { stackCount: > 0 } && !clearing.Ordered && (FreeSlots > 0 ||
             contents.Index.OfDef(item.def).Any(held => held.stackCount < held.def.stackLimit && held.CanStackWith(item)));
 
         // Lets several colonists deliver at the same time. The game subtracts what is on the way.
         public int SpaceRemainingFor(ThingDef stuff)
         {
+            if (clearing.Ordered) return 0;
             // A free slot is enough for any load. Only a full archive has to look for partial stacks.
             if (FreeSlots > 0) return (int)Math.Min((long)FreeSlots * stuff.stackLimit, int.MaxValue);
             int space = 0;
@@ -200,6 +206,7 @@ namespace ProjectRimFactory.Storage
         {
             base.ExposeData();
             ports.ExposeData();
+            clearing.ExposeData();
             Scribe_Deep.Look(ref thingOwner, "thingowner", this);
             if (Scribe.mode is LoadSaveMode.LoadingVars or LoadSaveMode.PostLoadInit) contents.Forget();
             Scribe_Values.Look(ref uniqueName, "uniqueName");
@@ -222,15 +229,14 @@ namespace ProjectRimFactory.Storage
             PortConstruction.ReplaceStore(Map, this, null);
             if (!ProjectRimFactory_ModComponent.ModSupport_SOS2_MoveShip && !GravshipTransfer.Departing)
             {
-                foreach (var held in Items.ToArray())
-                {
-                    var item = thingOwner.Take(held);
-                    if (item == null) continue;
-                    if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
-                        Map.GetComponent<PRFMapComponent>().KeepUnplacedItem(item, Position);
-                }
+                // The map keeps the contents and lays them out little by little.
+                StorageClearings.On(Map).Keep(this.OccupiedRect(), thingOwner);
+                thingOwner = new ThingOwner<Thing>(this);
+                contents.Forget();
+                ApplyLimit();
             }
 
+            StorageClearings.On(Map).Deregister(clearing);
             // A ship keeps the cargo, but the archive leaves this map.
             PatchStorageUtil.GetPRFMapComponent(Map).DeRegisterColdStorageBuilding(this);
             base.DeSpawn(mode);
@@ -253,6 +259,7 @@ namespace ProjectRimFactory.Storage
             if (!respawningAfterLoad) StorageConstruction.Apply(this, map, settings);
             base.SpawnSetup(map, respawningAfterLoad);
             PatchStorageUtil.GetPRFMapComponent(Map).RegisterColdStorageBuilding(this);
+            StorageClearings.On(Map).Register(clearing);
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
             ApplyLimit();
             outputUtil = new StorageOutputUtil(this);

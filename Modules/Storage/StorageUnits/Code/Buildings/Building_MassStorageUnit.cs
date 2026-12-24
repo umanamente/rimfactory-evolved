@@ -230,6 +230,7 @@ namespace ProjectRimFactory.Storage
             if (CanUseIOPort) PortConstruction.ReplaceStore(Map, this, null);
             pendingIntakes?.Clear();
             var thingsToSplurge = new List<Thing>(Position.GetThingList(Map));
+            var kept = this is IClearableStorage ? new ThingOwner<Thing>(null, false) : null;
             foreach (var item in thingsToSplurge)
             {
                 if (item.def.category != ThingCategory.Item || !item.Spawned) continue;
@@ -242,9 +243,12 @@ namespace ProjectRimFactory.Storage
                     continue;
                 }
                 item.DeSpawn();
-                if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
+                // The map keeps the contents and lays them out little by little.
+                if (kept != null) kept.TryAdd(item, false);
+                else if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
                     Map.GetComponent<PRFMapComponent>().KeepUnplacedItem(item, Position);
             }
+            if (kept != null) StorageClearings.On(Map).Keep(this.OccupiedRect(), kept);
             Map.GetComponent<PRFMapComponent>().RemoveIHideRightClickMenu(this);
             foreach (var cell in this.OccupiedRect().Cells)
             {

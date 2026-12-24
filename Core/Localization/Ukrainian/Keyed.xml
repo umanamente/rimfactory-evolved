@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Вимикає звуки роботи й ефекти, як-от частинки готування над машинами.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Вимкнути типові фільтри сховищ</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Ящики й інші сховища типово приймають усі предмети.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Зберігати предмети під час розбирання сховищ</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Якщо ввімкнено, під час розбирання цифрового, архівного чи охолоджуваного сховища предмети випадають на підлогу. Інакше вони знищуються.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Звільняти сховища перед розбиранням</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Якщо наказати розібрати чи запакувати цифрове, архівне або охолоджуване сховище, предмети з нього поступово викладуть навколо. Якщо вимкнути, сховище зачекає й запитає, що з ними робити.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Змінити місткість цифрового сховища</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Позначте, щоб задати місткість повзунком праворуч.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Змінити радіус рецептів</PRF.Settings.recipeDB.Label>

@@ -53,7 +53,7 @@ Send tainted clothes and spare weapons to the archive. Keep daily materials in a
 |---|---|
 | Items do not arrive | Check power, the stack limit, filter, priority and the colonist access button |
 | A port does not transfer | Check that the port is linked and both buildings have power |
-| Items disappear after deconstruction | By default, deconstruction destroys the contents. Empty the unit first or enable **Keep items when deconstructing the DSU** in the [mod settings](../../ModSettings.md) |
+| Nobody deconstructs or packs the unit | It still holds items. Point at the pause sign above it and [choose what to do with them](README.md#before-you-deconstruct-storage) |
 | Builders ignore a blueprint although the list shows enough material | The material is archived. Hand it out through a port or link a construction wagon |
 | Food still spoils | The archive has no refrigerator. Cool its room or use a refrigerated unit |
 

@@ -29,6 +29,8 @@
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveStorage.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveContents.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveInStock.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearing.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearingState.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonsFromArchive.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/PortsOnAnotherMap.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/StorageOnGravship.cs" />

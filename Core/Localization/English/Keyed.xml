@@ -538,12 +538,12 @@
        manually set. -->
   <PRF.Settings.TurnOffStorageDefault.Desc>Enable this to let crates and other storage buildings accept any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <!-- Translators: Checkbox keeping stored items when a digital, archival or refrigerated storage unit is
-       deconstructed. -->
-  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing storage units</PRF.Settings.TurnOffDsuDestroy.Label>
-  <!-- Translators: Tooltip of the checkbox above. Without this option, deconstructing the storage unit
-       destroys its contents. -->
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you deconstruct a digital, archival or refrigerated storage unit. By default, they are destroyed.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <!-- Translators: Checkbox. With it, a digital, archival or refrigerated storage unit starts to put its contents
+       on the ground as soon as the player orders to deconstruct or pack it. -->
+  <PRF.Settings.TurnOffDsuDestroy.Label>Unload storage units before deconstruction</PRF.Settings.TurnOffDsuDestroy.Label>
+  <!-- Translators: Tooltip of the checkbox above. Without this option, the order waits until the storage unit is
+       empty, and a card above the building offers a choice. -->
+  <PRF.Settings.TurnOffDsuDestroy.Desc>When you order a digital, archival or refrigerated storage unit to be deconstructed or packed, its contents go to the ground around it little by little. When this is off, the storage unit waits and asks what to do with them.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <!-- Translators: Checkbox enabling an override slider for DSU storage limits on the right side of the UI. -->
   <PRF.Settings.DsuLimit.Label>Override DSU storage limit</PRF.Settings.DsuLimit.Label>
