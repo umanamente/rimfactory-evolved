@@ -18,6 +18,7 @@ public sealed partial class MachineTests
             Grinder("Hopper", -22, "RawPotatoes", grinderFirst: true);
             Grinder("PRF_SmartHopper", 0, "RawRice", grinderFirst: true);
             Grinder("PRF_IOPort_I", 20, "RawCorn", grinderFirst: false);
+            Grinder("PRF_IOPort_IFridge", 20, "RawAgave", grinderFirst: true, z: 24);
             // The dispenser of the game asks for a hopper too.
             dispenser = Building<Building_NutrientPasteDispenser>("NutrientPasteDispenser", 8, -24);
             feed = Building<Building>("PRF_SmartHopper", 8, -26);
@@ -26,9 +27,8 @@ public sealed partial class MachineTests
             Item("RawBerries", 75, feed.Position);
         }
 
-        private void Grinder(string feeder, int x, string food, bool grinderFirst)
+        private void Grinder(string feeder, int x, string food, bool grinderFirst, int z = -20)
         {
-            const int z = -20;
             if (grinderFirst) Grind();
             var hopper = Building<Building>(feeder, x - 2, z);
             if (!grinderFirst) Grind();

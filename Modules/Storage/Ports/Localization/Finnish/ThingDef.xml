@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>tulo-/lähtöportti</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Siirtää tavaroita mistä tahansa kartalta linkitettyyn varastoon tai päinvastoin.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>jäähdytetty tulo-/lähtöportti</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Siirtää tavaroita mistä tahansa kartalta linkitettyyn varastoon tai päinvastoin ja pitää ruudussaan olevan tavaran kylmänä. Jäähdytys vaatii sähköä.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>edistynyt tulo-/lähtöportti</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Täällä yhdyskuntalaiset voivat noutaa ja jättää linkitetyn varaston tavaroita, kun se lyhentää matkaa. Varaston suodatin ratkaisee, mitä otetaan vastaan. Koneet, joiden syöttöalueella portti on, voivat ottaa materiaaleja samaan aikaan.</PRF_IOPort_II.description></LanguageData>

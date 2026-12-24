@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRF_IOPort_IFridge.label>冷藏 I/O 端口</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>用于数字存储单元的高级端口。可从地图上任意数字存储单元接收或取出物品。此版本适用于兼容的冰箱。</PRF_IOPort_IFridge.description>
-  <PRFCoolDSU.label>冷藏数字存储单元</PRFCoolDSU.label>
-  <PRFCoolDSU.description>冷藏的数字存储单元（DSU），最多可存放 {capacity} 堆食物。每堆耗电 {powerPerStack} 瓦。断电时已存物品是安全的，但不再接收新物品。</PRFCoolDSU.description>
-</LanguageData>

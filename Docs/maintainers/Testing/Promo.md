@@ -6,7 +6,7 @@ One command builds a ranch and a factory in a private copy of the game and films
 dotnet run --project Tests/Runner -c Release -- --promo --shot intro --shot ui-belt --timeout 2400
 ```
 
-It needs Windows, RimWorld 1.7, Biotech, Harmony and the Workshop copy of RimFridge. Biotech supplies the toxalope, and RimFridge enables the refrigerated storage unit. The run uses a new profile, so your saves and mod list stay untouched. Without `--shot` it films every take, which can take half an hour and about 40 GB.
+It needs Windows, RimWorld 1.7, Biotech, Harmony and the Workshop copy of RimFridge. Biotech supplies the toxalope, and RimFridge cools the refrigerated storage unit. The run uses a new profile, so your saves and mod list stay untouched. Without `--shot` it films every take, which can take half an hour and about 40 GB.
 
 ## Takes
 

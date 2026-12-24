@@ -100,8 +100,7 @@ public sealed class StorageAppearanceTests
     [Theory]
     [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_DigitalStorageUnit_I", "Digital", 768)]
     [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_ColdStorageUnit_I", "Archive", 10000)]
-    [InlineData("Patches/Fridge/RimFridge.xml", "PRFCoolDSU", "Refrigerated", 512)]
-    [InlineData("Patches/Fridge/SimpleFridge.xml", "PRFCoolDSU", "Refrigerated", 512)]
+    [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRFCoolDSU", "Refrigerated", 512)]
     public void DefinitionsKeepCapacityAndUseMatchingIcons(string file, string name, string kind, int capacity)
     {
         var root = typeof(StorageAppearanceTests).Assembly.GetCustomAttributes<AssemblyMetadataAttribute>()

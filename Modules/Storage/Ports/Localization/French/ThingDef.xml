@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>port E/S</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Transfère des objets vers le stockage relié ou depuis celui-ci, où qu'il soit sur la carte.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>port E/S réfrigéré</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Transfère des objets vers le stockage relié ou depuis celui-ci, où qu'il soit sur la carte, et garde au froid l'objet posé sur sa case. Le refroidissement a besoin d'électricité.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>port E/S avancé</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Les colons peuvent prendre et déposer ici les objets du stockage relié quand cela raccourcit le trajet. Le filtre du stockage décide de ce qui est accepté. Les machines dont la zone d'entrée contient le port peuvent prélever des matériaux en même temps.</PRF_IOPort_II.description></LanguageData>

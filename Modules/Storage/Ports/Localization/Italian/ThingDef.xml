@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>porta I/O</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Trasferisce oggetti da qualsiasi punto della mappa al deposito collegato o viceversa.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>porta I/O refrigerata</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Trasferisce oggetti da qualsiasi punto della mappa al deposito collegato o viceversa e tiene al freddo l'oggetto sulla sua casella. Il raffreddamento richiede corrente.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>porta I/O avanzata</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Qui i coloni possono prendere e consegnare gli oggetti del deposito collegato quando questo accorcia il tragitto. Il filtro del deposito decide che cosa accettare. Le macchine che hanno la porta nell'area di ingresso possono prelevare materiali allo stesso tempo.</PRF_IOPort_II.description></LanguageData>

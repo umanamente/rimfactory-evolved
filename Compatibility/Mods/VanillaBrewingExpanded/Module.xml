@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module Schema="1" Id="Compat.Mods.VanillaBrewingExpanded">
   <Map From="Data/Patches/Recipes_Fermentation_VBE.xml" To="Patches/Food_Patches/Recipes_Fermentation_VBE.xml" />
-  <Load Version="v1.7" Ordinal="19" Folder="Compatibility/VanillaBrewingCurrent" IfModActive="VanillaExpanded.VBrewE" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
-  <Load Version="v1.7" Ordinal="20" Folder="Compatibility/VanillaBrewingExpanded" IfModActive="VanillaExpanded.VBrewE" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="18" Folder="Compatibility/VanillaBrewingCurrent" IfModActive="VanillaExpanded.VBrewE" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="19" Folder="Compatibility/VanillaBrewingExpanded" IfModActive="VanillaExpanded.VBrewE" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>stockage numérique</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Stocke {capacity} piles et consomme {powerPerStack} W par pile stockée. La capacité peut être modifiée dans les paramètres du mod. Les articles restent sûrs en cas de panne d'alimentation.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>stockage numérique réfrigéré</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Un stockage numérique réfrigéré pour la nourriture. Stocke jusqu'à {capacity} piles et consomme {powerPerStack} W par pile. En cas de coupure de courant, les objets restent à l'intérieur, mais se réchauffent lentement.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>unité d'archivage</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Stocke jusqu'à {capacity} piles et consomme {powerPerStack} W par pile stockée. Les objets stockés restent en sécurité en cas de coupure de courant. Les colons accèdent aux objets de l'archive par les ports E/S.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>poussoir E/S</PRF_IOPPusher_I.label>

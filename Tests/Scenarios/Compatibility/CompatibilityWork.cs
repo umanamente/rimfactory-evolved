@@ -95,7 +95,9 @@ public sealed partial class MachineTests
         private void Refrigerate()
         {
             var port = Building<Building>("PRF_IOPort_IFridge", 12, 10);
-            Check(port.AllComps.Any(c => c.GetType().Namespace == "RimFridge"), "RimFridge component on port");
+            // Exactly one side cools, so a fridge mod and our own cooler never work against each other.
+            bool theirs = port.AllComps.Any(c => c.GetType().Namespace == "RimFridge"), ours = port.AllComps.Any(c => c is CompTempControl);
+            Check(theirs == Has(Fridge) && ours != theirs, $"Cooler of the port: RimFridge={theirs}, own={ours}");
             Thing Meal(IntVec3 pos) => probe.loaded ? pos.GetThingList(Map).Single(t => t.def.defName == "MealSimple") :
                 Item("MealSimple", 1, pos);
             cold = Meal(port.Position);

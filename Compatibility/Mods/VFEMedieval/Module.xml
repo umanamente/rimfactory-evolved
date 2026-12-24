@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module Schema="1" Id="Compat.Mods.VFEMedieval">
-  <Load Version="v1.7" Ordinal="16" Folder="Compatibility/VFEMedieval" IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="15" Folder="Compatibility/VFEMedieval" IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

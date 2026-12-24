@@ -79,7 +79,7 @@ public sealed partial class MachineTests
                     foreach (var b in bills)
                         Check(b.repeatCount == 0, $"{b.recipe.defName} remaining={b.repeatCount}");
                     if (Has(Drones) || Has(Atomic)) DroneResults();
-                    if (Has(Fridge)) Cooling();
+                    if (Has(Evolved)) Cooling();
                     if (Has(Odyssey)) Cargo();
                     if (Has(Paste)) Pasted();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
@@ -180,7 +180,7 @@ public sealed partial class MachineTests
                 void Conditional(string name, bool active) =>
                     Require((DefDatabase<ThingDef>.GetNamedSilentFail(name) != null) == active, $"{name} enabled={active}");
                 Conditional("PRF_T1_Aquaculture", Has(Odyssey));
-                Conditional("PRF_IOPort_IFridge", Has(Fridge));
+                Conditional("PRF_IOPort_IFridge", true);
                 Conditional("PRF_MiniHelperAtomic", Has(Atomic));
                 Conditional("PRF_GlassWall", Has(Materials));
                 Conditional("CaretakerDroneStation", Has(Drones));
@@ -194,7 +194,7 @@ public sealed partial class MachineTests
             if (Has(Materials)) MaterialsLine();
             if (Has(Insanity)) Composite();
             if (Has(Drones) || Has(Atomic)) Stations();
-            if (Has(Fridge)) Refrigerate();
+            if (Has(Evolved)) Refrigerate();
             if (Has(Odyssey)) Move();
             if (Has(Paste)) Grinders();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);

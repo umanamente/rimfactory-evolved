@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRFCoolDSU.label>gekühltes Digitallager</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Ein gekühltes Digitallager (DSU) für bis zu {capacity} Stapel Lebensmittel. Verbraucht {powerPerStack} W pro Stapel. Bei einem Stromausfall bleiben die gelagerten Gegenstände sicher, neue können jedoch nicht aufgenommen werden.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>gekühlter E/A-Port</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Ein fortschrittlicher Port für Digitallager. Nimmt Gegenstände für jedes Digitallager auf der Karte an oder gibt sie aus. Diese Version arbeitet mit kompatiblen Kühlgeräten zusammen.</PRF_IOPort_IFridge.description>
-</LanguageData>

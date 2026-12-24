@@ -5,5 +5,8 @@
   <PRF_IOPort_I.description>與地圖上任意位置的已連接儲存單元之間存取物品。</PRF_IOPort_I.description>
 
 
+  <PRF_IOPort_IFridge.label>冷藏 I/O 連接埠</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>與地圖上任意位置的已連接儲存單元之間存取物品，並冷藏其格子上的物品。冷藏需要供電。</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>進階 I/O 連接埠</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>殖民者可以從連接的儲存單元取走物品；如果能少走路，也可以透過同一連接埠存放貨物。接受哪些物品由儲存單元決定。殖民者使用連接埠時，取貨範圍內的機器也可以取用材料。</PRF_IOPort_II.description></LanguageData>

@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>порт введення-виведення</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Передає предмети з будь-якого місця карти до під'єднаного сховища або навпаки.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>охолоджуваний порт введення-виведення</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Передає предмети з будь-якого місця карти до під'єднаного сховища або навпаки й охолоджує предмет на своїй клітинці. Для охолодження потрібна енергія.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>передовий порт введення-виведення</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Тут колоністи можуть брати й здавати предмети під'єднаного сховища, якщо це скорочує їм шлях. Що приймати, вирішує фільтр сховища. Машини, у чиїй області входу стоїть порт, можуть одночасно брати матеріали.</PRF_IOPort_II.description></LanguageData>

@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>E/A-Port</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Überträgt Gegenstände von überall auf der Karte in das verbundene Lager oder daraus.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>gekühlter E/A-Port</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Überträgt Gegenstände von überall auf der Karte in das verbundene Lager oder daraus und hält den Gegenstand auf seinem Feld kalt. Die Kühlung braucht Strom.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>fortgeschrittener E/A-Port</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Kolonisten können hier Gegenstände aus dem verbundenen Lager holen und abliefern, wenn der Weg dadurch kürzer wird. Der Filter des Lagers bestimmt, was angenommen wird. Maschinen, in deren Eingabebereich der Port liegt, können gleichzeitig Material entnehmen.</PRF_IOPort_II.description></LanguageData>

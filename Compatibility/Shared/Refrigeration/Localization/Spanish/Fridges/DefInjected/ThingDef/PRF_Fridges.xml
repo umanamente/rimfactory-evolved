@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRFCoolDSU.label>almacén digital refrigerado</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Un almacén digital (DSU) refrigerado para un máximo de {capacity} pilas de comida. Consume {powerPerStack} W por pila. Durante un apagón los objetos almacenados están a salvo, pero no acepta otros nuevos.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>puerto E/S refrigerado</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Un puerto avanzado para los almacenes digitales. Recibe o entrega objetos de cualquier almacén digital del mapa. Esta versión funciona con los frigoríficos compatibles.</PRF_IOPort_IFridge.description>
-</LanguageData>
