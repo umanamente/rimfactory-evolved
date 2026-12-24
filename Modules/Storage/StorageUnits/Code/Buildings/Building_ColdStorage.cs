@@ -14,7 +14,7 @@ using Verse;
 namespace ProjectRimFactory.Storage
 {
     [StaticConstructorOnStartup]
-    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolder, IHaulEnroute
+    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolderTickable, IThingHolderEvents<Thing>, IHaulEnroute
     {
         private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
 
@@ -27,6 +27,23 @@ namespace ProjectRimFactory.Storage
         private List<Thing> Items => thingOwner.InnerListForReading;
 
         private readonly PortLinks ports;
+
+        private readonly StoredContents contents;
+
+        // The game would visit every stored item every tick. The archive visits those that are due.
+        bool IThingHolderTickable.ShouldTickContents => false;
+
+        void IThingHolderEvents<Thing>.Notify_ItemAdded(Thing item) => contents.Added(item);
+
+        void IThingHolderEvents<Thing>.Notify_ItemRemoved(Thing item) => contents.Removed(item);
+
+        internal StorageStackIndex<Thing, ThingDef> OutputIndex() => contents.Index;
+
+        protected override void Tick()
+        {
+            base.Tick();
+            if (!Destroyed) contents.Tick();
+        }
 
         public override void Notify_ThingSelected()
         {
@@ -83,7 +100,11 @@ namespace ProjectRimFactory.Storage
 
         private StorageOutputUtil outputUtil;
 
-        protected Building_ColdStorage() => ports = new PortLinks(this);
+        protected Building_ColdStorage()
+        {
+            ports = new PortLinks(this);
+            contents = new StoredContents(this);
+        }
 
         public void DeregisterPort(Building_StorageUnitIOBase port)
         {
@@ -135,10 +156,10 @@ namespace ProjectRimFactory.Storage
             // A part that a port split off lies nowhere. It must not get lost, even above the limit.
             bool loose = !newItem.Spawned && newItem.holdingOwner == null;
             if (newItem.stackCount < newItem.def.stackLimit)
-                for (var i = 0; i < Items.Count && !newItem.Destroyed; i++)
+                foreach (var item in contents.Index.OfDef(newItem.def))
                 {
-                    var item = Items[i];
-                    if (item.def == newItem.def && item.stackCount < item.def.stackLimit && !StockReservations.Busy(Map, item))
+                    if (newItem.Destroyed) break;
+                    if (item.stackCount < item.def.stackLimit && !StockReservations.Busy(Map, item))
                         item.TryAbsorbStack(newItem, true);
                 }
 
@@ -161,7 +182,8 @@ namespace ProjectRimFactory.Storage
             if (thingOwner != null) OwnerLimit(thingOwner) = MaxNumberItemsInternal;
         }
 
-        private bool HasRoomFor(Thing item) => thingOwner.CanAcceptAnyOf(item);
+        private bool HasRoomFor(Thing item) => item is { stackCount: > 0 } && (FreeSlots > 0 ||
+            contents.Index.OfDef(item.def).Any(held => held.stackCount < held.def.stackLimit && held.CanStackWith(item)));
 
         // Lets several colonists deliver at the same time. The game subtracts what is on the way.
         public int SpaceRemainingFor(ThingDef stuff)
@@ -169,8 +191,8 @@ namespace ProjectRimFactory.Storage
             // A free slot is enough for any load. Only a full archive has to look for partial stacks.
             if (FreeSlots > 0) return (int)Math.Min((long)FreeSlots * stuff.stackLimit, int.MaxValue);
             int space = 0;
-            foreach (var item in Items)
-                if (item.def == stuff) space += Mathf.Max(stuff.stackLimit - item.stackCount, 0);
+            foreach (var item in contents.Index.OfDef(stuff))
+                space += Mathf.Max(stuff.stackLimit - item.stackCount, 0);
             return space;
         }
 
@@ -179,6 +201,7 @@ namespace ProjectRimFactory.Storage
             base.ExposeData();
             ports.ExposeData();
             Scribe_Deep.Look(ref thingOwner, "thingowner", this);
+            if (Scribe.mode is LoadSaveMode.LoadingVars or LoadSaveMode.PostLoadInit) contents.Forget();
             Scribe_Values.Look(ref uniqueName, "uniqueName");
             Scribe_Deep.Look(ref settings, "settings", this);
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
@@ -278,8 +301,8 @@ namespace ProjectRimFactory.Storage
             if (!HaulDestinationEnabled || !settings.AllowedToAccept(thing)) return false;
 
             long room = (long)FreeSlots * thing.def.stackLimit;
-            foreach (var item in Items)
-                if (item.def == thing.def && item.stackCount < item.def.stackLimit && item.CanStackWith(thing))
+            foreach (var item in contents.Index.OfDef(thing.def))
+                if (item.stackCount < item.def.stackLimit && item.CanStackWith(thing))
                     room += item.def.stackLimit - item.stackCount;
             capacity = (int)Math.Min(room, int.MaxValue);
             return capacity > 0;

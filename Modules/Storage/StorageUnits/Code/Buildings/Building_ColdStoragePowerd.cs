@@ -45,7 +45,6 @@ namespace ProjectRimFactory.Storage
             {
                 UpdatePowerConsumption();
             }
-            // Verse.Thing.DoTick ticks the contents through IThingHolder after this method.
         }
 
         public override void PostMapInit()

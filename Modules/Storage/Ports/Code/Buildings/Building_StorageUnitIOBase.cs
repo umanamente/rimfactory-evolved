@@ -400,6 +400,11 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         return true;
     }
 
+    // The filter looks inside a packed building, so the kind of the package decides nothing.
+    // A digital unit has always been searched by kind alone.
+    private bool MayAllow(ThingDef def) => settings.filter.Allows(def) || boundStorageUnit is Building_ColdStorage &&
+        (settings.filter.OnlySpecialFilters || typeof(MinifiedThing).IsAssignableFrom(def.thingClass));
+
     protected List<Thing> LiveOutputCandidates(Thing current)
     {
         var scan = new StockReservations.Scan(Map);
@@ -407,13 +412,13 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
             (current == null || current.CanStackWith(item)) && pickupWait.Available(ref scan, item);
 
         IEnumerable<Thing> candidates = boundStorageUnit.StoredItems;
-        var index = (boundStorageUnit as Building_MassStorageUnit)?.OutputIndex();
-        if (index != null)
+        var index = boundStorageUnit switch
         {
-            if (current != null) candidates = index.OfDef(current.def);
-            else if (index.Definitions.Any(definition => settings.filter.Allows(definition))) candidates = index.Ordered;
-            else return [];
-        }
+            Building_MassStorageUnit digital => digital.OutputIndex(),
+            Building_ColdStorage archive => archive.OutputIndex(),
+            _ => null
+        };
+        if (index != null) candidates = current != null ? index.OfDef(current.def) : index.Matching(MayAllow);
 
         if (current != null) return candidates.Where(Available).ToList();
         if (OutputSettings.UseMin) return candidates.Where(Available).ToList();
@@ -421,7 +426,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         // Once the first stack is placed, only stacks of its type can top it up.
         var first = index == null
             ? candidates.FirstOrDefault(Available)
-            : index.First(def => settings.filter.Allows(def), Available);
+            : index.First(MayAllow, Available);
         if (first == null) return [];
         if (first.stackCount >= OutputSettings.CountNeededToReachMax(0, first.def.stackLimit)) return [first];
         IEnumerable<Thing> sameDef = index?.OfDef(first.def) ?? candidates.Where(item => item?.def == first.def);
