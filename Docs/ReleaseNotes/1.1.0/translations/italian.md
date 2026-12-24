@@ -12,13 +12,13 @@ I bracci possono tenere rifornita una macchina e i nastri possono attraversare u
 
 ### In evidenza
 
-**Scorta accanto a una macchina**
+**Scorta accanto a una macchina**\
 Un braccio di trasferimento può rifornire l'uscita fino ad avere il numero scelto di ciascun oggetto, poi si ferma. Per esempio, tiene 20 unità di un ingrediente accanto a una macchina. Scegli «Tieni una scorta» in «Regola braccio», oppure «A lotti» per spostare ogni volta un numero di oggetti a tua scelta. [Leggi tutto](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Nastri oltre gli ostacoli**
+**Nastri oltre gli ostacoli**\
 Trascina un nastro attraverso un muro, oppure sotto una macchina o un altro nastro, fino a una casella libera. Il gioco prepara il progetto del nastro a parete o del tunnel. Se c'è roccia naturale, scavala prima. Dopo un tunnel, collega alla corrente la linea che prosegue. [Leggi tutto](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**I depositi aspettano la tua scelta**
+**I depositi aspettano la tua scelta**\
 Quando smonti, impacchetti o sposti un deposito, ora il lavoro comincia solo quando il deposito è vuoto. Passa il mouse sul segnale di pausa che lo sovrasta per scegliere se aspettare, scaricare gli oggetti lì intorno o distruggerli. [Leggi tutto](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Altre novità

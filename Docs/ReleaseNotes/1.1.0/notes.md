@@ -9,17 +9,17 @@ Arms can keep a machine stocked, and belts can cross a finished base. Deconstruc
 
 ### Highlights
 
-**Stock beside a machine**
+**Stock beside a machine**\
 A transfer arm can refill its output to a chosen number of each item and stop. For example, it keeps 20 of an ingredient at a machine. Choose "Keep stocked" in "Arm settings", or "Batches" to move a chosen number at a time. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
 > `ArmRule` holds the job and is saved as `rfeArmJob`, `rfeArmKeep`, `rfeArmBatch` and `rfeArmSmaller`. `takeSingleItems` is still written, and an old save with it loads as a batch of one. `TakeSingleItems` stays public. An idle arm now refuses loads in `AcceptsThing`. 4107565
 
-**Belts past obstacles**
+**Belts past obstacles**\
 Drag a belt through a wall or under a machine or another belt to a free cell. The game plans the wall belt or tunnel. Mine natural rock first, and connect the line behind a tunnel to power. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
 > `BeltStroke` keeps the cheapest way to each cell on the surface and underground, so a tunnel appears only where the surface is impassable. A tunnel without an exit is left out, with everything after it. 2f406cf
 
-**Storage waits for your choice**
+**Storage waits for your choice**\
 Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 > `StorageClearing` holds the choice. Patches on `WorkGiver_RemoveBuilding.HasJobOnThing` and `WorkGiver_ConstructDeliverResources.InstallJob` hold the work back. A unit with an order takes nothing new. If a unit is destroyed, the map saves its contents in `rfeClearingPiles`. fd01439

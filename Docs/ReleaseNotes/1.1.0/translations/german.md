@@ -12,13 +12,13 @@ Arme können an einer Maschine einen Vorrat halten, und Bänder lassen sich quer
 
 ### Highlights
 
-**Vorrat an der Maschine**
+**Vorrat an der Maschine**\
 Ein Transferarm kann seine Ausgabe auffüllen, bis dort von jedem Gegenstand die gewählte Menge liegt. Dann hört er auf. So hält er zum Beispiel 20 Stück einer Zutat an einer Maschine bereit. Wähle dafür „Vorrat halten“ unter „Arm einstellen“. Mit „Portionen“ bewegt er jeweils eine gewählte Menge auf einmal. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Bänder überwinden Hindernisse**
+**Bänder überwinden Hindernisse**\
 Ziehe ein Band durch eine Wand oder unter einer Maschine oder einem anderen Band hindurch bis zu einem freien Feld. Das Spiel plant dann das Wandband oder den Tunnel. Natürlichen Fels musst du vorher abbauen. Schließe die Linie hinter einem Tunnel an den Strom an. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Lager warten auf deine Entscheidung**
+**Lager warten auf deine Entscheidung**\
 Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Zeige mit der Maus auf das Pausezeichen über dem Lager. Dort wählst du: warten, die Gegenstände rundherum ablegen oder sie zerstören. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Außerdem neu

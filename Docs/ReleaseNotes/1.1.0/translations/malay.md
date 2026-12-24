@@ -12,13 +12,13 @@ Lengan boleh memastikan stok di mesin sentiasa cukup, dan tali sawat boleh meren
 
 ### Sorotan
 
-**Stok di sebelah mesin**
+**Stok di sebelah mesin**\
 Lengan pemindah (transfer arm) boleh mengisi semula tempat outputnya sehingga cukup bilangan yang anda pilih bagi setiap item, kemudian berhenti. Contohnya, lengan boleh memastikan sentiasa ada 20 unit bahan tertentu di mesin. Pilih “Keep stocked” dalam “Arm settings”, atau “Batches” untuk memindahkan bilangan yang anda pilih setiap kali. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Tali sawat melepasi halangan**
+**Tali sawat melepasi halangan**\
 Seret tali sawat (conveyor belt) menembusi dinding, atau di bawah mesin atau tali sawat lain, hingga ke petak kosong. Permainan akan merancang tali sawat dinding (wall belt) atau terowong. Korek batu semula jadi dahulu, dan sambungkan laluan selepas terowong kepada bekalan kuasa. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Storan menunggu pilihan anda**
+**Storan menunggu pilihan anda**\
 Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini menunggu sehingga unit tersebut kosong. Halakan kursor pada tanda jeda di atasnya, kemudian pilih sama ada mahu menunggu, mengeluarkan item ke sekelilingnya atau memusnahkan item itu. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Lain-lain yang baharu

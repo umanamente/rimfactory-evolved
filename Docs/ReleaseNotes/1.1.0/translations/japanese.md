@@ -12,13 +12,13 @@ RimFactory Evolved 1.1.0
 
 ### 主な変更点
 
-**機械のそばに在庫を**
+**機械のそばに在庫を**\
 搬送アーム（transfer arm）が、出力先のアイテムをそれぞれ指定した数まで補充し、そこで止まるようになりました。たとえば、機械のそばに材料を常に20個置いておけます。「Arm settings」で「Keep stocked」を選んでください。指定した数ずつ運ばせたいときは「Batches」を選びます。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**障害物を越えるベルト**
+**障害物を越えるベルト**\
 壁の中や、機械や別のベルトの下を通して、空いているマスまでベルトをドラッグできます。壁内ベルト（wall belt）や地下ベルト（underground belt）は自動で計画されます。天然の岩は先に採掘してください。地下ベルトの先に続くラインは、電力につないでください。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**選択を待つ倉庫**
+**選択を待つ倉庫**\
 倉庫の解体、梱包、移動は、倉庫が空になるまで待つようになりました。倉庫の上に出る一時停止マークにカーソルを合わせると、そのまま待つか、中身を周囲に出すか、破棄するかを選べます。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### その他の新要素

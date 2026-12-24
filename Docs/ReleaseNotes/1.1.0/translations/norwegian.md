@@ -12,13 +12,13 @@ Armer kan holde en maskin forsynt, og bånd kan gå tvers gjennom en ferdig base
 
 ### Høydepunkter
 
-**Fast beholdning ved maskinen**
+**Fast beholdning ved maskinen**\
 En overføringsarm (transfer arm) kan etterfylle stedet der den legger fra seg gjenstander, opp til et valgt antall av hver type, og så stoppe. Den kan for eksempel holde 20 av en ingrediens klare ved en maskin. Velg «Keep stocked» i «Arm settings», eller «Batches» for å flytte et valgt antall om gangen. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Bånd forbi hindringer**
+**Bånd forbi hindringer**\
 Dra et bånd gjennom en vegg, eller under en maskin eller et annet bånd, til en ledig rute. Spillet planlegger veggbåndet eller tunnelen. Hugg ut naturlig stein først, og koble båndene etter en tunnel til strøm. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Lageret venter på valget ditt**
+**Lageret venter på valget ditt**\
 Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lageret er tomt. Pek på pauseskiltet over det for å velge om du vil vente, legge ut gjenstandene rundt lageret eller ødelegge dem. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Også nytt

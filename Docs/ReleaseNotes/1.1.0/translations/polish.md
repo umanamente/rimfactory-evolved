@@ -12,13 +12,13 @@ Ramiona mogą utrzymywać zapas przy maszynie, a taśmociągi da się poprowadzi
 
 ### Najważniejsze zmiany
 
-**Zapas przy maszynie**
+**Zapas przy maszynie**\
 Ramię przeładunkowe (transfer arm) może uzupełniać zapas w miejscu, w którym odkłada przedmioty. Gdy każdego jest tyle, ile wybierzesz, ramię się zatrzymuje. Na przykład utrzymuje przy maszynie 20 sztuk składnika. W oknie „Arm settings” wybierz „Keep stocked” albo „Batches”, jeśli ramię ma przenosić wybraną liczbę sztuk naraz. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Taśmociągi mimo przeszkód**
+**Taśmociągi mimo przeszkód**\
 Przeciągnij taśmociąg (conveyor belt) przez ścianę albo pod maszyną lub innym taśmociągiem aż do wolnego pola. Gra sama zaplanuje taśmociąg w ścianie lub tunel. Naturalną skałę trzeba najpierw wykopać, a linię za tunelem podłączyć do prądu. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Magazyn czeka na twoją decyzję**
+**Magazyn czeka na twoją decyzję**\
 Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wtedy, gdy jest pusty. Najedź kursorem na znak pauzy nad magazynem i zdecyduj, czy chcesz poczekać, wyładować przedmioty obok niego, czy je zniszczyć. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Inne nowości
