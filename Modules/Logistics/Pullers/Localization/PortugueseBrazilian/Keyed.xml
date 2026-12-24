@@ -21,20 +21,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>A versão de parede do braço de transferência Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Um braço de transferência que trabalha a 90 graus. No resto é como o normal: a célula branca é a entrada e a amarela, a saída. A direção pode ser mudada depois de colocado.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>A célula de entrada precisa tocar uma zona de cultivo.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Retirada</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Abra os ajustes de retirada. Escolha se o braço trabalha, quanto pega por vez e se pega itens proibidos. As mudanças valem na hora para os braços selecionados.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Funcionamento</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Por vez</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Itens proibidos</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Desligado</RFE_Extraction_Off>
-  <RFE_Extraction_On>Ligado</RFE_Extraction_On>
-  <RFE_Extraction_Single>Um item</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Pilha inteira</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Ignorar</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Retirar</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Variado</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} de {1} ligados</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Os itens que saem ficam permitidos.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Ajustes do braço</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Escolha o trabalho dos braços selecionados: mover tudo, manter uma reserva na saída ou mover em lotes. Aqui você também liga e desliga os braços. As mudanças valem na hora.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Desligado</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Ligado</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Mover tudo</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Manter reserva</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Em lotes</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Pega pilhas inteiras enquanto há espaço na saída.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Manter {0} de cada item na saída</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Mover exatamente {0} por vez</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Mover até {0} por vez</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>Pilhas menores também</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>O braço conta cada tipo de item separadamente. Se puder encher uma área de estoque inteira, conta a área inteira.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>O braço espera até uma pilha ser grande o bastante. Se o item tem pilhas menores, basta uma pilha cheia.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>Os braços têm trabalhos diferentes. Escolha um para todos os {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Pegar itens proibidos</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Eles ficam permitidos.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} de {1} ligados</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Desligado. Defina a rota e o filtro e depois ligue.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Desligado. O braço não pega nada.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Sem energia.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>O filtro está vazio. Escolha o que o braço deve pegar.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Segura {0}. A saída está cheia.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Leva {0} para a saída.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Espera itens.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Espera uma pilha de {0} ou mais.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Reserva completa: {0} de {1} na saída.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} de {1} na saída. Vai pegar mais {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Rota</RFE_Route_Title>
   <RFE_Route_MixedTitle>Braços</RFE_Route_MixedTitle>

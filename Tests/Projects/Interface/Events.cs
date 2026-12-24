@@ -38,6 +38,8 @@ internal static class Events
         h.Patch(AccessTools.Method(typeof(LearningReadout), nameof(LearningReadout.LearningReadoutOnGUI)), prefix: Hook(nameof(HideTutorial)));
         var panel = AccessTools.TypeByName("ProjectRimFactory.Storage.UI.Ports.PortWindow");
         h.Patch(AccessTools.Method(panel, "LabelAt"), prefix: Hook(nameof(Label)));
+        var device = AccessTools.TypeByName("ProjectRimFactory.AutoMachineTool.DevicePanel");
+        h.Patch(AccessTools.Method(device, "Label"), prefix: Hook(nameof(DeviceLabel)));
     }
 
     private static void Seed() => Rand.PushState(172031);
@@ -62,6 +64,28 @@ internal static class Events
             if (width > r.width + 1 && !Result.Warnings.Contains(warning)) Result.Warnings.Add(warning);
         }
         finally { Text.Font = old; }
+    }
+
+    // This label turns to the tiny font and then to a second line before it is cut off.
+    private static void DeviceLabel(Rect rect, string text)
+    {
+        if (Event.current.type != EventType.Repaint || Result == null || string.IsNullOrEmpty(text)) return;
+        var (font, wrap) = (Text.Font, Text.WordWrap);
+        try
+        {
+            Text.Font = GameFont.Small;
+            Text.WordWrap = false;
+            if (Text.CalcSize(text).x <= rect.width) return;
+            Text.Font = GameFont.Tiny;
+            float width = Text.CalcSize(text).x;
+            Text.WordWrap = true;
+            float height = Text.CalcHeight(text, rect.width);
+            string detail = $"{text} {width:F0}/{rect.width:F0}px {height:F0}/{rect.height:F0}px tiny";
+            if (!Result.Labels.Contains(detail)) Result.Labels.Add(detail);
+            string warning = $"Truncated: {text} ({height:F0}/{rect.height:F0} high)";
+            if (width > rect.width && height > rect.height + 1 && !Result.Warnings.Contains(warning)) Result.Warnings.Add(warning);
+        }
+        finally { (Text.Font, Text.WordWrap) = (font, wrap); }
     }
 
     private static void Capture(Command __instance, Rect butRect)

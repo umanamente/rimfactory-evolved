@@ -69,4 +69,24 @@
   <RFE_Tunnel_LinkName>Tunnel interrotto</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Collega il tunnel</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Progetta i tratti sotterranei mancanti e gira quelli esistenti verso l'uscita. Se serve gira anche l'ingresso o l'uscita.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Lotto</RFE_Batch_Title>
+  <RFE_Batch_Tip>I nastri selezionati raccolgono gli oggetti in una pila prima di farla proseguire. Le modifiche valgono subito.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Fai passare</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Raccogli un numero</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Riempi una pila</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Ogni pila prosegue subito.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Invia da {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Partono insieme almeno questi oggetti. Se l'oggetto ha pile più piccole, parte una pila piena. Se dietro aspetta un oggetto diverso, la pila parte subito.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Invia una pila piena dell'oggetto, qualunque sia la sua dimensione.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Invia comunque dopo {0} s senza nuovi oggetti</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>I nastri hanno modalità diverse. Scegline una per tutti e {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Le pile passano senza fermarsi.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Aspetta oggetti.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Raccoglie: {0} su {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Raccoglie: {0} su {1}. Invia tra {2} s se non arriva niente.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Invia {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Tiene {0}. Il percorso è bloccato.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Tutti e {0} i nastri tratterranno oggetti. Ne basta uno per linea.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Stanno raccogliendo: {0} su {1}</RFE_Batch_SomeCollect>
 </LanguageData>

@@ -26,8 +26,6 @@ const destinations = {
   "ExitBase": "../../../../Conveyors/Graphics/Textures/ExitBase.png",
   "ExitLid": "../../../../Conveyors/Graphics/Textures/ExitLid.png",
   "ExtractionCommand": "../../../../Pullers/Graphics/Textures/ExtractionCommand.png",
-  "ExtractionForbidden": "../../../../Pullers/Graphics/Textures/ExtractionForbidden.png",
-  "ExtractionPortion": "../../../../Pullers/Graphics/Textures/ExtractionPortion.png",
   "ExtractionWork": "../../../../Pullers/Graphics/Textures/ExtractionWork.png",
   "FeedBase1": "../../../../Pullers/Graphics/Textures/FeedBase1.png",
   "FeedBase2": "../../../../Pullers/Graphics/Textures/FeedBase2.png",

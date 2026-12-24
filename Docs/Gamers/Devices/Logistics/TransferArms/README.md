@@ -7,11 +7,30 @@ A transfer arm takes an item from one cell and places it on another. Use it to c
 1. Place the arm between the pickup and drop-off cells.
 2. Open **Route**. Right-click the input cell and left-click the output cell. **Swap ends** reverses the direction.
 3. Choose allowed items on the **Storage** tab.
-4. Open **Extraction** and turn on **Operation**. A new arm is off until you do this.
+4. Open **Arm settings** and press **On**. A new arm is off until you do this.
 
-## Choose the amount
+## Choose the job
 
-**One item** suits machines that need a small supply. **Whole stack** suits warehouses and belts.
+| Job | Use it for |
+|---|---|
+| **Move everything** | Warehouses and belts. The arm takes whole stacks while the output has room |
+| **Keep stocked** | Machines and small stockpiles that need a constant supply. The arm refills the output to the chosen number and stops |
+| **Batches** | Loads of a certain size. The arm moves the chosen number at a time |
+
+**Keep stocked** counts each kind of item separately. What it counts depends on the output:
+
+| Output | Counted items |
+|---|---|
+| Cell on the floor | The items in this cell |
+| Stockpile | The whole stockpile. Only this cell if **Use whole stockpile** on the **Settings** tab is off |
+| Digital storage or its port | Everything in this storage unit |
+| Belt | The stack on the first belt |
+
+Two arms that fill the same place can exceed the number by one load.
+
+**Batches** waits until a stack is large enough. An arm takes a batch from one stack, so ten small stacks are not enough. Turn on **Smaller stacks too** when the arm should not wait. If the item has smaller stacks than the batch, a full stack is enough. To join small stacks first, [collect them on a belt](../Conveyors/README.md#collect-items-on-a-belt).
+
+The line at the bottom of the window shows what the arm does or waits for. When several arms are selected, the settings apply to all of them.
 
 The **Overclock** tab increases speed in exchange for power.
 
@@ -29,4 +48,4 @@ The **Overclock** tab increases speed in exchange for power.
 
 An arm keeps a picked item until the output accepts it. Free the output cell or correct the receiver's filter. The arm then continues on its own.
 
-It leaves items alone when they are reserved by a colonist. Forbidden items are controlled by a separate setting.
+It leaves items alone when they are reserved by a colonist. **Take forbidden items** in **Arm settings** controls forbidden items.

@@ -22,20 +22,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>물품 이송기 Mk.II의 벽 버전입니다.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>90도로 꺾여 작동하는 물품 이송기입니다. 기능은 일반 이송기와 같습니다. 흰색 칸이 입력, 노란색 칸이 출력입니다. 놓은 뒤에 방향을 바꿀 수 있습니다.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>입력 칸이 재배구역과 맞닿아야 합니다.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>추출</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>추출 설정을 엽니다. 추출할지, 한 번에 얼마나 가져올지, 금지된 물품도 가져올지 고르세요. 변경 사항은 선택한 이송기에 바로 적용됩니다.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>작동</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>한 번에</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>금지된 물품</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>꺼짐</RFE_Extraction_Off>
-  <RFE_Extraction_On>켜짐</RFE_Extraction_On>
-  <RFE_Extraction_Single>물품 하나</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>더미 전체</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>건너뛰기</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>가져오기</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>혼합</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{1} 중 {0} 켜짐</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>옮긴 물품은 금지가 풀립니다.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>이송기 설정</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>선택한 이송기가 할 일을 고르세요. 모두 옮기기, 출력 칸에 재고 유지, 묶음으로 옮기기가 있습니다. 이송기도 여기서 켜고 끕니다. 변경 사항은 바로 적용됩니다.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>꺼짐</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>켜짐</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>모두 옮기기</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>재고 유지</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>묶음으로</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>출력 칸에 자리가 있으면 더미째 가져옵니다.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>출력 칸에 물품마다 {0}개 유지</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>한 번에 정확히 {0}개 옮기기</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>한 번에 최대 {0}개 옮기기</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>더 작은 더미도</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>이송기는 물품 종류마다 따로 셉니다. 저장 구역 전체를 채울 수 있으면 구역 전체를 셉니다.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>이송기는 더미가 충분히 커질 때까지 기다립니다. 물품의 최대 더미가 더 작으면 가득 찬 더미로 충분합니다.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>이송기마다 하는 일이 다릅니다. 하나를 고르면 {0}대 모두에 적용됩니다.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>금지된 물품도 가져오기</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>금지가 풀립니다.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{1} 중 {0} 켜짐</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>꺼짐. 경로와 필터를 정한 뒤 켜세요.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>꺼짐. 이송기가 아무것도 가져오지 않습니다.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>전력이 없습니다.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>필터가 비어 있습니다. 가져올 물품을 고르세요.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>{0}개를 들고 있습니다. 출력 칸이 가득 찼습니다.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>{0}개를 출력 칸으로 옮기는 중입니다.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>물품을 기다리는 중입니다.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>{0}개 이상인 더미를 기다리는 중입니다.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>재고 충분: 출력 칸에 {1}개 중 {0}개.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>출력 칸에 {1}개 중 {0}개. {2}개 더 가져옵니다.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>경로</RFE_Route_Title>
   <RFE_Route_MixedTitle>이송기</RFE_Route_MixedTitle>

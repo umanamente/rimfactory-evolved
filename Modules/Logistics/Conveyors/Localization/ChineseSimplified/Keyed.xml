@@ -72,4 +72,24 @@
   <RFE_Tunnel_LinkName>地下通道断开</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>连接地下通道</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>规划缺少的地下段，并让现有的段朝向出口。必要时入口或出口也会旋转。</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>批次</RFE_Batch_Title>
+  <RFE_Batch_Tip>让选中的传送带先把物品集成一堆，再送往下一格。更改立即生效。</RFE_Batch_Tip>
+  <RFE_Batch_Pass>直接通过</RFE_Batch_Pass>
+  <RFE_Batch_Collect>集齐数量</RFE_Batch_Collect>
+  <RFE_Batch_Fill>集满一堆</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>每堆物品都会立即继续前进。</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>满 {0} 个送出</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>至少这么多物品会一起离开。如果该物品的堆叠上限更小，则满堆离开。如果后面等着另一种物品，这堆会立即离开。</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>送出一整堆该物品，不论堆叠上限是多少。</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>{0} 秒内没有新物品时也送出</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>这些传送带的模式不同。选择一种，应用到全部 {0} 条。</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>物品堆直接通过。</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>正在等待物品。</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>正在集货：{0} / {1}。</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>正在集货：{0} / {1}。如果没有新物品，{2} 秒后送出。</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>正在送出 {0} 个。</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>正拿着 {0} 个。前方受阻。</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>{0} 条传送带都会留住物品。每条线路一条就够了。</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>正在集货：{0} / {1}</RFE_Batch_SomeCollect>
 </LanguageData>

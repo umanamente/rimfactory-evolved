@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>Die Wandversion des Transferarms Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Ein Transferarm, der im 90-Grad-Winkel arbeitet. Sonst gleicht er dem normalen Arm: Die weiße Zelle ist die Eingabe, die gelbe die Ausgabe. Die Richtung lässt sich nach dem Platzieren ändern.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>Die Eingabezelle muss eine Anbauzone berühren.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Entnahme</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Öffnet die Entnahme-Einstellungen. Wähle, ob entnommen wird, wie viel auf einmal und ob verbotene Gegenstände genommen werden. Änderungen gelten sofort für die ausgewählten Arme.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Betrieb</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Pro Durchgang</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Verbotenes</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Aus</RFE_Extraction_Off>
-  <RFE_Extraction_On>An</RFE_Extraction_On>
-  <RFE_Extraction_Single>Ein Stück</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Ganzer Stapel</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Überspringen</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Mitnehmen</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Gemischt</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} von {1} an</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Ausgegebene Gegenstände werden erlaubt.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Arm einstellen</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Wähle die Aufgabe der ausgewählten Arme: alles bewegen, einen Vorrat an der Ausgabe halten oder in Portionen bewegen. Hier schaltest du die Arme auch ein und aus. Änderungen gelten sofort.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Aus</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>An</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Alles bewegen</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Vorrat halten</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Portionen</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Nimmt ganze Stapel, solange an der Ausgabe Platz ist.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Je Gegenstand {0} an der Ausgabe halten</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Immer genau {0} auf einmal bewegen</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Bis zu {0} auf einmal bewegen</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>Auch kleinere Stapel</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Der Arm zählt jede Art von Gegenstand einzeln. Darf er ein ganzes Lager füllen, zählt er das ganze Lager.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Der Arm wartet, bis ein Stapel groß genug ist. Hat der Gegenstand kleinere Stapel, genügt ein voller Stapel.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>Die Arme haben verschiedene Aufgaben. Wähle eine für alle {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Verbotene Gegenstände nehmen</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Sie werden dabei erlaubt.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} von {1} an</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Aus. Lege Route und Filter fest und schalte ihn dann ein.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Aus. Der Arm nimmt nichts.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Kein Strom.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Der Filter ist leer. Wähle, was der Arm nehmen soll.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Hält {0}. Die Ausgabe ist voll.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Bringt {0} zur Ausgabe.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Wartet auf Gegenstände.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Wartet auf einen Stapel ab {0} Stück.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Vorrat vollständig: {0} von {1} an der Ausgabe.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} von {1} an der Ausgabe. Nimmt noch {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Route</RFE_Route_Title>
   <RFE_Route_MixedTitle>Arme</RFE_Route_MixedTitle>

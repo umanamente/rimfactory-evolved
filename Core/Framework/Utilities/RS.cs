@@ -23,7 +23,7 @@ namespace ProjectRimFactory
 
 
             OutputDirectionIcon = TexUI.RotRightTex;
-            PlayIcon = ExtractionIcons.Work;
+            PlayIcon = ArmIcons.Work;
 
             // Preserve the public texture fields for legacy callers.
             SplitterDisabled = RouteGlyphs.Disabled;

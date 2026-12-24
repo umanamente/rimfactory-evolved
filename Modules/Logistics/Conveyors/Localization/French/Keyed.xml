@@ -69,4 +69,24 @@
   <RFE_Tunnel_LinkName>Tunnel interrompu</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Relier le tunnel</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Prévoit les sections souterraines manquantes et tourne celles qui existent vers la sortie. L'entrée ou la sortie est aussi tournée si besoin.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Lot</RFE_Batch_Title>
+  <RFE_Batch_Tip>Les convoyeurs sélectionnés rassemblent des objets en une pile avant de l'envoyer. Les changements s'appliquent aussitôt.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Laisser passer</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Réunir un nombre</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Remplir une pile</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Chaque pile repart aussitôt.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Envoyer dès {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Au moins ce nombre d'objets part ensemble. Si l'objet a des piles plus petites, une pile pleine part. Si un autre objet attend derrière, la pile part aussitôt.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Envoie une pile pleine de l'objet, quelle que soit sa taille.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Envoyer après {0} s sans nouvel objet</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>Les convoyeurs ont des modes différents. Choisissez-en un pour les {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Les piles passent sans s'arrêter.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Attend des objets.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Réunit : {0} sur {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Réunit : {0} sur {1}. Envoi dans {2} s si rien n'arrive.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Envoie {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Tient {0}. Le chemin est bloqué.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Les {0} convoyeurs vont retenir des objets. Un par ligne suffit.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>En train de réunir : {0} sur {1}</RFE_Batch_SomeCollect>
 </LanguageData>

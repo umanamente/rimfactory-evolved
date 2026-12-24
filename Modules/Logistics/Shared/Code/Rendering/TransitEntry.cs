@@ -209,12 +209,13 @@ internal sealed class TransitEntry
         int previous = table != null && held == belt.Shown.Item && direction != heading.AsInt ? direction : -1;
         Route(belt, heading);
         bool running = belt.MotorPowered;
-        int status = !running ? 1 : belt.IsStuck ? 2 : 0;
-        var tint = !running ? Off : belt.IsStuck ? Jam : below ? Tunnel : Vector4.one;
+        // A belt that collects a batch stands still like a blocked one, but in its usual color.
+        int status = !running ? 1 : !belt.IsStuck ? 0 : belt.Collecting ? 3 : 2;
+        var tint = !running ? Off : status == 2 ? Jam : below ? Tunnel : Vector4.one;
         bool leftEarly = held == null && belt.Shown.Item != null && tick < belt.Shown.Goal;
         Follow(belt, held, previous, !running ? PowerOff : belt.IsEndOfLine || undecided ? StayAtCenter : Wait, tick);
         // The belts behind this one plan their stop by its state.
-        if (leftEarly || lastStatus >= 0 && (status == 2) != (lastStatus == 2))
+        if (leftEarly || lastStatus >= 0 && status >= 2 != lastStatus >= 2)
             for (int i = 0; i < 4; i++)
                 if (Neighbor(belt, new Rot4(i), false) is { } behind) behind.Transit?.Changed();
 

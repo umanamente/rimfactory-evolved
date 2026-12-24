@@ -209,4 +209,49 @@
   <RFE_Tunnel_Connect>Connect tunnel</RFE_Tunnel_Connect>
   <!-- Translators: Description of the command. Missing sections are planned and incorrectly oriented sections and transitions are rotated in place. -->
   <RFE_Tunnel_ConnectDesc>Plan missing underground sections and turn existing sections toward the exit. The entrance or exit will also turn if necessary.</RFE_Tunnel_ConnectDesc>
+
+  <!-- Translators: Name of the command button on conveyor belts and title of its window. A batch is a number of
+       items that travel together. -->
+  <RFE_Batch_Title>Batch</RFE_Batch_Title>
+  <!-- Translators: Tooltip of the command button. -->
+  <RFE_Batch_Tip>Let the selected belts collect items into one stack before they send it on. Changes apply immediately.</RFE_Batch_Tip>
+  <!-- Translators: Name of a mode, under its picture. Two or three words. The belt does not collect anything. -->
+  <RFE_Batch_Pass>Pass through</RFE_Batch_Pass>
+  <!-- Translators: Name of a mode, under its picture. Two or three words. The belt waits for a chosen number of items. -->
+  <RFE_Batch_Collect>Collect an amount</RFE_Batch_Collect>
+  <!-- Translators: Name of a mode, under its picture. Two or three words. The belt waits for a full stack. -->
+  <RFE_Batch_Fill>Fill a stack</RFE_Batch_Fill>
+  <!-- Translators: Explains the mode Pass through. -->
+  <RFE_Batch_PassNote>Every stack moves on at once.</RFE_Batch_PassNote>
+  <!-- Translators: Setting of the mode Collect an amount. {0} is a field with a number and buttons. Keep it
+       short, more buttons stand to the right. -->
+  <RFE_Batch_SendAt>Send at {0}</RFE_Batch_SendAt>
+  <!-- Translators: Tooltip of the mode Collect an amount. -->
+  <RFE_Batch_CollectTip>At least this many items leave together. If the item has smaller stacks, a full stack leaves. A different item behind the belt sends the stack at once.</RFE_Batch_CollectTip>
+  <!-- Translators: Explains the mode Fill a stack. -->
+  <RFE_Batch_FillNote>Sends a full stack of the item, whatever its size.</RFE_Batch_FillNote>
+  <!-- Translators: Check box with a number of seconds. {0} is a field with buttons. The belt then does not wait
+       for the full batch. -->
+  <RFE_Batch_Timer>Send anyway after {0} s without new items</RFE_Batch_Timer>
+  <!-- Translators: Shown when the selected belts have different modes. {0} is the number of selected belts, two or more. -->
+  <RFE_Batch_Mixed>The belts have different modes. Pick one to give it to all {0}.</RFE_Batch_Mixed>
+  <!-- Translators: Status line of a belt that does not collect anything. -->
+  <RFE_Batch_Passing>Stacks pass through.</RFE_Batch_Passing>
+  <!-- Translators: Status line of an empty belt. -->
+  <RFE_Batch_Waiting>Waiting for items.</RFE_Batch_Waiting>
+  <!-- Translators: Status line. {0} is the number of items on the belt, {1} is the number at which they leave. -->
+  <RFE_Batch_Collecting>Collecting: {0} of {1}.</RFE_Batch_Collecting>
+  <!-- Translators: Status line. {0} is the number of items on the belt, {1} is the number at which they leave,
+       {2} is the time left in seconds. -->
+  <RFE_Batch_CollectingTimed>Collecting: {0} of {1}. Sends in {2} s if nothing arrives.</RFE_Batch_CollectingTimed>
+  <!-- Translators: Status line. {0} is the number of items on the belt. -->
+  <RFE_Batch_Sending>Sending {0}.</RFE_Batch_Sending>
+  <!-- Translators: Status line. The batch is ready, but the next belt or the output has no room. {0} is the
+       number of items on the belt. -->
+  <RFE_Batch_Blocked>Holding {0}. The way ahead is blocked.</RFE_Batch_Blocked>
+  <!-- Translators: Status line in a warning color when several belts of the same line are selected. {0} is their number. -->
+  <RFE_Batch_SameLine>All {0} belts will hold items. One per line is enough.</RFE_Batch_SameLine>
+  <!-- Translators: Status line for several selected belts. {0} is the number of belts that collect items now,
+       {1} is the number of selected belts. -->
+  <RFE_Batch_SomeCollect>Collecting now: {0} of {1}</RFE_Batch_SomeCollect>
 </LanguageData>

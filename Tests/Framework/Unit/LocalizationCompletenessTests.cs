@@ -118,7 +118,7 @@ public sealed class LocalizationCompletenessTests
                 [
                     "PRFDroneName", "PRF_Cyan", "PRF_DescriptionPeriodMinutes", "PRF_Magenta", "RFE.Collection.Tab", "RFE.Quantum.Total", "RFE.Slaughter.Blast", "RFE.Slaughter.Total",
                     "RFE_DisplayCassette", "RFE_DisplayPixels", "RFE_DroneControl_Title",
-                    "RFE_Extraction_Title", "RFE_Group_Style", "RFE_Output_Machine", "RFE_Output_Where",
+                    "RFE_Group_Style", "RFE_Output_Machine", "RFE_Output_Where",
                     "RFE_Ports_Count", "RFE_Ports_High", "RFE_Ports_Low", "RFE_Ports_Port",
                     "RFE_Ports_Ports", "RFE_RotorIce", "RFE_Stock_Kinds", "RFE_Stock_Total",
                     "RFE_WagonDrones", "RFE_WagonGrade3", "RFE_WagonMax", "RFE_WagonMin", "SmartHopper_MaximumKeyword",

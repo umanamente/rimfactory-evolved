@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>Siirtovarren Mk.II seinämalli.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Siirtovarsi, joka toimii 90 asteen kulmassa. Muuten se on kuin tavallinen: valkoinen ruutu on tulo ja keltainen lähtö. Suuntaa voi vaihtaa sijoittamisen jälkeen.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>Tuloruudun on kosketettava kasvatusaluetta.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Otto</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Avaa ottoasetukset. Valitse, toimiiko varsi, paljonko se ottaa kerralla ja ottaako se kiellettyjä esineitä. Muutokset koskevat heti valittuja varsia.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Toiminta</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Kerralla</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Kiellotut esineet</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Pois päältä</RFE_Extraction_Off>
-  <RFE_Extraction_On>Päällä</RFE_Extraction_On>
-  <RFE_Extraction_Single>Yksi esine</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Koko pino</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Ohita</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Ota</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Eri asetuksia</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} / {1} päällä</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Siirretyt esineet sallitaan.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Varren asetukset</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Valitse valittujen varsien tehtävä: siirrä kaikki, pidä varasto lähdössä tai siirrä erissä. Täällä varret myös kytketään päälle ja pois. Muutokset tulevat heti voimaan.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Pois päältä</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Päällä</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Siirrä kaikki</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Pidä varasto</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Erissä</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Ottaa kokonaisia pinoja niin kauan kuin lähdössä on tilaa.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Pidä lähdössä {0} jokaista esinettä</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Siirrä tasan {0} kerralla</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Siirrä enintään {0} kerralla</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>Myös pienemmät pinot</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Varsi laskee jokaisen esinelajin erikseen. Jos se saa täyttää koko varastoalueen, se laskee koko alueen.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Varsi odottaa, kunnes pino on tarpeeksi suuri. Jos esineen pinot ovat pienempiä, täysi pino riittää.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>Varsilla on eri tehtävät. Valitse yksi kaikille {0} varrelle.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Ota kiellettyjä esineitä</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Ne sallitaan.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} / {1} päällä</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Pois päältä. Aseta reitti ja suodatin ja kytke sitten päälle.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Pois päältä. Varsi ei ota mitään.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Ei virtaa.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Suodatin on tyhjä. Valitse, mitä varsi ottaa.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Pitää otteessa {0}. Lähtö on täynnä.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Siirtää lähtöön {0}.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Odottaa esineitä.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Odottaa pinoa, jossa on vähintään {0}.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Varasto täynnä: lähdössä {0} / {1}.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>Lähdössä {0} / {1}. Ottaa vielä {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Reitti</RFE_Route_Title>
   <RFE_Route_MixedTitle>Varret</RFE_Route_MixedTitle>

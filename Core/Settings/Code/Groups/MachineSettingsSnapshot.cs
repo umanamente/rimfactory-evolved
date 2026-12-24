@@ -203,11 +203,12 @@ internal sealed class MachineSettingsSnapshot
         }
         if (source is Building_ItemPuller arm)
         {
-            bool single = arm.TakeSingleItems, forbid = arm.ExtractForbidden;
+            var rule = arm.Rule;
+            bool forbid = arm.ExtractForbidden;
             int offset = (arm.DeliverySide.AsInt - arm.IntakeSide.AsInt + 4) & 3;
             Add<Building_ItemPuller>(SettingsSection.Routing, target =>
             {
-                target.TakeSingleItems = single;
+                target.Rule = rule;
                 target.ExtractForbidden = forbid;
                 if (target.IsArm) target.SetRoute(target.IntakeSide, new Rot4((target.IntakeSide.AsInt + offset) & 3));
             });
@@ -232,7 +233,12 @@ internal sealed class MachineSettingsSnapshot
         else if (source is Building_BeltConveyor belt)
         {
             bool endOfLine = belt.IsEndOfLine;
-            Add<Building_BeltConveyor>(SettingsSection.Routing, target => target.IsEndOfLine = endOfLine);
+            BeltBatch? batch = belt.SupportsBatch ? belt.Batch : null;
+            Add<Building_BeltConveyor>(SettingsSection.Routing, target =>
+            {
+                target.IsEndOfLine = endOfLine;
+                if (batch is { } rule && target.SupportsBatch) target.Batch = rule;
+            });
         }
     }
 
