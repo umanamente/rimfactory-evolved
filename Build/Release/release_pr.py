@@ -21,7 +21,9 @@ from note_files import Folder
 
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "umanamente/rimfactory-evolved")
 PAGE = f"https://github.com/{REPOSITORY}"
-BUTTONS = f"https://raw.githubusercontent.com/{REPOSITORY}/develop/.github/buttons"
+# raw.githubusercontent.com sometimes answers 503, and the page then shows a broken picture. This mirror of public
+# repositories keeps every file of a commit for good.
+BUTTONS = f"https://cdn.jsdelivr.net/gh/{REPOSITORY}@{{commit}}/.github/buttons"
 BOT = ("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com")
 START, END = "<!-- release summary: start -->", "<!-- release summary: end -->"
 WRITTEN = re.compile(r"<!-- release title: (\w+) -->")  # The last title of this script. Any other was written by a person and stays.
@@ -116,7 +118,8 @@ def build_state(runs, checks):
 
 
 def summary(notes, translations, build, build_page, lacks=0, reason=None):
-    button = lambda name, text, page: f'<a href="{page}"><img src="{BUTTONS}/{name}.png" alt="{text}" height="40"></a>'
+    pictures = BUTTONS.format(commit=release.git("log", "-1", "--format=%H", "--", ".github/buttons").strip() or "develop")
+    button = lambda name, text, page: f'<a href="{page}"><img src="{pictures}/{name}.svg" alt="{text}" height="50"></a>'
     texts = f"{PAGE}/actions/workflows/release-notes.yml"
     parts = [START]
     if lacks:

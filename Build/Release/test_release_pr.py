@@ -144,6 +144,13 @@ class Branches(unittest.TestCase):
         self.assertTrue(body.startswith("Before\n<!--") and body.endswith("-->\nAfter"))
         self.assertIn("| Build and tests | [Passed](https://run) |", body)
 
+    def test_the_buttons_come_from_the_commit_that_changed_them(self):
+        self.commit("develop", "ci: draw buttons", ".github/buttons/run-checks.svg", push=True)
+        drawn = self.tip("develop")
+        self.commit("develop", "feat: new", "C.cs", push=True)
+        self.refresh()
+        self.assertIn(f"@{drawn}/.github/buttons/run-checks.svg", self.open[0]["body"])
+
     def test_the_rows_of_the_texts(self):
         self.commit("develop", "feat(arms): add settings", "C.cs", push=True)
         release_pr.sync()
