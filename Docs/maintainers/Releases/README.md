@@ -1,6 +1,6 @@
 # Releases
 
-GitHub Actions builds every commit. A commit in `main` that changes the mod also becomes a version and goes to the Steam Workshop. The Workshop item is still hidden, and only the owner changes its visibility.
+GitHub Actions builds every commit. A commit in `main` that changes the mod also becomes a version and goes to the Steam Workshop. The Workshop item is public, so subscribers receive every version.
 
 ## Versions
 
@@ -13,7 +13,7 @@ GitHub Actions builds every commit. A commit in `main` that changes the mod also
 | `feat!: …`, or `BREAKING CHANGE: ` in the text | `feat!: drop old saves` | 2.0.0 |
 | Anything else, or the scopes `ci`, `test`, `promo`, `docs`, `release` | `docs: explain ports` | No release |
 
-Before 1.0.0 a breaking change raises the middle number. The owner chooses 1.0.0: Actions → **Build and release** → Run workflow → `major`.
+To choose the number yourself, use Actions → **Build and release** → Run workflow. A run without new features or fixes gets the note "Maintenance update.", so edit the note in the GitHub release and on Steam afterwards.
 
 The source keeps version 0.0.0. The number is written into `About.xml`, `Manifest.xml` and the assembly during the release build, so no commit is needed for it.
 
