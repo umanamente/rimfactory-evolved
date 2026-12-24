@@ -6,9 +6,16 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>umanamente.rimfactoryevolved</packageId>
-  <description>Private development build. Independent adaptation of Project RimFactory Revived for RimWorld 1.7. The new artwork uses original RimFactory images as visual references. See LICENSE for the terms of use, and CREDITS.md and THIRD_PARTY_NOTICES.md for the artists and original licenses.
+  <description>Fully compatible with your Project RimFactory Revived saves. Replace Revived with this mod in your mod list, load your save and keep playing.
 
-Use an isolated test profile. Do not enable this mod alongside Revived or Lite.
+Turn your RimWorld colony into a working factory. Belts carry the goods, machines work at your benches, one building stores hundreds of stacks, and drones look after the fields.
+
+RimFactory Evolved is an independent project based on Project RimFactory Revived 3.0.0.
+
+Requires RimWorld 1.7 and Harmony. All DLC are optional.
+
+By Umanamente: https://github.com/umanamente
+Based on Project RimFactory by spdskatr and Project RimFactory Revived by zymex22, Sn1p3rr3c0n and contributors, who are not responsible for this edition. See LICENSE for the terms of use, and CREDITS.md and THIRD_PARTY_NOTICES.md for the artists and original licenses.
 
 Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.</description>
   <modDependencies>
