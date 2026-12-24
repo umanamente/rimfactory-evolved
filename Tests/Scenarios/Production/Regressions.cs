@@ -86,6 +86,7 @@ public sealed partial class MachineTests
                     case 729: BeltCargoInBills(); break;
                     case 464: SlaughterRules(); break;
                     case 740: Batches(); break;
+                    case 2: ArchiveStock(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

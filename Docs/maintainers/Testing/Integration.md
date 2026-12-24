@@ -21,6 +21,7 @@ The runner looks for a single RimWorld installation under Steam in Program Files
 | #464 | The slaughterhouse follows its own limits or the auto-slaughter rules of the colony. A new pregnancy, a bond, a reserved animal, an order to release, copied settings and the numbers in the tab are included. | 1,800 |
 | #740 | Arms keep a number at the output, wait for a batch and split the load of a belt. Belts collect an amount or a full stack and send it by timer or when another item waits. Two kinds of items, a switched-off arm, an empty filter, saved and copied settings, a mixed line and a turntable are included. Covers #441 as well. | 9,600 |
 | #1 | Turntables and wall belts take the speed of the fastest belt at their chain. The number is not a reported issue. | 1,231 |
+| #2 | The archival storage unit takes deliveries only with power, access and room. Two colonists deliver at once, the limit is exact, and an older save above the limit loads. Silver in storage units and near a beacon pays together. Bills count the contents once. The number is not a reported issue. | 1,260 |
 
 The command builds the probe and Evolved in a new workspace. It copies the game runtime, Core, Harmony and mod content to a disposable installation and creates a fresh save data folder. No installed mods, saves or settings are updated. The tests share one new quick-test map in a single headless process. They use controlled power and the quarry test changes the drop probability. These scenarios do not cover normal pawn AI, graphics or save migration.
 

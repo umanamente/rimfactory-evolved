@@ -1,7 +1,9 @@
-﻿using ProjectRimFactory.Common.HarmonyPatches;
+﻿using HarmonyLib;
+using ProjectRimFactory.Common.HarmonyPatches;
 using ProjectRimFactory.Storage.Editables;
 using ProjectRimFactory.Storage.UI;
 using RimWorld;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -12,11 +14,15 @@ using Verse;
 namespace ProjectRimFactory.Storage
 {
     [StaticConstructorOnStartup]
-    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolder
+    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolder, IHaulEnroute
     {
         private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
 
         protected ThingOwner<Thing> thingOwner;
+
+        // Colonists put items straight into the owner, so the owner itself has to know the limit.
+        private static readonly AccessTools.FieldRef<ThingOwner, int> OwnerLimit =
+            AccessTools.FieldRefAccess<ThingOwner, int>("maxStacks");
 
         private List<Thing> Items => thingOwner.InnerListForReading;
 
@@ -48,11 +54,9 @@ namespace ProjectRimFactory.Storage
         //Initialized at spawn
         protected DefModExtension_Crate ModExtensionCrate;
 
-        protected abstract bool CanStoreMoreItems { get; }
-        // The maximum number of item stacks at this.Position:
-        //   One item on each cell and the rest multi-stacked on Position?
-        protected int MaxNumberItemsInternal => (ModExtensionCrate?.limit ?? int.MaxValue)
-                                              - def.Size.Area + 1;
+        // The contents are not on the map, so the size of the building does not matter.
+        protected int MaxNumberItemsInternal => ModExtensionCrate?.limit ?? 999999;
+        private int FreeSlots => Mathf.Max(MaxNumberItemsInternal - Items.Count, 0);
         public List<Thing> StoredItems => Items;
         public int StoredItemsCount => Items.Count;
         public virtual bool CanReceiveIO => true;
@@ -63,7 +67,7 @@ namespace ProjectRimFactory.Storage
         IntVec3 IHaulDestination.Position => Position;
 
         Map IHaulDestination.Map => Map;
-        public bool HaulDestinationEnabled => true;
+        public virtual bool HaulDestinationEnabled => Spawned && CanReceiveIO && !ForbidPawnAccess;
 
         bool IStoreSettingsParent.StorageTabVisible => true;
 
@@ -124,39 +128,48 @@ namespace ProjectRimFactory.Storage
 
         private void RegisterNewItem(Thing newItem)
         {
-            if (Items.Contains(newItem))
-            {
-                Log.Message($"dup: {newItem}");
-                return;
-            }
+            if (newItem.holdingOwner == thingOwner) return;
 
-            var itemsArr = Items.ToArray();
-            for (var i = 0; i < itemsArr.Length; i++)
-            {
-                var item = itemsArr[i];
-                //CanStackWith is already called by TryAbsorbStack...
-                //Is the Item Check really needed?
-                if (item.def == newItem.def && item.stackCount < item.def.stackLimit
-                    && !StockReservations.Busy(Map, item) && !StockReservations.Busy(Map, newItem))
-                    item.TryAbsorbStack(newItem, true);
-                if (newItem.Destroyed) break;
-            }
+            // A part that a port split off lies nowhere. It must not get lost, even above the limit.
+            bool loose = !newItem.Spawned && newItem.holdingOwner == null;
+            if (newItem.stackCount < newItem.def.stackLimit)
+                for (var i = 0; i < Items.Count && !newItem.Destroyed; i++)
+                {
+                    var item = Items[i];
+                    if (item.def == newItem.def && item.stackCount < item.def.stackLimit && !StockReservations.Busy(Map, item))
+                        item.TryAbsorbStack(newItem, true);
+                }
 
-            //Add a new stack of a thing
             if (newItem.Destroyed) return;
-            //Remove current holdingOwner before adding the Item to the Storage
+            // The rest stays where it is until there is room.
+            if (FreeSlots == 0 && !loose) return;
             newItem.holdingOwner?.Remove(newItem);
-            //TryAdd Could also handle Merging this is disabled for the following reasons
-            //We already handle that above
-            //Our option should be faster
+            // The loop above has already merged what fits.
+            OwnerLimit(thingOwner) = Mathf.Max(MaxNumberItemsInternal, Items.Count + 1);
             thingOwner.TryAdd(newItem, false);
+            ApplyLimit();
 
-            //What happens if it's full?
-            if (CanStoreMoreItems)
-            {
-                newItem.Position = Position;
-            }
+            if (Spawned) newItem.Position = Position;
             if (newItem.Spawned) newItem.DeSpawn();
+        }
+
+        // An older save can hold more. Those items stay, but no new stack enters.
+        private void ApplyLimit()
+        {
+            if (thingOwner != null) OwnerLimit(thingOwner) = MaxNumberItemsInternal;
+        }
+
+        private bool HasRoomFor(Thing item) => thingOwner.CanAcceptAnyOf(item);
+
+        // Lets several colonists deliver at the same time. The game subtracts what is on the way.
+        public int SpaceRemainingFor(ThingDef stuff)
+        {
+            // A free slot is enough for any load. Only a full archive has to look for partial stacks.
+            if (FreeSlots > 0) return (int)Math.Min((long)FreeSlots * stuff.stackLimit, int.MaxValue);
+            int space = 0;
+            foreach (var item in Items)
+                if (item.def == stuff) space += Mathf.Max(stuff.stackLimit - item.stackCount, 0);
+            return space;
         }
 
         public override void ExposeData()
@@ -167,6 +180,7 @@ namespace ProjectRimFactory.Storage
             Scribe_Values.Look(ref uniqueName, "uniqueName");
             Scribe_Deep.Look(ref settings, "settings", this);
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
+            if (Scribe.mode == LoadSaveMode.PostLoadInit) ApplyLimit();
         }
 
         public override string GetInspectString()
@@ -203,6 +217,7 @@ namespace ProjectRimFactory.Storage
             base.SpawnSetup(map, respawningAfterLoad);
             PatchStorageUtil.GetPRFMapComponent(Map).RegisterColdStorageBuilding(this);
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
+            ApplyLimit();
             outputUtil = new StorageOutputUtil(this);
             foreach (var port in ports)
             {
@@ -257,45 +272,13 @@ namespace ProjectRimFactory.Storage
                 Log.Error("PRF DSU CapacityAt Sanity Check Error");
                 return false;
             }
-            thing = thing.GetInnerIfMinified();
+            if (!HaulDestinationEnabled || !settings.AllowedToAccept(thing)) return false;
 
-            //Check if thing can be stored based upon the storgae settings
-            if (!Accepts(thing))
-            {
-                return false;
-            }
-
-            //TODO Check if we want to forbid access if power is off
-            //if (!GetComp<CompPowerTrader>().PowerOn) return false;
-
-            //Get List of items stored in the DSU
-            var storedItems = Position.GetThingList(Map).Where(t => t.def.category == ThingCategory.Item);
-
-            //Find the Stack size for the thing
-            int maxstacksize = thing.def.stackLimit;
-            //Get capacity of partial Stacks
-            //  So 45 Steel and 75 Steel and 11 Steel give 30+64 more capacity for steel
-            foreach (Thing partialStack in storedItems.Where(t => t.def == thing.def && t.stackCount < maxstacksize))
-            {
-                capacity += maxstacksize - partialStack.stackCount;
-            }
-
-            //capacity of empy slots
-            capacity += (MaxNumberItemsInternal - storedItems.Count()) * maxstacksize;
-
-            //Access point:
-            if (cell != Position)
-            {
-                var maybeThing = Map.thingGrid.ThingAt(cell, ThingCategory.Item);
-                if (maybeThing != null)
-                {
-                    if (maybeThing.def == thing.def) capacity += (thing.def.stackLimit - maybeThing.stackCount);
-                }
-                else
-                {
-                    capacity += thing.def.stackLimit;
-                }
-            }
+            long room = (long)FreeSlots * thing.def.stackLimit;
+            foreach (var item in Items)
+                if (item.def == thing.def && item.stackCount < item.def.stackLimit && item.CanStackWith(thing))
+                    room += item.def.stackLimit - item.stackCount;
+            capacity = (int)Math.Min(room, int.MaxValue);
             return capacity > 0;
         }
 
@@ -307,7 +290,8 @@ namespace ProjectRimFactory.Storage
 
         public bool Accepts(Thing t)
         {
-            return settings.AllowedToAccept(t);
+            if (!settings.AllowedToAccept(t)) return false;
+            return t.ParentHolder == this || HaulDestinationEnabled && HasRoomFor(t);
         }
 
         StorageSettings IStoreSettingsParent.GetStoreSettings()
@@ -342,16 +326,12 @@ namespace ProjectRimFactory.Storage
 
         public void HandleMoveItem(Thing item)
         {
-            //With the use of thingOwner this check might be redundent
-            if (Items.Contains(item))
-            {
-                Items.Remove(item);
-            }
+            if (item.holdingOwner == thingOwner) thingOwner.Remove(item);
         }
 
         public bool CanReceiveThing(Thing item)
         {
-            return settings.AllowedToAccept(item) && CanReceiveIO && CanStoreMoreItems;
+            return settings.AllowedToAccept(item) && CanReceiveIO && HasRoomFor(item);
         }
 
         public void GetChildHolders(List<IThingHolder> outChildren)

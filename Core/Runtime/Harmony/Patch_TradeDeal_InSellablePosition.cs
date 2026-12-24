@@ -1,4 +1,5 @@
 ﻿using HarmonyLib;
+using ProjectRimFactory.Storage;
 using RimWorld;
 using Verse;
 
@@ -12,15 +13,11 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         {
             if (!t.Spawned && t.MapHeld != null)
             {
-                var buildings = PatchStorageUtil.GetPRFMapComponent(t.MapHeld).ColdStorageBuildings;
-                foreach (var building in buildings)
+                if (t.ParentHolder is Building_ColdStorage { Spawned: true, Powered: true })
                 {
-                    if (building.StoredItems.Contains(t))
-                    {
-                        reason = null;
-                        __result = true;
-                        return false;
-                    }
+                    reason = null;
+                    __result = true;
+                    return false;
                 }
             }
             else if (t.MapHeld is null)

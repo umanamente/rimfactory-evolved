@@ -13,9 +13,9 @@ namespace ProjectRimFactory.Storage
 
         public override bool Powered => compPowerTrader?.PowerOn ?? false;
 
-        protected override bool CanStoreMoreItems => (Powered) && Spawned &&
-                                                     (ModExtensionCrate == null || StoredItemsCount < MaxNumberItemsInternal);
         public override bool CanReceiveIO => base.CanReceiveIO && Powered && Spawned;
+
+        public override bool HaulDestinationEnabled => base.HaulDestinationEnabled && pawnAccess;
 
         private bool pawnAccess = true;
         internal bool? PortPanelAccess
