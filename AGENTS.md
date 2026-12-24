@@ -25,7 +25,7 @@ RimFactory Evolved is a RimWorld 1.7 mod in C# and XML. This page holds the rule
 - **`develop` receives all work.** Start your branch from the latest `develop` and open the pull request against `develop`. This covers features, fixes, tests and documentation.
 - **`main` is what players have.** A `feat`, `fix`, `perf` or `revert` commit there is sent to every Steam subscriber automatically. Never push to `main` or open a pull request against it, except for a release or an [urgent fix](Docs/maintainers/Releases/README.md#urgent-fix) that the owner asked for.
 - Name the branch after the commit type, such as `feat/belt-bridge` or `fix/port-links`.
-- Never rewrite the history of `main` or `develop`.
+- Never rewrite the history of `main`. Rewrite `develop` only when the owner asks for it.
 
 ## Pull requests
 
