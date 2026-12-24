@@ -22,7 +22,7 @@ public sealed partial class MachineTests
         return false;
     }
 
-    // One stroke of the mouse crosses walls, rock, a battery and another belt.
+    // One stroke of the mouse crosses a wall, batteries and another belt.
     private void BeltObstacles()
     {
         const string slow = "PRF_Conveyor_Simple_I", fast = "PRF_Conveyor_Simple_II", wallBelt = "PRF_Conveyor_Wall_I";
@@ -38,11 +38,12 @@ public sealed partial class MachineTests
         var before = Event.current;
         try
         {
-            foreach (int z in new[] { 0, 5 })
+            foreach (int z in new[] { 0, 5, 10 })
             {
                 Place("Wall", At(-9, z));
-                Place("Granite", At(-5, z));
-                Place("Granite", At(-4, z));
+                // The game does not allow underground belts in natural rock.
+                Place(z == 5 ? "Granite" : "Battery", At(-5, z));
+                Place(z == 5 ? "Granite" : "Battery", At(-4, z));
             }
             Place("Battery", At(4, 0));
             var crossing = Place(slow, At(0, 0));
@@ -56,9 +57,12 @@ public sealed partial class MachineTests
             Send(new Event { type = EventType.KeyDown, keyCode = KeyCode.Z, modifiers = EventModifiers.Control });
             Check(Plan(0) == "", "Ctrl+Z removes every part of the stroke");
 
-            Drag(5, -4);
+            Drag(10, -4);
+            plan = Plan(10);
+            Check(plan == "SSSWSSS", "Stopping under a battery leaves the line up to it: " + plan);
+            Drag(5, 0);
             plan = Plan(5);
-            Check(plan == "SSSWSSS", "Stopping under the rock leaves the line up to it: " + plan);
+            Check(plan == "SSSWSSS", "Natural rock ends the line: " + plan);
             var tip = At(-6, 5).GetThingList(map).OfType<Blueprint_Build>().Single();
             Check(tip.Rotation == Rot4.East && tip.def.entityDefToBuild.defName == slow, "The last section is an ordinary belt");
 

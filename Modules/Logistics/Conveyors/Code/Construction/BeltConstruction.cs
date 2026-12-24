@@ -186,6 +186,8 @@ internal sealed class BeltConstruction
         Path.Move(p.x, p.z);
     }
 
+    internal Texture2D Icon(BeltPart part) => ToolFor(part).PlacingDef.uiIcon;
+
     private Designator_Build ToolFor(BeltPart part) => part switch
     {
         BeltPart.Wall => wall,
@@ -238,9 +240,10 @@ internal sealed class BeltConstruction
     // Recheck the whole path, including the final direction of each corner,
     // before asking the game's construction tool to place the first blueprint.
     // A tunnel without an exit is left out, together with everything after it.
+    // If the pointer ran into something impassable, the line up to it is still placed.
     internal bool Place(List<Blueprint_Build> placed)
     {
-        if (Path.Blocked.HasValue && !Path.Unfinished || Path.Count == 0 || !Current || !Tool.Visible || Tool.Disabled ||
+        if (Path.Count == 0 || !Current || !Tool.Visible || Tool.Disabled ||
             !Verse.Current.Game.Rules.DesignatorAllowed(Tool) || TutorSystem.TutorialMode) return false;
         if (Path.End is { } end && (Inspect(end, 0) & BeltSpace.OccupiedBelt) == 0) return false;
         for (int i = 0; i < Path.Count; i++)

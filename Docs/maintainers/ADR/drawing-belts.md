@@ -56,4 +56,6 @@ A wall belt is used where only walls are in the way. Any other obstacle needs a 
 
 A tunnel needs a free cell on the far side. Until the pointer gets there, the cells under the obstacle are marked as unfinished. Releasing the button then places the line up to the obstacle. Stopping on an existing belt still joins it, while dragging across it now leads under it.
 
+The game does not allow an underground belt in natural rock, and colonists could not reach the middle of a long tunnel to build it. The line therefore ends in front of rock.
+
 Wall belts and underground belts chosen from the menu keep the old behavior.

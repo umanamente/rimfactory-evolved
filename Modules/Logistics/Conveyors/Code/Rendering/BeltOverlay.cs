@@ -139,8 +139,12 @@ public sealed partial class BeltControls
                 // The obstacle above a tunnel stays visible. A wall belt has a light edge.
                 var fill = part == BeltPart.Tunnel ? new Color(.04f, .19f, .19f, .35f) : new Color(.04f, .19f, .19f, .8f);
                 Widgets.DrawBoxSolidWithOutline(area, fill, part == BeltPart.Wall ? Light : Mint);
+                if (part is BeltPart.Entrance or BeltPart.Exit)
+                {
+                    Widgets.DrawTextureRotated(Centered(area.center, unit * .85f), plan.Icon(part), new Rot4(path.Direction(i)).AsAngle);
+                    continue;
+                }
                 GUI.color = part == BeltPart.Wall ? Light : Mint;
-                if (part is BeltPart.Entrance or BeltPart.Exit) GUI.DrawTexture(Centered(area.center, unit * .9f), RouteGlyphs.Ring);
                 GUI.DrawTexture(Centered(area.center, unit * .62f), RouteGlyphs.Arrows[path.Direction(i)]);
             }
         }
@@ -157,7 +161,7 @@ public sealed partial class BeltControls
         float width = Text.CalcSize(label).x + 20;
         var rect = new Rect(Mathf.Clamp(cursor.x + 20, 0, UI.screenWidth - width),
             Mathf.Clamp(cursor.y + 22, 0, UI.screenHeight - 32), width, 30);
-        Widgets.DrawBoxSolidWithOutline(rect, Dark, path.Blocked.HasValue ? Warning : Mint);
+        Widgets.DrawBoxSolidWithOutline(rect, Dark, path.Blocked.HasValue ? Warning : path.Unfinished ? SelectedEdge : Mint);
         Widgets.Label(rect.ContractedBy(4, 0), label);
     }
 
