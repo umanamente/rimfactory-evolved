@@ -67,6 +67,7 @@
   <RFE_Ports_CooledPort>Porta refrigerata</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>In attesa che il deposito venga costruito</RFE_Ports_Waiting>
   <RFE_Ports_Far>Il deposito è troppo lontano. La porta non può raggiungerlo.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Il deposito è troppo lontano</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Le porte verranno collegate dopo la costruzione</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Su richiesta</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Consegne dei coloni e accesso delle macchine</RFE_Ports_Smart>

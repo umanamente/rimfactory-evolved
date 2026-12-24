@@ -69,7 +69,7 @@ internal sealed class Fixture(string root, string folder, Options options, strin
         File.Copy(Path.Combine(folder, "work", "bin", ProbeName + ".dll"), helper);
         CopyTree(harmony, Path.Combine(Game, "Mods", "Harmony"));
         CopyTree(Path.Combine(game, "Data/Core"), Path.Combine(Game, "Data/Core"));
-        foreach (string expansion in options.Promo ? new[] { "Biotech" } : [])
+        foreach (string expansion in options.Promo ? new[] { "Biotech" } : options.Gravship ? ["Odyssey"] : [])
             CopyTree(Path.Combine(game, "Data", expansion), Path.Combine(Game, "Data", expansion));
         if (options.Promo) CopyTree(Path.GetFullPath(Path.Combine(game, "../../workshop/content/294100/2898411376")), Path.Combine(Game, "Mods", "RimFridge"));
         if (Directory.Exists(Path.Combine(game, "vulkan")))
@@ -78,8 +78,9 @@ internal sealed class Fixture(string root, string folder, Options options, strin
             File.Copy(file, Path.Combine(Game, Path.GetFileName(file)));
 
         var request = new RunRequest(Path.GetFileName(folder), options.InitialIssues, version, Profile, dll, hash, Hash(helper),
-            options.Restart ? new RestartPlan(0) : null);
-        if (branch.Length == 0 && options.Revived == null) CreateProfile(request);
+            options.Restart ? new RestartPlan(0) : null)
+            { Active = options.Gravship ? [.. Mods[..2], Packages.Odyssey, .. Mods[2..]] : null };
+        if (branch.Length == 0 && options.Revived == null) CreateProfile(request, request.Active);
         return request;
 
         string InstallDll(string name, string subdir)
@@ -115,7 +116,7 @@ internal sealed class Fixture(string root, string folder, Options options, strin
         var config = Directory.CreateDirectory(Path.Combine(request.Profile, "Config")).FullName;
         new XElement("ModsConfigData", new XElement("version", request.Version),
             new XElement("activeMods", (active ?? Mods).Select(id => new XElement("li", id))),
-            new XElement("knownExpansions")).Save(Path.Combine(config, "ModsConfig.xml"));
+            new XElement("knownExpansions", (active ?? []).Where(id => id == Packages.Odyssey).Select(id => new XElement("li", id)))).Save(Path.Combine(config, "ModsConfig.xml"));
         // Built-in developer autostart loads the sole autostart.rws copy on cold starts.
         new XElement("PrefsData", new XElement("volumeMaster", 0), new XElement("runInBackground", true),
             new XElement("fullscreen", false), new XElement("devMode", active != null || request.Restart != null || request.Pair != null || request.Resume != null),

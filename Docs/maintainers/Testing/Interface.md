@@ -20,6 +20,7 @@ Each invocation creates `artifacts/machine-tests/<run-id>`. The interface suite 
 | en | English | 1920×1080 | 1 | yes |
 | ru | Russian | 1920×1080 | 1 | yes |
 | compact | Russian | 1024×640 | 1 | |
+| compact-en, compact-de | English, German | 1024×640 | 1 | |
 | scaled | English | 1920×1080 | 1.25 | |
 | zh-hans, zh-hant, ko, pt-br | Simplified Chinese, Traditional Chinese, Korean, Brazilian Portuguese | 1600×900 | 1 | |
 | uk, it, fi, fr, de | Ukrainian, Italian, Finnish, French, German | 1600×900 | 1 | |
