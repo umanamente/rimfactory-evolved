@@ -19,7 +19,7 @@ internal static class OutputHauling
     private static bool Prefix(Thing t, bool forced) => forced || !Held(t);
 }
 
-// These two searches choose a candidate before (or instead of) calling
+// These searches choose a candidate before (or instead of) calling
 // HaulToStorageJob. Exclude a held candidate early so the next one can win.
 [HarmonyPatch]
 internal static class OutputHaulSearch
@@ -30,6 +30,12 @@ internal static class OutputHaulSearch
     {
         yield return AccessTools.Method(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.TryOpportunisticJob));
         yield return AccessTools.Method(typeof(JobGiver_Haul), "TryGiveJob");
+
+        // Pick Up And Haul builds its own inventory job and collects nearby stacks.
+        var inventory = AccessTools.TypeByName("PickUpAndHaul.WorkGiver_HaulToInventory");
+        if (inventory == null) yield break;
+        foreach (var name in new[] { "HasJobOnThing", "JobOnThing" })
+            if (AccessTools.DeclaredMethod(inventory, name) is { } search) yield return search;
     }
 
     private static void Prefix(out bool __state)

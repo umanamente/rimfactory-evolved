@@ -53,6 +53,10 @@ public sealed partial class MachineTests
                 "Restored port accepted 5 silver from a new automatic job exactly once");
         }
 
+        // Pick Up And Haul carries the load in the inventory under its own job.
+        private static bool Took(Pawn p, Thing item) => AutoCarry(p, item) ||
+            p.CurJob is { playerForced: false, def.defName: "HaulToInventory" } && p.inventory.innerContainer.Contains(item);
+
         private void Protection()
         {
             Connect(Cell(0, 0));
@@ -85,19 +89,20 @@ public sealed partial class MachineTests
             Mark("held", !steel.IsForbidden(worker) && store.GetStoreSettings().AllowedToAccept(steel),
                 "Free hauler, accepting DSU, no automatic removal of 18 steel in 700 ticks");
             var wood = Supply("WoodLog", 3, Cell(-3, 1));
-            Until(() => AutoCarry(worker, wood), 2000, "AI chose adjacent wood");
+            Until(() => Took(worker, wood), 2000, "AI chose adjacent wood");
             Until(() => Stored("WoodLog") == 3, 2000, "wood delivered");
             Mark("other", Intact(), "AI delivered 3 wood from adjacent cell with protected steel intact");
             hold.SetValue(arm, false);
-            Until(() => AutoCarry(worker, steel), 2000, "same worker picks up unprotected steel");
-            Until(() => transfers.Any(t => t.Actor == worker && t.Incoming && t.Def == "Steel"), 2000, "return of 18");
+            Until(() => Took(worker, steel), 2000, "same worker picks up unprotected steel");
+            Until(() => Stored("Steel") == 18 || transfers.Any(t => t.Actor == worker && t.Incoming && t.Def == "Steel"),
+                2000, "return of 18");
             hold.SetValue(arm, true);
             Until(() => AtCell(output, "Steel") == 18, 500, "reissue after return");
             Mark("released", Intact() && Stored("WoodLog") == 3, "Protection off: AI returned 18 steel, arm reissued it once");
             // Prevent a reissue of the control stack onto the stack we want to observe.
             AccessTools.Property(typeof(Arm), "ExtractionEnabled").SetValue(arm, false);
             var nearby = Supply("Steel", 3, Cell(-3, 0));
-            Until(() => AutoCarry(worker, nearby), 2000, "AI picks up adjacent steel");
+            Until(() => Took(worker, nearby), 2000, "AI picks up adjacent steel");
             Until(() => Stored("Steel") == 3, 2000, "three steel delivered");
             Mark("nearby", Intact() && FrameSteel() == 5, "Same material: 3 steel in DSU, 5 in frame, 18 still protected");
         }
