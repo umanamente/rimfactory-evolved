@@ -30,7 +30,7 @@ RimWorld lets only one worker use a stack at a time. A colonist who is about to 
 
 ## Bills
 
-A machine makes the first bill it can complete. **Do until you have X** stops at a target. **Do forever** can use all ingredients of a colony, so use it with care.
+A machine makes the first bill it can complete. **Do until you have X** stops at a target. Items on belts count toward it, unless the bill counts a single storage area. **Do forever** can use all ingredients of a colony, so use it with care.
 
 ## Power
 

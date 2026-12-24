@@ -1446,4 +1446,11 @@
   <!-- Translators: Generic waiting notice that items are being collected, no specific colonist or quantity
        specified. -->
   <RFE.Pickup.Wait.Unknown>Waiting for the items to be picked up.</RFE.Pickup.Wait.Unknown>
+  <!-- Translators: Checkbox in the mod options. Items on conveyor belts count as stock. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountBeltCargo>Count items on belts</RFE_CountBeltCargo>
+  <!-- Translators: Tooltip of "Count items on belts". "Bills that stop at a target amount" are vanilla
+       "Do until you have X" bills. The resource readout is the vanilla list in the top left corner. A machine
+       limit is the "Activate limit" option with "No zone". Reference: ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountBeltCargoTip>Bills that stop at a target amount count items on belts as stock. The resource readout and machine limits that count all items include them too. Bills that count a single storage area do not.</RFE_CountBeltCargoTip>
 </LanguageData>

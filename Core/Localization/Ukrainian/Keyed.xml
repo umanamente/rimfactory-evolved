@@ -494,4 +494,6 @@
   <RFE.Pickup.Wait.Single>{0} має взяти предмет. Очікування.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>{0} ще користується предметом. Очікування.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Очікування, доки предмети заберуть.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Враховувати предмети на стрічках</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Замовлення, які зупиняються за потрібної кількості, вважають предмети на стрічках частиною запасу. Вони також входять до списку ресурсів і до лімітів машин, які рахують усі предмети. Замовлення, які рахують лише один склад, їх не враховують.</RFE_CountBeltCargoTip>
 </LanguageData>

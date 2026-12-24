@@ -496,4 +496,6 @@
   <RFE.Pickup.Wait.Single>Жду, пока {0} заберёт предмет.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Жду, пока {0} закончит.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Жду, пока заберут нужные предметы.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Учитывать предметы на конвейерах</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Заказы, которые останавливаются при нужном количестве, считают предметы на конвейерах частью запаса. Они также входят в список ресурсов и в лимиты машин, которые считают все предметы. Заказы, которые считают только один склад, их не учитывают.</RFE_CountBeltCargoTip>
 </LanguageData>

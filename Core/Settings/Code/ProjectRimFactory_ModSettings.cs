@@ -102,6 +102,9 @@ namespace ProjectRimFactory.Common
             Widgets.CheckboxLabeled(rect, "PRF_Settings_GeneralOptions_PlaceConveyorCable".Translate(), ref PRF_PlaceConveyorCable);
             list.Gap();
 
+            list.CheckboxLabeled("RFE_CountBeltCargo".Translate(), ref CountBeltCargo, "RFE_CountBeltCargoTip".Translate());
+            list.Gap();
+
 
         }
 
@@ -131,6 +134,7 @@ namespace ProjectRimFactory.Common
         internal static bool AdvancedStorageColors;
         internal static int StockTabWidth = Storage.UI.StockLayout.DefaultWidth;
         public static bool PRF_PlaceConveyorCable = true;
+        internal static bool CountBeltCargo = true;
 
         public override void ExposeData()
         {
@@ -144,6 +148,7 @@ namespace ProjectRimFactory.Common
             Scribe_Values.Look(ref StockTabWidth, "RFE_StockTabWidth", Storage.UI.StockLayout.DefaultWidth);
             SignalDefaults.ExposeData();
             Scribe_Values.Look(ref PRF_PlaceConveyorCable, "PRF_PlaceConveyorCable", true);
+            Scribe_Values.Look(ref CountBeltCargo, "RFE_CountBeltCargo", true);
             PRF_LiteMode_last = PRF_LiteMode;
         }
 
