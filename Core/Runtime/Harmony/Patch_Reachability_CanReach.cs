@@ -7,26 +7,11 @@ namespace ProjectRimFactory.Common.HarmonyPatches;
 
 class Patch_Reachability_CanReach
 {
-    // The caller can distinguish a virtual route from a physical route.
-    private static Thing canReachThing;
-
-    public static bool CanReachThing(Thing thing)
-    {
-        bool result = thing == canReachThing;
-        canReachThing = null;
-        return result;
-    }
-
-    public static void Postfix(IntVec3 start, LocalTargetInfo dest, PathEndMode peMode, TraverseParms traverseParams,
+    public static void Postfix(IntVec3 start, LocalTargetInfo dest, TraverseParms traverseParams,
         ref bool __result, Map ___map)
     {
-        if (dest.Thing is not { def.category: ThingCategory.Item } thing) return;
-        canReachThing = null;
-        if (__result) return;
-
-        if (FindPort(thing, ___map, start, traverseParams) == null) return;
-        canReachThing = thing;
-        __result = true;
+        if (__result || dest.Thing is not { def.category: ThingCategory.Item } thing) return;
+        __result = FindPort(thing, ___map, start, traverseParams) != null;
     }
 
     // A virtual route is only usable if the same item can be issued from a
@@ -34,31 +19,46 @@ class Patch_Reachability_CanReach
     internal static Building_AdvancedStorageUnitIOPort FindPort(Thing item, Map map, IntVec3 start,
         TraverseParms traverseParams)
     {
-        var pawn = traverseParams.pawn;
-        if (pawn?.Faction?.IsPlayer != true) return null;
+        return traverseParams.pawn?.Faction?.IsPlayer == true && StoreOf(item, map) is { } store
+            ? FindPort(store, map, start, traverseParams)
+            : null;
+    }
 
-        var component = PatchStorageUtil.GetPRFMapComponent(map);
-        if (component == null || !item.Spawned || item.Map != map ||
-            !component.ShouldHideItemsAtPos(item.Position) ||
-            item.GetSlotGroup()?.parent is not Building_MassStorageUnit store ||
+    internal static Building_AdvancedStorageUnitIOPort FindPort(Building_MassStorageUnit store, Map map,
+        IntVec3 start, TraverseParms traverseParams)
+    {
+        var pawn = traverseParams.pawn;
+        if (pawn?.Faction?.IsPlayer != true || pawn.Map != map || !store.Spawned || store.Map != map ||
             store.Faction != pawn.Faction || !store.CanReceiveIO || !store.AdvancedIOAllowed ||
-            store.ForbidPawnOutput || store.IsBurning() ||
-            !store.StoredItems.Contains(item)) return null;
+            store.ForbidPawnOutput || store.IsBurning()) return null;
 
         Building_AdvancedStorageUnitIOPort best = null;
         float distance = float.PositiveInfinity;
-        foreach (var port in component.GetAdvancedIOLocations.Values)
+        foreach (var port in PatchStorageUtil.GetPRFMapComponent(map).GetAdvancedIOLocations.Values)
         {
-            if (port.BoundStorageUnit != store || !port.Spawned || port.Map != map ||
-                port.Faction != pawn.Faction || !port.CanGetNewItem || port.IsBurning() ||
-                port.IsForbidden(pawn) || port.Position.IsForbidden(pawn)) continue;
-
+            if (port.BoundStorageUnit != store || !port.CanGetNewItem) continue;
             float candidateDistance = start.DistanceToSquared(port.Position);
             if (candidateDistance >= distance ||
-                !map.reachability.CanReach(start, port.Position, PathEndMode.Touch, traverseParams)) continue;
+                !AdvancedIO_PatchHelper.CanUse(port, pawn, start, traverseParams)) continue;
             distance = candidateDistance;
             best = port;
         }
         return best;
+    }
+
+    // Whether a stored item can only be handed over by a port because the pawn cannot walk to it.
+    internal static bool NeedsPort(Thing item, Pawn pawn)
+    {
+        return StoreOf(item, pawn.Map) != null &&
+               !AdvancedIO_PatchHelper.CanWalkTo(pawn.Map, item.Position, pawn.Position, TraverseParms.For(pawn));
+    }
+
+    private static Building_MassStorageUnit StoreOf(Thing item, Map map)
+    {
+        return item is { Spawned: true } && item.Map == map &&
+               PatchStorageUtil.GetPRFMapComponent(map)?.ShouldHideItemsAtPos(item.Position) == true &&
+               item.GetSlotGroup()?.parent is Building_MassStorageUnit store && store.StoredItems.Contains(item)
+            ? store
+            : null;
     }
 }

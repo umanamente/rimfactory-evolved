@@ -231,8 +231,15 @@ The test then lets hungry colonists eat meals from a storage unit behind walls a
 from an open one, with the mode on and off. The game searches for the food and runs
 the job. The nearest port can be walled in or belong to another unit. An unpowered,
 occupied or forbidden port must not give access. Meals are counted after each case.
-Add `-ports-case=<group>` to run only `reach`, `food`, `near` or `denied`, or several
-of them separated by commas. `ports-jobs.txt` in the profile records jobs and deliveries.
+
+Bills with one and two ingredients follow the same setups. Each bill must finish in one
+job. Other cases cover two ports, a bench beside the port, two stacks of one kind and a
+ready job without the ingredient search. An interrupted job, or a port that loses power
+during one, must not lose stock.
+
+Add `-ports-case=<group>` to run only some groups, separated by commas: `reach`, `food`,
+`near`, `denied`, `bill1`, `bill2`, `ports`, `interrupted` or `bypass`. `ports-jobs.txt`
+in the profile records jobs and deliveries.
 
 ### Storage repair menu
 
