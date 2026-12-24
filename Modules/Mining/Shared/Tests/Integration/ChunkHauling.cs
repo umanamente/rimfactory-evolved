@@ -75,7 +75,7 @@ public sealed partial class MachineTests
         plasma.ForbidOnPlacingDefault = true;
         chunk = Chunk();
         plasma.PRFTryPlaceThing(chunk, cell, map);
-        Check(chunk.IsForbidden(Faction.OfPlayer) && !Marked(chunk), "Forbidden chunk left alone");
+        Check(!chunk.IsForbidden(Faction.OfPlayer) && Marked(chunk), "Chunk marked although other output is forbidden");
         plasma.ForbidOnPlacingDefault = false;
         Clear();
 
