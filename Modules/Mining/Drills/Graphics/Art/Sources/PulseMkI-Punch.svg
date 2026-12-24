@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="352" viewBox="0 0 128 352" stroke-linejoin="round">
+<title>Pulse drill Mk.I · Steel chisel</title>
+<desc>One moving part. The vertical axis is x=64. The guide and bore lip belong to the stationary frame.</desc>
+<defs>
+  <linearGradient id="ram">
+    <stop stop-color="#282733"/><stop offset=".12" stop-color="#525261"/>
+    <stop offset=".24" stop-color="#9799aa"/><stop offset=".34" stop-color="#d6d8e1"/>
+    <stop offset=".43" stop-color="#acacb7"/><stop offset=".68" stop-color="#727484"/>
+    <stop offset=".86" stop-color="#454554"/><stop offset="1" stop-color="#292935"/>
+  </linearGradient>
+  <linearGradient id="trim">
+    <stop stop-color="#555362"/><stop offset=".12" stop-color="#bcc1ce"/>
+    <stop offset=".26" stop-color="#fffdf1"/><stop offset=".48" stop-color="#d9d9df"/>
+    <stop offset=".75" stop-color="#a5a8b3"/><stop offset=".91" stop-color="#646474"/>
+    <stop offset="1" stop-color="#3b3a48"/>
+  </linearGradient>
+  <linearGradient id="face" x2=".95" y2=".26">
+    <stop stop-color="#b6b7c4"/><stop offset=".18" stop-color="#a6a7b4"/>
+    <stop offset=".86" stop-color="#828392"/><stop offset="1" stop-color="#696977"/>
+  </linearGradient>
+  <linearGradient id="cut" x2="0" y2="1">
+    <stop stop-color="#838696"/><stop offset="1" stop-color="#515261"/>
+  </linearGradient>
+</defs>
+<g id="piston">
+  <path d="M20 3H108V209L88 218H40L20 209Z" fill="url(#ram)" stroke="#15131b" stroke-width="6"/>
+  <path d="M45 5H51V203H45ZM83 5H86V203H83Z" fill="#fffdf2" opacity=".48"/>
+  <path d="M21 193L41 199H87L107 193V204L88 211H40L21 204Z" fill="#252330"/>
+</g>
+<g id="shoulder">
+  <path d="M13 202L20 196L40 202H88L108 196L115 202V220L88 230H40L13 220Z" fill="#353442" stroke="#141219" stroke-width="6"/>
+  <path d="M15 201L21 197L40 203H88L107 197L113 201L89 210H39Z" fill="url(#trim)"/>
+  <path d="M17 203L39 211H89L111 203" stroke="#16141c" stroke-width="4" fill="none"/>
+</g>
+<g id="forging">
+  <path d="M6 221L15 213L39 219H89L113 213L122 221V274L118 282L81 338H47L10 282L6 274Z" fill="#383846" stroke="#111016" stroke-width="6"/>
+  <path d="M10 276L38 284H90L118 276L81 337H47Z" fill="#3f3e4b"/>
+  <path d="M38 284H90L78 337H50Z" fill="url(#cut)"/>
+  <path d="M10 276L38 284L50 337H47Z" fill="#585966"/>
+  <path d="M90 284L117 276L81 337H78Z" fill="#30303a"/>
+  <path d="M47 333H81L80 338H48Z" fill="#b5b5c0"/>
+  <path d="M7 221L33 229V278L7 272Z" fill="#777888"/>
+  <path d="M33 228H95V278H33Z" fill="url(#face)"/>
+  <path d="M95 229L121 221V272L95 279Z" fill="#4d4d5e"/>
+  <path d="M33 228H41V277H33ZM89 228H94V277H89Z" fill="#c2c4d3"/>
+  <path d="M7 221L15 214L39 220H89L113 214L121 221L95 230H33Z" fill="url(#trim)"/>
+  <path d="M7 270L33 277H95L121 270L117 279L89 286H39L11 279Z" fill="url(#trim)"/>
+  <path d="M34 229H94M34 277H94" fill="none" stroke="#f4f0e8" stroke-width="3"/>
+</g>
+</svg>

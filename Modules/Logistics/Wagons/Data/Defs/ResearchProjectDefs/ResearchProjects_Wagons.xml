@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>RFE_WagonLogistics</defName>
+    <!-- Translators: Displayed in the research tree under the Logistics category; indicates mobile stockpile
+         tech. -->
+    <label>mobile stockpiles</label>
+    <!-- Translators: Found on the research project description page; describes building a wheeled stockpile that
+         auto‑selects nearby construction supplies. -->
+    <description>Build a wheeled stockpile that selects supplies for nearby construction. Colonists fill it and you choose where to park it.</description>
+    <techLevel>Industrial</techLevel>
+    <baseCost>650</baseCost>
+    <researchViewX>4.5</researchViewX>
+    <researchViewY>2.15</researchViewY>
+    <prerequisites><li>PRF_Crates</li></prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>RFE_WagonNetwork</defName>
+    <!-- Translators: Research label for linking multiple wagons to digital stores, shown in the research tree. -->
+    <label>networked construction wagons</label>
+    <!-- Translators: Appears in the research description; explains coordinating supply runs across the map via
+         networked wagons. -->
+    <description>Link construction wagons to several digital stores and coordinate supply runs across the map.</description>
+    <techLevel>Spacer</techLevel>
+    <baseCost>3500</baseCost>
+    <researchViewX>11</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites><li>RFE_WagonLogistics</li><li>PRF_StorageIO_II</li></prerequisites>
+    <requiredResearchFacilities><li>MultiAnalyzer</li><li>PRF_ResearchTerminal</li></requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>RFE_WagonUpgrades</defName>
+    <!-- Translators: Label for wagon upgrade tech, seen in the research tree under Logistics. -->
+    <label>wagon modernization</label>
+    <!-- Translators: Shown on the research description page; details fitting individual wagons with better cargo
+         beds and drives. -->
+    <description>Fit individual wagons with improved cargo beds, steering, drives, receivers and articulated chassis.</description>
+    <techLevel>Spacer</techLevel>
+    <baseCost>5500</baseCost>
+    <researchViewX>12</researchViewX>
+    <researchViewY>2.35</researchViewY>
+    <prerequisites><li>RFE_WagonLogistics</li><li>PRF_StorageIO_II</li></prerequisites>
+    <requiredResearchFacilities><li>MultiAnalyzer</li><li>PRF_ResearchTerminal</li></requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

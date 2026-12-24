@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.label>automaattiset kaivokset</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Rakenna rakennuksia, jotka voivat poistaa satunnaisia mineraaleja ja kiviä syvältä maasta. Useimmat automaattisen kaivon muodot voivat herättää hyönteismyrkyjen huomion, joten ole varovainen.</PRF_AutonomousMining.description>
+
+  <PRF_AutonomousMining.discoveredLetterTitle>Tietoja: Automaattisten kaivosten esittely</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>Parannetut automaattikaivokset</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Rakenna edistyneempiä automaattikaukoja, jotka toimivat nopeammin, vaikka ne houkuttelisivat silti infektioita samassa määrin.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>Syvän ytimen kaivokset</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Rakennetaan kaksi kehittyneempää kaivinkonetyyppiä. Yksi tuottaa vain resursseja ilman kiveä, toinen mahdollistaa kohdistetun kaivamisen tiettyihin resursseihin. Mikään tier 3 -kaivinkoneista ei houkuttele hyönteiskasvua, sillä ne käyttävät edistynyttä teknologiaa värähtelyn vaimentamiseen.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Olet nyt tutkinut auger-koneen. Tämän avulla olet avannut tason 1 automaattikaukoja.\nTämä kauko kaivaa satunnaisia esineitä ajan myötä, ja se voi aiheuttaa infektioita kuten tavalliset kaivokset.\n\nTaso 2 -kauko on samanlainen laite, mutta nopeampi ja kaivaa terästä ruosteen sijaan.\n\nTaso 3 sisältää kaksi kaukon tyyppiä.\nEnsimmäinen on satunnainen kauko kuten aiemmat sukupolvet, se kaivaa satunnaisia harvinaisia rautamateriaaleja ilman kiven paloja.\nToinen on uusi kauko-tyyppi, jossa voit asettaa tarkalleen haluamasi raudan. Se kaivaa pääasiassa sitä, mutta voi myös löytää roskia ja harvinaisia rautamateriaaleja.\n\nJos haluat ottaa käyttöön epätasapainoisen tilan kaukoille ja avata kaikki modin lisätyt raudat, voit muuttaa sen modin asetuksissa.</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>

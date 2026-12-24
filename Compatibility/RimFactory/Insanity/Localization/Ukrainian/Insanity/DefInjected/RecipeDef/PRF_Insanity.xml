@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArchoMakePsychicInsanityLance.label>виготовити психічний спис божевілля</ArchoMakePsychicInsanityLance.label>
+  <ArchoMakePsychicInsanityLance.description>Виготовити психічний спис божевілля.</ArchoMakePsychicInsanityLance.description>
+  <ArchoMakePsychicInsanityLance.jobString>Виготовлення: психічний спис божевілля.</ArchoMakePsychicInsanityLance.jobString>
+  <ArchoMakePsychicShockLance.label>виготовити психічний шоковий спис</ArchoMakePsychicShockLance.label>
+  <ArchoMakePsychicShockLance.description>Виготовити психічний шоковий спис.</ArchoMakePsychicShockLance.description>
+  <ArchoMakePsychicShockLance.jobString>Виготовлення: психічний шоковий спис.</ArchoMakePsychicShockLance.jobString>
+  <ArchoMakePsychicAnimalPulser.label>виготовити психічний імпульсатор тварин</ArchoMakePsychicAnimalPulser.label>
+  <ArchoMakePsychicAnimalPulser.description>Виготовити психічний імпульсатор тварин.</ArchoMakePsychicAnimalPulser.description>
+  <ArchoMakePsychicAnimalPulser.jobString>Виготовлення: психічний імпульсатор тварин.</ArchoMakePsychicAnimalPulser.jobString>
+  <ArchoMakePsychicSoothePulser.label>виготовити психічний імпульсатор заспокоєння</ArchoMakePsychicSoothePulser.label>
+  <ArchoMakePsychicSoothePulser.description>Виготовити психічний імпульсатор заспокоєння.</ArchoMakePsychicSoothePulser.description>
+  <ArchoMakePsychicSoothePulser.jobString>Виготовлення: психічний імпульсатор заспокоєння.</ArchoMakePsychicSoothePulser.jobString>
+  <ArchoMakePsychicEmanator.label>виготовити психічний випромінювач</ArchoMakePsychicEmanator.label>
+  <ArchoMakePsychicEmanator.description>Виготовити психічний випромінювач.</ArchoMakePsychicEmanator.description>
+  <ArchoMakePsychicEmanator.jobString>Виготовлення: психічний випромінювач.</ArchoMakePsychicEmanator.jobString>
+  <ArchoMakeMechSerumHealer.label>виготовити мех-сироватку зцілення</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>Виготовити мех-сироватку зцілення.</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>Виготовлення: мех-сироватку зцілення.</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>виготовити мех-сироватку воскресіння</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>Виготовити мех-сироватку воскресіння.</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>Виготовлення: мех-сироватку воскресіння.</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakeVanometricPowerCell.label>виготовити ванометричний генератор</ArchoMakeVanometricPowerCell.label>
+  <ArchoMakeVanometricPowerCell.description>Виготовити ванометричний генератор.</ArchoMakeVanometricPowerCell.description>
+  <ArchoMakeVanometricPowerCell.jobString>Виготовлення: ванометричний генератор.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeInfiniteChemreactor.label>виготовити синтезатор хімпалива</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>Виготовити синтезатор хімпалива.</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>Виготовлення: синтезатор хімпалива.</ArchoMakeInfiniteChemreactor.jobString>
+  <PRFFuseXAndYCOmposite.label>зварити X‑ і Y‑композит</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Зробити 40 Z‑композиту, зварюючи 10 X‑композиту та 10 Y‑композиту разом із вольатитом.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Виготовлення Z‑композиту.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>згенерувати EMC (обробка 1 предмета)</MakePaperclips.label>
+  <MakePaperclips.description>Згенерувати EMC, обробляючи 1 предмет (10 для малого обсягу) одразу.</MakePaperclips.description>
+  <MakePaperclips.jobString>Генерація EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>згенерувати EMC (обробка 10 предметів)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Згенерувати EMC, обробляючи 10 предметів (100 для малого обсягу) одразу.</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Генерація EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>згенерувати EMC (обробка 75 предметів)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Згенерувати EMC, обробляючи 75 предметів (750 для малого обсягу) одразу.</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Генерація EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>згенерувати ядро AI-персони з слабких AI-чіпів</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Створити ядро AI-персони, з'єднавши 10 слабких чіпів AI.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Виготовлення ядра AI‑персони.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonPlatform.label>Carro de construcción</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Un depósito móvil impulsado manualmente. Establece objetivos de inventario o deja que el carro seleccione materiales de construcción cercanos para los transportistas.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>Mensajero de construcción</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Un compacto carro de construcción que puede recibir suministros de varias unidades de almacenamiento digitales vinculadas. Puede desplazarse a proyectos automáticamente.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>Caravana de construcción</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Un carro de construcción extendido con chasis más largo y una segunda articulación al actualizarse. Soporta despacho automático y suministro inalámbrico.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>Mejora del carro</RFE_WagonService.label>
+  <RFE_WagonService.description>Entrega los componentes aquí para instalar el módulo seleccionado en un carro de construcción estacionado.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>Carro en tránsito</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Almacenamiento móvil en tránsito. La carga vuelve a estar disponible tras detenerse.</RFE_WagonTransit.description>
+</LanguageData>

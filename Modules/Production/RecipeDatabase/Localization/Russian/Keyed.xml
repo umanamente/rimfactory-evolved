@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase_HelpText>Установите базу данных в зоне доступа к верстаку. Откройте вкладку «Рецепты», выберите рецепт и дождитесь его изучения. Переставьте базу данных в зону подключения сборщика, чтобы передать изученные рецепты. Можно хранить рецепты нескольких верстаков.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeTab_Button_Abort>({0}) Прервать</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>Отменить</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Forget>Забыть</PRF_RecipeTab_Button_Forget>
+  <PRF_RecipeTab_Button_Learn>Изучить</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>Показывать доступные для изучения</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Показывать очередь</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Показывать сохранённые</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>Рецепты</PRF_RecipeTab_TabName>
+  <SALMessage_NoDataDiskFound>Сначала поместите диск с данными рядом.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Добавить рецепт...</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Добавление нового рецепта из близлежащих рабочих столов.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>Отмена задания</SALDataCancelBills>
+  <SAL3_StoredRecipes>Сохраненные рецепты: {0}</SAL3_StoredRecipes></LanguageData>

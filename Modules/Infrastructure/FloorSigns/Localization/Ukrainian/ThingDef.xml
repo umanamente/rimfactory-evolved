@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconExit.description>
+  <PRF_IconFire.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconGears.description>
+  <PRF_IconGun.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Слабко світний люмінесцентний знак, який можна розмістити на підлозі, машинах або інших спорудах.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>знак входу</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>знак виходу</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>жовта стрілка на підлозі</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>червоний хрест на підлозі</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>зелена стрілка на підлозі</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>червона стрілка на підлозі</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>знак колючого дроту</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>знак одягу</PRF_IconClothes.label>
+  <PRF_IconCold.label>знак холоду</PRF_IconCold.label>
+  <PRF_IconDanger.label>знак небезпеки</PRF_IconDanger.label>
+  <PRF_IconExit.label>знак виходу з приміщення</PRF_IconExit.label>
+  <PRF_IconFire.label>знак тепла</PRF_IconFire.label>
+  <PRF_IconGasmask.label>знак протигаза</PRF_IconGasmask.label>
+  <PRF_IconGears.label>знак шестерень</PRF_IconGears.label>
+  <PRF_IconGun.label>знак зброї</PRF_IconGun.label>
+  <PRF_IconHospital.label>знак лікарні</PRF_IconHospital.label>
+  <PRF_IconPower.label>знак електрики</PRF_IconPower.label>
+  <PRF_IconPrison.label>знак в’язниці</PRF_IconPrison.label>
+  <PRF_IconResearch.label>знак досліджень</PRF_IconResearch.label>
+  <PRF_IconSkull.label>знак черепа</PRF_IconSkull.label>
+  <PRF_IconToxic.label>знак токсичної небезпеки</PRF_IconToxic.label>
+</LanguageData>

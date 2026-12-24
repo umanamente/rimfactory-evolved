@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Logistics.Wagons">
+  <Embed From="Graphics/Models/Wagons.mesh" LogicalName="RFE.Wagons.mesh" />
+  <Map From="Graphics/Textures/" To="Textures/Wagons/" />
+</Module>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.ExtraStone">
+  <Map From="Data/Patches/Extra_Stone.xml" To="Patches/Stone_Patches/Extra_Stone.xml" />
+  <Load Version="v1.7" Ordinal="9" Folder="Compatibility/ExtraStone" IfModActive="Kura.ExtraStone" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

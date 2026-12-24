@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Claystone.label>extraire de l’argilite</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Extraction de l’argilite.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Extraction de l’argilite.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>extraire de la diorite</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Extraction de la diorite.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Extraction de la diorite.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Gneiss.label>extraire du gneiss</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Extraction du gneiss.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Extraction du gneiss.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>extraire de la pegmatite</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Extraction de la pegmatite.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Extraction de la pegmatite.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>extraire du quartzite</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Extraction du quartzite.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Extraction du quartzite.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>extraire du schiste</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Extraction du schiste.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Extraction du schiste.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>extraire de la syénite</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Extraction de la syénite.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Extraction de la syénite.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

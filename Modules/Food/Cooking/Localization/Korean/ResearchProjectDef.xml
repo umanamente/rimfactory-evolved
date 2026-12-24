@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_SelfCooking.label>자동 조리</PRF_SelfCooking.label>
+    <PRF_SelfCooking.description>스스로 요리하는 기계를 만듭니다.\n요리사를 대신할 수 있으며, 사소한 일로 정신 이상을 겪지도 않습니다.\n\n자동화의 시작 단계로 적합하며, 간단한 수준의 식사를 만들고 식품과 관련된 추가적인 설비를 지을 수 있습니다.</PRF_SelfCooking.description>
+    
+    <PRF_SelfCookingII.label>개선된 자동 조리</PRF_SelfCookingII.label>
+    <PRF_SelfCookingII.description>연구자들을 볶아서 자동화 설비에 적용할 수있는 발전된 조리 공정을 개발했습니다.</PRF_SelfCookingII.description></LanguageData>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_FuelingMachine.label>maquina de abastecimento</PRF_FuelingMachine.label>
+    <PRF_FuelingMachine.description>Um braço robótico construído em uma estrutura de máquina simples que pode abastecer automaticamente o edifício à sua frente (a célula amarela aponta para a "frente").\n\n (Funciona com edifícios "Comp renováveis")\nTambém é capaz de alimentar morteiros com conchas</PRF_FuelingMachine.description></LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Claystone.label>Tonstein abbauen</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Baut Tonstein ab.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Baut Tonstein ab.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>Diorit abbauen</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Baut Diorit ab.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Baut Diorit ab.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Gneiss.label>Gneis abbauen</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Baut Gneis ab.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Baut Gneis ab.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>Pegmatit abbauen</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Baut Pegmatit ab.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Baut Pegmatit ab.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>Quarzit abbauen</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Baut Quarzit ab.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Baut Quarzit ab.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>Glimmerschiefer abbauen</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Baut Glimmerschiefer ab.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Baut Glimmerschiefer ab.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>Syenit abbauen</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Baut Syenit ab.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Baut Syenit ab.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer.label>автомат для стрижки</PRF_Shearer.label>
+  <PRF_Shearer.description>Станція з промисловими машинками для стрижки, оснащеними датчиками руху. Швидко й автоматично стриже вовну з тварин колонії.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть пострижена тварина.</PRF_Shearer.description>
+  <PRF_Milker.label>доїльний автомат</PRF_Milker.label>
+  <PRF_Milker.description>Станція з трубками, керованими сервоприводами, які знаходять молочні залози для доїння сільськогосподарських тварин.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть видоєна тварина.</PRF_Milker.description>
+  <PRF_GenericAnimalHarvester.label>станція збору продукції Т2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Удосконалена станція з різноманітними інструментами для дбайливого збору всіх видів продукції навіть від екзотичних тварин.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть тварина.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>Животинний збирач Т3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Це розширений животинний збирач, який може збирати широкий спектр продуктів від тварин. Він має передню зону витягування, яку можна збільшити за допомогою підсилювача енергії. Якщо встановлено RimFridge, він охолоджує їжу, щоб уникнути її псування з часом.</PRF_GenericAnimalHarvester_II.description></LanguageData>

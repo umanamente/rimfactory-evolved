@@ -1,0 +1,26 @@
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Xml.Linq;
+using Xunit;
+
+namespace ProjectRimFactory.Tests;
+
+public class AtomicReconstructionTranslationTests
+{
+    [Theory]
+    [InlineData(1, 1, "速度倍数：1（EMC 消耗：1 倍）")]
+    [InlineData(2, 4, "速度倍数：2（EMC 消耗：4 倍）")]
+    [InlineData(20, 400, "速度倍数：20（EMC 消耗：400 倍）")]
+    public void SimplifiedChineseDisplaysTheAlreadyCalculatedConsumptionFactor(
+        int speedFactor, int consumptionFactor, string expected)
+    {
+        var root = typeof(AtomicReconstructionTranslationTests).Assembly.GetCustomAttributes<AssemblyMetadataAttribute>()
+            .Single(a => a.Key == "ModRoot").Value;
+        var catalog = XDocument.Load(Path.Combine(root, "Languages/ChineseSimplified/Keyed/Industry.AtomicReconstructor.xml"));
+        var format = catalog.Root.Elements("AtomicReconstructionTab_Speed").Single().Value;
+
+        Assert.Equal(expected, string.Format(CultureInfo.InvariantCulture, format, speedFactor, consumptionFactor));
+    }
+}

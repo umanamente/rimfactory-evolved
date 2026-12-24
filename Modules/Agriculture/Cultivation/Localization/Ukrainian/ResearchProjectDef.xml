@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutomaticFarmingII.label>покращене автоматизоване землеробство</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>Додаткові вдосконалення автоматизованого сільського господарства значно збільшують врожайність і забезпечують більш ретельний догляд за вашою фермою завдяки покращеним робочим дронам.</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingI.label>автоматизоване землеробство</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>Аграрний дрон – безпілотний літальний апарат, що допомагає оптимізувати сільськогосподарські операції, збільшити врожайність і моніторити ріст культур. Датчики та цифрові можливості зображення надають фермерам більш повну картину їхніх полів.</PRF_AutomaticFarmingI.description>
+
+  <PRF_AutomaticFarmingIII.label>покращена автоматизована сільське господарство</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>З використанням розвинених механітів та покращеного штучного інтелекту, культиватори тепер можуть працювати навіть без дронів або з підсиленою версією дрона. Розпилювачі також працюють швидше.</PRF_AutomaticFarmingIII.description>
+</LanguageData>

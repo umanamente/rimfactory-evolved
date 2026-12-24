@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALGodlyCrafting.label>fabricación S.A.L. suprema</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Después de varias rigurosas horas de investigación, finalmente se puede adquirir la pieza más fina de maquinaria. La fabricación suprema introduce niveles de manufactura desconocidos para la mayoría de la humanidad. Solo las sociedades más avanzadas han alcanzado este milagro de ingeniería, pero ¿a qué costo?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>fabricación autónoma S.A.L. I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Aprende a programar máquinas para que realicen trabajos especializados.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Acerca de: robots de automatización S.A.L.</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Con esta investigación has desbloqueado los robots de automatización S.A.L.\nSon robots colocables que se adjuntan a una mesa de trabajo donde un humano estaría, y luego empezarán a trabajar en esa mesa.\n\nEl nombre "S.A.L" es un tributo al mod SAL original, del cual deriva Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>fabricación autónoma S.A.L. II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Avanza tu comprensión de la programación de máquinas autónomas, permitiéndote hacerlas trabajar más rápido, mejor y con mayor precisión.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>especialización S.A.L.</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Los avances adicionales en la programación de máquinas permitirán que comiences a especializar tus máquinas S.A.L. para desempeñar roles específicos de manera más eficiente.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>arte S.A.L. I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Aprende los caminos del hipercomputing y las redes neuronales, permitiendo que las máquinas creen arte semi-decento adecuado.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>arte S.A.L. II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Combinado con la sobreaceleración, haz que tus redes neuronales reaccionen mucho más rápido, mejorando drásticamente la calidad del arte producido por tus máquinas.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>sobreaceleración autónoma S.A.L. I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Las máquinas S.A.L. generales suelen trabajar demasiado lento y pueden resultar en una producción lenta. Mejorarlas con la capacidad de sobreacelerar sus sistemas operativos dará lugar a velocidades de producción más rápidas al costo de cierta calidad del artículo.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>cocina autónoma S.A.L.</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Aprende cómo dar a los ensambladores automáticos suficiente destreza y precisión para que puedan reemplazar eficientemente a tus chefs.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>sobreaceleración autónoma S.A.L. II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Aumentos en la velocidad de servomotores y en los ordenadores internos de visualización permiten que este fabricante S.A.L. trabaje aún más rápido que antes. Henry Ford estaría orgulloso.</PRF_SALResearchVIII.description>
+</LanguageData>

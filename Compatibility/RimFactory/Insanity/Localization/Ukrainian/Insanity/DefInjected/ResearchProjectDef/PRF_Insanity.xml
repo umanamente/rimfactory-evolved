@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputing.label>Квантові обчислення</PRFQuantumComputing.label>
+  <PRFQuantumComputing.description>Дізнайтеся, як створювати квантові комп’ютери для підтримки досліджень. Це спеціальне пристрій має бути підключено до вашого високотехнологічного робочого столу, щоб продовжити дослідження у цих надзвичайних технологіях.</PRFQuantumComputing.description>
+  <PRFAtomicReconstruction.label>Атомна реконструкція</PRFAtomicReconstruction.label>
+  <PRFAtomicReconstruction.description>Дозволяє колоністам перетворювати EMC на сировину.</PRFAtomicReconstruction.description>
+  <PRFNanoMaterials.label>Наноматеріали</PRFNanoMaterials.label>
+  <PRFNanoMaterials.description>Дозволяє атомному реконструктору створювати X‑Composite та Y‑Composite.</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>Синтез їжі</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>Створюйте продукти харчування, маніпулюючи молекулярною структурою EMC.</PRFEdiblesSynthesis.description>
+  <PRFManufacturablesProduction.label>Виробництво виробних предметів</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>Дозволяє колоністам також перетворювати EMC на предмети у категорії «вироблені».</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>Виробництво AI‑персони</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>Дозволяє колоністам зшивати слабкі ядра AI для створення повного ядра AI‑персони.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Розгортання даних Ordo</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>Квантове пристрій виявило зашифровану радіосигнал, що походить глибоко з планети, передає записи Ordo Historia. Розшифруйте сигнал і шукайте серед записів на сподіваннях розкрити більше технологій.</PRFOrdoDataRummaging.description>
+  <PRFRiemannHypothesis.label>Гіпотеза Рімана</PRFRiemannHypothesis.label>
+  <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, де g — число Грема, а π — функція підрахунку простих чисел.\n\nOrdo Historia, запис {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, остання синхронізація з галактичним ядром 1208YYtp тому</PRFRiemannHypothesis.description>
+  <PRFPVersusNP.label>P проти NP</PRFPVersusNP.label>
+  <PRFPVersusNP.description>Щоб зламати шифрування RSA, вам лише потрібно знайти ліки від раку.\n\nOrdo Historia, запис {490c3481-b420-4cf9-aa6d-88bcfe651cb0}, остання синхронізація з галактичним ядром 1208YYtp тому</PRFPVersusNP.description>
+  <PRFFermiParadox.label>Парадокс Фермі</PRFFermiParadox.label>
+  <PRFFermiParadox.description>Інопланетяни? Які інопланетяни?\n— Цілком невинний механоїд\n\nOrdo Historia, запис {43039413-a9ad-436d-99e1-63ec2cd944e5}, вперше опубліковано в &lt;i&gt;Euterpe Musings&lt;/i&gt; (4256CE).\n\nОстання синхронізація з галактичним ядром 1208YYtp тому</PRFFermiParadox.description>
+  <PRFVanometrics.label>Ванометрика</PRFVanometrics.label>
+  <PRFVanometrics.description>Продукуйте ванометричні енергоблоки, безмежні хіморекреатори та інші будівлі архотехнологічного рівня. Також розблокує виробництво Z‑Composite на атомному реконструкторі.</PRFVanometrics.description>
+  <PRFSimulationHypothesis.label>Архотехнологія</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>Дізнайтеся, як виготовляти компутроній для підвищення інтелекту існуючого ядра AI‑персони.</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>Психічні здібності</PRFPsychics.label>
+  <PRFPsychics.description>Розблокує виробництво психічних предметів.</PRFPsychics.description>
+  <PRFTheoryOfEverything.label>Теорія всього</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>Визначте, як ця симуляція справді працює, взломавши її.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>Незвичайне відчуття охоплює ваших колоністів. Вони припускають, що психічні сигнали можуть походити саме з вашого квантового пристрою. Можливо, він намагається щось сказати…</PRFTheoryOfEverything.researchMods.0.text>
+  <PaperclipProduction.label>Рівняння E=mc²</PaperclipProduction.label>
+  <PaperclipProduction.description>Дізнайтеся повний потенціал рівняння Ейнштейна e=mc². Це дозволить колоністам побудувати Конденсатор енергії, який перетворює сировину на невеликі кубики EMC.</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>Генератор потужності EMC: самовдосконалення</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>Генератор потужності EMC поступово збільшує вироблення потужності за одиницю EMC (до 500 %), якщо не вимкнено або не закінчиться паливо.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>генератор EMC: кугельбліц</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>Генератор потужності EMC: максимальна ефективність підвищена до 1000 %.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>Генератор потужності EMC: маніпуляція квантовим піском</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>Максимальна ефективність генератора EMC збільшується до 2500 %.</PaperclipGeneratorQuantumFoamManipulation.description>
+</LanguageData>

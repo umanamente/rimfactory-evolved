@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>колонна с дронами</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>В красивой несущей колонне спрятаны дроны ({drones}). Они убирают тронный зал или столовую, тушат пожары, заправляют жаровни и уносят предметы с пола.</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>станция дронов для мастерской</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>Небольшая станция для уборки, переноски предметов, работы с выключателями и тушения пожаров. Чем больше заданный радиус, тем выше расход энергии.</PRF_MiniHelper.description>
+
+
+  <PRFDrone.label>дрон</PRFDrone.label>
+  <PRFDrone.description>Небольшой, низколетящий дрон.</PRFDrone.description>
+
+  <PRFDrone.tools.0.label>голова</PRFDrone.tools.0.label>
+</LanguageData>

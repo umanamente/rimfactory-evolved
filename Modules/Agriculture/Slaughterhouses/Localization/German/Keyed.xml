@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Einstellung</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Gib das Schlachtziel dieser Maschine an.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Soll diese Maschine Tiere schlachten?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Sollen verknüpfte Tiere geschlachtet werden?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Sollen trächtige Tiere geschlachtet werden?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Sollen trainierte Tiere geschlachtet werden?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Gib die Anzahl von {0} {1} an, die ohne Schlachtung behalten werden sollen.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>Schlachtet automatisch Tiere, die festgelegte Kriterien wie Alter, Geschlecht oder Gesamtzahl des Bestands erfüllen. Sieh dir für eine vollständig automatisierte Tierhaltung auch den Fleischwolf und die Tierstationen an.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Schlachtung</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>Bei Tod</RFE.Slaughter.Effect>
+  <RFE.Slaughter.Blast>Explosion</RFE.Slaughter.Blast>
+  <RFE.Slaughter.ChanceBlast>Mögliche Explosion</RFE.Slaughter.ChanceBlast>
+  <RFE.Slaughter.Gas>Toxischer Nebel</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Item-Abwürfe</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Zerfall</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Kein Kadaver</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Unknown>? Unbekannt</RFE.Slaughter.Unknown>
+  <RFE.Slaughter.UnknownTip>Ein Mod fügt einen unbekannten Todeseffekt hinzu. Die Kammer kann ihn nicht enthalten. Prüfe das Tier, bevor du Schlachtung erlaubst.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — unbekannter Todeseffekt. Schlachtung könnte unsicher sein, selbst in einer gepanzerten Kammer.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>Die gepanzerte Kammer enthält die Explosion und verhindert Explosionsschäden sowie Feuer.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>Die Explosion tritt außerhalb der Schlachtkammer auf, zerstört sie und gefährdet nahe Objekte und Tiere.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>Die Kammer hält den toxischen Gas fest.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Toxischer Gas wird von der Schlachtkammer aus verbreitet.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>Das Tier kann zusätzliche Gegenstände hinterlassen. Die im Mod festgelegte Wahrscheinlichkeit gilt weiterhin.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>Neue Kreaturen können erscheinen, wenn dieses Tier stirbt.</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>Dieser Effekt kann den Körper zerstören. Die Schlachtkammer liefert möglicherweise keinen Kadaver.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

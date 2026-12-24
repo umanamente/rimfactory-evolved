@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Conditional Insanity add-on help and humorous fictional scientific archives. EMC is the
+       resource, Ordo Historia is a proper Latin name; paperclip lore specifically uses real paperclips. Keep
+       exact numbers, units, codes and rich-text markers. -->
+  <!-- Translators: Mock scientific standard from Ordo Historia, deliberately dry and bureaucratic. OHS
+       identifiers, 1.0 ± 1*10^-8 grams, references and markup are fixed. Here paperclip is a literal office
+       paperclip, not gameplay currency EMC. Dalekanium and Vibranium evoke fictional franchise materials;
+       Unobtainium is the humorous name for an impossible-to-obtain material. Lantz-Foddy is a likely nod to
+       Frank Lantz and Bennett Foddy of Universal Paperclips; retain both surnames. The final word mus is
+       intentionally cut off by the red, bold security-abort message: interrupt the equivalent translated word
+       mid-word so the sudden interruption remains funny. Do not complete the interrupted sentence or explain the
+       joke to players. -->
+  <PaperclipFactory_OrdoText>&lt;b&gt;Ordo Historia Standardization Archive - OHS 15616 - A paperclip used as feedstock for a standard atomic 3d printing device(OHS 6011)&lt;/b&gt;
+Section 1.1 - Physical properties
+- A single paperclip must weigh 1.0 ± 1*10^-8 grams.
+- It can be made out of any form of matter, including exotic matter(OHS 11279) such as Dalekanium, Unobtainium or Vibranium; however, the end product has to exhibit the properties of a metal such that it is pliable, ductile and malleable.
+- Paperclips must have a positive real mass.
+- For instructions about how to manufacture a paperclip, see the Lantz-Foddy method for producing paperclips from matter(OHS 58281)
+- Paperclips mus&lt;color=red&gt;&lt;b&gt;[TRANSMISSION ABORTED - POTENTIAL SECURITY BREACH DETECTED]&lt;/b&gt;&lt;/color&gt;
+</PaperclipFactory_OrdoText>
+  <!-- Translators: Practical Insanity help window. The historical key name says Paperclip but current gameplay
+       resource is EMC. A mass-based production rule of 250 EMC per kilogram, rounded to a whole unit, must stay
+       exact. -->
+  <PaperclipFactory_HelpText>Produces EMC from the combined mass of the input materials. Each kilogram yields 250 EMC, rounded to a whole unit.</PaperclipFactory_HelpText>
+  <!-- Translators: Practical Insanity help. The speed and cost multipliers express a square relationship: double
+       speed means four times the EMC cost per item. Preserve the distinction between elapsed time, item market
+       value, item mass and stuff-based recipes. -->
+  <AtomicReconstructor_HelpText>Supply EMC and power, then select the item to produce. The EMC cost per item scales with the square of the speed multiplier. At ×2 speed, an item costs ×4 EMC. Expensive items generally take longer, and heavier items cost more EMC. Items requiring a specific material cannot be reconstructed.</AtomicReconstructor_HelpText>
+  <!-- Translators: Help text for the EMC Power Generator, describing power output control via fuel consumption
+       and efficiency gains from self‑improvement research; notes reset on shutdown or fuel depletion. -->
+  <PRF_EmcPowerGenerator_HelpText>Produces power from EMC. Adjust fuel consumption per second to change power output. After researching self-improvement, efficiency increases while the generator runs. Switching off or running out of fuel resets efficiency to 100%.</PRF_EmcPowerGenerator_HelpText>
+  <!-- Translators: Practical Insanity help for an EMC duplicator behaving like a compound-interest bank. The
+       resource is EMC, not literal paperclips. The balance grows by 5% per day; keep the formula, exponent and
+       factor 1.05 unchanged in meaning. -->
+  <PRFPaperclipDuplicator_HelpText>Stores and duplicates EMC, increasing the balance by 5% per day. Link a storage unit to deposit or withdraw EMC.\n\nCurrent balance = initial balance × 1.05^days passed.</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

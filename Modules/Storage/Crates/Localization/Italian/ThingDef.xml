@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_WoodCrate_II.label>cassa di legno</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.description>Una grande cassa che può contenere {capacity} pile. Gli oggetti conservati non si deteriorano.</PRF_WoodCrate_II.description>
+  <PRF_SteelCrate_II.label>cassa d'acciaio</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.description>Una grande cassa che può contenere {capacity} pile. Gli oggetti conservati non si deteriorano.</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_I.label>piccola cassa d'acciaio</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>Una piccola cassa d'acciaio che può contenere {capacity} pile. Gli oggetti conservati non si deteriorano.</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>piccola cassa di legno</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>Una piccola e semplice cassa che contiene {capacity} pile. Gli oggetti conservati non si deteriorano.</PRF_WoodCrate_I.description>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!--================================ Misc. ==============================-->
+  <!-- Translators: Tooltip for floor lamp arrows indicating direction or decorative purpose, noting their
+       bioluminescent material origin. -->
+  <Lighting_FloorLampArrow_HelpText>Signs to indicate direction or simply to decorate your factory. They're based on the same sort of bioluminescent material used by insectoids to make glow lamps.</Lighting_FloorLampArrow_HelpText>
+  <!-- Translators: Same as 104 but for the red variant of the floor lamp arrow. -->
+  <Lighting_RedFloorLampArrow_HelpText>Signs to indicate direction or simply to decorate your factory. They're based on the same sort of bioluminescent material used by insectoids to make glow lamps.</Lighting_RedFloorLampArrow_HelpText>
+  <!-- Translators: Same as 104 but for the green variant of the floor lamp arrow. -->
+  <Lighting_GreenFloorLampArrow_HelpText>Signs to indicate direction or simply to decorate your factory. They're based on the same sort of bioluminescent material used by insectoids to make glow lamps.</Lighting_GreenFloorLampArrow_HelpText>
+  <!-- Translators: Same as 104 but for a generic floor lamp sign (X). -->
+  <Lighting_FloorLampX_HelpText>Signs to indicate direction or simply to decorate your factory. They're based on the same sort of bioluminescent material used by insectoids to make glow lamps.</Lighting_FloorLampX_HelpText></LanguageData>

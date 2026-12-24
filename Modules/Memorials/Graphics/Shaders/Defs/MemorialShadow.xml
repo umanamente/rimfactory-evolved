@@ -1,0 +1,23 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_MemorialShadow</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_MemorialShadow.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_MemorialShadow.frag.glsl</fragmentShaderFileName>
+      <blendMode>MultiplyDestination</blendMode>
+      <cullMode>None</cullMode>
+      <depthWrite>false</depthWrite>
+      <stencilEnabled>true</stencilEnabled>
+      <stencilCompare>Greater</stencilCompare>
+      <stencilPassOp>Replace</stencilPassOp>
+      <stencilRef>4</stencilRef>
+      <stencilReadMask>4</stencilReadMask>
+      <stencilWriteMask>4</stencilWriteMask>
+      <renderQueue>3175</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_MemorialShadow</defName>
+    <shaderPath>Map/RFE_MemorialShadow</shaderPath>
+  </ShaderTypeDef>
+</Defs>

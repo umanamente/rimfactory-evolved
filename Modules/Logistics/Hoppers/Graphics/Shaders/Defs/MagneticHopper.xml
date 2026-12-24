@@ -1,0 +1,18 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_MagneticHopper</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_MagneticHopper.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_MagneticHopper.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3159</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_MagneticHopper</defName>
+    <shaderPath>Map/RFE_MagneticHopper</shaderPath>
+  </ShaderTypeDef>
+</Defs>

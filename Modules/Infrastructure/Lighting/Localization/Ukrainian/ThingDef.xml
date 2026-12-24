@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>Потолковий прожектор</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Електричний ліхтар, що освітлює область.\nЦей ліхтар працює як всередині, так і на відкритому повітрі.\nНадається у кольорових варіантах після дослідження кольорового світла.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>Промислова лампа</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Міцна електрична лампа, що освітлює велику площу.\nЦя лампа освітлює величезну область як всередині, так і на відкритому повітрі, щоб підсвітити ваш фабричний зал.\nМожна змінити колір після дослідження кольорового світла.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>Покращена сонячна стінкова лампа</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Індустріальна стінкова лампа, що освітлює область яскраво достатньо для росту рослин, але споживає величезну кількість енергії. Автоматично вимикається вночі.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>Покращена стінкова лампа</PRF_WallLight.label>
+  <PRF_WallLight.description>Електрична стінкова лампа, що освітлює область. Людям потрібне світло, щоб рухатися і працювати на повну швидкість.\n\nЦі лампи відрізняються від інших стінкових ламп: багатосторонні та адаптовані під різні стіни.\nПідходять для маленьких кімнат або інших щільно заповнених просторів.\nМожна змінити колір після дослідження кольорового світла.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Вимкнено під час періоду відпочинку рослин</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

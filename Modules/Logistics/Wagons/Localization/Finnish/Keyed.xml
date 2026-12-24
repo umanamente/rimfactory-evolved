@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonSupply>Kuorma</RFE_WagonSupply>
+  <RFE_WagonNetwork>Yhteydet</RFE_WagonNetwork>
+  <RFE_WagonUpgrades>Moduulit</RFE_WagonUpgrades>
+  <RFE_WagonLoad>Kuorma: {0}/{1}</RFE_WagonLoad>
+  <RFE_WagonMove>Siirrä vaunu</RFE_WagonMove>
+  <RFE_WagonMoveDesc>Valitse pysäköintipaikka. Huoltovaunu odottaa kuormittajia ja kuorman varauksia ennen lähtöä.</RFE_WagonMoveDesc>
+  <RFE_WagonStop>Peru kohde</RFE_WagonStop>
+  <RFE_WagonDrive>Automaattinen lähetys</RFE_WagonDrive>
+  <RFE_WagonDriveDesc>Lähettää huoltovaunun automaattisesti rakennuspaikoille materiaalien kysynnän, matka-ajan ja tallennetun kuorman perusteella. Manuaaliset liikkeet poiskytkevät automaattisen lähetyksen.</RFE_WagonDriveDesc>
+  <RFE_WagonManual>Manuaalinen ajaminen</RFE_WagonManual>
+  <RFE_WagonTravelling>Matkalla kohteeseen {0} · {1}/{2}</RFE_WagonTravelling>
+  <RFE_WagonFuel>Ei riittävästi biopolttoainetta reitille</RFE_WagonFuel>
+  <RFE_WagonRouting>Lasketaan reittiä</RFE_WagonRouting>
+  <RFE_WagonWaiting>Odottaa pääsyä kuormaan</RFE_WagonWaiting>
+  <RFE_WagonNoRoad>Ei saatavilla olevaa reittiä tai pysäköintipaikkaa</RFE_WagonNoRoad>
+  <RFE_WagonFitting>Sovitetaan moduuli</RFE_WagonFitting>
+  <RFE_WagonServiceSpace>Vapauta viereinen ruutu asennusta varten</RFE_WagonServiceSpace>
+  <RFE_WagonEnabled>Uudelleentäyttö</RFE_WagonEnabled>
+  <RFE_WagonAutomatic>Täytä tyhjät paikat automaattisesti</RFE_WagonAutomatic>
+  <RFE_WagonAdvanced>Lisäasetukset</RFE_WagonAdvanced>
+  <RFE_WagonPlans>Piirustukset</RFE_WagonPlans>
+  <RFE_WagonFrames>Runkoja</RFE_WagonFrames>
+  <RFE_WagonRadius>Säde</RFE_WagonRadius>
+  <RFE_WagonSearch>Haku</RFE_WagonSearch>
+  <RFE_WagonMaterial>Materiaali</RFE_WagonMaterial>
+  <RFE_WagonTarget>Tavoite</RFE_WagonTarget>
+  <RFE_WagonMin>Min</RFE_WagonMin>
+  <RFE_WagonMax>Maks</RFE_WagonMax>
+  <RFE_WagonOrder>Prioriteetti</RFE_WagonOrder>
+  <RFE_WagonUnpin>Poista kiinnitys</RFE_WagonUnpin>
+  <RFE_WagonPin>Kiinnitä</RFE_WagonPin>
+  <RFE_WagonExclude>Sulje pois</RFE_WagonExclude>
+  <RFE_WagonAllow>Salli</RFE_WagonAllow>
+  <RFE_WagonPolicy0>Tallennettu kuorma</RFE_WagonPolicy0>
+  <RFE_WagonPolicy1>Lähin ensin</RFE_WagonPolicy1>
+  <RFE_WagonPolicy2>Pienet tehtävät</RFE_WagonPolicy2>
+  <RFE_WagonWireless>Langaton toimitus</RFE_WagonWireless>
+  <RFE_WagonNetworkHelp>Lähteitä kokeillaan järjestyksessä. Varaus pitää näin monta yksikköä kunkin materiaalin varastossa.</RFE_WagonNetworkHelp>
+  <RFE_WagonSource>Varasto</RFE_WagonSource>
+  <RFE_WagonReserve>Varaus</RFE_WagonReserve>
+  <RFE_WagonNoSources>Yhteensopivaa varastoa ei löydy tälle kartalle.</RFE_WagonNoSources>
+  <RFE_WagonLink>Yhdistä</RFE_WagonLink>
+  <RFE_WagonOnline>Yhdistetty</RFE_WagonOnline>
+  <RFE_WagonOffline>Ei yhteyttä</RFE_WagonOffline>
+  <RFE_WagonOff>Pois</RFE_WagonOff>
+  <RFE_WagonSlots>Asennettu {0} · Jono {1}</RFE_WagonSlots>
+  <RFE_WagonResearch>Vaatii huoltovaunujen modernisointitutkimuksen.</RFE_WagonResearch>
+  <RFE_WagonInstall>Jono</RFE_WagonInstall>
+  <RFE_WagonCancel>Peruuta jono</RFE_WagonCancel>
+  <RFE_WagonModuleHold>Kuormapaikka</RFE_WagonModuleHold>
+  <RFE_WagonModuleEngine>Moottori</RFE_WagonModuleEngine>
+  <RFE_WagonModuleJacks>Hydrauliset nosturit</RFE_WagonModuleJacks>
+  <RFE_WagonModuleTank>Polttoainejärjestelmä</RFE_WagonModuleTank>
+  <RFE_WagonModuleTyres>Maastolevyt</RFE_WagonModuleTyres>
+  <RFE_WagonModuleReceiver>Vastaanotin</RFE_WagonModuleReceiver>
+  <RFE_WagonModuleController>Ohjain</RFE_WagonModuleController>
+  <RFE_WagonModuleSteering>Ohjaus</RFE_WagonModuleSteering>
+  <RFE_WagonEffectHold>Lisäkuormapaikkoja</RFE_WagonEffectHold>
+  <RFE_WagonEffectEngine>Nopeampi ajo</RFE_WagonEffectEngine>
+  <RFE_WagonEffectJacks>Nopeampi käyttöönotto</RFE_WagonEffectJacks>
+  <RFE_WagonEffectTank>Useampia soluita per polttoaineen yksikkö</RFE_WagonEffectTank>
+  <RFE_WagonEffectTyres>Alhainen maasto-isku</RFE_WagonEffectTyres>
+  <RFE_WagonEffectReceiver>Lyhyempi siirtoväli</RFE_WagonEffectReceiver>
+  <RFE_WagonEffectController>Yksi lisäsuhde</RFE_WagonEffectController>
+  <RFE_WagonTurn1>Ohjauskulma 45°</RFE_WagonTurn1>
+  <RFE_WagonTurn2>Vastakkaisohjaus akseleilla</RFE_WagonTurn2>
+  <RFE_WagonTurn3>Kääntyminen paikallaan</RFE_WagonTurn3>
+  <RFE_WagonTurn4>Teleskooppinivel</RFE_WagonTurn4>
+  <RFE_WagonReach>Pysäytys</RFE_WagonReach>
+  <RFE_WagonGrade1>Ohjaus</RFE_WagonGrade1>
+  <RFE_WagonGrade2>Kaksi akselia</RFE_WagonGrade2>
+  <RFE_WagonGrade3>Pyörähdys</RFE_WagonGrade3>
+  <RFE_WagonGrade4>Nivel</RFE_WagonGrade4>
+  <RFE_WagonTransitOnly>Vain kulku</RFE_WagonTransitOnly>
+  <RFE_WagonHalt>Pysäytä turvallisesti</RFE_WagonHalt>
+  <RFE_WagonHaltHelp>Pysähdy seuraavaan vapaaseen pysäköintipaikkaan ja poista automaattinen lähetys pois päältä.</RFE_WagonHaltHelp>
+  <RFE_WagonHalting>Etsitään turvallista pysäytystä</RFE_WagonHalting>
+  <RFE_WagonStoppedInTransit>Pysähtynyt matkalla. Valitse uusi kohde tai poista reitti.</RFE_WagonStoppedInTransit>
+  <RFE_WagonNoLink>Ei aktiivista lähdettä. Yhdistä varasto tai sammuta langaton toimitus.</RFE_WagonNoLink>
+  <RFE_WagonFullPins>Korkeamman prioriteetin materiaalit vievät kaikki jäljellä olevat paikat.</RFE_WagonFullPins>
+  <RFE_WagonRetarget>Vaihda kohde</RFE_WagonRetarget>
+  <RFE_WagonRetargetDesc>Valitse uusi pysäköintisolmu. Huoltovaunu suunnittelee uuden reitin liikkeen aikana ja vaihtaa suuntaa ensimmäisellä turvallisella mahdollisuudella.</RFE_WagonRetargetDesc>
+  <RFE_WagonRetargeting>Uudelleensuunnitellaan reitti kohteeseen {0}</RFE_WagonRetargeting>
+  <RFE_WagonModuleClearing>Raivain</RFE_WagonModuleClearing>
+  <RFE_WagonEffectClearing>Raivaa reitiltä sallitut puut</RFE_WagonEffectClearing>
+  <RFE_WagonModuleGateway>Kaksisuuntainen portti</RFE_WagonModuleGateway>
+  <RFE_WagonEffectGateway>Siirtää ylijäämäkuorman linkitettyihin varastoihin</RFE_WagonEffectGateway>
+  <RFE_WagonClearRoad>Raivaa reitti</RFE_WagonClearRoad>
+  <RFE_WagonClearRoadHelp>Kaataa ajon aikana sallittuja luonnonvaraisia puita, jos raivaaminen säästää matka-aikaa. Suojatut, istutetut ja varatut puut jäävät esteiksi.</RFE_WagonClearRoadHelp>
+  <RFE_WagonCutting>Raivaa puuta ruudussa {0}</RFE_WagonCutting>
+  <RFE_WagonSendEnabled>Lähetä resursseja</RFE_WagonSendEnabled>
+  <RFE_WagonSendFilter>Lähtösuodatin</RFE_WagonSendFilter>
+  <RFE_WagonSendQueue>Tulojono: {0}/{1} pinoa</RFE_WagonSendQueue>
+  <RFE_WagonInputSlots>Tulojonon paikat</RFE_WagonInputSlots>
+  <RFE_WagonReleaseSurplus>Vapauta nykyinen ylijäämä</RFE_WagonReleaseSurplus>
+  <RFE_WagonDirectionReceive>Vastaanota</RFE_WagonDirectionReceive>
+  <RFE_WagonDirectionSend>Lähetä</RFE_WagonDirectionSend>
+  <RFE_WagonDirectionBoth>Molemmat</RFE_WagonDirectionBoth>
+  <RFE_WagonLimitSend>Rajoita lähetystä</RFE_WagonLimitSend>
+  <RFE_WagonModuleDroneBay>Rakennuslennokkien telakka</RFE_WagonModuleDroneBay>
+  <RFE_WagonDroneLevel>Lennokkeja: {0} · säde {1}</RFE_WagonDroneLevel>
+  <RFE_WagonDrones>Lennokit</RFE_WagonDrones>
+  <RFE_WagonDronesEnabled>Rakennuslennokit</RFE_WagonDronesEnabled>
+  <RFE_WagonDronesHelp>Lähetä lennokit toimittamaan tältä vaunulta tarvikkeita lähistön rakennustöihin. Kun vaunu saa siirtokäskyn, lennokit hoitavat toimituksensa loppuun ja palaavat ennen lähtöä.</RFE_WagonDronesHelp>
+  <RFE_WagonDroneCounts>Telakassa {0} · Lennossa {1} · Menetetty {2}</RFE_WagonDroneCounts>
+  <RFE_WagonWaitingDrones>Odottaa lennokkien paluuta ennen lähtöä</RFE_WagonWaitingDrones>
+  <RFE_WagonDroneDelivering>Toimittaa rakennusmateriaaleja</RFE_WagonDroneDelivering>
+  <RFE_WagonDroneWaiting>Odottaa turvallista reittiä</RFE_WagonDroneWaiting>
+  <RFE_WagonDroneReturning>Palaa vaunuun</RFE_WagonDroneReturning>
+  <RFE_WagonDroneDocked>Telakassa</RFE_WagonDroneDocked>
+  <RFE_WagonDroneLost>Menetetty lennokki</RFE_WagonDroneLost>
+  <RFE_WagonReplaceDrone>Korvaa menetetty lennokki</RFE_WagonReplaceDrone>
+  <RFE_WagonDroneModuleNeeded>Lataa vaunun kuormatilaan varaamaton lennokkimoduuli korvataksesi menetetyn lennokin.</RFE_WagonDroneModuleNeeded>
+  <RFE_WagonModuleNetworkRefuel>Verkkotankkaus</RFE_WagonModuleNetworkRefuel>
+  <RFE_WagonEffectNetworkRefuel>Tankkaa yhdistetyistä varastoista</RFE_WagonEffectNetworkRefuel>
+</LanguageData>

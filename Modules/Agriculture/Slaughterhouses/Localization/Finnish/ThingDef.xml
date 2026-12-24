@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>kehittynyt teurastamo</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Teurastaa ylimääräiset eläimet automaattisesti lauman kokorajoitusten mukaisesti ja siirtää kokonaiset ruhot valittuun lähtöruutuun. Räjähtävät eläimet, kuten räjähdysantiloopit ja räjähdysrotat, räjähtävät koneen sisällä, vaurioittavat sitä ja pakottavat korjaamaan sen. Tarkista kuoleman vaikutukset teurastusasetuksista.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>panssaroitu teurastamo T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Teurastaa ylimääräiset eläimet automaattisesti lauman kokorajoitusten mukaisesti ja siirtää kokonaiset ruhot valittuun lähtöruutuun. Panssaroitu kammio pidättää räjähdykset ja myrkkypilvet teurastuksen aikana. Tarkista teurastusasetuksista tuntemattomat vaikutukset, jotka saattavat läpäistä suojauksen.</PRF_Slaughterhouse_II.description>
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Claystone.label>видобути глинистий камінь</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Видобуває глинистий камінь.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Видобуває глинистий камінь.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>видобути діорит</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Видобуває діорит.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Видобуває діорит.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Gneiss.label>видобути гнейс</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Видобуває гнейс.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Видобуває гнейс.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>видобути пегматит</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Видобуває пегматит.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Видобуває пегматит.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>видобути кварцит</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Видобуває кварцит.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Видобуває кварцит.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>видобути кристалічний сланець</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Видобуває кристалічний сланець.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Видобуває кристалічний сланець.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>видобути сієніт</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Видобуває сієніт.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Видобуває сієніт.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

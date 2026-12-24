@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1024" height="512" viewBox="0 0 256 128">
+  <title>Steel crates · construction menu</title>
+  <desc>Coarser tread and heavier edges for the two sizes in the Architect dropdown.</desc>
+  <defs>
+    <linearGradient id="metal" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#626366"/>
+      <stop offset=".52" stop-color="#797a7e"/>
+      <stop offset="1" stop-color="#5d5e62"/>
+    </linearGradient>
+    <linearGradient id="lower" x2="0" y2="1">
+      <stop stop-color="#343438"/>
+      <stop offset="1" stop-color="#696a6e"/>
+    </linearGradient>
+    <pattern id="ribs" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#3b3c40" d="M.4 6.9Q1 1 6.7.8Q6.2 6.4.4 6.9ZM7.4 7.9Q13.1 8 13.6 13.9Q8 13.4 7.4 7.9Z"/>
+      <path fill="#aaaeb3" d="M.4 5.8Q.9.3 6.7.1L3 2.3ZM7.4 7.1Q13 7.3 13.6 12.9L11 9.5Z"/>
+    </pattern>
+    <g id="bolt">
+      <circle r="4.6" fill="#333438"/>
+      <circle cy="-.6" r="3.1" fill="#9d9da0"/>
+    </g>
+  </defs>
+  <g id="small" transform="translate(15 31)">
+    <path fill="#0b0b0c" d="M3 0H95Q98 0 98 3V63L94 68H80L78 65H20L18 68H4L0 63V3Q0 0 3 0Z"/>
+    <path fill="url(#metal)" d="M4 4H94V47H4Z"/>
+    <path fill="url(#ribs)" d="M7 7H91V45H7Z"/>
+    <path fill="none" stroke="#a0a1a4" stroke-width="2" d="M5 46V5H93"/>
+    <use xlink:href="#bolt" x="11" y="11"/>
+    <use xlink:href="#bolt" x="87" y="11"/>
+    <use xlink:href="#bolt" x="11" y="40"/>
+    <use xlink:href="#bolt" x="87" y="40"/>
+    <path fill="url(#lower)" d="M4 51H94V61H4Z"/>
+    <path fill="#171719" d="M14 51H30V57H14ZM68 51H84V57H68Z"/>
+    <path fill="#898a8d" d="M14 57H30V59H14ZM68 57H84V59H68Z"/>
+  </g>
+  <g id="large" transform="translate(145 3)">
+    <path fill="#0b0b0c" d="M3 0H90Q93 0 93 3V107L89 113H75L73 108H20L18 113H4L0 107V3Q0 0 3 0Z"/>
+    <path fill="url(#metal)" d="M4 4H89V81H4Z"/>
+    <path fill="url(#ribs)" d="M7 7H86V78H7Z"/>
+    <path fill="none" stroke="#a0a1a4" stroke-width="2" d="M5 80V5H88"/>
+    <use xlink:href="#bolt" x="11" y="11"/>
+    <use xlink:href="#bolt" x="82" y="11"/>
+    <use xlink:href="#bolt" x="11" y="74"/>
+    <use xlink:href="#bolt" x="82" y="74"/>
+    <path fill="url(#lower)" d="M4 85H89V104H4Z"/>
+    <path fill="#171719" d="M14 85H30V94H14ZM63 85H79V94H63Z"/>
+    <path fill="#898a8d" d="M14 94H30V96H14ZM63 94H79V96H63Z"/>
+  </g>
+</svg>

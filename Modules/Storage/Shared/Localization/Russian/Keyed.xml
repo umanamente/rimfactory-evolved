@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Считать стопки</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Считать стопки вместо общего количества предметов этого вида.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>Общее количество стаков: {0}</PRF_TotalStacksNum>
+  <PRFItemsTab>Предметы</PRFItemsTab>
+  <PRFStorageBuildingGainsName>Это хранилище теперь называется {0}.</PRFStorageBuildingGainsName>
+  <PRFItemsTabLabel>Стопки: {0} · Результаты: {1}</PRFItemsTabLabel>
+  <PRFItemsTabLabel_Crate>Стопки: {0}/{1} · Результаты: {2}</PRFItemsTabLabel_Crate>
+  <PRFRenameMassStorageUnitLabel>Переименовать</PRFRenameMassStorageUnitLabel>
+  <PRFRenameMassStorageUnitDesc>Переименовать это здание.</PRFRenameMassStorageUnitDesc>
+  <PRFMassStorageUIThingLabel>{0} стаков</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>{0}/{1} стаков</PRFCrateUIThingLabel>
+  <PRFMassStorageRightClickSelectPawn>Выбрать колониста...</PRFMassStorageRightClickSelectPawn>
+
+  <PRFReorganize>Реорганизация</PRFReorganize>
+  <PRFReorganize_Desc>Перерегистрировать порты ввода-вывода, реорганизовать и переупаковать предметы.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Реорганизация завершена.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Источник предметов</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC в хранилище: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Нет связанного хранилища.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>Связанный блок хранения недоступен для переноса предмета.</PRFBoundStorageUnitNotAvailableForIO>
+  <PRF.Common.ObeysStorageFilters>Учитывать фильтры склада</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Машина выдаёт только предметы, разрешённые фильтром места назначения. Если подходящей клетки нет, продукция остаётся в машине.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFItemsTabLabel_Empty>Сейчас здесь ничего не хранится.</PRFItemsTabLabel_Empty>
+  <RFE_Stock_Resize>Потяните за правый край, чтобы изменить ширину. Двойной щелчок вернёт исходную ширину.</RFE_Stock_Resize>
+  <RFE_Stock_All>Все</RFE_Stock_All>
+  <RFE_Stock_Materials>Материалы</RFE_Stock_Materials>
+  <RFE_Stock_Food>Еда</RFE_Stock_Food>
+  <RFE_Stock_Products>Изделия</RFE_Stock_Products>
+  <RFE_Stock_Medical>Медицина</RFE_Stock_Medical>
+  <RFE_Stock_Gear>Снаряжение</RFE_Stock_Gear>
+  <RFE_Stock_Other>Прочее</RFE_Stock_Other>
+  <RFE_Stock_Stacks>Стопки</RFE_Stock_Stacks>
+  <RFE_Stock_Kinds>Виды</RFE_Stock_Kinds>
+  <RFE_Stock_Units>{0} шт.</RFE_Stock_Units>
+  <RFE_Stock_Available>Доступно {0}</RFE_Stock_Available>
+  <RFE_Stock_Locked>Запрещено {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>Поиск по складу</RFE_Stock_Search>
+  <RFE_Stock_ClearSearch>Очистить поиск</RFE_Stock_ClearSearch>
+  <RFE_Stock_Families>Все подкатегории</RFE_Stock_Families>
+  <RFE_Stock_Most>Больше предметов</RFE_Stock_Most>
+  <RFE_Stock_Least>Меньше предметов</RFE_Stock_Least>
+  <RFE_Stock_Name>По названию</RFE_Stock_Name>
+  <RFE_Stock_StackOrder>Больше стопок</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>Только закреплённые</RFE_Stock_Favorites>
+  <RFE_Stock_Compact>Компактная сетка</RFE_Stock_Compact>
+  <RFE_Stock_Normal>Показать названия</RFE_Stock_Normal>
+  <RFE_Stock_First>В начало</RFE_Stock_First>
+  <RFE_Stock_Last>В конец</RFE_Stock_Last>
+  <RFE_Stock_Previous>На экран выше</RFE_Stock_Previous>
+  <RFE_Stock_Next>На экран ниже</RFE_Stock_Next>
+  <RFE_Stock_Range>{0}–{1} из {2}</RFE_Stock_Range>
+  <RFE_Stock_Pin>Закрепить этот вид</RFE_Stock_Pin>
+  <RFE_Stock_Unpin>Открепить этот вид</RFE_Stock_Unpin>
+  <RFE_Stock_Reset>Сбросить фильтры</RFE_Stock_Reset>
+  <RFE_Stock_Empty>Ничего не найдено</RFE_Stock_Empty>
+  <RFE_Stock_Material>Материал</RFE_Stock_Material>
+  <RFE_Stock_Quality>Качество</RFE_Stock_Quality>
+  <RFE_Stock_AnyMaterial>Все материалы</RFE_Stock_AnyMaterial>
+  <RFE_Stock_AnyQuality>Любое качество</RFE_Stock_AnyQuality>
+  <RFE_Stock_AnySize>Все размеры</RFE_Stock_AnySize>
+  <RFE_Stock_Allowed>Разрешённые</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>Запрещённые</RFE_Stock_Forbidden>
+  <RFE_Stock_Allow>Разрешить</RFE_Stock_Allow>
+  <RFE_Stock_Forbid>Запретить</RFE_Stock_Forbid>
+  <RFE_Stock_Total>Всего</RFE_Stock_Total>
+  <RFE_Stock_Full>Полные стопки</RFE_Stock_Full>
+  <RFE_Stock_Partial>Неполные стопки</RFE_Stock_Partial>
+  <RFE_Stock_Single>Отдельные предметы</RFE_Stock_Single>
+  <RFE_Stock_Instances>Экземпляры</RFE_Stock_Instances>
+  <RFE_Stock_AllStacks>Все стопки</RFE_Stock_AllStacks>
+  <RFE_Stock_Close>Свернуть сведения</RFE_Stock_Close>
+  <RFE_Stock_Back>К складу</RFE_Stock_Back>
+  <RFE_Stock_Actions>Действия поселенцев</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>Нет доступных действий</RFE_Stock_NoOrders>
+  <RFE_Stock_Drop>Выгрузить</RFE_Stock_Drop>
+  <RFE_Stock_Failed>Не удалось выгрузить выбранную стопку.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Не удалось вернуть стопку. Проверьте доступ, фильтр и свободное место в хранилище.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Undo>Отменить</RFE_Stock_Undo>
+  <RFE_Stock_Ejected>Выгружено {0}</RFE_Stock_Ejected>
+  <RFE_Stock_Details>Показать подходящие предметы</RFE_Stock_Details>
+  <RFE_Stock_Durability>Прочность</RFE_Stock_Durability>
+</LanguageData>

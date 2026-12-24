@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Adult>成年</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>正在開採{0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.CountZone>選擇區域</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.EntierMap>不限區域（整張地圖）</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.Female>雌性</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.Male>雄性</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.MustInWall>必須安裝在牆內。</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.None>不限性別</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>自動設備必須面向工作台，並放在操作位置。</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>正在放置{0}。</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>啟用上限</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>選擇統計區域。選擇「不限區域」會統計整張地圖上的物品。</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>上限</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.RaceName>物種</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.StatPlacing>正在放置。待放置：{0}。</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.StatReady>就緒。</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.StatWorking>運作中。[{0} / {1}（{2}%）]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>運作中。</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} 瓦]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>總功耗：\n基礎功耗 [{0}] + 工作速度 [{1}] + 工作範圍 [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} 格</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>目前工作半徑：{0} 格</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>目前工作速度：{0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.Description>增加功耗以提高工作速度。</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>增加功耗以擴大工作範圍。</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>太陽燈（功耗：2000 瓦）</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.TabName>超頻</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>超頻功耗（範圍）：{0} 瓦</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>超頻功耗（速度）：{0} 瓦</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} 瓦</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.Young>幼年</PRF.AutoMachineTool.Young>
+  <PRF.AutoMachineTool.ProductLimitation.Description>產物數量達到上限時停止加工。可以選擇統計區域。請確認產物能放入該區域。</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.Priority>優先順序</PRF.AutoMachineTool.Priority>
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>機器自動禁止取用輸出物品，防止殖民者手動搬走。</PRF.AutoMachineTool.ForbidOutputItemDesc>
+  <PRF.AutoMachineTool.ForbidOutputItemLabel>禁止取用產物</PRF.AutoMachineTool.ForbidOutputItemLabel>
+  <PRF.AutoMachineTool.OutputDirection>輸出目的地。[{0}]</PRF.AutoMachineTool.OutputDirection>
+  <PRF.AutoMachineTool.OutputDirection.E>東</PRF.AutoMachineTool.OutputDirection.E>
+  <PRF.AutoMachineTool.OutputDirection.N>北</PRF.AutoMachineTool.OutputDirection.N>
+  <PRF.AutoMachineTool.OutputDirection.NE>東北</PRF.AutoMachineTool.OutputDirection.NE>
+  <PRF.AutoMachineTool.OutputDirection.NW>西北</PRF.AutoMachineTool.OutputDirection.NW>
+  <PRF.AutoMachineTool.OutputDirection.S>南</PRF.AutoMachineTool.OutputDirection.S>
+  <PRF.AutoMachineTool.OutputDirection.SE>東南</PRF.AutoMachineTool.OutputDirection.SE>
+  <PRF.AutoMachineTool.OutputDirection.SW>西南</PRF.AutoMachineTool.OutputDirection.SW>
+  <PRF.AutoMachineTool.OutputDirection.W>西</PRF.AutoMachineTool.OutputDirection.W>
+  <PRF.AutoMachineTool.OutputDirectionE>東</PRF.AutoMachineTool.OutputDirectionE>
+  <PRF.AutoMachineTool.OutputDirectionN>北</PRF.AutoMachineTool.OutputDirectionN>
+  <PRF.AutoMachineTool.OutputDirectionNE>東北</PRF.AutoMachineTool.OutputDirectionNE>
+  <PRF.AutoMachineTool.OutputDirectionNW>西北</PRF.AutoMachineTool.OutputDirectionNW>
+  <PRF.AutoMachineTool.OutputDirectionS>南</PRF.AutoMachineTool.OutputDirectionS>
+  <PRF.AutoMachineTool.OutputDirectionSE>東南</PRF.AutoMachineTool.OutputDirectionSE>
+  <PRF.AutoMachineTool.OutputDirectionSW>西南</PRF.AutoMachineTool.OutputDirectionSW>
+  <PRF.AutoMachineTool.OutputDirectionW>西</PRF.AutoMachineTool.OutputDirectionW>
+  <PRF.AutoMachineTool.SelectOutputDirectionDesc>指定產物輸出目的地。產物將放入輸出區，若有重疊且允許該產物的庫存區，則放入該庫存區。</PRF.AutoMachineTool.SelectOutputDirectionDesc>
+  <PRF.AutoMachineTool.StatPaused>已暫停。[{0} / {1}（{2} %）]</PRF.AutoMachineTool.StatPaused>
+  <PRF.AutoMachineTool.WaitingForBench>等待工作臺。</PRF.AutoMachineTool.WaitingForBench>
+
+<PRFHelp>信息</PRFHelp>
+  <PRFHelpDesc>查看有關此對象的信息。</PRFHelpDesc>
+  <PRFViewOrdo> Ordo歷史記錄：{0} </PRFViewOrdo>
+  <CultivatorTools_Cultivator_HelpText>如果給定能量，耕種機將自動工作。他將在生長地區播種和收穫農作物，並將其帶入相鄰的房間。如果您還安裝了SeedsPlease mod，則耕種機要求將種子放在其旁邊進行播種。</CultivatorTools_Cultivator_HelpText>
+  <CargoPlatform_HelpText>裝載平台的功能與其他任何存儲設備一樣，但是放置在其中的所有元素都移動到中間單元，幾乎提供了無限的容量\n為防止在重載的貨物平台上出現明顯的滯後，請在“項目”選項卡上顯示該項目»僅顯示前500個位置。但是，您可以使用搜索欄搜索所需的項目\n 注意：要輸出到帶有“工業輸送帶” mod的貨箱和裝載平台，請記住在最後使用滾輪推頭。</CargoPlatform_HelpText>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>工作範圍：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>範圍形狀：{0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>可以手動變更範圍形狀。</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>速度：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>配方匯入範圍：{0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>工作範圍：{0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>每 {0} 刻運作一次</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_DescriptionPeriodMinutes>{0} 分鐘</PRF_DescriptionPeriodMinutes>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>初始無人機數量：{0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>無人機上限：{0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>工作範圍：{0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>休眠時段：{0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>工作類型：</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>品質：{0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>速度倍率：{0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>技能等級（受研究進度限制）：</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>技能取決於研究進度</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>最高技能等級（取決於研究進度）：</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>基礎技能：</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRFNoDesc>沒有描述.</PRFNoDesc>
+  
+  <PRF_TimeLeftToDisintegrate>分解前的剩餘時間: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_DisintegrationMessage>{0} 分解了.</PRF_DisintegrationMessage>
+  <PRFDepositWithdraw>轉入/取出</PRFDepositWithdraw>
+  <PRFDepositWithdrawMode>模式:</PRFDepositWithdrawMode>
+  <PRFDeposit>轉入</PRFDeposit>
+  <PRFWithdraw>取出</PRFWithdraw>
+  <PRFAmount>數量</PRFAmount>
+  <PRFInputInvalid>無效的輸入.</PRFInputInvalid>
+  <PRF.Common.OutputToStockpile>使用整個庫存區</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>允許機器將產物放入目標庫存區的任意可用格子。</PRF.Common.OutputToStockpileDesc>
+  <PRFBlockedBy>被{0}阻擋</PRFBlockedBy>
+  <PRFPawnAccessDesc>殖民者存取權限</PRFPawnAccessDesc>
+  <PRFPawnAccessLabel>殖民者存取</PRFPawnAccessLabel>
+  <PRFSettingsTab>設定</PRFSettingsTab>
+  <PRF_ChangeColorGizmo>顏色（{0}）</PRF_ChangeColorGizmo>
+  <PRF_CouldNotPlaceThing>找不到可放置{0}的位置。</PRF_CouldNotPlaceThing>
+  <PRF_DescriptionUpdate_CanMine>可開採：\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_DropThing>卸下{0}</PRF_DropThing>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;輸出設定：&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;加工上限：&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_Magenta>洋紅色</PRF_Magenta>
+  <PRF_MakeStockpileZoneLabel>建立儲存區</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>有 {0}% 的機率額外產出：\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>機率：</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>有 {0}% 的機率替換為：\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_NaturalWall_denied>必須安裝在天然岩壁或磨平的岩壁中。</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_SettingsITab_TipSignal_RotInputRange>順時針旋轉輸入範圍</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_SettingsTab_RangeType_CircleRange>圓形</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>朝向前方的矩形</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>切換範圍形狀</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_RectRange>置中方形</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_Toggle_ForbidOnPlacement>禁止取用產物</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>放置物品時自動將其標記為禁用。</PRF_Toggle_ForbidOnPlacementDesc>
+  <PRF_Warm_White>暖白色</PRF_Warm_White>
+  <PRF_None>無</PRF_None>
+  <PRF_Blue>藍色</PRF_Blue>
+  <PRF_Cool_White>冷白色</PRF_Cool_White>
+  <PRF_Cyan>青色</PRF_Cyan>
+  <PRF_Green>綠色</PRF_Green>
+  <PRF_Red>紅色</PRF_Red>
+  <PRF_Yellow>黃色</PRF_Yellow>
+  <PRFOutputItems>輸出物品</PRFOutputItems>
+  <PRF_Default_Tag>{0}（預設）</PRF_Default_Tag>
+  <SearchingForIngredients>尋找配料...</SearchingForIngredients>
+  <AdjustDirection_Output>調整輸出方向</AdjustDirection_Output>
+  <AssemblerIdle>空閒</AssemblerIdle>
+
+
+  <!--Mod settings-->
+  <ProjectRimFactoryModName>邊緣工廠</ProjectRimFactoryModName>
+
+  <AssemblerNoBills>等待指令</AssemblerNoBills>
+  <PRF_CantCreateStockpile>無法建立儲存區（沒有空格）。</PRF_CantCreateStockpile>
+  <PRF_OutputBufferWarning>輸出暫存區已滿</PRF_OutputBufferWarning>
+  <SwitchedOff>已關閉</SwitchedOff>
+  <PRF.Common.ForbidOnPlacingDefault>放置時設為禁用</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>啟用後，機器放置產物時會自動將其設為禁用。</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>重新啟動 RimWorld 以套用設定？</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>選擇</PRF.Settings.Select>
+  <PRF_Settings_C_Lite_Header>切換 PRF 精簡模式</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>PRF 精簡模式</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>啟用 PRF 精簡模式後，停用生產機器，保留物流和儲存設備。\n\n適合搭配其他自動化模組使用，例如 VEF: Mechanoids。</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>相容性修補</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>啟用進階 I/O 連接埠的路徑修補</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>啟用此修補後，即使到數位儲存單元的路徑被擋住，角色仍能透過進階 I/O 連接埠取用其中的物品。\n\n此修補預設關閉，某些情況下可能造成短暫的效能下降。\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>模糊物品搜索</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>在儲存物品清單中使用模糊搜尋。關閉後，只找名稱包含輸入文字的物品。</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>一般選項</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>為輸送帶自動鋪設電纜</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>建造輸送帶時自動鋪設電纜。</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;變更設定後&lt;b&gt;&lt;i&gt;&lt;color=red&gt;需要重新啟動遊戲&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>變更設定後，關閉此選單時 RimWorld 會自動重新啟動。</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>組裝機設定</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.TurnOffSwapTexture.Label>停用材質切換效果</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>建築運作時不再切換至運作中的材質。</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>隱藏運作狀態</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>隱藏機器上方顯示運作狀態的文字。</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>停用配方的聲光效果</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>關閉機器運作時的音效及動畫效果，例如烹調時上方顯示的食材粒子。</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.recipeDB.Label>自訂配方資料庫範圍</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>勾選後可使用右側滑桿調整範圍。</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.StorageMessage>儲存設定</PRF.Settings.StorageMessage>
+  <PRF.Settings.TurnOffStorageDefault.Label>停用預設儲存限制</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>啟用此設定後，儲物箱等儲存設施預設可接受任何物品。</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>拆除數位儲存單元時保留物品</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>啟用後，手動拆除數位儲存單元時，裡面的物品會掉到地上。</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>自訂數位儲存單元容量</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>勾選後可使用右側滑桿調整容量。</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.OtherMessage>其他設定</PRF.Settings.OtherMessage>
+  <PRF.Settings.TurnOffHelpButton.Label>隱藏「說明」按鈕</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>啟用後，選取 PRF 機器時底部不會出現「說明」按鈕。</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>取消部分選單分組</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>將建築選單中的部分群組拆成獨立項目。</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>關閉一級熔爐的燃料消耗</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>一級熔爐無需燃料即可運作。</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>停用一、二級採礦機引發的蟲災</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>一、二級自動採礦機不再引來蟲族。\n\n大量使用這些採礦機時，這項變更可能影響遊戲平衡。</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>採礦機可開採各類礦石</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>各級採礦機都能無視原有的礦種限制。\n\n任何列為礦石的資源都可不斷開採，可能影響遊戲平衡。</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>將封存儲存單元計入殖民地財富</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>啟用後，封存儲存單元中的物品會計入殖民地財富。</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+  <PRF.Settings.TurnOffCoalGen.Desc>關閉煤炭的自然生成。</PRF.Settings.TurnOffCoalGen.Desc>
+  <PRF.Settings.TurnOffCoalGen.Label>關閉煤炭自然生成</PRF.Settings.TurnOffCoalGen.Label>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>開啟脈沖發光效果。</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>開啟脈沖發光效果</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+
+  <RFE_Group_Title>機器群組</RFE_Group_Title>
+  <RFE_Group_Type>機器類型</RFE_Group_Type>
+  <RFE_Group_Groups>本地圖的群組</RFE_Group_Groups>
+  <RFE_Group_GroupCounts>{0} 臺機器 · {1} 項工作</RFE_Group_GroupCounts>
+  <RFE_Group_NewGroup>新建群組</RFE_Group_NewGroup>
+  <RFE_Group_FreeCount>未分組機器（{0}）</RFE_Group_FreeCount>
+  <RFE_Group_Devices>機器</RFE_Group_Devices>
+  <RFE_Group_DevicesCount>機器（{0}）</RFE_Group_DevicesCount>
+  <RFE_Group_AddDevices>添加機器</RFE_Group_AddDevices>
+  <RFE_Group_MergeGroups>合并群組</RFE_Group_MergeGroups>
+  <RFE_Group_Manage>管理</RFE_Group_Manage>
+  <RFE_Group_Pause>暫停群組</RFE_Group_Pause>
+  <RFE_Group_Resume>恢復群組</RFE_Group_Resume>
+  <RFE_Group_Jobs>工作</RFE_Group_Jobs>
+  <RFE_Group_WorkingDevices>運行中的機器</RFE_Group_WorkingDevices>
+  <RFE_Group_StartedCycles>進行中的周期</RFE_Group_StartedCycles>
+  <RFE_Group_Queue>共享工作隊列</RFE_Group_Queue>
+  <RFE_Group_Shared>共享重復次數</RFE_Group_Shared>
+  <RFE_Group_Individual>各自重復次數</RFE_Group_Individual>
+  <RFE_Group_EmptyQueue>隊列為空。</RFE_Group_EmptyQueue>
+  <RFE_Group_AddJob>添加工作</RFE_Group_AddJob>
+  <RFE_Group_QueueTip>更改將套用至群組內所有機器。</RFE_Group_QueueTip>
+  <RFE_Group_Position>優先級 {0}</RFE_Group_Position>
+  <RFE_Group_RunningCount>進行中：{0}</RFE_Group_RunningCount>
+  <RFE_Group_AvailableCount>{0}/{1} 臺可用</RFE_Group_AvailableCount>
+  <RFE_Group_Configure>配置工作</RFE_Group_Configure>
+  <RFE_Group_DeleteJob>移除工作</RFE_Group_DeleteJob>
+  <RFE_Group_ConfirmDeleteJob>從群組隊列中移除此工作？進行中的生產周期會完成。</RFE_Group_ConfirmDeleteJob>
+  <RFE_Group_NoRecipes>當前沒有可用配方。</RFE_Group_NoRecipes>
+  <RFE_Group_MemberList>群組內機器</RFE_Group_MemberList>
+  <RFE_Group_SelectMap>選擇地圖上的全部機器</RFE_Group_SelectMap>
+  <RFE_Group_Selected>已選擇：{0}</RFE_Group_Selected>
+  <RFE_Group_Transfer>轉移機器</RFE_Group_Transfer>
+  <RFE_Group_Leave>移出機器</RFE_Group_Leave>
+  <RFE_Group_Locate>定位</RFE_Group_Locate>
+  <RFE_Group_Working>運行中</RFE_Group_Working>
+  <RFE_Group_Waiting>等待中</RFE_Group_Waiting>
+  <RFE_Group_Off>無電力</RFE_Group_Off>
+  <RFE_Group_Uninstalled>已卸載</RFE_Group_Uninstalled>
+  <RFE_Group_JobsCount>工作：{0}</RFE_Group_JobsCount>
+  <RFE_Group_FreeDevices>未分組機器</RFE_Group_FreeDevices>
+  <RFE_Group_Name>名稱</RFE_Group_Name>
+  <RFE_Group_NoFree>沒有相容的未分組機器。</RFE_Group_NoFree>
+  <RFE_Group_Join>加入群組</RFE_Group_Join>
+  <RFE_Group_Continue>繼續</RFE_Group_Continue>
+  <RFE_Group_Back>返回</RFE_Group_Back>
+  <RFE_Group_JoinExisting>加入現有群組</RFE_Group_JoinExisting>
+  <RFE_Group_Adjacent>相鄰群組</RFE_Group_Adjacent>
+  <RFE_Group_MergeTip>選擇完整的群組。合并前將比較其隊列。</RFE_Group_MergeTip>
+  <RFE_Group_Destination>目標群組</RFE_Group_Destination>
+  <RFE_Group_Compare>比較工作隊列</RFE_Group_Compare>
+  <RFE_Group_TransferTip>選擇目標群組。其他機器將留在原群組。</RFE_Group_TransferTip>
+  <RFE_Group_SplitNew>創建獨立群組</RFE_Group_SplitNew>
+  <RFE_Group_Save>保存</RFE_Group_Save>
+  <RFE_Group_Dissolve>解散群組</RFE_Group_Dissolve>
+  <RFE_Group_DissolveTip>所有成員將獨立運行。套用前請分配剩余工作。</RFE_Group_DissolveTip>
+  <RFE_Group_ConfirmEmptyDissolve>移除空群組及其保存的隊列？</RFE_Group_ConfirmEmptyDissolve>
+  <RFE_Group_Allocation>分配剩余工作</RFE_Group_Allocation>
+  <RFE_Group_Review>檢查結果</RFE_Group_Review>
+  <RFE_Group_PlanSummary>來源：{0} · 機器：{1}</RFE_Group_PlanSummary>
+  <RFE_Group_Sources>來源隊列</RFE_Group_Sources>
+  <RFE_Group_PartOfGroup>轉移 {0}/{1} 臺</RFE_Group_PartOfGroup>
+  <RFE_Group_AllocationTip>選擇要轉移的未開始周期。已開始周期隨機器轉移，剩余配額留在原群組。</RFE_Group_AllocationTip>
+  <RFE_Group_FutureAvailable>未開始的周期：{0}</RFE_Group_FutureAvailable>
+  <RFE_Group_MovingRunning>轉移的已開始周期：{0}</RFE_Group_MovingRunning>
+  <RFE_Group_AnalysisSummary>結果工作：{0} · 不同配置：{1}</RFE_Group_AnalysisSummary>
+  <RFE_Group_Unique>新工作</RFE_Group_Unique>
+  <RFE_Group_Equivalent>相同</RFE_Group_Equivalent>
+  <RFE_Group_Conflict>不同設定</RFE_Group_Conflict>
+  <RFE_Group_Excluded>已排除</RFE_Group_Excluded>
+  <RFE_Group_KeepSeparate>保留不同版本</RFE_Group_KeepSeparate>
+  <RFE_Group_UseSource>使用 {0}</RFE_Group_UseSource>
+  <RFE_Group_Maximum>最大值</RFE_Group_Maximum>
+  <RFE_Group_Custom>自定義值</RFE_Group_Custom>
+  <RFE_Group_Exclude>排除后續生產</RFE_Group_Exclude>
+  <RFE_Group_Keep>保留工作</RFE_Group_Keep>
+  <RFE_Group_Sum>合計剩余配額</RFE_Group_Sum>
+  <RFE_Group_MaxStock>最大庫存目標</RFE_Group_MaxStock>
+  <RFE_Group_Collapse>合并相同工作</RFE_Group_Collapse>
+  <RFE_Group_CompareParameters>比較參數</RFE_Group_CompareParameters>
+  <RFE_Group_Differences>顯示差異</RFE_Group_Differences>
+  <RFE_Group_AllFields>顯示所有字段</RFE_Group_AllFields>
+  <RFE_Group_ActiveSummary>已分配的進行中周期：{0} · 單獨完成：{1}</RFE_Group_ActiveSummary>
+  <RFE_Group_ResultDetails>結果詳情</RFE_Group_ResultDetails>
+  <RFE_Group_Quantity>數量</RFE_Group_Quantity>
+  <RFE_Group_IndividualAllocation>每臺機器的剩余重復次數</RFE_Group_IndividualAllocation>
+  <RFE_Group_Cancel>取消</RFE_Group_Cancel>
+  <RFE_Group_ExcludedCount>排除的來源工作：{0}</RFE_Group_ExcludedCount>
+  <RFE_Group_PreserveCycles>進行中的周期會完成。</RFE_Group_PreserveCycles>
+  <RFE_Group_Apply>套用更改</RFE_Group_Apply>
+  <RFE_Group_ConfirmExcluded>從后續隊列排除 {0} 個來源工作？當前周期會完成。</RFE_Group_ConfirmExcluded>
+  <RFE_Group_PlanChanged>機器或工作已更改。請重新打開比較窗口以更新方案。</RFE_Group_PlanChanged>
+  <RFE_Group_WholeMap>全地圖</RFE_Group_WholeMap>
+  <RFE_Group_Mode>重復模式</RFE_Group_Mode>
+  <RFE_Group_Ingredients>允許的原料</RFE_Group_Ingredients>
+  <RFE_Group_IngredientQuality>原料品質</RFE_Group_IngredientQuality>
+  <RFE_Group_Condition>原料耐久度</RFE_Group_Condition>
+  <RFE_Group_SpecialFilters>特殊篩選器</RFE_Group_SpecialFilters>
+  <RFE_Group_SearchRadius>搜索半徑</RFE_Group_SearchRadius>
+  <RFE_Group_Worker>工作者限制</RFE_Group_Worker>
+  <RFE_Group_AnyWorker>任意</RFE_Group_AnyWorker>
+  <RFE_Group_Paused>工作已暫停</RFE_Group_Paused>
+  <RFE_Group_Yes>是</RFE_Group_Yes>
+  <RFE_Group_No>否</RFE_Group_No>
+  <RFE_Group_Style>風格</RFE_Group_Style>
+  <RFE_Group_Default>預設</RFE_Group_Default>
+  <RFE_Group_Output>產物輸出</RFE_Group_Output>
+  <RFE_Group_CountStock>庫存統計區</RFE_Group_CountStock>
+  <RFE_Group_ProductQuality>產物品質和耐久度</RFE_Group_ProductQuality>
+  <RFE_Group_StockPolicy>庫存策略</RFE_Group_StockPolicy>
+  <RFE_Group_PauseSatisfied>滿足目標時暫停</RFE_Group_PauseSatisfied>
+  <RFE_Group_ProductRules>產物規則</RFE_Group_ProductRules>
+  <RFE_Group_Equipped>已裝備</RFE_Group_Equipped>
+  <RFE_Group_Tainted>被污染</RFE_Group_Tainted>
+  <RFE_Group_AllowedStuff>僅限允許的材料</RFE_Group_AllowedStuff>
+  <RFE_Group_Broken>故障</RFE_Group_Broken>
+  <RFE_Group_JobName>工作名稱</RFE_Group_JobName>
+  <RFE_Group_MentalBreakChance>精神崩潰概率</RFE_Group_MentalBreakChance>
+  <RFE_Group_WorkerRules>工作者類型限制</RFE_Group_WorkerRules>
+  <RFE_Group_Slaves>僅奴隸</RFE_Group_Slaves>
+  <RFE_Group_Mechs>僅機械體</RFE_Group_Mechs>
+  <RFE_Group_NoMechs>僅非機械體</RFE_Group_NoMechs>
+  <RFE_Group_GlobalStyle>全局風格</RFE_Group_GlobalStyle>
+  <RFE_Group_Variant>外觀樣式</RFE_Group_Variant>
+  <RFE_Group_Precept>戒律</RFE_Group_Precept>
+  <RFE_Group_Xenogerm>異種胚芽</RFE_Group_Xenogerm>
+  <RFE_Group_ClearInvalidLinks>重置無效的庫存連接</RFE_Group_ClearInvalidLinks>
+  <RFE_Group_InvalidLinks>套用前請處理不可用的庫存區連接。</RFE_Group_InvalidLinks>
+  <RFE_Group_ApplyFailed>無法套用群組變更。</RFE_Group_ApplyFailed>
+
+  <RFE_MachineSettings_Group>工作清單群組</RFE_MachineSettings_Group>
+  <RFE_MachineSettings_Copy>複製設定</RFE_MachineSettings_Copy>
+  <RFE_MachineSettings_CopyTip>複製所有可轉移設定。右鍵點擊可選擇要複製的設定。</RFE_MachineSettings_CopyTip>
+  <RFE_MachineSettings_Paste>粘貼設定</RFE_MachineSettings_Paste>
+  <RFE_MachineSettings_PasteTip>將複製的設定套用至選定機器。右鍵點擊可選擇類別或追加工作。</RFE_MachineSettings_PasteTip>
+  <RFE_MachineSettings_GroupTip>管理同類型機器的共享工作清單隊列。</RFE_MachineSettings_GroupTip>
+  <RFE_MachineSettings_GroupName>{0}（{1}）</RFE_MachineSettings_GroupName>
+  <RFE_MachineSettings_Buffer>剪貼板：{0} — {1}</RFE_MachineSettings_Buffer>
+  <RFE_MachineSettings_Empty>尚未複製機器設定。</RFE_MachineSettings_Empty>
+  <RFE_MachineSettings_Advanced>選擇設定…</RFE_MachineSettings_Advanced>
+  <RFE_MachineSettings_Only>僅：{0}</RFE_MachineSettings_Only>
+  <RFE_MachineSettings_NoSettings>所選來源沒有此設定類別。</RFE_MachineSettings_NoSettings>
+  <RFE_MachineSettings_Manage>管理群組…</RFE_MachineSettings_Manage>
+  <RFE_MachineSettings_Copied>已複製 {0} 的設定。</RFE_MachineSettings_Copied>
+  <RFE_MachineSettings_Pasted>設定已套用至 {0} 臺機器。跳過不相容設定或工作：{1}。</RFE_MachineSettings_Pasted>
+  <RFE_MachineSettings_NoTargets>尚未選擇相容機器。</RFE_MachineSettings_NoTargets>
+  <RFE_MachineSettings_ConfirmPaste>向選定的 {0} 臺機器套用相容設定？可能替換其整個群組的現有工作清單。不可用的設定與配方將被跳過。</RFE_MachineSettings_ConfirmPaste>
+  <RFE_MachineSettings_Bills>工作清單隊列</RFE_MachineSettings_Bills>
+  <RFE_MachineSettings_Production>生產和電力</RFE_MachineSettings_Production>
+  <RFE_MachineSettings_Filters>倉儲和取貨篩選器</RFE_MachineSettings_Filters>
+  <RFE_MachineSettings_Routing>輸入和輸出路線</RFE_MachineSettings_Routing>
+  <RFE_MachineSettings_Links>區域和倉儲連接</RFE_MachineSettings_Links>
+  <RFE_MachineSettings_Specialized>機器專用設定</RFE_MachineSettings_Specialized>
+  <RFE_MachineSettings_Display>外觀和信號</RFE_MachineSettings_Display>
+  <RFE_MachineSettings_Append>追加至現有工作清單</RFE_MachineSettings_Append>
+  <RFE_MachineSettings_All>全選</RFE_MachineSettings_All>
+  <RFE_MachineSettings_None>取消選擇</RFE_MachineSettings_None>
+  <RFE_MachineSettings_NewGroup>新建群組</RFE_MachineSettings_NewGroup>
+  <RFE_MachineSettings_SelectedCount>選定的未分組機器：{0}</RFE_MachineSettings_SelectedCount>
+  <RFE_MachineSettings_JoinNearby>加入群組</RFE_MachineSettings_JoinNearby>
+  <RFE_MachineSettings_NearbyTip>此機器緊鄰相容群組。請選擇要加入的群組。</RFE_MachineSettings_NearbyTip>
+  <RFE_MachineSettings_NearbyGroups>相鄰群組</RFE_MachineSettings_NearbyGroups>
+  <RFE_MachineSettings_JoinGroup>加入 {0}（{1}）</RFE_MachineSettings_JoinGroup>
+  <RFE_MachineSettings_Create>創建群組</RFE_MachineSettings_Create>
+  <RFE_MachineSettings_Members>成員：{0}</RFE_MachineSettings_Members>
+  <RFE_MachineSettings_Rename>重命名群組</RFE_MachineSettings_Rename>
+  <RFE_MachineSettings_InvalidName>請輸入不超過 30 個字符的唯一群組名。</RFE_MachineSettings_InvalidName>
+  <RFE_MachineSettings_PauseGroup>暫停整個群組的新工作</RFE_MachineSettings_PauseGroup>
+  <RFE_MachineSettings_Working>運行中</RFE_MachineSettings_Working>
+  <RFE_MachineSettings_Waiting>等待中</RFE_MachineSettings_Waiting>
+  <RFE_MachineSettings_Off>關閉</RFE_MachineSettings_Off>
+  <RFE_MachineSettings_Uninstalled>已卸載</RFE_MachineSettings_Uninstalled>
+  <RFE_MachineSettings_Shared>群組內共享重復次數</RFE_MachineSettings_Shared>
+  <RFE_MachineSettings_Individual>每臺機器單獨計數</RFE_MachineSettings_Individual>
+  <RFE_MachineSettings_SharedTip>啟用時所有機器共同完成一份總訂單。關閉時各機器獨立完成指定次數。目標庫存仍為共享設定。</RFE_MachineSettings_SharedTip>
+  <RFE_MachineSettings_ConfirmShared>將選定機器的剩余重復次數作為群組總訂單？</RFE_MachineSettings_ConfirmShared>
+  <RFE_MachineSettings_ConfirmIndividual>為每臺機器分配獨立計數器，以群組的當前剩余次數為初始值？</RFE_MachineSettings_ConfirmIndividual>
+  <RFE_MachineSettings_SelectMembers>選擇所有成員</RFE_MachineSettings_SelectMembers>
+  <RFE_MachineSettings_JoinSelected>添加選定機器</RFE_MachineSettings_JoinSelected>
+  <RFE_MachineSettings_ConfirmJoin>將加入機器的工作清單替換為本群組隊列？當前生產周期會完成。</RFE_MachineSettings_ConfirmJoin>
+  <RFE_MachineSettings_Leave>離開群組（選定機器）</RFE_MachineSettings_Leave>
+  <RFE_MachineSettings_Dissolve>解散群組</RFE_MachineSettings_Dissolve>
+  <RFE_MachineSettings_ConfirmDissolve>解散群組并保留當前工作清單設定？共享有限訂單將暫停，以便為每臺機器分配獨立配額。</RFE_MachineSettings_ConfirmDissolve>
+  <RFE_MachineSettings_JoinExisting>加入現有群組</RFE_MachineSettings_JoinExisting>
+  <RFE_MachineSettings_RecipeUnavailable>此機器當前無法執行群組內此項工作。配方可用時將恢復。</RFE_MachineSettings_RecipeUnavailable>
+
+  <RFE.Signal.Callout>額外警告圖標</RFE.Signal.Callout>
+  <RFE.Signal.CalloutDesc>在機器自帶警告燈之外，在其上方顯示圖標。</RFE.Signal.CalloutDesc>
+  <RFE.Signal.Settings>警告</RFE.Signal.Settings>
+  <RFE.Signal.SettingsDesc>選擇此機器顯示各類故障的方式。</RFE.Signal.SettingsDesc>
+  <RFE.Signal.Show>顯示警告</RFE.Signal.Show>
+  <RFE.Signal.Inherited>預設（{0}）</RFE.Signal.Inherited>
+  <RFE.Signal.Restore>恢復預設</RFE.Signal.Restore>
+  <RFE.Signal.Matrix>機器警告</RFE.Signal.Matrix>
+  <RFE.Signal.MatrixDesc>點擊格子更改該類機器的預設模式。單臺機器的設定優先。</RFE.Signal.MatrixDesc>
+  <RFE.Signal.Device>機器</RFE.Signal.Device>
+  <RFE.Signal.Other>其他問題</RFE.Signal.Other>
+  <RFE.Signal.Mode.Off>關閉</RFE.Signal.Mode.Off>
+  <RFE.Signal.Mode.Steady>常亮</RFE.Signal.Mode.Steady>
+  <RFE.Signal.Mode.Pulse>閃爍</RFE.Signal.Mode.Pulse>
+  <RFE.Signal.Name.Ingredients>缺原料</RFE.Signal.Name.Ingredients>
+  <RFE.Signal.Name.Output>輸出阻塞</RFE.Signal.Name.Output>
+  <RFE.Signal.Name.Full>緩沖區已滿</RFE.Signal.Name.Full>
+  <RFE.Signal.Name.Fuel>缺燃料</RFE.Signal.Name.Fuel>
+  <RFE.Signal.Name.Supply>缺燃料或彈藥</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Seeds>缺種子</RFE.Signal.Name.Seeds>
+  <RFE.Signal.Name.Modules>缺無人機模塊</RFE.Signal.Name.Modules>
+  <RFE.Signal.Name.Bench>工作臺不可用</RFE.Signal.Name.Bench>
+  <RFE.Signal.Name.Skill>技能不足</RFE.Signal.Name.Skill>
+  <RFE.Signal.Name.Link>倉儲不可用</RFE.Signal.Name.Link>
+  <RFE.Signal.Group.Assemblers>通用、自適應和量子組裝機</RFE.Signal.Group.Assemblers>
+  <RFE.Signal.Group.Parts>基礎零件組裝機</RFE.Signal.Group.Parts>
+  <RFE.Signal.Group.Kitchens>自動廚房</RFE.Signal.Group.Kitchens>
+  <RFE.Signal.Group.Grinder>絞肉機</RFE.Signal.Group.Grinder>
+  <RFE.Signal.Group.FoodProcessing>食品加工機和發酵罐</RFE.Signal.Group.FoodProcessing>
+  <RFE.Signal.Group.Stone>自動切石機</RFE.Signal.Group.Stone>
+  <RFE.Signal.Group.Recycling>回收機和金屬精煉機</RFE.Signal.Group.Recycling>
+  <RFE.Signal.Group.Art>藝術品制造機</RFE.Signal.Group.Art>
+  <RFE.Signal.Group.Furnaces>熔爐（所有等級）</RFE.Signal.Group.Furnaces>
+  <RFE.Signal.Group.Fish>養魚場</RFE.Signal.Group.Fish>
+  <RFE.Signal.Group.SalAssemblers>S.A.L. 組裝機</RFE.Signal.Group.SalAssemblers>
+  <RFE.Signal.Group.SalKitchen>S.A.L. 烹飪機</RFE.Signal.Group.SalKitchen>
+  <RFE.Signal.Group.SalOther>S.A.L. 藝術和采礦機器</RFE.Signal.Group.SalOther>
+  <RFE.Signal.Group.Manual>機器人加工臺和礦井</RFE.Signal.Group.Manual>
+  <RFE.Signal.Group.Quarry>螺旋鉆和脈沖鉆</RFE.Signal.Group.Quarry>
+  <RFE.Signal.Group.Plasma>等離子鉆</RFE.Signal.Group.Plasma>
+  <RFE.Signal.Group.Animal>屠宰場和動物產品采集機</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.Nano>納米耕作機</RFE.Signal.Group.Nano>
+  <RFE.Signal.Group.DroneCultivators>無人機耕作機</RFE.Signal.Group.DroneCultivators>
+  <RFE.Signal.Group.Drones>無人機站和柱</RFE.Signal.Group.Drones>
+  <RFE.Signal.Group.Pullers>搬運臂（所有類型）</RFE.Signal.Group.Pullers>
+  <RFE.Signal.Group.Conveyors>輸送帶和分流器</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>種植區提取器</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>智慧料斗和滑槽</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>I/O 連接埠和推送器</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Fueler>加油機</RFE.Signal.Group.Fueler>
+  <RFE.Signal.Shortage>原料不足</RFE.Signal.Shortage>
+  <RFE.Signal.Ingredients>可用原料不足。請檢查輸入區、篩選器和預約。</RFE.Signal.Ingredients>
+  <RFE.Signal.Fuel>沒有合適的燃料。</RFE.Signal.Fuel>
+  <RFE.Signal.Supply>為供給器補充燃料或彈藥。</RFE.Signal.Supply>
+  <RFE.Signal.Seeds>輸入區內沒有合適的種子。</RFE.Signal.Seeds>
+  <RFE.Signal.Modules>未安裝無人機模塊。</RFE.Signal.Modules>
+  <RFE.Signal.Bench>工作臺不可用。請檢查連接、電力和維修狀態。</RFE.Signal.Bench>
+  <RFE.Signal.Skill>該訂單超出機器的技能水平。</RFE.Signal.Skill>
+  <RFE.Signal.Link>倉儲不可用。請檢查連接埠連接和倉儲電力。</RFE.Signal.Link>
+  <RFE.Signal.Output>等待放置物品。請檢查目的地、空位和倉儲篩選器。</RFE.Signal.Output>
+  <RFE.Signal.Full>輸出緩沖區已滿。有空位時恢復生產。</RFE.Signal.Full>
+  <RFE.Signal.Need>需要 — {0}</RFE.Signal.Need>
+  <RFE.Signal.Queue>等待中的堆數 — {0}</RFE.Signal.Queue>
+
+  <RFE_OutputMode>輸出</RFE_OutputMode>
+  <RFE_OutputNormal>普通</RFE_OutputNormal>
+  <RFE_OutputKeep>保留在輸出處</RFE_OutputKeep>
+  <RFE_OutputForbid>禁止取用</RFE_OutputForbid>
+  <RFE_OutputModeTip>普通輸出允許將物品搬運至倉儲。\n\n保留在輸出處使材料可供工作及手動命令使用。選中時保護輸出格內所有符合條件的物品，并暫時關閉整區分配。\n\n禁止取用會將新放置的物品標記為禁用。</RFE_OutputModeTip>
+
+  <RFE_Output_Button>輸出</RFE_Output_Button>
+  <RFE_Output_Description>在示意圖或地圖上選擇輸出格。選擇多臺機器可設定共同的方向或目的地。</RFE_Output_Description>
+  <RFE_Output_Where>目的地</RFE_Output_Where>
+  <RFE_Output_Machines>機器：{0}</RFE_Output_Machines>
+  <RFE_Output_Choose>選擇目的地（{0}）</RFE_Output_Choose>
+  <RFE_Output_All>所有機器</RFE_Output_All>
+  <RFE_Output_Hint>也可在地圖上選擇格子</RFE_Output_Hint>
+  <RFE_Output_Back>返回</RFE_Output_Back>
+  <RFE_Output_More>更多</RFE_Output_More>
+  <RFE_Output_Other>更多選項</RFE_Output_Other>
+  <RFE_Output_Conveyor>送至輸送帶</RFE_Output_Conveyor>
+  <RFE_Output_Own>使用本地連接埠</RFE_Output_Own>
+  <RFE_Output_Port>送至連接埠</RFE_Output_Port>
+  <RFE_Output_Storage>送至倉儲</RFE_Output_Storage>
+  <RFE_Output_Ground>放在地面</RFE_Output_Ground>
+  <RFE_Output_Via>送至“{0}”</RFE_Output_Via>
+  <RFE_Output_Quoted>“{0}”</RFE_Output_Quoted>
+  <RFE_Output_WrongWay>此連接埠僅輸出物品</RFE_Output_WrongWay>
+  <RFE_Output_Offline>連接埠離線或倉儲不可用</RFE_Output_Offline>
+  <RFE_Output_Blocked>此格不可用，請選擇其他格子。</RFE_Output_Blocked>
+  <RFE_Output_Shared>共用格子。請在示意圖上選擇方向。</RFE_Output_Shared>
+  <RFE_Output_PickCell>點擊此格在兩個目的地中選擇。</RFE_Output_PickCell>
+  <RFE_Output_PickAction>將鼠標懸停于按鈕以預覽結果</RFE_Output_PickAction>
+  <RFE_Output_Changed>輸出選項已更改。請重新打開輸出選擇器。</RFE_Output_Changed>
+  <RFE_Output_Count>{0}/{1}</RFE_Output_Count>
+  <RFE_Output_Apply>套用至 {0}/{1} 臺</RFE_Output_Apply>
+  <RFE_Output_Review>檢查目的地</RFE_Output_Review>
+  <RFE_Output_Manual>手動選擇連接埠</RFE_Output_Manual>
+  <RFE_Output_Machine>機器 {0}</RFE_Output_Machine>
+  <RFE_Output_Skip>不變</RFE_Output_Skip>
+  <RFE_Output_SidesLink>前、后或側面</RFE_Output_SidesLink>
+  <RFE_Output_Sides>每臺機器的哪一側？</RFE_Output_Sides>
+  <RFE_Output_RelativeHint>箭頭表示機器正面</RFE_Output_RelativeHint>
+  <RFE_Output_Front>前方</RFE_Output_Front>
+  <RFE_Output_Rear>后方</RFE_Output_Rear>
+  <RFE_Output_Left>左側</RFE_Output_Left>
+  <RFE_Output_Right>右側</RFE_Output_Right>
+
+  <RFE.Pickup.Stack.Count>{0} 將從此堆取走 {1} 個。</RFE.Pickup.Stack.Count>
+  <RFE.Pickup.Stack.Some>{0} 將從此堆取走所需數量。</RFE.Pickup.Stack.Some>
+  <RFE.Pickup.Stack.Whole>{0} 將取走整堆。</RFE.Pickup.Stack.Whole>
+  <RFE.Pickup.Stack.Single>{0} 將取走此物品。</RFE.Pickup.Stack.Single>
+  <RFE.Pickup.Stack.InUse>{0} 正在使用此物品。</RFE.Pickup.Stack.InUse>
+  <RFE.Pickup.Stack.Unknown>部分物品即將被取走。</RFE.Pickup.Stack.Unknown>
+  <RFE.Pickup.Wait.Count>等待 {0} 取走 {1} 個。</RFE.Pickup.Wait.Count>
+  <RFE.Pickup.Wait.Some>等待 {0} 取走所需數量。</RFE.Pickup.Wait.Some>
+  <RFE.Pickup.Wait.Whole>等待 {0} 取走整堆。</RFE.Pickup.Wait.Whole>
+  <RFE.Pickup.Wait.Single>等待 {0} 取走物品。</RFE.Pickup.Wait.Single>
+  <RFE.Pickup.Wait.InUse>等待 {0} 使用完畢。</RFE.Pickup.Wait.InUse>
+  <RFE.Pickup.Wait.Unknown>等待物品被取走。</RFE.Pickup.Wait.Unknown>
+</LanguageData>

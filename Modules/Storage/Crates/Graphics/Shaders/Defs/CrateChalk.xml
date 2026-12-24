@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_CrateChalk</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_CrateChalk.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3161</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_CrateChalk</defName>
+    <shaderPath>Map/RFE_CrateChalk</shaderPath>
+  </ShaderTypeDef>
+</Defs>

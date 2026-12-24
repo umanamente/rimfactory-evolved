@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="front-steel" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d8e4ef" />
+      <stop offset="1" stop-color="#aebfd0" />
+    </linearGradient>
+    <rect id="meter-mask-bounds" x="24" y="25" width="976" height="238" />
+    <clipPath id="meter-window">
+      <rect x="24" y="25" width="976" height="238" rx="3" />
+    </clipPath>
+    <g id="charge-meter-segments" clip-path="url(#meter-window)">
+      <rect x="24" y="25" width="42.8" height="238" rx="2" />
+      <rect x="72.8" y="25" width="42.8" height="238" rx="2" />
+      <rect x="121.6" y="25" width="42.8" height="238" rx="2" />
+      <rect x="170.4" y="25" width="42.8" height="238" rx="2" />
+      <rect x="219.2" y="25" width="42.8" height="238" rx="2" />
+      <rect x="268" y="25" width="42.8" height="238" rx="2" />
+      <rect x="316.8" y="25" width="42.8" height="238" rx="2" />
+      <rect x="365.6" y="25" width="42.8" height="238" rx="2" />
+      <rect x="414.4" y="25" width="42.8" height="238" rx="2" />
+      <rect x="463.2" y="25" width="42.8" height="238" rx="2" />
+      <rect x="512" y="25" width="42.8" height="238" rx="2" />
+      <rect x="560.8" y="25" width="42.8" height="238" rx="2" />
+      <rect x="609.6" y="25" width="42.8" height="238" rx="2" />
+      <rect x="658.4" y="25" width="42.8" height="238" rx="2" />
+      <rect x="707.2" y="25" width="42.8" height="238" rx="2" />
+      <rect x="756" y="25" width="42.8" height="238" rx="2" />
+      <rect x="804.8" y="25" width="42.8" height="238" rx="2" />
+      <rect x="853.6" y="25" width="42.8" height="238" rx="2" />
+      <rect x="902.4" y="25" width="42.8" height="238" rx="2" />
+      <rect x="951.2" y="25" width="48.8" height="238" rx="2" />
+    </g>
+  </defs>
+  <path d="M22 8H1002L1017 23V488L1001 504H23L7 488V23Z" fill="#a3b4c9" stroke="#283748" stroke-width="4" stroke-linejoin="round" id="housing" />
+  <path d="M19 465H1005V487L998 498H26L19 487Z" fill="url(#front-steel)" id="front" />
+  <path d="M22 12H1002L1013 24V452L1004 458H20L11 452V24Z" fill="#f1f5fa" id="roof" />
+  <path d="M12 455L20 458H1004L1012 455V460L1004 465H20L12 460Z" fill="#f9fbff" id="front-bevel" />
+  <g id="meter">
+    <rect x="19" y="20" width="986" height="248" rx="7" fill="#aabbd0" />
+    <rect x="23" y="24" width="978" height="240" rx="4" fill="#111b26" />
+    <use href="#charge-meter-segments" fill="#4b5c70" />
+  </g>
+  <rect x="19" y="271" width="986" height="172" rx="17" fill="#a6b8cd" id="lcd-bevel" />
+  <rect x="24" y="276" width="976" height="162" rx="13" fill="#101a25" id="lcd-frame" />
+  <rect x="28" y="280" width="968" height="154" rx="10" fill="#0b131d" stroke="#26384a" stroke-width="2" id="lcd" />
+  <g id="front-grips">
+    <rect x="200.24" y="473" width="132" height="22" rx="6" fill="#91a6ba" />
+    <rect x="202.24" y="475" width="128" height="17" rx="5" fill="#324758" />
+    <rect x="207.24" y="484" width="118" height="5" rx="2" fill="#536c81" />
+    <rect x="691.76" y="473" width="132" height="22" rx="6" fill="#91a6ba" />
+    <rect x="693.76" y="475" width="128" height="17" rx="5" fill="#324758" />
+    <rect x="698.76" y="484" width="118" height="5" rx="2" fill="#536c81" />
+  </g>
+</svg>

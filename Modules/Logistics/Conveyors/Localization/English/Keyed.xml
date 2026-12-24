@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Tooltip explaining that the limit sets a maximum number of items or stacks produced.
+       Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Set the maximum number of items/stacks </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <!-- Translators: Tooltip describing how the limit stops processing when reached and advises selecting an
+       output area. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Processing stops when the count reaches the limit. You can select an area for the count. Make sure output can be placed there.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+
+  <!-- BeltConveyor -->
+  <!-- Translators: Action description for dropping the carried item onto nearby ground, including from
+       underground belts – appears as a tooltip or menu entry on the belt conveyor building. Reference:
+       Building_BeltConveyor.cs. -->
+  <PRF_DropFromConveyorDesc>Drop the carried item onto nearby ground, including from underground belts.</PRF_DropFromConveyorDesc>
+
+  <!-- Translators: Error message displayed when configuring a splitter without any active output link; informs
+       user that at least one output must be enabled. Reference: Building_BeltSplitter.cs. -->
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Splitters must have an active output link!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+
+
+  <!-- Translators: Checkbox label in belt inspector: indicates whether this belt is considered an end of line
+       (holding items) or not. Reference: Building_BeltConveyor.cs. -->
+  <PRF.Conveyor.IsEndOfLineSetting>Holding belt</PRF.Conveyor.IsEndOfLineSetting>
+  <!-- Translators: Tooltip for the end‑of‑line checkbox, explaining that checked means the belt holds items
+       until taken, unchecked sends them forward or drops them if space allows. Reference:
+       Building_BeltConveyor.cs. -->
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Is this belt the end of its line or unloading into an assembler? If checked, it will hold onto items until something takes them. If unchecked, it will send items on to the next conveyor or dump them on the ground (if there is room).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <!-- Translators: Inspect string shown on a belt when it is marked as the end of its line – indicates to
+       players that this belt will hold items. Reference: Building_BeltConveyor.cs. -->
+  <PRF.Conveyor.IsAtEndOfLine>End of conveyor line</PRF.Conveyor.IsAtEndOfLine>  <!-- 1 line for Inspect Window -->
+  <!-- Translators: Label in conveyor direction priority list representing the highest priority level; used in UI
+       dropdowns. -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>very high</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <!-- Translators: Label for high priority setting in conveyor direction selection. -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>high</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <!-- Translators: Label for normal priority in conveyor direction selection. -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normal</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <!-- Translators: Label for low priority in conveyor direction selection. -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>low</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <!-- FilterTab(BeltConveyor) -->
+  <!-- Translators: Tab name in conveyor output filter dialog – indicates the section where filters per output
+       direction are set. -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filter</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <!-- Translators: Tooltip explaining that this filter determines which items can be sent to a particular output
+       direction of the conveyor. -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the item filter for this output direction.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <!-- Translators: Placeholder text shown when an output destination is disconnected; appears in the UI list of
+       outputs. -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <!-- Translators: Label on a button used to copy filter settings from another conveyor instance. -->
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+
+
+  <!--================================ Belts and pullers ==============================-->
+  <!-- Translators: Overview of simple conveyor belt behavior: automatic connection, stack splitting, selective
+       filtering via splitters, underground linking requirements, puller compatibility, and the ability to stop
+       items for assemblers without a shelf or hopper. Mentions enabling "Can output to entire stockpile" for
+       broader distribution. -->
+  <PRF_Conveyor_Simple_I_HelpText>Conveyor belts will send items along their path. They automatically connect to other belts, including other belts facing different directions, excluding belts facing each other. You can split stacks or selectively filter items to other belts using belt splitters (so long as the belt and splitter are both above or below ground). Linking above and below ground belts requires a subterranean entrance or exit, but pullers do not require this conversion regardless of their position.\n\nBelts are not sophisticated, they will shove the objects into any empty space in front of them, including storage containers and stockpiles. If you want to place items into the entire targeted destination consider enabling "Can output to entire stockpile" in the belt's settings. They also do not obey filter settings, this function requires using pullers.\n\nYou can set any segment as the "end belt" in settings to make the item stop in order to be used by an assembler, this does not require a shelf or hopper.</PRF_Conveyor_Simple_I_HelpText>
+  <!-- Translators: Description of wall conveyor belts that maintain room insulation while functioning like
+       standard belts; they work with all puller types and can directly output to storage without a puller. -->
+  <PRF_Conveyor_Wall_I_HelpText>Wall conveyor belts function similarly to standard conveyor belts except that they keep rooms insulated from one another. They work in conjunction with all puller types and link seamlessly with standard belts. You can direct their output into storage without using a puller.</PRF_Conveyor_Wall_I_HelpText>
+  <!-- Translators: Explanation of underground belt capabilities, limitations with standard belts, need for
+       subterranean entrances/exits or pullers to retrieve items, and matching splitter types for above- vs.
+       below-ground operation. -->
+  <PRF_Conveyor_UG_I_HelpText>Underground belts are capable of going under machinery and walls without issue. However, they do not interact with standard belts unless linked with subterranean entrances and exits. Underground belts also require the use of a puller or subterranean exit in order to retrieve items from underground. Keep in mind that splitters must also match: Above-ground belts use above-ground splitters, and underground belts use underground splitters respectively.</PRF_Conveyor_UG_I_HelpText>
+  <!-- Translators: Clarifies that an underground entrance is required only to merge standard belts with
+       underground ones; it is not needed to start any length of underground belt, allowing direct linking from
+       an above-ground puller. -->
+  <PRF_Conveyor_Connector_To_UG_HelpText>Underground entrance: Required for use to merge standard belts with underground belts, however, they are not required in order to initiate any length of underground belt. In other words, you can link an above-ground puller directly to a standard underground belt to send it underground.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <!-- Translators: States that an underground exit is necessary for underground belts to interact with
+       above-ground storage or belts; without it the belt will continue until pulled or extended. -->
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Underground exit: Required by underground belts in order to exit or interact with above-ground storage, stockpiles, and belts. Without an exit, an unterminated underground belt will carry items until something pulls it or another section of the underground belt is added.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <!-- Translators: Instructions for setting output directions, priorities, and item filters on a splitter;
+       explains turntable logic choosing highest-priority outputs and alternating between equal priority options. -->
+  <PRF_Conveyor_Splitter_I_HelpText>Set output directions, priorities and item filters in Route. The turntable chooses the highest-priority available output and alternates between eligible outputs of equal priority.</PRF_Conveyor_Splitter_I_HelpText>
+  <!-- Translators: Conveyor construction and drag placement tools, map overlays and undo. Belt is an industrial
+       conveyor, not a clothing belt. -->
+  <!-- Translators: Tooltip for starting belt placement: indicates holding left mouse and dragging lays a
+       conveyor segment. Reference: PlaceWorker_Belts.cs. -->
+  <RFE_Belt_Start>Hold the left mouse button and drag to lay a belt.</RFE_Belt_Start>
+  <!-- Translators: Hint shown when hovering over a belt section that can be rotated; explains turning it to
+       direct item flow. Reference: BeltOverlay.cs. -->
+  <RFE_Belt_Turn>Turn this section to send items in this direction.</RFE_Belt_Turn>
+  <!-- Translators: Hint displayed when rotating would cause two belts to face each other, preventing item
+       transfer; warns of clash. Reference: BeltOverlay.cs. -->
+  <RFE_Belt_Clash>Turn this section. The two belts will face each other and cannot pass items between them.</RFE_Belt_Clash>
+  <!-- Translators: Tooltip for extending an existing belt: hold left mouse and drag to add segments, trace back
+       to shorten, release to place blueprints or Esc to cancel. Reference: BeltOverlay.cs. -->
+  <RFE_Belt_Drag>Hold the left mouse button and drag to extend the belt. Trace back to shorten it. Release to place blueprints, or press Esc to cancel.</RFE_Belt_Drag>
+  <!-- Translators: Label showing the number of belt sections in a path, formatted as "Belt sections ×{0}" where
+       {0} is the section count. Reference: BeltOverlay.cs. -->
+  <RFE_Belt_Count>Belt sections ×{0}</RFE_Belt_Count>
+  <!-- Translators: Message shown when a planned belt path is blocked; instructs returning to last valid cell.
+       Reference: BeltControls.cs, BeltOverlay.cs. -->
+  <RFE_Belt_Blocked>Path blocked. Return to the last valid cell.</RFE_Belt_Blocked>
+  <!-- Translators: Button label for undoing the current belt placement path; appears as a small icon with
+       tooltip. Reference: BeltOverlay.cs. -->
+  <RFE_Belt_Undo>Undo path</RFE_Belt_Undo>
+  <!-- Translators: Tooltip for the undo button: explains cancelling all {0} blueprints from the last drag; {0}
+       is the number of blueprints that will be undone (Ctrl+Z shortcut noted). Reference: BeltOverlay.cs. -->
+  <RFE_Belt_UndoTip>Cancel all {0} blueprints from the last drag (Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <!-- Translators: Conveyor splitter output route selector, map overlays and modes. Splitter divides item flow
+       into paths; input/output refer to its physical sides. -->
+  <!-- Translators: Title of the splitter route configuration window; appears on the toolbar button that opens
+       the dialog. Reference: SplitterRouteCommand.cs, SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Title>Route</RFE_SplitterRoute_Title>
+  <!-- Translators: Label shown when multiple turntables are selected; indicates a mixed‑mode edit. Reference:
+       SplitterRouteCommand.cs. -->
+  <RFE_SplitterRoute_MixedTitle>Turntables</RFE_SplitterRoute_MixedTitle>
+  <!-- Translators: Tooltip explaining that the user can set directions, priorities and filters for one or more
+       conveyor turntables. Reference: SplitterRouteCommand.cs. -->
+  <RFE_SplitterRoute_Tip>Set output directions, priorities and item filters for one or more conveyor turntables.</RFE_SplitterRoute_Tip>
+  <!-- Translators: Header label inside the dialog indicating the section where the scope of editing is chosen.
+       Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Scope>Edit</RFE_SplitterRoute_Scope>
+  <!-- Translators: Button text selecting all currently highlighted turntables for batch editing. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_All>All selected</RFE_SplitterRoute_All>
+  <!-- Translators: Dynamic placeholder showing how many turntables are selected when multiple are chosen. Format
+       arguments: {0} = count of selected tables. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_SelectedCount>{0} selected</RFE_SplitterRoute_SelectedCount>
+  <!-- Translators: Label identifying the input side of a turntable in the route editor; used in status tooltips
+       and state displays. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Input>Input</RFE_SplitterRoute_Input>
+  <!-- Translators: Label identifying the output side of a turntable; appears alongside input in status tooltips.
+       Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Output>Output</RFE_SplitterRoute_Output>
+  <!-- Translators: State label meaning the output side is currently open to items. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Open>Open</RFE_SplitterRoute_Open>
+  <!-- Translators: State label meaning the output side is closed, blocking item flow. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Closed>Closed</RFE_SplitterRoute_Closed>
+  <!-- Translators: Button text for opening an output direction (enabling it). Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_OpenAction>Open</RFE_SplitterRoute_OpenAction>
+  <!-- Translators: Button text for closing an output direction (disabling it). Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_CloseAction>Close</RFE_SplitterRoute_CloseAction>
+  <!-- Translators: Indicator shown when a turntable has no valid route configured on that side. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Unavailable>No route</RFE_SplitterRoute_Unavailable>
+  <!-- Translators: Label indicating the side is a floor tile rather than a conveyor path. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Floor>Floor</RFE_SplitterRoute_Floor>
+  <!-- Translators: Small label showing automatic input status and how many inputs are active relative to total
+       sides. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_AutomaticInput>Automatic input</RFE_SplitterRoute_AutomaticInput>
+  <!-- Translators: Message displayed when no outputs can be edited on the selected side, preventing further
+       changes. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_NoEditable>No editable outputs on this side.</RFE_SplitterRoute_NoEditable>
+  <!-- Translators: Dynamic text displaying how many of the possible output directions are currently open out of
+       the total editable ones. Format arguments: {0} = current open count, {1} = maximum open slots. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_OpenCount>{0} of {1} open</RFE_SplitterRoute_OpenCount>
+  <!-- Translators: Header for the priority setting column in the route editor; used in both the main window and
+       per‑side panels. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Priority>Priority</RFE_SplitterRoute_Priority>
+  <!-- Translators: Header for the item filter section within a turntable’s route configuration panel. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Filter>Item filter</RFE_SplitterRoute_Filter>
+  <!-- Translators: Placeholder title shown when all items are allowed on a side, with an option to edit filters. -->
+  <RFE_SplitterRoute_AllItems>All items · Edit</RFE_SplitterRoute_AllItems>
+  <!-- Translators: Placeholder title shown when different filters exist across selected sides, offering an edit
+       action. -->
+  <RFE_SplitterRoute_MixedFilters>Different filters · Edit</RFE_SplitterRoute_MixedFilters>
+  <!-- Translators: Placeholder showing how many item types are permitted on a side, with an edit button. Format
+       arguments: {0} = number of allowed item types. -->
+  <RFE_SplitterRoute_AllowedDefs>{0} types allowed · Edit</RFE_SplitterRoute_AllowedDefs>
+  <!-- Translators: Button label that copies the filter configuration from a storage group into the current
+       turntable’s route settings; only enabled if any groups exist. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_Copy>Copy filter from storage…</RFE_SplitterRoute_Copy>
+  <!-- Translators: Instructional text below the board area explaining left‑click to select and right‑click to
+       toggle directions. Reference: SplitterRouteDrawing.cs. -->
+  <RFE_SplitterRoute_MouseTip>Left click — select · Right click — toggle</RFE_SplitterRoute_MouseTip>
+  <!-- Translators: Tooltip for a group filter setting that applies the same filter configuration to all selected
+       output paths of a conveyor splitter. Format arguments: {0} = output group identifier. -->
+  <RFE_SplitterRoute_GroupFilterTip>Shared filter for {0} outputs.</RFE_SplitterRoute_GroupFilterTip>
+  <!-- Translators: When splitter outputs have different filters, the first output’s filter is used as a template
+       and applied to all other selected outputs; {0} displays the number of outputs affected. -->
+  <RFE_SplitterRoute_GroupFilterMixed>Different filters. First output used as template for all {0}.</RFE_SplitterRoute_GroupFilterMixed>
+  <!-- Translators: Button or action label indicating that the chosen filter should be applied to {0} splitter
+       outputs; {0} shows the count of outputs. -->
+  <RFE_SplitterRoute_ApplyFilter>Apply to {0} outputs</RFE_SplitterRoute_ApplyFilter>
+
+  <!-- Translators: Transportation/transit commands or status; use literal physical movement sense. -->
+  <!-- Translators: Button that toggles the display of underground conveyor networks on the map; appears in
+       transit overlay controls and is only active when a world view or current map exists. Reference:
+       TransitDisplay.cs. -->
+  <RFE_TunnelView>Show underground conveyors across the map.</RFE_TunnelView>
+  <!-- Translators: Cursor hint during two-click tunnel planning. {0} is the number of underground belt tiles. -->
+  <RFE_Tunnel_ChooseExit>Choose an exit · {0} underground sections</RFE_Tunnel_ChooseExit>
+  <!-- Translators: Rejection when an exit is behind the entrance heading. -->
+  <RFE_Tunnel_Forward>Choose a cell in front of the entrance.</RFE_Tunnel_Forward>
+  <!-- Translators: Rejection when the proposed tunnel crosses an incompatible structure. -->
+  <RFE_Tunnel_Blocked>A tunnel section cannot be built here.</RFE_Tunnel_Blocked>
+  <!-- Translators: Rejection when the surface output of the exit points back to the incoming underground belt. -->
+  <RFE_Tunnel_ExitFacing>Turn the exit so it does not face the approaching belt.</RFE_Tunnel_ExitFacing>
+  <!-- Translators: Warning tooltip and inspection text on an underground conveyor entrance without a connected exit. -->
+  <RFE_Tunnel_NoExit>The entrance is not connected to an underground belt exit.</RFE_Tunnel_NoExit>
+  <!-- Translators: Warning tooltip and inspection text on an underground conveyor exit without a connected entrance. -->
+  <RFE_Tunnel_NoEntrance>The exit is not connected to an underground belt entrance.</RFE_Tunnel_NoEntrance>
+  <!-- Translators: Name of the adjustable warning in conveyor signal settings. -->
+  <RFE_Tunnel_LinkName>Disconnected tunnel</RFE_Tunnel_LinkName>
+  <!-- Translators: Command on a disconnected underground conveyor entrance or exit to repair a straight tunnel between built endpoints. -->
+  <RFE_Tunnel_Connect>Connect tunnel</RFE_Tunnel_Connect>
+  <!-- Translators: Description of the command. Missing sections are planned and incorrectly oriented sections and transitions are rotated in place. -->
+  <RFE_Tunnel_ConnectDesc>Plan missing underground sections and turn existing sections toward the exit. The entrance or exit will also turn if necessary.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

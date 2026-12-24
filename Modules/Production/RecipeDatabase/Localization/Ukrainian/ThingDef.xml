@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase.label>портативна база рецептів</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>Зберігає рецепти, навчені з близьких верстатів. Перевстановіть її в діапазон бази складальника, щоб поділитися ними. Переїзд зберігає навчені рецепти, але перериває рецепт, який зараз навчається. Білі клітинки показують діапазон імпорту.</PRF_RecipeDatabase.description></LanguageData>

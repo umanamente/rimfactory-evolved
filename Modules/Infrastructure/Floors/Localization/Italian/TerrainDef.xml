@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>cemento giallo</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Un pavimento continuo di cemento colorato. Usa colori diversi per segnare aree di lavoro e passaggi.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>cemento nero</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Un pavimento continuo di cemento colorato. Usa colori diversi per segnare aree di lavoro e passaggi.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>cemento grigio scuro</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Un pavimento continuo di cemento colorato. Usa colori diversi per segnare aree di lavoro e passaggi.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>cemento bianco</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Un pavimento continuo di cemento colorato. Usa colori diversi per segnare aree di lavoro e passaggi.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>piastrella a strisce destra</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Pavimento in acciaio con strisce gialle che salgono verso destra. Accoppialo alla variante opposta per segnare un angolo.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>piastrella a strisce sinistra</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Pavimento in acciaio con strisce gialle che salgono verso sinistra. Accoppialo alla variante opposta per segnare un angolo.</PRF_StripedTileLeft.description>
+</LanguageData>

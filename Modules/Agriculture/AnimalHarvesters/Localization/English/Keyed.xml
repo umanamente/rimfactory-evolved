@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--================================ Animal Stations ==============================-->
+  <!-- Translators: Help text for an automatic shearer: animals are sheared when they approach, bait food
+       attracts them. -->
+  <!-- Translators: Shearing means removing wool by clipping the coat of living animals. It does not injure, slaughter, cut up or harvest the animals themselves. Food is bait; the collected wool is the product. -->
+  <PRF_Shearer_HelpText>Automatically shears animals when they wander near the building. Store food as bait for the animals that they'll be drawn in to be sheared.</PRF_Shearer_HelpText>
+  <!-- Translators: Help text for an automatic milker: similar to shearer but produces milk; bait draws animals
+       in. -->
+  <!-- Translators: Milking means extracting milk from a living animal with a milking machine. The machine does not feed milk to the animal. Food is placed in the station as bait for the animal. -->
+  <PRF_Milker_HelpText>Automatically milks animals when they wander near the building. Store food as bait for the animals so that they'll be drawn in to be milked.</PRF_Milker_HelpText>
+  <!-- Translators: Help text for a generic animal harvester: automatically harvests animals that wander close;
+       bait used to attract them. -->
+  <!-- Translators: Animal harvesting here means gathering renewable animal products such as milk and wool from living animals. It is distinct from the slaughterhouse; the animal itself is not harvested or killed. -->
+  <PRF_GenericAnimalHarvester_HelpText>Automatically harvests animals when they wander near the building. Store food as bait for the animals so that they'll be drawn in to be harvested.</PRF_GenericAnimalHarvester_HelpText>
+  <!-- Translators: Animal-harvesting machine options, milking and shearing, not harvesting crops. -->
+  <!-- Translators: Button label for selecting a machine that can both shear and milk animals. Reference:
+       HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeBoth>Both</RFE_HarvesterModeBoth>
+  <!-- Translators: Button or tooltip text indicating the machine will only shear animals. Reference:
+       HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeShearing>Shearing</RFE_HarvesterModeShearing>
+  <!-- Translators: Button or tooltip text indicating the machine will only milk animals. Reference:
+       HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeMilking>Milking</RFE_HarvesterModeMilking>
+  <!-- Translators: Label shown when multiple machines have differing modes; indicates mixed operation.
+       Reference: HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeMixed>Mixed</RFE_HarvesterModeMixed>
+  <!-- Translators: Option description for a machine set to shear animals exclusively, used in a choice menu.
+       Reference: HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeOnlyShearing>Shearing only</RFE_HarvesterModeOnlyShearing>
+  <!-- Translators: Option description for a machine set to milk animals exclusively, used in a choice menu.
+       Reference: HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeOnlyMilking>Milking only</RFE_HarvesterModeOnlyMilking>
+  <!-- Translators: Option description for a machine that performs both shearing and milking, used in a choice
+       menu. Reference: HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeShearingAndMilking>Shearing and milking</RFE_HarvesterModeShearingAndMilking>
+  <!-- Translators: Tooltip explaining the purpose of the harvesting mode selector; clarifies that other
+       resources are still collected. Reference: HarvestModeCommand.cs. -->
+  <RFE_HarvesterModeTip>Choose whether to shear animals, milk them, or do both. Other animal resources are still collected.</RFE_HarvesterModeTip>
+  <!-- Translators: Inspect panel line showing the current gathering mode of a machine; placeholder {0} is
+       replaced by the mode label returned by HarvestModeCommand.ChoiceLabel. Reference:
+       Building_GenericBodyResourceGatherer.cs. -->
+  <RFE_HarvesterModeInspect>Gathering mode: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

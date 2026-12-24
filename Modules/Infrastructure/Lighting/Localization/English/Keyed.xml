@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Light/fixture appearance choice. Mixed describes light colors, not materials. -->
+  <!-- Translators: Button label for selecting the white light color in the fixture appearance picker; appears on
+       a gizmo that changes the glow color. Reference: CompGlower_ColorPick_Etc.cs. -->
+  <RFE_LightColor_White>white</RFE_LightColor_White>
+  <!-- Translators: Icon and tooltip label for choosing a mixed (non‑specific) light color; used when no single
+       hue is selected. Reference: CompGlower_ColorPick_Etc.cs. -->
+  <RFE_LightColor_Mixed>mixed</RFE_LightColor_Mixed>
+</LanguageData>

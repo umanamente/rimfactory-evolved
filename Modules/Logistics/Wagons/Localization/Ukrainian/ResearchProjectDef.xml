@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>мобільні складські зони</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Створіть колісний склад, що вибирає матеріали для поблизу будівництва. Колоніст заповнює його, а ви обираєте місце паркування.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>мережеві транспортні візки</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Підключіть будівельні візки до кількох цифрових сховищ і координуйте поставки по всій карті.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>модернізація візків</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Оновіть окремі візки покращеними вантажними платформами, керуванням, привідом, приймачами та артикулированим підвіском.</RFE_WagonUpgrades.description>
+</LanguageData>

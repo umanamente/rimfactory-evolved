@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_StationSpray</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_StationSpray.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_StationSpray.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3170</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_StationSpray</defName>
+    <shaderPath>Map/RFE_StationSpray</shaderPath>
+  </ShaderTypeDef>
+</Defs>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Claystone.label>louhi savikiveä</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Louhii savikiveä.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Louhii savikiveä.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>louhi dioriittia</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Louhii dioriittia.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Louhii dioriittia.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Gneiss.label>louhi gneissiä</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Louhii gneissiä.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Louhii gneissiä.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>louhi pegmatiittia</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Louhii pegmatiittia.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Louhii pegmatiittia.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>louhi kvartsiittia</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Louhii kvartsiittia.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Louhii kvartsiittia.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>louhi kiilleliusketta</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Louhii kiilleliusketta.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Louhii kiilleliusketta.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>louhi syeniittiä</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Louhii syeniittiä.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Louhii syeniittiä.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Storage.StorageUnits">
+  <Map From="Graphics/Textures/Appearance.png" To="Textures/Storage/Appearance.png" />
+  <Map From="Graphics/Textures/ArchiveIcon.png" To="Textures/Storage/ArchiveIcon.png" />
+  <Map From="Graphics/Textures/CargoPlatform.png" To="Textures/Storage/CargoPlatform.png" />
+  <Map From="Graphics/Textures/CargoPlatform_Antenna.png" To="Textures/Storage/CargoPlatform_Antenna.png" />
+  <Map From="Graphics/Textures/CargoPlatform_Body.png" To="Textures/Storage/CargoPlatform_Body.png" />
+  <Map From="Graphics/Textures/ColdStorageUnit.png" To="Textures/Storage/ColdStorageUnit.png" />
+  <Map From="Graphics/Textures/ColdStorageUnit_Antenna.png" To="Textures/Storage/ColdStorageUnit_Antenna.png" />
+  <Map From="Graphics/Textures/ColdStorageUnit_Body.png" To="Textures/Storage/ColdStorageUnit_Body.png" />
+  <Map From="Graphics/Textures/CoolDSU.png" To="Textures/Storage/CoolDSU.png" />
+  <Map From="Graphics/Textures/CoolDSU_Antenna.png" To="Textures/Storage/CoolDSU_Antenna.png" />
+  <Map From="Graphics/Textures/CoolDSU_Body.png" To="Textures/Storage/CoolDSU_Body.png" />
+  <Map From="Graphics/Textures/DigitalIcon.png" To="Textures/Storage/DigitalIcon.png" />
+  <Map From="Graphics/Textures/RefrigeratedIcon.png" To="Textures/Storage/RefrigeratedIcon.png" />
+  <Map From="Graphics/Textures/StorageCommand.png" To="Textures/PRFUi/StorageCommand.png" />
+  <Map From="Graphics/Textures/StorageDisplay.png" To="Textures/Storage/StorageDisplay.png" />
+  <Map From="Graphics/Textures/dsu.png" To="Textures/PRFUi/dsu.png" />
+  <Map From="Graphics/Textures/dsuBlocked.png" To="Textures/PRFUi/dsuBlocked.png" />
+</Module>

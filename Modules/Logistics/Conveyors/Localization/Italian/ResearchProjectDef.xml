@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BeltsI.label>reti di nastro trasportatore base</PRF_BeltsI.label>
+  <PRF_BeltsI.description>Il movimento continuo delle risorse grezze e dei prodotti finiti all'interno di una fabbrica è noioso ma fondamentale. Comprendere le basi delle reti di nastro trasportatore è molto importante per soddisfare le esigenze produttive e determinare i tassi di produzione.</PRF_BeltsI.description>
+  <PRF_BeltsII.label>sistemi di separazione base</PRF_BeltsII.label>
+  <PRF_BeltsII.description>Direzionare gli oggetti verso l'area corretta della fabbrica semplificherà e diversificherà il layout. \nSblocca: estrattore semplice, estrattore zona crescita e deviatore di nastro per nastri normali.</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>sistemi di separazione avanzati</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>Implementazioni logistiche sofisticate consentono una separazione avanzata degli oggetti. \nSblocca: nastri a parete e sotterranei, deviatore, hopper intelligenti, oltre a estrattori Mk.II, angolari e a parete.</PRF_BeltsIII.description>
+</LanguageData>

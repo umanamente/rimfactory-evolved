@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase.label>Tragbare Rezeptdatenbank</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>Speichert Rezepte, die von nahegelegenen Werkbänken erlernt wurden. Installiere sie innerhalb des Datenbankbereichs eines Montageautomaten, um sie zu teilen. Das Verschieben bewahrt die erlernten Rezepte, unterbricht jedoch das aktuell lernende Rezept. Weiße Zellen zeigen den Importbereich.</PRF_RecipeDatabase.description></LanguageData>

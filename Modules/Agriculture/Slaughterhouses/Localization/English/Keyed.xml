@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Slaughterhouse SettingTab -->
+  <!-- Translators: "Setting" – title of the slaughterhouse configuration tab. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Setting</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <!-- Translators: Description explaining that the user can specify which animals the slaughterhouse machine
+       should target. Reference: ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Specify the slaughter target of this machine.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <!-- Translators: Tooltip asking whether the machine should perform slaughtering operations. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Should this machine slaughter animals?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <!-- Translators: Tooltip asking whether bonded (tied) animals should be included in slaughtering. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Should this machine slaughter bonded animals?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <!-- Translators: Tooltip asking whether pregnant animals should be included in slaughtering. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Should this machine slaughter pregnant animals?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <!-- Translators: Tooltip asking whether trained animals should be included in slaughtering. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Should this machine slaughter trained animals?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <!-- Translators: "Specify the number of {0} {1} to keep without slaughtering." – {0}=gender (Male/Female),
+       {1}=age group (Young/Adult). Reference: ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Specify the number of {0} {1} to keep without slaughtering.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <!-- Translators: Help text for a slaughterhouse: auto-slaughters animals meeting criteria, references meat
+       grinder and animal stations for full automation. -->
+  <PRF_Slaughterhouse_HelpText>Automatically slaughters animals if they meet specified criteria such as age, gender, or total quantity of animals. Also, check out the meat grinder and animal stations for a truly automated farming experience.</PRF_Slaughterhouse_HelpText>
+  <!-- Translators: Tab label for the slaughterhouse interface in auto‑machine tools; appears in the machine’s
+       tab list. Reference: ITab_Slaughterhouse.cs. -->
+  <PRFSlaughterhouseTab>Slaughter</PRFSlaughterhouseTab>
+  <!-- Translators: Slaughterhouse effects/status and warning tooltips. Body means animal corpse, gas
+       clouds/explosions are death effects. Preserve distinction between confirmed, chance and unknown effects. -->
+  <!-- Translators: Label for the column showing death effects in the slaughterhouse tab. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Effect>On death</RFE.Slaughter.Effect>
+  <!-- Translators: Describes a confirmed explosion effect when an animal dies. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Blast>Explosion</RFE.Slaughter.Blast>
+  <!-- Translators: Indicates that an explosion may occur but is not guaranteed. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.ChanceBlast>Possible blast</RFE.Slaughter.ChanceBlast>
+  <!-- Translators: Shows a toxic gas cloud appears upon death. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Gas>Toxic cloud</RFE.Slaughter.Gas>
+  <!-- Translators: Lists items that drop from the corpse after death. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Drops>Item drops</RFE.Slaughter.Drops>
+  <!-- Translators: Means the body splits into multiple parts or creatures on death. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Splits>Splits</RFE.Slaughter.Splits>
+  <!-- Translators: No carcass remains; the body is destroyed by the effect. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.NoBody>No carcass</RFE.Slaughter.NoBody>
+  <!-- Translators: Placeholder for an unrecognized death effect added by a mod. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Unknown>? Unknown</RFE.Slaughter.Unknown>
+  <!-- Translators: Tooltip warning about unknown effects and safety checks before slaughtering. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.UnknownTip>A mod adds an unrecognized death effect. The chamber may not contain it. Check the animal before allowing slaughter.</RFE.Slaughter.UnknownTip>
+  <!-- Translators: Alert message when a species has an unknown death effect, suggesting caution even with armor.
+       Format arguments: {0} = species name. Reference: Building_Slaughterhouse.cs. -->
+  <RFE.Slaughter.UnknownAlert>{0} — unknown death effect. Slaughter may be unsafe even in an armored chamber.</RFE.Slaughter.UnknownAlert>
+  <!-- Translators: Explanation that an armored chamber contains explosions, preventing damage. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Contained>The armored chamber contains the explosion and prevents blast damage and fire.</RFE.Slaughter.Contained>
+  <!-- Translators: Warning that an explosion will happen outside the chamber, endangering surroundings.
+       Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Exposed>The explosion will occur at the slaughterhouse, break it and endanger nearby objects and animals.</RFE.Slaughter.Exposed>
+  <!-- Translators: Notes that toxic gas is trapped inside the chamber and does not escape. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.GasInside>The chamber traps the toxic gas.</RFE.Slaughter.GasInside>
+  <!-- Translators: States that toxic gas will spread from the slaughterhouse into the environment. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.GasOutside>Toxic gas will spread from the slaughterhouse.</RFE.Slaughter.GasOutside>
+  <!-- Translators: Tip indicating extra items may drop; mod-specific drop chances still apply. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.DropsTip>The animal may drop extra items. The mod's drop chance still applies.</RFE.Slaughter.DropsTip>
+  <!-- Translators: Tip explaining new creatures can appear when this animal dies. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.SplitsTip>New creatures can appear when this animal dies.</RFE.Slaughter.SplitsTip>
+  <!-- Translators: Tip noting the effect can destroy the body, possibly yielding no carcass. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.NoBodyTip>This effect can destroy the body. The slaughterhouse may deliver no carcass.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

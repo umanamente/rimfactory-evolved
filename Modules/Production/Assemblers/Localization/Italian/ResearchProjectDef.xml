@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_UniversalAutocrafting.label>auto-costruzione universale</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Costruisci edifici che possono realizzare ricette fornite tramite un database delle ricette. Come i tuoi artigiani dedicati, ma non dormono né muoiono per sovradosaggio di scaglie.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>assemblatori intelligenti</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Impara a creare un nuovo tipo di assemblatore che migliora lentamente la sua velocità di produzione nel tempo.</PRF_SelfCorrectingAssemblers.description>
+
+  <PRF_MachineLearning.label>applicazioni complesse delle macchine</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Insegna alle macchine a migliorare le proprie capacità autonomamente. È necessario per gli assemblatori intelligenti che possono imparare qualsiasi ricetta.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>assemblatori intelligenti quantistici</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Impara a creare due nuovi tipi di assemblatori adattivi. Uno è super veloce ma produce prodotti di qualità molto bassa, l’altro è lento ma parte con una buona qualità.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Informazioni: Introduzione agli assemblatori</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Abbiamo sbloccato il tuo primo vero tipo di assemblatore, questo è fondamentalmente un macchinario universale che può produrre qualsiasi cosa i tuoi banchi di lavoro possano fare. Devi solo copiare le bollette con un database delle ricette e posizionarlo vicino al tuo assemblatore per mostrare le ricette.\nNota che NON RITORNA lo stesso oggetto, quindi mod come Mend e Recycle non funzioneranno sugli assemblatori, poiché distruggono i prodotti in ingresso.\n\nQuesto assemblatore ha statistiche impostate a 10, il che significa che può VEDERE solo ricette con livello richiesto di 10 o inferiore nel database. Se lo aggiorni al livello successivo sarà più intelligente e avrà un livello di abilità più alto.\nQuesto assemblatore ha una velocità fissa e non migliorerà col tempo come il livello successivo.</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

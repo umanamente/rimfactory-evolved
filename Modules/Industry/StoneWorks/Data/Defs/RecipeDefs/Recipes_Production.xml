@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Save compatibility only. Loaded jobs can finish with their original inputs.
+       Clear the inherited stonecutter user so neither table offers these batches. -->
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_StoneBlocksAnyBulk</defName>
+    <!-- Translators: Label for a generic bulk recipe that turns any stone chunk into building blocks, shown on
+         the recipe card and in bill lists. Historical bulk recipe retained for loading existing work orders, not
+         a new production bill. -->
+    <label>make any stone blocks in bulk</label>
+    <!-- Translators: Description explaining the bulk conversion of rock chunks into usable stone blocks; appears
+         under the recipe label. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <description>Cut rock chunks into usable stone blocks in bulk.</description>
+    <workerCounterClass>RecipeWorkerCounter_MakeStoneBlocks</workerCounterClass>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>StoneChunks</li>
+          </categories>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>StoneChunks</li>
+      </categories>
+    </fixedIngredientFilter>
+    <specialProducts>
+      <li>StoneBlocks</li>
+    </specialProducts>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_SandstoneBlocksBulk</defName>
+    <!-- Translators: Label for a bulk recipe that turns sandstone chunks into building blocks, shown on the
+         recipe card and in bill lists. Historical bulk recipe retained for loading existing work orders, not a
+         new production bill. -->
+    <label>make sandstone blocks in bulk</label>
+    <!-- Translators: Description explaining the bulk conversion of sandstone chunks into usable blocks; appears
+         under the recipe label. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <description>Cut sandstone chunks into usable sandstone blocks in bulk.</description>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkSandstone</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkSandstone</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BlocksSandstone>60</BlocksSandstone>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_GraniteBlocksBulk</defName>
+    <!-- Translators: Label for bulk production of granite blocks; appears in the bill list and recipe UI.
+         Historical bulk recipe retained for loading existing work orders, not a new production bill. -->
+    <label>make granite blocks in bulk</label>
+    <!-- Translators: Card description explaining that large granite chunks are cut into usable blocks in one
+         operation. Historical bulk recipe retained for loading existing work orders, not a new production bill. -->
+    <description>Cut granite chunks into usable granite blocks in bulk.</description>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkGranite</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkGranite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BlocksGranite>60</BlocksGranite>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_LimestoneBlocksBulk</defName>
+    <!-- Translators: Bill label indicating bulk production of limestone blocks. Historical bulk recipe retained
+         for loading existing work orders, not a new production bill. -->
+    <label>make limestone blocks in bulk</label>
+    <!-- Translators: Recipe card description summarizing the cutting of large limestone chunks into blocks.
+         Historical bulk recipe retained for loading existing work orders, not a new production bill. -->
+    <description>Cut limestone chunks into usable limestone blocks in bulk.</description>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkLimestone</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkLimestone</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BlocksLimestone>60</BlocksLimestone>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_SlateBlocksBulk</defName>
+    <!-- Translators: Label for a bulk recipe that turns slate chunks into building blocks, shown on the recipe
+         card and in bill lists. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <label>make slate blocks in bulk</label>
+    <!-- Translators: Description explaining the bulk conversion of slate chunks into usable blocks; appears
+         under the recipe label. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <description>Cut slate chunks into usable slate blocks in bulk.</description>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkSlate</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkSlate</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BlocksSlate>60</BlocksSlate>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>PRF_MarbleBlocksBulk</defName>
+    <!-- Translators: Label for a bulk recipe that turns marble chunks into building blocks, shown on the recipe
+         card and in bill lists. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <label>make marble blocks in bulk</label>
+    <!-- Translators: Description explaining the bulk conversion of marble chunks into usable blocks; appears
+         under the recipe label. Historical bulk recipe retained for loading existing work orders, not a new
+         production bill. -->
+    <description>Cut marble chunks into usable marble blocks in bulk.</description>
+    <workAmount>3600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkMarble</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkMarble</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BlocksMarble>60</BlocksMarble>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <recipeUsers Inherit="False"/>
+  </RecipeDef>
+
+</Defs>

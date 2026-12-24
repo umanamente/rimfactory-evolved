@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--================================ Batteries ==============================-->
+  <!-- Translators: States that a 4 kW·d battery occupies one cell, charges at 50% efficiency, and should be kept
+       under a roof. -->
+  <PRF_4k_Battery_HelpText>4 kW·d in one cell. Charging efficiency is 50%. Keep it under a roof.</PRF_4k_Battery_HelpText>
+  <!-- Translators: States that a 16 kW·d battery occupies two cells, charges at 50% efficiency, and both cells
+       must be protected from rain. -->
+  <PRF_16k_Battery_HelpText>16 kW·d in two cells. Charging efficiency is 50%. Protect both cells from rain.</PRF_16k_Battery_HelpText>
+  <!-- Translators: States that a 64 kW·d battery occupies one cell, charges at 90% efficiency, is safe in rain
+       but may break down. -->
+  <PRF_64k_Battery_HelpText>64 kW·d at 90% charging efficiency. Safe in rain, but subject to breakdowns.</PRF_64k_Battery_HelpText>
+  <!-- Translators: Battery capacity and charging note, used in machine info panel. -->
+  <PRF_256k_Battery_HelpText>256 kW·d at 100% charging efficiency. Rain and breakdowns do not interrupt operation.</PRF_256k_Battery_HelpText></LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_FurnaceI.label>高炉</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>早期的熔炉。 用于燃烧不需要的东西并将原始资源冶炼成有用的材料，也可以将石头燃烧成有用的砖头</PRF_FurnaceI.description>
+
+  <PRF_FurnaceII.label>钢炉</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>先进的钢炉、填充和冶炼原材料的炉子</PRF_FurnaceII.description>
+
+  <PRF_FurnaceIII.label>电熔矿炉</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>先进的钢炉、填充和冶炼原材料的炉子</PRF_FurnaceIII.description></LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--========================================== Metal Refinery =========================================-->
+  <ResearchProjectDef ParentName="PRF_AssemblersResearch">
+    <defName>PRF_MetalRefining</defName>
+    <!-- Translators: Label for metal refining technology, shown in the research tree. -->
+    <label>metal refining</label>
+    <techLevel>Spacer</techLevel>
+    <baseCost>4000</baseCost>
+    <!-- Translators: Description explaining that a refinery can produce plasteel by laminating steel with
+         chemfuel; displayed on the research page. -->
+    <description>A metal refinery able to produce rare metals through polymer lamination by combining chemfuel with steel to create plasteel.</description>
+    <prerequisites>
+      <li>PRF_CoreTierIII</li>
+      <li>AdvancedFabrication</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+    <researchViewX>9</researchViewX>
+    <researchViewY>2.4</researchViewY>
+  </ResearchProjectDef></Defs>

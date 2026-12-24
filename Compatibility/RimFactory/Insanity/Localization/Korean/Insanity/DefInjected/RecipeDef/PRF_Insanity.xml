@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArchoMakeInfiniteChemreactor.label>무한 화학반응기 제작</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>무한 화학반응기 제작합니다.</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>무한 화학반응기 제작 중.</ArchoMakeInfiniteChemreactor.jobString>
+  <ArchoMakeMechSerumHealer.label>치료 메카 혈청 제작</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>치료 메카 혈청 제작합니다.</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>치료 메카 혈청 제작 중.</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>부활 메카 혈청 제작</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>부활 메카 혈청 제작합니다.</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>부활 메카 혈청 제작 중.</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakePsychicAnimalPulser.label>정신 감응 동물 자극기 제작</ArchoMakePsychicAnimalPulser.label>
+  <ArchoMakePsychicAnimalPulser.description>정신 감응 동물 자극기 제작합니다.</ArchoMakePsychicAnimalPulser.description>
+  <ArchoMakePsychicAnimalPulser.jobString>정신 감응 동물 자극기 제작 중.</ArchoMakePsychicAnimalPulser.jobString>
+  <ArchoMakePsychicEmanator.label>정신 감응 방출기 제작</ArchoMakePsychicEmanator.label>
+  <ArchoMakePsychicEmanator.description>정신 감응 방출기 제작합니다.</ArchoMakePsychicEmanator.description>
+  <ArchoMakePsychicEmanator.jobString>정신 감응 방출기 제작 중.</ArchoMakePsychicEmanator.jobString>
+  <ArchoMakePsychicInsanityLance.label>정신 착란 창 제작</ArchoMakePsychicInsanityLance.label>
+  <ArchoMakePsychicInsanityLance.description>정신 착란 창 제작합니다.</ArchoMakePsychicInsanityLance.description>
+  <ArchoMakePsychicInsanityLance.jobString>정신 착란 창 제작 중.</ArchoMakePsychicInsanityLance.jobString>
+  <ArchoMakePsychicShockLance.label>정신 충격 창 제작</ArchoMakePsychicShockLance.label>
+  <ArchoMakePsychicShockLance.description>정신 충격 창 제작합니다.</ArchoMakePsychicShockLance.description>
+  <ArchoMakePsychicShockLance.jobString>정신 충격 창 제작 중.</ArchoMakePsychicShockLance.jobString>
+  <ArchoMakePsychicSoothePulser.label>정신 감응 진정기 제작</ArchoMakePsychicSoothePulser.label>
+  <ArchoMakePsychicSoothePulser.description>정신 감응 진정기 제작합니다.</ArchoMakePsychicSoothePulser.description>
+  <ArchoMakePsychicSoothePulser.jobString>정신 감응 진정기 제작 중.</ArchoMakePsychicSoothePulser.jobString>
+  <ArchoMakeVanometricPowerCell.label>바노메트릭 발전기 제작</ArchoMakeVanometricPowerCell.label>
+  <ArchoMakeVanometricPowerCell.description>바노메트릭 발전기 제작합니다.</ArchoMakeVanometricPowerCell.description>
+  <ArchoMakeVanometricPowerCell.jobString>바노메트릭 발전기 제작 중.</ArchoMakeVanometricPowerCell.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>약한 인공지능 칩으로 인격 코어 제작</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>약한 인공지능 칩 10개를 융합하여 인격 코어를 만듭니다.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>인공지능 인격 코어 제작 중.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+  <MakePaperclips.label>EMC 제작 (1개 물품)</MakePaperclips.label>
+  <MakePaperclips.description>EMC를 제작합니다. 한 번에 물품 1개(소형 10개)를 가공합니다.</MakePaperclips.description>
+  <MakePaperclips.jobString>EMC 제작 중.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>EMC 제작 (10개 물품)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>EMC를 제작합니다. 한 번에 물품 10개(소형 100개)를 가공합니다.</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>EMC 제작 중.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>EMC 제작 (75개 물품)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>EMC를 제작합니다. 한 번에 물품 75개(소형 750개)를 가공합니다.</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>EMC 제작 중.</MakePaperclipsTake75Items.jobString>
+  <PRFFuseXAndYCOmposite.label>X 및 Y 복합재 융합</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>X 복합재 10개, Y 복합재 10개와 볼라타이트를 융합해 Z 복합재 40개를 제작합니다.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Z 복합재 제작 중.</PRFFuseXAndYCOmposite.jobString>
+</LanguageData>

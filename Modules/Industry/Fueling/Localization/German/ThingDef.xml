@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FuelingMachine.label>Betankungsdispenser</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Eine einfache Betankungsmaschine, die alle standardmäßigen betankbaren Objekte wie Generatoren, Brennöfen und Mörser betankt. Sie versucht, das Ausgangsobjekt (gelbe Zelle) mit Objekten aus der Eingabe (weiße Zelle) zu betanken.\n\n(Funktioniert mit "betankbare Komponente" Gebäuden und einigen anderen z.B. SoS, CE.)</PRF_FuelingMachine.description></LanguageData>

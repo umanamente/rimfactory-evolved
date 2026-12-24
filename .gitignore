@@ -1,0 +1,27 @@
+/.local/
+**/obj/
+**/bin/
+__pycache__/
+*.pyc
+*.dll
+*.pdb
+*.rws
+*.dmp
+*.log
+*.pdn
+*.dds
+*.user
+/.vs/
+/.idea/
+/Assemblies/
+/Conflict/Assemblies/
+/About/PublishedFileId.txt
+/Build/Package/About/PublishedFileId.txt
+/_PublisherPlus.xml
+/artifacts/
+/.env
+/.env.*
+
+# Local reference files under rights review. Clear entries individually.
+/About/Preview*.png
+/Build/Package/About/Preview*.png

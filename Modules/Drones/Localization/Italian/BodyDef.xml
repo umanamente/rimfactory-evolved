@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFDrone.label>drone</PRFDrone.label>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>sensore visivo sinistro</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>sensore visivo destro</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>sensore uditivo sinistro</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>sensore uditivo destro</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.customLabel>giunto braccio sinistro</PRFDrone.corePart.parts.left_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>braccio sinistro</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>mano sinistra</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.customLabel>giunto braccio destro</PRFDrone.corePart.parts.right_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>braccio destro</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>mano destra</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.customLabel>propulsore sinistro</PRFDrone.corePart.parts.left_propeller.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>ala del propulsore sinistro</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.customLabel>propulsore destro</PRFDrone.corePart.parts.right_propeller.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>ala del propulsore destro</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+</LanguageData>

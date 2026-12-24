@@ -1,0 +1,8 @@
+<ModMetaData>
+  <name>RimFactory Evolved machine tests</name>
+  <packageId>umanamente.rfe.machinetests</packageId>
+  <author>Umanamente</author>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <loadAfter><li>umanamente.rimfactoryevolved</li></loadAfter>
+  <description>Regression tests for disposable quick-test maps only.</description>
+</ModMetaData>

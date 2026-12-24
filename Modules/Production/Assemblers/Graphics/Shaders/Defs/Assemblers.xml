@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_AssemblerDisplay</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_AssemblerDisplay.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_AssemblerDisplay</defName>
+    <shaderPath>Map/RFE_AssemblerDisplay</shaderPath>
+  </ShaderTypeDef>
+</Defs>

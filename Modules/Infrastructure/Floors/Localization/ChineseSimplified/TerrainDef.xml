@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>黄色混凝土</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>无缝混凝土地面。可用不同颜色区分工作区和通道。</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>黑色混凝土</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>无缝混凝土地面。可用不同颜色区分工作区和通道。</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>深灰色混凝土</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>无缝混凝土地面。可用不同颜色区分工作区和通道。</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>白色混凝土</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>无缝混凝土地面。可用不同颜色区分工作区和通道。</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>右斜纹地砖</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>带有黄色斜纹的钢制地砖。条纹朝右上方延伸，可搭配反向斜纹地砖铺设转角。</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>左斜纹地砖</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>带有黄色斜纹的钢制地砖。条纹朝左上方延伸，可搭配反向斜纹地砖铺设转角。</PRF_StripedTileLeft.description>
+</LanguageData>

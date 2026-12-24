@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Carriage</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Carriage.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Carriage.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3158</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Carriage</defName>
+    <shaderPath>Map/RFE_Carriage</shaderPath>
+  </ShaderTypeDef>
+</Defs>

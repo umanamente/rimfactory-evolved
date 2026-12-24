@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconExit.description>
+  <PRF_IconFire.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconGears.description>
+  <PRF_IconGun.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Ein schwach leuchtendes fluoreszierendes Schild, das auf Böden, Maschinen oder anderen Gebäuden platziert werden kann.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>Eingangsschild</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>Ausgangsschild</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>gelber Bodenpfeil</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>rotes Bodenkreuz</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>grüner Bodenpfeil</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>roter Bodenpfeil</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>Stacheldrahtschild</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>Kleidungsschild</PRF_IconClothes.label>
+  <PRF_IconCold.label>Kälteschild</PRF_IconCold.label>
+  <PRF_IconDanger.label>Gefahrenschild</PRF_IconDanger.label>
+  <PRF_IconExit.label>Fluchtwegschild</PRF_IconExit.label>
+  <PRF_IconFire.label>Hitzeschild</PRF_IconFire.label>
+  <PRF_IconGasmask.label>Gasmaske-Schild</PRF_IconGasmask.label>
+  <PRF_IconGears.label>Zahnrad-Schild</PRF_IconGears.label>
+  <PRF_IconGun.label>Waffenschild</PRF_IconGun.label>
+  <PRF_IconHospital.label>Krankenhausschild</PRF_IconHospital.label>
+  <PRF_IconPower.label>Stromschild</PRF_IconPower.label>
+  <PRF_IconPrison.label>Gefängnisschild</PRF_IconPrison.label>
+  <PRF_IconResearch.label>Forschungsschild</PRF_IconResearch.label>
+  <PRF_IconSkull.label>Totenkopfschild</PRF_IconSkull.label>
+  <PRF_IconToxic.label>Giftwarnschild</PRF_IconToxic.label>
+</LanguageData>

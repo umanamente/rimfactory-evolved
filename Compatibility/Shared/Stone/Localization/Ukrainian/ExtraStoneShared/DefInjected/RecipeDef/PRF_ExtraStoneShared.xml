@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Anorthosite.label>видобути анортозит</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>Видобуває анортозит.</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>Видобуває анортозит.</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Basalt.label>видобути базальт</PRF_Excavate_Basalt.label>
+  <PRF_Excavate_Basalt.description>Видобуває базальт.</PRF_Excavate_Basalt.description>
+  <PRF_Excavate_Basalt.jobString>Видобуває базальт.</PRF_Excavate_Basalt.jobString>
+  <PRF_Excavate_Chalk.label>видобути крейду</PRF_Excavate_Chalk.label>
+  <PRF_Excavate_Chalk.description>Видобуває крейду.</PRF_Excavate_Chalk.description>
+  <PRF_Excavate_Chalk.jobString>Видобуває крейду.</PRF_Excavate_Chalk.jobString>
+  <PRF_Excavate_Charnockite.label>видобути чарнокіт</PRF_Excavate_Charnockite.label>
+  <PRF_Excavate_Charnockite.description>Видобуває чарнокіт.</PRF_Excavate_Charnockite.description>
+  <PRF_Excavate_Charnockite.jobString>Видобуває чарнокіт.</PRF_Excavate_Charnockite.jobString>
+  <PRF_Excavate_Dacite.label>видобути дацит</PRF_Excavate_Dacite.label>
+  <PRF_Excavate_Dacite.description>Видобуває дацит.</PRF_Excavate_Dacite.description>
+  <PRF_Excavate_Dacite.jobString>Видобуває дацит.</PRF_Excavate_Dacite.jobString>
+  <PRF_Excavate_Jaspillite.label>видобути джеспіліт</PRF_Excavate_Jaspillite.label>
+  <PRF_Excavate_Jaspillite.description>Видобуває джеспіліт.</PRF_Excavate_Jaspillite.description>
+  <PRF_Excavate_Jaspillite.jobString>Видобуває джеспіліт.</PRF_Excavate_Jaspillite.jobString>
+  <PRF_Excavate_Lepidolite.label>видобути лепідоліт</PRF_Excavate_Lepidolite.label>
+  <PRF_Excavate_Lepidolite.description>Видобуває лепідоліт.</PRF_Excavate_Lepidolite.description>
+  <PRF_Excavate_Lepidolite.jobString>Видобуває лепідоліт.</PRF_Excavate_Lepidolite.jobString>
+  <PRF_Excavate_Lherzolite.label>видобути лерцоліт</PRF_Excavate_Lherzolite.label>
+  <PRF_Excavate_Lherzolite.description>Видобуває лерцоліт.</PRF_Excavate_Lherzolite.description>
+  <PRF_Excavate_Lherzolite.jobString>Видобуває лерцоліт.</PRF_Excavate_Lherzolite.jobString>
+  <PRF_Excavate_Lignite.label>видобути лігніт</PRF_Excavate_Lignite.label>
+  <PRF_Excavate_Lignite.description>Видобуває лігніт.</PRF_Excavate_Lignite.description>
+  <PRF_Excavate_Lignite.jobString>Видобуває лігніт.</PRF_Excavate_Lignite.jobString>
+  <PRF_Excavate_Migmatite.label>видобути мігматит</PRF_Excavate_Migmatite.label>
+  <PRF_Excavate_Migmatite.description>Видобуває мігматит.</PRF_Excavate_Migmatite.description>
+  <PRF_Excavate_Migmatite.jobString>Видобуває мігматит.</PRF_Excavate_Migmatite.jobString>
+  <PRF_Excavate_Monzonite.label>видобути монцоніт</PRF_Excavate_Monzonite.label>
+  <PRF_Excavate_Monzonite.description>Видобуває монцоніт.</PRF_Excavate_Monzonite.description>
+  <PRF_Excavate_Monzonite.jobString>Видобуває монцоніт.</PRF_Excavate_Monzonite.jobString>
+  <PRF_Excavate_Obsidian.label>видобути обсидіан</PRF_Excavate_Obsidian.label>
+  <PRF_Excavate_Obsidian.description>Видобуває обсидіан.</PRF_Excavate_Obsidian.description>
+  <PRF_Excavate_Obsidian.jobString>Видобуває обсидіан.</PRF_Excavate_Obsidian.jobString>
+  <PRF_Excavate_Rhyolite.label>видобути ріоліт</PRF_Excavate_Rhyolite.label>
+  <PRF_Excavate_Rhyolite.description>Видобуває ріоліт.</PRF_Excavate_Rhyolite.description>
+  <PRF_Excavate_Rhyolite.jobString>Видобуває ріоліт.</PRF_Excavate_Rhyolite.jobString>
+  <PRF_Excavate_Scoria.label>видобути вулканічний шлак</PRF_Excavate_Scoria.label>
+  <PRF_Excavate_Scoria.description>Видобуває вулканічний шлак.</PRF_Excavate_Scoria.description>
+  <PRF_Excavate_Scoria.jobString>Видобуває вулканічний шлак.</PRF_Excavate_Scoria.jobString>
+  <PRF_Excavate_Serpentinite.label>видобути серпентиніт</PRF_Excavate_Serpentinite.label>
+  <PRF_Excavate_Serpentinite.description>Видобуває серпентиніт.</PRF_Excavate_Serpentinite.description>
+  <PRF_Excavate_Serpentinite.jobString>Видобуває серпентиніт.</PRF_Excavate_Serpentinite.jobString>
+  <PRF_Excavate_Siltstone.label>видобути алевроліт</PRF_Excavate_Siltstone.label>
+  <PRF_Excavate_Siltstone.description>Видобуває алевроліт.</PRF_Excavate_Siltstone.description>
+  <PRF_Excavate_Siltstone.jobString>Видобуває алевроліт.</PRF_Excavate_Siltstone.jobString>
+  <PRF_Excavate_Sovite.label>видобути совіт</PRF_Excavate_Sovite.label>
+  <PRF_Excavate_Sovite.description>Видобуває совіт.</PRF_Excavate_Sovite.description>
+  <PRF_Excavate_Sovite.jobString>Видобуває совіт.</PRF_Excavate_Sovite.jobString>
+  <PRF_Excavate_Thometzekite.label>видобути томецекіт</PRF_Excavate_Thometzekite.label>
+  <PRF_Excavate_Thometzekite.description>Видобуває томецекіт.</PRF_Excavate_Thometzekite.description>
+  <PRF_Excavate_Thometzekite.jobString>Видобуває томецекіт.</PRF_Excavate_Thometzekite.jobString>
+</LanguageData>

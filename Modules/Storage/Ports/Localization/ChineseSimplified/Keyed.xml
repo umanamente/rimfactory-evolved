@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>连接仓储，选择存入或取出，然后按需设置物品筛选器和输出限制。</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>这类似于I/O端口 \n 我需要看一下冰箱组件，它的行为很奇怪，如果不工作，请再次尝试设置货运平台，然后调入/调出，并确保设置正确，它应该可以适应。 （寻找解决方法）</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>输出设置...</PRFIOOutputSettings>
+  <PRFIOMode>I/O 模式</PRFIOMode>
+  <PRFIOInput>输入</PRFIOInput>
+  <PRFIOOutput>输出</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>【使用最小值】被勾选时，如果物品少于设定数量I/O端口会将物品返还仓储平台。如果存放的物品超过最小值，它只会拿取物品。</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>【使用最大值】被勾选时，如果I/O端口上堆叠的物品已满或者大于、等于设定数量，它会停止获取物品。</IOPort_Maximum_UseTooltip>
+  <IOPort_Maximum>当前上限：{0}</IOPort_Maximum>
+  <IOPort_Minimum>当前下限：{0}</IOPort_Minimum>
+  <RFE_PortPawnIntake>接受送货</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>当此端口比目标仓储更近时，殖民者可在这里交付物品。仓储控制优先级、筛选器和访问权限。送货期间仍可取货。</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>供给机器</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>允许输入区内包含此端口的机器直接从连接的仓储取用未预约物品。殖民者可同时使用端口。</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Close>关闭</RFE_Ports_Close>
+  <RFE_Ports_Port>端口</RFE_Ports_Port>
+  <RFE_Ports_Store>仓储</RFE_Ports_Store>
+  <RFE_Ports_Access>殖民者访问</RFE_Ports_Access>
+  <RFE_Ports_Back>返回</RFE_Ports_Back>
+  <RFE_Ports_Choose>编辑已连接端口</RFE_Ports_Choose>
+  <RFE_Ports_Compatible>兼容</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>已连接端口</RFE_Ports_Connected>
+  <RFE_Ports_Count>端口</RFE_Ports_Count>
+  <RFE_Ports_Current>已连接</RFE_Ports_Current>
+  <RFE_Ports_Direct>在地图或列表中选择仓储</RFE_Ports_Direct>
+  <RFE_Ports_Edit>重命名</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>全部</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>可更改</RFE_Ports_Editable>
+  <RFE_Ports_Empty>没有连接端口</RFE_Ports_Empty>
+  <RFE_Ports_Filter>物品筛选器</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>仅输出</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>方向</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>禁止取用输出物品</RFE_Ports_Forbid>
+  <RFE_Ports_From>从仓储取出</RFE_Ports_From>
+  <RFE_Ports_High>最大</RFE_Ports_High>
+  <RFE_Ports_Hint>仅更改已编辑的设置</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>请输入有效数字。最小值不能大于最大值。</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>输出设置</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>更换仓储</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>最小</RFE_Ports_Low>
+  <RFE_Ports_Map>在此处或地图上选择</RFE_Ports_Map>
+  <RFE_Ports_MapOver>点击选择</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>未连接</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>未找到兼容仓储</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>已连接</RFE_Ports_Now>
+  <RFE_Ports_OutOf>/</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>选择仓储</RFE_Ports_Picker>
+  <RFE_Ports_PortTip>为选定端口设置仓储和方向。在地图或列表中选择仓储。</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>端口</RFE_Ports_Ports>
+  <RFE_Ports_Preview>预览</RFE_Ports_Preview>
+  <RFE_Ports_Search>搜索仓储</RFE_Ports_Search>
+  <RFE_Ports_Shared>不同仓储</RFE_Ports_Shared>
+  <RFE_Ports_Sort>重新整理</RFE_Ports_Sort>
+  <RFE_Ports_StoreTip>管理仓储及其连接端口。</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>新仓储</RFE_Ports_Switch>
+  <RFE_Ports_To>存入仓储</RFE_Ports_To>
+  <RFE_Ports_Unchanged>不变</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>断开连接</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>混合</RFE_Ports_Varies>
+  <RFE_Ports_Planned>蓝图</RFE_Ports_Planned>
+  <RFE_Ports_Building>建筑</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>高级端口</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>推送器</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>冷藏端口</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>等待仓储建成</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>建成后自动连接端口</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>按需</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>殖民者送货和机器访问</RFE_Ports_Smart>
+</LanguageData>

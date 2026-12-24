@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeOneAssembler_I_HelpText>Añade los proyectos en el orden deseado, selecciona la casilla de salida, proporciona los ingredientes y conecta la alimentación eléctrica. Aprende las recetas de las mesas de trabajo cercanas con una base de datos portátil y luego instálala dentro del alcance de datos del ensamblador.\n\nNivel de habilidad: 10. Arte: 9.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Este ensamblador mejora su velocidad y la calidad de sus productos con la práctica. Su bonificación de velocidad disminuye durante la inactividad. Añade los proyectos en el orden deseado, selecciona la casilla de salida, proporciona los ingredientes y conecta la alimentación eléctrica. Utiliza una base de datos de recetas portátil para aprender recetas y compartirlas con el ensamblador.\n\nNivel de habilidad: 20. Arte: 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Orden actual: {0} ({1} trabajo restante)</SAL3_BillReport>
+  <SAL3_Products>Productos pendientes de colocar: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>No se encontraron recetas.</SALMessage_NoRecipes>
+  <SAL_Name>una máquina</SAL_Name>
+  <SALInspect_RecipeReport>Receta actual: {0} \n Trabajo restante: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Algunas órdenes han sido eliminadas porque el ensamblador inteligente ya no puede fabricarlas.</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>Proyectos</SAL3_BillsTabLabel>
+  <SALToggleForbidden>Permitir usar prohibidos</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Permitir/Denegar que el ensamblador automático tome objetos prohibidos. Marcar permite.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Velocidad de producción para la receta actual ({0}): {1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>Resumen</RFE.Quantum.Command>
+  <RFE.Quantum.Description>Ver objetos legendarios y de obra maestra producidos por todos los ensambladores cuánticos principales en este mapa y gestionar notificaciones.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Ensambladores cuánticos</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Legendaria ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Obra maestra ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Ensambladores cuánticos en este mapa\n\nDesde la última visita\nLegendaria ×{0}\nObra maestra ×{1}\n\nHaga clic para abrir el resumen.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Desde la última visita</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>Todo el tiempo</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Item>Artículo</RFE.Quantum.Item>
+  <RFE.Quantum.Legendary>legendaria</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>obra maestra</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Total>Total</RFE.Quantum.Total>
+  <RFE.Quantum.Empty>Los ensambladores aún no han producido un objeto legendario o de obra maestra.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>No hay nuevos objetos desde tu última visita.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Mostrar resumen a la derecha</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Cerrar el resumen oculta la alerta durante 5 segundos en tiempo real. Sólo vuelve si aparecen nuevos objetos. Esta configuración se aplica a todos los mapas de esta partida. Los totales de producción siempre están disponibles en el ensamblador.</RFE.Quantum.ShowTip>
+</LanguageData>

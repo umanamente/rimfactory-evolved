@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase.label>Base de recettes portable</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>Stocke les recettes apprises à partir des établis proches. Réinstallez-la dans la zone de base de données d'un assemblageur pour les partager. La déplacer conserve les recettes apprises mais interrompt la recette en cours d'apprentissage. Les cellules blanches montrent la plage d'importation.</PRF_RecipeDatabase.description></LanguageData>

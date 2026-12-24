@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--==================== Recipe database ====================-->
+  <!-- This machine can import recipes from any bench and afterwards being moved near a assembler for use. -->
+  <ThingDef ParentName="PRF_BuildingBase">
+    <defName>PRF_RecipeDatabase</defName>
+    <!-- Translators: Label shown for a portable recipe database item in the build menu and inventory; used to
+         store learned recipes. -->
+    <label>portable recipe database</label>
+    <!-- Translators: Description on the info card of the recipe database, explaining storage of nearby worktable
+         recipes, sharing via assembler range, and movement behavior with cell layout. -->
+    <description>Stores recipes learned from nearby worktables. Reinstall it within an assembler’s database range to share them. Moving it preserves learned recipes but interrupts the recipe currently being learned. White cells show the import range.</description>
+    <thingClass>ProjectRimFactory.SAL3.Things.Building_RecipeHolder</thingClass>
+    <designatorDropdown>PRF_AssemblerGroup</designatorDropdown>
+    <graphicData>
+      <texPath>SAL3/DISK_HARDWARE4</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <uiIconScale>0.7</uiIconScale>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>70</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>1140</MarketValue>
+      <Flammability>1.0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <costList>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <Steel>20</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <PRF_DataDisk>1</PRF_DataDisk>
+    </costList>
+    <tickerType>Normal</tickerType>
+    <neverMultiSelect>true</neverMultiSelect>
+    <staticSunShadowHeight>0.1</staticSunShadowHeight>
+    <inspectorTabs>
+      <li>ProjectRimFactory.SAL3.Things.ITab_RecipeHolder</li>
+    </inspectorTabs>
+    <uiIconPath>SAL3/Displays/DatabaseIcon</uiIconPath>
+    <uiIconOffset>(0,-0.065)</uiIconOffset>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_AssemblerDisplay">
+        <model>Database</model>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li Class="ProjectRimFactory.SAL3.Things.CompProperties_RecipeImportRange">
+        <range>5</range>
+        <ghostColor>(1,1,1,1)</ghostColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PRF_MagneticTape</li>
+    </researchPrerequisites>
+  </ThingDef></Defs>

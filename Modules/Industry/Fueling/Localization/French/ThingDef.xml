@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FuelingMachine.label>distributeur de carburant</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Une simple machine de ravitaillement capable de recharger tous les objets rechargeables standard comme générateurs, braziers et mortiers. Elle tentera de remplir la sortie (cellule jaune) avec des objets provenant d'entrée (cellule blanche).\n\n(Fonctionne avec les bâtiments « comp. rechargeable » et certains autres ex., SoS, CE.)</PRF_FuelingMachine.description></LanguageData>

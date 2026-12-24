@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkII.label>пульс-руйник Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Автоматичний кар'єр, що постійно видобуває ресурси з ґрунту, включаючи кам'яні блоки, матеріали та компоненти. Приблизно раз на {period} виробляє випадковий ресурс.\n\nУВАГА: Автоматичні копальні можуть привернути інсектоїдні інфестації до вашого місця!</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkI.label>Свердло‑авгур</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Ранній автоматичний кар’єр, що постійно видобуває ресурси з ґрунту, включаючи кам’яні блоки, матеріали та компоненти. Приблизно раз на {period} виробляє випадковий ресурс.\n\nУВАГА: автоматичне видобування може привернути інсектоїдну інфестацію до вашого розташування!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>Пульсове сверло Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>Найпрогресивніша форма автоматичного кар’єру, цей пристрій використовує передові технології для безпечного видобування без привернення уваги інсектоїдів. Він також виробляє лише цінні мінерали, ніколи не каміння.</PRF_DeepQuarry_mkIII.description></LanguageData>

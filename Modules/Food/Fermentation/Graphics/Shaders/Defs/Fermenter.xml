@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Fermenter</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_Fermenter.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Fermenter</defName>
+    <shaderPath>Map/RFE_Fermenter</shaderPath>
+  </ShaderTypeDef>
+</Defs>

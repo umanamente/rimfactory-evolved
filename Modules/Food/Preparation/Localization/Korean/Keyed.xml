@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!--================================ Cooking ==============================-->
+  <PRF_SelfPrepper_HelpText>자동 식품 준비대입니다. 재료를 공급하면 선택한 출력 칸에 제품을 배출합니다.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>동물의 사체를 가공해 고기, 가죽 및 기타 부산물을 배출합니다. 대부분의 동물은 두 종류 이상의 자원을 제공하므로 막히지 않도록 출력 칸을 비워 두세요.</PRF_MeatGrinder_HelpText></LanguageData>

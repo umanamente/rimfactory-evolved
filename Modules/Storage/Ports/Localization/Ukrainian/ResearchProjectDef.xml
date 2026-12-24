@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_StorageIO.label>холографічне сховище Thornsworth</PRF_StorageIO.label>
+  <PRF_StorageIO.description>Холографічний художник Thornsworth створював шедеври протягом багатьох років, незважаючи на поступово розвинену сліпоту. Коли холографічне зберігання даних було вдосконалено, він відіграв ключову роль у розвитку холографічного сховища предметів.\nПозволює зберігати предмети в цифровому сховищі, яке може бездротово передавати та приймати сигнали на будь-який порт вводу-виведення на карті.\n\nВам буде бракувати, Thornsworth.</PRF_StorageIO.description>
+
+  <PRF_StorageIO_II.label>покращене бездротове зберігання</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Покращення бездротового зберігання. \nДозволяє будувати порти введення‑виведення (і ще більше, незабаром).</PRF_StorageIO_II.description>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFDrone.label>drone</PRFDrone.label>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur visuel gauche</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur visuel droit</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur auditif gauche</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur auditif droit</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.customLabel>articulation bras gauche</PRFDrone.corePart.parts.left_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>bras gauche</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>main gauche</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.customLabel>articulation bras droit</PRFDrone.corePart.parts.right_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>bras droit</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>main droite</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.customLabel>hélice gauche</PRFDrone.corePart.parts.left_propeller.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>aile d'hélice gauche</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.customLabel>hélice droite</PRFDrone.corePart.parts.right_propeller.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>aile d'hélice droite</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+</LanguageData>

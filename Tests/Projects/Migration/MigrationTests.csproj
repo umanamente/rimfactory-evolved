@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.11" PrivateAssets="All" />
+    <ProjectReference Include="../../../Build/ProjectRimFactory.csproj">
+      <AdditionalProperties Condition="'$(MachineModOutput)' != ''">OutputPath=$(MachineModOutput)</AdditionalProperties>
+    </ProjectReference>
+    <Compile Include="../../Framework/Protocols/FilmProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/LogisticsProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/PairProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/RestartProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/RunProtocol.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!--================================ Assemblers ==============================-->
+  <!-- Translators: Help text for the portable recipe database, outlining placement, usage, and sharing mechanics
+       across worktables. -->
+  <!-- Translators: The database learns the recipe, not the player or the colonist. A worktable range is for learning/importing recipes, while the assembler database range is for sharing stored recipes with the assembler. -->
+  <PRF_RecipeDatabase_HelpText>Place the database within range of a worktable. Open its Recipes tab, select a recipe and learn it. Reinstall the database within an assembler’s database range to share learned recipes. It can store recipes from multiple worktables.</PRF_RecipeDatabase_HelpText>
+
+<!-- Translators: Tab title for the recipe holder interface, indicating that it displays available recipes.
+     Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_TabName>Recipes</PRF_RecipeTab_TabName>
+<!-- Translators: Checkbox label in the recipe tab to filter and show only recipes that have been saved by the
+     player. Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_FilterSaved>Show saved</PRF_RecipeTab_FilterSaved>
+<!-- Translators: Checkbox label in the recipe tab to filter and show only recipes that are learnable but not yet
+     learned. Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_FilterLearnable>Show learnable</PRF_RecipeTab_FilterLearnable>
+<!-- Translators: Checkbox label in the recipe tab to filter and show only recipes currently queued for learning.
+     Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_FilterQueue>Show queued</PRF_RecipeTab_FilterQueue>
+<!-- Translators: Button text used when a learnable recipe is selected, allowing the player to add it to the
+     learning queue. Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_Button_Learn>Learn</PRF_RecipeTab_Button_Learn>
+<!-- Translators: Button text shown next to a queued recipe, enabling the player to cancel its learning request.
+     Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_Button_Cancel>Cancel</PRF_RecipeTab_Button_Cancel>
+<!-- Translators: Button text that lets the player forget a saved recipe; typically appears in the recipe list.
+     Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_Button_Forget>Forget</PRF_RecipeTab_Button_Forget>
+<!-- Translators: Button text for aborting an ongoing recipe learning process; includes a placeholder showing the
+     remaining work amount. Format arguments: {0} = abort action label. Reference: ITab_RecipeHolder.cs. -->
+<PRF_RecipeTab_Button_Abort>({0}) Abort</PRF_RecipeTab_Button_Abort>
+  <!-- Translators: S.A.L. and programmable assembler controls/recipes. Bill is a RimWorld production work order,
+       never an invoice. A data disk stores learned recipe data. -->
+  <!-- Translators: Message shown when no data disk is placed near the assembler; prompts player to add a disk. -->
+  <SALMessage_NoDataDiskFound>Please place a data disk nearby first.</SALMessage_NoDataDiskFound>
+  <!-- Translators: Button label used to initiate importing a recipe from nearby work tables into the assembler. -->
+  <SALDataStartEncoding>Import recipe...</SALDataStartEncoding>
+  <!-- Translators: Tooltip describing the import action; explains that a new recipe can be loaded from adjacent
+       tables. -->
+  <SALDataStartEncoding_Desc>Import a new recipe from nearby work tables.</SALDataStartEncoding_Desc>
+  <!-- Translators: Command button that cancels all current bills on the assembler, clearing its queue. -->
+  <SALDataCancelBills>Cancel bills</SALDataCancelBills>
+  <!-- Translators: Inspection panel line listing all recipes currently stored in the assembler, joined by
+       commas; placeholder {0} is the comma‑separated list of recipe labels. Reference: Building_RecipeHolder.cs. -->
+  <SAL3_StoredRecipes>Stored recipes: {0}</SAL3_StoredRecipes></LanguageData>

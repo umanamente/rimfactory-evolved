@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FactoryEntrepreneur.label>Фабричний підприємець</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>Мала група інженерів надсилається допомогти новоствореній фабриці з вантажем нових обладнань і запасів. На шляху їх атакують пірати, і вони потрапляють у авіакатастрофу на сусідній планеті. Тепер їм потрібно вижити й побудувати нову фабрику.\n\nЧерез десять днів буде рейд від тих самих піратів, що збили їх корабель. Потрібно швидко підготуватись.</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>4 науковці, що впали – досвід Project RimFactory</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>Мала група інженерів надсилається допомогти новоствореній фабриці з вантажем нових обладнань і запасів. На шляху їх атакують пірати, і вони потрапляють у авіакатастрофу на сусідній планеті. Тепер їм потрібно вижити й побудувати нову фабрику.\n\nЧерез десять днів буде рейд від тих самих піратів, що збили їх корабель. Потрібно швидко підготуватись.</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
+  <PRF_FactoryEntrepreneur.scenario.name>Фабричний підприємець</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>Мала група інженерів надсилається допомогти новоствореній фабриці з вантажем нових обладнань і запасів. На шляху їх атакують пірати, і вони потрапляють у авіакатастрофу на сусідній планеті. Тепер їм потрібно вижити й побудувати нову фабрику.\n\nЧерез десять днів буде рейд від тих самих піратів, що збили їх корабель. Потрібно швидко підготуватись.</PRF_FactoryEntrepreneur.scenario.description>
+</LanguageData>

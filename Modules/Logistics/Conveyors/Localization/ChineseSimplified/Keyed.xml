@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- BeltConveyor -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>非常高</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>高</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>正常</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>低</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <!-- FilterTab(BeltConveyor) -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>过滤器</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>为输出方向的项设置筛选器。方向</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>（未连接）</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>从中选择副本</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>产品或物品的数量达到上限时停止加工。可以指定统计区域，请确认产物能放进该区域。</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>设置物品或堆叠的数量上限。</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.Conveyor.IsAtEndOfLine>传送带末端</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>停留传送带</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>当此传送带位于末端或向组装机供料时，启用此项可将物品留在带上，直到被取走。关闭后，物品会送往下一段传送带；若没有后续传送带且地面有空位，则放到地上。</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>分流器至少需要一个启用的输出端！</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF_DropFromConveyorDesc>将传送带承载的物品卸到附近地面，包括地下传送带。</PRF_DropFromConveyorDesc>
+  <PRF_Conveyor_Simple_I_HelpText>智能传送带可以在X和T区域相互连接，还可以通过过滤器设置拐角处的垃圾，也可以在地下和内墙使用。</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>智能传送带可以在X和T区域相互连接，还可以通过过滤器设置拐角处的垃圾，也可以在地下和内墙使用。</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>地下传送带可以穿过机器和墙壁下方。与地面传送带连接时需要地下入口或出口；取货需要提取器或地下出口。使用与传送带同层的分流器。</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>地下入口：将地面传送带连接到地下传送带时需要入口。地面提取器可直接向地下传送带送货。</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>地下出口：地下传送带需要出口才能连接地面仓储、库存区和传送带。没有出口时，物品停留在地下带上，直到被取走或增加下一段传送带。</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>在路线中设置输出方向、优先级和物品筛选器。分流器选择优先级最高的可用输出，相同优先级的合适输出轮流使用。</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>按住鼠标左键拖动以铺设传送带。</RFE_Belt_Start>
+  <RFE_Belt_Turn>将这段传送带的出口转向此方向。</RFE_Belt_Turn>
+  <RFE_Belt_Clash>转动这段传送带。两段传送带的出口将相对，无法相互传送物品。</RFE_Belt_Clash>
+  <RFE_Belt_Drag>按住鼠标左键拖动以延长传送带。沿原路往回拖可缩短路线。松开鼠标放置蓝图，或按 Esc 取消。</RFE_Belt_Drag>
+  <RFE_Belt_Count>传送带 ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>路线受阻。请退回最后一个可建造的格子。</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>撤销铺设</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>取消上次拖动放置的全部 {0} 个蓝图（Ctrl+Z）。</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>路线</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>分流器</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>为一个或多个传送带分流器设置输出方向、优先级和物品筛选器。</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>编辑</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>全部选定</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>已选 {0}</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>输入</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>输出</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>开启</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>关闭</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>开启</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>关闭</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>无路线</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>地面</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>自动输入</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>此侧没有可编辑的输出。</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0}/{1} 开启</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>优先级</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>物品筛选器</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>所有物品 · 编辑</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>不同筛选器 · 编辑</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>允许 {0} 种 · 编辑</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>从仓储复制筛选器…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>左键 — 选择 · 右键 — 切换</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>{0} 个输出共享筛选器。</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>筛选器不同。第一个输出作为全部 {0} 个的模板。</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>应用于 {0} 个输出</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>显示全地图的地下传送带。</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>选择出口 · {0} 段地下传送带</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>请选择入口前方的格子。</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>此处无法建造地下传送带。</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>旋转出口，使其不朝向来料的传送带。</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>入口未连接到地下传送带出口。</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>出口未连接到地下传送带入口。</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>地下通道断开</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>连接地下通道</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>规划缺少的地下传送带，并将已有区段转向出口。必要时也会旋转入口或出口。</RFE_Tunnel_ConnectDesc>
+</LanguageData>

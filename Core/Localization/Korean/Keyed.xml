@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- common -->
+  <PRF.AutoMachineTool.MustInWall>벽에만 설치할 수 있습니다.</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.SelectOutputDirectionDesc>생산품의 출력 목적지를 지정합니다. 출력 구역 또는 겹쳐 있는 유효한 보관 구역에 생산품을 놓습니다.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
+
+  <PRF.AutoMachineTool.ForbidOutputItemLabel>산출품 사용 금지</PRF.AutoMachineTool.ForbidOutputItemLabel>
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>기계가 출력 물품을 자동으로 금지하여 정착민이 수동 운반하지 않게 합니다.</PRF.AutoMachineTool.ForbidOutputItemDesc>
+
+  <PRF.AutoMachineTool.OutputDirectionN>북</PRF.AutoMachineTool.OutputDirectionN>
+  <PRF.AutoMachineTool.OutputDirectionNE>북동</PRF.AutoMachineTool.OutputDirectionNE>
+  <PRF.AutoMachineTool.OutputDirectionE>동</PRF.AutoMachineTool.OutputDirectionE>
+  <PRF.AutoMachineTool.OutputDirectionSE>남동</PRF.AutoMachineTool.OutputDirectionSE>
+  <PRF.AutoMachineTool.OutputDirectionS>남</PRF.AutoMachineTool.OutputDirectionS>
+  <PRF.AutoMachineTool.OutputDirectionSW>남서</PRF.AutoMachineTool.OutputDirectionSW>
+  <PRF.AutoMachineTool.OutputDirectionW>서</PRF.AutoMachineTool.OutputDirectionW>
+  <PRF.AutoMachineTool.OutputDirectionNW>북서</PRF.AutoMachineTool.OutputDirectionNW>
+
+  <PRF.AutoMachineTool.PlaceNotAllowed>S.A.L. 작업기는 작업대의 상호작용 위치에서 작업대 방향으로 설치해야 합니다.</PRF.AutoMachineTool.PlaceNotAllowed>
+
+  <PRF.AutoMachineTool.StatWorking>진행 중. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>진행 중.</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.StatReady>대기 중.</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.StatPlacing>배출 중. [배출 대기 중인 결과물 {0}개]</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.PlacingSingle>{0} 배출 대기 중.</PRF.AutoMachineTool.PlacingSingle>
+
+  <PRF.AutoMachineTool.Priority>우선순위</PRF.AutoMachineTool.Priority>
+
+  <PRF.AutoMachineTool.OutputDirection>출력 목적지. [{0}]</PRF.AutoMachineTool.OutputDirection>
+  <PRF.AutoMachineTool.OutputDirection.N>북</PRF.AutoMachineTool.OutputDirection.N>
+  <PRF.AutoMachineTool.OutputDirection.NE>북동</PRF.AutoMachineTool.OutputDirection.NE>
+  <PRF.AutoMachineTool.OutputDirection.E>동</PRF.AutoMachineTool.OutputDirection.E>
+  <PRF.AutoMachineTool.OutputDirection.SE>남동</PRF.AutoMachineTool.OutputDirection.SE>
+  <PRF.AutoMachineTool.OutputDirection.S>남</PRF.AutoMachineTool.OutputDirection.S>
+  <PRF.AutoMachineTool.OutputDirection.SW>남서</PRF.AutoMachineTool.OutputDirection.SW>
+  <PRF.AutoMachineTool.OutputDirection.W>서</PRF.AutoMachineTool.OutputDirection.W>
+  <PRF.AutoMachineTool.OutputDirection.NW>북서</PRF.AutoMachineTool.OutputDirection.NW>
+
+  <!-- PowerTab -->
+  <PRF.AutoMachineTool.SupplyPower.TabName>오버클럭</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.Description>전력 공급을 늘려 작업 속도를 증가시킵니다.</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>전력 공급을 늘려 작업 범위를 증가시킵니다.</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>오버클럭으로 속도 증가 ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>오버클럭으로 범위 향상 ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>태양등 (전력 - 2000)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>총 전력 사용량:\n기본 [{0}] + 작업 속도 오버클럭 [{1}] + 작업 범위 오버클럭 [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append> + {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End> = [{0} W]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} W</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>현재 작업 속도 {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0}칸</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>현재 작업 범위 {0}칸</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+
+
+
+
+
+
+  <!-- LimitationTab -->
+  <!--<PRF.AutoMachineTool.ProductLimitation.TabName>설정</PRF.AutoMachineTool.ProductLimitation.TabName>-->
+  <PRF.AutoMachineTool.ProductLimitation.Description>수량이 한도에 도달하면 가공을 중단합니다. 수량을 셀 구역을 지정할 수 있습니다. 생산품을 그 구역에 놓을 수 있는지 확인하세요.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>최대 개수</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>[최대 개수 제한 활성화]</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.EntierMap>구역 없음 (맵 전체)</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.CountZone>개수를 확인할 저장구역</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.Male>수컷</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.Female>암컷</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.Adult>성체</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.Young>유체</PRF.AutoMachineTool.Young>
+  <PRF.AutoMachineTool.RaceName>가축 종류</PRF.AutoMachineTool.RaceName>
+
+
+  <!-- AutoMiner -->
+  <PRF.AutoMachineTool.AutoMiner.MineOre>{0} 채굴 중.</PRF.AutoMachineTool.AutoMiner.MineOre>
+
+  <PRF.AutoMachineTool.None>성별 무관</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>집계할 구역을 선택하세요. 구역을 지정하지 않으면 맵 전체의 물품을 셉니다.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.StatPaused>중지됨. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatPaused>
+  <PRF.AutoMachineTool.WaitingForBench>작업대 대기 중.</PRF.AutoMachineTool.WaitingForBench>
+
+  <PRFHelp>도움말</PRFHelp>
+  <PRFHelpDesc>도움말 열기.</PRFHelpDesc>
+  <PRFViewOrdo>오르도 히스토리아: {0}</PRFViewOrdo>
+
+
+  <!--================================ S.A.L ==============================-->
+
+
+  <!--================================ Drone stuff ==============================-->
+
+  <!--   <xxx_HelpText></xxx_HelpText>   -->
+
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>범위: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>범위 형태: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>범위 형태를 직접 바꿀 수 있습니다.</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>속도: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>제작법 가져오기 범위: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>범위: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>{0}틱마다 작업</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_DescriptionPeriodMinutes>{0}분</PRF_DescriptionPeriodMinutes>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>초기 드론 수: {0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>최대 드론 수: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>범위: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>수면 시간: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>작업 종류:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>품질: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>속도 배율: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>연구에 따른 기술 레벨 상한:</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>기술 레벨은 연구에 따라 달라집니다</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>최대 기술 레벨(연구에 따라 달라짐):</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>기본 기술 레벨:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_PlaceWorker_NaturalWall_denied>세 칸 너비의 자연 암석에 설치해야 합니다.</PRF_PlaceWorker_NaturalWall_denied>
+
+
+  <PRF_SettingsITab_TipSignal_RotInputRange>입력 범위를 시계 방향으로 회전</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_DropThing>{0} 바닥에 내려놓기</PRF_DropThing>
+  <PRF_CouldNotPlaceThing>{0}을(를) 놓을 자리가 없습니다.</PRF_CouldNotPlaceThing>
+  <PRFBlockedBy>막고 있는 대상: {0}</PRFBlockedBy>  <!-- Cannot be placed b/c of, etc -->
+  <!-- Some languages are RtoL, and might want "(default) {0}" -->
+  <PRF_Default_Tag>{0} (기본값)</PRF_Default_Tag>
+  <PRFSettingsTab>설정</PRFSettingsTab>
+  <PRF.Common.OutputToStockpile>보관 구역 전체 사용</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>목표 보관 구역의 사용 가능한 모든 칸에 생산품을 배치할 수 있습니다.</PRF.Common.OutputToStockpileDesc>
+
+  <PRFNoDesc>-</PRFNoDesc>
+
+  <PRF_SettingsTab_RangeType_Label>작동 범위 설정</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_CircleRange>주변 원형 구역</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>전방 정사각형 구역</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_RectRange>주변 정사각형 구역</PRF_SettingsTab_RangeType_RectRange>
+
+
+  <PRF_TimeLeftToDisintegrate>분해까지 남은 시간: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_DisintegrationMessage>{0}: 분해되었습니다.</PRF_DisintegrationMessage>
+  <PRFDepositWithdraw>예치/인출</PRFDepositWithdraw>
+  <PRFDepositWithdrawMode>모드:</PRFDepositWithdrawMode>
+  <PRFDeposit>예치</PRFDeposit>
+  <PRFWithdraw>인출</PRFWithdraw>
+  <PRFAmount>수량</PRFAmount>
+  <PRFInputInvalid>잘못된 입력입니다.</PRFInputInvalid>
+
+  <PRFOutputItems>출력 물품</PRFOutputItems>
+  <PRFPawnAccessLabel>정착민 접근 허용</PRFPawnAccessLabel>
+  <PRFPawnAccessDesc>정착민이 이 저장소의 물품을 스스로 가져갈 수 있도록 허용합니다.</PRFPawnAccessDesc>
+  <!--Lamp colors-->
+  <PRF_ChangeColorGizmo>조명 색상 ({0})</PRF_ChangeColorGizmo>
+  <PRF_Warm_White>온백색</PRF_Warm_White>
+  <PRF_Cool_White>백색</PRF_Cool_White>
+  <PRF_Red>빨간색</PRF_Red>
+  <PRF_Blue>파란색</PRF_Blue>
+  <PRF_Green>초록색</PRF_Green>
+  <PRF_Cyan>청록색</PRF_Cyan>
+  <PRF_Yellow>노란색</PRF_Yellow>
+  <PRF_Magenta>자홍색</PRF_Magenta>
+  <PRF_None>없음</PRF_None>
+  <PRF_DescriptionUpdate_CanMine>채굴 가능:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;출력 설정:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;가공 한도:&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_MakeStockpileZoneLabel>비축 구역 만들기</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>{0}% 확률로 추가 생산:\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>확률:</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>{0}% 확률로 다음 품목으로 대체:\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_Toggle_ForbidOnPlacement>산출품 사용 금지</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>물품을 놓을 때 자동으로 금지합니다.</PRF_Toggle_ForbidOnPlacementDesc>
+  <SearchingForIngredients>재료 탐색 중...</SearchingForIngredients>
+  <PRF_OutputBufferWarning>결과물 배출 대기열이 가득 차있습니다.</PRF_OutputBufferWarning>
+  <AdjustDirection_Output>배출 구역 조정</AdjustDirection_Output>
+  <AssemblerIdle>대기 중</AssemblerIdle>
+  <AssemblerNoBills>계획서 입력 대기 중.</AssemblerNoBills>
+  <SwitchedOff>꺼짐</SwitchedOff>
+
+  <!--Mod settings-->
+  <ProjectRimFactoryModName>프로젝트 림팩토리</ProjectRimFactoryModName>
+  <PRF_CantCreateStockpile>비축 구역을 만들 수 없습니다. 빈 칸이 없습니다.</PRF_CantCreateStockpile>
+
+
+  <PRF.Settings.RequireReboot>설정을 적용하려면 RimWorld를 다시 시작할까요?</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>선택</PRF.Settings.Select>
+  <PRF.Settings.TopMessage><![CDATA[<size=20>모든 변경사항은 <b><i><color=red>게임을 재시작해야 적용됩니다.</color></i></b></size>]]></PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>설정을 변경하고 확인 버튼을 누를 경우 게임이 즉시 재시작됩니다.\n이 때 Startup Impact 모드와 충돌이 있을 수 있으니 참고해주세요.</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>조립기 설정</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.OtherMessage>기타 설정</PRF.Settings.OtherMessage>
+  <PRF.Settings.StorageMessage>저장소 설정</PRF.Settings.StorageMessage>
+
+  <PRF.Settings.TurnOffHelpButton.Label>도움말 버튼 제거</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>도움말 버튼 제거</PRF.Settings.TurnOffHelpButton.Desc>
+
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>점멸 조명 효과 켜기</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>점멸 조명 효과를 켭니다.</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+
+  <PRF.Settings.TurnOffSwapTexture.Label>텍스처 교체 효과 끄기</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>가동 중 기계의 외형이 바뀌는 효과를 끕니다.</PRF.Settings.TurnOffSwapTexture.Desc>
+
+  <PRF.Settings.TurnOffDrawStatus.Label>작업 상태 표시 끄기</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>기계 위에 상태를 표시하는 텍스트를 끕니다.</PRF.Settings.TurnOffDrawStatus.Desc>
+
+  <PRF.Settings.TurnOffDoEffect.Label>제작법 효과음과 시각 효과 끄기</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>기계 가동 중 소리와 음식 입자 등 시각 효과를 끕니다.</PRF.Settings.TurnOffDoEffect.Desc>
+
+  <PRF.Settings.TurnOffStorageDefault.Label>기본 저장소 설정 무시</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>기본 저장소 설정 무시</PRF.Settings.TurnOffStorageDefault.Desc>
+
+  <PRF.Settings.TurnOffDsuDestroy.Label>디지털 스토리지 유닛 해체 시 물품 보존</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>활성화하면 디지털 스토리지 유닛을 직접 해체할 때 보관된 물품이 바닥에 떨어집니다.</PRF.Settings.TurnOffDsuDestroy.Desc>
+
+  <PRF.Settings.DsuLimit.Label>디지털 스토리지 유닛 최대 용량</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>디지털 스토리지 유닛 최대 용량</PRF.Settings.DsuLimit.Desc>
+
+  <PRF.Settings.recipeDB.Label>계획서 데이터베이스 전송 거리</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>계획서 데이터베이스 전송 거리</PRF.Settings.recipeDB.Desc>
+
+  <PRF.Settings.TurnOffInfestation.Label>T1, T2 드릴의 곤충 군락 감염 가능성 제거 (OP)</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>T1, T2 드릴의 곤충 군락 감염 가능성 제거 (OP)</PRF.Settings.TurnOffInfestation.Desc>
+
+  <PRF.Settings.TurnOffMinerNerf.Label>채굴 시설에서 모든 종류의 광석을 캘 수 있도록 허용 (OP)</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>채굴 시설에서 모든 종류의 광석을 캘 수 있도록 허용 (OP)</PRF.Settings.TurnOffMinerNerf.Desc>
+
+  <PRF.Settings.TurnOffGrouping.Label>몇몇 메뉴의 그룹과 드롭다운 설정 해제</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>몇몇 메뉴의 그룹과 드롭다운 설정 해제</PRF.Settings.TurnOffGrouping.Desc>
+
+  <PRF.Settings.TurnOffFurnacefuel.Label>용광로의 연료 필요 여부</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>용광로의 연료 필요 여부</PRF.Settings.TurnOffFurnacefuel.Desc>
+
+  <PRF.Settings.TurnOffCoalGen.Label>석탄 자연 생성 끄기</PRF.Settings.TurnOffCoalGen.Label>
+  <PRF.Settings.TurnOffCoalGen.Desc>석탄이 자연적으로 생성되지 않게 합니다.</PRF.Settings.TurnOffCoalGen.Desc>
+
+  <PRF.Common.ForbidOnPlacingDefault>배치할 때 사용 금지</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>활성화하면 기계가 생산품을 놓을 때 자동으로 사용을 금지합니다.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF_Settings_C_Lite_Header>PRF 라이트 모드 전환</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>PRF 라이트 모드</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>PRF 라이트 모드를 켜면 생산 기계가 비활성화되며 물류 및 보관 장치는 그대로 사용할 수 있습니다.\n\nVEF: Mechanoids 같은 다른 자동화 모드와 함께 쓰려는 경우에 적합합니다.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>패치</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>고급 입출력 포트의 접근성 패치</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>이 패치를 켜면 디지털 저장 장치로 가는 길이 막혀 있어도 정착민이 고급 입출력 포트에서 물품을 꺼낼 수 있습니다.\n\n이 패치는 기본적으로 꺼져 있으며, 경우에 따라 순간적인 성능 저하가 생길 수 있습니다.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>유사 물품 검색</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>보관 물품 목록에서 유사한 이름도 검색합니다. 끄면 이름에 입력한 문자가 그대로 들어 있는 물품을 찾습니다.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>일반 설정</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>컨베이어 벨트에 전선 자동 설치</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>컨베이어 벨트를 지을 때 전선도 자동으로 설치합니다.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>아카이브 저장 물품을 정착지 자산에 포함</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>활성화하면 아카이브 저장 장치에 보관한 물품을 정착지 자산 계산에 포함합니다.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+
+  <RFE_Group_Title>기계 그룹</RFE_Group_Title>
+  <RFE_Group_Type>기계 종류</RFE_Group_Type>
+  <RFE_Group_Groups>이 지도에 있는 그룹</RFE_Group_Groups>
+  <RFE_Group_GroupCounts>기계 {0}대 · 작업 {1}개</RFE_Group_GroupCounts>
+  <RFE_Group_NewGroup>새 그룹</RFE_Group_NewGroup>
+  <RFE_Group_FreeCount>미분류 기계 ({0})</RFE_Group_FreeCount>
+  <RFE_Group_Devices>기계</RFE_Group_Devices>
+  <RFE_Group_DevicesCount>기계 ({0})</RFE_Group_DevicesCount>
+  <RFE_Group_AddDevices>기계 추가</RFE_Group_AddDevices>
+  <RFE_Group_MergeGroups>그룹 병합</RFE_Group_MergeGroups>
+  <RFE_Group_Manage>관리</RFE_Group_Manage>
+  <RFE_Group_Pause>그룹 일시 정지</RFE_Group_Pause>
+  <RFE_Group_Resume>그룹 재개</RFE_Group_Resume>
+  <RFE_Group_Jobs>작업</RFE_Group_Jobs>
+  <RFE_Group_WorkingDevices>가동 중인 기계</RFE_Group_WorkingDevices>
+  <RFE_Group_StartedCycles>진행 중인 주기</RFE_Group_StartedCycles>
+  <RFE_Group_Queue>공유 작업 대기열</RFE_Group_Queue>
+  <RFE_Group_Shared>공유 반복 횟수</RFE_Group_Shared>
+  <RFE_Group_Individual>개별 반복 횟수</RFE_Group_Individual>
+  <RFE_Group_EmptyQueue>대기열이 비어 있습니다.</RFE_Group_EmptyQueue>
+  <RFE_Group_AddJob>작업 추가</RFE_Group_AddJob>
+  <RFE_Group_QueueTip>변경 사항은 그룹의 모든 기계에 적용됩니다.</RFE_Group_QueueTip>
+  <RFE_Group_Position>우선순위 {0}</RFE_Group_Position>
+  <RFE_Group_RunningCount>진행 중: {0}</RFE_Group_RunningCount>
+  <RFE_Group_AvailableCount>{0}/{1}대에서 사용 가능</RFE_Group_AvailableCount>
+  <RFE_Group_Configure>작업 설정</RFE_Group_Configure>
+  <RFE_Group_DeleteJob>작업 제거</RFE_Group_DeleteJob>
+  <RFE_Group_ConfirmDeleteJob>그룹 대기열에서 이 작업을 제거할까요? 진행 중인 주기는 완료됩니다.</RFE_Group_ConfirmDeleteJob>
+  <RFE_Group_NoRecipes>현재 사용할 수 있는 제작법이 없습니다.</RFE_Group_NoRecipes>
+  <RFE_Group_MemberList>그룹 소속 기계</RFE_Group_MemberList>
+  <RFE_Group_SelectMap>지도에서 모두 선택</RFE_Group_SelectMap>
+  <RFE_Group_Selected>선택됨: {0}</RFE_Group_Selected>
+  <RFE_Group_Transfer>기계 이동</RFE_Group_Transfer>
+  <RFE_Group_Leave>기계 제거</RFE_Group_Leave>
+  <RFE_Group_Locate>위치 보기</RFE_Group_Locate>
+  <RFE_Group_Working>작업 중</RFE_Group_Working>
+  <RFE_Group_Waiting>대기 중</RFE_Group_Waiting>
+  <RFE_Group_Off>전력 없음</RFE_Group_Off>
+  <RFE_Group_Uninstalled>설치 해제됨</RFE_Group_Uninstalled>
+  <RFE_Group_JobsCount>작업: {0}</RFE_Group_JobsCount>
+  <RFE_Group_FreeDevices>미분류 기계</RFE_Group_FreeDevices>
+  <RFE_Group_Name>이름</RFE_Group_Name>
+  <RFE_Group_NoFree>호환되는 미분류 기계가 없습니다.</RFE_Group_NoFree>
+  <RFE_Group_Join>그룹 가입</RFE_Group_Join>
+  <RFE_Group_Continue>계속</RFE_Group_Continue>
+  <RFE_Group_Back>뒤로</RFE_Group_Back>
+  <RFE_Group_JoinExisting>기존 그룹 가입</RFE_Group_JoinExisting>
+  <RFE_Group_Adjacent>인접 그룹</RFE_Group_Adjacent>
+  <RFE_Group_MergeTip>그룹 전체를 선택하세요. 병합 전에 대기열을 비교합니다.</RFE_Group_MergeTip>
+  <RFE_Group_Destination>대상 그룹</RFE_Group_Destination>
+  <RFE_Group_Compare>작업 대기열 비교</RFE_Group_Compare>
+  <RFE_Group_TransferTip>대상 그룹을 선택하세요. 다른 기계는 원래 그룹에 남습니다.</RFE_Group_TransferTip>
+  <RFE_Group_SplitNew>별도 그룹 생성</RFE_Group_SplitNew>
+  <RFE_Group_Save>저장</RFE_Group_Save>
+  <RFE_Group_Dissolve>그룹 해체</RFE_Group_Dissolve>
+  <RFE_Group_DissolveTip>모든 기계가 독립적으로 작동합니다. 적용 전에 남은 작업을 배분하세요.</RFE_Group_DissolveTip>
+  <RFE_Group_ConfirmEmptyDissolve>빈 그룹과 저장된 대기열을 제거할까요?</RFE_Group_ConfirmEmptyDissolve>
+  <RFE_Group_Allocation>남은 작업 배분</RFE_Group_Allocation>
+  <RFE_Group_Review>결과 검토</RFE_Group_Review>
+  <RFE_Group_PlanSummary>원본: {0} · 기계: {1}</RFE_Group_PlanSummary>
+  <RFE_Group_Sources>원본 대기열</RFE_Group_Sources>
+  <RFE_Group_PartOfGroup>{1}대 중 {0}대 이동</RFE_Group_PartOfGroup>
+  <RFE_Group_AllocationTip>이동할 미시작 주기를 선택하세요. 시작된 주기는 기계를 따라가며 나머지 할당량은 원래 그룹에 남습니다.</RFE_Group_AllocationTip>
+  <RFE_Group_FutureAvailable>미시작 주기: {0}</RFE_Group_FutureAvailable>
+  <RFE_Group_MovingRunning>이동할 진행 중 주기: {0}</RFE_Group_MovingRunning>
+  <RFE_Group_AnalysisSummary>결과 작업: {0} · 다른 설정: {1}</RFE_Group_AnalysisSummary>
+  <RFE_Group_Unique>새 작업</RFE_Group_Unique>
+  <RFE_Group_Equivalent>일치</RFE_Group_Equivalent>
+  <RFE_Group_Conflict>다른 설정</RFE_Group_Conflict>
+  <RFE_Group_Excluded>제외됨</RFE_Group_Excluded>
+  <RFE_Group_KeepSeparate>별도 변형 유지</RFE_Group_KeepSeparate>
+  <RFE_Group_UseSource>{0} 사용</RFE_Group_UseSource>
+  <RFE_Group_Maximum>최댓값</RFE_Group_Maximum>
+  <RFE_Group_Custom>사용자 지정 값</RFE_Group_Custom>
+  <RFE_Group_Exclude>향후 작업 제외</RFE_Group_Exclude>
+  <RFE_Group_Keep>작업 유지</RFE_Group_Keep>
+  <RFE_Group_Sum>남은 할당량 합산</RFE_Group_Sum>
+  <RFE_Group_MaxStock>최대 재고 목표</RFE_Group_MaxStock>
+  <RFE_Group_Collapse>동일 작업 병합</RFE_Group_Collapse>
+  <RFE_Group_CompareParameters>매개변수 비교</RFE_Group_CompareParameters>
+  <RFE_Group_Differences>차이 표시</RFE_Group_Differences>
+  <RFE_Group_AllFields>모든 항목 표시</RFE_Group_AllFields>
+  <RFE_Group_ActiveSummary>예약된 진행 중 주기: {0} · 별도 완료: {1}</RFE_Group_ActiveSummary>
+  <RFE_Group_ResultDetails>결과 상세</RFE_Group_ResultDetails>
+  <RFE_Group_Quantity>수량</RFE_Group_Quantity>
+  <RFE_Group_IndividualAllocation>기계별 남은 반복 횟수</RFE_Group_IndividualAllocation>
+  <RFE_Group_Cancel>취소</RFE_Group_Cancel>
+  <RFE_Group_ExcludedCount>제외된 원본 작업: {0}</RFE_Group_ExcludedCount>
+  <RFE_Group_PreserveCycles>진행 중인 주기는 완료됩니다.</RFE_Group_PreserveCycles>
+  <RFE_Group_Apply>변경 적용</RFE_Group_Apply>
+  <RFE_Group_ConfirmExcluded>향후 대기열에서 원본 작업 {0}개를 제외할까요? 현재 주기는 완료됩니다.</RFE_Group_ConfirmExcluded>
+  <RFE_Group_PlanChanged>기계 또는 작업이 변경되었습니다. 비교 창을 다시 열어 계획을 갱신하세요.</RFE_Group_PlanChanged>
+  <RFE_Group_WholeMap>지도 전체</RFE_Group_WholeMap>
+  <RFE_Group_Mode>반복 모드</RFE_Group_Mode>
+  <RFE_Group_Ingredients>허용 재료</RFE_Group_Ingredients>
+  <RFE_Group_IngredientQuality>재료 품질</RFE_Group_IngredientQuality>
+  <RFE_Group_Condition>재료 상태</RFE_Group_Condition>
+  <RFE_Group_SpecialFilters>특수 필터</RFE_Group_SpecialFilters>
+  <RFE_Group_SearchRadius>탐색 반경</RFE_Group_SearchRadius>
+  <RFE_Group_Worker>작업자 제한</RFE_Group_Worker>
+  <RFE_Group_AnyWorker>누구나</RFE_Group_AnyWorker>
+  <RFE_Group_Paused>작업 중지됨</RFE_Group_Paused>
+  <RFE_Group_Yes>예</RFE_Group_Yes>
+  <RFE_Group_No>아니요</RFE_Group_No>
+  <RFE_Group_Style>양식</RFE_Group_Style>
+  <RFE_Group_Default>기본값</RFE_Group_Default>
+  <RFE_Group_Output>생산품 출력</RFE_Group_Output>
+  <RFE_Group_CountStock>재고 집계 보관 구역</RFE_Group_CountStock>
+  <RFE_Group_ProductQuality>생산품 품질 및 상태</RFE_Group_ProductQuality>
+  <RFE_Group_StockPolicy>재고 정책</RFE_Group_StockPolicy>
+  <RFE_Group_PauseSatisfied>목표 충족 시 중지</RFE_Group_PauseSatisfied>
+  <RFE_Group_ProductRules>생산품 규칙</RFE_Group_ProductRules>
+  <RFE_Group_Equipped>착용 중</RFE_Group_Equipped>
+  <RFE_Group_Tainted>오염됨</RFE_Group_Tainted>
+  <RFE_Group_AllowedStuff>허용된 재료만</RFE_Group_AllowedStuff>
+  <RFE_Group_Broken>고장</RFE_Group_Broken>
+  <RFE_Group_JobName>작업 이름</RFE_Group_JobName>
+  <RFE_Group_MentalBreakChance>정신붕괴 확률</RFE_Group_MentalBreakChance>
+  <RFE_Group_WorkerRules>작업자 유형 제한</RFE_Group_WorkerRules>
+  <RFE_Group_Slaves>노예만</RFE_Group_Slaves>
+  <RFE_Group_Mechs>메카노이드만</RFE_Group_Mechs>
+  <RFE_Group_NoMechs>비메카노이드만</RFE_Group_NoMechs>
+  <RFE_Group_GlobalStyle>전역 양식</RFE_Group_GlobalStyle>
+  <RFE_Group_Variant>외형 변형</RFE_Group_Variant>
+  <RFE_Group_Precept>계율</RFE_Group_Precept>
+  <RFE_Group_Xenogerm>제노점</RFE_Group_Xenogerm>
+  <RFE_Group_ClearInvalidLinks>잘못된 재고 연결 초기화</RFE_Group_ClearInvalidLinks>
+  <RFE_Group_InvalidLinks>적용 전에 사용할 수 없는 보관 구역 연결을 해결하세요.</RFE_Group_InvalidLinks>
+  <RFE_Group_ApplyFailed>그룹 변경을 적용할 수 없습니다.</RFE_Group_ApplyFailed>
+
+  <RFE_MachineSettings_Group>작업 지시 그룹</RFE_MachineSettings_Group>
+  <RFE_MachineSettings_Copy>설정 복사</RFE_MachineSettings_Copy>
+  <RFE_MachineSettings_CopyTip>복사 가능한 모든 설정을 복사합니다. 우클릭하여 복사할 항목을 선택하세요.</RFE_MachineSettings_CopyTip>
+  <RFE_MachineSettings_Paste>설정 붙여넣기</RFE_MachineSettings_Paste>
+  <RFE_MachineSettings_PasteTip>복사된 설정을 선택한 기계에 적용합니다. 우클릭하여 항목을 선택하거나 작업 지시를 추가하세요.</RFE_MachineSettings_PasteTip>
+  <RFE_MachineSettings_GroupTip>같은 종류 기계의 공유 작업 지시 대기열을 관리합니다.</RFE_MachineSettings_GroupTip>
+  <RFE_MachineSettings_GroupName>{0} ({1})</RFE_MachineSettings_GroupName>
+  <RFE_MachineSettings_Buffer>클립보드: {0} — {1}</RFE_MachineSettings_Buffer>
+  <RFE_MachineSettings_Empty>복사한 기계 설정이 없습니다.</RFE_MachineSettings_Empty>
+  <RFE_MachineSettings_Advanced>설정 선택…</RFE_MachineSettings_Advanced>
+  <RFE_MachineSettings_Only>{0}만</RFE_MachineSettings_Only>
+  <RFE_MachineSettings_NoSettings>선택한 원본에 이 항목이 없습니다.</RFE_MachineSettings_NoSettings>
+  <RFE_MachineSettings_Manage>그룹 관리…</RFE_MachineSettings_Manage>
+  <RFE_MachineSettings_Copied>{0}의 설정을 복사했습니다.</RFE_MachineSettings_Copied>
+  <RFE_MachineSettings_Pasted>기계 {0}대에 설정을 적용했습니다. 호환되지 않는 설정 또는 작업 지시 {1}개를 건너뛰었습니다.</RFE_MachineSettings_Pasted>
+  <RFE_MachineSettings_NoTargets>호환되는 기계가 선택되지 않았습니다.</RFE_MachineSettings_NoTargets>
+  <RFE_MachineSettings_ConfirmPaste>선택한 기계 {0}대에 호환 설정을 적용할까요? 해당 그룹 전체의 작업 지시가 교체될 수 있습니다. 사용할 수 없는 설정과 제작법은 건너뜁니다.</RFE_MachineSettings_ConfirmPaste>
+  <RFE_MachineSettings_Bills>작업 지시 대기열</RFE_MachineSettings_Bills>
+  <RFE_MachineSettings_Production>생산 및 전력</RFE_MachineSettings_Production>
+  <RFE_MachineSettings_Filters>저장 및 회수 필터</RFE_MachineSettings_Filters>
+  <RFE_MachineSettings_Routing>입출력 경로</RFE_MachineSettings_Routing>
+  <RFE_MachineSettings_Links>구역 및 저장고 연결</RFE_MachineSettings_Links>
+  <RFE_MachineSettings_Specialized>기계별 설정</RFE_MachineSettings_Specialized>
+  <RFE_MachineSettings_Display>외형 및 신호</RFE_MachineSettings_Display>
+  <RFE_MachineSettings_Append>기존 대기열에 작업 지시 추가</RFE_MachineSettings_Append>
+  <RFE_MachineSettings_All>모두 선택</RFE_MachineSettings_All>
+  <RFE_MachineSettings_None>선택 해제</RFE_MachineSettings_None>
+  <RFE_MachineSettings_NewGroup>새 그룹</RFE_MachineSettings_NewGroup>
+  <RFE_MachineSettings_SelectedCount>선택한 미분류 기계: {0}</RFE_MachineSettings_SelectedCount>
+  <RFE_MachineSettings_JoinNearby>그룹 가입</RFE_MachineSettings_JoinNearby>
+  <RFE_MachineSettings_NearbyTip>이 기계는 호환 그룹과 인접합니다. 가입할 그룹을 선택하세요.</RFE_MachineSettings_NearbyTip>
+  <RFE_MachineSettings_NearbyGroups>인접 그룹</RFE_MachineSettings_NearbyGroups>
+  <RFE_MachineSettings_JoinGroup>{0} ({1}) 가입</RFE_MachineSettings_JoinGroup>
+  <RFE_MachineSettings_Create>그룹 생성</RFE_MachineSettings_Create>
+  <RFE_MachineSettings_Members>구성원: {0}</RFE_MachineSettings_Members>
+  <RFE_MachineSettings_Rename>그룹 이름 변경</RFE_MachineSettings_Rename>
+  <RFE_MachineSettings_InvalidName>30자 이하의 고유한 그룹 이름을 입력하세요.</RFE_MachineSettings_InvalidName>
+  <RFE_MachineSettings_PauseGroup>그룹 전체의 새 작업 중지</RFE_MachineSettings_PauseGroup>
+  <RFE_MachineSettings_Working>작업 중</RFE_MachineSettings_Working>
+  <RFE_MachineSettings_Waiting>대기 중</RFE_MachineSettings_Waiting>
+  <RFE_MachineSettings_Off>꺼짐</RFE_MachineSettings_Off>
+  <RFE_MachineSettings_Uninstalled>설치 해제</RFE_MachineSettings_Uninstalled>
+  <RFE_MachineSettings_Shared>그룹 내 반복 횟수 공유</RFE_MachineSettings_Shared>
+  <RFE_MachineSettings_Individual>기계별 반복 횟수</RFE_MachineSettings_Individual>
+  <RFE_MachineSettings_SharedTip>켜면 모든 기계가 하나의 전체 주문을 완료합니다. 끄면 각 기계가 지정 횟수를 독립적으로 수행합니다. 목표 재고는 계속 공유됩니다.</RFE_MachineSettings_SharedTip>
+  <RFE_MachineSettings_ConfirmShared>선택한 기계의 남은 반복 횟수를 그룹 전체 주문으로 설정할까요?</RFE_MachineSettings_ConfirmShared>
+  <RFE_MachineSettings_ConfirmIndividual>각 기계에 그룹의 현재 잔여 횟수로 초기화된 개별 반복 횟수를 부여할까요?</RFE_MachineSettings_ConfirmIndividual>
+  <RFE_MachineSettings_SelectMembers>모든 구성원 선택</RFE_MachineSettings_SelectMembers>
+  <RFE_MachineSettings_JoinSelected>선택한 기계 추가</RFE_MachineSettings_JoinSelected>
+  <RFE_MachineSettings_ConfirmJoin>가입할 기계의 작업 지시를 이 그룹 대기열로 교체할까요? 진행 중인 생산은 완료됩니다.</RFE_MachineSettings_ConfirmJoin>
+  <RFE_MachineSettings_Leave>그룹 탈퇴 (선택한 기계)</RFE_MachineSettings_Leave>
+  <RFE_MachineSettings_Dissolve>그룹 해체</RFE_MachineSettings_Dissolve>
+  <RFE_MachineSettings_ConfirmDissolve>그룹을 해체하고 현재 작업 지시 설정을 유지할까요? 공유 한정 주문은 각 기계에 개별 할당량을 설정할 수 있도록 중지됩니다.</RFE_MachineSettings_ConfirmDissolve>
+  <RFE_MachineSettings_JoinExisting>기존 그룹 가입</RFE_MachineSettings_JoinExisting>
+  <RFE_MachineSettings_RecipeUnavailable>이 기계는 현재 그룹 작업을 수행할 수 없습니다. 제작법을 사용할 수 있게 되면 재개합니다.</RFE_MachineSettings_RecipeUnavailable>
+
+  <RFE.Signal.Callout>추가 경고 아이콘</RFE.Signal.Callout>
+  <RFE.Signal.CalloutDesc>기계 자체 경고등 외에 위쪽에 아이콘을 표시합니다.</RFE.Signal.CalloutDesc>
+  <RFE.Signal.Settings>경고</RFE.Signal.Settings>
+  <RFE.Signal.SettingsDesc>기계의 문제 유형별 표시 방식을 선택합니다.</RFE.Signal.SettingsDesc>
+  <RFE.Signal.Show>경고 표시</RFE.Signal.Show>
+  <RFE.Signal.Inherited>기본값 ({0})</RFE.Signal.Inherited>
+  <RFE.Signal.Restore>기본값 복원</RFE.Signal.Restore>
+  <RFE.Signal.Matrix>기계 경고</RFE.Signal.Matrix>
+  <RFE.Signal.MatrixDesc>칸을 클릭해 해당 기계 종류의 기본 모드를 변경합니다. 개별 기계 설정이 우선합니다.</RFE.Signal.MatrixDesc>
+  <RFE.Signal.Device>기계</RFE.Signal.Device>
+  <RFE.Signal.Other>기타 문제</RFE.Signal.Other>
+  <RFE.Signal.Mode.Off>꺼짐</RFE.Signal.Mode.Off>
+  <RFE.Signal.Mode.Steady>상시 점등</RFE.Signal.Mode.Steady>
+  <RFE.Signal.Mode.Pulse>점멸</RFE.Signal.Mode.Pulse>
+  <RFE.Signal.Name.Ingredients>재료 부족</RFE.Signal.Name.Ingredients>
+  <RFE.Signal.Name.Output>출력 막힘</RFE.Signal.Name.Output>
+  <RFE.Signal.Name.Full>버퍼 가득 참</RFE.Signal.Name.Full>
+  <RFE.Signal.Name.Fuel>연료 없음</RFE.Signal.Name.Fuel>
+  <RFE.Signal.Name.Supply>연료 또는 탄약 없음</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Seeds>종자 없음</RFE.Signal.Name.Seeds>
+  <RFE.Signal.Name.Modules>드론 모듈 없음</RFE.Signal.Name.Modules>
+  <RFE.Signal.Name.Bench>작업대 사용 불가</RFE.Signal.Name.Bench>
+  <RFE.Signal.Name.Skill>기술 부족</RFE.Signal.Name.Skill>
+  <RFE.Signal.Name.Link>저장고 사용 불가</RFE.Signal.Name.Link>
+  <RFE.Signal.Group.Assemblers>범용, 적응형 및 양자 조립기</RFE.Signal.Group.Assemblers>
+  <RFE.Signal.Group.Parts>기본 부품 조립기</RFE.Signal.Group.Parts>
+  <RFE.Signal.Group.Kitchens>자동 조리기</RFE.Signal.Group.Kitchens>
+  <RFE.Signal.Group.Grinder>분쇄기</RFE.Signal.Group.Grinder>
+  <RFE.Signal.Group.FoodProcessing>식품 가공기 및 발효기</RFE.Signal.Group.FoodProcessing>
+  <RFE.Signal.Group.Stone>자동 석재 가공기</RFE.Signal.Group.Stone>
+  <RFE.Signal.Group.Recycling>재활용기 및 금속 정제기</RFE.Signal.Group.Recycling>
+  <RFE.Signal.Group.Art>미술품 제작기</RFE.Signal.Group.Art>
+  <RFE.Signal.Group.Furnaces>모든 용광로</RFE.Signal.Group.Furnaces>
+  <RFE.Signal.Group.Fish>양식장</RFE.Signal.Group.Fish>
+  <RFE.Signal.Group.SalAssemblers>S.A.L. 조립기</RFE.Signal.Group.SalAssemblers>
+  <RFE.Signal.Group.SalKitchen>S.A.L. 조리기</RFE.Signal.Group.SalKitchen>
+  <RFE.Signal.Group.SalOther>S.A.L. 미술 및 채굴 기계</RFE.Signal.Group.SalOther>
+  <RFE.Signal.Group.Manual>로봇 가공대 및 광산</RFE.Signal.Group.Manual>
+  <RFE.Signal.Group.Quarry>오거 및 펄스 드릴</RFE.Signal.Group.Quarry>
+  <RFE.Signal.Group.Plasma>플라즈마 드릴</RFE.Signal.Group.Plasma>
+  <RFE.Signal.Group.Animal>도축장 및 축산물 채취기</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.Nano>나노 재배기</RFE.Signal.Group.Nano>
+  <RFE.Signal.Group.DroneCultivators>드론 재배기</RFE.Signal.Group.DroneCultivators>
+  <RFE.Signal.Group.Drones>드론 기지 및 기둥</RFE.Signal.Group.Drones>
+  <RFE.Signal.Group.Pullers>모든 종류의 이송 팔</RFE.Signal.Group.Pullers>
+  <RFE.Signal.Group.Conveyors>컨베이어 및 분배기</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>재배 구역 추출기</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>스마트 호퍼 및 투입구</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>입출력 포트 및 밀어내기 장치</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Fueler>급유기</RFE.Signal.Group.Fueler>
+  <RFE.Signal.Shortage>재료 부족</RFE.Signal.Shortage>
+  <RFE.Signal.Ingredients>사용 가능한 재료가 부족합니다. 입력 구역, 필터, 예약을 확인하세요.</RFE.Signal.Ingredients>
+  <RFE.Signal.Fuel>적절한 연료가 없습니다.</RFE.Signal.Fuel>
+  <RFE.Signal.Supply>공급기에 연료나 탄약을 공급하세요.</RFE.Signal.Supply>
+  <RFE.Signal.Seeds>입력 구역에 적절한 종자가 없습니다.</RFE.Signal.Seeds>
+  <RFE.Signal.Modules>설치된 드론 모듈이 없습니다.</RFE.Signal.Modules>
+  <RFE.Signal.Bench>작업대를 사용할 수 없습니다. 연결, 전력 및 수리 상태를 확인하세요.</RFE.Signal.Bench>
+  <RFE.Signal.Skill>이 주문은 기계의 기술 수준을 초과합니다.</RFE.Signal.Skill>
+  <RFE.Signal.Link>저장고 사용 불가. 포트 연결과 저장고 전력을 확인하세요.</RFE.Signal.Link>
+  <RFE.Signal.Output>물품 배치 대기 중입니다. 목적지, 빈 공간, 저장 필터를 확인하세요.</RFE.Signal.Output>
+  <RFE.Signal.Full>출력 버퍼가 가득 찼습니다. 공간이 생기면 생산을 재개합니다.</RFE.Signal.Full>
+  <RFE.Signal.Need>필요 — {0}</RFE.Signal.Need>
+  <RFE.Signal.Queue>대기 중인 더미 — {0}</RFE.Signal.Queue>
+
+  <RFE_OutputMode>출력</RFE_OutputMode>
+  <RFE_OutputNormal>일반</RFE_OutputNormal>
+  <RFE_OutputKeep>출력 위치에 유지</RFE_OutputKeep>
+  <RFE_OutputForbid>사용 금지</RFE_OutputForbid>
+  <RFE_OutputModeTip>일반 출력은 저장고로 운반할 수 있습니다.\n\n출력 위치에 유지는 작업과 수동 명령에 재료를 사용할 수 있게 합니다. 선택 중에는 출력 칸의 일치하는 물품을 보호하고 보관 구역 전체 분배를 일시적으로 끕니다.\n\n사용 금지는 새로 놓은 물품을 금지 상태로 만듭니다.</RFE_OutputModeTip>
+
+  <RFE_Output_Button>출력</RFE_Output_Button>
+  <RFE_Output_Description>도식 또는 지도에서 출력 칸을 선택합니다. 여러 기계를 선택하면 같은 방향이나 목적지를 설정할 수 있습니다.</RFE_Output_Description>
+  <RFE_Output_Where>목적지</RFE_Output_Where>
+  <RFE_Output_Machines>기계: {0}</RFE_Output_Machines>
+  <RFE_Output_Choose>목적지 선택 ({0})</RFE_Output_Choose>
+  <RFE_Output_All>모든 기계</RFE_Output_All>
+  <RFE_Output_Hint>지도에서도 칸을 선택할 수 있습니다</RFE_Output_Hint>
+  <RFE_Output_Back>뒤로</RFE_Output_Back>
+  <RFE_Output_More>더 보기</RFE_Output_More>
+  <RFE_Output_Other>추가 옵션</RFE_Output_Other>
+  <RFE_Output_Conveyor>컨베이어로</RFE_Output_Conveyor>
+  <RFE_Output_Own>인접 포트 사용</RFE_Output_Own>
+  <RFE_Output_Port>포트로</RFE_Output_Port>
+  <RFE_Output_Storage>저장고로</RFE_Output_Storage>
+  <RFE_Output_Ground>바닥에</RFE_Output_Ground>
+  <RFE_Output_Via>“{0}”(으)로</RFE_Output_Via>
+  <RFE_Output_Quoted>“{0}”</RFE_Output_Quoted>
+  <RFE_Output_WrongWay>이 포트는 물품을 배출하기만 합니다</RFE_Output_WrongWay>
+  <RFE_Output_Offline>포트 또는 저장고 사용 불가</RFE_Output_Offline>
+  <RFE_Output_Blocked>이 칸을 사용할 수 없습니다. 다른 칸을 선택하세요.</RFE_Output_Blocked>
+  <RFE_Output_Shared>공유 칸입니다. 도식에서 방향을 선택하세요.</RFE_Output_Shared>
+  <RFE_Output_PickCell>이 칸을 클릭하여 두 목적지 중 선택하세요.</RFE_Output_PickCell>
+  <RFE_Output_PickAction>버튼에 마우스를 올려 결과를 미리 보세요</RFE_Output_PickAction>
+  <RFE_Output_Changed>출력 옵션이 변경되었습니다. 출력 선택 창을 다시 여세요.</RFE_Output_Changed>
+  <RFE_Output_Count>{0}/{1}</RFE_Output_Count>
+  <RFE_Output_Apply>{1}대 중 {0}대에 적용</RFE_Output_Apply>
+  <RFE_Output_Review>목적지 검토</RFE_Output_Review>
+  <RFE_Output_Manual>포트 수동 선택</RFE_Output_Manual>
+  <RFE_Output_Machine>기계 {0}</RFE_Output_Machine>
+  <RFE_Output_Skip>변경 없음</RFE_Output_Skip>
+  <RFE_Output_SidesLink>앞, 뒤 또는 측면</RFE_Output_SidesLink>
+  <RFE_Output_Sides>각 기계의 어느 쪽?</RFE_Output_Sides>
+  <RFE_Output_RelativeHint>화살표는 기계의 정면을 나타냅니다</RFE_Output_RelativeHint>
+  <RFE_Output_Front>앞</RFE_Output_Front>
+  <RFE_Output_Rear>뒤</RFE_Output_Rear>
+  <RFE_Output_Left>왼쪽</RFE_Output_Left>
+  <RFE_Output_Right>오른쪽</RFE_Output_Right>
+
+  <RFE.Pickup.Stack.Count>{0}: 이 더미에서 {1}개를 가져갈 예정입니다.</RFE.Pickup.Stack.Count>
+  <RFE.Pickup.Stack.Some>{0}: 이 더미에서 필요한 양을 가져갑니다.</RFE.Pickup.Stack.Some>
+  <RFE.Pickup.Stack.Whole>{0}: 이 더미 전체를 가져갑니다.</RFE.Pickup.Stack.Whole>
+  <RFE.Pickup.Stack.Single>{0}: 이 물품을 가져갑니다.</RFE.Pickup.Stack.Single>
+  <RFE.Pickup.Stack.InUse>{0}: 이 물품을 사용 중입니다.</RFE.Pickup.Stack.InUse>
+  <RFE.Pickup.Stack.Unknown>일부 물품을 곧 가져갑니다.</RFE.Pickup.Stack.Unknown>
+  <RFE.Pickup.Wait.Count>{0}: {1}개 회수 대기 중.</RFE.Pickup.Wait.Count>
+  <RFE.Pickup.Wait.Some>{0}: 필요한 양 회수 대기 중.</RFE.Pickup.Wait.Some>
+  <RFE.Pickup.Wait.Whole>{0}: 더미 전체 회수 대기 중.</RFE.Pickup.Wait.Whole>
+  <RFE.Pickup.Wait.Single>{0}: 물품 회수 대기 중.</RFE.Pickup.Wait.Single>
+  <RFE.Pickup.Wait.InUse>{0}: 완료 대기 중.</RFE.Pickup.Wait.InUse>
+  <RFE.Pickup.Wait.Unknown>물품 회수 대기 중.</RFE.Pickup.Wait.Unknown>
+</LanguageData>

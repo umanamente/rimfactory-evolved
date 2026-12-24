@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI_HelpText>Adicione tarefas em ordem, escolha a saída, forneça ingredientes e energia. A seleção de receitas é limitada. Culinária: 8.</PRF_SelfCookerI_HelpText>
+  <PRF_SelfCookerII_HelpText>Adicione tarefas em ordem, escolha a saída, forneça ingredientes e energia. Usa receitas do fogão elétrico que exigem culinária 12 ou menos.</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>Adicione tarefas em ordem, escolha a saída, forneça ingredientes e energia. Usa receitas do fogão elétrico. Culinária: 20. Não causa intoxicação alimentar durante a produção.</PRF_SelfCookerIII_HelpText></LanguageData>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Translators: Explanation of the Digital Storage Unit (DSU) function: central cell collection, default
+       768-stack capacity adjustable via mod settings, item search in Items tab, right-click actions, and pawn
+       access control for direct handling versus I/O ports. -->
+  <!-- Translators: DSU is the Digital Storage Unit, a physical-item warehouse. Capacity is 768 stacks, not 768 individual items. Use the actual localized Items tab and pawn-access command names. -->
+  <PRF_DigitalStorageUnit_I_HelpText>The digital storage unit (DSU) collects stored items on its central cell. The default capacity is 768 stacks and can be changed in the mod settings.\n\nUse the search box in the Items tab to find stored items. Right-click an item for the available actions. The Pawn access button controls whether colonists can handle items directly or have to use I/O ports.</PRF_DigitalStorageUnit_I_HelpText>
+  <!-- Translators: Color/light appearance of storage modules, frost on refrigerated storage and display pixels.
+       A cassette/brick is a visible module section, not a media cassette or building material. -->
+  <!-- Translators: Checkbox in mod settings toggling the advanced storage color editor; when enabled users can
+       edit RGB values per cassette or block. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <RFE_AdvancedStorageColors>Advanced storage colors</RFE_AdvancedStorageColors>
+  <!-- Translators: Tooltip for that checkbox explaining that the full editor allows per‑cassette coloring,
+       cooling effects and copying appearance; turning it off reverts to a single uniform color. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <RFE_AdvancedStorageColorsTip>Open the full editor to adjust RGB values, color individual cassettes and blocks, customize cooling effects and copy the appearance. When off, choose one color for all contents. Switching modes preserves existing colors.</RFE_AdvancedStorageColorsTip>
+  <!-- Translators: Label on the command button that opens the storage color dialog; used in the storage unit's
+       context menu. Reference: Command_StorageColor.cs. -->
+  <RFE_DisplayColor>Storage color</RFE_DisplayColor>
+  <!-- Translators: Description shown when hovering over the storage color command; indicates basic color
+       selection and points to advanced options in settings. Reference: Command_StorageColor.cs. -->
+  <RFE_DisplayColorTip>Choose one color for all contents of the storage unit. Enable the advanced editor in the mod settings for more options.</RFE_DisplayColorTip>
+  <!-- Translators: Name of the first palette entry (Blue) displayed in the appearance editor’s color list.
+       Reference: StorageAppearance.cs. -->
+  <RFE_DisplayBlue>Blue</RFE_DisplayBlue>
+  <!-- Translators: Palette label for Sky blue, used as a selectable option in the editor. Reference:
+       StorageAppearance.cs. -->
+  <RFE_DisplaySky>Sky blue</RFE_DisplaySky>
+  <!-- Translators: Palette label for Mint, shown in the color picker dialog. Reference: StorageAppearance.cs. -->
+  <RFE_DisplayMint>Mint</RFE_DisplayMint>
+  <!-- Translators: Palette label for Green, available in the editor’s color selection. Reference:
+       StorageAppearance.cs. -->
+  <RFE_DisplayGreen>Green</RFE_DisplayGreen>
+  <!-- Translators: Palette label for Amber, one of the preset colors. Reference: StorageAppearance.cs. -->
+  <RFE_DisplayAmber>Amber</RFE_DisplayAmber>
+  <!-- Translators: Palette label for Coral, selectable in the appearance editor. Reference:
+       StorageAppearance.cs. -->
+  <RFE_DisplayCoral>Coral</RFE_DisplayCoral>
+  <!-- Translators: Palette label for Pink, shown as an option. Reference: StorageAppearance.cs. -->
+  <RFE_DisplayPink>Pink</RFE_DisplayPink>
+  <!-- Translators: Palette label for Lilac, used in the color picker. Reference: StorageAppearance.cs. -->
+  <RFE_DisplayLilac>Lilac</RFE_DisplayLilac>
+  <!-- Translators: Palette label for White, available in the editor’s list. Reference: StorageAppearance.cs. -->
+  <RFE_DisplayWhite>White</RFE_DisplayWhite>
+  <!-- Translators: Title of the storage appearance dialog; appears at the top of the window. Reference:
+       CompStorageDisplay.cs, Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayTitle>Storage appearance</RFE_DisplayTitle>
+  <!-- Translators: Dialog description explaining that users can adjust colors and effects or copy/paste another
+       unit’s appearance. Reference: CompStorageDisplay.cs. -->
+  <RFE_DisplayDescription>Adjust colors and visual effects. Copy or paste the appearance of a storage unit of the same type.</RFE_DisplayDescription>
+  <!-- Translators: Button text for selecting all slots in the appearance dialog; highlights the entire block
+       area when chosen. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayAll>All slots</RFE_DisplayAll>
+  <!-- Translators: Label indicating the pixel view mode in the editor, used when only one color is present.
+       Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayPixels>Pixels</RFE_DisplayPixels>
+  <!-- Translators: Tooltip for a block swatch in the editor; displays "Block {0}" where {0} is the block number
+       (index). Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayBrick>Block {0}</RFE_DisplayBrick>
+  <!-- Translators: Tooltip for a cassette swatch in the editor; displays "Cassette {0}" where {0} is the
+       cassette index. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayCassette>Cassette {0}</RFE_DisplayCassette>
+  <!-- Translators: Caption shown when multiple colors are present; either displays "Multiple colors" or the hex
+       code of the uniform color. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayMixed>Multiple colors</RFE_DisplayMixed>
+  <!-- Translators: Label for the window frost effect slider in the fridge appearance dialog. Reference:
+       Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayFrost>Window frost</RFE_DisplayFrost>
+  <!-- Translators: Label for the icicles effect slider, also part of the fridge editor. Reference:
+       Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayIcicles>Icicles</RFE_DisplayIcicles>
+  <!-- Translators: Label for the backlight brightness slider in the fridge appearance dialog. Reference:
+       Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayLight>Backlight</RFE_DisplayLight>
+  <!-- Translators: Button label that copies the current appearance settings to the clipboard. Reference:
+       Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayCopy>Copy</RFE_DisplayCopy>
+  <!-- Translators: Button in the storage appearance dialog that copies color and effect settings from a
+       clipboard entry of the same storage type; enabled only when compatible. Reference:
+       Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayPaste>Paste</RFE_DisplayPaste>
+  <!-- Translators: Button resetting the current style to its default values within the appearance dialog;
+       appears beside the paste button. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayReset>Defaults</RFE_DisplayReset>
+  <!-- Translators: Short notification shown after successfully copying a storage unit’s visual configuration;
+       displayed in the dialog’s message area. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayCopied>Storage appearance copied.</RFE_DisplayCopied>
+  <!-- Translators: Tooltip explaining that the paste action transfers colors and effects from another storage
+       unit of the same type, preserving filters and contents. Reference: Dialog_StorageAppearance.cs. -->
+  <RFE_DisplayPasteTip>Paste colors and effects from a storage unit of the same type. Storage filters and contents stay unchanged.</RFE_DisplayPasteTip>
+</LanguageData>

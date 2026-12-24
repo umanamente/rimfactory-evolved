@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_4k_Battery.label>bateria de 4 kW·dia</PRF_4k_Battery.label>
+    <PRF_4k_Battery.description>Reserva compacta de uma célula. Armazena {efficiency} da energia recebida e pode entrar em curto-circuito na chuva.</PRF_4k_Battery.description>
+
+    <PRF_16k_Battery.label>bateria de 16 kW·dia</PRF_16k_Battery.label>
+    <PRF_16k_Battery.description>Ocupa duas células e armazena quatro vezes a energia do modelo compacto. Aproveita {efficiency} da energia recebida e precisa de cobertura.</PRF_16k_Battery.description>
+
+    <PRF_64k_Battery.label>bateria de 64 kW·dia</PRF_64k_Battery.label>
+    <PRF_64k_Battery.description>Bateria selada de 2 × 2 células. Armazena {efficiency} da energia recebida. Resiste à chuva, mas ainda pode sofrer avarias.</PRF_64k_Battery.description>
+
+    <PRF_256k_Battery.label>bateria de 256 kW·dia</PRF_256k_Battery.label>
+    <PRF_256k_Battery.description>Reserva industrial de 4 × 2 células. Carrega sem perdas de conversão, resiste à chuva e não sofre avarias aleatórias.</PRF_256k_Battery.description>
+</LanguageData>

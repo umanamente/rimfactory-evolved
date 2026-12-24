@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MagneticTape.label>nastro magnetico</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>Un nastro industriale specializzato usato per registrare audio, un metodo utile per archiviarne le istruzioni importanti e informazioni generali.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Informazioni: Introduzione al database delle ricette</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Abbiamo imparato a realizzare e utilizzare la vecchia tecnologia della nastro magnetico per memorizzare le istruzioni.\nCrea dischi dati alla tavola di lavorazione.\nQuesto viene usato per importare ricette da qualsiasi banco di lavoro nel tuo database delle ricette.\nLo posizioni vicino a un banco di lavoro e fai clic su importa sulle ricette che vuoi memorizzare. Successivamente puoi spostarlo su un altro banco di lavoro e copiare altre. Oppure puoi spostarlo sull’assemblatore che desideri collegare.\nLe ricette saranno conservate per sempre nel tuo database, e potrai spostarle in sicurezza. Nota che se lo rimuovi dagli assemblatori, perderanno le loro bollette configurate.</PRF_MagneticTape.discoveredLetterText></LanguageData>

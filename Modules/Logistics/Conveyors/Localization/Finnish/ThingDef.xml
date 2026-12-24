@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>nopea kuljetinhihna</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Paranneltu kuljetinhihna, joka kuljettaa tavaraa {beltSpeed}-kertaisella nopeudella. Toimii tavallisen hihnan tavoin ja siirtää tavarat varastoon, varastoalueelle tai vapaalle lattialle.\nMutkan voi tehdä ohjaamalla hihnan toisen hihnan sivuun, jolloin kuljetus jatkuu saumattomasti.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>pikakuljetinhihna</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Kehittynyt kuljetinhihna, joka kuljettaa tavaraa {beltSpeed}-kertaisella nopeudella (tai {fastBeltSpeed} kertaa edeltäjänsä nopeudella). Toimii tavallisen hihnan tavoin ja siirtää tavarat varastoon, varastoalueelle tai vapaalle lattialle.\nMutkan voi tehdä ohjaamalla hihnan toisen hihnan sivuun, jolloin kuljetus jatkuu saumattomasti.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>maanalaisen hihnan ulostulo</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Yhdistää maanalaisen kuljetinhihnan pinnalla kulkevaan hihnaan. Tuo tavarat takaisin pinnalle ja pudottaa ne lattialle, jos paikalla ei ole kuljetinhihnaa.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>maanalaisen hihnan sisääntulo</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Yhdistää maanpäälliset kuljetinhihnat maanalaisiin hihnoihin. Tästä tavara siirtyy maanalaiseen kuljetusverkkoon.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>kuljetinhihna</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>Teollinen kuljetinhihna, joka siirtää esineitä määrättyyn suuntaan ja kohteeseen. Kuljettaa tuotteet automaattisesti ilman siirtokuntalaisia. Tavarat siirtyvät varastoon, varastoalueelle tai hihnan päättyessä yksinkertaisesti lattialle. Hihna on melko yksinkertainen ja pudottaa kuljettamansa tavarat päästä, jos tilaa on.\nMutkan voi tehdä ohjaamalla hihnan toisen hihnan sivuun, jolloin kuljetus jatkuu saumattomasti.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>kuljetinhihnan jakaja</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Yhdistää saapuvat kuljetinhihnat ja ohjaa kuorman käytössä oleviin lähtöihin. Aseta kunkin lähdön suodattimet ja prioriteetit tai vuorottele yhtä tärkeiden kohteiden välillä.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>maanalainen jakaja</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Maanalainen kuljetinhihnan jakaja. Toimii kuten maanpäällinen jakaja, mutta jättää maanpinnan vapaaksi.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>seinäjakaja</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Seinään rakennettu kuljetinhihnan jakaja. Toimii tavallisen jakajan tavoin ja yhdistyy maanpäällisiin hihnoihin.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>maanalainen kuljetinhihna</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Maanalaiset kuljetinhihnat siirtävät esineitä tunneleissa seinien, koneiden ja muiden hihnojen alta yhdistymättä niihin.\nSisään- tai ulostuloa ei tarvita, ellei hihnaa yhdistetä tavalliseen maanpäälliseen hihnaan.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>seinäkuljetinhihna</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Siirtää esineitä seinien läpi! Sillä voi kuljettaa esineitä seinän läpi tai sen sisällä. Hihnan päässä esineet siirtyvät lattialle, jos tilaa on.</PRF_Conveyor_Wall_I.description></LanguageData>

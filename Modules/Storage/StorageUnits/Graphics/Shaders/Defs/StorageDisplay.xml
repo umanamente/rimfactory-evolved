@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_StorageDisplay</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_StorageDisplay.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3161</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_StorageDisplay</defName>
+    <shaderPath>Map/RFE_StorageDisplay</shaderPath>
+  </ShaderTypeDef>
+</Defs>

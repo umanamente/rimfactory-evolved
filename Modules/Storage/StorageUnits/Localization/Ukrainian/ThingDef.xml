@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I.label>цифрове сховище</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Зберігає {capacity} стопок і споживає {powerPerStack} Вт на кожну стопку. Параметр ємності можна змінити в налаштуваннях моду. Збережені предмети залишаються безпечними під час відключення живлення.</PRF_DigitalStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.label>архівний сховище</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Зберігає до {capacity} стопок і споживає {powerPerStack} Вт на кожну збережену стопку. Збережені предмети залишаються в безпеці в разі відключення живлення. Колоністи отримують доступ до архіву через порти введення-виведення.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>I/O пускач</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Цей модифікований порт вводу-виведення дозволяє вам напряму викидати предмети у наступну клітинку, на стрічку або будь-де інше, економлячи простір замість використання вилучувача.\n Більше схожий на вихідний порт, ніж на ввід/вивід.</PRF_IOPPusher_I.description></LanguageData>

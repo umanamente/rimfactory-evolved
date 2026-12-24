@@ -1,0 +1,8 @@
+[
+  {"Id":"overview","Scene":"S02a","Focus":"delivered","X":0,"Z":-1,"Zoom":10.2,"Fps":30,"Lead":12,"Tail":22,"Limit":345,"Poster":"parallel","Defs":["PRF_IOPort_II","PRF_SimplePuller_I","PRF_DigitalStorageUnit_I"]},
+  {"Id":"transfer","Scene":"S02a","Focus":"parallel","X":0,"Z":0,"Zoom":3.1,"Fps":30,"Lead":12,"Tail":23,"Limit":235,"Poster":"parallel","Defs":["PRF_IOPort_II","PRF_SimplePuller_I","PRF_DigitalStorageUnit_I"]},
+  {"Id":"belts","Scene":"belts","Focus":"resume","X":0,"Z":0,"Zoom":5.5,"Fps":30,"Lead":0,"Tail":0,"Limit":342,"Poster":"fast","Defs":["PRF_Conveyor_Simple_I","PRF_Conveyor_Simple_II","PRF_Conveyor_Simple_III"],
+   "Timeline":[{"Name":"normal","Speed":"Normal","Frames":78},{"Name":"fast","Speed":"Fast","Frames":78},{"Name":"superfast","Speed":"Superfast","Frames":90},{"Name":"pause","Speed":"Paused","Frames":36},{"Name":"resume","Speed":"Normal","Frames":60}]},
+  {"Id":"terminal","Scene":"terminal","Focus":"research","X":0,"Z":0,"Zoom":2.2,"Fps":30,"Lead":15,"Tail":112,"Limit":255,"Poster":"research","Defs":["PRF_ResearchTerminal"]},
+  {"Id":"drone","Scene":"drone","Focus":"docked","X":0,"Z":0,"Zoom":3.6,"Fps":30,"Lead":12,"Tail":24,"Limit":540,"Poster":"return","Defs":["PRF_DroneCultivator_III","Plant_TreeOak"]}
+]

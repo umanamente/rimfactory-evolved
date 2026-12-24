@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>RFE_MemorialSteles</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="RFE_MemorialSteleBase" ParentName="SteleBase" Abstract="True">
+    <designatorDropdown>RFE_MemorialSteles</designatorDropdown>
+    <castEdgeShadows>false</castEdgeShadows>
+    <defaultStuff>BlocksMarble</defaultStuff>
+    <uiIconScale>1.05</uiIconScale>
+    <graphicData>
+      <graphicClass>ProjectRimFactory.Common.Graphic_Memorial</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes>
+          <li>Artistic</li>
+        </focusTypes>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef Name="RFE_MemorialSteleLarge" ParentName="RFE_MemorialSteleBase" Abstract="True">
+    <size>(2,2)</size>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Beauty>15</Beauty>
+      <MeditationFocusStrength>0.15</MeditationFocusStrength>
+    </statBases>
+    <costStuffCount>125</costStuffCount>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <graphicData>
+      <drawSize>(4,4)</drawSize>
+      <drawOffset>(0,0,0.70)</drawOffset>
+      <damageData>
+        <rect>(0.1,0.1,1.9,1.9)</rect>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_MemorialSteleLarge">
+    <defName>RFE_SteleAncientConveyor</defName>
+    <!-- Translators: Name of a stone stele that resembles an ancient conveyor; appears as a building name in the
+         build menu and on its info card. -->
+    <label>Ancient conveyor</label>
+    <!-- Translators: Description shown on the info card for the Ancient Conveyor stele, explaining its shape and
+         base bend. -->
+    <description>A stone stele in the shape of an ancient conveyor with a bend at the base.</description>
+    <uiIconPath>RFE/Memorial/AncientConveyor</uiIconPath>
+    <graphicData>
+      <texPath>RFE/Memorial/AncientConveyor</texPath>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_MemorialSteleBase">
+    <defName>RFE_StelePegasusWing</defName>
+    <!-- Translators: Label for a stele depicting a Pegasus wing; used in the build menu and info card. -->
+    <label>Pegasus’s wing</label>
+    <!-- Translators: Info‑card description of the Pegasus’s Wing stele, noting its grand design and wing
+         outline. -->
+    <description>A grand stele depicting a Pegasus taking flight. The top of the slab follows the outline of its wing.</description>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToBuild>16000</WorkToBuild>
+      <Beauty>30</Beauty>
+      <MeditationFocusStrength>0.18</MeditationFocusStrength>
+    </statBases>
+    <costStuffCount>250</costStuffCount>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <uiIconPath>RFE/Memorial/PegasusWing</uiIconPath>
+    <graphicData>
+      <texPath>RFE/Memorial/PegasusWing</texPath>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0.68)</drawOffset>
+      <damageData>
+        <rect>(0.1,0.1,2.9,2.9)</rect>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_MemorialSteleLarge">
+    <defName>RFE_SteleSplitter</defName>
+    <!-- Translators: Name of a stele shaped like a conveyor junction; shown as building name in menus and on its
+         info card. -->
+    <label>Splitter</label>
+    <!-- Translators: Description for the Splitter stele displayed on its info card, detailing the two belt
+         branches above it. -->
+    <description>A stone stele in the shape of a conveyor junction. Two belts branch out above the splitter housing.</description>
+    <uiIconPath>RFE/Memorial/Splitter</uiIconPath>
+    <graphicData>
+      <texPath>RFE/Memorial/Splitter</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

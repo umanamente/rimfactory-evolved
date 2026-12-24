@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254"
+     stroke-linecap="round" stroke-linejoin="round" stroke="#0c0b0d">
+  <title>Steel fermenting tank</title>
+  <defs>
+    <linearGradient id="metal">
+      <stop stop-color="#283543"/>
+      <stop offset=".143" stop-color="#647587"/>
+      <stop offset=".286" stop-color="#acc0d0"/>
+      <stop offset=".429" stop-color="#e1eef4"/>
+      <stop offset=".571" stop-color="#b3c6d6"/>
+      <stop offset=".714" stop-color="#899bab"/>
+      <stop offset=".857" stop-color="#667784"/>
+      <stop offset="1" stop-color="#3a4856"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop stop-color="#536472"/>
+      <stop offset=".2" stop-color="#8ea5b1"/>
+      <stop offset=".4" stop-color="#dbe8f2"/>
+      <stop offset=".6" stop-color="#b3c1ce"/>
+      <stop offset=".8" stop-color="#728699"/>
+      <stop offset="1" stop-color="#516071"/>
+    </linearGradient>
+    <radialGradient id="lid" cx=".37" cy=".21" r=".84">
+      <stop stop-color="#f6fbff"/>
+      <stop offset=".25" stop-color="#d3e1ea"/>
+      <stop offset=".5" stop-color="#b7c8d7"/>
+      <stop offset=".75" stop-color="#8ea3b4"/>
+      <stop offset="1" stop-color="#596a78"/>
+    </radialGradient>
+    <radialGradient id="glass" cx=".37" cy=".21" r=".84">
+      <stop stop-color="#14232a"/>
+      <stop offset=".333" stop-color="#284152"/>
+      <stop offset=".667" stop-color="#38596a"/>
+      <stop offset="1" stop-color="#1b2d3a"/>
+    </radialGradient>
+    <clipPath id="port"><ellipse cx="-36" cy="249" rx="133" ry="108"/></clipPath>
+  </defs>
+  <g transform="translate(602 0)">
+    <g id="legs" fill="url(#metal)" stroke-width="21">
+      <rect x="-236" y="645" width="72" height="335" rx="30"/>
+      <rect x="164" y="645" width="72" height="335" rx="30"/>
+      <path d="M-211 779V939M189 779V939" stroke="#fff8de" stroke-width="10" opacity=".65"/>
+    </g>
+    <g id="vessel">
+      <path d="M-274 264H274V651Q274 743 35 873Q0 891-35 873Q-274 743-274 651Z" fill="url(#steel)" stroke-width="24"/>
+      <path d="M-263 623Q0 838 263 623Q260 748 33 866Q0 880-33 866Q-247 751-263 623Z" fill="#251710" stroke="none" opacity=".17"/>
+      <ellipse cy="288" rx="277" ry="233" fill="url(#metal)" stroke-width="18"/>
+      <ellipse cy="255" rx="280" ry="231" fill="url(#lid)" stroke-width="23"/>
+      <path d="M-249 245A253 204 0 0 1 83 62" fill="none" stroke="#fffbed" stroke-width="15" opacity=".7"/>
+    </g>
+    <g id="hatch">
+      <ellipse cx="-36" cy="249" rx="162" ry="135" fill="url(#metal)" stroke-width="16"/>
+      <ellipse cx="-36" cy="249" rx="148" ry="121" fill="none" stroke="#24313d" stroke-width="19"/>
+      <ellipse cx="-36" cy="249" rx="133" ry="108" fill="url(#glass)" stroke-width="14"/>
+      <g clip-path="url(#port)">
+        <g transform="translate(-36 249) scale(.665 .54)" fill="none">
+          <path d="M-190 75L55-211H136L-164 151Z" fill="#f3fffe" stroke="none" opacity=".12"/>
+          <path d="M-211-4A211 211 0 0 1 204-48" stroke="#090e15" stroke-width="64" opacity=".34"/>
+          <path d="M-149-66Q-126-123-69-145M-158-29L-156-37" stroke="#fcfff9" stroke-width="19" opacity=".84"/>
+        </g>
+      </g>
+    </g>
+    <g id="lamps" transform="translate(0 607)">
+      <rect x="-86" y="-41" width="66" height="82" rx="20" fill="#151b1e" stroke-width="9"/>
+      <rect x="20" y="-41" width="66" height="82" rx="20" fill="#151b1e" stroke-width="9"/>
+      <rect x="-76" y="-30" width="46" height="60" rx="13" fill="#2b444a" stroke="none"/>
+      <rect x="30" y="-30" width="46" height="60" rx="13" fill="#463a30" stroke="none"/>
+    </g>
+    <g id="pipe" fill="none">
+      <ellipse cx="181" cy="249" rx="57" ry="46" fill="#222c36" stroke-width="13"/>
+      <path d="M181 239V145Q181 109 219 109H345Q400 109 400 162V563Q400 633 332 633H263" stroke-width="89"/>
+      <path d="M181 239V145Q181 109 219 109H345Q400 109 400 162V563Q400 633 332 633H263" stroke="#485360" stroke-width="59"/>
+      <path d="M176 234V140Q176 104 214 104H340Q395 104 395 157V558Q395 628 327 628H258" stroke="#c1d3db" stroke-width="45"/>
+      <path d="M169 223V147Q169 97 217 97H347Q388 97 388 145V531" stroke="#fffdf0" stroke-width="11" opacity=".85"/>
+    </g>
+    <g id="tap" transform="translate(0 758)">
+      <ellipse cy="12" rx="76" ry="62" fill="#141617" stroke-width="11"/>
+      <rect x="-29" y="0" width="58" height="88" rx="20" fill="url(#metal)" stroke-width="13"/>
+      <ellipse cy="83" rx="29" ry="14" fill="#141a20" stroke-width="8"/>
+      <ellipse cy="-3" rx="58" ry="46" fill="url(#lid)" stroke-width="12"/>
+      <rect x="-75" y="-56" width="150" height="48" rx="19" fill="url(#steel)" stroke-width="13"/>
+      <path d="M-48-42H28" stroke="#fff8cf" stroke-width="8" opacity=".65"/>
+    </g>
+  </g>
+</svg>

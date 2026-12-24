@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Shared.Brewing">
+  <Map From="Data/Patches/Fermentation_VE.xml" To="Patches/Food_Patches/Fermentation_VE.xml" />
+  <Load Version="v1.7" Ordinal="18" Folder="Compatibility/VanillaBrewingAndPlants" IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

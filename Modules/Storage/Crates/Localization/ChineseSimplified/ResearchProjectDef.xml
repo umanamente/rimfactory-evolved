@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_Crates.label>PRF：储存箱</PRF_Crates.label>
+  <PRF_Crates.description>允许殖民者建造储存箱以获得更紧凑的存储空间。</PRF_Crates.description>
+
+  <PRF_SteelCrates.label>PRF：储存箱II</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>允许殖民者建造强化储存箱。</PRF_SteelCrates.description></LanguageData>

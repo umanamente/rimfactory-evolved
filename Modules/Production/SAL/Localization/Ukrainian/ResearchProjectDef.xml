@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALGodlyCrafting.label>S.A.L пріму виготовлення</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Після кількох суворих годин досліджень можна нарешті отримати найкращу машину. Пріму виготовлення вводить рівні виробництва, невідомі більшості людства. Лише найрозвиненіші суспільства досягли цього інженерного чуда, але за яку ціну?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>S.A.L автономне виготовлення I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Навчіться програмувати машини для виконання кваліфікованої праці.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Про: Роботи автоматизації S.A.L</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>З цим дослідженням ви розблокували роботи автоматизації S.A.L.\nЦе встановлювані роботи, які прикріплюються до робочого столу, де стояв би людина, і потім починають виконувати роботу на цьому столі.\n\nНазва "S.A.L" є відзнакою оригінального моду SAL, з якого походить Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>S.A.L автономне виготовлення II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Покращте розуміння програмування автономних машин, що дозволить їм виготовляти швидше, краще та точніше.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>S.A.L спеціалізація</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Подальші вдосконалення програмування машин дозволять вам почати спеціалізувати ваші машини S.A.L для виконання конкретних ролей більш ефективно.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>S.A.L мистецтво I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Вивчіть методи гіперобчислень і нейронних мереж, що дозволяють машинам створювати належну напівприйнятну мистецтво.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>S.A.L мистецтво II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Поєднуючи з розгоном, зробіть ваші нейронні мережі реагувати набагато швидше, значно покращуючи якість мистецтва, створеного вашими машинами.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>S.A.L автономний розгін I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Загальні машини S.A.L часто працюють занадто повільно, що призводить до низької продуктивності. Оновлення їх можливістю розгону операційних систем забезпечить швидший виробництво за рахунок деякої втрати якості предметів.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>S.A.L автономне приготування</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Навчіться надавати авто-складальникам достатню вправність і точність, щоб вони ефективно замінювали ваших кухарів.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>S.A.L автономний розгін II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Збільшення швидкості серводвигунів і внутрішніх комп'ютерів візуалізації дозволяють цьому майстру S.A.L працювати ще швидше, ніж раніше. Генрі Форд був би гордий.</PRF_SALResearchVIII.description>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonDroneDeliver.reportString>건설에 필요한 TargetA 배송 중.</RFE_WagonDroneDeliver.reportString>
+  <RFE_WagonDroneReturn.reportString>차량으로 귀환 중.</RFE_WagonDroneReturn.reportString>
+  <RFE_WagonDroneWait.reportString>안전한 귀환 경로 대기 중.</RFE_WagonDroneWait.reportString>
+</LanguageData>

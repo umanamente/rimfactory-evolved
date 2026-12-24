@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" stroke-linejoin="round" stroke-linecap="round">
+  <title>Food processor paddle, hop cone, gauge, indicator, wort and glass</title>
+  <defs>
+    <radialGradient id="brass" cx=".31" cy=".42" r=".8">
+      <stop offset="0" stop-color="#ffdb87" />
+      <stop offset=".43" stop-color="#fed17a" />
+      <stop offset="1" stop-color="#e8a83c" />
+    </radialGradient>
+    <linearGradient id="blade" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e384c" />
+      <stop offset="0.16666666666666666" stop-color="#7c8a9c" />
+      <stop offset="0.3333333333333333" stop-color="#d7e5f7" />
+      <stop offset="0.5" stop-color="#a1b4cc" />
+      <stop offset="0.6666666666666666" stop-color="#5e718c" />
+      <stop offset="0.8333333333333334" stop-color="#364662" />
+      <stop offset="1" stop-color="#1d2535" />
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2=".4">
+      <stop offset="0" stop-color="#28334b" />
+      <stop offset="0.125" stop-color="#7e92ab" />
+      <stop offset="0.25" stop-color="#e9f4ff" />
+      <stop offset="0.375" stop-color="#7285a1" />
+      <stop offset="0.5" stop-color="#35415a" />
+      <stop offset="0.625" stop-color="#b3cae4" />
+      <stop offset="0.75" stop-color="#fdfefe" />
+      <stop offset="0.875" stop-color="#849ab9" />
+      <stop offset="1" stop-color="#3a4861" />
+    </linearGradient>
+    <linearGradient id="rubber" x2="0" y2="1">
+      <stop offset="0" stop-color="#14191e" />
+      <stop offset="0.25" stop-color="#262e38" />
+      <stop offset="0.5" stop-color="#414b55" />
+      <stop offset="0.75" stop-color="#252c37" />
+      <stop offset="1" stop-color="#181822" />
+    </linearGradient>
+    <linearGradient id="lime" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecffcc" />
+      <stop offset="0.3333333333333333" stop-color="#81ff8c" />
+      <stop offset="0.6666666666666666" stop-color="#1fe268" />
+      <stop offset="1" stop-color="#0c853c" />
+    </linearGradient>
+    <radialGradient id="wort" cx=".38" cy=".29" r=".77">
+      <stop offset="0" stop-color="#ffe46a" />
+      <stop offset="0.25" stop-color="#fcc021" />
+      <stop offset="0.5" stop-color="#e88a09" />
+      <stop offset="0.75" stop-color="#c34a04" />
+      <stop offset="1" stop-color="#63230a" />
+    </radialGradient>
+    <linearGradient id="cone" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8fb72" />
+      <stop offset="0.3333333333333333" stop-color="#98ce31" />
+      <stop offset="0.6666666666666666" stop-color="#569223" />
+      <stop offset="1" stop-color="#37691a" />
+    </linearGradient>
+  </defs>
+  <g id="paddle">
+    <g transform="translate(320 320) scale(1 1)">
+      <g transform="translate(0 0) rotate(16)">
+        <g transform="translate(0 0) rotate(0)">
+          <path d="M-14-25L-42-151L-97-186Q-111-210-80-225Q-33-253 13-244L45-155L12 3Z" fill="url(#blade)" stroke="#0c0b0d" stroke-width="11" />
+          <path d="M-75-204Q-46-224 0-220" fill="none" stroke="#f8feff" stroke-width="11" />
+        </g>
+        <g transform="translate(0 0) rotate(120)">
+          <path d="M-14-25L-42-151L-97-186Q-111-210-80-225Q-33-253 13-244L45-155L12 3Z" fill="url(#blade)" stroke="#0c0b0d" stroke-width="11" />
+          <path d="M-75-204Q-46-224 0-220" fill="none" stroke="#f8feff" stroke-width="11" />
+        </g>
+        <g transform="translate(0 0) rotate(240)">
+          <path d="M-14-25L-42-151L-97-186Q-111-210-80-225Q-33-253 13-244L45-155L12 3Z" fill="url(#blade)" stroke="#0c0b0d" stroke-width="11" />
+          <path d="M-75-204Q-46-224 0-220" fill="none" stroke="#f8feff" stroke-width="11" />
+        </g>
+      </g>
+      <ellipse cx="0" cy="0" rx="66" ry="66" fill="url(#rim)" stroke="#0c0b0d" stroke-width="11" />
+      <ellipse cx="0" cy="0" rx="32" ry="32" fill="url(#blade)" stroke="#0c0b0d" stroke-width="9" />
+    </g>
+  </g>
+  <g id="hops">
+    <g transform="translate(814 204) rotate(0)scale(1 1)">
+      <path d="M0-62Q-9-107 28-113" fill="none" stroke="#273b13" stroke-width="17" />
+      <g transform="translate(0 53) rotate(0)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(-37 15) rotate(33)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(37 15) rotate(-33)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(0 -5) rotate(0)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(-32 -42) rotate(37)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(32 -42) rotate(-37)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+      <g transform="translate(0 -64) rotate(0)">
+        <path d="M0 61C-65 5-45-29 0-44C45-29 63 7 0 61Z" fill="url(#cone)" stroke="#273b13" stroke-width="8" />
+        <path d="M-24 1Q-23-20-9-24" fill="none" stroke="#f3fb9b" stroke-width="7" />
+      </g>
+    </g>
+  </g>
+  <g id="gauge">
+    <g transform="translate(1090 173) scale(1 1)">
+      <ellipse cx="0" cy="10" rx="101" ry="101" fill="url(#rubber)" stroke="#0c0b0d" stroke-width="13" />
+      <ellipse cx="0" cy="0" rx="98" ry="98" fill="url(#brass)" stroke="#0c0b0d" stroke-width="9" />
+      <ellipse cx="0" cy="0" rx="76" ry="76" fill="#fff3ce" stroke="#0c0b0d" stroke-width="8" />
+      <g transform="translate(0 0) rotate(-108)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#0c0b0d" />
+      </g>
+      <g transform="translate(0 0) rotate(-72)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#0c0b0d" />
+      </g>
+      <g transform="translate(0 0) rotate(-36)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#0c0b0d" />
+      </g>
+      <g transform="translate(0 0) rotate(0)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#0c0b0d" />
+      </g>
+      <g transform="translate(0 0) rotate(36)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#0c0b0d" />
+      </g>
+      <g transform="translate(0 0) rotate(72)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#e03b23" />
+      </g>
+      <g transform="translate(0 0) rotate(108)">
+        <rect x="-5" y="-70" width="10" height="22" rx="5" fill="#e03b23" />
+      </g>
+    </g>
+  </g>
+  <g id="runLamp">
+    <g transform="translate(936 375) scale(1.2333333333333334 1.2321428571428572)">
+      <rect x="0" y="3" width="150" height="56" rx="25" fill="#080b11" stroke="#495057" stroke-width="6" />
+      <rect x="9" y="12" width="132" height="35" rx="16" fill="url(#lime)" />
+      <rect x="19" y="15" width="102" height="10" rx="6" fill="#eeffd6" />
+      <rect x="-10" y="-7" width="170" height="75" rx="35" fill="#83ff70" opacity=".15" />
+    </g>
+  </g>
+  <g id="wortGlass">
+    <g transform="translate(320 935)">
+      <rect x="-307" y="-307" width="614" height="614" rx="0" fill="url(#wort)" />
+      <g transform="translate(0 0) scale(1 1)">
+        <path d="M-308-46Q-262-234-144-234Q-107-286-53-247Q42-300 103-219Q192-247 264-115L326-332H-326Z" fill="#ffedb6" />
+        <path d="M-260 23Q-230 144-66 196Q27 226 129 146M113-179Q202-154 240-33" fill="none" stroke="#ffc348" stroke-width="23" />
+        <path d="M-190-31Q-145-128-29-128M210 122Q189 165 117 203" fill="none" stroke="#ffe388" stroke-width="10" />
+        <ellipse cx="112" cy="-101" rx="18" ry="18" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="105.7" cy="-108.56" rx="4.86" ry="4.86" fill="white" />
+        <ellipse cx="-123" cy="144" rx="21" ry="21" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="-130.35" cy="135.18" rx="5.67" ry="5.67" fill="white" />
+        <ellipse cx="182" cy="10" rx="26" ry="26" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="172.9" cy="-0.9199999999999999" rx="7.0200000000000005" ry="7.0200000000000005" fill="white" />
+        <ellipse cx="-169" cy="-22" rx="16" ry="16" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="-174.6" cy="-28.72" rx="4.32" ry="4.32" fill="white" />
+        <ellipse cx="56" cy="143" rx="12" ry="12" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="51.8" cy="137.96" rx="3.24" ry="3.24" fill="white" />
+        <ellipse cx="-70" cy="-162" rx="11" ry="11" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="-73.85" cy="-166.62" rx="2.97" ry="2.97" fill="white" />
+        <ellipse cx="231" cy="41" rx="10" ry="10" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="227.5" cy="36.8" rx="2.7" ry="2.7" fill="white" />
+        <ellipse cx="-104" cy="99" rx="9" ry="9" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="-107.15" cy="95.22" rx="2.43" ry="2.43" fill="white" />
+        <ellipse cx="138" cy="-66" rx="11" ry="11" fill="#ffa51e" stroke="#fff7b8" stroke-width="5" />
+        <ellipse cx="134.15" cy="-70.62" rx="2.97" ry="2.97" fill="white" />
+      </g>
+    </g>
+  </g>
+  <g id="reflections">
+    <g transform="translate(931 935)">
+      <path d="M-314 27L20-301H131L-306 144Z" fill="#dcffff" opacity="0.13" />
+      <path d="M-265-35Q-249-187-111-242" fill="none" stroke="#eaffff" stroke-width="21" opacity="0.83" />
+      <path d="M-266 0V10" fill="none" stroke="#f9ffff" stroke-width="16" />
+    </g>
+  </g>
+</svg>

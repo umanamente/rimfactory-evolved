@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>紧凑型储能技术</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>研制仅占一格、可储存 4 千瓦日能量的电池。</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>双联储能技术</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>将两组电芯装入同一外壳，制成容量为 16 千瓦日的电池。</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>密封式电池组</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>改进充电电路并密封外壳，解锁可在户外使用的 64 和 256 千瓦日电池。</PRF_VeryLargeBatteries.description>
+</LanguageData>

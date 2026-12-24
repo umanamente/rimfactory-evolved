@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_PRF_FishFood.label>valmista kalanrehua</Make_PRF_FishFood.label>
+  <Make_PRF_FishFood.description>Valmista kalanrehua sekoittamalla raakaa lihaa ja kasveja.</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.jobString>Valmistetaan kalanrehua.</Make_PRF_FishFood.jobString>
+  <PRF_FreshwaterFish.label>kasvata makean veden kaloja</PRF_FreshwaterFish.label>
+  <PRF_FreshwaterFish.description>Aloita makean veden kalojen kasvatus.</PRF_FreshwaterFish.description>
+  <PRF_FreshwaterFish.jobString>Kasvatetaan kaloja.</PRF_FreshwaterFish.jobString>
+  <PRF_OceanwaterFish.label>kasvata merikaloja</PRF_OceanwaterFish.label>
+  <PRF_OceanwaterFish.description>Aloita merikalojen kasvatus.</PRF_OceanwaterFish.description>
+  <PRF_OceanwaterFish.jobString>Kasvatetaan kaloja.</PRF_OceanwaterFish.jobString>
+</LanguageData>

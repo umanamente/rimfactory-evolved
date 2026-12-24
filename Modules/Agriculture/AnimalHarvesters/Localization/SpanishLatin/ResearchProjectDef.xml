@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AnimalStations.label>estaciones de animales I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>La primera etapa de la tecnología de estaciones de animales permite cosechar automáticamente a los animales con recursos cosechables.</PRF_AnimalStations.description>
+
+  <PRF_AnimalStationsII.label>estaciones animales II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>El segundo nivel de tecnología de estaciones animales permite mayor recolección animal y control automatizado del sacrificio y cría.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>estaciones animales III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>El tercer nivel de tecnología de estaciones animales permite una recolección y control automáticos aún más amplios y mejores.</PRF_AnimalStationsIII.description></LanguageData>

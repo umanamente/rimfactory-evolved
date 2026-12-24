@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FactoryEntrepreneur.label>Tehtaan yrittäjä</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>Pieni joukko insinöörejä lähetetään auttamaan juuri perustettua tehdasta täynnä uusista laitteista ja tarvikkeita. Matkalla heitä hyökätään merirosvojen toimesta ja heidän aluksensa kaatuu maahan läheisellä planeetalla. Heidän on nyt selviydyttävä ja rakennettava uusi tehtys.\n\nTulee hyökkäys kymmenen päivän kuluttua, samojen merirosvojen toimesta, jotka ampusivat aluksensa alas. Sinun tulisi valmistautua nopeasti.</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>4 kaatuneita tiedemiehiä – Project RimFactory -kokemus</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>Pieni joukko insinöörejä lähetetään auttamaan juuri perustettua tehdasta täynnä uusista laitteista ja tarvikkeita. Matkalla heitä hyökätään merirosvojen toimesta ja heidän aluksensa kaatuu maahan läheisellä planeetalla. Heidän on nyt selviydyttävä ja rakennettava uusi tehtys.\n\nTulee hyökkäys kymmenen päivän kuluttua, samojen merirosvojen toimesta, jotka ampusivat aluksensa alas. Sinun tulisi valmistautua nopeasti.</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
+  <PRF_FactoryEntrepreneur.scenario.name>Tehtaan yrittäjä</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>Pieni joukko insinöörejä lähetetään auttamaan juuri perustettua tehdasta täynnä uusista laitteista ja tarvikkeita. Matkalla heitä hyökätään merirosvojen toimesta ja heidän aluksensa kaatuu maahan läheisellä planeetalla. Heidän on nyt selviydyttävä ja rakennettava uusi tehtys.\n\nTulee hyökkäys kymmenen päivän kuluttua, samojen merirosvojen toimesta, jotka ampusivat aluksensa alas. Sinun tulisi valmistautua nopeasti.</PRF_FactoryEntrepreneur.scenario.description>
+</LanguageData>

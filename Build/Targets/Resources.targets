@@ -1,0 +1,17 @@
+<Project>
+  <Target Name="DiscoverEmbeddedModels" BeforeTargets="PrepareResourceNames" DependsOnTargets="ResolveProjectReferences"
+          Condition="'$(DesignTimeBuild)' != 'true'">
+    <MakeDir Directories="$(IntermediateOutputPath)" />
+    <Exec Command="dotnet &quot;@(PackagerAssembly)&quot; resources &quot;$(RepositoryRoot)&quot; &quot;$(IntermediateOutputPath)module-resources.txt&quot;" />
+    <ReadLinesFromFile File="$(IntermediateOutputPath)module-resources.txt">
+      <Output TaskParameter="Lines" ItemName="ModelEntry" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <CustomAdditionalCompileInputs Include="$(IntermediateOutputPath)module-resources.txt.signature" />
+      <FileWrites Include="$(IntermediateOutputPath)module-resources.txt;$(IntermediateOutputPath)module-resources.txt.signature" />
+      <EmbeddedResource Include="$([System.String]::Copy('%(ModelEntry.Identity)').Split('|')[0])"
+                        LogicalName="$([System.String]::Copy('%(ModelEntry.Identity)').Split('|')[1])"
+                        Type="Non-Resx" WithCulture="false" />
+    </ItemGroup>
+  </Target>
+</Project>

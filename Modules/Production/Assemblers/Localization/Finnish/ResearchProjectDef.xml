@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_UniversalAutocrafting.label>Universaalinen automaattikäsittely</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Rakenna rakennuksia, jotka voivat valmistaa reseptejä, joita ne saavat reseptitietokannasta. Kuten omat käsityöläisesi, mutta ne eivät nuku eikä kuole liiallisten hiukkasten takia.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>Älykkäät kokoonpanokoneet</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Opi tekemään uutta tyyppiä kokoonpanokoneesta, joka parantaa valmistusnopeuttansa hitaasti ajan myötä.</PRF_SelfCorrectingAssemblers.description>
+
+  <PRF_MachineLearning.label>Monimutkaiset koneelliset sovellukset</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Opeta koneille, miten ne voivat parantaa kykyjään itsenäisesti. Tämä on välttämätöntä älykkäille kokoonpanokoneille, jotka pystyvät oppimaan minkä tahansa reseptin.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>Kvanttihenkiset älykkäät kokoonpanokoneet</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Opi tekemään kaksi uutta adaptatiivista kokoonpanokonetta. Yksi on erittäin nopea mutta tuottaa hyvin huonolaatuisia tuotteita, toinen taas hidas mutta alkaa hyvällä laadulla.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Tietoa: Kokoonpanokoneiden esittely</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Olet avannut ensimmäisen oikean tyyppisen kokoonpanokoneen, se on periaatteessa universaali laite, joka voi tuottaa mitä tahansa työpöytäsi pystyvät tekemään. Kopioit vain laskelmat reseptitietokannasta ja sijoitat sen lähelle kokoonpanokonetta näyttämään reseptejä.\nHuomaa, että se EI PALUUTA samaa tuotetta uudelleen, joten modit kuten Mend ja Recycle eivät toimi kokoonpanokoneissa, koska ne tuhoavat sisään otetut tuotteet.\n\nTällä kokoonpanokoneella on 10 pisteen taso, mikä tarkoittaa, että se näkee ainoastaan reseptejä, joiden vaadittu taso on 10 tai vähemmän tietokannassa. Jos päivität seuraavaan tason, se tulee älykkäämmäksi ja sillä on korkea taitotaso.\nTällä kokoonpanokoneella on kiinteä nopeus eikä se parane ajan myötä kuten seuraava taso.</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

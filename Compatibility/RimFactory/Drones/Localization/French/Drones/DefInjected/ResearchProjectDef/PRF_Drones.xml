@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCaretakerDrones.label>drones de garde</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Permet à votre colonie de construire la station de drones de garde. Les drones de garde peuvent transporter, effectuer un travail basique, nettoyer et éteindre les incendies. Fabriquez des modules de drone sur l'établi de fabrication robotisée.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>drones de construction</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Permet à votre colonie de construire la station de drones de construction. Les drones de construction peuvent bâtir et extraire.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>drones de culture</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Permet à votre colonie de construire la station de drones de culture. Les drones de culture peuvent semer, récolter et couper les plantes. Contrairement au cultivateur, ils n’ont pas d’aire portée.</PRFGrowingDrones.description>
+</LanguageData>

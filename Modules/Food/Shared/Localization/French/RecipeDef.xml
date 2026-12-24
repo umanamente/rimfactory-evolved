@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeNutrientPaste.label>Cuire bouillie nutritive</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Fabriquez une bouillie nutritive en extrayant les nutriments des aliments crus.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Préparation d'une bouillie nutritive.</MakeNutrientPaste.jobString>
+  <MakeNutrientPasteBulk.label>préparer de la pâte nutritive ×10</MakeNutrientPasteBulk.label>
+  <MakeNutrientPasteBulk.description>Fabriquez un lot de 10 bouillies nutritives en extrayant les nutriments des aliments crus.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Préparation de bouillies nutritives en vrac.</MakeNutrientPasteBulk.jobString>
+</LanguageData>

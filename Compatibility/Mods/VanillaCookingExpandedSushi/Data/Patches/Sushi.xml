@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded - Sushi</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName = "PRF_SelfCookerII"]/recipes</xpath>
+			<value>
+				<li>VCE_CookSushi_Simple</li>
+				<li>VCE_CookSushi_Simple_Bulk</li>
+				<li>VCE_CookSushi_Fine</li>
+				<li>VCE_CookSushi_Fine_Bulk</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName = "PRF_SelfCookerIII"]/recipes</xpath>
+			<value>
+				<li>VCE_CookSushi_Simple</li>
+				<li>VCE_CookSushi_Simple_Bulk</li>
+				<li>VCE_CookSushi_Fine</li>
+				<li>VCE_CookSushi_Fine_Bulk</li>
+				<li>VCE_CookSushi_Lavish</li>
+				<li>VCE_CookSushi_Lavish_Bulk</li>
+				<li>VCE_CookSushi_Gourmet</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName = "PRF_SelfPrepper"]/recipes</xpath>
+			<value>
+				<li>VCE_MakeHumanSurimi</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

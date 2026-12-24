@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFFloorComputer.label>인공지능 바닥</PRFFloorComputer.label>
+  <PRFFloorComputer.description>바닥에 매설된 위협적인 점멸등입니다. 터무니없이 비싸지만 적당한 아름다움을 제공합니다. 대체 어떤 용도로 쓰는 걸까요…</PRFFloorComputer.description>
+  <PRFXCompositeTile.label>X 복합재 타일</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>복잡한 무늬가 새겨진 X 복합재 타일입니다. 대단히 아름다워 황금계의 억만장자가 부를 과시하기에 적합합니다.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Y 복합재 타일</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>X 복합재만큼 아름답지는 않지만 만들기 쉽고 청결도가 크게 향상되는 Y 복합재 타일입니다.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Z 복합재 타일</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>3차원 홀로그램이 새겨진 Z 복합재 타일입니다. 엄청난 아름다움과 적당한 청결도를 제공합니다.</PRFZCompositeTile.description>
+</LanguageData>

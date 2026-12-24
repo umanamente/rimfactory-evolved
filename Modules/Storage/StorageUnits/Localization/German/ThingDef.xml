@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I.label>Digitallager</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Speichert {capacity} Stapel und verbraucht {powerPerStack} W pro gespeicherten Stapel. Die Kapazität lässt sich in den Mod-Einstellungen ändern. Gelagerte Gegenstände bleiben bei Stromausfall sicher.</PRF_DigitalStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.label>Archivlager</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Speichert bis zu {capacity} Stapel und verbraucht {powerPerStack} W pro gelagertem Stapel. Gelagerte Gegenstände sind bei einem Stromausfall sicher. Kolonisten greifen über E/A-Ports auf den Archivbestand zu.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>E/A-Schubschalter</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Dieser modifizierte E/A-Port ermöglicht es Ihnen, Gegenstände direkt in die nächste Zelle, ein Förderband oder einen beliebigen Ort zu schieben und so Platz zu sparen statt einen Entnehmer zu benutzen. \nMehr ein Ausgangsport als Ein-/Ausgang.</PRF_IOPPusher_I.description></LanguageData>

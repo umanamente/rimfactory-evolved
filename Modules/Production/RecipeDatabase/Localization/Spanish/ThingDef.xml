@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase.label>base de datos portátil de recetas</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>Almacena las recetas aprendidas de mesas de trabajo cercanas. Reinstálala dentro del rango de base de datos de un ensamblador para compartirlas. Moverla conserva las recetas aprendidas pero interrumpe la receta que se está aprendiendo actualmente. Las celdas blancas muestran el rango de importación.</PRF_RecipeDatabase.description></LanguageData>

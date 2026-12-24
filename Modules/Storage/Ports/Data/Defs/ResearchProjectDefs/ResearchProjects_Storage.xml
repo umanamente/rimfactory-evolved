@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--============================================== IO Storage ============================================-->
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>PRF_StorageIO</defName>
+    <!-- Translators: Label for Thornsworth holographic storage research, visible in the research tree. -->
+    <label>Thornsworth holographic storage</label>
+    <techLevel>Spacer</techLevel>
+    <baseCost>4000</baseCost>
+    <researchViewX>9</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <!-- Translators: Description detailing Thornsworth’s contribution to holographic item storage and its
+         wireless transfer capability; appears under the research project's info card. -->
+    <description>The holographam artist Thornsworth produced masterpieces for many years despite gradually developing blindness. When holographic data storage was perfected, he was instrumental in developing holographic item storage.\nAllows items to be stored in a digital storage unit, which can transmit and receive wirelessly to any I/O port on the map.\n\nYou will be missed, Thornsworth.</description>
+    <prerequisites>
+      <li>PRF_SteelCrates</li>
+      <li>PRF_CoreTierIII</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>PRF_StorageIO_II</defName>
+    <!-- Translators: Label used in the research tree to denote a project that improves wireless storage
+         capabilities. -->
+    <label>improved wireless storage</label>
+    <techLevel>Spacer</techLevel>
+    <baseCost>1000</baseCost>
+    <researchViewX>10</researchViewX>
+    <researchViewY>1.9</researchViewY>
+    <!-- Translators: Research description explaining that the upgrade allows construction of I/O pushers and
+         future related devices. -->
+    <description>Advancements in wireless storage.\nAllows you to build I/O pushers (and more, soon).</description>
+    <prerequisites>
+      <li>PRF_StorageIO</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

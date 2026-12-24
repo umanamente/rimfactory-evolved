@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DroneCultivator_I.label>lennokkiviljelijä</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>Ensimmäinen automaattinen viljelylaite, joka käyttää yksinkertaisia lennokkeja kylvämiseen, kasteluun ja sadonkorjuuseen. Se on hidas, mutta hyvä ensimmäinen askel kohti automaattista viljelyä.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_II_sun.label>lennokkiviljelijä Mk.II (aurinkolamppu)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>Toisen sukupolven automaattinen viljelylaite. Parannetut lennokit hoitavat viljelytyöt huomattavasti tehokkaammin. Lennokit kuljettavat tuotteet varastoalueelle, tulo-/lähtöporttiin tai laatikkoon, jos kohde on toiminta-alueella. Mallissa on sisäänrakennettu aurinkolamppu. Erikoistutkimuksella lennokit voidaan päivittää tasolle {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+  <PRF_Sprinkler_I.label>sadetin</PRF_Sprinkler_I.label>
+  <PRF_Sprinkler_I.description>Pieni sadetin, joka kastelee kasveja ja lisää niiden kasvua jokaisella kastelukerralla: {growth}. Vaikutukset myös kumuloituvat!</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_II.label>lennokkiviljelijä Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>Toisen sukupolven automaattinen viljelylaite. Parannetut lennokit hoitavat viljelytyöt huomattavasti tehokkaammin. Lennokit kuljettavat tuotteet varastoalueelle, tulo-/lähtöporttiin tai laatikkoon, jos kohde on toiminta-alueella.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>lennokkiviljelijä Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>Kolmannen sukupolven automaattinen viljelylaite. Erittäin kehittyneet automaattilennokit nostavat viljelyn aivan uudelle tasolle. Lennokit kuljettavat tuotteet varastoalueelle, tulo-/lähtöporttiin tai laatikkoon, jos kohde on toiminta-alueella.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>nanoviljelijä</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Huipputekninen viljelylaite, jossa lennokkien sijasta työskentelee mekaniitteja. Ne kylvävät, korjaavat satoa ja ylläpitävät viljelyaluetta tai vesiviljelylaitteistoa. Laite siirtää tuotteet myös lähtöruutuun jatkokäsittelyä varten.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>nanoviljelijä (aurinkolamppu)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Huipputekninen viljelylaite, jossa lennokkien sijasta työskentelee mekaniitteja. Ne kylvävät, korjaavat satoa ja ylläpitävät viljelyaluetta tai vesiviljelylaitteistoa. Laite siirtää tuotteet myös lähtöruutuun jatkokäsittelyä varten. Mallissa on sisäänrakennettu aurinkolamppu.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>nanoviljelijä Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Erittäin kehittynyt XL-kokoinen viljelylaite, jossa lennokkien sijasta työskentelee mekaniitteja. Ne kylvävät, korjaavat satoa ja ylläpitävät viljelyaluetta tai vesiviljelylaitteistoa. Laite siirtää tuotteet myös lähtöruutuun jatkokäsittelyä varten.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>sadetin Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>Paranneltu sadetin, jonka kehittynyt tekoäly laskee ja jakaa kullekin kasville sopivan lannoitemäärän jokaisella kastelukerralla ja optimoi siten kasvunopeuden. Kasteltujen kasvien kasvu lisääntyy jokaisella kastelukerralla: {growth}. Vaikutukset kumuloituvat.</PRF_Sprinkler_II.description>
+</LanguageData>

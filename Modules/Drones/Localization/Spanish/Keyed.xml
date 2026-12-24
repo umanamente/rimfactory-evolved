@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFDroneStation_NumberOfDrones>Drones almacenados: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneName>Dron</PRFDroneName>
+  <PRFDroneStationLockdown>Bloqueo</PRFDroneStationLockdown>
+  <PRFDroneStationLockdownDesc>Recuperar todos los drones activos y desactivar la estación de drones.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownAll>Bloquear todo</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>Activar el bloqueo para todas las estaciones de drones del mapa.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLiftLockdownAll>Reactivar todo</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>Reactivar todas las estaciones de drones del mapa.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\nSeleccionar área</PRFDroneStationSelectArea>
+  <PRFDroneStationUnrestricted>Sin restricciones</PRFDroneStationUnrestricted>
+  <ITab_DroneStation_labelKey>Configuración</ITab_DroneStation_labelKey>
+  <ITab_DroneStation_InfoLabel>Activar/desactivar trabajos para esta estación de drones</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_HeaderLabel>Ajustes de la estación de drones</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_averageskill>Promedio de habilidades relevantes: </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_Sleeptimes>Horarios de sueño de la estación de drones (marcados en rojo)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_SetTargetFuel>Nivel de combustible de la estación de drones</ITab_DroneStation_SetTargetFuel>
+  <RFE_DroneControl_Title>Drones</RFE_DroneControl_Title>
+  <RFE_DroneControl_Tip>Gestiona la autorización de retorno y lanzamiento para las estaciones seleccionadas, sus grupos o todas tus estaciones en este mapa.</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Groups>Grupos</RFE_DroneControl_Groups>
+  <RFE_DroneControl_Map>Mapa completo</RFE_DroneControl_Map>
+  <RFE_DroneControl_ThisStation>Esta estación</RFE_DroneControl_ThisStation>
+  <RFE_DroneControl_Selected>Seleccionados</RFE_DroneControl_Selected>
+  <RFE_DroneControl_GroupName>Grupo: {0}</RFE_DroneControl_GroupName>
+  <RFE_DroneControl_Assign>Asignar grupo…</RFE_DroneControl_Assign>
+  <RFE_DroneControl_Ungrouped>Sin grupo</RFE_DroneControl_Ungrouped>
+  <RFE_DroneControl_MixedGroups>Grupos diferentes</RFE_DroneControl_MixedGroups>
+  <RFE_DroneControl_NewGroup>Nuevo grupo</RFE_DroneControl_NewGroup>
+  <RFE_DroneControl_Create>Crear</RFE_DroneControl_Create>
+  <RFE_DroneControl_InvalidName>Introduce un nombre de grupo único.</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>Aún no hay grupos. Asigna uno para crear uno.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_Empty>Sin estaciones</RFE_DroneControl_Empty>
+  <RFE_DroneControl_Count>{0} de {1} bloqueados</RFE_DroneControl_Count>
+  <RFE_DroneControl_Allowed>Lanzamiento permitido</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>Lanzamiento bloqueado</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Recall>Recordar</RFE_DroneControl_Recall>
+  <RFE_DroneControl_Permit>Permitir lanzamiento</RFE_DroneControl_Permit>
+  <RFE_DroneControl_RecallTip>Interrumpe a los drones activos y los devuelve a sus estaciones. Evita nuevos lanzamientos hasta que se levante el confinamiento.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>Levanta el confinamiento. Las estaciones pueden lanzar drones cuando tengan energía, drones disponibles y trabajos. Los drones que regresan completarán su retorno.</RFE_DroneControl_PermitTip>
+</LanguageData>

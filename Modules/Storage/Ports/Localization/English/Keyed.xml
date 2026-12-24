@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Instruction on linking an I/O port to a storage unit, selecting direction (To/From), setting
+       item filter, and output limits. -->
+  <PRF_IOPort_I_HelpText>Link the port to a storage unit, choose To storage or From storage, then set the item filter and output limits as needed.</PRF_IOPort_I_HelpText>
+
+  <!-- Translators: Note that this device behaves like an I/O port but may interact oddly with RimFridge; advises
+       checking settings and toggling input/output mode if not functioning. -->
+  <PRF_IOPort_IFridge_HelpText>This works like an I/O port.\nBehavior with RimFridge can be strange. If the port is not working, double-check the settings and toggle it between input and output mode. It may be a bit fiddly.</PRF_IOPort_IFridge_HelpText>
+  <!-- Translators: Label on a settings panel indicating output configuration options for a storage unit; used in
+       the UI where users adjust port behavior. -->
+  <PRFIOOutputSettings>Output settings...</PRFIOOutputSettings>
+  <!-- Translators: Label for the toggle that shows current I/O mode of a port; used in the command action menu
+       and tooltip when switching modes. Reference: Building_StorageUnitIOPort.cs. -->
+  <PRFIOMode>I/O mode</PRFIOMode>
+  <!-- Translators: Text for the input mode option in the I/O port menu; indicates items will be accepted into
+       the storage unit. Reference: Building_StorageUnitIOPort.cs. -->
+  <PRFIOInput>Input</PRFIOInput>
+  <!-- Translators: Text for the output mode option in the I/O port menu; indicates items will be sent out from
+       the storage unit. Reference: Building_StorageUnitIOPort.cs. -->
+  <PRFIOOutput>Output</PRFIOOutput>
+  <!-- Translators: Tooltip explaining the minimum stack size setting for an I/O port; informs users how the port
+       behaves with small stacks and storage availability. Reference: Building_StorageUnitIOBase.cs,
+       PortEndpoint.cs. -->
+  <IOPort_Minimum_UseTooltip>When this is enabled, the I/O port will return the outputted item to the cargo platform if the item has less than X stack size. It will also only take items if there are enough items in storage to exceed the minimum.</IOPort_Minimum_UseTooltip>
+  <!-- Translators: Tooltip describing the maximum stack size limit for an I/O port; explains when the port stops
+       accepting items based on stack fullness or size. Reference: Building_StorageUnitIOBase.cs,
+       PortEndpoint.cs. -->
+  <IOPort_Maximum_UseTooltip>When this is enabled, the I/O port will stop taking items if either the stack is full, or the stack size is greater than or equal to X.</IOPort_Maximum_UseTooltip>
+  <!-- Translators: Inspect string line showing the current minimum stack threshold set on a port; displays the
+       numeric value of OutputSettings.Min. Format arguments: {0} = current minimum value. Reference:
+       Building_StorageUnitIOBase.cs. -->
+  <IOPort_Minimum>Current minimum: {0}</IOPort_Minimum>
+  <!-- Translators: Inspect string line showing the current maximum stack threshold set on a port; displays the
+       numeric value of OutputSettings.Max. Format arguments: {0} = current maximum value. Reference:
+       Building_StorageUnitIOBase.cs. -->
+  <IOPort_Maximum>Current maximum: {0}</IOPort_Maximum>
+  <!-- Translators: Smart port commands for pawn intake and machine access. Port is logistics input/output
+       interface, not computer network port. -->
+  <!-- Translators: Button toggling pawn delivery mode; enables pawns to drop items at this port when closer than
+       their chosen storage unit; description explains priority and filtering by the linked storage unit.
+       Reference: Building_AdvancedStorageUnitIOPort.cs. -->
+  <RFE_PortPawnIntake>Accept deliveries</RFE_PortPawnIntake>
+  <!-- Translators: Tooltip for the pawn intake toggle; clarifies that deliveries can occur concurrently with
+       pickups and that the storage unit manages priorities, filters, and access. Reference:
+       Building_AdvancedStorageUnitIOPort.cs. -->
+  <RFE_PortPawnIntakeDesc>Pawns may drop off items here when this port is closer than their chosen storage unit. The storage unit controls priority, filters and access. Pickups can continue during deliveries.</RFE_PortPawnIntakeDesc>
+  <!-- Translators: Button toggling machine supply mode; allows machines to pull unreserved items directly from
+       the linked storage unit via this port while colonists can still use it. Reference:
+       Building_AdvancedStorageUnitIOPort.cs. -->
+  <RFE_PortMachineAccess>Supply machines</RFE_PortMachineAccess>
+  <!-- Translators: Tooltip for the machine access toggle; explains that machines in the input area can take
+       items directly from the storage unit, and colonists may simultaneously use the port. Reference:
+       Building_AdvancedStorageUnitIOPort.cs. -->
+  <RFE_PortMachineAccessDesc>Allow machines with this port in their input area to take unreserved items directly from the linked storage unit. Colonists can use the port at the same time.</RFE_PortMachineAccessDesc>
+
+  <!-- Translators: Linked storage/port management dialog. Input/output are relative to storage and physical
+       items. Link is a logistics connection. Compact headers and buttons need short labels. -->
+  <!-- Translators: Checkbox for toggling colonist access to the linked port; appears in a compact header area.
+       Reference: PortLists.cs. -->
+  <RFE_Ports_Access>Colonist access</RFE_Ports_Access>
+  <!-- Translators: Back button returning to the main ports list; also used on unlink dialog with a fixed width
+       of 142 pixels. Reference: PortLists.cs. -->
+  <RFE_Ports_Back>Back</RFE_Ports_Back>
+  <!-- Translators: Button labeled "Choose" that opens an edit mode for selecting multiple linked ports;
+       positioned near panel bottom. Reference: PortLists.cs. -->
+  <RFE_Ports_Choose>Edit linked ports</RFE_Ports_Choose>
+  <!-- Translators: Close button finalizing edits and closing the port panel; placed at right side of toolbar.
+       Reference: PortPanel.cs. -->
+  <RFE_Ports_Close>Close</RFE_Ports_Close>
+  <!-- Translators: Label indicating how many eligible ports are available for linking; shows count when fewer
+       than batch size. Reference: PortLists.cs, PortPanel.cs. -->
+  <RFE_Ports_Compatible>Eligible</RFE_Ports_Compatible>
+  <!-- Translators: Header text showing the number of currently linked ports; used in a compact status line. -->
+  <RFE_Ports_Connected>Linked ports</RFE_Ports_Connected>
+  <!-- Translators: Count label displaying total ports, formatted as "×" followed by number; appears in storage
+       overview page. Reference: PortPanel.cs. -->
+  <RFE_Ports_Count>Ports</RFE_Ports_Count>
+  <!-- Translators: Text shown when a port is already linked; displayed next to current count when batch has one
+       item. Reference: PortLists.cs. -->
+  <RFE_Ports_Current>Linked</RFE_Ports_Current>
+  <!-- Translators: Tooltip or instruction explaining how to pick a storage location either on the map or from a
+       list; used in direct selection mode. Reference: PortPanel.cs. -->
+  <RFE_Ports_Direct>Pick storage on the map or from the list</RFE_Ports_Direct>
+  <!-- Translators: Button labeled "Rename" (internal key Edit) for changing a port's name; appears in overview
+       page. Reference: PortPanel.cs. -->
+  <RFE_Ports_Edit>Rename</RFE_Ports_Edit>
+  <!-- Translators: Label indicating that all selected ports can be edited together; shows count of editable
+       items when not all are flexible. Reference: PortPanel.cs. -->
+  <RFE_Ports_EditAll>For all</RFE_Ports_EditAll>
+  <!-- Translators: Same as 832 but uses the word "Can change" to describe editability of individual ports.
+       Reference: PortPanel.cs. -->
+  <RFE_Ports_Editable>Can change</RFE_Ports_Editable>
+  <!-- Translators: Message shown when no ports are linked, displayed centrally in the list view. Reference:
+       PortLists.cs. -->
+  <RFE_Ports_Empty>No ports linked</RFE_Ports_Empty>
+  <!-- Translators: Button or label for opening an item filter dialog; appears on the port panel toolbar and in
+       planned port filters. Reference: PlannedPortFilter.cs, PortPanel.cs. -->
+  <RFE_Ports_Filter>Item filter</RFE_Ports_Filter>
+  <!-- Translators: Label indicating that a port is output‑only (fixed) versus smart routing; used in status
+       header. Reference: PortPanel.cs. -->
+  <RFE_Ports_Fixed>Output only</RFE_Ports_Fixed>
+  <!-- Translators: Header label for the flow direction of ports; displayed above the direction toggle controls.
+       Reference: PortPanel.cs. -->
+  <RFE_Ports_Flow>Direction</RFE_Ports_Flow>
+  <!-- Translators: Checkbox to forbid dispensed items from this port; appears in edit mode with a 28‑pixel
+       height. Reference: PortPanel.cs. -->
+  <RFE_Ports_Forbid>Forbid dispensed items</RFE_Ports_Forbid>
+  <!-- Translators: Direction button in the port management panel: physical items flow from storage to the
+       port. The label has 138 logical pixels at stock panel width, after reserving arrow and checkmark space.
+       A group selection can append a count, so use a short directional phrase. See PortPanel.cs and PortMap.cs. -->
+  <RFE_Ports_From>From storage</RFE_Ports_From>
+  <!-- Translators: Toggle for setting high or low output limits on a port; displayed as a checkbox labeled "Low"
+       or "High" depending on context. Reference: PortPanel.cs. -->
+  <RFE_Ports_High>Max</RFE_Ports_High>
+  <!-- Translators: Hint label shown at bottom of port list, explaining that only edited settings will change;
+       color changes when hovering over an item. Reference: PortLists.cs. -->
+  <RFE_Ports_Hint>Only edited settings will change</RFE_Ports_Hint>
+  <!-- Translators: Tooltip message displayed when user enters an invalid numeric limit; explains min/max
+       constraint. Reference: PortPanel.cs. -->
+  <RFE_Ports_InvalidLimit>Enter a valid number. The minimum cannot exceed the maximum.</RFE_Ports_InvalidLimit>
+  <!-- Translators: Header for the output settings section in the port panel; appears above limit controls.
+       Reference: PortPanel.cs. -->
+  <RFE_Ports_Limit>Output settings</RFE_Ports_Limit>
+  <!-- Translators: Label showing hint text for editing a link; includes count of pending changes when hovering
+       over a port. Reference: PortLists.cs. -->
+  <RFE_Ports_LinkEdit>Change storage</RFE_Ports_LinkEdit>
+  <!-- Translators: Checkbox label for setting minimum (low) or maximum (high) limits on a port; toggles between
+       "Min" and "Max" based on context. Reference: PortPanel.cs. -->
+  <RFE_Ports_Low>Min</RFE_Ports_Low>
+  <!-- Translators: Button or tooltip for selecting a storage location via map; short label due to compact
+       header. Reference: PortLists.cs. -->
+  <RFE_Ports_Map>Choose here or on the map</RFE_Ports_Map>
+  <!-- Translators: Tooltip indicating that clicking will change the port’s linked storage; shows number of
+       changes if any. Reference: PortMap.cs, PortPanel.cs. -->
+  <RFE_Ports_MapOver>Click to select</RFE_Ports_MapOver>
+  <!-- Translators: Label shown when a port has no active link; used in list headers and tooltips. Reference:
+       PortWindow.cs. -->
+  <RFE_Ports_NoLink>No link</RFE_Ports_NoLink>
+  <!-- Translators: Message displayed when no compatible storage units are available for linking; appears in
+       lists and panels. Reference: PortLists.cs, PortPanel.cs. -->
+  <RFE_Ports_NoneAvailable>No compatible storage found</RFE_Ports_NoneAvailable>
+  <!-- Translators: Indicator showing how many ports are currently linked to a particular storage unit; used in
+       status rows. Reference: PortLists.cs. -->
+  <RFE_Ports_Now>Linked</RFE_Ports_Now>
+  <!-- Translators: Word used in the phrase "X of Y" to denote count of eligible ports versus total batch size.
+       Reference: PortWindow.cs. -->
+  <RFE_Ports_OutOf>of</RFE_Ports_OutOf>
+  <!-- Translators: Button or header prompting the user to choose a storage unit from the list or map; appears in
+       overview panels. Reference: PortPanel.cs. -->
+  <RFE_Ports_Picker>Choose storage</RFE_Ports_Picker>
+  <!-- Translators: Label for a port component, distinguishing it from a simple storage slot; used on icons and
+       tooltips. Reference: PortEndpoint.cs, PortWindow.cs. -->
+  <RFE_Ports_Port>Port</RFE_Ports_Port>
+  <!-- Translators: Tooltip explaining how to set storage and flow direction for selected ports; references map
+       and list selection methods. Reference: PortWindow.cs. -->
+  <RFE_Ports_PortTip>Set storage and flow for the selected ports. Pick storage directly on the map or from the list.</RFE_Ports_PortTip>
+  <!-- Translators: Header label for the collection of ports displayed in a panel or list; includes count of
+       ports. Reference: PortLists.cs, PortPanel.cs. -->
+  <RFE_Ports_Ports>Ports</RFE_Ports_Ports>
+  <!-- Translators: Label indicating that the current view is a preview of port assignments before finalizing;
+       appears in tooltips. Reference: PortPanel.cs. -->
+  <RFE_Ports_Preview>Preview</RFE_Ports_Preview>
+  <!-- Translators: Search field placeholder prompting users to find storage units by name; used in the port
+       selection dialog. Reference: PortLists.cs. -->
+  <RFE_Ports_Search>Find storage</RFE_Ports_Search>
+  <!-- Translators: Tooltip describing that multiple different storage units are linked; shown when hovering over
+       shared links. Reference: PortPanel.cs. -->
+  <RFE_Ports_Shared>Different storage units</RFE_Ports_Shared>
+  <!-- Translators: Button label for reorganizing or sorting ports within a list or panel; triggers
+       reorganization logic. Reference: PortLists.cs. -->
+  <RFE_Ports_Sort>Reorganize</RFE_Ports_Sort>
+  <!-- Translators: Header label for the storage section of a port panel; indicates where to manage storage
+       settings. Reference: PortPanel.cs, PortWindow.cs. -->
+  <RFE_Ports_Store>Storage</RFE_Ports_Store>
+  <!-- Translators: Tooltip explaining overall management of storage and its connected ports; appears in the main
+       window header. Reference: PortWindow.cs. -->
+  <RFE_Ports_StoreTip>Manage storage and its connected ports.</RFE_Ports_StoreTip>
+  <!-- Translators: Label indicating that a new storage unit will be assigned to selected ports; used when
+       multiple changes occur. Reference: PortMap.cs. -->
+  <RFE_Ports_Switch>New storage</RFE_Ports_Switch>
+  <!-- Translators: Direction button in the port management panel: physical items flow from the port into
+       storage. The label has 138 logical pixels at stock panel width; leave space for an appended group count.
+       Pair it with the From storage label. See PortPanel.cs and PortMap.cs. -->
+  <RFE_Ports_To>To storage</RFE_Ports_To>
+  <!-- Translators: Tooltip stating no changes have been made to port assignments; appears in mapping bubbles.
+       Reference: PortMap.cs. -->
+  <RFE_Ports_Unchanged>No change</RFE_Ports_Unchanged>
+  <!-- Translators: Button label for removing a link between a port and its storage; used in the unlink
+       confirmation dialog. Reference: PortLists.cs. -->
+  <RFE_Ports_Unlink>Unlink</RFE_Ports_Unlink>
+  <!-- Translators: Placeholder text indicating that a value varies across linked ports; shown when enabled state
+       is mixed. Reference: PortPanel.cs. -->
+  <RFE_Ports_Varies>Mixed</RFE_Ports_Varies>
+  <!-- Translators: Label indicating that a port or storage unit is currently planned (blueprint) rather than
+       built. Reference: PortLists.cs. -->
+  <RFE_Ports_Planned>Blueprint</RFE_Ports_Planned>
+  <!-- Translators: Label indicating that a port or storage unit is under construction (building). Reference:
+       PortLists.cs. -->
+  <RFE_Ports_Building>Building</RFE_Ports_Building>
+  <!-- Translators: Tooltip for an advanced port type, distinguishing it from basic ports; used in port naming
+       logic. Reference: PortEndpoint.cs. -->
+  <RFE_Ports_SmartPort>Advanced port</RFE_Ports_SmartPort>
+  <!-- Translators: Label for a port that can push items; used on the port header or button. Reference:
+       PortEndpoint.cs. -->
+  <RFE_Ports_Pusher>Pusher</RFE_Ports_Pusher>
+  <!-- Translators: Header label indicating a cold storage port; appears in compact UI elements. Reference:
+       PortEndpoint.cs. -->
+  <RFE_Ports_CooledPort>Cold port</RFE_Ports_CooledPort>
+  <!-- Translators: Tooltip/message shown when a storage structure is not yet built; informs user of pending
+       construction. Reference: PortPanel.cs. -->
+  <RFE_Ports_Waiting>Waiting for storage construction</RFE_Ports_Waiting>
+  <!-- Translators: Notice displayed during blueprint preview, stating ports will link once construction
+       completes; used in status area. Reference: PortLists.cs. -->
+  <RFE_Ports_PendingLinks>Ports will connect after construction</RFE_Ports_PendingLinks>
+  <!-- Translators: Label on the port list entry showing that the port operates on demand; appears beside
+       advanced mode indicator. Reference: PortLists.cs. -->
+  <RFE_Ports_OnDemand>On demand</RFE_Ports_OnDemand>
+  <!-- Translators: Header label describing a smart port that accepts pawn drops and machine inputs; shown in the
+       port panel. Reference: PortPanel.cs. -->
+  <RFE_Ports_Smart>Pawn intake and machine access</RFE_Ports_Smart>
+</LanguageData>

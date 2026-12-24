@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="24" viewBox="0 0 96 24">
+  <title>Single LED bar</title>
+  <rect width="96" height="24" rx="3" fill="#101116"/>
+  <rect x="2" y="2" width="92" height="20" rx="2" fill="#484c52"/>
+  <path fill="#969ba1" d="M3 4h5v15H3z M88 4h5v15h-5z"/>
+  <rect x="9" y="2" width="78" height="20" rx="2" fill="#16191d"/>
+  <rect x="11" y="4" width="74" height="16" rx="1" fill="#fff2cd"/>
+  <path stroke="#fffdf6" stroke-width="9" d="M11 11.5h74"/>
+</svg>

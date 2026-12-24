@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FurnaceI.label>fonderie à blast</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Une simple fonderie de première étape avec une automatisation minimale. Elle brûle les vêtements indésirables et fond les ressources brutes en matériaux utiles.\n\nPrend automatiquement les matières (ou déchets) dans les cellules blanches entourant la fonderie - elle a une portée d'entrée d'une cellule - et sort (cellule jaune) tout métal fini vers une cellule que vous pouvez spécifier.\n(N'oubliez pas de retirer rapidement pour éviter l'encombrement.)\nUtilise du bois comme combustible.</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>fonderie industrielle</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>Cette deuxième, plus avancée, fonderie est un appareil industriel avancé capable de brûler des objets et de fondre les ressources brutes en matériaux utiles.\nNécessite à la fois combustible et électricité, bien qu'elle soit plus efficace que la fonderie précédente.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>fonderie avancée</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Une fonderie avancée capable de brûler des objets et de fondre les ressources brutes en matériaux utiles beaucoup plus rapidement que les versions précédentes.\n\n(Cette fonderie est la meilleure et la plus rapide dans Project RimFactory.)\n\nImporte toute recette du fondeur électrique et du crématorium.</PRF_FurnaceIII.description></LanguageData>

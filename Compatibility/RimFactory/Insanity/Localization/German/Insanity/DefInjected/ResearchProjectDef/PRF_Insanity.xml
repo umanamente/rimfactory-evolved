@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputing.label>Quantencomputing</PRFQuantumComputing.label>
+  <PRFQuantumComputing.description>Lerne, wie man Quantencomputer zur Unterstützung von Forschungsprojekten herstellt. Dieses Spezialgerät muss mit deinem Hi‑Tech-Forschungstisch verbunden sein, um weiter in diese verrückte Technologie einzutauchen.</PRFQuantumComputing.description>
+  <PRFAtomicReconstruction.label>Atomare Rekonstruktion</PRFAtomicReconstruction.label>
+  <PRFAtomicReconstruction.description>Ermöglicht es Kolonisten, EMC in Rohmaterialien umzuwandeln.</PRFAtomicReconstruction.description>
+  <PRFNanoMaterials.label>Nano-Materialien</PRFNanoMaterials.label>
+  <PRFNanoMaterials.description>Erlaubt dem atomaren Rekonstruktionsgerät die Herstellung von X‑Composite und Y‑Composite.</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>Essbare Synthese</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>Erstelle Lebensmittel, indem du die molekulare Struktur von EMC manipulierst.</PRFEdiblesSynthesis.description>
+  <PRFManufacturablesProduction.label>Herstellung von Fertigwaren</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>Ermöglicht es Kolonisten auch, EMC in Gegenstände der Kategorie "fertiggestellt" umzuwandeln.</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>KI-Persona-Herstellung</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>Erlaubt es Kolonisten, schwache KI-Kerne zu verschmelzen und einen KI‑Persona‑Kern herzustellen.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Ordo-Datenaufklärung</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>Das Quantengerät hat ein verschlüsseltes Radiosignal aus dem tiefen Inneren des Planeten entdeckt, das Aufzeichnungen der Ordo Historia überträgt. Entschlüssle das Signal und durchsuche die Aufzeichnungen in der Hoffnung, weitere Technologien zu entdecken.</PRFOrdoDataRummaging.description>
+  <PRFRiemannHypothesis.label>Riemannsche Vermutung</PRFRiemannHypothesis.label>
+  <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, wobei g Grahams Zahl und π die Primzahlfunktion ist.\n\nOrdo Historia, Datensatz {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, zuletzt vor 1208YYtp mit dem galaktischen Kern synchronisiert</PRFRiemannHypothesis.description>
+  <PRFPVersusNP.label>P-NP-Problem</PRFPVersusNP.label>
+  <PRFPVersusNP.description>Um die RSA-Verschlüsselung zu knacken, brauchst du nur ein Heilmittel gegen Krebs.\n\nOrdo Historia, Datensatz {490c3481-b420-4cf9-aa6d-88bcfe651cb0}, zuletzt vor 1208YYtp mit dem galaktischen Kern synchronisiert</PRFPVersusNP.description>
+  <PRFFermiParadox.label>Fermi-Paradoxon</PRFFermiParadox.label>
+  <PRFFermiParadox.description>Außerirdische? Welche Außerirdischen?\n— Ein vollkommen unschuldiger Mechanoid\n\nOrdo Historia, Datensatz {43039413-a9ad-436d-99e1-63ec2cd944e5}, erstmals veröffentlicht in &lt;i&gt;Euterpe Musings&lt;/i&gt; (4256CE).\n\nZuletzt vor 1208YYtp mit dem galaktischen Kern synchronisiert</PRFFermiParadox.description>
+  <PRFVanometrics.label>Vanometrie</PRFVanometrics.label>
+  <PRFVanometrics.description>Produziere vanometrische Energiezellen, unendliche Chemreaktoren und andere archotechnologische Gebäude. Außerdem wird die Herstellung von Z‑Composite am atomaren Rekonstruktionsgerät freigeschaltet.</PRFVanometrics.description>
+  <PRFSimulationHypothesis.label>Archotechnologie</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>Lerne, wie man Computronium herstellt, um die Intelligenz eines bestehenden KI-Persona-Kerns zu verbessern.</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>Psychik</PRFPsychics.label>
+  <PRFPsychics.description>Ermöglicht die Herstellung von psychischen Gegenständen.</PRFPsychics.description>
+  <PRFTheoryOfEverything.label>Theorie des Alles</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>Finde heraus, wie diese Simulation wirklich funktioniert, indem du sie hackst.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>Ein seltsames Gefühl überkommt deine Kolonisten. Sie spekulieren, dass die psychischen Signale möglicherweise von deinem eigenen Quanten-Gerät stammen könnten. Vielleicht versucht es dir etwas mitzuteilen…</PRFTheoryOfEverything.researchMods.0.text>
+  <PaperclipProduction.label>Gleichung E=mc²</PaperclipProduction.label>
+  <PaperclipProduction.description>Entdecke das volle Potenzial der E=mc²‑Gleichung von Einstein. Dadurch können Kolonisten einen Energie‑Kondensator bauen, der Rohmaterialien in kleine EMC‑Energiewürfel umwandelt.</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>EMC‑Stromgenerator: Selbstverbesserung</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>Der EMC‑Stromgenerator erzeugt allmählich mehr Strom pro EMC (bis zu 500 %), sofern er nicht ausgeschaltet oder ohne Kraftstoff ist.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>EMC-Generator: Kugelblitz</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>EMC-Stromgenerator maximale Effizienz um bis zu 1000 % erhöht.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>EMC‑Stromgenerator: Quanten-Schaum-Manipulation</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>Der EMC‑Stromgenerator erreicht eine maximale Effizienz von bis zu 2500 %.</PaperclipGeneratorQuantumFoamManipulation.description>
+</LanguageData>

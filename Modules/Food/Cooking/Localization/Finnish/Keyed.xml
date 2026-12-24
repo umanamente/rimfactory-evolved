@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI_HelpText>Lisää tilaukset halutussa järjestyksessä, valitse lähtöruutu, toimita raaka-aineet ja kytke virta. Tällä keittimellä voi valmistaa vain rajallisen valikoiman reseptejä. Ruoanlaittotaito: 8.</PRF_SelfCookerI_HelpText>
+  <PRF_SelfCookerII_HelpText>Lisää tilaukset halutussa järjestyksessä, valitse lähtöruutu, toimita raaka-aineet ja kytke virta. Käyttää sähkölieden reseptejä, joiden vaatima ruoanlaittotaito on enintään 12.</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>Lisää tilaukset halutussa järjestyksessä, valitse lähtöruutu, toimita raaka-aineet ja kytke virta. Käyttää sähkölieden reseptejä. Ruoanlaittotaito: 20. Ei aiheuta valmistuksen aikana ruokamyrkytystä.</PRF_SelfCookerIII_HelpText></LanguageData>

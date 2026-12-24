@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>Collega la porta a un’unità di stoccaggio, scegli "Verso lo stoccaggio" o "Dal lo stoccaggio", poi imposta il filtro degli articoli e i limiti di output secondo necessità.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funziona come una porta I/O.\nIl comportamento con RimFridge può essere strano. Se la porta non funziona, controlla le impostazioni e commuta tra modalità input e output. Potrebbe richiedere un po’ di attenzione.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Impostazioni di uscita...</PRFIOOutputSettings>
+  <PRFIOMode>Modalità I/O</PRFIOMode>
+  <PRFIOInput>Ingresso</PRFIOInput>
+  <PRFIOOutput>Uscita</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>Quando è abilitato, la porta I/O restituirà l'oggetto prodotto alla piattaforma di carico se la sua dimensione della pila è inferiore a X. Inoltre accetterà oggetti solo se lo stoccaggio contiene abbastanza pezzi da superare il minimo.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Quando è abilitato, la porta I/O smetterà di accettare oggetti se la pila è piena o se la dimensione della pila è maggiore o uguale a X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum>Minimo attuale: {0}</IOPort_Minimum>
+  <IOPort_Maximum>Massimo attuale: {0}</IOPort_Maximum>
+  <RFE_PortPawnIntake>Accetta consegne</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>I personaggi possono lasciare oggetti qui quando questo porto è più vicino al loro deposito scelto. Il deposito controlla priorità, filtri e accesso. Le raccolte possono continuare durante le consegne.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Fornisci macchine</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Consenti alle macchine con questo porto nella loro area di ingresso di prelevare oggetti non riservati direttamente dal deposito collegato. I coloni possono usare il porto contemporaneamente.</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Access>Accesso colonisti</RFE_Ports_Access>
+  <RFE_Ports_Back>Indietro</RFE_Ports_Back>
+  <RFE_Ports_Choose>Modifica porte</RFE_Ports_Choose>
+  <RFE_Ports_Close>Chiudi</RFE_Ports_Close>
+  <RFE_Ports_Compatible>Idonei</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>Porti collegati</RFE_Ports_Connected>
+  <RFE_Ports_Count>Porti</RFE_Ports_Count>
+  <RFE_Ports_Current>Collegato</RFE_Ports_Current>
+  <RFE_Ports_Direct>Scegli deposito sulla mappa o dalla lista</RFE_Ports_Direct>
+  <RFE_Ports_Edit>Rinomina</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>Per tutti</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>Può cambiare</RFE_Ports_Editable>
+  <RFE_Ports_Empty>Nessun porto collegato</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Filtro oggetti</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>Solo uscita</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>Direzione</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>Vieta articoli distribuiti</RFE_Ports_Forbid>
+  <RFE_Ports_From>Dal deposito</RFE_Ports_From>
+  <RFE_Ports_High>Massimo</RFE_Ports_High>
+  <RFE_Ports_Hint>Solo le impostazioni modificate cambieranno</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>Inserisci un numero valido. Il minimo non può superare il massimo.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>Impostazioni uscita</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>Cambia deposito</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>Minimo</RFE_Ports_Low>
+  <RFE_Ports_Map>Scegli qui o sulla mappa</RFE_Ports_Map>
+  <RFE_Ports_MapOver>Clicca per selezionare</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>Nessun collegamento</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>Nessun deposito compatibile trovato</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Collegati</RFE_Ports_Now>
+  <RFE_Ports_OutOf>di</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>Scegli deposito</RFE_Ports_Picker>
+  <RFE_Ports_Port>Porta</RFE_Ports_Port>
+  <RFE_Ports_PortTip>Imposta deposito e direzione per i porti selezionati. Seleziona deposito direttamente sulla mappa o dalla lista.</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>Porti</RFE_Ports_Ports>
+  <RFE_Ports_Preview>Anteprima</RFE_Ports_Preview>
+  <RFE_Ports_Search>Trova deposito</RFE_Ports_Search>
+  <RFE_Ports_Shared>Depositi diversi</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Riorganizza</RFE_Ports_Sort>
+  <RFE_Ports_Store>Deposito</RFE_Ports_Store>
+  <RFE_Ports_StoreTip>Gestisci deposito e i suoi porti collegati.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Nuovo deposito</RFE_Ports_Switch>
+  <RFE_Ports_To>Al deposito</RFE_Ports_To>
+  <RFE_Ports_Unchanged>Nessuna modifica</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>Scollega</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>Misto</RFE_Ports_Varies>
+  <RFE_Ports_Planned>Schizzo</RFE_Ports_Planned>
+  <RFE_Ports_Building>Costruzione</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>Porta avanzata</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>Spinta</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>Porta fredda</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>In attesa di costruzione deposito</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Le porte si collegheranno dopo la costruzione</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>Su richiesta</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>Accoglienza pedoni e accesso macchine</RFE_Ports_Smart>
+</LanguageData>

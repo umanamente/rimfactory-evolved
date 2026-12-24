@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CultivatorTools_AdjustDirection_Output>Регулировка направления выхода</CultivatorTools_AdjustDirection_Output>
+  <CultivatorTools_AdjustDirection_Desc>Нажмите, чтобы повернуть по часовой стрелке. Текущее направление: {0}</CultivatorTools_AdjustDirection_Desc>
+  <CultivatorTools_SeedsPleaseActiveDesc>Примечание: Так как вы используете SeedsPlease, культиватор будет искать семена в его радиусе, чтобы посадить.</CultivatorTools_SeedsPleaseActiveDesc>
+  <CultivatorTools_SeedsPleaseInactiveDesc>Не требует семян в виду того что мод SeedsPlease не обнаружен.</CultivatorTools_SeedsPleaseInactiveDesc>
+
+  <PRF_DroneCultivator_II_sun_HelpText>Культиватор работает автоматически, если ему дана энергия. Он будет сеять и собирать урожай в растущих зонах и выводить их в соседнюю камеру. Если у вас также установлен мод SeedsPlease, то культиватор требует, чтобы семена были помещены рядом с ним для посева.</PRF_DroneCultivator_II_sun_HelpText>
+  <PRF_Sprinkler_I_HelpText>Спринклер случайным образом увеличивает рост посевов и растений на 1 час каждый раунд. Вы можете увидеть, в какой ячейке он работает, выбрав его.</PRF_Sprinkler_I_HelpText>
+  <PRF_DroneCultivator_I_HelpText>Сельскохозяйственный дрон первого поколения ухаживает за растениями. Собранный урожай он оставляет на месте.</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>Культиватор второго поколения быстрее ухаживает за растениями, режет их и переносит урожай.</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>Культиватор третьего поколения вмещает больше дронов с более высоким навыком растениеводства. Дроны сеют, срезают растения, собирают урожай и относят его в доступную зону хранения.</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_I_HelpText>Нанокультиватор обходится без дронов и выполняет те же сельскохозяйственные задачи вдвое быстрее. Сеет, срезает растения, убирает урожай, обслуживает гидропонику и подаёт урожай в доступные зоны хранения.</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>Нанокультиватор со встроенной солнечной лампой обходится без дронов и работает вдвое быстрее. Сеет, срезает и убирает растения, обслуживает гидропонику и отправляет урожай в доступную зону хранения.</PRF_OldTypeCultivator_Sun_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>Модернизированный нанокультиватор первого поколения. Работает в пять раз быстрее предыдущих моделей.</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>

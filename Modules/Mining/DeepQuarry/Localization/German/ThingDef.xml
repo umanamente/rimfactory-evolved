@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkII.label>Pulsebohrer Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Ein automatischer Abbau, der kontinuierlich Ressourcen aus dem Boden extrahiert, darunter Felsstücke, Materialien und Bauteile. Produziert ungefähr einmal alle {period} ein zufälliges Material.\n\nWARNUNG: Automatisierte Bergbauoperationen können Insekteninfestationen an Ihren Standort locken!</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkI.label>Augerbohrer</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Ein frühzeitiger automatischer Bergbau, der kontinuierlich Ressourcen aus dem Boden extrahiert – darunter Gesteinsstücke, Materialien und Bauteile. Produziert etwa alle {period} ein zufälliges Produkt.\n\nWARNUNG: Automatisierte Bergbauoperationen können Insekteninfestationen anziehen!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>Pulsschleuder Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>Die fortschrittlichste Variante des automatischen Bergbaus – dieses Gerät nutzt moderne Techniken, um sicher zu bohren, ohne die Aufmerksamkeit von Insekten auf sich zu ziehen. Es produziert ausschließlich wertvolle Mineralien und niemals Gestein.</PRF_DeepQuarry_mkIII.description></LanguageData>

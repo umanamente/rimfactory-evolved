@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>stoccaggio di energia compatto</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Inserisci una riserva da 4 kW·d in un singolo modulo. La batteria necessita di un tetto per proteggere i cavi dalla pioggia.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>moduli di energia accoppiati</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Collega due moduli in un unico alloggiamento per creare una batteria da 16 kW·d. Mantieni l'installazione asciutta.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>banchi di batterie sigillati</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Costruisci batterie resistenti alle intemperie con capacità di 64 e 256 kW·d. Circuiti di ricarica migliorati riducono l'energia persa durante la carica.</PRF_VeryLargeBatteries.description>
+</LanguageData>

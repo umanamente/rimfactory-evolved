@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1380" height="560" viewBox="0 0 345 140">
+  <title>Steel crates · 2×2, 2×1 and 1×2</title>
+  <desc>50 units per tile. The three panels match the graphic draw sizes, including padding.
+    The chalk shader samples the red channel of each plate before the game applies the tint.</desc>
+  <defs>
+    <linearGradient id="rolled" x2="0" y2="1">
+      <stop stop-color="#e0e0e0"/>
+      <stop offset=".37" stop-color="#eeeeee"/>
+      <stop offset=".8" stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#fcfcfc"/>
+    </linearGradient>
+    <linearGradient id="falloff">
+      <stop stop-opacity=".105"/>
+      <stop offset=".18" stop-opacity=".035"/>
+      <stop offset=".5" stop-opacity="0"/>
+      <stop offset=".82" stop-opacity=".035"/>
+      <stop offset="1" stop-opacity=".105"/>
+    </linearGradient>
+    <linearGradient id="apron" x2="0" y2="1">
+      <stop stop-color="#acacac"/>
+      <stop offset=".16" stop-color="#bfbfbf"/>
+      <stop offset=".55" stop-color="#c6c6c6"/>
+      <stop offset=".8" stop-color="#eaeaea"/>
+      <stop offset="1" stop-color="#f6f6f6"/>
+    </linearGradient>
+    <linearGradient id="pin" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#fdfdfd"/>
+      <stop offset=".38" stop-color="#dbdbdb"/>
+      <stop offset=".85" stop-color="#a8a8a8"/>
+      <stop offset="1" stop-color="#949494"/>
+    </linearGradient>
+    <!-- Two opposing stamped ribs per repeat. Each has a lit edge and a recessed heel. -->
+    <pattern id="tread" patternUnits="userSpaceOnUse" width="4.5" height="4.5">
+      <path fill="#666" fill-opacity=".49"
+            d="M.12 2.1Q.07.87 1.94.23Q2.02 1.64.12 2.1Z
+               M2.35 2.41Q4 2.72 4.21 4.28Q2.53 4 2.35 2.41Z"/>
+      <path fill="#bdbdbd" d="M.13 1.85Q.23.65 1.94.14L1.18 1.14Z
+                          M2.36 2.29Q3.95 2.52 4.19 4.01L3.18 3.19Z"/>
+      <path fill="#fff" d="M.07 1.84Q.26.3 1.99.09L.98.74Z
+                          M2.29 2.25Q4.02 2.4 4.24 3.99L3.48 2.97Z"/>
+    </pattern>
+    <g id="rivet">
+      <circle r="3.02" fill="#ddd"/>
+      <circle cy=".24" r="2.5" fill="#fcfcfc"/>
+      <circle cy="-.1" r="2.43" fill="#969696"/>
+      <circle cy=".12" r="1.99" fill="url(#pin)"/>
+      <path d="M-1.45-.49Q-.65-1.91.8-1.2" fill="none" stroke="white" stroke-width=".34"/>
+    </g>
+    <g id="catch">
+      <path d="M0 0H13V4.8L12.4 5.4H.6L0 4.8Z" fill="#353535" fill-opacity=".42"/>
+      <path fill="#454545" d="M.7 0H12.3V2.15H.7Z"/>
+      <path fill="#999" d="M.7 2.15H12.3V3.96H.7Z"/>
+      <path fill="#bdbdbd" d="M.7 2.15H12.3V2.65H.7Z"/>
+      <path stroke="#666" stroke-width=".32" d="M2.6.2V3.96M10.4.2V3.96"/>
+    </g>
+    <g id="wide-rivets">
+      <use xlink:href="#rivet" x="28"/>
+      <use xlink:href="#rivet" x="111"/>
+    </g>
+    <g id="narrow-rivets">
+      <use xlink:href="#rivet" x="16"/>
+      <use xlink:href="#rivet" x="48.5"/>
+    </g>
+    <g id="wide-catches">
+      <use xlink:href="#catch" x="34"/>
+      <use xlink:href="#catch" x="92"/>
+    </g>
+    <g id="wide-base">
+      <path fill="#040404" d="M18.5 0H120.5L117.5 5H104L103 3H36L35 5H21.5Z"/>
+      <path fill="#bababa" d="M24 0H33V2H24ZM106 0H115V2H106Z"/>
+    </g>
+  </defs>
+
+  <g id="square">
+    <path fill="#040404" d="M20.5 3H118.5Q120.5 3 120.5 5V113H18.5V5Q18.5 3 20.5 3Z"/>
+    <use xlink:href="#wide-base" y="113"/>
+    <g id="square-lid">
+      <path fill="#ababab" d="M21.5 6H117.5V92H21.5Z"/>
+      <path fill="url(#rolled)" d="M22.5 7H116.5V92H22.5Z"/>
+      <path fill="url(#tread)" d="M25 9H114V90H25Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".46" stroke-width=".58" d="M23 91V7.4H116"/>
+      <use xlink:href="#wide-rivets" y="13"/>
+      <use xlink:href="#wide-rivets" y="86"/>
+      <path fill="url(#falloff)" d="M22.5 7H116.5V92H22.5Z"/>
+    </g>
+    <g id="square-front">
+      <path fill="#919191" d="M21.5 94H117.5V113H21.5Z"/>
+      <path fill="url(#apron)" d="M22.5 94H116.5V113H22.5Z"/>
+      <path fill="url(#tread)" fill-opacity=".83" d="M25 94H114V111H25Z"/>
+      <use xlink:href="#wide-rivets" y="98" opacity=".68"/>
+      <use xlink:href="#wide-rivets" y="109" opacity=".68"/>
+      <use xlink:href="#wide-catches" y="94"/>
+      <path fill="url(#falloff)" d="M22.5 94H116.5V113H22.5Z"/>
+      <path fill="#111" d="M21 92H118V94H21Z"/>
+    </g>
+  </g>
+
+  <g id="horizontal" transform="translate(140 37.5)">
+    <path fill="#040404" d="M20.5 1.5H118.5Q120.5 1.5 120.5 3.5V54H18.5V3.5Q18.5 1.5 20.5 1.5Z"/>
+    <use xlink:href="#wide-base" y="54"/>
+    <g id="horizontal-lid">
+      <path fill="#ababab" d="M21.5 4H117.5V44H21.5Z"/>
+      <path fill="url(#rolled)" d="M22.5 5H116.5V44H22.5Z"/>
+      <path fill="url(#tread)" d="M25 6H114V43H25Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".46" stroke-width=".58" d="M23 43V5.4H116"/>
+      <use xlink:href="#wide-rivets" y="9"/>
+      <use xlink:href="#wide-rivets" y="40"/>
+      <path fill="url(#falloff)" d="M22.5 5H116.5V44H22.5Z"/>
+    </g>
+    <g id="horizontal-front">
+      <path fill="#919191" d="M21.5 46H117.5V54H21.5Z"/>
+      <path fill="url(#apron)" d="M22.5 46H116.5V54H22.5Z"/>
+      <path fill="url(#tread)" fill-opacity=".83" d="M25 46H114V53H25Z"/>
+      <use xlink:href="#wide-rivets" y="50" opacity=".68"/>
+      <use xlink:href="#wide-catches" y="46"/>
+      <path fill="url(#falloff)" d="M22.5 46H116.5V54H22.5Z"/>
+      <path fill="#111" d="M21 44H118V46H21Z"/>
+    </g>
+  </g>
+
+  <g id="vertical" transform="translate(280 0)">
+    <path fill="#040404" d="M10.5 3H54Q56 3 56 5V122L54 127H45L44 125H20.5L19.5 127H10.5L8.5 122V5Q8.5 3 10.5 3Z"/>
+    <path fill="#bababa" d="M12 122H18V124H12ZM46.5 122H52.5V124H46.5Z"/>
+    <g id="vertical-lid">
+      <path fill="#ababab" d="M11 6H53.5V100H11Z"/>
+      <path fill="url(#rolled)" d="M12 7H52.5V100H12Z"/>
+      <path fill="url(#tread)" d="M13 9H51.5V98H13Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".46" stroke-width=".58" d="M12.4 99V7.4H52"/>
+      <use xlink:href="#narrow-rivets" y="13"/>
+      <use xlink:href="#narrow-rivets" y="94"/>
+      <path fill="url(#falloff)" d="M12 7H52.5V100H12Z"/>
+    </g>
+    <g id="vertical-front">
+      <path fill="#919191" d="M11 102H53.5V122H11Z"/>
+      <path fill="url(#apron)" d="M12 102H52.5V122H12Z"/>
+      <path fill="url(#tread)" fill-opacity=".83" d="M13 102H51.5V120H13Z"/>
+      <use xlink:href="#narrow-rivets" y="106" opacity=".68"/>
+      <use xlink:href="#narrow-rivets" y="118" opacity=".68"/>
+      <use xlink:href="#catch" transform="translate(20 102) scale(.68 1)"/>
+      <use xlink:href="#catch" transform="translate(35.5 102) scale(.68 1)"/>
+      <path fill="url(#falloff)" d="M12 102H52.5V122H12Z"/>
+      <path fill="#111" d="M10.5 100H54V102H10.5Z"/>
+    </g>
+  </g>
+</svg>

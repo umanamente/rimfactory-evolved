@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MeatGrinder.label>lihamylly</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Tarkka mylly, joka käsittelee ruhot käyttökelpoisiksi materiaaleiksi: lihaksi, nahaksi ja muuksi.</PRF_MeatGrinder.description>
+  <PRF_SelfPrepper.label>teollinen elintarvikeprosessori</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Kone, joka keittää, jauhaa tai hienontaa raaka-aineet ruoanlaittoon ja panemiseen sopiviksi aineksiksi.</PRF_SelfPrepper.description>
+</LanguageData>

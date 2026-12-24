@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery_HelpText>容量 4 千瓦日，充电效率 50%。请安装在屋顶下。</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>容量 16 千瓦日，充电效率 50%。两格都需要遮雨。</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>容量 64 千瓦日，充电效率 90%。可露天安装，仍需维修。</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>容量 256 千瓦日，充电效率 100%。防雨且无随机故障。</PRF_256k_Battery_HelpText>
+</LanguageData>

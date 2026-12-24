@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Help text for a tier 3 plasma drill: produces resources on demand via the Bills tab, does not
+       attract insectoid infestations. -->
+  <PRF_BillTypeMiner_I_HelpText>The tier 3 plasma drill will produce specific resources by demand. Select what you'd like using the "Bills" tab. The plasma drill will not draw insectoid infestations to you.</PRF_BillTypeMiner_I_HelpText></LanguageData>

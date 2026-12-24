@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_MasonButton>Каменяр</RFE_MasonButton>
+  <RFE_RecyclerButton>Дробіжник</RFE_RecyclerButton>
+  <RFE_PrinterButton>3D-принтер</RFE_PrinterButton>
+  <RFE_RefineryButton>Переробник</RFE_RefineryButton>
+  <RFE_PartsButton>Частини</RFE_PartsButton>
+  <RFE_PartArm>Роботний рукав</RFE_PartArm>
+  <RFE_PartFrameSmall>Малий каркас</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Середній каркас</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Великий каркас</RFE_PartFrameLarge>
+  <RFE_RotorLights>Освітлення дробіжника</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Оберіть колір світла для кожного стану цього дробіжника.</RFE_RotorLightsDesc>
+  <RFE_LightWorking>Працює</RFE_LightWorking>
+  <RFE_LightWaiting>Неактивний</RFE_LightWaiting>
+  <RFE_LightFault>Злам</RFE_LightFault>
+  <RFE_RotorAmber>Бурштиновий</RFE_RotorAmber>
+  <RFE_RotorIce>Туркоазовий</RFE_RotorIce>
+  <RFE_RotorRed>Червоний</RFE_RotorRed>
+  <RFE_RotorOff>Вимк.</RFE_RotorOff>
+  <RFE_RecycleApparel>Одяг</RFE_RecycleApparel>
+  <RFE_RecycleWeapon>Зброя</RFE_RecycleWeapon>
+  <RFE_RecycleWaste>Куски</RFE_RecycleWaste>
+  <RFE_RecycleMech>Механи</RFE_RecycleMech>
+  <RFE_RecycleChunks>Куски</RFE_RecycleChunks>
+  <RFE_PrintSmall>Мала</RFE_PrintSmall>
+  <RFE_PrintLarge>Велика</RFE_PrintLarge>
+  <RFE_PrintGrand>Величезна</RFE_PrintGrand>
+  <RFE_MachineIdle>Готовий</RFE_MachineIdle>
+  <RFE_MachineFault>Пошкодження</RFE_MachineFault>
+</LanguageData>

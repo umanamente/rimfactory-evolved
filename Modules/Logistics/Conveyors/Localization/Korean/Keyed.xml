@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- BeltConveyor -->
+  <PRF_DropFromConveyorDesc>지하 컨베이어를 포함해 운반 중인 물품을 인근 바닥에 내려놓습니다.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.IsEndOfLineSetting>벨트에 물품 유지</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>벨트의 끝이나 조립기에 물품을 공급하는 곳에서 사용합니다. 켜면 누군가 가져갈 때까지 물품이 벨트 위에 머뭅니다. 끄면 다음 벨트로 보내거나, 공간이 있으면 바닥에 내려놓습니다.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsAtEndOfLine>마지막 지점</PRF.Conveyor.IsAtEndOfLine>  <!-- 1 line for Inspect Window -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>매우 높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>보통</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>낮음</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <!-- FilterTab(BeltConveyor) -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>필터</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>이 방향으로 내보낼 물품의 필터를 설정합니다.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>（연결 끊김）</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>필터를 복사할 출력을 선택</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>제품이나 물품의 수량이 한도에 도달하면 가공을 멈춥니다. 집계 구역을 지정할 수 있습니다. 해당 구역에 생산품을 놓을 수 있는지 확인하세요.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>물품 또는 더미의 최대 수를 설정합니다.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>분배기에는 활성 출력이 하나 이상 필요합니다!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+
+
+  <!--================================ Belts and pullers ==============================-->
+  <PRF_Conveyor_Simple_I_HelpText>컨베이어는 경로를 따라 물품을 운반합니다. 서로 마주보는 컨베이어를 제외하고 방향이 다른 컨베이어에도 자동 연결됩니다. 분배기로 물품의 경로와 필터를 지정하세요. 지상과 지하 컨베이어는 지하 입구 또는 출구로 연결되며 추출기는 입구 없이도 사용할 수 있습니다.\n\n컨베이어는 앞쪽의 빈 칸이나 보관 구역에 물품을 놓습니다. 보관 구역 전체 사용 옵션을 켜면 대상 구역에 분배합니다. 필터 제어에는 추출기를 사용하세요.\n\n컨베이어를 종점으로 설정하면 조립기가 물품을 사용하도록 정지시킬 수 있습니다.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>벽 컨베이어는 일반 컨베이어처럼 작동하면서 방 사이의 단열을 유지합니다. 모든 유형의 추출기 및 일반 컨베이어와 연결되며 직접 저장고에 물품을 배출할 수 있습니다.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>지하 컨베이어는 기계와 벽 아래를 통과합니다. 지상 컨베이어와 연결하려면 지하 입구나 출구가 필요하며, 회수하려면 추출기나 출구가 필요합니다. 컨베이어와 같은 층의 분배기를 사용하세요.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>지하 입구: 지상 컨베이어와 지하 컨베이어를 연결하는 데 필요합니다. 지상 추출기는 지하 컨베이어에 직접 물품을 넣을 수 있습니다.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>지하 출구: 지하 컨베이어를 지상의 저장고, 보관 구역, 컨베이어에 연결합니다. 출구가 없으면 물품은 추출되거나 컨베이어가 연장될 때까지 지하에 남습니다.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>경로에서 출력 방향, 우선순위, 물품 필터를 설정하세요. 분배기는 사용 가능한 우선순위가 가장 높은 출력을 선택하고 같은 순위의 적합한 출력을 번갈아 사용합니다.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>마우스 왼쪽 버튼을 누른 채 드래그하여 벨트를 설치하세요.</RFE_Belt_Start>
+  <RFE_Belt_Turn>이 구간의 출구를 이 방향으로 돌립니다.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>이 구간을 돌립니다. 두 벨트의 출구가 마주 보게 되어 물건을 전달할 수 없습니다.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>마우스 왼쪽 버튼을 누른 채 드래그하면 벨트를 연장합니다. 지나온 길을 되짚으면 길이가 줄어듭니다. 버튼을 놓으면 청사진을 배치하고 Esc를 누르면 취소합니다.</RFE_Belt_Drag>
+  <RFE_Belt_Count>벨트 구간 ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>경로가 막혔습니다. 마지막으로 건설 가능한 칸으로 돌아가세요.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>배치 취소</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>마지막 드래그로 배치한 청사진 {0}개를 모두 취소합니다(Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>경로</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>분배기</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>하나 이상의 컨베이어 분배기 출력 방향, 우선순위, 물품 필터를 설정합니다.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>편집</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>모두 선택됨</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>{0}개 선택됨</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>입력</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>출력</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>열림</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>닫힘</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>열기</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>닫기</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>경로 없음</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>바닥</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>자동 입력</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>이쪽에 편집 가능한 출력이 없습니다.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{1}개 중 {0}개 열림</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>우선순위</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>물품 필터</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>모든 물품 · 편집</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>다른 필터 · 편집</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0}종 허용 · 편집</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>저장고에서 필터 복사…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>좌클릭 — 선택 · 우클릭 — 전환</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>출력 {0}개의 공유 필터입니다.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>필터가 다릅니다. 첫 출력을 {0}개 전체의 템플릿으로 사용합니다.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>출력 {0}개에 적용</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>지도 전체의 지하 컨베이어를 표시합니다.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>출구 선택 · 지하 컨베이어 {0}칸</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>입구 앞쪽의 타일을 선택하세요.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>이곳에는 지하 컨베이어를 건설할 수 없습니다.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>출구가 들어오는 컨베이어를 향하지 않도록 회전하세요.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>입구가 지하 컨베이어 출구에 연결되지 않았습니다.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>출구가 지하 컨베이어 입구에 연결되지 않았습니다.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>터널 연결 끊김</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>터널 연결</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>빠진 지하 컨베이어 구간의 건설을 계획하고 기존 구간을 출구 방향으로 회전합니다. 필요한 경우 입구나 출구도 회전합니다.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

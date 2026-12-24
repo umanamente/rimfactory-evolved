@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputing.label>Informatique quantique</PRFQuantumComputing.label>
+  <PRFQuantumComputing.description>Apprenez à créer des ordinateurs quantiques pour soutenir les projets de recherche. Cet appareil spécial doit être relié à votre banc de recherche haute technologie afin d'approfondir ces technologies délirantes.</PRFQuantumComputing.description>
+  <PRFAtomicReconstruction.label>Reconstruction atomique</PRFAtomicReconstruction.label>
+  <PRFAtomicReconstruction.description>Permet aux colons de transformer l'EMC en matières premières.</PRFAtomicReconstruction.description>
+  <PRFNanoMaterials.label>Nanomatériaux</PRFNanoMaterials.label>
+  <PRFNanoMaterials.description>Autorise le reconstructeur atomique à fabriquer les composites X et Y.</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>Synthèse d'aliments</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>Créez des aliments en manipulant la structure moléculaire de l'EMC.</PRFEdiblesSynthesis.description>
+  <PRFManufacturablesProduction.label>Production manufacturable</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>Permet aux colons de convertir également l'EMC en objets de la catégorie « manufacturé ».</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>Production de personnalité IA</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>Autorise les colons à fusionner des noyaux IA faibles pour créer un noyau de personnalité IA.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Exploration de données Ordo</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>Le dispositif quantique a détecté un signal radio brouillé provenant des profondeurs du planétaire, diffusant les archives de l'Ordo Historia. Débrouillez le signal et parcourez les dossiers dans l'espoir de découvrir davantage de technologies.</PRFOrdoDataRummaging.description>
+  <PRFRiemannHypothesis.label>Hypothèse de Riemann</PRFRiemannHypothesis.label>
+  <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, où g est le nombre de Graham et où π est la fonction de comptage des nombres premiers.\n\nOrdo Historia, enregistrement {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, dernière synchronisation avec le noyau galactique il y a 1208YYtp</PRFRiemannHypothesis.description>
+  <PRFPVersusNP.label>P contre NP</PRFPVersusNP.label>
+  <PRFPVersusNP.description>Pour casser le chiffrement RSA, il suffit de trouver un remède contre le cancer.\n\nOrdo Historia, enregistrement {490c3481-b420-4cf9-aa6d-88bcfe651cb0}, dernière synchronisation avec le noyau galactique il y a 1208YYtp</PRFPVersusNP.description>
+  <PRFFermiParadox.label>Paradoxe de Fermi</PRFFermiParadox.label>
+  <PRFFermiParadox.description>Des extraterrestres ? Quels extraterrestres ?\n— Un mécanoïde tout à fait innocent\n\nOrdo Historia, enregistrement {43039413-a9ad-436d-99e1-63ec2cd944e5}, publié pour la première fois dans &lt;i&gt;Euterpe Musings&lt;/i&gt; (4256CE).\n\nDernière synchronisation avec le noyau galactique il y a 1208YYtp</PRFFermiParadox.description>
+  <PRFVanometrics.label>Vanométrie</PRFVanometrics.label>
+  <PRFVanometrics.description>Produisez des cellules d'énergie vanométriques, des chimio-reacteurs infinis et d'autres bâtiments de grade archotechnique. Débloque également la production du composite Z au reconstructeur atomique.</PRFVanometrics.description>
+  <PRFSimulationHypothesis.label>Archotechnologie</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>Apprenez à produire du computronium pour améliorer l'intelligence d'un noyau de personnalité IA existant.</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>Psychiques</PRFPsychics.label>
+  <PRFPsychics.description>Débloque la production d'objets psychiques.</PRFPsychics.description>
+  <PRFTheoryOfEverything.label>Théorie du tout</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>Découvrez comment cette simulation fonctionne réellement en y piratant l'accès.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>Un étrange sentiment envahit vos colons. Ils supposent que les signaux psychiques pourraient provenir de votre propre dispositif quantique. Peut-être essaie-t-il de vous dire quelque chose…</PRFTheoryOfEverything.researchMods.0.text>
+  <PaperclipProduction.label>Équation E=mc²</PaperclipProduction.label>
+  <PaperclipProduction.description>Maîtrisez le plein potentiel de l'équation d'Einstein E=mc². Cela permettra aux colons de construire un condensateur énergétique qui transforme la matière brute en petits cubes énergétiques (EMC).</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>Générateur EMC : auto-amélioration</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>Le générateur EMC produit lentement plus de puissance par EMC (jusqu'à 500 %) à moins d'être désactivé ou sans carburant.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>générateur EMC : kugelblitz</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>L'efficacité maximale du générateur EMC est augmentée jusqu'à 1000 %.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>Générateur EMC : manipulation de la mousse quantique</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>L'efficacité maximale du générateur EMC est augmentée jusqu'à 2500 %.</PaperclipGeneratorQuantumFoamManipulation.description>
+</LanguageData>

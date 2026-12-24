@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonDroneDeliver.reportString>toimittaa TargetA rakennustyömaalle.</RFE_WagonDroneDeliver.reportString>
+  <RFE_WagonDroneReturn.reportString>palaa vaunuun.</RFE_WagonDroneReturn.reportString>
+  <RFE_WagonDroneWait.reportString>odottaa turvallista paluureittiä.</RFE_WagonDroneWait.reportString>
+</LanguageData>

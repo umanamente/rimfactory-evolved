@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.StoneWorks">
+  <Map From="Graphics/Textures/MasonIcon.png" To="Textures/Industry/Machines/MasonIcon.png" />
+  <Map From="Graphics/Textures/StoneCutter.png" To="Textures/Industry/StoneCutter.png" />
+</Module>

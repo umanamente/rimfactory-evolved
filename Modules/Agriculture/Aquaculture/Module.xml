@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Agriculture.Aquaculture">
+  <Map From="Data/Patches/00_OnlyIfFish.xml" To="Patches/Fishing/00_OnlyIfFish.xml" />
+  <Map From="Graphics/Textures/AquaFish.png" To="Textures/Industry/AquaFish.png" />
+  <Map From="Graphics/Textures/AquaIcon1.png" To="Textures/Industry/AquaIcon1.png" />
+  <Map From="Graphics/Textures/AquaIcon2.png" To="Textures/Industry/AquaIcon2.png" />
+  <Map From="Graphics/Textures/PRF_FishFood.png" To="Textures/Resources/PRF_FishFood.png" />
+  <Map From="Graphics/Textures/aquaT1.png" To="Textures/Industry/aquaT1.png" />
+  <Map From="Graphics/Textures/aquaT2.png" To="Textures/Industry/aquaT2.png" />
+</Module>

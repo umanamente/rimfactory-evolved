@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>移动库存区</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>建造可为附近工地自动选择物料的轮式库存区。殖民者补货，由玩家指定停车位置。</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>联网施工运输车</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>将施工车辆连接到多个数字仓储，协调全地图的补给运输。</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>运输车现代化</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>为单个车辆安装改进的货台、转向机构、传动装置、接收器和铰接底盘。</RFE_WagonUpgrades.description>
+</LanguageData>

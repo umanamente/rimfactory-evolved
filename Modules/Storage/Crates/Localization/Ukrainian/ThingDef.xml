@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_WoodCrate_II.label>дерев'яна ящик</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.description>Великий ящик, що вміщає {capacity} стопок. Предмети, які зберігаються у ньому, не псуються.</PRF_WoodCrate_II.description>
+  <PRF_SteelCrate_II.label>стальовий ящик</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.description>Великий стальовий ящик, що вміщає {capacity} стопки. Предмети, що зберігаються, не псуються.</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_I.label>малий стальовий ящик</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>Малий стальовий ящик, що вміщає {capacity} стопки. Предмети, що зберігаються, не псуються.</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>малий дерев'яний ящик</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>Маленький і простий ящик, що вміщає {capacity} стопок. Предмети, що зберігаються, не псуються.</PRF_WoodCrate_I.description>
+</LanguageData>

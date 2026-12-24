@@ -1,0 +1,40 @@
+# Mod settings
+
+Open **Options**, then **Mod options**, and choose RimFactory. Changes to the options in the second table need a restart.
+
+## General
+
+| Setting | Effect |
+|---|---|
+| PRF Lite Mode | Disables machines and keeps logistics and storage |
+| Toggle the Advanced IO CanReach Patch | Lets colonists use stored items through an [advanced I/O port](Devices/Storage/Ports/PRF_IOPort_II.md) even when the way to the storage unit is blocked. It is off by default |
+| Fuzzy item search | Shows similar names when no item matches the search exactly |
+| Include cold storage in the colony wealth calculation | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as colony wealth |
+| Auto place cable with conveyor belt | Places a cable while you build surface belts |
+| Device warnings | Chooses how each kind of problem is shown |
+
+More wealth makes raids stronger. Keep that in mind before you exclude or include archived items.
+
+## Options that need a restart
+
+| Setting | Effect |
+|---|---|
+| Disable "Help" button | Hides the help command of machines |
+| Disable texture swap effect | Keeps the idle picture while a machine works |
+| Disable working status label | Hides the text above working machines |
+| Disable audiovisual effects for recipes | Turns off sounds and small effects of recipes |
+| Override range for recipe database | Changes how far a [portable recipe database](Devices/Production/PRF_RecipeDatabase.md) can reach |
+| Disable default storage settings | Lets new storage accept every item by default |
+| Keep items when deconstructing the DSU | Drops the contents of a [digital storage unit](Devices/Storage/PRF_DigitalStorageUnit_I.md) instead of destroying them |
+| Override DSU storage limit | Changes the number of stacks in a digital storage unit |
+| Disable infestation for T1/T2 miners | Stops the first two drills from attracting insects |
+| Miners can mine all ore types | Removes the ore limits of all drills |
+| Disable some of the menu grouping/dropdown | Shows some grouped devices as separate buttons |
+| Disable fuel use on T1 furnace | Lets the [blast furnace](Devices/Industry/PRF_FurnaceI.md) work without wood |
+| Disable natural coal generation | Stops coal from appearing on new maps |
+
+A very high storage limit makes the game track more items on one cell. Increase it only when you need the space.
+
+## Settings of a single device
+
+Machine settings belong to the device and are stored in the save. Select the device and use its tabs. **Copy settings** and **Paste settings** transfer them to similar devices.

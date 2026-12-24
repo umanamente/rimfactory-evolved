@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--======================================= Growzone Puller ===============================================-->
+
+    <PRF_GrowzonePuller_I.label>延长捡货机</PRF_GrowzonePuller_I.label>
+    <PRF_GrowzonePuller_I.description>一种能把生长区的东西拉到仓库或皮带上的拉具。</PRF_GrowzonePuller_I.description>
+
+
+  <!--======================================= Item Pusher ===============================================-->
+
+    <PRF_SimplePuller_II.label>自动捡货机</PRF_SimplePuller_II.label>
+    <PRF_SimplePuller_II.description>在某些情况下，可以使用从A到B的推料器，该推料器在输入/输出方面比IR推料器/拉料器更灵活</PRF_SimplePuller_II.description>
+
+  <!--======================================= Wall Item Pusher ===============================================-->
+    <PRF_SimplePuller_II_Wall.label>过墙自动捡货机</PRF_SimplePuller_II_Wall.label>
+    <PRF_SimplePuller_II_Wall.description>在某些情况下，可以使用从A到B的推料器，该推料器在输入/输出方面比IR推料器/拉料器更灵活</PRF_SimplePuller_II_Wall.description>
+
+  <!--======================================= Item Angle Puller===============================================-->
+    <PRF_SimplePuller_II_Side.label>自动捡货机(直角)</PRF_SimplePuller_II_Side.label>
+    <PRF_SimplePuller_II_Side.description>连接地面皮带输送机和地下输送机.
+它是地下输送机的出口.</PRF_SimplePuller_II_Side.description>
+
+
+  <PRF_SimplePuller_I.label>物品提取器 Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>从白色输入格取出物品并推到黄色输出格。先设置筛选条件，再启动设备。\n支持储存区、储存设施、各型传送带、I/O 端口等。</PRF_SimplePuller_I.description>
+</LanguageData>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 119 200 94" width="600" height="282" stroke-linejoin="round" stroke-linecap="round"><defs><radialGradient id="gamber"><stop stop-color="#ffbf57"/><stop offset=".33" stop-color="#ffbf57" stop-opacity=".72"/><stop offset="1" stop-color="#ffbf57" stop-opacity="0"/></radialGradient>
+<linearGradient id="litGold" x2=".13" y2="1"><stop offset="0" stop-color="#fff5b5"/><stop offset="0.5" stop-color="#ffd16b"/><stop offset="1" stop-color="#ffa438"/></linearGradient>
+</defs>
+<g transform="translate(0 0)" opacity="1">
+<g transform="translate(60 167)" opacity="0.45">
+<circle cx="0" cy="0" r="32.175" fill="url(#gamber)" />
+</g>
+<path d="M45.18,149.02 Q44.05,147.5 45.95,147.50 L59.55,147.50 Q61.45,147.5 62.58,149.02 L74.82,165.48 Q75.95,167 74.82,168.52 L62.58,184.98 Q61.45,186.5 59.55,186.50 L45.95,186.50 Q44.05,186.5 45.18,184.98 L57.42,168.52 Q58.55,167 57.42,165.48Z" fill="url(#litGold)" stroke="#ffbf57" stroke-width="0.65"/>
+<g transform="translate(90 167)" opacity="0.45">
+<circle cx="0" cy="0" r="32.175" fill="url(#gamber)" />
+</g>
+<path d="M75.18,149.02 Q74.05,147.5 75.95,147.50 L89.55,147.50 Q91.45,147.5 92.58,149.02 L104.82,165.48 Q105.95,167 104.82,168.52 L92.58,184.98 Q91.45,186.5 89.55,186.50 L75.95,186.50 Q74.05,186.5 75.18,184.98 L87.42,168.52 Q88.55,167 87.42,165.48Z" fill="url(#litGold)" stroke="#ffbf57" stroke-width="0.65"/>
+<g transform="translate(120 167)" opacity="0.45">
+<circle cx="0" cy="0" r="32.175" fill="url(#gamber)" />
+</g>
+<path d="M105.18,149.02 Q104.05,147.5 105.95,147.50 L119.55,147.50 Q121.45,147.5 122.58,149.02 L134.82,165.48 Q135.95,167 134.82,168.52 L122.58,184.98 Q121.45,186.5 119.55,186.50 L105.95,186.50 Q104.05,186.5 105.18,184.98 L117.42,168.52 Q118.55,167 117.42,165.48Z" fill="url(#litGold)" stroke="#ffbf57" stroke-width="0.65"/>
+<g transform="translate(150 167)" opacity="0.45">
+<circle cx="0" cy="0" r="32.175" fill="url(#gamber)" />
+</g>
+<path d="M135.18,149.02 Q134.05,147.5 135.95,147.50 L149.55,147.50 Q151.45,147.5 152.58,149.02 L164.82,165.48 Q165.95,167 164.82,168.52 L152.58,184.98 Q151.45,186.5 149.55,186.50 L135.95,186.50 Q134.05,186.5 135.18,184.98 L147.42,168.52 Q148.55,167 147.42,165.48Z" fill="url(#litGold)" stroke="#ffbf57" stroke-width="0.65"/>
+<g transform="translate(180 167)" opacity="0.45">
+<circle cx="0" cy="0" r="32.175" fill="url(#gamber)" />
+</g>
+<path d="M165.18,149.02 Q164.05,147.5 165.95,147.50 L179.55,147.50 Q181.45,147.5 182.58,149.02 L194.82,165.48 Q195.95,167 194.82,168.52 L182.58,184.98 Q181.45,186.5 179.55,186.50 L165.95,186.50 Q164.05,186.5 165.18,184.98 L177.42,168.52 Q178.55,167 177.42,165.48Z" fill="url(#litGold)" stroke="#ffbf57" stroke-width="0.65"/>
+</g>
+</svg>

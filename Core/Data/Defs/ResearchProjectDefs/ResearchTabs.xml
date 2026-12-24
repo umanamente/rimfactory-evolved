@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>Automation</defName>
+	<!-- Translators: Tab label shown on the research screen; groups all automation‑related projects under this
+	     heading. -->
+	<label>automation</label>
+  </ResearchTabDef>
+</Defs>

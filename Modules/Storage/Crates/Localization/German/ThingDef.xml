@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_WoodCrate_II.label>Holzkiste</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.description>Eine große Kiste, die {capacity} Stapel aufnehmen kann. In der Kiste gelagerte Gegenstände verfälschen sich nicht.</PRF_WoodCrate_II.description>
+  <PRF_SteelCrate_II.label>Stahlkiste</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.description>Eine große Kiste, die bis zu {capacity} Stapel aufnehmen kann. In der Kiste gelagerte Gegenstände verfälschen sich nicht.</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_I.label>Kleine Stahlkiste</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>Eine kleine Stahlkiste, die {capacity} Stapel aufnehmen kann. In der Kiste gelagerte Gegenstände verfälschen sich nicht.</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>Kleine Holzkiste</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>Eine kleine und einfache Kiste, die {capacity} Stapel aufnehmen kann. In der Kiste gelagerte Gegenstände verfälschen sich nicht.</PRF_WoodCrate_I.description>
+</LanguageData>

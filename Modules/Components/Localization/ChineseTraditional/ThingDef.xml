@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_RoboticArm.label>機械手臂</PRF_RoboticArm.label>
+  <PRF_RoboticArm.description>機械臂由電動機驅動。用於一些自動化建築的建設中。</PRF_RoboticArm.description>
+
+  <PRF_ElectronicChip_I.label>低階AI芯片</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>包含最基本的AI處理單元。</PRF_ElectronicChip_I.description>
+
+  <PRF_MachineFrame_II.label>機架</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>機架</PRF_MachineFrame_II.description>
+
+  <PRF_MachineFrame_I.label>小型機架</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>小型機架</PRF_MachineFrame_I.description>
+
+  <PRF_MachineFrame_III.label>大型機架</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>大型機架</PRF_MachineFrame_III.description>
+
+  <PRF_DroneModule.label>無人機模塊</PRF_DroneModule.label>
+  <PRF_DroneModule.description>能夠在低空飛行的四槳無人機框架。</PRF_DroneModule.description>
+
+  
+  
+
+  
+  
+  <PRF_ElectronicChip_II.label>進階 AI 核心</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>內含高階 AI 的先進處理單元，用於製造高階機器及機器人。</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>量子位元處理器</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>量子位元是量子資訊的基本單位，對應傳統二進位的位元。它可由雙態量子系統實現，是展現量子力學特性的最簡單系統之一。</PRF_ElectronicChip_III.description>
+
+
+  <PRF_DataDisk.label>配方資料磁帶</PRF_DataDisk.label>
+  <PRF_DataDisk.description>一卷資料磁帶。顯然，它可以儲存64百萬位元組（MB）資料。多麼原始…</PRF_DataDisk.description>
+
+</LanguageData>

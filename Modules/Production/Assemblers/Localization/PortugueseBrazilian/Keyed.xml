@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeOneAssembler_I_HelpText>Adicione as tarefas em ordem, escolha a saída, forneça ingredientes e energia. Aprenda receitas de bancadas próximas com um banco de dados portátil e instale-o no alcance da montadora.\n\nHabilidade: 10. Arte: 9.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>A montadora melhora a velocidade e qualidade com a prática. O bônus de velocidade decai durante a inatividade. Adicione tarefas, escolha a saída, forneça materiais e energia. Aprenda e compartilhe receitas com um banco de dados portátil.\n\nHabilidade: 20. Arte: 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Tarefa atual: {0} ({1} trabalho restante)</SAL3_BillReport>
+  <SAL3_Products>Produtos aguardando colocação: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>Nenhuma receita encontrada.</SALMessage_NoRecipes>
+  <SAL_Name>uma máquina</SAL_Name>
+  <SALInspect_RecipeReport>Receita atual: {0}\nTrabalho restante: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Algumas contas foram excluídas porque o montador inteligente não pode mais fazê-las.</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>Tarefas</SAL3_BillsTabLabel>
+  <SALToggleForbidden>Permitir o uso proibido</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Permitir/proibir que o montador automático pegue itens proibidos. Assinalar significa permitir.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Velocidade de produção para a receita atual ({0}): {1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>Resumo</RFE.Quantum.Command>
+  <RFE.Quantum.Description>Veja itens lendários e obras-primas produzidos por todas as montadoras quânticas prime neste mapa e gerencie as notificações.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Montadoras quânticas</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Lendário ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Obra-prima ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Montadoras quânticas neste mapa\n\nDesde a última visualização\nLendário ×{0}\nObra-prima ×{1}\n\nClique para abrir o resumo.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Desde a última visualização</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>Desde o início</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Item>Item</RFE.Quantum.Item>
+  <RFE.Quantum.Legendary>Lendário</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Obra-prima</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Total>Total</RFE.Quantum.Total>
+  <RFE.Quantum.Empty>As montadoras ainda não produziram itens lendários nem obras-primas.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Nenhum item novo desde a última visita.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Mostrar resumo à direita</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Fechar o resumo oculta o alerta por 5 segundos reais. Ele volta apenas se houver novos itens. O ajuste se aplica a todos os mapas deste salvamento. Os totais sempre podem ser consultados na montadora.</RFE.Quantum.ShowTip>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.PartsAssembler">
+  <Map From="Graphics/Textures/PartsGear.png" To="Textures/Industry/Machines/PartsGear.png" />
+  <Map From="Graphics/Textures/PartsIcon.png" To="Textures/Industry/Machines/PartsIcon.png" />
+  <Map From="Graphics/Textures/part_assembler.png" To="Textures/Industry/part_assembler.png" />
+</Module>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>RimFactory Evolved</name>
+  <author>Umanamente and contributors</author>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <packageId>umanamente.rimfactoryevolved</packageId>
+  <description>Private development build. Independent adaptation of Project RimFactory Revived for RimWorld 1.7. The new artwork uses original RimFactory images as visual references. See LICENSE for the terms of use, and CREDITS.md and THIRD_PARTY_NOTICES.md for the artists and original licenses.
+
+Use an isolated test profile. Do not enable this mod alongside Revived or Lite.
+
+Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadBefore>
+    <li>aRandomKiwi.PowerPP</li>
+    <li>prf.materials</li>
+  </loadBefore>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>UnlimitedHugs.HugsLib</li>
+    <li>historic.IndustrialRollers</li>
+    <li>essecoisa.Floored</li>
+    <li>vanillaexpanded.achievements</li>
+    <li>oskarpotocki.vanillafactionsexpanded.core</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>spdskatr.projectrimfactory</li>
+    <li>zymex.prf.lite</li>
+  </incompatibleWith>
+</ModMetaData>

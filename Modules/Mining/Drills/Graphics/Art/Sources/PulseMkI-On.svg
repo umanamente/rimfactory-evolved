@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1254" height="1254" viewBox="0 0 1254 1254" stroke-linecap="round">
+<title>Pulse drill Mk.I · Indicator and impact lighting</title>
+<defs>
+ <radialGradient id="halo"><stop stop-color="#ffb53e" stop-opacity=".74"/><stop offset=".46" stop-color="#ff850c" stop-opacity=".37"/><stop offset="1" stop-color="#ff5103" stop-opacity="0"/></radialGradient>
+ <radialGradient id="lens"><stop stop-color="#ffffe4"/><stop offset=".42" stop-color="#fff796"/><stop offset="1" stop-color="#ffad10"/></radialGradient>
+ <radialGradient id="hot"><stop stop-color="#fff3ac"/><stop offset=".27" stop-color="#ffb547" stop-opacity=".98"/><stop offset=".56" stop-color="#ff580e" stop-opacity=".69"/><stop offset="1" stop-color="#ec3604" stop-opacity="0"/></radialGradient>
+ <clipPath id="opening"><path d="M410 817H844V935L823 958L788 988L769 978L739 994L729 1020L701 1028L684 1038H578L560 1032L510 1023L485 997L460 997L447 973L410 946Z"/></clipPath>
+</defs>
+<g id="left" inkscape:groupmode="layer" inkscape:label="01 · Charge left">
+ <ellipse cx="356" cy="436" rx="85" ry="62" fill="url(#halo)"/>
+ <rect x="325" y="423" width="62" height="26" rx="4" fill="url(#lens)"/>
+</g>
+<g id="right" inkscape:groupmode="layer" inkscape:label="02 · Charge right">
+ <ellipse cx="898" cy="436" rx="85" ry="62" fill="url(#halo)"/>
+ <rect x="867" y="423" width="62" height="26" rx="4" fill="url(#lens)"/>
+</g>
+<g id="downhole" inkscape:groupmode="layer" inkscape:label="03 · Contact" clip-path="url(#opening)">
+ <ellipse cx="627" cy="1015" rx="225" ry="158" fill="url(#hot)"/>
+ <path d="M470 1014Q619 887 784 1014" stroke="#ffac41" stroke-opacity=".36" stroke-width="7" fill="none"/>
+</g>
+</svg>

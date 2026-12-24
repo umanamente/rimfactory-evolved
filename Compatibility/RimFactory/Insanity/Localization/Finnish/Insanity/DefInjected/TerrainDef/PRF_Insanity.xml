@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFXCompositeTile.label>X-komposiittilaatta</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>X-komposiittilaatat, joihin on kaiverrettu monimutkaisia kuvioita. Uskomattoman kauniita. Täydellinen valinta loistomaailman oktiljonäärille, joka haluaa esitellä rikkauksiaan.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Y-komposiittilaatta</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Y-komposiittilaatat. Paljon vähemmän kauniita kuin X-komposiitti, mutta helpompia rakentaa ja parantavat huomattavasti puhtautta.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Z-komposiittilaatta</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Z-komposiittilaatat, joihin on kaiverrettu 3D-hologrammeja. Järjettömän kauniita ja parantavat puhtautta kohtalaisesti.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>tekoälylattia</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Pelottavan näköisiä vilkkuvia valoja upotettuna lattiaan. Naurettavan kallis. Tarjoaa kohtalaisesti kauneutta. Mihinköhän näitä oikein käytetään...</PRFFloorComputer.description>
+</LanguageData>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase.label>database di ricette portatile</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>Memorizza le ricette apprese da tavoli di lavoro vicini. Reinstalla all'interno dell'intervallo del database di un assemblatore per condividerle. Spostarlo preserva le ricette apprese ma interrompe la ricetta attualmente in fase di apprendimento. Le celle bianche mostrano l'intervallo di importazione.</PRF_RecipeDatabase.description></LanguageData>

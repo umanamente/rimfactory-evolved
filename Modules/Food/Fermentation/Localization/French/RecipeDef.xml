@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrewBeer_sixpack.label>brasser de la bière ×10</BrewBeer_sixpack.label>
+  <BrewBeer_sixpack.description>Brassez de la bière par lots de 10 unités.</BrewBeer_sixpack.description>
+  <BrewBeer_sixpack.jobString>Brasse de la bière.</BrewBeer_sixpack.jobString>
+  <BrewBeer_case.label>brasser de la bière ×25</BrewBeer_case.label>
+  <BrewBeer_case.description>Brassez de la bière par lots de 25 unités.</BrewBeer_case.description>
+  <BrewBeer_case.jobString>Brasse de la bière.</BrewBeer_case.jobString>
+  <BrewBeer_keg.label>brasser de la bière ×50</BrewBeer_keg.label>
+  <BrewBeer_keg.description>Brassez de la bière par lots de 50 unités.</BrewBeer_keg.description>
+  <BrewBeer_keg.jobString>Brasse de la bière.</BrewBeer_keg.jobString>
+</LanguageData>

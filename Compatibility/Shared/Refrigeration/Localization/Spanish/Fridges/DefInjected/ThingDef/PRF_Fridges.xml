@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>unidad de almacenamiento digital refrigerada</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Una unidad de almacenamiento digital refrigerada (DSU) para hasta {capacity} pilas de comida. Consume {powerPerStack} W por pila de objetos. Si se corta la electricidad, los objetos ya almacenados estarán a salvo, pero la DSU no podrá almacenar más.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>puerto I/O refrigerado</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Un puerto de conexión avanzado para la unidad de almacenamiento digital. Se puede configurar para entrada/salida desde cualquier DSU remotamente dentro del mapa. Esta versión se conecta con unidades de almacenamiento refrigeradas compatibles.</PRF_IOPort_IFridge.description>
+</LanguageData>

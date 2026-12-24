@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Paramètre</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Spécifiez la cible d'abattage de cette machine.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Cette machine doit‑elle abattre des animaux ?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Cette machine doit‑elle abattre les animaux liés ?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Cette machine doit‑elle abattre les animaux enceintes ?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Cette machine doit‑elle abattre les animaux entraînés ?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Spécifiez le nombre de {0} {1} à conserver sans abattage.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>Abat automatiquement les animaux qui répondent aux critères définis, comme l’âge, le sexe ou l’effectif du troupeau. Pour automatiser entièrement l’élevage, découvrez aussi le hachoir à viande et les stations de récolte des produits animaux.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Abattage</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>À la mort</RFE.Slaughter.Effect>
+  <RFE.Slaughter.Blast>Explosion</RFE.Slaughter.Blast>
+  <RFE.Slaughter.ChanceBlast>Explosion possible</RFE.Slaughter.ChanceBlast>
+  <RFE.Slaughter.Gas>Nuage toxique</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Objets tombés</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Séparation</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Pas de chair</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Unknown>? Inconnu</RFE.Slaughter.Unknown>
+  <RFE.Slaughter.UnknownTip>Un mod ajoute un effet de mort non reconnu. La chambre peut ne pas le contenir. Vérifiez l'animal avant d'autoriser la mise à mort.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — effet de mort inconnu. La mise à mort peut être dangereuse même dans une chambre blindée.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>La chambre blindée contient l'explosion et empêche les dégâts d'onde et le feu.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>L'explosion se produira à la salle de mise à mort, la brisera et mettra en danger les objets et animaux proches.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>La chambre retient le gaz toxique.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Le gaz toxique se répandra depuis la salle de mise à mort.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>L'animal peut laisser tomber des objets supplémentaires. La probabilité de chute du mod s'applique toujours.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>De nouvelles créatures peuvent apparaître lorsque cet animal meurt.</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>Cet effet peut détruire le corps. La salle de mise à mort peut ne rien livrer.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

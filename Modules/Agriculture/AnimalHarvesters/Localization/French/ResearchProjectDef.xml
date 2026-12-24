@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AnimalStations.label>Stations animales I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>Le premier niveau de technologie des stations animales permet d'extraire automatiquement les ressources récoltables des animaux.</PRF_AnimalStations.description>
+
+  <PRF_AnimalStationsII.label>stations animales II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>Le deuxième niveau de technologie des stations animales permet une collecte d’animaux plus importante ainsi qu’un abattage et un contrôle de reproduction automatisés.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>stations animales III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>Le troisième niveau de technologie des stations animales permet une collecte et un contrôle automatiques d’animaux encore plus efficaces.</PRF_AnimalStationsIII.description></LanguageData>

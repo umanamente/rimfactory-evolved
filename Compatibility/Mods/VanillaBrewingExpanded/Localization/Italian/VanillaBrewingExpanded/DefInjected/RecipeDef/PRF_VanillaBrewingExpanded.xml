@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>produrre gin ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Produci gin ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Produce gin.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>produrre bibita gassata ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Produci bibita gassata ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Produce bibita gassata.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>produrre tequila ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Produci tequila ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Produce tequila.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>produrre vodka ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Produci vodka ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Produce vodka.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>produrre whisky ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Produci whisky ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Produce whisky.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

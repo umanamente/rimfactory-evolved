@@ -1,0 +1,16 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_FuelHose</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_FuelHose.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3158</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_FuelHose</defName>
+    <shaderPath>Map/RFE_FuelHose</shaderPath>
+  </ShaderTypeDef>
+</Defs>

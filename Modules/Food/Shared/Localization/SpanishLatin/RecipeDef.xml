@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeNutrientPaste.label>Cocinar comida de pasta nutritiva</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Elabora una comida de pasta nutritiva extrayendo nutrientes de alimentos crudos.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Cocinando comida de pasta nutritiva.</MakeNutrientPaste.jobString>
+  <MakeNutrientPasteBulk.label>preparar pasta nutritiva ×10</MakeNutrientPasteBulk.label>
+  <MakeNutrientPasteBulk.description>Elabora un lote de 10 comidas de pasta nutritiva extrayendo nutrientes de alimentos crudos.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Cocinando comidas de pasta nutritiva en lote.</MakeNutrientPasteBulk.jobString>
+</LanguageData>

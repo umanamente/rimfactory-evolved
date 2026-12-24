@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round">
+<title>Drone column material mask · Marking</title>
+<rect x="0" y="0" width="256" height="256" rx="0" fill="black"/>
+<path d="M84.5 9.5H171.4V79.2H165.3V136.2H171.4V202.6H84.5V136.2H90.7V79.2H84.5Z" fill="#e20000" />
+<rect x="94" y="127" width="45" height="18" rx="3" fill="#190000"/>
+<rect x="94" y="90" width="68" height="34" rx="3" fill="#460000"/>
+<rect x="86" y="51" width="84" height="10" rx="1" fill="black"/>
+<rect x="86" y="177" width="84" height="10" rx="1" fill="black"/>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Налаштування</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Вкажіть ціль скидання цього пристрою.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Чи має цей пристрій забивати тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Чи має цей пристрій забивати прив’язаних тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Чи має цей пристрій забивати вагітних тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Чи має цей пристрій забивати тренованих тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Вкажіть кількість {0} {1}, яку слід зберегти без скидання.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>Автоматично забиває тварин, які відповідають визначеним критеріям, зокрема за віком, статтю або загальною чисельністю поголів’я. Для повної автоматизації тваринництва також використовуйте м’ясорубку та станції збору продукції тварин.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Скотобій</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>При смерті</RFE.Slaughter.Effect>
+  <RFE.Slaughter.Blast>Вибух</RFE.Slaughter.Blast>
+  <RFE.Slaughter.ChanceBlast>Можливий вибух</RFE.Slaughter.ChanceBlast>
+  <RFE.Slaughter.Gas>Токсичне хмара</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Падіння предметів</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Поділ</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Без тіла</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Unknown>? Невідомо</RFE.Slaughter.Unknown>
+  <RFE.Slaughter.UnknownTip>Мод додає невідому ефект смерті. Камера може не містити його. Перевірте тварину перед дозволом на забиття.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — невідомий ефект смерті. Забиття може бути небезпечним навіть у броньованій камері.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>Броньована камера зберігає вибух і запобігає пошкодженням та полум'ю.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>Вибух відбудеться в блоці забиття, розбиваючи його й загрожуючи навколишнім об'єктам і тваринам.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>Камера утримує токсичне газо.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Токсичний газ пошириться з блоку забиття.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>Тварина може випустити додаткові предмети. Шанс падіння залишається за модом.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>Нові істоти можуть з'явитися при смерті цієї тварини.</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>Цей ефект може знищити тіло. Блок забиття може не надати тушу.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

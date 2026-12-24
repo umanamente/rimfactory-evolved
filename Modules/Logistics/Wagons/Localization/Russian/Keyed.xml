@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonSupply>Груз</RFE_WagonSupply>
+  <RFE_WagonNetwork>Сеть</RFE_WagonNetwork>
+  <RFE_WagonUpgrades>Модули</RFE_WagonUpgrades>
+  <RFE_WagonLoad>Груз: {0}/{1}</RFE_WagonLoad>
+  <RFE_WagonMove>Переместить</RFE_WagonMove>
+  <RFE_WagonMoveDesc>Выберите клетку стоянки. Вагончик дождётся завершения погрузки и снятия брони с предметов.</RFE_WagonMoveDesc>
+  <RFE_WagonStop>Отменить поездку</RFE_WagonStop>
+  <RFE_WagonDrive>Автовыезд</RFE_WagonDrive>
+  <RFE_WagonDriveDesc>Автоматически направляет вагончик на стройки с учётом потребности в материалах, времени в пути и сэкономленных ходок. Ручное перемещение отключает автовыезд.</RFE_WagonDriveDesc>
+  <RFE_WagonManual>Ручное движение</RFE_WagonManual>
+  <RFE_WagonTravelling>В пути к {0} · {1}/{2}</RFE_WagonTravelling>
+  <RFE_WagonFuel>Недостаточно химтоплива для поездки</RFE_WagonFuel>
+  <RFE_WagonRouting>Поиск пути</RFE_WagonRouting>
+  <RFE_WagonWaiting>Ожидание освобождения груза</RFE_WagonWaiting>
+  <RFE_WagonNoRoad>Нет свободного пути или места для стоянки</RFE_WagonNoRoad>
+  <RFE_WagonFitting>Установка модуля</RFE_WagonFitting>
+  <RFE_WagonServiceSpace>Освободите соседнюю клетку для монтажа</RFE_WagonServiceSpace>
+  <RFE_WagonEnabled>Пополнять</RFE_WagonEnabled>
+  <RFE_WagonAutomatic>Автоподбор</RFE_WagonAutomatic>
+  <RFE_WagonAdvanced>Расширенные</RFE_WagonAdvanced>
+  <RFE_WagonPlans>Чертежи</RFE_WagonPlans>
+  <RFE_WagonFrames>Каркасы</RFE_WagonFrames>
+  <RFE_WagonRadius>Радиус</RFE_WagonRadius>
+  <RFE_WagonSearch>Поиск</RFE_WagonSearch>
+  <RFE_WagonMaterial>Материал</RFE_WagonMaterial>
+  <RFE_WagonTarget>Цель</RFE_WagonTarget>
+  <RFE_WagonMin>Мин.</RFE_WagonMin>
+  <RFE_WagonMax>Макс.</RFE_WagonMax>
+  <RFE_WagonOrder>Приоритет</RFE_WagonOrder>
+  <RFE_WagonUnpin>Открепить</RFE_WagonUnpin>
+  <RFE_WagonPin>Закрепить</RFE_WagonPin>
+  <RFE_WagonExclude>Исключить</RFE_WagonExclude>
+  <RFE_WagonAllow>Разрешить</RFE_WagonAllow>
+  <RFE_WagonPolicy0>Экономия ходок</RFE_WagonPolicy0>
+  <RFE_WagonPolicy1>Ближайшие</RFE_WagonPolicy1>
+  <RFE_WagonPolicy2>Мелкие стройки</RFE_WagonPolicy2>
+  <RFE_WagonWireless>Беспроводная доставка</RFE_WagonWireless>
+  <RFE_WagonNetworkHelp>Склады опрашиваются по порядку. Резерв действует на каждый материал.</RFE_WagonNetworkHelp>
+  <RFE_WagonSource>Хранилище</RFE_WagonSource>
+  <RFE_WagonReserve>Резерв</RFE_WagonReserve>
+  <RFE_WagonNoSources>На карте нет совместимых хранилищ.</RFE_WagonNoSources>
+  <RFE_WagonLink>Подключить</RFE_WagonLink>
+  <RFE_WagonOnline>В сети</RFE_WagonOnline>
+  <RFE_WagonOffline>Нет связи</RFE_WagonOffline>
+  <RFE_WagonOff>Выкл.</RFE_WagonOff>
+  <RFE_WagonSlots>Установлено {0} · В очереди {1}</RFE_WagonSlots>
+  <RFE_WagonResearch>Требуется исследование «Модернизация вагончиков».</RFE_WagonResearch>
+  <RFE_WagonInstall>В очередь</RFE_WagonInstall>
+  <RFE_WagonCancel>Снять очередь</RFE_WagonCancel>
+  <RFE_WagonModuleHold>Кузов</RFE_WagonModuleHold>
+  <RFE_WagonModuleEngine>Двигатель</RFE_WagonModuleEngine>
+  <RFE_WagonModuleJacks>Гидроопоры</RFE_WagonModuleJacks>
+  <RFE_WagonModuleTank>Топливная система</RFE_WagonModuleTank>
+  <RFE_WagonModuleTyres>Вездеходные колёса</RFE_WagonModuleTyres>
+  <RFE_WagonModuleReceiver>Приёмник</RFE_WagonModuleReceiver>
+  <RFE_WagonModuleController>Контроллер</RFE_WagonModuleController>
+  <RFE_WagonModuleSteering>Манёвренность</RFE_WagonModuleSteering>
+  <RFE_WagonEffectHold>Больше грузовых ячеек</RFE_WagonEffectHold>
+  <RFE_WagonEffectEngine>Выше скорость движения</RFE_WagonEffectEngine>
+  <RFE_WagonEffectJacks>Быстрее встать на опоры</RFE_WagonEffectJacks>
+  <RFE_WagonEffectTank>Больше клеток на единицу топлива</RFE_WagonEffectTank>
+  <RFE_WagonEffectTyres>Меньше штраф грунта</RFE_WagonEffectTyres>
+  <RFE_WagonEffectReceiver>Ускорение доставки</RFE_WagonEffectReceiver>
+  <RFE_WagonEffectController>Ещё одно подключение</RFE_WagonEffectController>
+  <RFE_WagonTurn1>Угол поворота колёс 45°</RFE_WagonTurn1>
+  <RFE_WagonTurn2>Поворот обеих осей</RFE_WagonTurn2>
+  <RFE_WagonTurn3>Разворот на месте</RFE_WagonTurn3>
+  <RFE_WagonTurn4>Телескопические шарниры</RFE_WagonTurn4>
+  <RFE_WagonReach>Стоянка</RFE_WagonReach>
+  <RFE_WagonGrade1>Руль</RFE_WagonGrade1>
+  <RFE_WagonGrade2>Обе оси</RFE_WagonGrade2>
+  <RFE_WagonGrade3>На месте</RFE_WagonGrade3>
+  <RFE_WagonGrade4>Шарнир</RFE_WagonGrade4>
+  <RFE_WagonTransitOnly>Проезд</RFE_WagonTransitOnly>
+  <RFE_WagonHalt>Остановить</RFE_WagonHalt>
+  <RFE_WagonHaltHelp>Встать на ближайшей свободной стоянке и выключить автовыезд.</RFE_WagonHaltHelp>
+  <RFE_WagonHalting>Поиск места для остановки</RFE_WagonHalting>
+  <RFE_WagonStoppedInTransit>Остановлен в пути. Выберите новую точку или освободите проезд.</RFE_WagonStoppedInTransit>
+  <RFE_WagonNoLink>Нет связи со складом. Подключите склад или отключите беспроводную доставку.</RFE_WagonNoLink>
+  <RFE_WagonFullPins>Все ячейки заняты материалами с более высоким приоритетом.</RFE_WagonFullPins>
+  <RFE_WagonRetarget>Изменить маршрут</RFE_WagonRetarget>
+  <RFE_WagonRetargetDesc>Выберите новую стоянку. Вагончик проложит новый маршрут во время движения и сменит направление при первой безопасной возможности.</RFE_WagonRetargetDesc>
+  <RFE_WagonRetargeting>Перестроение маршрута к {0}</RFE_WagonRetargeting>
+  <RFE_WagonModuleClearing>Резак</RFE_WagonModuleClearing>
+  <RFE_WagonEffectClearing>Расчищает проезжий путь от деревьев</RFE_WagonEffectClearing>
+  <RFE_WagonModuleGateway>Двусторонний шлюз</RFE_WagonModuleGateway>
+  <RFE_WagonEffectGateway>Отправляет излишки в удалённые склады</RFE_WagonEffectGateway>
+  <RFE_WagonClearRoad>Расчищать дорогу</RFE_WagonClearRoad>
+  <RFE_WagonClearRoadHelp>Срубать разрешённые дикие деревья, если это сокращает время поездки. Посаженные, защищённые и зарезервированные деревья остаются препятствиями.</RFE_WagonClearRoadHelp>
+  <RFE_WagonCutting>Расчистка дерева в {0}</RFE_WagonCutting>
+  <RFE_WagonSendEnabled>Отправлять ресурсы</RFE_WagonSendEnabled>
+  <RFE_WagonSendFilter>Фильтр отправляемых товаров</RFE_WagonSendFilter>
+  <RFE_WagonSendQueue>Очередь ввода: {0}/{1} стопок</RFE_WagonSendQueue>
+  <RFE_WagonInputSlots>Ячейки очереди ввода</RFE_WagonInputSlots>
+  <RFE_WagonReleaseSurplus>Разрешить отправку излишка</RFE_WagonReleaseSurplus>
+  <RFE_WagonDirectionReceive>Получать</RFE_WagonDirectionReceive>
+  <RFE_WagonDirectionSend>Отправлять</RFE_WagonDirectionSend>
+  <RFE_WagonDirectionBoth>Оба</RFE_WagonDirectionBoth>
+  <RFE_WagonLimitSend>Ограничить отправку</RFE_WagonLimitSend>
+  <RFE_WagonModuleDroneBay>Дрон-станция</RFE_WagonModuleDroneBay>
+  <RFE_WagonDroneLevel>Дронов: {0} · Радиус {1}</RFE_WagonDroneLevel>
+  <RFE_WagonDrones>Дроны</RFE_WagonDrones>
+  <RFE_WagonDronesEnabled>Строительные дроны</RFE_WagonDronesEnabled>
+  <RFE_WagonDronesHelp>Дроны доставляют материалы из кузова к ближайшим стройкам. Перед выездом они завершают доставку и возвращаются.</RFE_WagonDronesHelp>
+  <RFE_WagonDroneCounts>На борту {0} · В полёте {1} · Потеряно {2}</RFE_WagonDroneCounts>
+  <RFE_WagonWaitingDrones>Ожидание возвращения дронов перед выездом</RFE_WagonWaitingDrones>
+  <RFE_WagonDroneDelivering>Доставка стройматериалов</RFE_WagonDroneDelivering>
+  <RFE_WagonDroneWaiting>Ожидание безопасного пути</RFE_WagonDroneWaiting>
+  <RFE_WagonDroneReturning>Возвращение к вагончику</RFE_WagonDroneReturning>
+  <RFE_WagonDroneDocked>На борту</RFE_WagonDroneDocked>
+  <RFE_WagonDroneLost>Потерянный дрон</RFE_WagonDroneLost>
+  <RFE_WagonReplaceDrone>Заменить дрон</RFE_WagonReplaceDrone>
+  <RFE_WagonDroneModuleNeeded>Поместите незарезервированный модуль дрона в кузов для замены.</RFE_WagonDroneModuleNeeded>
+  <RFE_WagonModuleNetworkRefuel>Заправляться из сети</RFE_WagonModuleNetworkRefuel>
+  <RFE_WagonEffectNetworkRefuel>Пополняет бак из связанных складов</RFE_WagonEffectNetworkRefuel>
+</LanguageData>

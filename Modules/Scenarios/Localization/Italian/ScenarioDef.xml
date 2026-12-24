@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FactoryEntrepreneur.label>Imprenditore industriale</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>Un piccolo gruppo di ingegneri è inviato per aiutare una nuova fabbrica con un carico pieno di nuovo equipaggiamento e forniture. In viaggio, vengono attaccati da pirati e atterrano in un pianeta vicino. Devono ora sopravvivere e costruire una nuova fabbrica.\n\nCi sarà un raid tra dieci giorni, dai stessi pirati che hanno abbattuto la loro nave. Dovresti prepararti rapidamente.</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>4 scienziati atterrati in crollo - Esperienza Project RimFactory</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>Un piccolo gruppo di ingegneri è inviato per aiutare una nuova fabbrica con un carico pieno di nuovo equipaggiamento e forniture. In viaggio, vengono attaccati da pirati e atterrano in un pianeta vicino. Devono ora sopravvivere e costruire una nuova fabbrica.\n\nCi sarà un raid tra dieci giorni, dai stessi pirati che hanno abbattuto la loro nave. Dovresti prepararti rapidamente.</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
+  <PRF_FactoryEntrepreneur.scenario.name>Imprenditore industriale</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>Un piccolo gruppo di ingegneri è inviato per aiutare una nuova fabbrica con un carico pieno di nuovo equipaggiamento e forniture. In viaggio, vengono attaccati da pirati e atterrano in un pianeta vicino. Devono ora sopravvivere e costruire una nuova fabbrica.\n\nCi sarà un raid tra dieci giorni, dai stessi pirati che hanno abbattuto la loro nave. Dovresti prepararti rapidamente.</PRF_FactoryEntrepreneur.scenario.description>
+</LanguageData>

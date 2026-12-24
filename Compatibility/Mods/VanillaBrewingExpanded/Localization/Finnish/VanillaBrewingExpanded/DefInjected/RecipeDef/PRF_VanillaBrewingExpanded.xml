@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>valmista giniä ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Valmista giniä ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Valmistaa giniä.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>valmista virvoitusjuomaa ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Valmista virvoitusjuomaa ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Valmistaa virvoitusjuomaa.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>valmista tequilaa ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Valmista tequilaa ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Valmistaa tequilaa.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>valmista vodkaa ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Valmista vodkaa ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Valmistaa vodkaa.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>valmista viskiä ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Valmista viskiä ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Valmistaa viskiä.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

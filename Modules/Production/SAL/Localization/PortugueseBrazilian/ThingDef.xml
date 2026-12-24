@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_AutoCrafterSimple.label>auto-montador Mk-1</PRF_AutoCrafterSimple.label>
+    <PRF_AutoCrafterSimple.description>Montadora S.A.L de primeira geração. Habilidade de fabricação: {craftingSkill}; as demais variam de acordo com a tarefa. Aponte a seta para o ponto de interação da bancada.</PRF_AutoCrafterSimple.description>
+
+    <PRF_AutoCrafter.label>auto-montador Mk-2</PRF_AutoCrafter.label>
+    <PRF_AutoCrafter.description>O automontador é a espinha dorsal do Projeto S.A.L., um prédio pequeno, mas poderoso, capaz de elaborar receitas de forma autônoma. É equivalente a um artesão de nível {craftingSkill}.</PRF_AutoCrafter.description>
+
+    <PRF_TheArtMachine.label>a maquina de arte</PRF_TheArtMachine.label>
+    <PRF_TheArtMachine.description>Expele arte como uma mangueira bombeia água.</PRF_TheArtMachine.description>
+
+    <PRF_TheArtMaster.label>O mestre da arte</PRF_TheArtMaster.label>
+    <PRF_TheArtMaster.description>Expele arte como uma violenta erupção vulcânica expele lava.</PRF_TheArtMaster.description>
+
+    <PRF_OverclockedAutoAssembler.label>auto-assembler com overclock</PRF_OverclockedAutoAssembler.label>
+    <PRF_OverclockedAutoAssembler.description>Produz trabalho no padrão de um burro de nível 1, mas funciona extremamente rápido.</PRF_OverclockedAutoAssembler.description>
+
+    <PRF_OverclockedAutoAssemblerII.label>auto-assembler com overclock mkII</PRF_OverclockedAutoAssemblerII.label>
+    <PRF_OverclockedAutoAssemblerII.description>Produz itens de péssima qualidade, embora faça isso tão rapidamente que pode não importar</PRF_OverclockedAutoAssemblerII.description>
+
+    <PRF_SALAutoCooker.label>AutoCooker S.A.L</PRF_SALAutoCooker.label>
+    <PRF_SALAutoCooker.description>Um auto-montador S.A.L especializado em culinária. Sua habilidade de culinária {cookingSkill} é maior que a dos auto-montadores S.A.L gerais Mk-1 e Mk-2. Trabalha na mesma velocidade do Mk-1 e mais devagar que o Mk-2.</PRF_SALAutoCooker.description>
+
+    <PRF_GodlyCrafter.label>Godly S.A.L Crafter</PRF_GodlyCrafter.label>
+    <PRF_GodlyCrafter.description>Funciona tão rapidamente que desafia todas as expectativas. Perfeito para a produção em massa de itens de alta qualidade. Pode ou não incinerar o universo\nEste pode ser o primeiro passo para a insanidade?! # ..</PRF_GodlyCrafter.description>
+  <PRF_SALAutoMinerI.label>mineradora automática S.A.L</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>S.A.L adaptada para operações de mineração avançada. Funciona melhor em frente a uma mineradora profunda.</PRF_SALAutoMinerI.description>
+</LanguageData>

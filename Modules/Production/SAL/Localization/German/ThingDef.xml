@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALAutoMinerI.label>S.A.L automatisierter Miner</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Ein modifizierter Hersteller, der in der Lage ist, hochrangige Bergbauoperationen durchzuführen, am nützlichsten vor einem Tiefkern-Bergmann.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>S.A.L Montageautomat Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>Der Mark II Automatischer Montageautomat ist das Rückgrat von Projekt S.A.L, ein kleines aber leistungsstarkes Gebäude, das Rezepte autonom herstellt. Obwohl es fortgeschrittener als das Basismodell mit einer Fertigungskompetenz von {craftingSkill} ist, bleibt jede Kunst, die dieses Gerät produziert, noch immer sehr grundlegend.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>S.A.L Montageautomat Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>S.A.L.-Montageautomat der ersten Generation. Handwerksfertigkeit: {craftingSkill}; andere Fertigkeiten hängen von der Aufgabe ab. Richte den Pfeil auf den Interaktionspunkt einer Werkbank.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>S.A.L Prime-Montageautomat</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Ein Gerät, das selbst Archotechs aufhorchen ließe: Der göttliche S.A.L-Fertigungsautomat arbeitet so schnell, dass es jeder Vernunft widerspricht. Perfekt für die Massenproduktion hochwertiger Gegenstände ist er wahrscheinlich so viel wert wie deine gesamte übrige Kolonie zusammen. Könnte das Universum einäschern. Oder auch nicht.\nVielleicht ist das der erste Schritt in den Wahnsinn?!#...</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>S.A.L übertakteter Montageautomat</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Ein Montageautomat, der zugunsten der Geschwindigkeit und auf Kosten der Qualität umgebaut wurde. Jeder beliebige Idiot in deiner Kolonie könnte es besser, doch diese Maschine arbeitet in einem aberwitzigen Tempo und macht nie Pause.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>S.A.L übertakteter Montageautomat Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Ein fortschrittlicher, übertakteter Montageautomat, der selbst Henry Fords Fertigungsstraßen alt aussehen lässt. Die Qualität ist ein Witz, aber er schafft die Arbeit eines ganzen Teams von Dummköpfen.\n„Macht dich das also schlauer?“ „Nein, schneller dumm.“</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>S.A.L automatisierter Kochautomat</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Ein auf das Kochen spezialisierter S.A.L-Montageautomat. Seine Kochfähigkeit von {cookingSkill} ist höher als die der allgemeinen S.A.L-Modelle Mk.I und Mk.II. Er arbeitet so schnell wie der Mk.I und langsamer als der Mk.II.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>S.A.L Kunstmaschine Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Ein speziell entwickelter Fertigungsautomat, der mithilfe heuristischer Algorithmen Kunst von durchschnittlicher Qualität in einem Tempo produziert, das kein Mensch erreichen könnte: Er stößt Kunst aus wie ein Feuerwehrschlauch Wasser.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>S.A.L Kunstmaschine Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Ein hochgradig fortschrittlicher Automatischer Montageautomat, der eine Datenbank von mehreren tausend Jahren künstlerischer Ausdrucksformen nutzt, um Meisterwerke in absurdem Tempo zu produzieren – ein vulkanischer Ausbruch an Kunst!</PRF_TheArtMaster.description>
+</LanguageData>

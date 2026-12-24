@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_PRF_FishFood.label>prepara cibo per pesci</Make_PRF_FishFood.label>
+  <Make_PRF_FishFood.description>Prepara il cibo per pesci combinando carne cruda e piante.</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.jobString>Preparazione del cibo per pesci.</Make_PRF_FishFood.jobString>
+  <PRF_FreshwaterFish.label>allevia pesci d'acqua dolce</PRF_FreshwaterFish.label>
+  <PRF_FreshwaterFish.description>Avvia il processo di allevamento dei pesci d'acqua dolce.</PRF_FreshwaterFish.description>
+  <PRF_FreshwaterFish.jobString>Allevamento di pesci.</PRF_FreshwaterFish.jobString>
+  <PRF_OceanwaterFish.label>allevia pesci d'acqua salata</PRF_OceanwaterFish.label>
+  <PRF_OceanwaterFish.description>Avvia il processo di allevamento dei pesci d'acqua salata.</PRF_OceanwaterFish.description>
+  <PRF_OceanwaterFish.jobString>Allevamento di pesci.</PRF_OceanwaterFish.jobString>
+</LanguageData>

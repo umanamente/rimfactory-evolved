@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Claystone.label>estrarre argillite</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Estraendo argillite.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Estraendo argillite.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>estrarre diorite</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Estraendo diorite.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Estraendo diorite.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Gneiss.label>estrarre gneiss</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Estraendo gneiss.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Estraendo gneiss.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>estrarre pegmatite</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Estraendo pegmatite.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Estraendo pegmatite.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>estrarre quarzite</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Estraendo quarzite.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Estraendo quarzite.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>estrarre scisto</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Estraendo scisto.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Estraendo scisto.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>estrarre sienite</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Estraendo sienite.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Estraendo sienite.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArchoMakePsychicInsanityLance.label>fabricar una lanza psíquica de locura</ArchoMakePsychicInsanityLance.label>
+  <ArchoMakePsychicInsanityLance.description>Fabricar una lanza psíquica de locura.</ArchoMakePsychicInsanityLance.description>
+  <ArchoMakePsychicInsanityLance.jobString>Fabricando una lanza psíquica de locura.</ArchoMakePsychicInsanityLance.jobString>
+  <ArchoMakePsychicShockLance.label>fabricar una lanza de conmoción psíquica</ArchoMakePsychicShockLance.label>
+  <ArchoMakePsychicShockLance.description>Fabricar una lanza de conmoción psíquica.</ArchoMakePsychicShockLance.description>
+  <ArchoMakePsychicShockLance.jobString>Fabricando una lanza de conmoción psíquica.</ArchoMakePsychicShockLance.jobString>
+  <ArchoMakePsychicAnimalPulser.label>fabricar un impulsor psíquico animal</ArchoMakePsychicAnimalPulser.label>
+  <ArchoMakePsychicAnimalPulser.description>Fabricar un impulsor psíquico animal.</ArchoMakePsychicAnimalPulser.description>
+  <ArchoMakePsychicAnimalPulser.jobString>Fabricando un impulsor psíquico animal.</ArchoMakePsychicAnimalPulser.jobString>
+  <ArchoMakePsychicSoothePulser.label>fabricar un impulsor psíquico calmante</ArchoMakePsychicSoothePulser.label>
+  <ArchoMakePsychicSoothePulser.description>Fabricar un impulsor psíquico calmante.</ArchoMakePsychicSoothePulser.description>
+  <ArchoMakePsychicSoothePulser.jobString>Fabricando un impulsor psíquico calmante.</ArchoMakePsychicSoothePulser.jobString>
+  <ArchoMakePsychicEmanator.label>fabricar un emanador psíquico</ArchoMakePsychicEmanator.label>
+  <ArchoMakePsychicEmanator.description>Fabricar un emanador psíquico.</ArchoMakePsychicEmanator.description>
+  <ArchoMakePsychicEmanator.jobString>Fabricando un emanador psíquico.</ArchoMakePsychicEmanator.jobString>
+  <ArchoMakeMechSerumHealer.label>fabricar un suero sanador mecanoide</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>Fabricar un suero sanador mecanoide.</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>Fabricando un suero sanador mecanoide.</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>fabricar un suero reanimador mecanoide</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>Fabricar un suero reanimador mecanoide.</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>Fabricando un suero reanimador mecanoide.</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakeVanometricPowerCell.label>fabricar una célula de energía vanométrica</ArchoMakeVanometricPowerCell.label>
+  <ArchoMakeVanometricPowerCell.description>Fabricar una célula de energía vanométrica.</ArchoMakeVanometricPowerCell.description>
+  <ArchoMakeVanometricPowerCell.jobString>Fabricando una célula de energía vanométrica.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeInfiniteChemreactor.label>fabricar un quimiorreactor infinito</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>Fabricar un quimiorreactor infinito.</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>Fabricando un quimiorreactor infinito.</ArchoMakeInfiniteChemreactor.jobString>
+  <PRFFuseXAndYCOmposite.label>Fusionar X‑ y Y‑Compositos</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Fabricar 40 Z‑Composite fusionando 10 X‑Composite y 10 Y‑Composite junto con volatita.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Fabricando Z‑Composite.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>Convertir a EMC (1 ítem)</MakePaperclips.label>
+  <MakePaperclips.description>Convertir a EMC, procesando 1 artículo (10 para volumen pequeño) de una vez.</MakePaperclips.description>
+  <MakePaperclips.jobString>Convirtiendo a EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>Convertir a EMC (10 ítems)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Convertir a EMC, procesando 10 artículos (100 para volumen pequeño) de una vez.</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Convirtiendo a EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>Convertir a EMC (75 ítems)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Convertir a EMC, procesando 75 artículos (750 para volumen pequeño) de una vez.</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Convirtiendo a EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>Crear núcleo de personalidad IA con chips IA débiles</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Crear un núcleo de personalidad IA fusionando 10 chips IA débiles.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Creando núcleo de personalidad IA.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+</LanguageData>

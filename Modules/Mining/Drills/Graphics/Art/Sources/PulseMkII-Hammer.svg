@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="640" viewBox="0 0 224 640" stroke-linejoin="round">
+<title>Pulse drill Mk.II · Impact head</title>
+<desc>Vertical travel only. Twin violet windings in a steel casing and four carbide teeth around a central pilot.</desc>
+<defs>
+ <linearGradient id="barrel">
+  <stop stop-color="#16161b"/><stop offset=".10" stop-color="#2f2d36"/><stop offset=".23" stop-color="#474752"/><stop offset=".247" stop-color="#63636f"/><stop offset=".33" stop-color="#51515e"/><stop offset=".34" stop-color="#44434d"/><stop offset=".64" stop-color="#35333c"/><stop offset=".71" stop-color="#312f38"/><stop offset=".72" stop-color="#26252d"/><stop offset=".92" stop-color="#28262f"/><stop offset="1" stop-color="#131218"/>
+ </linearGradient>
+ <linearGradient id="steel"><stop stop-color="#33313a"/><stop offset=".2" stop-color="#72717b"/><stop offset=".34" stop-color="#b9b9c6"/><stop offset=".37" stop-color="#8c8c97"/><stop offset=".72" stop-color="#545462"/><stop offset="1" stop-color="#22212b"/></linearGradient>
+ <linearGradient id="violet"><stop stop-color="#332048"/><stop offset=".31" stop-color="#83569e"/><stop offset=".49" stop-color="#64427f"/><stop offset=".76" stop-color="#4d2e70"/><stop offset="1" stop-color="#331d49"/></linearGradient>
+ <linearGradient id="bit" x2=".8" y2="1"><stop stop-color="#f6e6d1"/><stop offset=".46" stop-color="#bbb0a8"/><stop offset="1" stop-color="#6a5e5b"/></linearGradient>
+</defs>
+<g id="pilot">
+ <path d="M61 478H163L148 574L116 627H108L76 574Z" fill="url(#barrel)" stroke="#0c0b0e" stroke-width="9"/>
+ <path d="M89 579Q112 586 135 579L115 626H109Z" fill="url(#bit)"/>
+ <path d="M112 585L133 581L113 624Z" fill="#796f6c"/>
+ <path d="M7 498L40 470L54 521L38 566L14 553Z" fill="url(#bit)" stroke="#0d0c0f" stroke-width="7"/>
+ <path d="M12 502L37 480L44 504L18 520Z" fill="#d2c4b5"/>
+ <path d="M18 520L44 504" stroke="#fff4e2" stroke-width="4"/>
+ <path d="M217 498L184 470L170 521L186 566L210 553Z" fill="url(#bit)" stroke="#0d0c0f" stroke-width="7"/>
+ <path d="M212 502L187 480L180 504L206 520Z" fill="#b3a59c"/>
+ <path d="M206 520L180 504" stroke="#f5e2d1" stroke-width="4"/>
+ <path d="M28 424H196L181 504L160 530Q112 551 64 530L43 504Z" fill="url(#barrel)" stroke="#0b0a0d" stroke-width="9"/>
+ <path d="M61 473L72 526M164 473L153 526" stroke="#19171e" stroke-width="6"/>
+ <path d="M51 516L93 535L97 604L79 614L47 598L33 545Z" fill="#4d4547" stroke="#0b0a0d" stroke-width="8"/>
+ <path d="M38 546L53 522L87 537L72 564L79 608L51 593Z" fill="url(#bit)"/>
+ <path d="M38 547L72 564L86 539M72 564L79 607" stroke="#f8e9d7" stroke-width="4" fill="none"/>
+ <path d="M173 516L131 535L127 604L145 614L177 598L191 545Z" fill="#39353a" stroke="#0b0a0d" stroke-width="8"/>
+ <path d="M186 546L171 522L137 537L152 564L145 608L173 593Z" fill="url(#bit)"/>
+ <path d="M186 547L152 564L138 539M152 564L145 607" stroke="#f8e9d7" stroke-width="4" fill="none"/>
+</g>
+<g id="piston">
+ <path d="M11 5H213V310L201 442C199 508 25 508 23 442L11 310Z" fill="url(#barrel)" stroke="#0b0a0e" stroke-width="10"/>
+ <path d="M14 101V231C17 316 207 316 210 231V101M19 326V374C22 455 202 455 205 374V326" fill="none" stroke="#100e15" stroke-width="6"/>
+ <path d="M15 306C20 384 204 384 209 306L208 320C202 393 22 393 16 320ZM24 446C35 507 189 507 200 446L199 455C187 514 37 514 25 455Z" fill="url(#steel)" opacity=".75"/>
+ <path d="M17 64H23V229Q23 248 41 261L39 263Q16 248 17 229Z" fill="#75747c"/>
+ <path d="M14 256C22 334 202 334 210 256V296C202 373 22 373 14 296Z" fill="url(#violet)" stroke="#120d1b" stroke-width="6"/>
+ <path d="M22 394C29 457 195 457 202 394L201 426C193 489 31 489 23 426Z" fill="url(#violet)" stroke="#120d1b" stroke-width="6"/>
+</g>
+</svg>

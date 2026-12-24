@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>холодильне цифрове сховище</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Охолоджуване цифрове сховище (DSU), яке вміщує до {capacity} стопок їжі. Споживає {powerPerStack} Вт на кожну стопку предметів. У разі відключення живлення збережені предмети залишаться в безпеці, але сховище не зможе приймати нові.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>порт вводу-виводу холодильника</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Розширений порт підключення для цифрового сховища. Може бути налаштований на ввод/вивід будь-якого DSU віддалено по карті. Ця версія працює з сумісним холодильним сховищем.</PRF_IOPort_IFridge.description>
+</LanguageData>

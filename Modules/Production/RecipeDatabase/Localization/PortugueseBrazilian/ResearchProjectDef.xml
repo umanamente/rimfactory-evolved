@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <PRF_MagneticTape.label>Fita magnética</PRF_MagneticTape.label>
+    <PRF_MagneticTape.description>Aprenda a fazer e usar a fita magnética tradicional para armazenar instruções. Faça discos de dados na mesa de usinagem.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Introdução ao banco de receitas</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Você aprendeu a fabricar e usar fita magnética para guardar instruções.\nFabrique discos de dados na bancada de usinagem e use-os para importar receitas das bancadas para o banco de receitas.\nInstale o banco perto de uma bancada e importe as receitas desejadas. Em seguida, você pode movê-lo para outra bancada para copiar mais receitas ou para perto da montadora que deseja conectar.\nAs receitas permanecem no banco após a mudança. Se afastar o banco das montadoras, elas perderão as ordens configuradas.</PRF_MagneticTape.discoveredLetterText></LanguageData>

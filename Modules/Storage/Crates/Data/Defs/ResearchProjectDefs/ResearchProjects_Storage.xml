@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--============================================== Crates ============================================-->
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>PRF_Crates</defName>
+    <!-- Translators: Label for wooden stockpile crates research, visible in the research tree. -->
+    <label>wooden stockpile crates</label>
+    <techLevel>Industrial</techLevel>
+    <baseCost>750</baseCost>
+    <researchViewX>3</researchViewX>
+    <!-- Translators: Description explaining that wooden crates allow compact storage of many item stacks;
+         appears under the research project's info card. -->
+    <description>Rudimentary storage boxes allow many stacks of items to stay organized and space-efficient.</description>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_StorageResearch">
+    <defName>PRF_SteelCrates</defName>
+    <!-- Translators: Label for steel stockpile crates research, shown in the research tree. -->
+    <label>steel stockpile crates</label>
+    <techLevel>Industrial</techLevel>
+    <baseCost>1500</baseCost>
+    <researchViewX>6</researchViewX>
+    <!-- Translators: Description noting that stronger materials improve storage capacity; displayed on the
+         research project's info card. -->
+    <description>Stronger materials allow for improved storage space.</description>
+    <prerequisites>
+      <li>PRF_Crates</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef></Defs>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--=========================================== AnimalStation Research base ========================================-->
+  <ResearchProjectDef Name="PRF_AnimalStationResearch" Abstract="True">
+    <tab>Automation</tab>
+    <researchViewY>2.4</researchViewY>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+
+  <!--========= Animal Stations I =========-->
+  <ResearchProjectDef ParentName="PRF_AnimalStationResearch">
+    <defName>PRF_AnimalStations</defName>
+    <!-- Translators: Research label for the first tier of animal station technology, shown in the research tree. -->
+    <label>animal stations I</label>
+    <baseCost>1200</baseCost>
+    <!-- Translators: Appears on the research description card; explains automatic harvesting of animals with
+         harvestable resources. -->
+    <description>The first tier of animal station technology allows animals with harvestable resources to be harvested automatically.</description>
+    <prerequisites>
+      <li>PRF_CoreTierI</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+  </ResearchProjectDef>
+
+  <!--========= Animal Stations II =========-->
+  <ResearchProjectDef ParentName="PRF_AnimalStationResearch">
+    <defName>PRF_AnimalStationsII</defName>
+    <!-- Translators: Label for the second tier of animal station technology, shown in the research tree and
+         discovery letter. -->
+    <label>animal stations II</label>
+    <baseCost>1500</baseCost>
+    <!-- Translators: Description explaining that tier II expands animal gathering, slaughtering, and breeding
+         control; appears under the research project info card. -->
+    <description>The second tier of animal station technology allows for more animal gathering and automated animal slaughtering and breeding control.</description>
+    <prerequisites>
+      <li>PRF_AnimalStations</li>
+      <li>PRF_CoreTierII</li>
+    </prerequisites>
+    <researchViewX>6</researchViewX>
+  </ResearchProjectDef>
+
+  <!--========= Animal Stations III =========-->
+  <ResearchProjectDef ParentName="PRF_AnimalStationResearch">
+    <defName>PRF_AnimalStationsIII</defName>
+    <!-- Translators: Label for the third tier of animal stations, displayed in the research tree. -->
+    <label>animal stations III</label>
+    <baseCost>2000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <!-- Translators: Description noting that tier III further improves automated animal collection and
+         population management; shown on the research page. -->
+    <description>The third tier of animal station technology allows for more and better automated animal gathering and control.</description>
+    <prerequisites>
+      <li>PRF_AnimalStationsII</li>
+    </prerequisites>
+    <researchViewX>8</researchViewX>
+  </ResearchProjectDef>
+</Defs>

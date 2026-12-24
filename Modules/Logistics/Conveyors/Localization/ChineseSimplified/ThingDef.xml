@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--======================================= Conveyor normal ===============================================-->
+    <PRF_Conveyor_Simple_I.label>传送带</PRF_Conveyor_Simple_I.label>
+    <PRF_Conveyor_Simple_I.description>把它放在你想拿的方向。
+将物品放在最上面. (可以使用划分物品和自动机床。)
+带式输送机通过垂直方向相邻连接.</PRF_Conveyor_Simple_I.description>
+
+  <!--======================================= Conveyor wall ===============================================-->
+    <PRF_Conveyor_Wall_I.label>壁式输送带</PRF_Conveyor_Wall_I.label>
+    <PRF_Conveyor_Wall_I.description>把它放在你想拿的方向。(放在墙上)
+将物品放在最上面. (可以使用划分物品和自动机床。)
+带式输送机通过垂直方向相邻连接.</PRF_Conveyor_Wall_I.description>
+
+  <!--======================================= Conveyor underground ===============================================-->
+    <PRF_Conveyor_UG_I.label>地下传送带</PRF_Conveyor_UG_I.label>
+    <PRF_Conveyor_UG_I.description>地下带式输送机在地下室搬运物品.
+下皮带输送机不能按原样在地面上移动物品.
+连接到地下输送机的入口和出口并使用.</PRF_Conveyor_UG_I.description>
+
+
+  <!--======================================= Conveyor floor connector to underground ===============================================-->
+    <PRF_Conveyor_Connector_To_UG.label>地下传送带入口</PRF_Conveyor_Connector_To_UG.label>
+    <PRF_Conveyor_Connector_To_UG.description>连接地面皮带输送机和地下输送机.
+它是地下输送机的入口.</PRF_Conveyor_Connector_To_UG.description>
+
+  <!--======================================= Conveyor underground connector to floor ===============================================-->
+    <PRF_Conveyor_Connector_To_Floor.label>地下传送带出口</PRF_Conveyor_Connector_To_Floor.label>
+    <PRF_Conveyor_Connector_To_Floor.description>连接地面皮带输送机和地下输送机.
+它是地下输送机的出口.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Simple_II.label>快速传送带</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>改进型传送带，速度是标准传送带的 {beltSpeed} 倍。可将物品卸入储存设施、储存区或空地。\n让一段传送带从侧面接入另一段即可转弯。</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>高速传送带</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>先进传送带，速度是标准传送带的 {beltSpeed} 倍、快速传送带的 {fastBeltSpeed} 倍。可将物品卸入储存设施、储存区或空地。\n让一段传送带从侧面接入另一段即可转弯。</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Splitter_I.label>传送带分流器</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>使用简单 AI 按筛选条件将传送带上的物品送往不同方向。没有筛选条件时直接分流。设置中的方向表示输出端，必须启用才能使用。</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>地下分流器</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>安装在地下的传送带分流器，工作方式与地面分流器相同，但不占用地面空间。</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>壁内分流器</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>嵌在墙壁中的传送带分流器，可连接地面传送带，工作方式与标准分流器相同。</PRF_Conveyor_Splitter_Wall.description></LanguageData>

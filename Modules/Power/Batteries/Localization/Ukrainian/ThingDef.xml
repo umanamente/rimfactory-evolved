@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>акумулятор 4 кВт·д</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Внутрішній акумулятор, що займає одну клітинку. Зберігає {efficiency} енергії, що надходить під час зарядки.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>акумулятор 16 кВт·д</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Двоклітинний резерв для коротких відключень живлення. Під час зарядки зберігає {efficiency} енергії, що надходить. Встановіть його під дахом.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>акумулятор 64 кВт·д</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Затиснутий чотириклітинний акумулятор для зовнішніх мереж. Під час зарядки зберігає {efficiency} енергії, що надходить, і все одно може розпастися.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>акумулятор 256 кВт·д</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Влагостійкий резерв для великих фабрик. Заряджається без втрат конверсії і не містить частин, що піддаються поломці.</PRF_256k_Battery.description>
+</LanguageData>

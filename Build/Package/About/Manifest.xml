@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Manifest>
+  <version>0.0.0</version>
+  <dependencies>
+    <li>brrainz.harmony</li>
+  </dependencies>
+  <incompatibleWith>
+    <li>spdskatr.projectrimfactory</li>
+    <li>zymex.prf.lite</li>
+  </incompatibleWith>
+  <loadBefore>
+    <li>aRandomKiwi.PowerPP</li>
+    <li>prf.materials</li>
+  </loadBefore>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>UnlimitedHugs.HugsLib</li>
+    <li>historic.IndustrialRollers</li>
+    <li>essecoisa.Floored</li>
+    <li>oskarpotocki.vanillafactionsexpanded.core</li>
+  </loadAfter>
+</Manifest>

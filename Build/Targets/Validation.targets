@@ -1,0 +1,12 @@
+<Project>
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../Packager/Packager.csproj"
+                      ReferenceOutputAssembly="false" Private="false" OutputItemType="PackagerAssembly"
+                      GlobalPropertiesToRemove="OutputPath;MachineModOutput;PathMap" />
+  </ItemGroup>
+  <Target Name="ValidateModules" BeforeTargets="CoreCompile" DependsOnTargets="ResolveProjectReferences"
+          Condition="'$(DesignTimeBuild)' != 'true'">
+    <WriteLinesToFile File="$(IntermediateOutputPath)module-compile.txt" Lines="@(Compile->'%(FullPath)')" Overwrite="true" />
+    <Exec Command="dotnet &quot;@(PackagerAssembly)&quot; validate &quot;$(RepositoryRoot)&quot; &quot;$(IntermediateOutputPath)module-compile.txt&quot;" />
+  </Target>
+</Project>

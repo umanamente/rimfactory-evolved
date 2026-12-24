@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BasicDrones.label>peruslennokkien tiedot</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>Ensimmäiset ohjattomat ajoneuvot rakennettiin ensimmäisen maailmansodan aikana. Nämä varhaiset mallit laukaisivat katapultilla tai lentivät radio-ohjauksella. Monet asiat ovat muuttuneet siitä lähtien, ja lennokkeja käytetään nyt yleisempien tehtävien suorittamiseen. \nTämä asettaa lennokkien perustason tasolle 10.</PRF_BasicDrones.description>
+  <PRF_ImprovedDrones.label>parannettu lennokkilämmitys</PRF_ImprovedDrones.label>
+  <PRF_ImprovedDrones.description>Lisäparannukset lennokkeille mahdollistavat useampien lennokkien käytön ja suuremman hallinnan tehtävissä, joita ne voivat suorittaa. \nTämä asettaa lennokkien perustason tasolle 15.</PRF_ImprovedDrones.description>
+  <PRF_AdvancedDrones.label>edistyneet lennokki-ikkuna</PRF_AdvancedDrones.label>
+  <PRF_AdvancedDrones.description>Täydellisesti aerodynaamiset korkean tehon moottorit ja tekoäly ovat luoneet täydellisen tasapainoisen superlennokin, joka suorittaa tehtävät paremmin kuin useimmat ihmiset koskaan pystyisivät. \nTämä asettaa lennokkien perustason tasolle 20.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>Tietoa: Lennokkeja on nyt taso 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Sinulla on nyt perusosaaminen lennokkeista ja voit aloittaa niiden hyödyntämisen erilaisiin tehtäviin. \nTämä asettaa minkä tahansa lennokin perustason tasolle 10. \nEllei tiettyjen lennokkiasemien asetuksia ole määritelty.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>Tietoa: Lennokkeja on nyt taso 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Olet parantanut lennokkisi moottoreilla ja akulla, joten ne suorittavat tehtäviä entistä tehokkaammin. \nTämä asettaa minkä tahansa lennokin perustason tasolle 15. \nEllei tiettyjen lennokkiasemien asetuksia ole määritelty.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>Tietoa: Lennokkeja on nyt taso 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Olet parantanut lennokkisi edistyneillä tekoälyyksiköillä, mikä antaa niiden suorittaa tehtäviä paremmin kuin useimmat ihmiset. \nTämä asettaa minkä tahansa lennokin perustason tasolle 20. \nEllei tiettyjen lennokkiasemien asetuksia ole määritelty.</PRF_AdvancedDrones.discoveredLetterText>
+</LanguageData>

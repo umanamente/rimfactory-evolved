@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--  Apparel  -->
+  <RecipeDef>
+    <defName>PRF_Recycle_Apparel</defName>
+    <!-- Translators: Label for recycling apparel back into raw materials, shown on the recipe card and in bill
+         lists. -->
+    <label>recycle apparel</label>
+    <!-- Translators: Description stating that apparel is returned to its component resources; appears under the
+         recipe label. -->
+    <description>Recycle apparel back into raw resources.</description>
+    <!-- Translators: Job string displayed while a pawn recycles clothing items during this recipe. -->
+    <jobString>Recycling apparel.</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <specialProducts>
+      <li>Smelted</li>
+    </specialProducts>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>PRF_Recycler</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <!--  Weapon  -->
+  <RecipeDef>
+    <defName>PRF_Recycle_Weapon</defName>
+    <!-- Translators: Used in the build menu and bill creation for recycling weapons into raw materials. -->
+    <label>recycle weapon</label>
+    <!-- Translators: Appears on the recipe info card, explaining that weapons are returned to base resources. -->
+    <description>Recycle weapons back into raw resources.</description>
+    <!-- Translators: Shown as the ongoing job string when a colonist smelts a weapon. -->
+    <jobString>Smelting weapon.</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <specialProducts>
+      <li>Smelted</li>
+    </specialProducts>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>PRF_Recycler</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <!--  Destroy Stone Chunks  -->
+  <RecipeDef>
+    <defName>PRF_Destroy_Chunks</defName>
+    <!-- Translators: Label for a recipe that crushes stone chunks into dust, shown on the recipe card and in
+         bill lists. -->
+    <label>destroy stone chunks</label>
+    <!-- Translators: Description explaining that unwanted stone chunks are crushed to dust; appears under the
+         recipe label. -->
+    <description>Crush unwanted stone chunks to dust in order to completely destroy them.</description>
+    <!-- Translators: Job string displayed while a pawn is crushing stone chunks during this recipe. -->
+    <jobString>Chrushing.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <requiredGiverWorkType>Hauling</requiredGiverWorkType>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>StoneChunks</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>StoneChunks</li>
+      </categories>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!--  Destroy Art  -->
+  <!-- <RecipeDef>
+    <defName>PRF_Destroy_Art</defName>
+    <label>destroy art</label>
+    <description>Destroy art!</description>
+    <jobString>Breaking art.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <requiredGiverWorkType>Hauling</requiredGiverWorkType>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>BuildingsArt</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>BuildingsArt</li>
+      </categories>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>PRF_Recycler</li>
+    </recipeUsers>
+  </RecipeDef> -->
+
+  <!--  Destroy ANYTHING -->
+  <RecipeDef>
+    <defName>PRF_Destroy_Anything</defName>
+    <!-- Translators: Label for a recipe that destroys any item, shown on the recipe card and in bill lists. -->
+    <label>destroy anything</label>
+    <!-- Translators: Description warning that filters should be set to avoid destroying valuable items; appears
+         under the recipe label. -->
+    <description>Destroy anything. This will remove any unwanted stuff quickly.\nSet filters before running this bill or your pawns will melt all your expensive stuff.</description>
+    <!-- Translators: Job string displayed while a pawn pulverizes items during this destroy‑anything recipe. -->
+    <jobString>Pulverizing stuff.</jobString>
+    <workAmount>75</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+    <autoStripCorpses>false</autoStripCorpses>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Foods</li>
+            <li>MeatRaw</li>
+            <li>PlantFoodRaw</li>
+            <li>AnimalProductRaw</li>
+            <li>Manufactured</li>
+            <li>Leathers</li>
+            <li>ResourcesRaw</li>
+            <li>Items</li>
+            <li>NeurotrainersPsycast</li>
+            <li>BodyParts</li>
+            <li>Buildings</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Foods</li>
+        <li>MeatRaw</li>
+        <li>PlantFoodRaw</li>
+        <li>AnimalProductRaw</li>
+        <li>Manufactured</li>
+        <li>Leathers</li>
+        <li>ResourcesRaw</li>
+        <li>Items</li>
+        <li>NeurotrainersPsycast</li>
+        <li>BodyParts</li>
+        <li>Buildings</li>
+      </categories>
+      <disallowedThingDefs MayRequire="Ludeon.RimWorld.Biotech">
+        <li MayRequire="Ludeon.RimWorld.Biotech">Wastepack</li>
+      </disallowedThingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>
+
+

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!--================================ Storage ==============================-->
+  <!-- Translators: Short description of a small wooden storage crate used in the game. -->
+  <PRF_WoodCrate_I_HelpText>A small wooden storage crate.</PRF_WoodCrate_I_HelpText>
+  <!-- Translators: Description of a larger wooden storage crate, indicating increased capacity. -->
+  <PRF_WoodCrate_II_HelpText>A larger wooden storage crate.</PRF_WoodCrate_II_HelpText>
+  <!-- Translators: Short description of a small steel storage crate for higher durability or capacity. -->
+  <PRF_SteelCrate_I_HelpText>A small steel storage crate.</PRF_SteelCrate_I_HelpText>
+  <!-- Translators: Description of a larger steel storage crate, implying greater storage space. -->
+  <PRF_SteelCrate_II_HelpText>A larger steel storage crate.</PRF_SteelCrate_II_HelpText></LanguageData>

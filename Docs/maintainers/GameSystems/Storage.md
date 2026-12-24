@@ -1,0 +1,47 @@
+# Storage systems
+
+## Digital storage units
+
+[Building_MassStorageUnit](../../../Modules/Storage/StorageUnits/Code/Buildings/Building_MassStorageUnit.cs) is a normal storage building with many stacks in one cell. Items stay spawned on the map, so vanilla counting, filters and hauling still see them.
+
+1. An item enters through a colonist, a port or a machine.
+2. The unit moves it to the central cell and merges it with partial stacks from [StorageStackIndex](../../../Modules/Storage/Shared/Code/Logic/StorageStackIndex.cs).
+3. An item that is reserved or cannot merge yet waits in a list and is checked again.
+4. The unit registers its cells with `PRFMapComponent`, which hides item labels and selection.
+
+The limit counts stacks, not item units. Input is refused when the stacks reach the limit, but merging can still add units.
+
+[Building_ColdStorage](../../../Modules/Storage/StorageUnits/Code/Buildings/Building_ColdStorage.cs) works differently. The archival unit removes stored items from the map and keeps them in its own `ThingOwner`. They are saved deeply, do not tick with the map and are not visible to vanilla searches. Use a port to reach them.
+
+Code that handles both must go through `ILinkableStorageParent`.
+
+## Ports
+
+[Building_StorageUnitIOBase](../../../Modules/Storage/Ports/Code/Buildings/Building_StorageUnitIOBase.cs) links one map cell to a storage unit.
+
+| Mode | Behavior |
+|---|---|
+| Output | Keeps an allowed stack on its cell. A minimum and maximum set the amount |
+| Input | Moves allowed items from its cell into storage |
+
+The port refreshes periodically and after a relevant change. It saves a reference to the unit. Because a port can load before its unit, the link is completed after spawning. When storage closes or loses power, the port stops its transfer and keeps the item on its cell.
+
+The advanced port also accepts deliveries from colonists and lets machines draw ingredients directly. [RemotePortSearch](../../../Modules/Storage/Ports/Code/Harmony/RemotePortSearch.cs) and the related Harmony patches present stored items at a reachable port. A machine reads the same stock through `MachineStock`. The wall pusher is a one-way port that places an item in front of itself.
+
+## Crates and chutes
+
+[Building_Crate](../../../Modules/Storage/Crates/Code/Building_Crate.cs) extends the storage unit with a small limit. [Building_ItemSlide](../../../Modules/Storage/ItemSlides/Code/Building_ItemSlide.cs) extends the crate. Each tick it offers its first free stack to the building or cell in front. Deconstructing a powered unit follows the `destroyContainsItems` value of its Def. The mod setting changes that value for digital storage.
+
+## Storage tab
+
+The Items tab groups thousands of stacks for display. [StockIndex](../../../Modules/Storage/Shared/Code/UI/StockIndex.cs) prepares the data and [StockLayout](../../../Modules/Storage/Shared/Code/UI/StockLayout.cs) decides which rows are drawn. Only visible rows are drawn.
+
+## Tests
+
+| Behavior | Test |
+|---|---|
+| Stack index and merging | [StorageStackIndexTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackIndexTests.cs), [StorageStackMergerTests](../../../Modules/Storage/Shared/Tests/Performance/StorageStackMergerTests.cs) |
+| Port choice | [PortChoiceTests](../../../Modules/Storage/Ports/Tests/Performance/PortChoiceTests.cs) |
+| Quantity limits | [Digital storage quantity limits](../Testing/Integration.md#digital-storage-quantity-limits) |
+| Reachability | [Remote port reachability](../Testing/Integration.md#remote-port-reachability) |
+| Placement and cancel | [Mass storage placement](../Testing/Integration.md#mass-storage-placement) |

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>Бойня</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Автоматически забивает лишних животных с учётом заданной численности стада. Выдаёт целые туши в выбранную клетку. Бумалопы, бумкрысы и другие взрывоопасные животные взрываются внутри бойни. После этого ей нужен ремонт. Особые эффекты при гибели указаны в настройках забоя.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>Бойня «Засов» T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Автоматически забивает лишних животных с учётом заданной численности стада. Выдаёт целые туши в выбранную клетку. Бронированная камера удерживает взрывы и токсичные облака внутри. Проверьте настройки забоя. Неизвестные эффекты при гибели могут обойти защиту.</PRF_Slaughterhouse_II.description>
+</LanguageData>

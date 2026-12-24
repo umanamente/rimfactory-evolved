@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>розширена бійня</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Автоматично вбиває надлишкові тварини відповідно до ваших лімітів стада і доставляє цілі туші у вибраний вихід. Вибухові тварини, такі як боомолпи та боомарти, детонують всередині машини, пошкоджуючи її й вимушуючи ремонт. Перевірте ефекти смерті в налаштуваннях бійні.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>збройована бійня Т2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Автоматично вбиває надлишкові тварини відповідно до ваших лімітів стада і доставляє цілі туші у вибраний вихід. Захищена камера фіксує вибухи та токсичні хмари під час обробки. Перевірте налаштування бійні для незнайомих ефектів, які можуть обійти захист.</PRF_Slaughterhouse_II.description>
+</LanguageData>

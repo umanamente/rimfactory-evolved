@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>量子裝置</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>研究 Insanity 技術所需的裝置，使研究速度提高 75%。需安裝在高科技研究臺附近，耗電量較大。每個研究臺只能連接一臺量子裝置。</PRFQuantumComputer.description>
+  <PaperclipFactory.label>能量凝縮器</PaperclipFactory.label>
+  <PaperclipFactory.description>將輸入的任意原材料（包括金屬、植物或尸體）凝縮成 EMC 的機器。</PaperclipFactory.description>
+  <AtomicReconstructor.label>原子重構器</AtomicReconstructor.label>
+  <AtomicReconstructor.description>將能量立方體（EMC）轉換回原材料。以藍圖資料庫的方式將 EMC 重群組為原始資源。</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>巨型電容器</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>可儲存 100 萬瓦日能量的電池。效率 100%，且防水。</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>六角電容器</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>采用六角電芯、可儲存 1600 萬瓦日能量的電池。效率 100%，且防水。</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>迴紋針列印機</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>專門複製迴紋針用的機器。 每天存儲的迴紋針數量會原儲存量的5％成長。 任何更動迴紋針列印機的操作都會破壞所有存儲的迴紋針.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>迴紋針</Paperclip.label>
+  <Paperclip.description>重量僅為1克的小金屬物體。迴紋針是原子和分子重組的理想中間資源。</Paperclip.description>
+  <PRFComputronium.label>超級計算機</PRFComputronium.label>
+  <PRFComputronium.description>一種電子集群，能夠每秒執行並行浮點運算的多個運算。它本身不包含AI，可能是為了容納超級人工智能而設計的。</PRFComputronium.description>
+  <PRFXComposite.label>X-複合塊</PRFXComposite.label>
+  <PRFXComposite.description>非常漂亮和柔軟的材料.</PRFXComposite.description>
+  <PRFYComposite.label>Y-複合塊</PRFYComposite.label>
+  <PRFYComposite.description>非常堅固的材料。它的生命力是彈藥的四倍。由Y-複合塊製成的武器可大大減少裝彈時間.</PRFYComposite.description>
+  <PRFZComposite.label>Z-複合塊</PRFZComposite.label>
+  <PRFZComposite.description>在適當的條件下幾乎可以具有任何新興屬性的奇特材料。功能如木材，金屬，石材或織物。它很堅韌，但容易彎曲，鋒利，但易於塑造.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>揮發性物質</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>此項不能用作材料。它用於製造計量學。它非常易揮發，以至於24小時後會崩解.</PRFVolatiteChunk.description>
+  <PRF_EmcPowerGenerator.label>EMC 發電機</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>消耗 EMC 發電。必須手動補充燃料。</PRF_EmcPowerGenerator.description>
+</LanguageData>

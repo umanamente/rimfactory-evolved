@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+	<RecipeDef Name="PRF_MiningWork" Abstract="True">
+		<workSkill>Mining</workSkill>
+		<workAmount>655</workAmount>
+		<effectWorking>Smith</effectWorking>
+		<efficiencyStat>MiningSpeed</efficiencyStat>
+		<workSkillLearnFactor>0.25</workSkillLearnFactor>
+	</RecipeDef>
+
+	<!--============ stones ===============-->
+	<RecipeDef ParentName="PRF_MiningWork">
+		<defName>PRF_Excavate_Granite</defName>
+		<!-- Translators: Used in the mining bill UI; indicates a pawn will excavate granite from a stone chunk. -->
+		<label>mine granite</label>
+		<!-- Translators: Displayed on the recipe card for the granite excavation bill; explains that the action
+		     extracts granite. -->
+		<description>Mining granite.</description>
+		<!-- Translators: Shown as the ongoing job description while a pawn is actively mining granite. -->
+		<jobString>Mining granite.</jobString>
+		<products>
+			<ChunkGranite>1</ChunkGranite>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="PRF_MiningWork">
+		<defName>PRF_Excavate_Sandstone</defName>
+		<!-- Translators: Bill label indicating sandstone extraction from a stone chunk. -->
+		<label>mine sandstone</label>
+		<!-- Translators: Card description for sandstone mining, summarizing the action. -->
+		<description>Mining sandstone.</description>
+		<!-- Translators: Ongoing job text while a pawn mines sandstone. -->
+		<jobString>Mining sandstone.</jobString>
+		<products>
+			<ChunkSandstone>1</ChunkSandstone>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="PRF_MiningWork">
+		<defName>PRF_Excavate_Limestone</defName>
+		<!-- Translators: Shows up in the build menu and bill list when selecting limestone extraction. -->
+		<label>mine limestone</label>
+		<!-- Translators: Appears on the recipe card for limestone mining, describing the process. -->
+		<description>Mining limestone.</description>
+		<!-- Translators: Displayed during the active limestone mining job. -->
+		<jobString>Mining limestone.</jobString>
+		<products>
+			<ChunkLimestone>1</ChunkLimestone>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="PRF_MiningWork">
+		<defName>PRF_Excavate_Slate</defName>
+		<!-- Translators: Label for slate excavation in bills and menus. -->
+		<label>mine slate</label>
+		<!-- Translators: Description on the recipe card explaining slate mining. -->
+		<description>Mining slate.</description>
+		<!-- Translators: Job string shown during active slate mining. -->
+		<jobString>Mining slate.</jobString>
+		<products>
+			<ChunkSlate>1</ChunkSlate>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="PRF_MiningWork">
+		<defName>PRF_Excavate_Marble</defName>
+		<!-- Translators: Used in the bill UI to denote marble excavation from stone chunks. -->
+		<label>mine marble</label>
+		<!-- Translators: Recipe card text explaining that the pawn will mine marble. -->
+		<description>Mining marble.</description>
+		<!-- Translators: Job string shown while a pawn is actively mining marble. -->
+		<jobString>Mining marble.</jobString>
+		<products>
+			<ChunkMarble>1</ChunkMarble>
+		</products>
+	</RecipeDef>
+
+</Defs>

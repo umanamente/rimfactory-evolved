@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CaretakerDroneStation.label>station de drones de garde</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Une station pouvant accueillir jusqu’à 20 drones capables de transporter des objets, nettoyer, actionner des interrupteurs et éteindre des incendies. Consomme beaucoup d’électricité. En général, votre colonie n’a besoin que de 1 station de ce type.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>station de drones de construction</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Une station pouvant accueillir jusqu’à 20 drones capables de miner et construire. Consomme beaucoup d’électricité. En général, votre colonie n’a besoin que de 1 station de ce type.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>collecteur de plantes sauvages</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Une station pouvant accueillir jusqu’à 20 drones capables de abattre des arbres et couper des plantes. Consomme beaucoup d’électricité. En général, votre colonie n’a besoin que de 1 station de ce type.</GrowingDroneStation.description>
+  <WarDroneStation.label>station d’assistance de combat</WarDroneStation.label>
+  <WarDroneStation.description>Une station remplie de drones prêts à aider vos colons en cas de panique. Ils ne peuvent pas combattre mais aident à éteindre les incendies, ravitailler les mortiers et, grâce à des correctifs, peuvent secourir ou capturer les pions tombés.</WarDroneStation.description>
+</LanguageData>

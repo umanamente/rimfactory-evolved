@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--============================== Smart Puller / vacuum Hopper ==============================-->
+  <ThingDef ParentName="PRF_BuildingBase">
+    <defName>PRF_SmartHopper</defName>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- Translators: Label used in the build menu and on the building’s info card; denotes a hopper that
+         intelligently gathers items. -->
+    <label>smart hopper</label>
+    <!-- Translators: Description shown when inspecting the smart hopper, detailing its selective gathering
+         behavior and belt interaction. -->
+    <description>An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. This device is unrelated to a nutrient dispenser hopper and does not interface with a nutrient dispenser.</description>
+    <thingClass>ProjectRimFactory.SAL3.Things.Building_SmartHopper</thingClass>
+    <uiIconPath>Storage/MagneticHopperIcon</uiIconPath>
+    <uiIconScale>0.7</uiIconScale>
+    <graphicData>
+      <texPath>Storage/vacuum</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <damageData>
+        <rect>(0.05,0.1,0.9,0.9)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>70</pathCost>
+    <building>
+	  <isHopper>true</isHopper>
+      <fixedStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power boost -->
+      <li>ProjectRimFactory.SAL3.Things.ITab_SmartHopper</li>
+    </inspectorTabs>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <WorkToBuild>450</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>1475</MarketValue>
+      <Flammability>1.0</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <!-- Costlist for lite
+        <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    -->
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <!-- Either specialDisplayRadius or CompProperties_PowerWorkSetting -->
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>1~1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>5~10</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.CircleRange</rangeType>
+      </li>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+    </comps>
+    <tickerType>Normal</tickerType>
+    <rotatable>true</rotatable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <staticSunShadowHeight>0.3</staticSunShadowHeight>
+    <surfaceType>Item</surfaceType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <!-- <specialDisplayRadius>5</specialDisplayRadius> -->    <!--A.K.A. Search radius-->
+    <researchPrerequisites>
+      <li>PRF_BeltsIII</li>
+    </researchPrerequisites>
+  </ThingDef></Defs>

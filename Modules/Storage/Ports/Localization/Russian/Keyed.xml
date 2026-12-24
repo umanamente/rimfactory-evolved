@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>Подключите порт к складу, выберите направление «На склад» или «Со склада», при необходимости задайте фильтр предметов и ограничения выдачи.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода. Если подключение к RimFridge не сработало, проверьте настройки и попробуйте переключить режим между приёмом и выгрузкой.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Настройки вывода...</PRFIOOutputSettings>
+  <PRFIOMode>I/O режим</PRFIOMode>
+  <PRFIOInput>Ввод</PRFIOInput>
+  <PRFIOOutput>Вывод</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>Когда включено, порт ввода-вывода вернет выведенный предмет в грузовую платформу, если предмет имеет размер меньше X. Он также будет принимать предметы только в том случае, если количество предметов на складе превышает минимальное.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Когда включено, порт ввода-вывода прекратит принимать предметы, если стак заполнен, или размер стака больше или равен X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Maximum>Текущий максимум: {0}</IOPort_Maximum>
+  <IOPort_Minimum>Текущий минимум: {0}</IOPort_Minimum>
+  <RFE_PortPawnIntake>Принимать доставку</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>Пешки могут сдавать груз через этот порт, если он ближе выбранного хранилища. Приоритет, фильтр и доступ задаются в хранилище. Выдача предметов продолжается одновременно с приёмом.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Снабжать автоматы</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Разрешить автоматам, в зону забора которых попадает этот порт, брать незарезервированные предметы прямо из подключённого хранилища. Колонисты могут пользоваться портом одновременно с автоматами.</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Access>Доступ поселенцев</RFE_Ports_Access>
+  <RFE_Ports_Back>Назад</RFE_Ports_Back>
+  <RFE_Ports_Choose>Настроить подключённые порты</RFE_Ports_Choose>
+  <RFE_Ports_Close>Закрыть</RFE_Ports_Close>
+  <RFE_Ports_Compatible>Подходят</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>Подключённые порты</RFE_Ports_Connected>
+  <RFE_Ports_Count>Порты</RFE_Ports_Count>
+  <RFE_Ports_Current>Подключён</RFE_Ports_Current>
+  <RFE_Ports_Direct>Выберите склад на карте или из списка</RFE_Ports_Direct>
+  <RFE_Ports_Edit>Переименовать</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>Для всех</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>Можно изменить</RFE_Ports_Editable>
+  <RFE_Ports_Empty>Подключённых портов пока нет</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Фильтр предметов</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>Только выдача со склада</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>Направление</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>Запрещать предметы после выдачи</RFE_Ports_Forbid>
+  <RFE_Ports_From>Со склада</RFE_Ports_From>
+  <RFE_Ports_High>Макс.</RFE_Ports_High>
+  <RFE_Ports_Hint>Изменятся только выбранные настройки</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>Введите допустимое число. Минимум не может превышать максимум.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>Параметры выдачи</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>Сменят склад</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>Мин.</RFE_Ports_Low>
+  <RFE_Ports_Map>Выберите склад из списка или на карте</RFE_Ports_Map>
+  <RFE_Ports_MapOver>Нажмите, чтобы выбрать</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>Без связи</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>Подходящих складов нет</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Подключено</RFE_Ports_Now>
+  <RFE_Ports_OutOf>из</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>Выбор склада</RFE_Ports_Picker>
+  <RFE_Ports_Port>Порт</RFE_Ports_Port>
+  <RFE_Ports_PortTip>Выберите склад на карте или в списке и настройте направление для выделенных портов.</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>Порты</RFE_Ports_Ports>
+  <RFE_Ports_Preview>Предпросмотр</RFE_Ports_Preview>
+  <RFE_Ports_Search>Поиск склада</RFE_Ports_Search>
+  <RFE_Ports_Shared>Разные склады</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Реорганизовать</RFE_Ports_Sort>
+  <RFE_Ports_Store>Склад</RFE_Ports_Store>
+  <RFE_Ports_StoreTip>Настройте склад и подключённые к нему порты.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Сменят склад</RFE_Ports_Switch>
+  <RFE_Ports_To>На склад</RFE_Ports_To>
+  <RFE_Ports_Unchanged>Без изменений</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>Отвязать</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>Разные</RFE_Ports_Varies>
+  <RFE_Ports_Planned>Чертёж</RFE_Ports_Planned>
+  <RFE_Ports_Building>Строится</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>Продвинутый порт</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>Толкатель</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>Холодильный порт</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>Ожидает строительства склада</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Порты подключатся после постройки</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>По запросу</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>Приём от колонистов и доступ машин</RFE_Ports_Smart>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Slaughterhouse SettingTab -->
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>설정</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>도축 대상 설정</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>체크된 가축의 개체수를 관리합니다.</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>각별한 동물을 도축 대상에 포함시킵니다.</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>임신한 동물을 도축 대상에 포합시킵니다.</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>훈련된 동물을 도축 대상에 포함시킵니다.</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>도축하지 않고 유지할 {0} {1}의 개체수를 입력해주세요.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>나이, 성별, 가축 수 등 지정한 조건에 따라 동물을 자동 도축합니다. 분쇄기 및 축산물 채취기와 함께 사용하여 축산을 자동화하세요.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>도축</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>사망 시 효과</RFE.Slaughter.Effect>
+  <RFE.Slaughter.Blast>폭발</RFE.Slaughter.Blast>
+  <RFE.Slaughter.ChanceBlast>폭발 가능</RFE.Slaughter.ChanceBlast>
+  <RFE.Slaughter.Gas>독성 구름</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>물품 드롭</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>분열</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>사체 없음</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Unknown>? 알 수 없음</RFE.Slaughter.Unknown>
+  <RFE.Slaughter.UnknownTip>모드가 알려지지 않은 사망 효과를 추가합니다. 도축실에서 막지 못할 수 있습니다. 도축을 허용하기 전에 확인하세요.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — 알 수 없는 사망 효과. 장갑 도축실에서도 위험할 수 있습니다.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>장갑 도축실이 폭발을 가두어 피해와 화재를 방지합니다.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>도축장에서 폭발이 발생해 시설이 고장 나고 주변 물체와 동물을 위험에 빠뜨립니다.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>도축실이 독성 가스를 가둡니다.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>도축장에서 독성 가스가 퍼집니다.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>동물이 추가 물품을 떨어뜨릴 수 있습니다. 모드의 드롭 확률이 그대로 적용됩니다.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>이 동물이 죽으면 새로운 생물이 나타날 수 있습니다.</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>이 효과는 사체를 파괴할 수 있습니다. 도축장에서 사체가 나오지 않을 수 있습니다.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

@@ -1,0 +1,18 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Chute</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Chute.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Chute.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2901</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Chute</defName>
+    <shaderPath>Map/RFE_Chute</shaderPath>
+  </ShaderTypeDef>
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Destroy_Anything.label>distruggi tutto</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Distruggi tutto. Rimuove rapidamente qualsiasi oggetto indesiderato.\nImposta i filtri prima di eseguire questo ordine o i tuoi coloni faranno sciogliere tutti i tuoi articoli costosi.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Schiacciamento degli oggetti</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>distruggi pezzi di pietra</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Frantuma i pezzi di pietra indesiderati in polvere per distruggerli completamente.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Frantumazione</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>ricicla abbigliamento</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>Ricicla l'abbigliamento tornando alle materie prime.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Riciclo dell'abbigliamento</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>ricicla arma</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Ricicla le armi tornando alle materie prime.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Fusione dell'arma</PRF_Recycle_Weapon.jobString>
+</LanguageData>

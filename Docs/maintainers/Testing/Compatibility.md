@@ -1,0 +1,46 @@
+# RimWorld 1.7 compatibility matrix
+
+From the repository root on Windows, use .NET 10, the game and Harmony for 1.7. Each invocation builds a private copy of the mod and two observers. Run the baseline alone, select several profiles, or omit `--profile` to request the full matrix.
+
+Use `--compat-language` with any compatibility profile to check the selected language in the isolated game. Supported values are `English`, `Russian`, `ChineseSimplified`, `ChineseTraditional`, `Korean`, `PortugueseBrazilian`, `Ukrainian`, `Italian`, `Finnish`, `French`, `German`, `Spanish`, and `SpanishLatin`. The observer verifies loaded English-source keys in the active Evolved folders and records applied DefInjected paths, including unresolved and inactive fields, in `localization.json`.
+
+```powershell
+dotnet run --project Tests/Runner -c Release -- --compatibility --profile core
+dotnet run --project Tests/Runner -c Release -- --compatibility --mod-dir $revived --profile revived-first --profile revived-last --profile switch
+dotnet run --project Tests/Runner -c Release -- --compatibility --mod-dir $revived --mod-dir $drones --profile drones --profile migrate-drones
+dotnet run --project Tests/Runner -c Release -- --compatibility --mod-dir $revived --mod-dir $drones --mod-dir $materials --mod-dir $insanity --mod-dir $fridge --mod-dir $lite
+dotnet run --project Tests/Runner -c Release -- --help
+```
+
+Each variable represents the path to **one trusted runtime mod folder** containing `About/About.xml`. External code runs locally with the game's permissions. Supply only the packages you want to test. The runner never synchronizes subscriptions, fetches packages, edits installed mods or searches personal saves. It reads the explicitly named packages, Core, the requested local expansions and Harmony. Use `--game`, `--harmony`, `--timeout` (per process), `--package` and `--dll-sha256` as for the [other machine tests](Integration.md). A supplied Revived folder must match the [pinned runtime](Migration.md). Use unmodified add-ons and clean copies without Git metadata.
+
+The runner stages one private game per invocation. Each trial uses a fresh data folder and a new headless process, except that a requested switch reuses the same data folder in a second process. Installed inactive providers remain visible to the manager. The game saves and reloads only generated test colonies. Game copies are disposable. All evidence stays under `artifacts/machine-tests/<run-id>/`.
+
+## Profiles
+
+| Names | Checks |
+|---|---|
+| `menu`, `core` | Normal menu, including inactive providers when supplied. The Core map has no active expansions. It checks research, one S.A.L. order, save, load and logistics. |
+| `royalty`, `ideology`, `biotech`, `odyssey`, `anomaly`, `rbo`, `four-dlc`, `five-dlc` | Individual expansions, Royalty + Biotech + Odyssey, the four excluding Anomaly, or all five. Biotech checks the recycling recipe and production on polluted terrain. Odyssey checks aquaculture and moves a loaded DSU via the game's gravship generation and placement routines on one map. It verifies stack locations, quantities and index thresholds before departure, after landing and after reload. Flight planning, world travel and piloting are outside this test. |
+| `revived-first`, `revived-last`, `lite-first`, `lite-last`, `triple` | Conflict folder and assembly, zero Evolved ThingDefs, port provider, translated modal, pause and save guards, accept/cancel behavior. The Lite rows require a real package. |
+| `switch`, `switch-dlc`, `cancel`, `short-write`, `cli`, `autoload`, `guard-addon` | Revived removal, with and without the RBO expansions, mod-list cancellation, truncated write and rollback, command-line mod list, developer autostart on a copy of a generated Revived save, and refusal with Drones. The observer invokes the dialog handler twice and intercepts the game's restart request. The launcher checks the one byte-identical backup, remaining ID order and expansions, then starts the same profile with a fresh PID. This exercises the handler and persisted result. Physical button input and OS/Steam relaunch are outside this test. |
+| `fixture-lite-first`, `fixture-lite-last`, `fixture-triple`, `fixture-xml` | Synthetic package-ID and XML contracts. Lite fixtures use a single marker Def and run only in the absence of real Lite. XML probes cover legacy requirements, `MayRequire`, `MayRequireAnyOf`, explicit Evolved branches and early `LoadFolders` selection including `IfModActiveAll`. |
+| `localization-addons` | Menu-only check of translations loaded from Drones, Insanity, Aquaculture and Biotech. Use with `--compat-language`. |
+| `drones`, `materials`, `insanity`, `addons` | Effective dependency provider and in-memory reversal followed by the game's sort command. A separate profile loads the declared order. Four Drones stations clean dirt, mine steel, cut a tree and deliver eight gold. Materials makes ten mixed plastic and five sand. Insanity fuses ten X, ten Y and a chunk of volatite into forty Z. The combined row runs all three on one map. |
+| `migrate-drones`, `migrate-materials`, `migrate-insanity` | Direct transfer with one unchanged add-on. Revived creates a colony with queued orders. Independent Revived and Evolved processes load identical copies. Compare tick, persistent IDs, bills, research and resources at entry and after production. See also the [two-restart migration suite](Migration.md). |
+| `rimatomics`, `rtfuse` | Rimatomics helper, registered nuclear work type and autonomous hauling within the default radius, or RT Fuse circuit breaker and conditional shader Def. These tests do not operate a nuclear plant or inspect rendered shaders. |
+| `rimfridge`, `pickup`, `haul-guard`, `construction`, `recipes` | RimFridge, Pick Up And Haul, Haul Loop Guard, Smarter Construction and Materials. Each runs the same S01–S04 logistics contract as Core. RimFridge compares rot on a powered port and at ambient temperature. |
+| `fridge-pickup`, `work-fridge`, `construction-fridge`, `recipes-fridge` | Pair the relevant mod with RimFridge and repeat logistics and the cold start. |
+
+The [profile table](../../../Tests/Runner/Matrix.cs) contains the exact package IDs. A passing presence check only establishes the tested behavior. The production fixture uses unlimited power, pre-completed research and a fixed quick-test setup. S.A.L. must turn one granite chunk into 20 granite blocks after reload. The deadline is 4,000 ticks, 6,000 with drones or 14,000 with Insanity. S01–S04 run on a separate map with their own power network, actual haulers, reservation checks and resource accounting including carried items and inventory. Their vanilla job expectations can flag a changed driver. Inspect the trace before attributing that change to lost cargo.
+
+## Results
+
+Open `summary.md` and `result.json` first. `manifest.json` records file hashes, package fingerprints and versions where declared. `folders.json` lists 1.7 selection rules, matching requested profiles and unused directories. Rule matches predict activation. Each successful observation in `runtime.json` records the actual PID, save folder, order, roots, loaded folders, assemblies, hashes, provider and missing dependencies. Read `menu.json`, `factory.json` or `game-result.json` alongside the process logs. A switched profile preserves the first observation with the `before-` prefix.
+
+* `PASS` means all checks for that profile passed. A conflict row passes when the guard behaves correctly. Keep the conflicting packages disabled in ordinary play.
+* `LIMITED` means the requested checks passed with a game-version warning. Exit code 0 permits both successful statuses.
+* `FAIL` and `TIMEOUT` return 1, including game errors even when production succeeded. Inspect the failed stage and its control before assigning the cause.
+* `NOT_TESTED` marks missing inputs or an inapplicable synthetic case. Incomplete coverage without failures returns 2, as does a setup error. Missing packages never count as passing. A real Lite profile cannot pass through a synthetic marker.
+
+Repeat a profile by supplying the same inputs and selecting its name. Compare package fingerprints and the actual DLL hashes. Preserve all failed runs and repeat evidence. The suite makes no compatibility claim for absent packages, RimWorld 1.6 or personal mod lists.

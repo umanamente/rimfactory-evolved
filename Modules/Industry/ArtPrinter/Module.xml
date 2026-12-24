@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.ArtPrinter">
+  <Map From="Graphics/Textures/ArtPrinter.png" To="Textures/Industry/ArtPrinter.png" />
+  <Map From="Graphics/Textures/PrinterIcon.png" To="Textures/Industry/Machines/PrinterIcon.png" />
+</Module>

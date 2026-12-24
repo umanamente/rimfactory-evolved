@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>RFE_TransitSprite</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_TransitSprite.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_TransitSprite.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2902</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_TransitSprite</defName>
+    <shaderPath>Map/RFE_TransitSprite</shaderPath>
+  </ShaderTypeDef>
+</Defs>

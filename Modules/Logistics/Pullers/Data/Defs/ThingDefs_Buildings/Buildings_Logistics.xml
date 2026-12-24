@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--====== Other DropDown Groups ======-->
+
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_PullersGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+
+  <!--======================================= ===  PULLERS === ===============================================-->
+  <!--======================================= ================ ===============================================-->
+  <!--======================================= Item Puller base ===============================================-->
+  <ThingDef Name="PRF_Puller_Base" ParentName="PRF_BuildingBase" Abstract="true">
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <thingClass>ProjectRimFactory.AutoMachineTool.Building_ItemPuller</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Never</tickerType>
+    <uiIconScale>0.7</uiIconScale>
+    <designatorDropdown>PRF_PullersGroup</designatorDropdown>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <!--Costlist for lite
+        <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+    </costList>
+    -->
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>20</Mass>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <minifiedDef>MinifiedThing</minifiedDef>    <!-- Sets if a item should be moveable vanilla reinstall/uninstall -->
+    <size>(1,1)</size>
+    <fillPercent>0.5</fillPercent>
+    <passability>Standable</passability>
+    <rotatable>true</rotatable>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>false</shortCircuitInRain>
+        <basePowerConsumption>160</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>1~10</floatrange_SpeedFactor>
+        <powerPerStepSpeed>20</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>0~0</floatrange_Range>
+        <powerPerStepRange>0</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_Filter</li>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>
+      <li>ProjectRimFactory.Common.ITab_ProductionSettings</li>
+    </inspectorTabs>
+    <researchPrerequisites>
+      <li>PRF_BeltsIII</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>ProjectRimFactory.AutoMachineTool.PlaceWorker_PullerCellsHilight</li>
+      <li>ProjectRimFactory.PlaceWorker_Arrow</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <!--======================================= Growzone Puller ===============================================-->
+  <ThingDef ParentName="PRF_Puller_Base">
+    <defName>PRF_GrowzonePuller_I</defName>
+    <thingClass>ProjectRimFactory.AutoMachineTool.Building_HarvestPuller</thingClass>
+    <uiIconPath>Belts/SproutPullerIcon</uiIconPath>
+    <uiIconScale>0.58</uiIconScale>
+    <uiIconOffset>(0,-0.19)</uiIconOffset>
+    <!-- Translators: Label for a puller that extracts items from adjacent grow zones; shown in the build menu
+         and info card. -->
+    <label>growzone puller</label>
+    <!-- Translators: Info card text noting it must be connected to a grow zone to function properly. -->
+    <description>A specialized puller that will pull from adjacent grow zones. It must be connected to the grow zone to function properly.</description>
+	<disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+	<placeWorkers>
+      <li>ProjectRimFactory.Common.PlaceWorker_GrowZonePuller</li>
+    </placeWorkers>
+    <costList>      <!-- Remove in Lite -->
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <statBases>
+      <MarketValue>597</MarketValue>
+    </statBases>
+    <passability>Impassable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <graphicData>
+      <texPath>Belts/Growzone</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.1,1.1)</drawSize>
+    </graphicData>
+    <comps Inherit="false">
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>false</shortCircuitInRain>
+        <basePowerConsumption>160</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- A pickup takes 48 ticks at the lowest setting. The pulling field needs that long to be seen. -->
+        <floatrange_SpeedFactor>0.25~10</floatrange_SpeedFactor>
+        <powerPerStepSpeed>20</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <floatrange_Range>0~0</floatrange_Range>
+        <powerPerStepRange>0</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>
+      </li>
+    </comps>
+    <building>
+      <fixedStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>Manufactured</li>
+            <li>ResourcesRaw</li>
+            <li>AnimalProductRaw</li>
+            <li>Drugs</li>
+            <li>EggsFertilized</li>
+            <li>EggsUnfertilized</li>
+            <li>Foods</li>
+            <li>Medicine</li>
+            <li>PlantMatter</li>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <specialFiltersToDisallow>
+            <li>AllowRotten</li>            <!-- Disallow rotten by default -->
+          </specialFiltersToDisallow>
+        </filter>
+      </fixedStorageSettings>
+    </building>
+    <modExtensions>
+      <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_Puller">
+        <outputSides>false</outputSides>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Graphic">
+        <graphicDataList>
+          <Working>
+            <graphicData>
+              <texPath>Belts/GrowzoneWorking</texPath>
+              <graphicClass>Graphic_Multi</graphicClass>
+              <drawSize>(1.1,1.1)</drawSize>
+            </graphicData>
+          </Working>
+        </graphicDataList>
+      </li>
+    </modExtensions>
+    <researchPrerequisites Inherit="false">
+      <li>PRF_BeltsII</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!--======================================= Item Puller mkI ===============================================-->
+  <ThingDef ParentName="PRF_Puller_Base">
+    <defName>PRF_SimplePuller_I</defName>
+    <!-- Translators: Label for a basic transfer arm (Mk.I) used to move items between input and output cells;
+         appears in the build menu and info card. -->
+    <label>transfer arm Mk.I</label>
+    <!-- Translators: Description explaining its flexible connections with stockpiles, storage, belts, I/O ports,
+         etc.; shown on the info card. -->
+    <description>A device that pulls items from the input (white cell) and pushes them to the output (yellow cell). Turn it on after setting the filters.\nThis device is very flexible in its connections and works with stockpiles, storage, belts (all versions), I/O, and others.</description>    <!--todo: maybe make a message on spawn if not turned on-->
+    <disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+	<costList>      <!-- Remove in Lite -->
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <statBases>
+      <MarketValue>597</MarketValue>
+    </statBases>
+    <passability>Impassable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <uiIconPath>Transit/Arm1</uiIconPath>
+    <graphicData>
+      <texPath>Transit/Arm1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>true</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <modExtensions Inherit="false">
+      <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_Puller">
+        <outputSides>false</outputSides>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>0.01~0.1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>10</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>0~0</floatrange_Range>
+        <powerPerStepRange>0</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="false">
+      <li>PRF_BeltsII</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!--======================================= Item Puller mkII ===============================================-->
+  <ThingDef ParentName="PRF_Puller_Base">
+    <defName>PRF_SimplePuller_II</defName>
+    <!-- Translators: Label for an upgraded transfer arm (Mk.II) that runs faster; appears in the build menu and
+         info card. -->
+    <label>transfer arm Mk.II</label>
+    <!-- Translators: Info card text noting it pulls from input to output cells at higher speed and is highly
+         flexible. -->
+    <description>An optimized puller that runs at higher speeds. Pulls from input (white cell) to output (yellow cell). Very flexible in its connections.</description>    <!--todo: maybe make a message on spawn if not turned on-->
+    <disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+	<costList>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <!-- costlist for lite
+        <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+      <ComponentSpacer>10</ComponentSpacer>
+    </costList>
+    -->
+    <statBases>
+      <MarketValue>959</MarketValue>
+    </statBases>
+    <passability>Impassable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <uiIconPath>Transit/Arm2</uiIconPath>
+    <graphicData>
+      <texPath>Transit/Arm2</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>true</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_Puller">
+        <outputSides>false</outputSides>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--======================================= Item Angle Puller===============================================-->
+  <ThingDef ParentName="PRF_Puller_Base">
+    <defName>PRF_SimplePuller_II_Side</defName>
+    <!-- Translators: Label for a right‑angle transfer arm (Mk.II); shown in the build menu and info card. -->
+    <label>angled transfer arm Mk.II</label>
+    <!-- Translators: Description indicating its default right‑angle layout and that adjacent input/output cells
+         are chosen after placement; appears on the info card. -->
+    <description>A transfer arm with a right-angle layout by default. Choose adjacent input and output cells after placement.</description>
+    <disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+	<costList>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <!-- costlist for lite
+        <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+    </costList>
+    -->
+    <statBases>
+      <MarketValue>959</MarketValue>
+    </statBases>
+    <passability>Impassable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <researchPrerequisites Inherit="false">
+      <li>PRF_BeltsIII</li>
+    </researchPrerequisites>
+
+    <uiIconPath>Transit/ArmSide</uiIconPath>
+    <graphicData>
+      <texPath>Transit/ArmSide</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>true</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_Puller">
+        <outputSides>true</outputSides>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--======================================= Wall Item Puller ===============================================-->
+  <ThingDef ParentName="PRF_Puller_Base">
+    <defName>PRF_SimplePuller_II_Wall</defName>
+    <!-- Translators: Label for a wall‑mounted transfer arm (Mk.II) that replaces a wall segment; shown in the
+         build menu and info card. -->
+    <label>wall transfer arm Mk.II</label>
+    <!-- Translators: Info card text explaining it pushes items from input to output while being insulated enough
+         for freezers and secure enough for prisons. -->
+    <description>A specialized item puller that functions as a wall, pushing items from input (white cell) to output (yellow cell). The wall puller is insulated enough for use in freezers and secure enough for prisons.</description>
+    <costList>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <!-- costlist for lite
+        <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+    </costList>
+    -->
+    <statBases>
+      <MarketValue>959</MarketValue>
+    </statBases>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <building>
+      <isEdifice>false</isEdifice>
+    </building>
+    <clearBuildingArea>false</clearBuildingArea>
+    <placeWorkers>
+      <li>ProjectRimFactory.AutoMachineTool.PlaceWorker_WallEmbedded</li>
+    </placeWorkers>
+    <uiIconPath>Transit/ArmWall</uiIconPath>
+    <graphicData>
+      <texPath>Transit/ArmWall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>true</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_Puller">
+        <outputSides>false</outputSides>
+      </li>
+    </modExtensions>
+  </ThingDef></Defs>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery_HelpText>Ёмкость 4 кВт·сут. КПД зарядки 50%. Нужна крыша.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>Ёмкость 16 кВт·сут. КПД зарядки 50%. Укройте от дождя обе клетки.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>Ёмкость 64 кВт·сут. КПД зарядки 90%. Можно ставить под открытым небом.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>Ёмкость 256 кВт·сут. КПД зарядки 100%. Защита от дождя и поломок.</PRF_256k_Battery_HelpText></LanguageData>

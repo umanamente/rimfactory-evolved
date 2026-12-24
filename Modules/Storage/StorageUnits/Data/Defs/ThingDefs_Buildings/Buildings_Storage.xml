@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--==================== Dropdown Groups ====================-->
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_StorageGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <!--==================== Base ====================-->
+  <ThingDef Name="PRF_MassStorageBase" ParentName="PRF_BuildingBase" Abstract="True">
+    <thingClass>ProjectRimFactory.Storage.Building_Crate</thingClass>
+    <designatorDropdown>PRF_StorageGroup</designatorDropdown>
+    <uiIconScale>0.7</uiIconScale>
+    <tradeTags>
+      <li>Furniture</li>
+    </tradeTags>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>150</pathCost>
+    <blockWind>true</blockWind>
+    <fillPercent>1.0</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <building>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+          <disallowedCategories>
+            <li>Animals</li>
+            <li>Plants</li>
+          </disallowedCategories>
+        </filter>
+      </fixedStorageSettings>
+    </building>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <surfaceType>Item</surfaceType>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+      <li>ProjectRimFactory.Storage.UI.ITab_Items</li>
+    </inspectorTabs>
+  </ThingDef>
+
+  <!-- Just to make sure if any other mod still use old base -->
+  <ThingDef Name="PRFMassStorageBase" ParentName="PRF_MassStorageBase" Abstract="True">
+  </ThingDef>
+
+  <!--==================== Cargo Platform / Digital Storage Unit / DSU ====================-->
+  <ThingDef ParentName="PRF_MassStorageBase">
+    <defName>PRF_DigitalStorageUnit_I</defName>
+    <!-- Translators: Build‑menu label for a digital storage unit; shows up as the building’s name. -->
+    <label>digital storage unit</label>
+    <!-- Translators: Inspection text explaining default stack limit, power usage per stack, mod‑adjustable
+         capacity, and safety during outages. -->
+    <description>Stores {capacity} stacks and uses {powerPerStack} W per stored stack. The capacity can be changed in the mod settings. Stored items remain safe during a power outage.</description>
+    <designatorDropdown>PRF_IoGroup</designatorDropdown>
+    <uiIconPath>Storage/DigitalIcon</uiIconPath>
+    <uiIconScale>0.95</uiIconScale>
+    <thingClass>ProjectRimFactory.Storage.Building_MassStorageUnitPowered</thingClass>
+    <graphicData>
+      <graphicClass>ProjectRimFactory.Storage.Graphic_StorageUnit</graphicClass>
+      <texPath>Storage/CargoPlatform</texPath>
+      <drawSize>(3,4)</drawSize>
+      <damageData>
+		<rect>(0.0,0,2.9,2.9)</rect>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <Mass>50</Mass>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>5000</WorkToBuild>
+      <MarketValue>10880</MarketValue>
+      <Flammability>0.05</Flammability>
+      <Beauty>0.5</Beauty>
+    </statBases>
+    <building>
+      <storageGroupTag>RFE_DigitalStorage</storageGroupTag>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <defaultStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>Manufactured</li>
+            <li>ResourcesRaw</li>
+            <li>Items</li>
+            <li>BuildingsArt</li>
+            <li>Weapons</li>
+            <li>Apparel</li>
+            <li>BodyParts</li>
+          </categories>
+          <specialFiltersToDisallow>
+            <li>AllowRotten</li>            <!-- Disallow rotten by default -->
+          </specialFiltersToDisallow>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <size>(3,3)</size>
+    <pathCost>150</pathCost>
+    <costList>
+      <Steel>300</Steel>
+      <Gold>50</Gold>
+      <Uranium>20</Uranium>
+      <Plasteel>100</Plasteel>
+      <ComponentIndustrial>100</ComponentIndustrial>
+      <ComponentSpacer>15</ComponentSpacer>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <tickerType>Normal</tickerType>
+    <researchPrerequisites>
+      <li>PRF_StorageIO</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="ProjectRimFactory.Storage.CompProperties_StorageDisplay"><kind>Digital</kind></li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>0</basePowerConsumption>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable"/>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_CanUseStorageIOPorts"/>
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_Crate">
+        <limit>768</limit>
+        <destroyContainsItems>true</destroyContainsItems>
+        <hideItems>true</hideItems>
+        <forbidPawnAccess>false</forbidPawnAccess>
+        <hideRightClickMenus>true</hideRightClickMenus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--==================== Archival Storage Unit ====================-->
+  <ThingDef ParentName="PRF_BuildingBase">
+    <thingClass>ProjectRimFactory.Storage.Building_ColdStoragePowered</thingClass>
+	<defName>PRF_ColdStorageUnit_I</defName>
+    <!-- Translators: Label for an archival storage unit, displayed in build menu and info card. -->
+    <label>archival storage unit</label>
+    <!-- Translators: Description detailing large capacity (10 000 stacks), power consumption, outage safety, and
+         colonist I/O port access. -->
+    <description>Stores up to {capacity} stacks and uses {powerPerStack} W per stored stack. Stored items remain safe during a power outage. Colonists use I/O ports to access items in the archive.</description>
+    <designatorDropdown>PRF_IoGroup</designatorDropdown>
+    <uiIconPath>Storage/ArchiveIcon</uiIconPath>
+    <uiIconScale>0.95</uiIconScale>
+    <tradeTags>
+      <li>Furniture</li>
+    </tradeTags>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <fillPercent>1.0</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <rotatable>false</rotatable>
+    <canOverlapZones>false</canOverlapZones>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <surfaceType>Item</surfaceType>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+      <li>ProjectRimFactory.Storage.UI.ITab_Items</li>
+    </inspectorTabs>
+    <graphicData>
+	  <graphicClass>ProjectRimFactory.Storage.Graphic_StorageUnit</graphicClass>
+      <texPath>Storage/ColdStorageUnit</texPath>
+      <drawSize>(3,4)</drawSize>
+      <damageData>
+	  <scratches>
+	  </scratches>
+	  <!-- <rect>(0.1,0,3,2.5)</rect> -->
+		<rect>(0.1,0,2.8,2.8)</rect>
+
+        <cornerTL>Damage/Corner</cornerTL>
+		<cornerBR>Damage/Corner</cornerBR>
+		<cornerBL>Damage/Corner</cornerBL>
+        <!-- <edgeBot>Damage/Edge</edgeBot> -->
+      </damageData>
+
+    </graphicData>
+    <statBases>
+      <Mass>50</Mass>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>5000</WorkToBuild>
+      <MarketValue>10880</MarketValue>
+      <Flammability>0.05</Flammability>
+      <Beauty>0.5</Beauty>
+    </statBases>
+    <building>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <storageGroupTag>RFE_Archive</storageGroupTag>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <defaultStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>Manufactured</li>
+            <li>ResourcesRaw</li>
+            <li>Items</li>
+            <li>BuildingsArt</li>
+            <li>Weapons</li>
+            <li>Apparel</li>
+            <li>BodyParts</li>
+          </categories>
+          <specialFiltersToDisallow>
+            <li>AllowRotten</li>            <!-- Disallow rotten by default -->
+          </specialFiltersToDisallow>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <size>(3,3)</size>
+    <pathCost>150</pathCost>
+    <costList>
+      <Steel>300</Steel>
+      <Gold>50</Gold>
+      <Uranium>20</Uranium>
+      <Plasteel>100</Plasteel>
+      <ComponentIndustrial>90</ComponentIndustrial>
+      <ComponentSpacer>20</ComponentSpacer>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <tickerType>Normal</tickerType>
+    <researchPrerequisites>
+      <li>PRF_StorageIO_II</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="ProjectRimFactory.Storage.CompProperties_StorageDisplay"><kind>Archive</kind></li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>0</basePowerConsumption>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable"/>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_CanUseStorageIOPorts"/>
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_Crate">
+        <limit>10000</limit>
+        <destroyContainsItems>true</destroyContainsItems>
+        <hideItems>true</hideItems>
+        <forbidPawnAccess>false</forbidPawnAccess>
+        <hideRightClickMenus>true</hideRightClickMenus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--============================== I/O Pusher ==============================-->
+  <ThingDef ParentName="PRF_BuildingBase">
+    <defName>PRF_IOPPusher_I</defName>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- Translators: Label for an I/O pusher; appears on the building’s name and in the build menu. -->
+    <label>I/O pusher</label>
+    <!-- Translators: Inspection note describing its function as a direct output port that pushes items into
+         adjacent cells or belts. -->
+    <description>This modified I/O port allows you to push items directly into the next cell, onto a belt, or anywhere else, saving space instead of using a puller.\nMore of an output port than input/output.</description>
+    <thingClass>ProjectRimFactory.Storage.Building_IOPusher</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <uiIconPath>Storage/IO_PusherIcon</uiIconPath>
+    <uiIconScale>0.7</uiIconScale>
+    <designatorDropdown>PRF_IoGroup</designatorDropdown>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <graphicData>
+      <texPath>Storage/IO_Pusher</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <damageData>
+        <rect>(0.05,0.1,0.9,0.9)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>70</pathCost>
+    <building>
+	  <isHopper>true</isHopper>
+      <fixedStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Storage.UI.ITab_IOPortStorage</li>
+      <li>ProjectRimFactory.Storage.UI.ITab_Items</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>ProjectRimFactory.PlaceWorker_Arrow</li>
+      <li>ProjectRimFactory.Storage.PlaceWorker_IOPusherHilight</li>
+    </placeWorkers>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <WorkToBuild>1000</WorkToBuild>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>1956</MarketValue>
+      <Flammability>1.0</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <ComponentSpacer>1</ComponentSpacer>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>350</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>2</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+    </comps>
+    <tickerType>Normal</tickerType>
+    <rotatable>true</rotatable>
+    <staticSunShadowHeight>0.3</staticSunShadowHeight>
+    <surfaceType>Item</surfaceType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <researchPrerequisites>
+      <li>PRF_StorageIO_II</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Storage.DefModExtension_StorageUnitIOPortColor">
+        <inColor>(144, 222, 255, 255)</inColor>
+        <outColor>(215, 169, 72, 255)</outColor>
+      </li>
+    </modExtensions>
+  </ThingDef></Defs>

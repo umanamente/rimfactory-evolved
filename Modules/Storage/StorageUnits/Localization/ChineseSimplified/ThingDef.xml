@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <PRF_DigitalStorageUnit_I.label>数字存储单元</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>可容纳 {capacity} 堆物品，每堆耗电 {powerPerStack} 瓦。容量可在模组设置中调整。断电时已存物品不会丢失。</PRF_DigitalStorageUnit_I.description>
+
+
+  <PRF_ColdStorageUnit_I.label>归档存储单元</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>最多容纳 {capacity} 堆物品，每堆耗电 {powerPerStack} 瓦。断电时已存物品不会丢失。殖民者通过 I/O 端口访问归档物品。</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>I/O 推送器</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>改装的 I/O 端口，可将物品直接推到相邻一格，例如传送带或地面。无需额外安装提取器，可节省空间。它主要作为输出端口使用。</PRF_IOPPusher_I.description></LanguageData>

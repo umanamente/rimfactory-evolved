@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>жовте бетонне покриття</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Безперервний підлога з пігментованим бетоном. Використовуйте різні кольори, щоб позначити робочі ділянки та проходи.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>чорне бетонне покриття</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Безперервний підлога з пігментованим бетоном. Використовуйте різні кольори, щоб позначити робочі ділянки та проходи.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>темно-сіре бетонне покриття</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Безперервний підлога з пігментованим бетоном. Використовуйте різні кольори, щоб позначити робочі ділянки та проходи.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>біле бетонне покриття</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Безперервний підлога з пігментованим бетоном. Використовуйте різні кольори, щоб позначити робочі ділянки та проходи.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>плитка з смужками вправо</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Чавунна підлога зі жовтими смужками, що піднімаються вправо. Поєднуйте її з протилежним нахилом для позначення кута.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>плитка з смужками вліво</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Чавунна підлога зі жовтими смужками, що піднімаються вліво. Поєднуйте її з протилежним нахилом для позначення кута.</PRF_StripedTileLeft.description>
+</LanguageData>

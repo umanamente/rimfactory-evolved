@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GrowzonePuller_I.label>種植區提取器</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>專門提取相鄰種植區的物品。必須與種植區相接才能運作。</PRF_GrowzonePuller_I.description>
+  <PRF_SimplePuller_I.label>物品提取器 Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>從白色輸入格提取物品並推到黃色輸出格。請先設定篩選條件再啟動。\n可搭配儲存區、儲存設施、各型輸送帶、I/O 連接埠等使用。</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_II.label>物品提取器 Mk.II</PRF_SimplePuller_II.label>
+  <PRF_SimplePuller_II.description>運作更快的改良版提取器。從白色輸入格取出物品，推到黃色輸出格。可連接多種設備。</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II_Side.label>轉角物品提取器</PRF_SimplePuller_II_Side.label>
+  <PRF_SimplePuller_II_Side.description>可將傳送方向轉 90 度的提取器。其餘功能與一般提取器相同，放置後可以切換方向。</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>牆內物品提取器</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>可當作牆壁使用的提取器。從白色輸入格提取物品，推到黃色輸出格。隔熱性足以用於冷凍庫，結構也安全，可用於監獄。</PRF_SimplePuller_II_Wall.description>
+</LanguageData>

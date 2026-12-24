@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>быстрый конвейер</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Улучшенная лента в {beltSpeed} раза быстрее обычной. Выгружает предметы в хранилища, зоны хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>скоростной конвейер</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Передовая лента в {beltSpeed} раза быстрее обычной и в {fastBeltSpeed} раза быстрее скоростной. Выгружает предметы в хранилища, зоны хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>выход подземного конвейера</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Выводит предметы с подземного конвейера на наземный. Если наземной ленты нет, предметы выгружаются на пол.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>вход подземного конвейера</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Соединяет наземный конвейер с подземным и подаёт предметы в тоннель.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>конвейерная лента</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>Промышленная лента перемещает предметы в заданном направлении вместо поселенцев. На конце предметы выгружаются в хранилище, зону хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>поворотный стол конвейера</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Объединяет входящие ленты и распределяет груз по включённым выходам. Для каждого выхода можно задать фильтр и приоритет. При равных приоритетах подходящие выходы чередуются.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>подземный поворотный стол</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Подземный разветвитель работает как наземный, освобождая место на поверхности.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>настенный поворотный стол</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Разветвитель, встроенный в стену. Соединяется с наземными лентами и работает как обычный разветвитель.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>подземная лента</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Перевозит предметы по тоннелю под стенами, машинами и другими лентами без соединения с ними.\nВход и выход нужны только для подключения к наземной ленте.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>настенная лента</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Позволяет перемещать предметы сквозь стены или вдоль них. На конце ленты предметы выгружаются на пол, если там есть место.</PRF_Conveyor_Wall_I.description></LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_SteleAncientConveyor.label>Antikes Förderband</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Eine Steinstele in Form eines antiken Förderbands mit einer Biegung am Boden.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>Pegasus-Flügel</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Eine prächtige Stele, die einen Pegasus beim Aufstieg zeigt. Der obere Teil der Platte folgt dem Umriss seines Flügels.</RFE_StelePegasusWing.description>
+  <RFE_SteleSplitter.label>Verteiler</RFE_SteleSplitter.label>
+  <RFE_SteleSplitter.description>Eine Steinstele in Form eines Förderbandverbinders. Zwei Bänder brechen über dem Splittergehäuse ab.</RFE_SteleSplitter.description>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.label>автоматичні кар’єри</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Створіть будівлі, що видобувають випадкові мінерали та камені з глибоких підземелень. Більшість форм автоматизованого добування привертає увагу комахоподібних істот, тому слід бути обережним.</PRF_AutonomousMining.description>
+
+  <PRF_AutonomousMining.discoveredLetterTitle>Про: Вступ до автономних копальників</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>покращені автоматичні кар'єри</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Створіть більш просунуті авто-копальники, що працюють швидше, але все одно привертають інфестації з тією ж швидкістю.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>глибокі кар'єри ядра</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Побудуйте ще два, досконаліші типи видобувних установок. Одна видобуватиме лише ресурси без каменю, а друга дозволить цілеспрямовано видобувати певні ресурси. Жодна з установок рівня 3 не приваблюватиме комах завдяки передовій технології гасіння вібрацій.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Ви дослідили шнековий бур і відкрили автоматичну видобувну установку рівня 1.\nВона з часом видобуває випадкові предмети та, як і звичайні бури, може спричинити навалу комах.\n\nУстановка рівня 2 працює за тим самим принципом, але швидша й видобуває сталь замість шлаку.\n\nІснує два типи установок рівня 3.\nПерший, як і попередні покоління, здійснює випадковий видобуток рідкісних руд без кам’яних уламків.\nДругий — новий тип установки, де можна точно вказати потрібну руду. Вона видобуватиме переважно цю руду, але іноді траплятимуться мотлох та інші рідкісні руди.\n\nНезбалансований режим видобутку, що відкриває всі руди з модів, можна ввімкнути в налаштуваннях мода.</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>

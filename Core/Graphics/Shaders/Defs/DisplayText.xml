@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_DisplayText</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_DisplayText.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_DisplayText.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <!-- Draw over the screens, respecting the depth of pawns above them. -->
+      <renderQueue>3161</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_DisplayText</defName>
+    <shaderPath>Map/RFE_DisplayText</shaderPath>
+  </ShaderTypeDef>
+</Defs>

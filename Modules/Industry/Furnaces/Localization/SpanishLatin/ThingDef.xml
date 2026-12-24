@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FurnaceI.label>horno de fusor</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Un horno simple de etapa temprana con mínima automatización. Quema ropa no deseada y funde recursos crudos en materiales útiles.\n\nToma automáticamente los materiales de entrada (o basura) dentro de las celdas blancas circundantes al horno - tiene un rango de entrada de una celda - y devuelve (celda amarilla) cualquier metal terminado a una celda que especifiques.\n(Recuerda retirarlos rápido para evitar atascos.)\nUsa madera como combustible para fundir.</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>horno industrial</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>Este segundo, más avanzado, horno es un dispositivo industrial avanzado capaz de quemar y fundir recursos crudos en materiales útiles.\nRequiere tanto combustible como electricidad, aunque es más eficiente que el horno anterior.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>horno avanzado</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Un horno avanzado capaz de quemar cosas y fundir recursos crudos en materiales útiles mucho más rápido que las versiones anteriores.\n\n(Este horno es el mejor y más rápido del Proyecto RimFactory.)\n\nImporta cualquier receta del fusor eléctrico y la crematoria.</PRF_FurnaceIII.description></LanguageData>

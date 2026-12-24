@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Industrial machine appearance/configuration buttons, inspection labels and spare mechanical
+       parts (arm, frame, rotor). -->
+  <!-- Translators: Button label for the Mason machine, used in the industrial machine selection UI. Reference:
+       IndustrialButton.cs. -->
+  <!-- Translators: Short build-menu button for the automated stoneworking/masonry machine PRF_StoneWorks. Mason names the machine’s purpose, not a pawn or Mason as a person’s name. -->
+  <RFE_MasonButton>Mason</RFE_MasonButton>
+  <!-- Translators: Button label for the Shredder (Recycler) machine, shown on the industrial machine toolbar.
+       Reference: IndustrialButton.cs. -->
+  <RFE_RecyclerButton>Shredder</RFE_RecyclerButton>
+  <!-- Translators: Button label for the 3D printer machine, displayed among industrial machine options.
+       Reference: IndustrialButton.cs. -->
+  <RFE_PrinterButton>3D printer</RFE_PrinterButton>
+  <!-- Translators: Button label for the Refinery machine, part of the industrial machine menu. Reference:
+       IndustrialButton.cs. -->
+  <RFE_RefineryButton>Refinery</RFE_RefineryButton>
+  <!-- Translators: Button label for the Parts assembly machine, appearing in the industrial machine list.
+       Reference: IndustrialButton.cs. -->
+  <RFE_PartsButton>Parts</RFE_PartsButton>
+  <!-- Translators: Label for a Robot arm component used in machine construction or inspection panels. Reference:
+       MachineCaption.cs. -->
+  <RFE_PartArm>Robot arm</RFE_PartArm>
+  <!-- Translators: Label indicating a small-sized machine frame component. Reference: MachineCaption.cs. -->
+  <RFE_PartFrameSmall>Small frame</RFE_PartFrameSmall>
+  <!-- Translators: Label indicating a medium-sized machine frame component. Reference: MachineCaption.cs. -->
+  <RFE_PartFrameMedium>Medium frame</RFE_PartFrameMedium>
+  <!-- Translators: Label indicating a large-sized machine frame component. Reference: MachineCaption.cs. -->
+  <RFE_PartFrameLarge>Large frame</RFE_PartFrameLarge>
+  <!-- Translators: Action label to configure shredder lights, shown as a command button on the Recycler.
+       Reference: Recycler.cs. -->
+  <RFE_RotorLights>Shredder lights</RFE_RotorLights>
+  <!-- Translators: Tooltip explaining that the shredder light setting allows choosing colors for each
+       operational state. Reference: Recycler.cs. -->
+  <RFE_RotorLightsDesc>Choose a light color for each state of this shredder.</RFE_RotorLightsDesc>
+  <!-- Translators: Option name representing the shredder's working (active) state in the light color menu.
+       Reference: Recycler.cs. -->
+  <RFE_LightWorking>Working</RFE_LightWorking>
+  <!-- Translators: Option name representing the shredder's idle state in the light color menu. Reference:
+       Recycler.cs. -->
+  <RFE_LightWaiting>Idle</RFE_LightWaiting>
+  <!-- Translators: Option name representing a breakdown state for the shredder lights. Reference: Recycler.cs. -->
+  <RFE_LightFault>Breakdown</RFE_LightFault>
+  <!-- Translators: Color name used for the shredder light when set to amber. -->
+  <RFE_RotorAmber>Amber</RFE_RotorAmber>
+  <!-- Translators: Color name used for the shredder light when set to turquoise (ice). -->
+  <RFE_RotorIce>Turquoise</RFE_RotorIce>
+  <!-- Translators: Color name used for the shredder light when set to red. -->
+  <RFE_RotorRed>Red</RFE_RotorRed>
+  <!-- Translators: Label indicating that the shredder light is turned off. -->
+  <RFE_RotorOff>Off</RFE_RotorOff>
+  <!-- Translators: Label for recycling apparel items, shown in machine captions or recipe lists. Reference:
+       MachineCaption.cs. -->
+  <RFE_RecycleApparel>Apparel</RFE_RecycleApparel>
+  <!-- Translators: Label for recycling weapons, used in machine captions or recipe lists. Reference:
+       MachineCaption.cs. -->
+  <RFE_RecycleWeapon>Weapons</RFE_RecycleWeapon>
+  <!-- Translators: Label for recycling scrap (waste) materials, appearing in machine captions or recipe lists.
+       Reference: MachineCaption.cs. -->
+  <RFE_RecycleWaste>Scrap</RFE_RecycleWaste>
+  <!-- Translators: Label for recycling mechanoid parts, displayed in machine captions or recipe lists.
+       Reference: MachineCaption.cs. -->
+  <RFE_RecycleMech>Mechs</RFE_RecycleMech>
+  <!-- Translators: Label for recycling chunks of material, shown in machine captions or recipe lists. Reference:
+       MachineCaption.cs. -->
+  <RFE_RecycleChunks>Chunks</RFE_RecycleChunks>
+  <!-- Translators: Label indicating a small-sized print output from the 3D printer, used in machine captions.
+       Reference: MachineCaption.cs. -->
+  <!-- Translators: Small sculpture recipe-size caption on the printer. Match vanilla Small sculpture (Make_SculptureSmall), using only the size adjective. -->
+  <RFE_PrintSmall>Small</RFE_PrintSmall>
+  <!-- Translators: Button label indicating the machine will produce a large-sized sculpture. Reference:
+       MachineCaption.cs. -->
+  <!-- Translators: Large sculpture recipe-size caption on the printer, matching vanilla Make_SculptureLarge. This is the intermediate size (Spanish Spain grande, Spanish Latin America mediana), not the grand sculpture. Keep only the size adjective. -->
+  <RFE_PrintLarge>Large</RFE_PrintLarge>
+  <!-- Translators: Button label for creating a grand (extra-large) sculpture. Reference: MachineCaption.cs. -->
+  <!-- Translators: Grand sculpture recipe-size caption on the printer, matching vanilla Make_SculptureGrand. This is the largest size (Spanish Spain enorme, Spanish Latin America grande), not a quality grade. Keep only the size adjective. -->
+  <RFE_PrintGrand>Grand</RFE_PrintGrand>
+  <!-- Translators: Status text shown when the machine is powered and not processing; indicates it is ready for
+       use. Reference: MachineCaption.cs. -->
+  <RFE_MachineIdle>Ready</RFE_MachineIdle>
+  <!-- Translators: Status text displayed when the machine has broken down; signals a fault condition. Reference:
+       MachineCaption.cs. -->
+  <RFE_MachineFault>Fault</RFE_MachineFault>
+</LanguageData>

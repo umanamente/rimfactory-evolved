@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.VanillaCookingExpanded">
+  <Map From="Data/Patches/Vanilla_Cooking_Expanded.xml" To="Patches/Food_Patches/Vanilla_Cooking_Expanded.xml" />
+</Module>

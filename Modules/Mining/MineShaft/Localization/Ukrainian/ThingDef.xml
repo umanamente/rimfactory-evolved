@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MineShaft.label>Шахта</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Ранній вход у шахту, який дозволяє встановити цільове видобування, де персонаж потрапляє в гору і видобуває те, що ви бажаєте. Також має невелику ймовірність знайти рідкісні/сміттєві бонуси під час роботи.\nПовинно розташовуватися у стіні гори для функціонування.</PRF_MineShaft.description>
+</LanguageData>

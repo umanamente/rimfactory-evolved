@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FuelingMachine.label>自动燃料补给器</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>自动补充发电机、火盆和迫击炮等设施的燃料。它会从白色输入格取出燃料，补给黄色输出格上的设施。\n\n适用于带标准补给组件的建筑，也兼容 SoS、CE 等模组中的部分建筑。</PRF_FuelingMachine.description></LanguageData>

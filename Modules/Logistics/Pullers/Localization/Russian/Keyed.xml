@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Включить или отключить извлечение предметов.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Переключить извлечение</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Изменить сторону выгрузки предметов.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Сменить сторону выгрузки</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.NeedToTurnOnPuller>Извлекатель не работает, пока его не включат.</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.TakeForbiddenItems>Забирать запрещённые предметы</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Если включено, извлекатель будет забирать и запрещённые предметы. Со всех забранных предметов запрет снимается автоматически. Настройка задаётся для каждого извлекателя.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsDesc>Если включено, извлекатель берёт по одному предмету за раз. Если выключено, он забирает целые стопки. Настройка задаётся для каждого извлекателя.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Забирать по одному предмету</PRF.Puller.takeSingleItemsHmm>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Выбрать источник фильтра</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Настройте фильтр извлекаемых предметов.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Склад</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF_SimplePuller_I_HelpText>Забирает предметы с лент, из ящиков, цифровых хранилищ, зон, с полок и из умных загрузчиков. Изначально выключен. Настройте фильтр и запустите устройство. По умолчанию оно не выгружает предметы в занятое место или в хранилище, которое их не принимает.\n\nБелые клетки обозначают приём, жёлтая — выгрузку.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Забирает предметы с земли в прилегающей зоне выращивания. Может подобрать урожай до того, как его унесут поселенцы.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Более быстрый извлекатель Mk.II с дополнительными настройками.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>Извлекатель Mk.II, встроенный в стену.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Поворачивает поток предметов на 90 градусов. Белая клетка — приём, жёлтая — выгрузка. После установки можно изменить направление.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>Клетка приёма должна примыкать к зоне выращивания.</PRF_PlaceWorker_GrowZonePuller>
+  <RFE_Extraction_Title>Извлечение</RFE_Extraction_Title>
+  <RFE_Extraction_Tip>Открыть настройки извлечения. Выбрать, будет ли устройство извлекать предметы, сколько предметов оно забирает за раз и может ли забирать запрещённые. Изменения применяются к выделенным устройствам сразу.</RFE_Extraction_Tip>
+  <RFE_Extraction_Work>Работа</RFE_Extraction_Work>
+  <RFE_Extraction_Portion>За один раз</RFE_Extraction_Portion>
+  <RFE_Extraction_Forbidden>Запрещённые</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Off>Выкл.</RFE_Extraction_Off>
+  <RFE_Extraction_On>Вкл.</RFE_Extraction_On>
+  <RFE_Extraction_Single>1 предмет</RFE_Extraction_Single>
+  <RFE_Extraction_Stack>Вся стопка</RFE_Extraction_Stack>
+  <RFE_Extraction_Skip>Пропускать</RFE_Extraction_Skip>
+  <RFE_Extraction_Take>Забирать</RFE_Extraction_Take>
+  <RFE_Extraction_Mixed>Разные</RFE_Extraction_Mixed>
+  <RFE_Extraction_MixedWork>{0} из {1} вкл.</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>При выдаче запрет с предметов снимается.</RFE_Extraction_Unforbid>
+
+  <RFE_Route_Title>Маршрут</RFE_Route_Title>
+  <RFE_Route_MixedTitle>Руки</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>ЛКМ задаёт выход, ПКМ — вход. В режиме «Только ЛКМ» сначала выберите вход, затем выход. Каждый щелчок действует сразу.</RFE_Route_Tip>
+  <RFE_Route_Unavailable>С этой стороны действие недоступно.</RFE_Route_Unavailable>
+  <RFE_Route_Finish>Шаг 2. Выберите выход</RFE_Route_Finish>
+  <RFE_Route_Matched>По портам</RFE_Route_Matched>
+  <RFE_Route_Reversed>Развёрнуто маршрутов</RFE_Route_Reversed>
+  <RFE_Route_NoChange>Нет изменений</RFE_Route_NoChange>
+  <RFE_Route_Floor>Доступная клетка</RFE_Route_Floor>
+  <RFE_Route_Belt>Конвейер</RFE_Route_Belt>
+  <RFE_Route_Storage>Склад</RFE_Route_Storage>
+  <RFE_Route_Source>Порт выхода — забрать груз отсюда</RFE_Route_Source>
+  <RFE_Route_Sink>Порт входа — положить груз сюда</RFE_Route_Sink>
+  <RFE_Route_Wall>Клетка занята</RFE_Route_Wall>
+  <RFE_Route_Offline>Проверьте питание и связь порта со складом.</RFE_Route_Offline>
+  <RFE_Route_Pusher>Выталкиватель недоступен для руки.</RFE_Route_Pusher>
+  <RFE_Route_Edge>За границей карты</RFE_Route_Edge>
+  <RFE_Route_Take>Вход</RFE_Route_Take>
+  <RFE_Route_Put>Выход</RFE_Route_Put>
+  <RFE_Route_All>Все</RFE_Route_All>
+  <RFE_Route_Dual>ЛКМ + ПКМ</RFE_Route_Dual>
+  <RFE_Route_Steps>Только ЛКМ</RFE_Route_Steps>
+  <RFE_Route_RMB>ПКМ</RFE_Route_RMB>
+  <RFE_Route_LMB>ЛКМ</RFE_Route_LMB>
+  <RFE_Route_Grab>Забрать</RFE_Route_Grab>
+  <RFE_Route_Drop>Положить</RFE_Route_Drop>
+  <RFE_Route_LeftAssign>Следующий щелчок ЛКМ</RFE_Route_LeftAssign>
+  <RFE_Route_Mixed>Разные</RFE_Route_Mixed>
+  <RFE_Route_Swap>Обменять</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Поменять местами вход и выход, где можно.</RFE_Route_SwapHint>
+  <RFE_Route_Recommended>Рекомендовано</RFE_Route_Recommended>
+  <RFE_Route_Auto>По портам</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Выбрать порты без неоднозначных вариантов.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>На карте — одна рука. На схеме — вся группа.</RFE_Route_Scope>
+  <RFE_Route_Focus>«Все» вернёт выбор всей группы.</RFE_Route_Focus>
+  <RFE_Route_Hint>Щелчок по клетке сразу меняет маршрут.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>В этом режиме нажимайте ЛКМ.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>Общая клетка. Выберите руку по номеру.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Для всей группы выберите выход на схеме.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>Закончите маршрут выбранной руки.</RFE_Route_Stay>
+  <RFE_Route_Updated>Изменено рук</RFE_Route_Updated>
+</LanguageData>

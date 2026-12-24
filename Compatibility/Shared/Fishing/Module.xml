@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Shared.Fishing">
+  <Load Version="v1.7" Ordinal="3" Folder="Compatibility/Aquaculture" IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

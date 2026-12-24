@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Label for a checkbox that toggles counting item stacks instead of total amounts in the
+       production settings tab. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Count stacks</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <!-- Translators: Tooltip explaining that selecting this option counts individual item stacks rather than
+       summing all items. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Count item stacks instead of the total amount of the given item</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <!-- Translators: Summary line showing total stack count for a storage unit; {0} is the number of stacks.
+       Format arguments: {0} = stack count. Reference: Building_ColdStorage.cs, Building_MassStorageUnit.cs. -->
+  <PRF_TotalStacksNum>Total number of stacks: {0}</PRF_TotalStacksNum>
+  <!-- Translators: Label for the Items tab in storage building UI. Reference: ITab_Items.cs. -->
+  <PRFItemsTab>Items</PRFItemsTab>
+  <!-- Translators: Checkbox label indicating whether a machine respects destination storage filters; {0} is the
+       localized text. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.ObeysStorageFilters>Respect storage filters</PRF.Common.ObeysStorageFilters>
+  <!-- Translators: Tooltip describing filter obedience behavior; explains holding items until a valid
+       destination appears. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.ObeysStorageFiltersDesc>Only output items accepted by the destination filter. Hold products until a valid destination is available.</PRF.Common.ObeysStorageFiltersDesc>
+  <!-- Translators: Message confirming a storage building has been renamed; {0} is the new name. Format
+       arguments: {0} = new building name. Reference: Dialog_RenameColdStorage.cs,
+       Dialog_RenameMassStorageUnit.cs. -->
+  <PRFStorageBuildingGainsName>This storage building is now called {0}.</PRFStorageBuildingGainsName>
+  <!-- Translators: Tab header showing stack and result counts for a storage unit; {0} stacks, {1} results
+       selected. Format arguments: {0} = number of stacks, {1} = selected stack count. Reference:
+       Building_ColdStorage.cs, Building_MassStorageUnit.cs. -->
+  <PRFItemsTabLabel>Stacks: {0} · Results: {1}</PRFItemsTabLabel>
+  <!-- Translators: Header for crate-type storage units showing current/maximum stacks and selected results;
+       placeholders are current count, limit, and selection. Format arguments: {0} = current stack count, {1} =
+       maximum stack limit, {2} = selected stack count. Reference: Building_ColdStoragePowerd.cs,
+       Building_Crate.cs. -->
+  <PRFItemsTabLabel_Crate>Stacks: {0}/{1} · Results: {2}</PRFItemsTabLabel_Crate>
+  <!-- Translators: Message displayed when a storage unit contains no items; used in the Items tab UI. Reference:
+       ITab_Items.cs. -->
+  <PRFItemsTabLabel_Empty>There are currently no items stored.</PRFItemsTabLabel_Empty>
+  <!-- Translators: Button label for renaming a mass storage unit; appears on the rename command button.
+       Reference: Building_ColdStorage.cs, Building_MassStorageUnit.cs. -->
+  <PRFRenameMassStorageUnitLabel>Rename</PRFRenameMassStorageUnitLabel>
+  <!-- Translators: Tooltip explaining the rename action for a mass storage unit; shown next to button 205.
+       Reference: Building_ColdStorage.cs, Building_MassStorageUnit.cs. -->
+  <PRFRenameMassStorageUnitDesc>Rename this building.</PRFRenameMassStorageUnitDesc>
+  <!-- Translators: Label format for displaying stack count of an item in the UI; {0} is the number of stacks.
+       Format arguments: {0} = number of stacks stored. Reference: Building_ColdStorage.cs,
+       Building_MassStorageUnit.cs. -->
+  <PRFMassStorageUIThingLabel>{0} stacks</PRFMassStorageUIThingLabel>
+  <!-- Translators: Displays current stored stacks versus maximum capacity on a crate or storage unit; used in UI
+       labels when the building has a stack limit. Format arguments: {0} = current number of stacks, {1} =
+       maximum stack limit. Reference: Building_ColdStoragePowerd.cs, Building_Crate.cs. -->
+  <PRFCrateUIThingLabel>{0}/{1} stacks</PRFCrateUIThingLabel>
+  <!-- Translators: Button label to select a colonist for mass‑storage operations; appears in context menus of
+       storage units. -->
+  <PRFMassStorageRightClickSelectPawn>Select colonist...</PRFMassStorageRightClickSelectPawn>
+  <!-- Translators: Command button that triggers re‑registration of I/O ports and reorganizes item stacks; shown
+       in the mass‑storage unit’s action menu. Reference: Building_MassStorageUnit.cs. -->
+  <PRFReorganize>Reorganize</PRFReorganize>
+  <!-- Translators: Tooltip explaining what the Reorganize command does—re‑registers I/O ports, reorders and
+       restacks items; appears next to the button or in help text. Reference: Building_MassStorageUnit.cs. -->
+  <PRFReorganize_Desc>Re-register I/O ports, reorganize and re-stack items.</PRFReorganize_Desc>
+  <!-- Translators: Message shown after a successful reorganize operation; displayed as a neutral event
+       notification. Reference: Building_MassStorageUnit.cs, PortLists.cs. -->
+  <PRFReorganize_Message>Reorganize complete.</PRFReorganize_Message>
+  <!-- Translators: Label on a tab or button that shows the building providing items to a machine; used when
+       selecting a bound storage source in the duplicator UI. Reference: ITab_PaperclipDuplicator.cs. -->
+  <PRFBoundStorageBuilding>Item source</PRFBoundStorageBuilding>
+  <!-- Translators: Tooltip line showing EMC stored in the linked storage unit, if any. Format arguments: {0} =
+       EMC amount in storage unit. Reference: Building_PaperclipDuplicator.cs. -->
+  <PaperclipsInStorageUnit>EMC in storage unit: {0}</PaperclipsInStorageUnit>
+  <!-- Translators: Message indicating that no storage unit has been bound to the duplicator, preventing
+       transfers. Reference: Building_PaperclipDuplicator.cs, ITab_PaperclipDuplicator.cs. -->
+  <PRFNoBoundStorageUnit>No bound storage unit.</PRFNoBoundStorageUnit>
+  <!-- Translators: Alert that the currently bound storage unit cannot accept item transfers due to its state.
+       Reference: ITab_PaperclipDuplicator.cs. -->
+  <PRFBoundStorageUnitNotAvailableForIO>Bound storage unit is not available for item transfer.</PRFBoundStorageUnitNotAvailableForIO>
+  <!-- Translators: Storage inventory tab: search/filter, item stacks, individual units, pagination, materials,
+       quality, reservations, available/locked amounts. A stack is a group of identical items in a storage slot. -->
+  <!-- Translators: Tooltip for resizing the inventory tab width by dragging its right edge; double‑click
+       restores default size. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Resize>Drag the right edge to resize. Double-click to restore the default width.</RFE_Stock_Resize>
+  <!-- Translators: Button label selecting all item categories in the filter dropdown. Reference:
+       StockBreakdown.cs. -->
+  <RFE_Stock_All>All</RFE_Stock_All>
+  <!-- Translators: Filter option for items classified as raw materials. -->
+  <RFE_Stock_Materials>Materials</RFE_Stock_Materials>
+  <!-- Translators: Filter option for edible food items. -->
+  <RFE_Stock_Food>Food</RFE_Stock_Food>
+  <!-- Translators: Filter option for manufactured products. -->
+  <RFE_Stock_Products>Products</RFE_Stock_Products>
+  <!-- Translators: Filter option for medical supplies. -->
+  <RFE_Stock_Medical>Medical</RFE_Stock_Medical>
+  <!-- Translators: Filter option for wearable gear. -->
+  <RFE_Stock_Gear>Gear</RFE_Stock_Gear>
+  <!-- Translators: Filter option for miscellaneous items. -->
+  <RFE_Stock_Other>Other</RFE_Stock_Other>
+  <!-- Translators: Label showing the number of distinct item stacks in a storage slot; used in tooltips and
+       status displays. Reference: StockIndex.cs. -->
+  <RFE_Stock_Stacks>Stacks</RFE_Stock_Stacks>
+  <!-- Translators: Header indicating the count of unique item types displayed. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Kinds>Types</RFE_Stock_Kinds>
+  <!-- Translators: {0} units. {0} is the total count of individual items in a stack or group, shown next to
+       stack counts or in tooltips. Reference: ITab_Items.cs, StockBreakdown.cs. -->
+  <RFE_Stock_Units>{0} units</RFE_Stock_Units>
+  <!-- Translators: Available {0}. {0} is the number of units currently available for use (total minus locked),
+       displayed in tooltips. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Available>Available {0}</RFE_Stock_Available>
+  <!-- Translators: Tooltip showing how many units are forbidden (locked) and cannot be used. The placeholder {0}
+       displays the number of locked items. Reference: StockBreakdown.cs, StockIndex.cs. -->
+  <RFE_Stock_Locked>Forbidden {0}</RFE_Stock_Locked>
+  <!-- Translators: Search field label prompting users to search across all inventory items; appears above the
+       filter controls. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Search>Search all items</RFE_Stock_Search>
+  <!-- Translators: Clear button tooltip clearing the current search query in the inventory tab. Reference:
+       ITab_Items.cs. -->
+  <RFE_Stock_ClearSearch>Clear search</RFE_Stock_ClearSearch>
+  <!-- Translators: Dropdown option showing all sub‑categories of a selected item family; used in the family
+       filter menu. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Families>All subcategories</RFE_Stock_Families>
+  <!-- Translators: Sorting preference ordering items by descending quantity. -->
+  <RFE_Stock_Most>Most items first</RFE_Stock_Most>
+  <!-- Translators: Sorting preference ordering items by ascending quantity. -->
+  <RFE_Stock_Least>Fewest items first</RFE_Stock_Least>
+  <!-- Translators: Sorting preference ordering items alphabetically by name. -->
+  <RFE_Stock_Name>By name</RFE_Stock_Name>
+  <!-- Translators: Dropdown label for sorting order, toggling between stack count and other criteria. Reference:
+       ITab_Items.cs. -->
+  <RFE_Stock_StackOrder>Most stacks first</RFE_Stock_StackOrder>
+  <!-- Translators: Toggle button enabling a view that shows only pinned (favorite) items. Reference:
+       ITab_Items.cs. -->
+  <RFE_Stock_Favorites>Pinned items only</RFE_Stock_Favorites>
+  <!-- Translators: Button toggling the grid layout to a compact mode; tooltip indicates current state.
+       Reference: ITab_Items.cs. -->
+  <RFE_Stock_Compact>Compact grid</RFE_Stock_Compact>
+  <!-- Translators: Tooltip indicating that the normal (expanded) name display is active when compact mode is
+       off. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Normal>Show names</RFE_Stock_Normal>
+  <!-- Translators: Pagination control button taking the user to the first page of the inventory list. Reference:
+       ITab_Items.cs. -->
+  <RFE_Stock_First>First page</RFE_Stock_First>
+  <!-- Translators: Button in storage tab pagination: "Last page" label for navigating to the final page of item
+       listings. Reference: ITab_Items.cs. -->
+  <RFE_Stock_Last>Last page</RFE_Stock_Last>
+  <!-- Translators: Button in storage tab pagination: "Previous page" label for moving back one page of items.
+       Reference: ITab_Items.cs. -->
+  <RFE_Stock_Previous>Previous page</RFE_Stock_Previous>
+  <!-- Translators: Button in storage tab pagination: "Next page" label for advancing forward one page of items.
+       Reference: ITab_Items.cs. -->
+  <RFE_Stock_Next>Next page</RFE_Stock_Next>
+  <!-- Translators: Label indicating the current pagination range: "{0}–{1} of {2}" where {0} is the first item
+       index, {1} is the last item index shown, and {2} is the total number of items. Reference: ITab_Items.cs. -->
+  <!-- Translators: Compact pagination/range caption in the storage items grid. {0} is first visible entry, {1} the last visible entry, {2} total entries. The label rectangle is 137 logical UI pixels wide. -->
+  <RFE_Stock_Range>{0}–{1} of {2}</RFE_Stock_Range>
+  <!-- Translators: Toggle button to pin a specific item type in the stock breakdown view; when active, the type
+       remains highlighted across filters. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Pin>Pin this type</RFE_Stock_Pin>
+  <!-- Translators: Toggle button to unpin a previously pinned item type; reverts the pin state in the stock
+       breakdown view. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Unpin>Unpin this type</RFE_Stock_Unpin>
+  <!-- Translators: Button that clears all active search and filter criteria within the storage tab, restoring
+       default visibility of items. Reference: ITab_Items.cs, StockBreakdown.cs. -->
+  <RFE_Stock_Reset>Clear filters</RFE_Stock_Reset>
+  <!-- Translators: Message displayed when no items match current filters; appears in the storage tab or port
+       lists. Reference: ITab_Items.cs, PortLists.cs. -->
+  <RFE_Stock_Empty>No matching items</RFE_Stock_Empty>
+  <!-- Translators: Header label indicating the column for item material classification in the stock breakdown
+       table. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Material>Material</RFE_Stock_Material>
+  <!-- Translators: Header label indicating the column for quality tier classification in the stock breakdown
+       table. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Quality>Quality</RFE_Stock_Quality>
+  <!-- Translators: Filter option representing "All materials"; selects every material type regardless of
+       specific material filter. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_AnyMaterial>All materials</RFE_Stock_AnyMaterial>
+  <!-- Translators: Filter option representing "All qualities"; includes items of any quality tier when filtering
+       by quality. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_AnyQuality>All qualities</RFE_Stock_AnyQuality>
+  <!-- Translators: Filter option representing "All sizes"; displays stacks of any size when filtering by stack
+       size. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_AnySize>All sizes</RFE_Stock_AnySize>
+  <!-- Translators: Dropdown label for access level filter: "Allowed" indicates items permitted in the current
+       context. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Allowed>Allowed</RFE_Stock_Allowed>
+  <!-- Translators: Dropdown label for access level filter: "Forbidden" indicates items prohibited from use or
+       storage. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Forbidden>Forbidden</RFE_Stock_Forbidden>
+  <!-- Translators: Button in stock actions panel that sets an item to be allowed; toggles lock state when
+       clicked. Reference: StockActions.cs. -->
+  <RFE_Stock_Allow>Allow</RFE_Stock_Allow>
+  <!-- Translators: Button in stock actions panel that sets an item to be forbidden; toggles lock state when
+       clicked. Reference: StockActions.cs, PortPanel.cs. -->
+  <RFE_Stock_Forbid>Forbid</RFE_Stock_Forbid>
+  <!-- Translators: Header label for the total quantity column in the stock breakdown view, displayed in blue
+       text. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Total>Total</RFE_Stock_Total>
+  <!-- Translators: Label indicating a stack is full (reaches or exceeds its defined limit) within the stock
+       breakdown table. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Full>Full stacks</RFE_Stock_Full>
+  <!-- Translators: Label indicating a stack is partial (contains fewer items than its maximum capacity).
+       Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Partial>Partial stacks</RFE_Stock_Partial>
+  <!-- Translators: Label indicating an individual item when stack size equals one; used for single-item stacks.
+       Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Single>Individual items</RFE_Stock_Single>
+  <!-- Translators: Button in stock breakdown view that switches to display each instance of an item
+       individually, rather than aggregated stacks. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Instances>Individual items</RFE_Stock_Instances>
+  <!-- Translators: Button in stock breakdown view that switches to display all stacks collectively without
+       expanding individual instances. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_AllStacks>All stacks</RFE_Stock_AllStacks>
+  <!-- Translators: Icon button that collapses expanded details in the stock breakdown or port panel; labeled
+       "Collapse details". Reference: StockBreakdown.cs, PortPanel.cs. -->
+  <RFE_Stock_Close>Collapse details</RFE_Stock_Close>
+  <!-- Translators: Button that returns the user from a detailed stock view back to the main storage tab; width
+       varies with layout. Reference: StockBreakdown.cs, PortLists.cs. -->
+  <RFE_Stock_Back>Back to storage</RFE_Stock_Back>
+  <!-- Translators: Icon or button opening a context menu for colonist orders related to a specific stack.
+       Reference: StockActions.cs. -->
+  <RFE_Stock_Actions>Colonist orders</RFE_Stock_Actions>
+  <!-- Translators: Message shown when no colonist orders are available for the selected stack. Reference:
+       StockActions.cs. -->
+  <RFE_Stock_NoOrders>No available orders</RFE_Stock_NoOrders>
+  <!-- Translators: Action button (or icon) that ejects the entire stack from storage into the world. Reference:
+       StockActions.cs. -->
+  <RFE_Stock_Drop>Eject</RFE_Stock_Drop>
+  <!-- Translators: Error message displayed if the system cannot eject the chosen stack, typically due to
+       placement failure. Reference: StockActions.cs. -->
+  <RFE_Stock_Failed>Unable to eject the selected stack.</RFE_Stock_Failed>
+  <!-- Translators: Error message indicating a return operation failed; suggests checking reservations, filters
+       and free space. Reference: StockActions.cs. -->
+  <RFE_Stock_ReturnFailed>Unable to return the stack. Check reservations, storage filters and available space.</RFE_Stock_ReturnFailed>
+  <!-- Translators: Button that allows the player to undo an ejection action; appears in the ejected‑stack
+       notification panel. Reference: StockActions.cs. -->
+  <RFE_Stock_Undo>Undo</RFE_Stock_Undo>
+  <!-- Translators: Message displayed when a stack has been ejected. The placeholder {0} is replaced by the label
+       of the ejected item. Reference: StockActions.cs. -->
+  <RFE_Stock_Ejected>Ejected {0}</RFE_Stock_Ejected>
+  <!-- Translators: Tooltip or button that reveals all matching items for a material/quality combination; used on
+       the breakdown grid. Reference: StockBreakdown.cs. -->
+  <RFE_Stock_Details>Show matching items</RFE_Stock_Details>
+  <!-- Translators: Tooltip text for the durability bar of an item, showing hit points over maximum. Reference:
+       StockActions.cs. -->
+  <RFE_Stock_Durability>Hit points</RFE_Stock_Durability>
+</LanguageData>

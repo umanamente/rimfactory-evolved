@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="448" height="192" viewBox="0 0 448 192" stroke-linejoin="round" stroke-linecap="round">
+  <title>Mine shaft · rear rim · approach from the north</title>
+  <defs>
+    <linearGradient id="depth" x2="0" y2="1">
+      <stop stop-color="#957044"/><stop offset=".38" stop-color="#50351c"/><stop offset=".86" stop-color="#160f0a"/><stop offset="1" stop-color="#070605"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="#0c0805" stop-opacity="0"/><stop offset="1" stop-color="#060507" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="shadow">
+      <stop stop-color="#100a04"/><stop offset=".19" stop-color="#170a02" stop-opacity=".18"/><stop offset=".5" stop-opacity="0"/><stop offset=".8" stop-color="#170a02" stop-opacity=".18"/><stop offset="1" stop-color="#100a04"/>
+    </linearGradient>
+    <linearGradient id="wood">
+      <stop stop-color="#724015"/><stop offset=".06" stop-color="#b06b1f"/><stop offset=".41" stop-color="#d28c33"/><stop offset=".86" stop-color="#a2611b"/><stop offset="1" stop-color="#5c320a"/>
+    </linearGradient>
+    <linearGradient id="crossbeam" x2="0" y2="1">
+      <stop stop-color="#a36319"/><stop offset=".08" stop-color="#e0a03e"/><stop offset=".53" stop-color="#c58329"/><stop offset=".56" stop-color="#8b5018"/><stop offset="1" stop-color="#563109"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#5d5752"/><stop offset=".54" stop-color="#444444"/><stop offset=".59" stop-color="#343230"/><stop offset="1" stop-color="#171619"/>
+    </linearGradient>
+    <linearGradient id="rail-face" x2="0" y2="1">
+      <stop stop-color="#d5c8b7"/><stop offset=".22" stop-color="#939190"/><stop offset=".55" stop-color="#b6b4b4"/><stop offset=".8" stop-color="#575453"/><stop offset="1" stop-color="#181618"/>
+    </linearGradient>
+    <radialGradient id="amber">
+      <stop stop-color="#ffff86"/><stop offset=".3" stop-color="#fcac0b" stop-opacity=".77"/><stop offset="1" stop-color="#ffa300" stop-opacity="0"/>
+    </radialGradient>
+    <g id="rock-tip" stroke="#454343" stroke-width="1.8">
+      <path d="M77 14 62 18 53 28 46 32 40 45 33 51 22 55 17 69 17 76 10 80 2 91 15 102 22 106 26 116 42 135 46 145 60 161 76 156Z" fill="#8d8d8d"/>
+      <path d="M70 16 61 20 49 32 56 45 66 48Z" fill="#dadada"/>
+      <path d="M21 58 34 51 44 37 52 35 61 44 57 77 44 82 21 95 17 73Z" fill="#bababa"/>
+      <path d="M20 61 34 51 45 37 52 36 54 45 49 57 28 69 18 72Z" fill="#f4f4f4" stroke="none"/>
+      <path d="M44 38 52 36 53 47 42 60 29 68 38 55Z" fill="white" stroke="none"/>
+      <path d="M17 77 30 87 22 104 12 99 3 91 11 81Z" fill="#afafaf"/>
+      <path d="M3 91 12 81 17 79 18 88 14 92Z" fill="#ededed" stroke="none"/>
+      <path d="M22 100 30 84 43 78 56 81 66 100 61 132 46 138 28 119Z" fill="#a3a3a3"/>
+      <path d="M25 98 31 85 43 80 54 82 59 99 47 111Z" fill="#e9e9e9" stroke="none"/>
+      <path d="M25 99 45 113 48 134 42 132 29 117Z" fill="#bcbcbc" stroke="none"/>
+      <path d="M25 99 43 80 57 100 47 112Z" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M46 139 58 130 61 143 58 157Z" fill="#d9d9d9"/>
+    </g>
+    <g id="runner">
+      <path d="M194 10H204L198 138H184Z" fill="#3f3b38" stroke="#170f09" stroke-width="3"/>
+      <path d="M195 10H202L195 137H186Z" fill="url(#rail-face)"/>
+      <path d="M195 12 191 69M196 65 195 81" stroke="#efebe0" stroke-width="1.45" opacity=".9"/>
+    </g>
+    <g id="post">
+      <path d="M99 3H105L129 136H89Z" fill="#4b290d" stroke="#201000" stroke-width="2"/>
+      <path d="M101 68 152 134H129L97 89Z" fill="#794413" stroke="#271503" stroke-width="2"/>
+      <path d="M102 70 148 131H138L100 84Z" fill="#cb8a33"/>
+      <path d="M103 72 143 125" stroke="#f3bb62" stroke-width="1.6"/>
+      <path d="M71 2H102L105 16 97 144 60 162Z" fill="url(#wood)" stroke="#391f06" stroke-width="2.8"/>
+      <path d="M73 4 63 145 76 127 80 51M100 7 95 132" fill="none" stroke="#e1a947" stroke-width="1.7"/>
+      <path d="M88 71 85 118M92 86 90 98M73 110 71 129" stroke="#87450b" stroke-width="1.1"/>
+      <path d="M67 21 84 11 101 24 96 47 84 56 70 47Z" fill="#8f5217" stroke="#643708" stroke-width="1.5"/>
+      <ellipse cx="84" cy="34" rx="25" ry="32" fill="url(#amber)"/>
+      <path d="M72 22Q73 45 84 47 96 46 96 22Z" fill="#ffae15" stroke="#bb5f05" stroke-width="2"/>
+      <ellipse cx="84" cy="36" rx="5.1" ry="7.3" fill="#ffed69"/>
+      <path d="M70 21Q85 -2 98 21 96 27 84 28 73 27 70 21Z" fill="#915514" stroke="#502c07" stroke-width="2"/>
+      <path d="M73 20 82 12 79 23Z" fill="#bb7e32"/>
+      <circle cx="84" cy="11" r="4.5" fill="#594025" stroke="#3e2207" stroke-width="1.5"/>
+      <path d="M82 10 85 9" stroke="#d4a554" stroke-width="2"/>
+    </g>
+    <g id="band">
+      <path d="M133 130H151L150 162 151 191H133L131 162Z" fill="url(#steel)" stroke="#17100b" stroke-width="2.5"/>
+      <path d="M135 132H149M133 162H149" stroke="#98938a" stroke-width="1.6"/>
+      <path d="M135 134 133 161" stroke="#847c70" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <g id="stone">
+    <use xlink:href="#rock-tip"/>
+    <use xlink:href="#rock-tip" transform="translate(448 0) scale(-1 1)"/>
+  </g>
+  <g id="fixed">
+    <path d="M96 21 144 20 166 21 211 18 250 18 308 21 350 20 358 146H90Z" fill="url(#depth)" stroke="#190f07" stroke-width="2.5"/>
+    <path d="M112 23 124 22 129 32 120 42ZM135 25 151 23 155 29 149 38 139 36ZM152 43 159 36 168 42 164 49ZM285 25 298 22 304 31 299 38 289 36ZM309 27 332 21 325 39 318 45ZM290 59 300 45 310 48 305 63ZM141 53 151 52 153 63 145 67Z" fill="#efba73" opacity=".14"/>
+    <path d="M175 34H279L281 58H172ZM171 89H282L286 118H168Z" fill="#352113" stroke="#150d08" stroke-width="2.5"/>
+    <path d="M175 35H278L280 50H174ZM172 90H281L283 108H170Z" fill="#8d5a31" opacity=".65"/>
+    <path d="M176 36H277M173 91H280" stroke="#bc9465" stroke-width="1.7"/>
+    <path d="M100 21H348V140H100Z" fill="url(#shadow)"/>
+    <path d="M102 24H346V140H102Z" fill="url(#fade)"/>
+    <use xlink:href="#runner"/>
+    <use xlink:href="#runner" transform="translate(454 0) scale(-1 1)"/>
+    <use xlink:href="#post"/>
+    <use xlink:href="#post" transform="translate(448 0) scale(-1 1)"/>
+    <path d="M61 161 80 132H368L387 161 383 185 380 188H67L64 185Z" fill="url(#crossbeam)" stroke="#241405" stroke-width="2.6"/>
+    <path d="M65 161 145 162 181 161 229 162 288 161 344 162 383 161" stroke="#ecaf4a" stroke-width="2"/>
+    <path d="M76 148 124 146M69 153 93 152M156 147 181 146 210 148M245 140 286 139M329 149 373 151M192 176 223 174 255 175M346 172 380 171M83 179 110 177" fill="none" stroke="#632f07" stroke-width="1.6" opacity=".46"/>
+    <use xlink:href="#band"/>
+    <use xlink:href="#band" transform="translate(450 0) scale(-1 1)"/>
+  </g>
+</svg>

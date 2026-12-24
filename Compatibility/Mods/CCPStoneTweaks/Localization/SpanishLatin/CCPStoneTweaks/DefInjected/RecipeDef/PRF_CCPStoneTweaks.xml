@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Granite.label>extraer granito azul</PRF_Excavate_Blue_Granite.label>
+  <PRF_Excavate_Blue_Granite.description>Extrayendo granito azul.</PRF_Excavate_Blue_Granite.description>
+  <PRF_Excavate_Blue_Granite.jobString>Extrayendo granito azul.</PRF_Excavate_Blue_Granite.jobString>
+  <PRF_Excavate_Green_Marble.label>extraer mármol verde</PRF_Excavate_Green_Marble.label>
+  <PRF_Excavate_Green_Marble.description>Extrayendo mármol verde.</PRF_Excavate_Green_Marble.description>
+  <PRF_Excavate_Green_Marble.jobString>Extrayendo mármol verde.</PRF_Excavate_Green_Marble.jobString>
+  <PRF_Excavate_Pink_Marble.label>extraer mármol rosa</PRF_Excavate_Pink_Marble.label>
+  <PRF_Excavate_Pink_Marble.description>Extrayendo mármol rosa.</PRF_Excavate_Pink_Marble.description>
+  <PRF_Excavate_Pink_Marble.jobString>Extrayendo mármol rosa.</PRF_Excavate_Pink_Marble.jobString>
+</LanguageData>

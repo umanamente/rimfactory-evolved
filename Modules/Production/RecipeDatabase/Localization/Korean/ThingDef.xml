@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_RecipeDatabase.label>계획서 데이터베이스</PRF_RecipeDatabase.label>
+    <PRF_RecipeDatabase.description>인근 작업대에서 학습한 제작법을 저장합니다. 조립기의 데이터베이스 범위에 다시 설치하여 제작법을 공유하세요. 이동해도 학습한 제작법은 유지되지만 진행 중인 학습은 중단됩니다. 흰색 칸은 가져오기 범위입니다.</PRF_RecipeDatabase.description></LanguageData>

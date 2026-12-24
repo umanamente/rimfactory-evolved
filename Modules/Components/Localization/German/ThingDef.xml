@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RoboticArm.label>Roboterarm</PRF_RoboticArm.label>
+  <PRF_RoboticArm.description>Ein elektrisch betriebener Roboterarm, der für den Bau automatisierter Gebäude erforderlich ist. Kann an der Robotermaschinenschnittstelle gefertigt werden.</PRF_RoboticArm.description>
+  <PRF_ElectronicChip_I.label>Basis‑KI-Chip</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>Eine Tensorverarbeitungs­einheit mit der grundlegendsten KI. Wird für frühe Maschinen und Roboter verwendet.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>Mittelgroßer Maschinenrahmen</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Ein mittelgroßer Maschinenrahmen, der als Basis für komplexere und größere Maschinen dient.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>Kleiner Maschinenrahmen</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Ein kleiner, aber einfacher Maschinenrahmen, der zur Errichtung automatisierter Gebäude eingesetzt wird.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>Fortgeschrittener Maschinenrahmen</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>Die leere Hülle eines fortschrittlichen Automatisierungsgebäudes.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>UAV (verpackt)</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Ein unbemanntes Luftfahrzeug, das einfache Aufgaben erfüllen kann. Muss in einer Drohnenstation installiert werden, um die richtige Programmierung zu erhalten.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>Fortgeschrittenes KI‑Kern</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>Eine fortschrittliche Verarbeitungseinheit mit hochentwickelter KI, die für fortgeschrittene Maschinen und Roboter verwendet wird.</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>Qubit-Prozessor</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>In der Quantencomputing ist ein Qubit oder Quantenzahl das Grundelement quantenmechanischer Information – die quanten­version des klassischen Binärbits, physisch realisiert mit einem zweistufigen Gerät. Ein Qubit ist ein zweistufiges quantenmechanisches System, eines der einfachsten Systeme, die die Eigenheiten der Quantenmechanik zeigen.</PRF_ElectronicChip_III.description>
+
+  <PRF_DataDisk.label>Magnetbandrolle</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Eine Magnetbandrolle. Sie kann laut Angaben 64 Megabyte speichern. Wie primitiv… Wird verwendet, um Rezeptdatenbanken für PRF‑Maschinen zu erstellen.</PRF_DataDisk.description>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.ExtraStoneCupro">
+  <Map From="Data/Patches/Extra_Stone_w_Cupros_Textures.xml" To="Patches/Stone_Patches/Extra_Stone_w_Cupros_Textures.xml" />
+  <Load Version="v1.7" Ordinal="10" Folder="Compatibility/ExtraStoneCupro" IfModActive="Kura.ExtraStoneCupro" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

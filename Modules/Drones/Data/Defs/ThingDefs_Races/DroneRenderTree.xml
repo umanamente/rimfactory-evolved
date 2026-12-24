@@ -1,0 +1,35 @@
+<Defs>
+  <!-- The carried node defers to the airframe for suspended items. -->
+  <PawnRenderTreeDef>
+    <defName>RFE_Drone</defName>
+    <root Class="PawnRenderNodeProperties_Parent">
+      <tagDef>Root</tagDef>
+      <children>
+        <li>
+          <tagDef>Body</tagDef>
+          <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+          <workerClass>ProjectRimFactory.Drones.DroneFlightWorker</workerClass>
+          <children>
+            <li>
+              <workerClass>PawnRenderNodeWorker_OverlayWounds</workerClass>
+              <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+              <baseLayer>3</baseLayer>
+              <useGraphic>false</useGraphic>
+              <overlayLayer>Body</overlayLayer>
+            </li>
+            <li>
+              <workerClass>PawnRenderNodeWorker_OverlayFirefoam</workerClass>
+              <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+              <baseLayer>5</baseLayer>
+              <useGraphic>false</useGraphic>
+              <overlayLayer>Body</overlayLayer>
+            </li>
+          </children>
+        </li>
+        <li Class="PawnRenderNodeProperties_Carried">
+          <workerClass>ProjectRimFactory.Drones.DroneCargoWorker</workerClass>
+        </li>
+      </children>
+    </root>
+  </PawnRenderTreeDef>
+</Defs>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I_HelpText>Das Digitallager (DSU) sammelt gelagerte Gegenstände auf seinem mittleren Feld. Die Standardkapazität beträgt 768 Stapel und kann in den Mod-Einstellungen geändert werden.\n\nVerwende das Suchfeld im Gegenstandsreiter, um gelagerte Gegenstände zu finden. Klicke einen Gegenstand mit der rechten Maustaste an, um die verfügbaren Aktionen anzuzeigen. Die Schaltfläche für Kolonistenzugriff legt fest, ob Kolonisten Gegenstände direkt handhaben dürfen oder E/A-Ports verwenden müssen.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Erweiterte Lagerfarben</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Öffnen Sie den vollständigen Editor, um RGB-Werte anzupassen, einzelne Kassetten und Blöcke zu färben, Kühlungs­effekte zu gestalten und das Aussehen zu kopieren. Wenn er deaktiviert ist, wählen Sie eine Farbe für alle Inhalte. Der Moduswechsel behält vorhandene Farben bei.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Lagerfarbe</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Wählen Sie eine Farbe für alle Inhalte der Lagereinheit. Aktivieren Sie den erweiterten Editor in den Mod‑Einstellungen für weitere Optionen.</RFE_DisplayColorTip>
+  <RFE_DisplayBlue>Blau</RFE_DisplayBlue>
+  <RFE_DisplaySky>Himmelblau</RFE_DisplaySky>
+  <RFE_DisplayMint>Minze</RFE_DisplayMint>
+  <RFE_DisplayGreen>Grün</RFE_DisplayGreen>
+  <RFE_DisplayAmber>Bernstein</RFE_DisplayAmber>
+  <RFE_DisplayCoral>Koralle</RFE_DisplayCoral>
+  <RFE_DisplayPink>Pink</RFE_DisplayPink>
+  <RFE_DisplayLilac>Flieder</RFE_DisplayLilac>
+  <RFE_DisplayWhite>Weiß</RFE_DisplayWhite>
+  <RFE_DisplayTitle>Lageraussehen</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Farben und visuelle Effekte anpassen. Kopieren oder einfügen des Aussehens einer Lagereinheit desselben Typs.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Alle Slots</RFE_DisplayAll>
+  <RFE_DisplayPixels>Pixel</RFE_DisplayPixels>
+  <RFE_DisplayBrick>Block {0}</RFE_DisplayBrick>
+  <RFE_DisplayCassette>Kassette {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>Mehrere Farben</RFE_DisplayMixed>
+  <RFE_DisplayFrost>Fensterfrost</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Eiszapfen</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Rücklicht</RFE_DisplayLight>
+  <RFE_DisplayCopy>Kopieren</RFE_DisplayCopy>
+  <RFE_DisplayPaste>Einfügen</RFE_DisplayPaste>
+  <RFE_DisplayReset>Standardwerte</RFE_DisplayReset>
+  <RFE_DisplayCopied>Lageraussehen kopiert.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Farben und Effekte von einer Lagereinheit desselben Typs einfügen. Filter und Inhalte bleiben unverändert.</RFE_DisplayPasteTip>
+</LanguageData>

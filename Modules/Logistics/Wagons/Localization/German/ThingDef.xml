@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonPlatform.label>Bauwagen</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Ein manuell betriebenes mobiles Lager. Setze Lagertargets oder lasse den Wagen nahegelegene Baumaterialien für Transporter auswählen.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>Baukurier</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Ein kompakter Bauwagen, der Lieferungen von mehreren verknüpften digitalen Lagern empfangen kann. Kann Projekte automatisch ansteuern.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>Baukarawane</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Eine erweiterte Bauwagen mit längerer Karosserie und einem zweiten Gelenk bei Aufrüstung. Unterstützt automatische Entsendung und kabellose Versorgung.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>Wagenaufwertung</RFE_WagonService.label>
+  <RFE_WagonService.description>Liefer hier Komponenten, um das ausgewählte Modul auf einen geparkten Bauwagen zu installieren.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>Wagen in Transit</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Mobiles Lager im Transport. Der Laderaum wird wieder verfügbar, sobald der Wagen parkt.</RFE_WagonTransit.description>
+</LanguageData>

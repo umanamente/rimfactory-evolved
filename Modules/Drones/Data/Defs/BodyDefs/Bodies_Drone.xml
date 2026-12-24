@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <BodyDef>
+    <defName>PRFDrone</defName>
+    <!-- Translators: An anatomical definition for robot drones, used by the health/body-part display. Drone
+         refers to an unmanned working robot. -->
+    <label>drone</label>
+    <corePart>
+      <def>MechanicalThorax</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>MechanicalNeck</def>
+          <coverage>0.10</coverage>
+          <height>Top</height>
+          <parts>
+            <li>
+              <def>MechanicalHead</def>
+              <coverage>0.80</coverage>
+              <groups>
+                <li>HeadAttackTool</li>
+              </groups>
+              <parts>
+                <li>
+                  <def>ArtificialBrain</def>
+                  <coverage>0.10</coverage>
+                  <depth>Inside</depth>
+                </li>
+                <li>
+                  <def>SightSensor</def>
+                  <!-- Translators: Name of the left visual sensor component attached to the drone’s head,
+                       appears in body part lists. -->
+                  <customLabel>left sight sensor</customLabel>
+                  <coverage>0.13</coverage>
+                </li>
+                <li>
+                  <def>SightSensor</def>
+                  <!-- Translators: Right visual sensor component name for the drone’s head, used in body part
+                       displays. -->
+                  <customLabel>right sight sensor</customLabel>
+                  <coverage>0.13</coverage>
+                </li>
+                <li>
+                  <def>HearingSensor</def>
+                  <!-- Translators: Left auditory sensor component on the drone’s head, shown in body part info. -->
+                  <customLabel>left hearing sensor</customLabel>
+                  <coverage>0.10</coverage>
+                </li>
+                <li>
+                  <def>HearingSensor</def>
+                  <!-- Translators: Right auditory sensor component on the drone’s head, displayed in body parts. -->
+                  <customLabel>right hearing sensor</customLabel>
+                  <coverage>0.10</coverage>
+                </li>
+                <li>
+                  <def>SmellSensor</def>
+                  <coverage>0.10</coverage>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>MechanicalShoulder</def>
+          <!-- Translators: Joint connecting the left arm to the drone’s torso; appears as a body part label. -->
+          <customLabel>left arm joint</customLabel>
+          <coverage>0.17</coverage>
+          <parts>
+            <li>
+              <def>MechanicalArm</def>
+              <!-- Translators: The left mechanical arm segment of the drone, listed under body parts. -->
+              <customLabel>left arm</customLabel>
+              <coverage>0.85</coverage>
+              <parts>
+                <!--li>
+                  <def>LeftBlade</def>
+                  <coverage>0.3</coverage>
+                  <groups>
+                    <li>LeftBlade</li>
+                  </groups>
+                </li-->
+                <li>
+                  <def>MechanicalHand</def>
+                  <coverage>0.2</coverage>
+                  <height>Bottom</height>
+                  <!-- Translators: Left vice (hand) attachment of the drone’s arm, shown in body part hierarchy. -->
+                  <customLabel>left vice</customLabel>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>MechanicalShoulder</def>
+          <coverage>0.17</coverage>
+          <!-- Translators: Joint connecting the right arm to the drone’s torso, used as a body part label. -->
+          <customLabel>right arm joint</customLabel>
+          <parts>
+            <li>
+              <def>MechanicalArm</def>
+              <!-- Translators: The right mechanical arm segment of the drone, displayed in body parts. -->
+              <customLabel>right arm</customLabel>
+              <coverage>0.85</coverage>
+              <parts>
+                <!--li>
+                  <def>RightBlade</def>
+                  <coverage>0.3</coverage>
+                  <groups>
+                    <li>RightBlade</li>
+                  </groups>
+                </li-->
+                <li>
+                  <def>MechanicalHand</def>
+                  <coverage>0.2</coverage>
+                  <height>Bottom</height>
+                  <!-- Translators: Right vice (hand) attachment of the drone’s arm, shown in body part lists. -->
+                  <customLabel>right vice</customLabel>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>PRFPropeller</def>
+          <!-- Translators: Left propeller assembly on the drone, appears in body part names. -->
+          <customLabel>left propeller</customLabel>
+          <coverage>0.2</coverage>
+          <height>Bottom</height>
+          <parts>
+            <li>
+              <def>PRFPropellerBlade</def>
+              <!-- Translators: Blade of the left propeller; listed under the propeller component. -->
+              <customLabel>left propeller blade</customLabel>
+              <coverage>0.2</coverage>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>PRFPropeller</def>
+          <!-- Translators: Right propeller assembly on the drone, used as a body part label. -->
+          <customLabel>right propeller</customLabel>
+          <coverage>0.2</coverage>
+          <height>Bottom</height>
+          <parts>
+            <li>
+              <def>PRFPropellerBlade</def>
+              <!-- Translators: Blade of the right propeller; shown within the propeller component. -->
+              <customLabel>right propeller blade</customLabel>
+              <coverage>0.2</coverage>
+            </li>
+          </parts>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  
+</Defs>

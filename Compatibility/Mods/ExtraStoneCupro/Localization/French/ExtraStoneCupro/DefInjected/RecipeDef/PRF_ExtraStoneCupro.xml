@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>extraire du schiste bleu</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>Extraction du schiste bleu.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>Extraction du schiste bleu.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>extraire du marbre Creole</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>Extraction du marbre Creole.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>Extraction du marbre Creole.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>extraire du marbre Emperador Dark</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>Extraction du marbre Emperador Dark.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>Extraction du marbre Emperador Dark.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>extraire du marbre Etowah</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>Extraction du marbre Etowah.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>Extraction du marbre Etowah.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>extraire du schiste vert</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>Extraction du schiste vert.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>Extraction du schiste vert.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>extraire de l’andésite sombre</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>Extraction de l’andésite sombre.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>Extraction de l’andésite sombre.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>extraire du gabbro vert</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>Extraction du gabbro vert.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>Extraction du gabbro vert.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>extraire de la dunite vive</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>Extraction de la dunite vive.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>Extraction de la dunite vive.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

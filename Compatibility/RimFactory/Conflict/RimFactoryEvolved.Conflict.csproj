@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RootNamespace>RimFactoryEvolved.Conflict</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath Condition="'$(UseArtifactsOutput)' != 'true' And '$(ArtifactsPath)' == ''">../../../artifacts/build/Conflict/</OutputPath>
+    <OutputPath Condition="'$(Configuration)' == 'Debug' And '$(UseArtifactsOutput)' != 'true' And '$(ArtifactsPath)' == ''">../../../artifacts/build/Conflict/Debug/</OutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" />
+    <Compile Include="Code/**/*.cs" />
+    <Compile Include="../../../Core/Bootstrap/CoreProvider.cs" Link="CoreProvider.cs" />
+  </ItemGroup>
+</Project>

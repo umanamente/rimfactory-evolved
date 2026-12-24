@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_BatteryGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <ThingDef Name="BiggerBatteries_BuildingBase" Abstract="True" ParentName="PRF_BuildingBase">
+    <designationCategory>Power</designationCategory>
+    <designationHotKey>Misc4</designationHotKey>
+    <designatorDropdown>PRF_BatteryGroup</designatorDropdown>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsPower</li>
+    </thingCategories>
+    <blockWind>true</blockWind>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <castEdgeShadows>true</castEdgeShadows>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef Name="RFE_FieldCaseBase" Abstract="True" ParentName="BiggerBatteries_BuildingBase">
+    <thingClass>ProjectRimFactory.Archo.Things.Building_HexCapacitor</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>1</Flammability>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_FieldCaseBase">
+    <defName>PRF_4k_Battery</defName>
+    <!-- Translators: Label shown for a 4 kW·d battery in the build menu and inspection panel; indicates small
+         indoor storage capacity. -->
+    <label>4 kW·d battery</label>
+    <!-- Translators: Info card text explaining that the 4 kW·d battery occupies one cell, stores half of
+         incoming power during charging, and may short‑circuit when wet. -->
+    <description>An indoor battery that occupies one cell. It stores {efficiency} of the power supplied during charging.</description>
+    <researchPrerequisites>
+      <li>PRF_EnhancedBatteries</li>
+    </researchPrerequisites>
+    <size>(1,1)</size>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <rotatable>false</rotatable>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <Mass>40</Mass>
+      <MarketValue>490</MarketValue>
+      <Beauty>-40</Beauty>
+    </statBases>
+    <graphicData>
+      <texPath>Industry/Battery/FieldCase/Battery4k</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <transmitsPower>true</transmitsPower>
+        <efficiency>0.5</efficiency>
+        <storedEnergyMax>4000</storedEnergyMax>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowColor>(115,198,206,0)</glowColor>
+        <glowRadius>2</glowRadius>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="ProjectRimFactory.Archo.Things.CompProperties_FieldCaseBattery">
+        <batterySize>Battery4k</batterySize>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_FieldCaseBase">
+    <defName>PRF_16k_Battery</defName>
+    <!-- Translators: Label shown for a 16 kW·d battery in the build menu and inspection panel; indicates
+         two‑cell reserve capacity. -->
+    <label>16 kW·d battery</label>
+    <!-- Translators: Description on the info card of the 16 kW·d battery, noting its two‑cell size, half‑energy
+         loss during charging, and recommended roof placement. -->
+    <description>A two-cell reserve for short power cuts. It retains {efficiency} of the energy supplied during charging. Install it under a roof.</description>
+    <researchPrerequisites>
+      <li>PRF_LargeBatteries</li>
+    </researchPrerequisites>
+    <size>(2,1)</size>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <rotatable>true</rotatable>
+    <costList>
+      <Steel>300</Steel>
+      <Plasteel>25</Plasteel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <Mass>60</Mass>
+      <MarketValue>1130</MarketValue>
+      <Beauty>-80</Beauty>
+    </statBases>
+    <graphicData>
+      <texPath>Industry/Battery/FieldCase/Battery16k</texPath>
+      <drawSize>(2,1)</drawSize>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <transmitsPower>true</transmitsPower>
+        <efficiency>0.5</efficiency>
+        <storedEnergyMax>16000</storedEnergyMax>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowColor>(115,198,206,0)</glowColor>
+        <glowRadius>3</glowRadius>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="ProjectRimFactory.Archo.Things.CompProperties_FieldCaseBattery">
+        <batterySize>Battery16k</batterySize>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_FieldCaseBase">
+    <defName>PRF_64k_Battery</defName>
+    <!-- Translators: Label shown for a 64 kW·d battery in the build menu and inspection panel; indicates
+         four‑cell outdoor capacity. -->
+    <label>64 kW·d battery</label>
+    <!-- Translators: Info card text describing the 64 kW·d battery’s sealed 2×2 cell design, 10% energy loss
+         during charging, and occasional need for repair. -->
+    <description>A sealed four-cell battery for outdoor grids. It retains {efficiency} of the energy supplied during charging and can still break down.</description>
+    <researchPrerequisites>
+      <li>PRF_VeryLargeBatteries</li>
+    </researchPrerequisites>
+    <size>(2,2)</size>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <rotatable>false</rotatable>
+    <costList>
+      <Steel>500</Steel>
+      <Plasteel>100</Plasteel>
+      <Gold>50</Gold>
+      <ComponentIndustrial>15</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <statBases>
+      <Mass>80</Mass>
+      <MarketValue>5320</MarketValue>
+    </statBases>
+    <graphicData>
+      <texPath>Industry/Battery/FieldCase/Battery64k</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <transmitsPower>true</transmitsPower>
+        <efficiency>0.9</efficiency>
+        <storedEnergyMax>64000</storedEnergyMax>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowColor>(115,198,206,0)</glowColor>
+        <glowRadius>4</glowRadius>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="ProjectRimFactory.Archo.Things.CompProperties_FieldCaseBattery">
+        <batterySize>Battery64k</batterySize>
+        <hideReadoutAtZoom>Far</hideReadoutAtZoom>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RFE_FieldCaseBase">
+    <defName>PRF_256k_Battery</defName>
+    <!-- Translators: Label for a 256 kW·day battery used in large factories; appears on the build menu and
+         inspection card. -->
+    <label>256 kW·d battery</label>
+    <!-- Translators: Describes the battery’s weatherproof, loss‑free charging and lack of fragile parts; shown
+         in the description panel when inspecting the building. -->
+    <description>A weatherproof reserve for large factories. It charges without conversion losses and has no breakdown-prone parts.</description>
+    <researchPrerequisites>
+      <li>PRF_VeryLargeBatteries</li>
+    </researchPrerequisites>
+    <size>(4,2)</size>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <rotatable>true</rotatable>
+    <costList>
+      <Steel>1000</Steel>
+      <Plasteel>200</Plasteel>
+      <Gold>200</Gold>
+      <ComponentSpacer>12</ComponentSpacer>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <ComponentIndustrial>30</ComponentIndustrial>
+      <AIPersonaCore>1</AIPersonaCore>
+    </costList>
+    <statBases>
+      <Mass>80</Mass>
+      <MarketValue>14750</MarketValue>
+      <Beauty>50</Beauty>
+    </statBases>
+    <graphicData>
+      <texPath>Industry/Battery/FieldCase/Battery256k</texPath>
+      <drawSize>(4,2)</drawSize>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <transmitsPower>true</transmitsPower>
+        <efficiency>1</efficiency>
+        <storedEnergyMax>256000</storedEnergyMax>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowColor>(115,198,206,0)</glowColor>
+        <glowRadius>6</glowRadius>
+      </li>
+      <li Class="ProjectRimFactory.Archo.Things.CompProperties_FieldCaseBattery">
+        <batterySize>Battery256k</batterySize>
+        <hideReadoutAtZoom>Far</hideReadoutAtZoom>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

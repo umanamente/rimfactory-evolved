@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_MasonButton>Corte de pedra</RFE_MasonButton>
+  <RFE_RecyclerButton>Triturador</RFE_RecyclerButton>
+  <RFE_PrinterButton>Impressora 3D</RFE_PrinterButton>
+  <RFE_RefineryButton>Refinaria</RFE_RefineryButton>
+  <RFE_PartsButton>Peças</RFE_PartsButton>
+  <RFE_PartArm>Braço robótico</RFE_PartArm>
+  <RFE_PartFrameSmall>Estrutura pequena</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Estrutura média</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Estrutura grande</RFE_PartFrameLarge>
+  <RFE_RotorLights>Luzes do triturador</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Escolha a cor da luz para cada estado deste triturador.</RFE_RotorLightsDesc>
+  <RFE_LightWorking>Em operação</RFE_LightWorking>
+  <RFE_LightWaiting>Ocioso</RFE_LightWaiting>
+  <RFE_LightFault>Avaria</RFE_LightFault>
+  <RFE_RotorAmber>Âmbar</RFE_RotorAmber>
+  <RFE_RotorIce>Turquesa</RFE_RotorIce>
+  <RFE_RotorRed>Vermelho</RFE_RotorRed>
+  <RFE_RotorOff>Desligado</RFE_RotorOff>
+  <RFE_RecycleApparel>Vestuário</RFE_RecycleApparel>
+  <RFE_RecycleWeapon>Armas</RFE_RecycleWeapon>
+  <RFE_RecycleWaste>Sucata</RFE_RecycleWaste>
+  <RFE_RecycleMech>Mecanoides</RFE_RecycleMech>
+  <RFE_RecycleChunks>Pedaços</RFE_RecycleChunks>
+  <RFE_PrintSmall>Pequeno</RFE_PrintSmall>
+  <RFE_PrintLarge>Grande</RFE_PrintLarge>
+  <RFE_PrintGrand>Grandioso</RFE_PrintGrand>
+  <RFE_MachineIdle>Pronto</RFE_MachineIdle>
+  <RFE_MachineFault>Falha</RFE_MachineFault>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrewBeer_sixpack.label>Bier brauen ×10</BrewBeer_sixpack.label>
+  <BrewBeer_sixpack.description>Bier in Chargen von 10 Einheiten brauen.</BrewBeer_sixpack.description>
+  <BrewBeer_sixpack.jobString>Braut Bier.</BrewBeer_sixpack.jobString>
+  <BrewBeer_case.label>Bier brauen ×25</BrewBeer_case.label>
+  <BrewBeer_case.description>Bier in Chargen von 25 Einheiten brauen.</BrewBeer_case.description>
+  <BrewBeer_case.jobString>Braut Bier.</BrewBeer_case.jobString>
+  <BrewBeer_keg.label>Bier brauen ×50</BrewBeer_keg.label>
+  <BrewBeer_keg.description>Bier in Chargen von 50 Einheiten brauen.</BrewBeer_keg.description>
+  <BrewBeer_keg.jobString>Braut Bier.</BrewBeer_keg.jobString>
+</LanguageData>

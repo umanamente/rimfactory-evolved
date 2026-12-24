@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="128" height="128" viewBox="0 0 128 128" stroke-linejoin="round">
+  <title>Industrial lamp with twin safety stripes</title>
+  <defs>
+    <linearGradient id="drum" x2="0" y2="1">
+      <stop stop-color="#59595a"/>
+      <stop offset=".48" stop-color="#373639"/>
+      <stop offset=".77" stop-color="#414043"/>
+      <stop offset="1" stop-color="#252427"/>
+    </linearGradient>
+    <linearGradient id="guard" x2=".85" y2=".45">
+      <stop stop-color="#323235"/>
+      <stop offset=".55" stop-color="#555559"/>
+      <stop offset="1" stop-color="#3b3b3f"/>
+    </linearGradient>
+    <radialGradient id="opal" cx=".5" cy=".52" r=".51">
+      <stop stop-color="#fff"/>
+      <stop offset=".46" stop-color="#fffefe"/>
+      <stop offset=".76" stop-color="#f1f0ef"/>
+      <stop offset="1" stop-color="#c9c8c9"/>
+    </radialGradient>
+    <g id="side">
+      <path d="M29 58 18.8 48.7 26.6 28.7 40.4 14.4 43.9 14.2 54 25.6 47 42Z"
+            fill="url(#guard)" stroke="#0c0c0e" stroke-width="2.8"/>
+      <path d="M21.2 47.8 26.6 32 38 42 29 54.5Z" fill="#5b5b5f"/>
+      <path d="M31 25.8 35.1 21.6 46 31.4 41.9 35.7Z M23.7 34.1 27.4 29.9 38.5 39.7 34.6 43.9Z"
+            fill="#ffcc29"/>
+      <path d="M23.4 73 34.2 63.5 50.2 82.5 46.8 103.4 39.7 112.2 37.2 111.8 18.5 92.7Z"
+            fill="#252528" stroke="#0c0c0e" stroke-width="2.8"/>
+      <path d="M24.7 74 34.2 65.5 47.4 82.4 40.2 90.9 37.9 110.3 20.1 92.3Z" fill="url(#guard)"/>
+      <path d="M24.7 74 34.2 65.5 47.4 82.4 40.2 90.9Z" fill="#606064"/>
+      <path d="M35 69.6 39.1 73.9 28.4 84.3 24.4 80Z M42 76.5 46.2 80.7 35.6 91.1 31.4 86.8Z"
+            fill="#ffcc29"/>
+    </g>
+  </defs>
+  <path d="M25 51 Q29 19 64 19 T103 51 L104 77 Q99 109 64 109 T24 77Z"
+        fill="url(#drum)" stroke="#0c0c0e" stroke-width="3"/>
+  <circle cx="64" cy="55" r="39" fill="url(#drum)"/>
+  <use xlink:href="#side"/>
+  <use xlink:href="#side" transform="translate(128) scale(-1 1)"/>
+  <circle cx="64" cy="55" r="33" fill="#151518"/>
+  <circle cx="64" cy="55.3" r="29.5" fill="url(#opal)"/>
+</svg>

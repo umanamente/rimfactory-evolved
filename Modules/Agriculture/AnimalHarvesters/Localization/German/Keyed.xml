@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Schert automatisch Tiere, die in die Nähe des Gebäudes kommen. Lagere Futter als Köder, um die Tiere zum Scheren anzulocken.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Melkt automatisch Tiere, die in die Nähe des Gebäudes kommen. Lagere Futter als Köder, um die Tiere zum Melken anzulocken.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Sammelt automatisch die Produkte von Tieren, die in die Nähe des Gebäudes kommen. Lagere Futter als Köder, um die Tiere zur Gewinnung ihrer Produkte anzulocken.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Beides</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Scheren</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Melken</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Gemischt</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Nur scheren</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Nur melken</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Scheren und melken</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Wähle, ob die Tiere geschoren, gemolken oder beides werden sollen. Andere tierische Produkte werden weiterhin gesammelt.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Sammelmodus: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

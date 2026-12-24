@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>Stockages mobiles</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Construisez un stockage à roues qui sélectionne les fournitures pour la construction proche. Les colons le remplissent et vous choisissez où l'installer.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>Chariots de construction en réseau</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Reliez les chariots de construction à plusieurs magasins numériques et coordonnez les livraisons sur toute la carte.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>Modernisation des chariots</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Améliorez chaque chariot avec de meilleures litières à chargement, direction, moteurs, récepteurs et châssis articulés.</RFE_WagonUpgrades.description>
+</LanguageData>

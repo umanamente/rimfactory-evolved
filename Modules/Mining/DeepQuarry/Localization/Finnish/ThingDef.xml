@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkII.label>pulssipora Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Automaattinen kaivos, joka louhii jatkuvasti maaperästä resursseja, kuten kivilohkareita, materiaaleja ja komponentteja. Tuottaa satunnaisen resurssin. Tuotantoväli: noin {period}.\n\nVAROITUS: Automaattinen louhinta voi houkutella hyönteisiä siirtokuntaasi!</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkI.label>kairapora</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Alkeellinen automaattinen kaivos, joka louhii maaperästä jatkuvasti resursseja, kuten kivilohkareita, materiaaleja ja komponentteja. Tuottaa satunnaisen resurssin. Tuotantoväli: noin {period}.\n\nVAROITUS: Automaattinen louhinta voi houkutella hyönteisiä siirtokuntaasi!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>pulssipora Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>Edistynein automaattinen kaivos, jossa kehittyneet menetelmät mahdollistavat turvallisen louhinnan herättämättä hyönteisten huomiota. Tuottaa vain arvokkaita mineraaleja, ei koskaan kiveä.</PRF_DeepQuarry_mkIII.description></LanguageData>

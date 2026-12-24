@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Recipe database -->
+
+  <PRF_RecipeDatabase.label>配方資料庫</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>儲存從附近工作臺學習的配方。重新安裝到組裝機的資料庫范圍內即可共享配方。移動時保留已學配方，但會中斷正在學習的配方。白色格為導入范圍。</PRF_RecipeDatabase.description></LanguageData>

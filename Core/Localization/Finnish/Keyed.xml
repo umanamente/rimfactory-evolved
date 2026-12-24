@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.MustInWall>Tämä on asennettava seinään.</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.SelectOutputDirectionDesc>Määritä valmiin tuotteen sijoituspaikka. Tuote asetetaan lähtöalueelle tai sopivalle varastoalueelle, jos lähtöalue on päällekkäin kyseistä tuotetta hyväksyvän varastoalueen kanssa.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
+  <PRF.AutoMachineTool.ForbidOutputItemLabel>Kiellä tuotetut esineet</PRF.AutoMachineTool.ForbidOutputItemLabel>
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>Kone merkitsee tuottamansa esineet automaattisesti kielletyiksi, jotta siirtolaiset eivät yritä siirtää niitä käsin.</PRF.AutoMachineTool.ForbidOutputItemDesc>
+  <PRF.AutoMachineTool.OutputDirectionN>Pohjoinen</PRF.AutoMachineTool.OutputDirectionN>
+  <PRF.AutoMachineTool.OutputDirectionNE>Koillinen</PRF.AutoMachineTool.OutputDirectionNE>
+  <PRF.AutoMachineTool.OutputDirectionE>Itä</PRF.AutoMachineTool.OutputDirectionE>
+  <PRF.AutoMachineTool.OutputDirectionSE>Kaakko</PRF.AutoMachineTool.OutputDirectionSE>
+  <PRF.AutoMachineTool.OutputDirectionS>Etelä</PRF.AutoMachineTool.OutputDirectionS>
+  <PRF.AutoMachineTool.OutputDirectionSW>Lounas</PRF.AutoMachineTool.OutputDirectionSW>
+  <PRF.AutoMachineTool.OutputDirectionW>Länsi</PRF.AutoMachineTool.OutputDirectionW>
+  <PRF.AutoMachineTool.OutputDirectionNW>Luode</PRF.AutoMachineTool.OutputDirectionNW>
+  <PRF.AutoMachineTool.PlaceNotAllowed>AutoMachineTool:n on suuntautettava työpöydälle ja asetettava toimivaan asentoon.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.StatWorking>Työn alla. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>Työn alla.</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.StatReady>Valmis.</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.WaitingForBench>Odottaa työpöytää.</PRF.AutoMachineTool.WaitingForBench>
+  <PRF.AutoMachineTool.StatPaused>Tauolla. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatPaused>
+  <PRF.AutoMachineTool.StatPlacing>Sijoitetaan. [odottaa sijoitusta: {0}]</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.PlacingSingle>Asetetaan {0}.</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.Priority>prioriteetti</PRF.AutoMachineTool.Priority>
+  <PRF.AutoMachineTool.OutputDirection>Lähtöpaikka. [{0}]</PRF.AutoMachineTool.OutputDirection>
+  <PRF.AutoMachineTool.OutputDirection.N>Pohjoinen</PRF.AutoMachineTool.OutputDirection.N>
+  <PRF.AutoMachineTool.OutputDirection.NE>Pohjois‑itä</PRF.AutoMachineTool.OutputDirection.NE>
+  <PRF.AutoMachineTool.OutputDirection.E>Itä</PRF.AutoMachineTool.OutputDirection.E>
+  <PRF.AutoMachineTool.OutputDirection.SE>Kaakkois‑itä</PRF.AutoMachineTool.OutputDirection.SE>
+  <PRF.AutoMachineTool.OutputDirection.S>Etelä</PRF.AutoMachineTool.OutputDirection.S>
+  <PRF.AutoMachineTool.OutputDirection.SW>Etelä‑länsi</PRF.AutoMachineTool.OutputDirection.SW>
+  <PRF.AutoMachineTool.OutputDirection.W>Länsi</PRF.AutoMachineTool.OutputDirection.W>
+  <PRF.AutoMachineTool.OutputDirection.NW>Pohjois‑länsi</PRF.AutoMachineTool.OutputDirection.NW>
+  <PRF.AutoMachineTool.SupplyPower.TabName>Ylikellotus</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.Description>Lisää ylikellotettua virrankäyttöä nopeuttaaksesi työtä</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Lisää ylikellotettua virrankäyttöä laajentaaksesi toimintaa</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Lisäteho nopeuteen ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Lisäteho kantamaan ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>Aurinkolamppu (virta: 2000)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Yhteensä virrankäyttö:\nPerus [{0}] + Työn nopeus [{1}] + Kattavuus [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append> + {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End> = [{0} W]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} W</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Nykyinen työnopeus {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} solua</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Nykyinen säde {0} solua</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Rajoitusarvo</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Ota rajoitus käyttöön</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.EntierMap>Ei aluetta (kaikki kartta)</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.CountZone>Mille alueelle?</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Valitse laskettava alue. Valitsemalla "Ei aluetta" lasketaan kaikki tavarat</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.Male>Mies</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.Female>Nainen</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.None>Ei mitään</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.Adult>Aikuinen</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.Young>Nuori</PRF.AutoMachineTool.Young>
+  <PRF.AutoMachineTool.RaceName>Rotunimi</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>Kaivaminen {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.ProductLimitation.Description>Prosessointi pysähtyy, kun määrä saavuttaa rajan. Voit valita alueen laskemista varten. Varmista, että lähtö voidaan sijoittaa sinne.</PRF.AutoMachineTool.ProductLimitation.Description>
+
+  <PRFHelp>Ohje</PRFHelp>
+  <PRFHelpDesc>Näytä tämän laitteen ohje.</PRFHelpDesc>
+  <PRFViewOrdo>Ordo Historia: {0}</PRFViewOrdo>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>Perustaito:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Taitotaso (tutkimuksen rajoittama):</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Enimmäistaitotaso (tutkimuksen mukaan):</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>Taito riippuu tutkimuksesta</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_Base> {0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Nopeus: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Kantama: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Kantaman muoto: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>Kantaman muotoa voi muuttaa käsin</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>Nopeuskerroin: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>Laatu: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>Reseptien tuontikantama: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Lennokkeja enintään: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Mukana {0} lennokkia</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Lepoaika: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_Range>Kantama: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Työtyypit:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_CultivatorDefModExtension_Range>Kantama: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>Toimii {0} tikin välein</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_DescriptionPeriodMinutes>{0} min</PRF_DescriptionPeriodMinutes>
+
+  <PRF_PlaceWorker_NaturalWall_denied>Aseta vain luonnolliseen tai tasoitettuun kiveen.</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_Toggle_ForbidOnPlacement>Estä tuotanto</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>Estä automaattisesti, kun tuotteita asetetaan.</PRF_Toggle_ForbidOnPlacementDesc>
+  <PRF_SettingsITab_TipSignal_RotInputRange>Kierrätä syöttöalue myötäpäin</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_DropThing>Heitä {0}</PRF_DropThing>
+  <PRF_CouldNotPlaceThing>Ei löytynyt kelvollista paikkaa kohteelle {0}.</PRF_CouldNotPlaceThing>
+  <PRFBlockedBy>Estetty {0}-n toimesta</PRFBlockedBy>
+  <PRF_Default_Tag>{0} (oletus)</PRF_Default_Tag>
+  <PRFSettingsTab>Asetukset</PRFSettingsTab>
+  <PRF.Common.OutputToStockpile>Käytä koko varastoaluetta</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>Salli tämän koneen sijoittaa tuotteita mihin tahansa valittuun varastoalueen soluun.</PRF.Common.OutputToStockpileDesc>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Tulostasot:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Käsittelyraja:&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRFNoDesc>Ei kuvausta.</PRFNoDesc>
+  <PRF_SettingsTab_RangeType_Label>Vaihda alueen tyyppi</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_CircleRange>Pyöreä tyyppi</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>Suuntaan suuntautunut suorakaide</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_RectRange>Keski neliö</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_DescriptionUpdate_CanMine>Maa-ostettavissa:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_ModifyProduct_AdditionalChance>{0}% Mahdollisuus lisäys: \n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_ReplaceChance>{0}% Mahdollisuus korvata: \n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_ModifyProduct_Percent>Mahdollisuus:</PRF_ModifyProduct_Percent>
+  <PRF_MakeStockpileZoneLabel>Luo varastoalue</PRF_MakeStockpileZoneLabel>
+  <PRF_TimeLeftToDisintegrate>Aikaa jäljellä hajotukseen: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_DisintegrationMessage>{0} on hajonnut.</PRF_DisintegrationMessage>
+  <PRFDepositWithdraw>Talleta/Viedä</PRFDepositWithdraw>
+  <PRFDepositWithdrawMode>Tila:</PRFDepositWithdrawMode>
+  <PRFDeposit>Talleta</PRFDeposit>
+  <PRFWithdraw>Vie</PRFWithdraw>
+  <PRFAmount>Määrä</PRFAmount>
+  <PRFInputInvalid>Virheellinen syöte.</PRFInputInvalid>
+  <PRFOutputItems>Tuotos</PRFOutputItems>
+  <PRFPawnAccessLabel>Pojan pääsy</PRFPawnAccessLabel>
+  <PRFPawnAccessDesc>Pojan pääsy</PRFPawnAccessDesc>
+  <PRF_ChangeColorGizmo>Väri ({0})</PRF_ChangeColorGizmo>
+  <PRF_Warm_White>lämpöinen valkoinen</PRF_Warm_White>
+  <PRF_Cool_White>kylmä valkoinen</PRF_Cool_White>
+  <PRF_Red>punainen</PRF_Red>
+  <PRF_Blue>sininen</PRF_Blue>
+  <PRF_Green>vihreä</PRF_Green>
+  <PRF_Cyan>syaani</PRF_Cyan>
+  <PRF_Yellow>keltainen</PRF_Yellow>
+  <PRF_Magenta>magenta</PRF_Magenta>
+  <PRF_None>ei mitään</PRF_None>
+
+  <SearchingForIngredients>Etsitään raaka-aineita...</SearchingForIngredients>
+  <PRF_OutputBufferWarning>Tulostuspuskuri täynnä</PRF_OutputBufferWarning>
+  <AdjustDirection_Output>Säädä lähtökulmaa</AdjustDirection_Output>
+  <AssemblerIdle>Odottaa</AssemblerIdle>
+  <AssemblerNoBills>Odottamassa ohjeita</AssemblerNoBills>
+  <SwitchedOff>Pois päältä</SwitchedOff>
+  <PRF_CantCreateStockpile>Stockpilea ei voi luoda (ei vapaata solua).</PRF_CantCreateStockpile>
+  <ProjectRimFactoryModName>Project RimFactory</ProjectRimFactoryModName>
+  <PRF_Settings_C_Lite_Header>Vaihda PRF Lite -tilaa</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>PRF Lite -tila</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>Valitsemalla tämän vaihtoehdon otetaan käyttöön PRF Lite -tila, joka poistaa kaikki koneet käytöstä mutta säilyttää logistiikka- ja varastolaitteet toiminnassa.\n\nTämä on tarkoitettu ensisijaisesti niille, jotka haluavat käyttää vain logistiikkalaitteita yhdessä toisen automaatiomodulla, kuten VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>Korjaukset</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Vaihda Advanced IO CanReach -korjaus.\n\nKun valittu, korjaus on aktiivinen ja mahdollistaa pelaajien pääsyn DSU:n sisältöihin käyttämällä kehittyneitä IO-portteja myös silloin, kun reitti DSU:hun on estetty.\n\nTämä korjaus ei ole oletuksena käytössä, koska se voi aiheuttaa kaatumisia ja on hyödyllinen vain joissakin tapauksissa.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_C_Patches_Reachability_CanReach>Vaihda Advanced IO CanReach -korjaus</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_GeneralOptions_Header>Yleiset asetukset</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Näytä likimääräiset osumat, jos tallennettujen esineiden nimet eivät sisällä hakutekstiä.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Likimainen haku</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Vaihda automaattisen kaapelin sijoittamisen tila, kun rakennetaan kuljetinhihnaa.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Aseta kaapeli automaattisesti kuljetinhihnan yhteydessä</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF.Common.ForbidOnPlacingDefault>Estä esineiden käyttö asennuksen yhteydessä</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>Kun valittu, koneen tuotteet estetään automaattisesti asennuksen yhteydessä.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>Onko haluamasi käynnistää RimWorld uudelleen asetusten soveltamiseksi?</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>Valitse</PRF.Settings.Select>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;Kaikki asetusten muutokset vaativat &lt;b&gt;&lt;i&gt;&lt;color=red&gt;uudelleenkäynnistyksen&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>Kaikki muutokset aiheuttavat, että RimWorld käynnistyy automaattisesti uudelleen tämän valikon sulkemisen yhteydessä.</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>Kokoonpanokoneen asetukset</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.OtherMessage>Muut asetukset</PRF.Settings.OtherMessage>
+  <PRF.Settings.StorageMessage>Varastojen asetukset</PRF.Settings.StorageMessage>
+  <PRF.Settings.TurnOffHelpButton.Label>Poista "Ohje" -painike</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>Ota tämä käyttöön piilottaaksesi Ohje-painikkeen PRF-koneiden komennopalkissa.</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>Ota pulssin loistava vaikutus käyttöön</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Ota pulssin loistava vaikutus käyttöön</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+  <PRF.Settings.TurnOffSwapTexture.Label>Poista tekstuurinvaihto-efekti</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>Poistaa rakennusten tekstuurien dynaamisen vaihtamisen "toiminnassa" -tilaan, kun ne ovat käytössä.</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>Poista toiminta-tila-merkintä</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>Poistaa kirjoitetut merkinnät, jotka näkyvät koneen päällä ilmoittaen sen tilan.</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>Poista äänelliset ja visuaaliset vaikutukset resepteille</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>Poistaa ääni- ja piirrostehosteet, kuten animoidut ruoka­hiukkaset, jotka näkyvät koneiden päällä työskennellessä.</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.TurnOffStorageDefault.Label>Poista oletusvarastoinnin asetukset</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>Ota tämä käyttöön, jotta laatikot ja muut varastorakennukset hyväksyvät oletuksena kaikki esineet.</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Säilytä esineet DSU:n purkamisessa</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Ota tämä käyttöön pudottaaksesi tallennetut esineet, kun purkit manuaalisesti digitaalisen varastolaitteen.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>Ohita DSU:n varastorajoitus</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>Valitse tämä aktivoidaksesi oikealla olevan ohjausliukusäätimen.</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.recipeDB.Label>Ohita reseptitietokannan alue</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>Valitse tämä aktivoidaksesi oikealla olevan ohjausliukusäätimen.</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>Poista infektio T1/T2-työkaluille</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>Estää taso‑1 ja 2 automaattiminerien houkuttelemasta hyönteisinfestaatioita. \n\nTämä voi olla epätasapainoinen, koska se on ainoa todellinen rajoitus, jonka avulla voit ajaa samanaikaisesti viisikymmentä mineria.</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>Minerit voivat louhia kaikkia kaivannaisia</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>Kaikki minerien tasot voivat nyt louhia mitä tahansa kaivannaisia, ohittaen kaikki niille määritetyt rajoitukset. \n\nTämä voi olla epätasapainoinen, koska voit kaivaa ääretöntä määrää minkä tahansa kaivannaisen niin kauan kuin se on määritelty kaivannaiseksi.</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>Poista joitakin valikko‑ryhmittelyjä/pudotusvalikoita</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>Vaikutukset ovat tällä hetkellä rajalliset, mutta se purkaa muutamia ryhmiteltyä arkkitehtivalikkoa erillisiin kohtiin.</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>Poista polttoaineen käyttö T1-uunissa</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Tämä tekee taso‑1 uunista ilmaiseksi käytettävän.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffCoalGen.Label>Poista luonnollinen hiilen tuotanto</PRF.Settings.TurnOffCoalGen.Label>
+  <PRF.Settings.TurnOffCoalGen.Desc>Poista luonnollinen hiilen tuotanto</PRF.Settings.TurnOffCoalGen.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Sisällytä kylmävarasto osaksi kolonian varallisuusarvioita</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Ota käyttöön, jotta kylmävarastossa olevat esineet sisältyvät kolonian varallisuuden laskentaan.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+
+  <RFE_Group_Title>Koneryhmät</RFE_Group_Title>
+  <RFE_Group_Type>Koneen tyyppi</RFE_Group_Type>
+  <RFE_Group_Groups>Tämän kartan ryhmät</RFE_Group_Groups>
+  <RFE_Group_GroupCounts>{0} laitetta · {1} tehtävää</RFE_Group_GroupCounts>
+  <RFE_Group_NewGroup>Uusi ryhmä</RFE_Group_NewGroup>
+  <RFE_Group_FreeCount>Ilman ryhmää ({0})</RFE_Group_FreeCount>
+  <RFE_Group_Devices>Laitteet</RFE_Group_Devices>
+  <RFE_Group_DevicesCount>Laitteet ({0})</RFE_Group_DevicesCount>
+  <RFE_Group_AddDevices>Lisää laitteita</RFE_Group_AddDevices>
+  <RFE_Group_MergeGroups>Yhdistä ryhmät</RFE_Group_MergeGroups>
+  <RFE_Group_Manage>Hallinnoi</RFE_Group_Manage>
+  <RFE_Group_Pause>Pysäytä ryhmä</RFE_Group_Pause>
+  <RFE_Group_Resume>Jatka ryhmä</RFE_Group_Resume>
+  <RFE_Group_Jobs>Tehtävät</RFE_Group_Jobs>
+  <RFE_Group_WorkingDevices>Työskentelevät laitteet</RFE_Group_WorkingDevices>
+  <RFE_Group_StartedCycles>Käynnissä olevat kierrokset</RFE_Group_StartedCycles>
+  <RFE_Group_Queue>Jaettu tehtäväjonot</RFE_Group_Queue>
+  <RFE_Group_Shared>Jaetut toistot</RFE_Group_Shared>
+  <RFE_Group_Individual>Yksittäiset toistot</RFE_Group_Individual>
+  <RFE_Group_EmptyQueue>Jono on tyhjä.</RFE_Group_EmptyQueue>
+  <RFE_Group_AddJob>Lisää tehtävä</RFE_Group_AddJob>
+  <RFE_Group_QueueTip>Muutokset koskevat kaikkia ryhmän jäseniä.</RFE_Group_QueueTip>
+  <RFE_Group_Position>Prioriteetti {0}</RFE_Group_Position>
+  <RFE_Group_RunningCount>Käynnissä: {0}</RFE_Group_RunningCount>
+  <RFE_Group_AvailableCount>Saatavilla {0}/{1}</RFE_Group_AvailableCount>
+  <RFE_Group_Configure>Määritä tehtävä</RFE_Group_Configure>
+  <RFE_Group_DeleteJob>Poista tehtävä</RFE_Group_DeleteJob>
+  <RFE_Group_ConfirmDeleteJob>Poistetaanko tämä tehtävä ryhmän jonoista? Käynnissä olevat kierrokset päättyvät.</RFE_Group_ConfirmDeleteJob>
+  <RFE_Group_NoRecipes>Reseptejä ei ole tällä hetkellä saatavilla.</RFE_Group_NoRecipes>
+  <RFE_Group_MemberList>Ryhmän laitteet</RFE_Group_MemberList>
+  <RFE_Group_SelectMap>Valitse kaikki kartalla</RFE_Group_SelectMap>
+  <RFE_Group_Selected>Valittu: {0}</RFE_Group_Selected>
+  <RFE_Group_Transfer>Siirrä laitteita</RFE_Group_Transfer>
+  <RFE_Group_Leave>Poista laitteita</RFE_Group_Leave>
+  <RFE_Group_Locate>Sijaita</RFE_Group_Locate>
+  <RFE_Group_Working>Työn alla</RFE_Group_Working>
+  <RFE_Group_Waiting>Odottaa</RFE_Group_Waiting>
+  <RFE_Group_Off>Ei virtaa</RFE_Group_Off>
+  <RFE_Group_Uninstalled>Asennettamaton</RFE_Group_Uninstalled>
+  <RFE_Group_JobsCount>Töitä: {0}</RFE_Group_JobsCount>
+  <RFE_Group_FreeDevices>Ryhmättömät laitteet</RFE_Group_FreeDevices>
+  <RFE_Group_Name>Nimi</RFE_Group_Name>
+  <RFE_Group_NoFree>Ei sopivia vapaata laitetta.</RFE_Group_NoFree>
+  <RFE_Group_Join>Liity ryhmään</RFE_Group_Join>
+  <RFE_Group_Continue>Jatka</RFE_Group_Continue>
+  <RFE_Group_Back>Edellinen</RFE_Group_Back>
+  <RFE_Group_JoinExisting>Liity olemassa olevaan ryhmään</RFE_Group_JoinExisting>
+  <RFE_Group_Adjacent>Naapuri-ryhmä</RFE_Group_Adjacent>
+  <RFE_Group_MergeTip>Valitse kokonaiset ryhmät. Niiden jonot verrataan ennen yhdistämistä.</RFE_Group_MergeTip>
+  <RFE_Group_Destination>Kohde-ryhmä</RFE_Group_Destination>
+  <RFE_Group_Compare>Vertaile työjonoja</RFE_Group_Compare>
+  <RFE_Group_TransferTip>Valitse kohde. Muut ryhmän jäsenet pysyvät alkuperäisessä ryhmässään.</RFE_Group_TransferTip>
+  <RFE_Group_SplitNew>Luo erillinen ryhmä</RFE_Group_SplitNew>
+  <RFE_Group_Save>Tallenna</RFE_Group_Save>
+  <RFE_Group_Dissolve>Hajota ryhmä</RFE_Group_Dissolve>
+  <RFE_Group_DissolveTip>Jäsenet muuttuvat itsenäisiksi. Määritä jäljellä olevat työt ennen soveltamista.</RFE_Group_DissolveTip>
+  <RFE_Group_ConfirmEmptyDissolve>Poistetaanko tyhjä ryhmä ja sen tallennettu jono?</RFE_Group_ConfirmEmptyDissolve>
+  <RFE_Group_Allocation>Määritä jäljellä oleva työ</RFE_Group_Allocation>
+  <RFE_Group_Review>Tarkastele tulosta</RFE_Group_Review>
+  <RFE_Group_PlanSummary>Lähteet: {0} · laitteet: {1}</RFE_Group_PlanSummary>
+  <RFE_Group_Sources>Lähdejonot</RFE_Group_Sources>
+  <RFE_Group_PartOfGroup>Siirrettäviä: {0} / {1}</RFE_Group_PartOfGroup>
+  <RFE_Group_AllocationTip>Valitse siirrettävät aloitettomat kierrokset. Aloitetut kierrokset seuraavat laitteitaan; jäljellä oleva kvota pysyy alkuperäisessä ryhmässä.</RFE_Group_AllocationTip>
+  <RFE_Group_FutureAvailable>Aloittamattomia saatavilla: {0}</RFE_Group_FutureAvailable>
+  <RFE_Group_MovingRunning>Alkaneet kierrokset siirrettävissä: {0}</RFE_Group_MovingRunning>
+  <RFE_Group_AnalysisSummary>Tuloksena olevat työt: {0} · eroja määrityksissä: {1}</RFE_Group_AnalysisSummary>
+  <RFE_Group_Unique>Uusi työ</RFE_Group_Unique>
+  <RFE_Group_Equivalent>Vastaava</RFE_Group_Equivalent>
+  <RFE_Group_Conflict>Eri asetukset</RFE_Group_Conflict>
+  <RFE_Group_Excluded>Poistettu</RFE_Group_Excluded>
+  <RFE_Group_KeepSeparate>Säilytä erilliset versiot</RFE_Group_KeepSeparate>
+  <RFE_Group_UseSource>Käytä {0}</RFE_Group_UseSource>
+  <RFE_Group_Maximum>Maksimiarvo</RFE_Group_Maximum>
+  <RFE_Group_Custom>Mukautettu arvo</RFE_Group_Custom>
+  <RFE_Group_Exclude>Älä sisällytä tulevia suorituksia</RFE_Group_Exclude>
+  <RFE_Group_Keep>Säilytä työ</RFE_Group_Keep>
+  <RFE_Group_Sum>Laske jäljellä olevat kvotit</RFE_Group_Sum>
+  <RFE_Group_MaxStock>Enimmäisvarasto</RFE_Group_MaxStock>
+  <RFE_Group_Collapse>Yhdistä samanlaiset tehtävät</RFE_Group_Collapse>
+  <RFE_Group_CompareParameters>Vertaa parametreja</RFE_Group_CompareParameters>
+  <RFE_Group_Differences>Näytä erot</RFE_Group_Differences>
+  <RFE_Group_AllFields>Näytä kaikki kentät</RFE_Group_AllFields>
+  <RFE_Group_ActiveSummary>Varatut aktiiviset kierrokset: {0} · erikseen valmistuvat: {1}</RFE_Group_ActiveSummary>
+  <RFE_Group_ResultDetails>Tuloksen tiedot</RFE_Group_ResultDetails>
+  <RFE_Group_Quantity>Määrä</RFE_Group_Quantity>
+  <RFE_Group_IndividualAllocation>Jäljellä olevat toistot per laite</RFE_Group_IndividualAllocation>
+  <RFE_Group_Cancel>Peruuta</RFE_Group_Cancel>
+  <RFE_Group_ExcludedCount>Poistetut lähte-työrekisteri: {0}</RFE_Group_ExcludedCount>
+  <RFE_Group_PreserveCycles>Aktiiviset kierrokset päättyvät.</RFE_Group_PreserveCycles>
+  <RFE_Group_Apply>Ota käyttöön</RFE_Group_Apply>
+  <RFE_Group_ConfirmExcluded>Poista {0} lähte-työrekisteri tulevasta jonosta? Nykyiset kierrokset päättyvät.</RFE_Group_ConfirmExcluded>
+  <RFE_Group_PlanChanged>Laitteet tai niiden työtehtävät ovat muuttuneet. Avaa vertailu uudelleen päivittääksesi suunnitelman.</RFE_Group_PlanChanged>
+  <RFE_Group_WholeMap>Koko kartta</RFE_Group_WholeMap>
+  <RFE_Group_Mode>Toistotila</RFE_Group_Mode>
+  <RFE_Group_Ingredients>Sallitut ainesosat</RFE_Group_Ingredients>
+  <RFE_Group_IngredientQuality>Aineksen laatu</RFE_Group_IngredientQuality>
+  <RFE_Group_Condition>Aineksen kunto</RFE_Group_Condition>
+  <RFE_Group_SpecialFilters>Erityissuodatukset</RFE_Group_SpecialFilters>
+  <RFE_Group_SearchRadius>Etsintäetäisyys</RFE_Group_SearchRadius>
+  <RFE_Group_Worker>Työntekijärajoitus</RFE_Group_Worker>
+  <RFE_Group_AnyWorker>Mikä tahansa</RFE_Group_AnyWorker>
+  <RFE_Group_Paused>Tehtävä keskeytetty</RFE_Group_Paused>
+  <RFE_Group_Yes>Kyllä</RFE_Group_Yes>
+  <RFE_Group_No>Ei</RFE_Group_No>
+  <RFE_Group_Style>Tyyli</RFE_Group_Style>
+  <RFE_Group_Default>Oletus</RFE_Group_Default>
+  <RFE_Group_Output>Tuotteen lähtö</RFE_Group_Output>
+  <RFE_Group_CountStock>Laske varasto</RFE_Group_CountStock>
+  <RFE_Group_ProductQuality>Tuotteen laatu ja kunto</RFE_Group_ProductQuality>
+  <RFE_Group_StockPolicy>Varastopolitiikka</RFE_Group_StockPolicy>
+  <RFE_Group_PauseSatisfied>Tauko, kun täytetty</RFE_Group_PauseSatisfied>
+  <RFE_Group_ProductRules>Tuotesäännöt</RFE_Group_ProductRules>
+  <RFE_Group_Equipped>Varustettu</RFE_Group_Equipped>
+  <RFE_Group_Tainted>Saastunut</RFE_Group_Tainted>
+  <RFE_Group_AllowedStuff>Vain sallitut materiaalit</RFE_Group_AllowedStuff>
+  <RFE_Group_Broken>Puuhtunut</RFE_Group_Broken>
+  <RFE_Group_JobName>Työn nimi</RFE_Group_JobName>
+  <RFE_Group_MentalBreakChance>Mielenterveysriskin mahdollisuus</RFE_Group_MentalBreakChance>
+  <RFE_Group_WorkerRules>Työtekijärajoitukset</RFE_Group_WorkerRules>
+  <RFE_Group_Slaves>Vain orjat</RFE_Group_Slaves>
+  <RFE_Group_Mechs>Vain mekat</RFE_Group_Mechs>
+  <RFE_Group_NoMechs>Ei-mekat vain</RFE_Group_NoMechs>
+  <RFE_Group_GlobalStyle>Yleinen tyyli</RFE_Group_GlobalStyle>
+  <RFE_Group_Variant>Graafinen variantti</RFE_Group_Variant>
+  <RFE_Group_Precept>Periaate</RFE_Group_Precept>
+  <RFE_Group_Xenogerm>Ksenogermi</RFE_Group_Xenogerm>
+  <RFE_Group_ClearInvalidLinks>Tyhjennä virheelliset varastolinkit</RFE_Group_ClearInvalidLinks>
+  <RFE_Group_InvalidLinks>Ratkaise puuttuvat varastolinkit ennen soveltamista.</RFE_Group_InvalidLinks>
+  <RFE_Group_ApplyFailed>Ryhmän muutos ei voitu soveltaa.</RFE_Group_ApplyFailed>
+
+  <RFE_MachineSettings_Copy>Kopioi asetukset</RFE_MachineSettings_Copy>
+  <RFE_MachineSettings_CopyTip>Kopioi kaikki siirrettävät asetukset. Oikealla napsauttamalla valitset, mitkä asetukset kopioidaan.</RFE_MachineSettings_CopyTip>
+  <RFE_MachineSettings_Paste>Liitä asetukset</RFE_MachineSettings_Paste>
+  <RFE_MachineSettings_PasteTip>Käytä kopioituja asetuksia valituissa koneissa. Napsauta hiiren oikealla painikkeella valitaksesi osiot tai lisätäksesi tilauksia.</RFE_MachineSettings_PasteTip>
+  <RFE_MachineSettings_Group>Tilausryhmä</RFE_MachineSettings_Group>
+  <RFE_MachineSettings_GroupTip>Hallitse samantyyppisten koneiden yhteistä tilausjonoa.</RFE_MachineSettings_GroupTip>
+  <RFE_MachineSettings_GroupName>{0} ({1})</RFE_MachineSettings_GroupName>
+  <RFE_MachineSettings_Buffer>Leikepöytä: {0} — {1}</RFE_MachineSettings_Buffer>
+  <RFE_MachineSettings_Empty>Ei kopioituja laitteen asetuksia.</RFE_MachineSettings_Empty>
+  <RFE_MachineSettings_Advanced>Valitse asetukset…</RFE_MachineSettings_Advanced>
+  <RFE_MachineSettings_Only>Vain: {0}</RFE_MachineSettings_Only>
+  <RFE_MachineSettings_NoSettings>Lähde ei sisällä tätä osaa.</RFE_MachineSettings_NoSettings>
+  <RFE_MachineSettings_Manage>Hallinnoi ryhmää…</RFE_MachineSettings_Manage>
+  <RFE_MachineSettings_Copied>Kopioidut asetukset lähteestä {0}.</RFE_MachineSettings_Copied>
+  <RFE_MachineSettings_Pasted>Asetuksia käytetty {0} koneessa. Ohitettuja yhteensopimattomia asetuksia tai tilauksia: {1}.</RFE_MachineSettings_Pasted>
+  <RFE_MachineSettings_NoTargets>Ei valittuja sopivia laitteita.</RFE_MachineSettings_NoTargets>
+  <RFE_MachineSettings_ConfirmPaste>Käytetäänkö kopioituja yhteensopivia asetuksia {0} valitussa koneessa? Tämä voi korvata niiden koko ryhmien nykyiset tilaukset. Yhteensopimattomat asetukset ja reseptit ohitetaan.</RFE_MachineSettings_ConfirmPaste>
+  <RFE_MachineSettings_Bills>Tilausjono</RFE_MachineSettings_Bills>
+  <RFE_MachineSettings_Production>Tuotanto ja virta</RFE_MachineSettings_Production>
+  <RFE_MachineSettings_Filters>Varasto- ja noutosuodattimet</RFE_MachineSettings_Filters>
+  <RFE_MachineSettings_Routing>Syöttö- ja lähtöreittaus</RFE_MachineSettings_Routing>
+  <RFE_MachineSettings_Links>Vyöhykkeet ja varastolinkit</RFE_MachineSettings_Links>
+  <RFE_MachineSettings_Specialized>Laitekohtaiset asetukset</RFE_MachineSettings_Specialized>
+  <RFE_MachineSettings_Display>Ulkoasu ja signaalit</RFE_MachineSettings_Display>
+  <RFE_MachineSettings_Append>Lisää tilauksia nykyiseen jonoon</RFE_MachineSettings_Append>
+  <RFE_MachineSettings_All>Valitse kaikki</RFE_MachineSettings_All>
+  <RFE_MachineSettings_None>Tyhjennä valinta</RFE_MachineSettings_None>
+  <RFE_MachineSettings_NewGroup>Uusi ryhmä</RFE_MachineSettings_NewGroup>
+  <RFE_MachineSettings_SelectedCount>Valitut erilliset laitteet: {0}</RFE_MachineSettings_SelectedCount>
+  <RFE_MachineSettings_JoinNearby>Liitä ryhmään</RFE_MachineSettings_JoinNearby>
+  <RFE_MachineSettings_NearbyTip>Tämä laite on viereisellä sopivalla ryhmällä. Valitse ryhmä, johon liität sen manuaalisesti.</RFE_MachineSettings_NearbyTip>
+  <RFE_MachineSettings_NearbyGroups>Naapurisäätöryhmät</RFE_MachineSettings_NearbyGroups>
+  <RFE_MachineSettings_JoinGroup>Liitä {0} ({1})</RFE_MachineSettings_JoinGroup>
+  <RFE_MachineSettings_Create>Luo ryhmä</RFE_MachineSettings_Create>
+  <RFE_MachineSettings_Members>Jäseniä: {0}</RFE_MachineSettings_Members>
+  <RFE_MachineSettings_Rename>Nimeä ryhmä uudelleen</RFE_MachineSettings_Rename>
+  <RFE_MachineSettings_InvalidName>Anna yksilöllinen ryhmän nimi enintään 30 merkkiä.</RFE_MachineSettings_InvalidName>
+  <RFE_MachineSettings_PauseGroup>Keskeytä uusien tehtävien luominen koko ryhmälle</RFE_MachineSettings_PauseGroup>
+  <RFE_MachineSettings_Working>Työskentelee</RFE_MachineSettings_Working>
+  <RFE_MachineSettings_Waiting>Odottaa</RFE_MachineSettings_Waiting>
+  <RFE_MachineSettings_Off>Pois päältä</RFE_MachineSettings_Off>
+  <RFE_MachineSettings_Uninstalled>Poistettu</RFE_MachineSettings_Uninstalled>
+  <RFE_MachineSettings_Shared>Jaa toistojen määrä ryhmän kesken</RFE_MachineSettings_Shared>
+  <RFE_MachineSettings_Individual>Jokaisella koneella oma toistoraja</RFE_MachineSettings_Individual>
+  <RFE_MachineSettings_SharedTip>Ota käyttöön: kaikki koneet suorittavat yhden yhteisen tilauksen. Poista käytöstä: jokainen kone suorittaa määritellyn määrän itsenäisesti. Kohdevarastotasoja jaetaan edelleen.</RFE_MachineSettings_SharedTip>
+  <RFE_MachineSettings_ConfirmShared>Käytetäänkö valitun koneen jäljellä olevia toistoja koko ryhmän tilauksena?</RFE_MachineSettings_ConfirmShared>
+  <RFE_MachineSettings_ConfirmIndividual>Annetaanko jokaiselle jäsenelle oma toistoraja, alustettuna nykyiseen ryhmän jäännökseen?</RFE_MachineSettings_ConfirmIndividual>
+  <RFE_MachineSettings_SelectMembers>Valitse kaikki</RFE_MachineSettings_SelectMembers>
+  <RFE_MachineSettings_JoinSelected>Lisää valitut koneet</RFE_MachineSettings_JoinSelected>
+  <RFE_MachineSettings_ConfirmJoin>Korvataanko ryhmään liittyvien koneiden tilausjonot tämän ryhmän tilausjonolla? Käynnissä olevat tuotantokierrokset valmistuvat.</RFE_MachineSettings_ConfirmJoin>
+  <RFE_MachineSettings_Leave>Poistu ryhmästä (valitut koneet)</RFE_MachineSettings_Leave>
+  <RFE_MachineSettings_Dissolve>Hajota ryhmä</RFE_MachineSettings_Dissolve>
+  <RFE_MachineSettings_ConfirmDissolve>Hajotetaanko ryhmä ja säilytetäänkö nykyiset tilausasetukset? Yhteiset rajalliset tilaukset keskeytetään, jotta kullekin koneelle voi määrittää oman tuotantomäärän.</RFE_MachineSettings_ConfirmDissolve>
+  <RFE_MachineSettings_JoinExisting>Liity olemassa olevaan ryhmään</RFE_MachineSettings_JoinExisting>
+  <RFE_MachineSettings_RecipeUnavailable>Tämä kone ei voi tällä hetkellä suorittaa tätä ryhmälaskuria. Se jatkuu, kun resepti on saatavilla.</RFE_MachineSettings_RecipeUnavailable>
+
+  <RFE.Signal.Callout>Lisävaroituskuvake</RFE.Signal.Callout>
+  <RFE.Signal.CalloutDesc>Näytä kuvake laitteen yläpuolella sisäänrakennetun varoitusvalon lisäksi.</RFE.Signal.CalloutDesc>
+  <RFE.Signal.Settings>Varoitukset</RFE.Signal.Settings>
+  <RFE.Signal.SettingsDesc>Valitse, miten jokainen ongelmatyyppi ilmoitetaan tälle laitteelle.</RFE.Signal.SettingsDesc>
+  <RFE.Signal.Show>Näytä varoitukset</RFE.Signal.Show>
+  <RFE.Signal.Inherited>Oletus ({0})</RFE.Signal.Inherited>
+  <RFE.Signal.Restore>Palauta oletukset</RFE.Signal.Restore>
+  <RFE.Signal.Matrix>Laitteiden varoitukset</RFE.Signal.Matrix>
+  <RFE.Signal.MatrixDesc>Napsauta solua vaihtaaksesi kyseisen laiteryhmän oletustilaa. Yksittäiset laitteen asetukset ovat etusijalla.</RFE.Signal.MatrixDesc>
+  <RFE.Signal.Device>Laite</RFE.Signal.Device>
+  <RFE.Signal.Other>Muut ongelmat</RFE.Signal.Other>
+  <RFE.Signal.Mode.Off>Pois päältä</RFE.Signal.Mode.Off>
+  <RFE.Signal.Mode.Steady>Vakio</RFE.Signal.Mode.Steady>
+  <RFE.Signal.Mode.Pulse>Pulssia</RFE.Signal.Mode.Pulse>
+  <RFE.Signal.Name.Ingredients>Ei raaka-aineita</RFE.Signal.Name.Ingredients>
+  <RFE.Signal.Name.Output>Estetty lähtö</RFE.Signal.Name.Output>
+  <RFE.Signal.Name.Full>Täysi puskuri</RFE.Signal.Name.Full>
+  <RFE.Signal.Name.Fuel>Ei polttoainetta</RFE.Signal.Name.Fuel>
+  <RFE.Signal.Name.Supply>Ei polttoainetta tai ammuksia</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Seeds>Ei siemeniä</RFE.Signal.Name.Seeds>
+  <RFE.Signal.Name.Modules>Ei lennokkimoduuleja</RFE.Signal.Name.Modules>
+  <RFE.Signal.Name.Bench>Saatavilla ei ole työpöytää</RFE.Signal.Name.Bench>
+  <RFE.Signal.Name.Skill>Puutteellinen taito</RFE.Signal.Name.Skill>
+  <RFE.Signal.Name.Link>Tallennustila ei saatavilla</RFE.Signal.Name.Link>
+  <RFE.Signal.Group.Assemblers>Universaali, sopeutuva ja kvanttinen kokoonpanokoneet</RFE.Signal.Group.Assemblers>
+  <RFE.Signal.Group.Parts>Perusosat kokoonpanokone</RFE.Signal.Group.Parts>
+  <RFE.Signal.Group.Kitchens>Automaattiset keittiöt</RFE.Signal.Group.Kitchens>
+  <RFE.Signal.Group.Grinder>Lihapurkki</RFE.Signal.Group.Grinder>
+  <RFE.Signal.Group.FoodProcessing>Ruoka- ja fermentointikoneet</RFE.Signal.Group.FoodProcessing>
+  <RFE.Signal.Group.Stone>Automatisoitu kivenleikkaja</RFE.Signal.Group.Stone>
+  <RFE.Signal.Group.Recycling>Jätteenkäsittelijä ja metallin jalostus</RFE.Signal.Group.Recycling>
+  <RFE.Signal.Group.Art>Taidekone</RFE.Signal.Group.Art>
+  <RFE.Signal.Group.Furnaces>Uunit, kaikki tasot</RFE.Signal.Group.Furnaces>
+  <RFE.Signal.Group.Fish>Kalatalouslaitokset</RFE.Signal.Group.Fish>
+  <RFE.Signal.Group.SalAssemblers>S.A.L. kokoonpanokoneet</RFE.Signal.Group.SalAssemblers>
+  <RFE.Signal.Group.SalKitchen>S.A.L. keittiö</RFE.Signal.Group.SalKitchen>
+  <RFE.Signal.Group.SalOther>S.A.L. taide- ja kaivinkoneet</RFE.Signal.Group.SalOther>
+  <RFE.Signal.Group.Manual>Robottikäyttöinen konepöytä ja kaivosreuna</RFE.Signal.Group.Manual>
+  <RFE.Signal.Group.Quarry>Auger- ja pulssikielet</RFE.Signal.Group.Quarry>
+  <RFE.Signal.Group.Plasma>Plasmakielet</RFE.Signal.Group.Plasma>
+  <RFE.Signal.Group.Animal>Lihansyötökeskukset ja eläinkeräyslaitokset</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.Nano>Nanokultivaatorit</RFE.Signal.Group.Nano>
+  <RFE.Signal.Group.DroneCultivators>Lennokkikultivaatorit</RFE.Signal.Group.DroneCultivators>
+  <RFE.Signal.Group.Drones>Lennokkiasemat ja sarjat</RFE.Signal.Group.Drones>
+  <RFE.Signal.Group.Pullers>Siirtolankkeet, kaikki tyypit</RFE.Signal.Group.Pullers>
+  <RFE.Signal.Group.Conveyors>Kuljetinhihnat ja jakajat</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>Kasvualueen poimija</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>Älykkäät hyllyt ja kaiteet</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>Tulo-/lähtöportit ja työntekijät</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Fueler>Polttoainekone</RFE.Signal.Group.Fueler>
+  <RFE.Signal.Shortage>Ei riittävästi ainesosia</RFE.Signal.Shortage>
+  <RFE.Signal.Ingredients>Ei riittävästi käytettävissä olevia ainesosia. Tarkista syöttöalue, suodattimet ja varaukset.</RFE.Signal.Ingredients>
+  <RFE.Signal.Fuel>Ei sopivaa polttoainetta saatavilla.</RFE.Signal.Fuel>
+  <RFE.Signal.Supply>Tarjoa laitepolttoaineen tai ammuksen kanssa.</RFE.Signal.Supply>
+  <RFE.Signal.Seeds>Sopivia siemeniä ei löytynyt syöttöalueelta.</RFE.Signal.Seeds>
+  <RFE.Signal.Modules>Lennokkimoduuleja ei ole asennettu.</RFE.Signal.Modules>
+  <RFE.Signal.Bench>Työpiste puuttuu. Tarkista yhteys, virta ja korjaukset.</RFE.Signal.Bench>
+  <RFE.Signal.Skill>Tämä tilaus ylittää koneen taitotason.</RFE.Signal.Skill>
+  <RFE.Signal.Link>Varasto puuttuu. Tarkista portin yhteys ja varastoyksikön virta.</RFE.Signal.Link>
+  <RFE.Signal.Output>Odotetaan esineen sijoittamista. Tarkista kohde, vapaata tilaa ja varastosuodattimet.</RFE.Signal.Output>
+  <RFE.Signal.Full>Tulovirran pino täynnä. Tuotanto jatkuu, kun tila on vapautunut.</RFE.Signal.Full>
+  <RFE.Signal.Need>Vaaditaan — {0}</RFE.Signal.Need>
+  <RFE.Signal.Queue>Pinoissa odottaa — {0}</RFE.Signal.Queue>
+
+  <RFE_OutputMode>Tuloste</RFE_OutputMode>
+  <RFE_OutputNormal>normaali</RFE_OutputNormal>
+  <RFE_OutputKeep>Pidä tuotoksessa</RFE_OutputKeep>
+  <RFE_OutputForbid>Estä käyttö</RFE_OutputForbid>
+  <RFE_OutputModeTip>Normaali tuloste mahdollistaa kuljetuksen varastoon.\n\nPysy tuotoksessa jättää materiaalit käytettäväksi työlle ja manuaalisille tilauksille. Se suojaa kaikki vastaavat kohteet tuotoksen solussa valittuna ja väliaikaisesti estää jakelun koko varastoalueella.\n\nEstä käyttö merkitsee uusiksi sijoitetut kohteet estetyksi.</RFE_OutputModeTip>
+
+  <RFE_Output_Button>Lähtö</RFE_Output_Button>
+  <RFE_Output_Description>Valitse tuotantosijainti kaaviosta tai kartasta. Voit valita useita koneita ja asettaa yhteisen suunnan tai kohteen.</RFE_Output_Description>
+  <RFE_Output_Where>Kohde</RFE_Output_Where>
+  <RFE_Output_Machines>Koneet: {0}</RFE_Output_Machines>
+  <RFE_Output_Choose>Valitse kohde ({0})</RFE_Output_Choose>
+  <RFE_Output_All>Kaikille koneille</RFE_Output_All>
+  <RFE_Output_Hint>Voit myös valita solun kartalla</RFE_Output_Hint>
+  <RFE_Output_Back>Edellinen</RFE_Output_Back>
+  <RFE_Output_More>Lisää</RFE_Output_More>
+  <RFE_Output_Other>Lisävalinnat</RFE_Output_Other>
+  <RFE_Output_Conveyor>Kuljetinhihnaan</RFE_Output_Conveyor>
+  <RFE_Output_Own>Käytä paikallisia portteja</RFE_Output_Own>
+  <RFE_Output_Port>Porttiin</RFE_Output_Port>
+  <RFE_Output_Storage>Varastoon</RFE_Output_Storage>
+  <RFE_Output_Ground>Maalle</RFE_Output_Ground>
+  <RFE_Output_Via>To "{0}"</RFE_Output_Via>
+  <RFE_Output_Quoted>“{0}”</RFE_Output_Quoted>
+  <RFE_Output_WrongWay>Tämä portti vain jakaa tavaroita</RFE_Output_WrongWay>
+  <RFE_Output_Offline>Portti poissa käytöstä tai varasto ei ole saatavilla</RFE_Output_Offline>
+  <RFE_Output_Blocked>Valitse toinen solu. Tämä on estetty.</RFE_Output_Blocked>
+  <RFE_Output_Shared>Jaettu solu. Valitse suunta kaaviolla.</RFE_Output_Shared>
+  <RFE_Output_PickCell>Klikkaa tätä solua valitaksesi kaksi kohdetta</RFE_Output_PickCell>
+  <RFE_Output_PickAction>Vaihda hiiren osoittimen päälle painiketta nähdäksesi esikatselun</RFE_Output_PickAction>
+  <RFE_Output_Changed>Tuotantovaihtoehdot ovat muuttuneet. Avaa tuotannon valitsin uudelleen.</RFE_Output_Changed>
+  <RFE_Output_Count>{0}/{1}</RFE_Output_Count>
+  <RFE_Output_Apply>Käytä {0}/{1}</RFE_Output_Apply>
+  <RFE_Output_Review>Tarkastele kohteita</RFE_Output_Review>
+  <RFE_Output_Manual>Valitse portit manuaalisesti</RFE_Output_Manual>
+  <RFE_Output_Machine>Kone {0}</RFE_Output_Machine>
+  <RFE_Output_Skip>Ei muutosta</RFE_Output_Skip>
+  <RFE_Output_SidesLink>Etu, taka tai sivu</RFE_Output_SidesLink>
+  <RFE_Output_Sides>Mikä puoli jokaisesta koneesta?</RFE_Output_Sides>
+  <RFE_Output_RelativeHint>Nuoli osoittaa koneen etuosaa</RFE_Output_RelativeHint>
+  <RFE_Output_Front>Etu</RFE_Output_Front>
+  <RFE_Output_Rear>Takana</RFE_Output_Rear>
+  <RFE_Output_Left>Vasen</RFE_Output_Left>
+  <RFE_Output_Right>Oikea</RFE_Output_Right>
+
+  <RFE.Pickup.Stack.Count>{0} ottaa {1} tästä pinosta.</RFE.Pickup.Stack.Count>
+  <RFE.Pickup.Stack.Some>{0} ottaa tarvitsemansa tästä pinosta.</RFE.Pickup.Stack.Some>
+  <RFE.Pickup.Stack.Whole>{0} ottaa koko tämän pinon.</RFE.Pickup.Stack.Whole>
+  <RFE.Pickup.Stack.Single>{0} ottaa tämän yksikön.</RFE.Pickup.Stack.Single>
+  <RFE.Pickup.Stack.InUse>{0} käyttää tätä esinettä.</RFE.Pickup.Stack.InUse>
+  <RFE.Pickup.Stack.Unknown>Jotkut esineet otetaan pian.</RFE.Pickup.Stack.Unknown>
+  <RFE.Pickup.Wait.Count>Odotetaan, että {0} ottaa {1}.</RFE.Pickup.Wait.Count>
+  <RFE.Pickup.Wait.Some>Odotetaan, että {0} ottaa tarvitsemansa.</RFE.Pickup.Wait.Some>
+  <RFE.Pickup.Wait.Whole>Odotetaan, että {0} ottaa pinon.</RFE.Pickup.Wait.Whole>
+  <RFE.Pickup.Wait.Single>Odotetaan, että {0} ottaa esineen.</RFE.Pickup.Wait.Single>
+  <RFE.Pickup.Wait.InUse>Odotetaan, että {0} päättää.</RFE.Pickup.Wait.InUse>
+  <RFE.Pickup.Wait.Unknown>Odotetaan esineiden ottoa.</RFE.Pickup.Wait.Unknown>
+</LanguageData>

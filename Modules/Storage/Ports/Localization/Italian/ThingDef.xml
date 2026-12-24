@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I.label>porta I/O</PRF_IOPort_I.label>
+  <PRF_IOPort_I.description>Trasferisce articoli da o verso un’unità di stoccaggio collegata in qualsiasi punto della mappa.</PRF_IOPort_I.description>
+
+  <PRF_IOPort_II.label>porta I/O avanzata</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Le colonie possono raccogliere oggetti dall'unità di stoccaggio collegata e consegnare merci attraverso la stessa porta quando riduce il loro cammino. L'unità di stoccaggio controlla quali articoli accetta. Le macchine entro raggio di raccolta possono prelevare materiali mentre le colonie utilizzano la porta.</PRF_IOPort_II.description></LanguageData>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Перемикнути витягування</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>Витягувач неактивний, доки його не ввімкнуть.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Переключити стан роботи вкл./вимк.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Змінити сторону виходу.</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Змінити сторону виходу.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>Витягувати заборонені</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Якщо встановлено, цей витягувач також забере заборонені предмети. Це автоматично знятиме заборону зі всіх предметів, що взяті витягувачем. Параметр налаштовується на рівні витягувача.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Брати один предмет за раз</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>Якщо встановлено, витягувач буде брати лише один предмет за раз. Інакше він забирає цілі стопки одразу! Параметр налаштовується на рівні витягувача.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Сховище</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Встановіть фільтр для предметів, що будуть витягнуті.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Обрати копію з</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>Простий вилучувач – повільніший за новіші моделі.\nМоже витягувати з стрічок, ящиків, DSU, зон складу, полиць та розумних візків. За замовчуванням вимкнено і потребує активації для роботи. Не потрібен для завершення стрічки у сховище, але допомагає при складнішій логіці. Для кращого контролю встановіть фільтри та налаштування. За замовчуванням вилучувач не виводить предмети, якщо вони заборонені на цільовому місці або блоковані стіною чи іншим предметом.\n\nБілі клітинки – діапазон вводу; жовта – вихід.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Вилучувач зростаючої зони працює як будь‑який інший вилучувач, але замість збору зі зони складу він збирає предмети, що лежать на підлозі в сусідній зоні вирощування. Це дозволяє підбирати врожаддя, який ще не був перевезений.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Найсучасніші вилучувачі Mk.II з розширеними можливостями.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>Це стінова версія вилучувача Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Кутовий вилучувач, що працює під кутом 90°. Має подібні функції до стандартного вилучувача; білі клітинки – ввід, жовта – вихід. Напрямок можна змінити після розміщення. Може бути корисним у деяких випадках.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>Вхідна клітинка повинна торкатися зростаючої зони.</PRF_PlaceWorker_GrowZonePuller>
+  <RFE_Extraction_Title>Витяг</RFE_Extraction_Title>
+  <RFE_Extraction_Tip>Відкрити панель витягу. Виберіть, чи витягувати, скільки брати за раз і чи брати заборонені предмети. Зміни застосовуються до вибраних вилучувачів негайно.</RFE_Extraction_Tip>
+  <RFE_Extraction_Work>Робота</RFE_Extraction_Work>
+  <RFE_Extraction_Portion>За раз</RFE_Extraction_Portion>
+  <RFE_Extraction_Forbidden>Заборонені предмети</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Off>Вимк.</RFE_Extraction_Off>
+  <RFE_Extraction_On>Увімк.</RFE_Extraction_On>
+  <RFE_Extraction_Single>Один предмет</RFE_Extraction_Single>
+  <RFE_Extraction_Stack>Весь стос</RFE_Extraction_Stack>
+  <RFE_Extraction_Skip>Пропустити</RFE_Extraction_Skip>
+  <RFE_Extraction_Take>Брати</RFE_Extraction_Take>
+  <RFE_Extraction_Mixed>Мішаний</RFE_Extraction_Mixed>
+  <RFE_Extraction_MixedWork>{0} з {1} включено</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>Доставлені предмети стануть дозволеними.</RFE_Extraction_Unforbid>
+
+  <RFE_Route_Title>Маршрут</RFE_Route_Title>
+  <RFE_Route_MixedTitle>Руки</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>Ліва кнопка встановлює вихід, права — вхід. У режимі лише лівої кнопки спочатку виберіть вхід, потім вихід. Кожен клік діє негайно.</RFE_Route_Tip>
+  <RFE_Route_Unavailable>Цей бік не можна використовувати для цієї дії.</RFE_Route_Unavailable>
+  <RFE_Route_Finish>Крок 2. Виберіть клітинку відпуску</RFE_Route_Finish>
+  <RFE_Route_Matched>Руки зіставлені з портами</RFE_Route_Matched>
+  <RFE_Route_Reversed>Маршрути перевернуті</RFE_Route_Reversed>
+  <RFE_Route_NoChange>Без змін</RFE_Route_NoChange>
+  <RFE_Route_Floor>Доступна клітинка</RFE_Route_Floor>
+  <RFE_Route_Belt>Конвеєрна стрічка</RFE_Route_Belt>
+  <RFE_Route_Storage>Сховище</RFE_Route_Storage>
+  <RFE_Route_Source>Вихідний порт — забирайте тут</RFE_Route_Source>
+  <RFE_Route_Sink>Вхідний порт — відпускайте тут</RFE_Route_Sink>
+  <RFE_Route_Wall>Клітинка заборонена</RFE_Route_Wall>
+  <RFE_Route_Offline>Перевірте живлення порту та зв’язок зі сховищем.</RFE_Route_Offline>
+  <RFE_Route_Pusher>Відштовхувачі не можна використовувати з рукою.</RFE_Route_Pusher>
+  <RFE_Route_Edge>Поза картою</RFE_Route_Edge>
+  <RFE_Route_Take>Забрати</RFE_Route_Take>
+  <RFE_Route_Put>Вивести</RFE_Route_Put>
+  <RFE_Route_All>Усе</RFE_Route_All>
+  <RFE_Route_Dual>Ліва + права кнопки</RFE_Route_Dual>
+  <RFE_Route_Steps>Тільки ліва кнопка</RFE_Route_Steps>
+  <RFE_Route_RMB>Права</RFE_Route_RMB>
+  <RFE_Route_LMB>Ліва</RFE_Route_LMB>
+  <RFE_Route_Grab>Забрати</RFE_Route_Grab>
+  <RFE_Route_Drop>Відпустити</RFE_Route_Drop>
+  <RFE_Route_LeftAssign>Наступний клік лівою кнопкою</RFE_Route_LeftAssign>
+  <RFE_Route_Mixed>Змішано</RFE_Route_Mixed>
+  <RFE_Route_Swap>Поміняти кінці</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Переміщати вхід і вихід, де можливо.</RFE_Route_SwapHint>
+  <RFE_Route_Recommended>Рекомендовано</RFE_Route_Recommended>
+  <RFE_Route_Auto>Відповідність портів</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Відповідає лише однозначним портам.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>Карта для одного рукава, діаграма для групи.</RFE_Route_Scope>
+  <RFE_Route_Focus>Використайте "Усі", щоб редагувати всю групу.</RFE_Route_Focus>
+  <RFE_Route_Hint>Натисніть комірку, щоб негайно змінити маршрут.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>У цьому режимі використовуйте лише ліву кнопку миші.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>Спільна комірка. Виберіть рукав за номером.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Виберіть точку віддачі групи на діаграмі.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>Завершіть поточний маршрут перш ніж перейти до іншого.</RFE_Route_Stay>
+  <RFE_Route_Updated>Рукави змінено</RFE_Route_Updated>
+</LanguageData>

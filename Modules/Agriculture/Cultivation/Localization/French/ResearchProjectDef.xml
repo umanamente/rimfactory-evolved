@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutomaticFarmingII.label>agriculture automatisée améliorée</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>Des améliorations supplémentaires à l'agriculture automatisée augmentent désormais considérablement la production des cultures et un entretien plus attentif de votre ferme grâce aux drones de travail améliorés.</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingI.label>agriculture automatisée</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>Un drone agricole est un véhicule aérien sans pilote utilisé pour aider à optimiser les opérations agricoles, augmenter la production des cultures et surveiller leur croissance. Les capteurs et les capacités d'imagerie numérique peuvent offrir aux agriculteurs une image plus riche de leurs champs.</PRF_AutomaticFarmingI.description>
+
+  <PRF_AutomaticFarmingIII.label>agriculture automatisée avancée</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>Avec l’utilisation avancée de mécanites et un meilleur contrôle IA, les cultivateurs peuvent désormais travailler même sans drones ou avec une version améliorée de drone. Les arroseurs fonctionnent également plus rapidement maintenant.</PRF_AutomaticFarmingIII.description>
+</LanguageData>

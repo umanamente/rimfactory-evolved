@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.label>canteras automáticas</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Crea edificios que pueden extraer minerales y rocas aleatorias del subsuelo profundo. La mayoría de formas de minería automática pueden atraer la atención de insectoides, así que mantén un ojo en eso.</PRF_AutonomousMining.description>
+
+  <PRF_AutonomousMining.discoveredLetterTitle>Acerca de: Introducción a los mineros autónomos</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>canteras automáticas mejoradas</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Construye mineros automáticos más avanzados que trabajan más rápido, aunque seguirán atrayendo infestaciones al mismo ritmo.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>canteras del núcleo profundo</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Construye dos formas aún más avanzadas de mineros. Uno solo producirá recursos sin piedra, y otro permite extraer recursos específicos. Ninguno de los mineros de nivel 3 atraerá infestaciones gracias a la tecnología avanzada que utiliza para amortiguar vibraciones.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Has investigado el taladro de barrena. Con esto has desbloqueado el minero automático de nivel 1.\nEste minero extraerá objetos aleatorios con el tiempo, y puede iniciar infestaciones como los taladros estándar.\n\nEl minero de nivel 2 es del mismo tipo, solo que más rápido y extrae acero en lugar de escoria.\n\nEl nivel 3 tiene dos tipos de mineros.\nEl primero es un minero aleatorio como las generaciones anteriores, extraerá minerales raros sin trozos de piedra.\nEl segundo es un nuevo tipo donde puedes fijar exactamente qué mineral quieres. Extraerá principalmente ese, pero también tendrá probabilidad de extraer chatarra y minerales raros.\n\nSi deseas habilitar el modo desequilibrado para los mineros y desbloquear todos los minerales añadidos por el mod, puedes cambiarlo en la configuración del mod.</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>

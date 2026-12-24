@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_Slaughterhouse.label>自动宰杀场</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>可以设置范围自动屠宰驯化的动物，并设置极限，只让雌性存活。</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>装甲屠宰场</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>根据设定的畜群上限自动屠宰多余动物，将完整尸体送到选定输出格。装甲屠宰室可容纳屠宰时的爆炸和毒气云。请在屠宰设置中检查可能绕过防护的未知效果。</PRF_Slaughterhouse_II.description>
+</LanguageData>

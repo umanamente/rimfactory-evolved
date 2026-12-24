@@ -1,0 +1,53 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+
+namespace RimFactory.MachineTests;
+
+internal static class Verdict
+{
+    public static readonly Dictionary<int, (string Name, int Checks, int Ticks)> Cases = new()
+    {
+        [938] = ("S.A.L. stonecutting", 10, 6500),
+        [953] = ("Recipe import in both build orders", 20, 13200),
+        [935] = ("Auger fuel consumption", 8, 83250),
+        // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
+        [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431)
+    };
+
+    public static GameResult Read(string profile, RunRequest request, int pid)
+    {
+        var result = JsonSerializer.Deserialize<GameResult>(File.ReadAllText(Path.Combine(profile, "game-result.json")));
+        request.Verify(result.Build);
+        if (result.Build.Pid != pid || result.Cases.Count == 0 ||
+            !result.Cases.Select(c => c.Issue).SequenceEqual(request.Issues))
+            throw new InvalidDataException("Wrong process or incomplete case list.");
+        foreach (var test in result.Cases)
+        {
+            if (Logistics.Scenario(test.Issue) is { } scenario)
+            {
+                if (test.Error == null)
+                {
+                    scenario.Verify(test, profile);
+                    Recovery.VerifySave(test, profile);
+                }
+                continue;
+            }
+            var expected = Cases[test.Issue];
+            if (test.Error == null && (test.Checks.Count != expected.Checks || test.Ticks != expected.Ticks))
+                throw new InvalidDataException($"Incomplete #{test.Issue}: {test.Checks.Count} checks, {test.Ticks} ticks.");
+        }
+        var expectedEnd = result.Cases.All(c => c.Passed) ? "PASS" : "FAIL";
+        if (File.ReadLines(Path.Combine(profile, "results.txt")).LastOrDefault() != expectedEnd)
+            throw new InvalidDataException("Missing or inconsistent end marker.");
+        return result;
+    }
+
+    public static bool IsGameError(string line) =>
+        Regex.IsMatch(line, @"^(?:\d\d:\d\d:\d\d\s+)?(?:ERR(?:OR)?|FATAL|Unhandled exception)\b|\b[\w.]*Exception:" +
+            @"|\bWARN\s+.*(?:not deep-saved|Could not resolve reference|with null pawn after loading|Random state stack is not empty)",
+            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+}

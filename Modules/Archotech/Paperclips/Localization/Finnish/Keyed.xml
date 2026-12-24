@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFuelConsumption>Polttoaineen kulutus: {0} EMC/s</PaperclipFuelConsumption>
+  <PaperclipProductionPerSecond>EMC:n tuotanto: {0} EMC/s</PaperclipProductionPerSecond>
+  <PaperclipGeneratorEfficiency>Nykyinen tehokkuus: {0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>EMC loppuu: {0}</PaperclipsRunOutIn>
+  <SetPaperclipConsumptionPerSecond>Säädä EMC:n kulutusta</SetPaperclipConsumptionPerSecond>
+  <SetPaperclipProductionPerSecond>Säädä EMC:n tuotantoa</SetPaperclipProductionPerSecond>
+  <SetPaperclipConsumptionPerSecond_Desc>Muuta EMC:n kulutusta sekunnissa.</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>Muuta EMC:n tuotantoa sekunnissa.</SetPaperclipProductionPerSecond_Desc>
+  <PRFPaperclipDuplicatorTab>Monistaja</PRFPaperclipDuplicatorTab>
+  <PaperclipsInDuplicator>EMC duplicatorissa: {0}</PaperclipsInDuplicator>
+  <PRFNotEnoughPaperclips>Ei riittävästi EMC:tä.</PRFNotEnoughPaperclips>
+  <SuccessfullyDepositedPaperclips>Talletettiin onnistuneesti {0} EMC:tä.</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>Viedtiin onnistuneesti {0} EMC:tä.</SuccessfullyWithdrawnPaperclips></LanguageData>

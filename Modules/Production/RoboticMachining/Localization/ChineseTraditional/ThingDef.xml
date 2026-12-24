@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- PRFQuantumComputer -->
+
+
+  <!-- TableRoboticMachining -->
+  <TableRoboticMachining.label>機器人工作站</TableRoboticMachining.label>
+  <TableRoboticMachining.description>用於製造自動化相關建築零件的機器。</TableRoboticMachining.description>
+  <!--PaperclipFactory-->
+  
+  <!--PRFPaperclipPowerGenerator-->
+  
+  <!--AtomicReconstructor-->
+  
+  <!--Battery10k-->
+  <!--Battery100k-->
+  <!--PRFMegaCapacitor-->
+  
+  <!--PRFHexCapacitor-->
+  
+   <!--PRFPaperclipDuplicator-->
+  
+
+</LanguageData>

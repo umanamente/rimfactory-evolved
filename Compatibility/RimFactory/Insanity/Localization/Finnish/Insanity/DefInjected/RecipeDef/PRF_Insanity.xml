@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArchoMakePsychicInsanityLance.label>valmista psyykkinen hulluussauva</ArchoMakePsychicInsanityLance.label>
+  <ArchoMakePsychicInsanityLance.description>Valmista psyykkinen hulluussauva.</ArchoMakePsychicInsanityLance.description>
+  <ArchoMakePsychicInsanityLance.jobString>Valmistetaan psyykkistä hulluussauvaa.</ArchoMakePsychicInsanityLance.jobString>
+  <ArchoMakePsychicShockLance.label>valmista psyykkinen shokkisauva</ArchoMakePsychicShockLance.label>
+  <ArchoMakePsychicShockLance.description>Valmista psyykkinen shokkisauva.</ArchoMakePsychicShockLance.description>
+  <ArchoMakePsychicShockLance.jobString>Valmistetaan psyykkistä shokkisauvaa.</ArchoMakePsychicShockLance.jobString>
+  <ArchoMakePsychicAnimalPulser.label>valmista psyykkinen eläinsäteilijä</ArchoMakePsychicAnimalPulser.label>
+  <ArchoMakePsychicAnimalPulser.description>Valmista psyykkinen eläinsäteilijä.</ArchoMakePsychicAnimalPulser.description>
+  <ArchoMakePsychicAnimalPulser.jobString>Valmistetaan psyykkistä eläinsäteilijää.</ArchoMakePsychicAnimalPulser.jobString>
+  <ArchoMakePsychicSoothePulser.label>valmista psyykkinen rauhoitussäteilijä</ArchoMakePsychicSoothePulser.label>
+  <ArchoMakePsychicSoothePulser.description>Valmista psyykkinen rauhoitussäteilijä.</ArchoMakePsychicSoothePulser.description>
+  <ArchoMakePsychicSoothePulser.jobString>Valmistetaan psyykkistä rauhoitussäteilijää.</ArchoMakePsychicSoothePulser.jobString>
+  <ArchoMakePsychicEmanator.label>valmista psyykkinen säteilijä</ArchoMakePsychicEmanator.label>
+  <ArchoMakePsychicEmanator.description>Valmista psyykkinen säteilijä.</ArchoMakePsychicEmanator.description>
+  <ArchoMakePsychicEmanator.jobString>Valmistetaan psyykkistä säteilijää.</ArchoMakePsychicEmanator.jobString>
+  <ArchoMakeMechSerumHealer.label>valmista parantava mekaseerumi</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>Valmista parantava mekaseerumi.</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>Valmistetaan parantavaa mekaseerumia.</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>valmista elvyttävä mekaseerumi</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>Valmista elvyttävä mekaseerumi.</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>Valmistetaan elvyttävää mekaseerumia.</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakeVanometricPowerCell.label>valmista vanometrinen energiakenno</ArchoMakeVanometricPowerCell.label>
+  <ArchoMakeVanometricPowerCell.description>Valmista vanometrinen energiakenno.</ArchoMakeVanometricPowerCell.description>
+  <ArchoMakeVanometricPowerCell.jobString>Valmistetaan vanometristä energiakennoa.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeInfiniteChemreactor.label>valmista loputon biopolttoainereaktori</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>Valmista loputon biopolttoainereaktori.</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>Valmistetaan loputonta biopolttoainereaktoria.</ArchoMakeInfiniteChemreactor.jobString>
+  <PRFFuseXAndYCOmposite.label>Yhdistä X‑ ja Y‑komposiitti</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Valmista 40 Z‑komposiittia yhdistämällä 10 X‑komposiittiä ja 10 Y‑komposiittiä sekä volatitea.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Valmistetaan Z‑komposiitti.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>ttee EMC (käsittele 1 esine)</MakePaperclips.label>
+  <MakePaperclips.description>Tee EMC, käsittelee 1 esinettä (10 pienelle volyymille) kerralla.</MakePaperclips.description>
+  <MakePaperclips.jobString>Valmistetaan EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>ttee EMC (käsittele 10 esinettä)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Tee EMC, käsittelee 10 esinettä (100 pienelle volyymille) kerralla.</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Valmistetaan EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>ttee EMC (käsittele 75 esinettä)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Tee EMC, käsittelee 75 esinettä (750 pienelle volyymille) kerralla.</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Valmistetaan EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>ttee AI‑henkilöystävästä heikosta AI‑siruista</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Valmista tekoälyn persoonaydin yhdistämällä 10 heikkoa tekoälysirua.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Valmistetaan tekoälyn persoonaydintä.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+</LanguageData>

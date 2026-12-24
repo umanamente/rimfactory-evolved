@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>BuildingsAutomation</defName>
+    <!-- Translators: Category label for automated building types shown in the build menu and on inspection. -->
+    <label>automation</label>
+    <parent>Buildings</parent>
+  </ThingCategoryDef></Defs>

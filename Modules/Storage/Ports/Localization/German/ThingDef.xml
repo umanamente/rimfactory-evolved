@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I.label>E/A-Port</PRF_IOPort_I.label>
+  <PRF_IOPort_I.description>Überträgt Gegenstände zu oder von einer verknüpften Lagereinheit überall auf der Karte.</PRF_IOPort_I.description>
+
+  <PRF_IOPort_II.label>Fortgeschrittener E/A-Port</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Pawns können Gegenstände aus der verknüpften Lagerkiste aufnehmen und Waren über denselben Port liefern, wenn er ihre Wege verkürzt. Die Lagerkiste bestimmt, welche Gegenstände sie akzeptiert. Maschinen im Aufnahmeradius können Materialien ziehen, während Pawns den Port benutzen.</PRF_IOPort_II.description></LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I_HelpText>Цифрове сховище (DSU) збирає збережені предмети у центральній клітинці. Типова місткість становить 768 стопок, її можна змінити в налаштуваннях мода.\n\nСкористайтеся полем пошуку на вкладці «Предмети», щоб знайти збережені предмети. Клацніть предмет правою кнопкою миші, щоб побачити доступні дії. Кнопка доступу колоністів визначає, чи можуть вони брати предмети безпосередньо, чи мають використовувати порти введення-виведення.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Розширені кольори сховища</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Відкрити повний редактор для налаштування значень RGB, колоризації окремих касет і блоків, налаштування ефектів охолодження та копіювання зовнішнього вигляду. Якщо вимкнено, виберіть один колір для всього вмісту. Перемикання режимів зберігає існуючі кольори.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Колір сховища</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Виберіть один колір для всього вмісту сховища. Увімкніть розширений редактор у налаштуваннях моду, щоб отримати більше можливостей.</RFE_DisplayColorTip>
+  <RFE_DisplayBlue>Синій</RFE_DisplayBlue>
+  <RFE_DisplaySky>Блакитний</RFE_DisplaySky>
+  <RFE_DisplayMint>М'ятний</RFE_DisplayMint>
+  <RFE_DisplayGreen>Зелений</RFE_DisplayGreen>
+  <RFE_DisplayAmber>Янтарний</RFE_DisplayAmber>
+  <RFE_DisplayCoral>Кораловий</RFE_DisplayCoral>
+  <RFE_DisplayPink>Рожевий</RFE_DisplayPink>
+  <RFE_DisplayLilac>Ліловий</RFE_DisplayLilac>
+  <RFE_DisplayWhite>Білий</RFE_DisplayWhite>
+  <RFE_DisplayTitle>Вигляд сховища</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Налаштуйте кольори та візуальні ефекти. Скопіюйте або вставте зовнішній вигляд сховища того ж типу.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Усі слоти</RFE_DisplayAll>
+  <RFE_DisplayPixels>Пікселі</RFE_DisplayPixels>
+  <RFE_DisplayBrick>Блок {0}</RFE_DisplayBrick>
+  <RFE_DisplayCassette>Касета {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>Декілька кольорів</RFE_DisplayMixed>
+  <RFE_DisplayFrost>Льодовий ефект</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Кристали льоду</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Підсвітка</RFE_DisplayLight>
+  <RFE_DisplayCopy>Копіювати</RFE_DisplayCopy>
+  <RFE_DisplayPaste>Вставити</RFE_DisplayPaste>
+  <RFE_DisplayReset>За замовчуванням</RFE_DisplayReset>
+  <RFE_DisplayCopied>Вигляд сховища скопійовано.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Вставте кольори та ефекти з сховища того ж типу. Фільтри і вміст залишаться незмінними.</RFE_DisplayPasteTip>
+</LanguageData>

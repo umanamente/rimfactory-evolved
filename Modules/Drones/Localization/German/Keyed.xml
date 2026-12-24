@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFDroneStation_NumberOfDrones>Gespeicherte Drohnen: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneName>Drohne</PRFDroneName>
+  <PRFDroneStationLockdown>Sperre</PRFDroneStationLockdown>
+  <PRFDroneStationLockdownDesc>Alle aktiven Drohnen zurückrufen und die Drohnestation deaktivieren.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownAll>Alle sperren</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>Sperre für alle Drohnestationen auf der Karte aktivieren.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLiftLockdownAll>Alle reaktivieren</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>Alle Drohnestationen auf der Karte reaktivieren.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\nBereich auswählen</PRFDroneStationSelectArea>
+  <PRFDroneStationUnrestricted>Unbeschränkt</PRFDroneStationUnrestricted>
+  <ITab_DroneStation_labelKey>Einstellungen</ITab_DroneStation_labelKey>
+  <ITab_DroneStation_InfoLabel>Jobs für diese Drohnestation ein/ausschalten</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_HeaderLabel>Drohnestations-Einstellungen</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_averageskill>Durchschnittliche relevante Fähigkeiten: </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_Sleeptimes>Schlafzeiten der Drohnestation (rot markiert)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_SetTargetFuel>Treibstoffniveau der Drohnestation</ITab_DroneStation_SetTargetFuel>
+  <RFE_DroneControl_Title>Drohnen</RFE_DroneControl_Title>
+  <RFE_DroneControl_Tip>Verwalten Sie die Rückruf- und Startberechtigung für ausgewählte Stationen, deren Gruppen oder alle Ihre Stationen auf dieser Karte.</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Groups>Gruppen</RFE_DroneControl_Groups>
+  <RFE_DroneControl_Map>Gesamte Karte</RFE_DroneControl_Map>
+  <RFE_DroneControl_ThisStation>Diese Station</RFE_DroneControl_ThisStation>
+  <RFE_DroneControl_Selected>Ausgewählt</RFE_DroneControl_Selected>
+  <RFE_DroneControl_GroupName>Gruppe: {0}</RFE_DroneControl_GroupName>
+  <RFE_DroneControl_Assign>Gruppe zuweisen…</RFE_DroneControl_Assign>
+  <RFE_DroneControl_Ungrouped>Keine Gruppe</RFE_DroneControl_Ungrouped>
+  <RFE_DroneControl_MixedGroups>Verschiedene Gruppen</RFE_DroneControl_MixedGroups>
+  <RFE_DroneControl_NewGroup>Neue Gruppe</RFE_DroneControl_NewGroup>
+  <RFE_DroneControl_Create>Erstellen</RFE_DroneControl_Create>
+  <RFE_DroneControl_InvalidName>Geben Sie einen eindeutigen Gruppennamen ein.</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>Noch keine Gruppen. Weisen Sie einer Station eine Gruppe zu, um eine zu erstellen.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_Empty>Keine Stationen</RFE_DroneControl_Empty>
+  <RFE_DroneControl_Count>{0} von {1} blockiert</RFE_DroneControl_Count>
+  <RFE_DroneControl_Allowed>Start erlaubt</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>Start blockiert</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Recall>Zurückrufen</RFE_DroneControl_Recall>
+  <RFE_DroneControl_Permit>Start erlauben</RFE_DroneControl_Permit>
+  <RFE_DroneControl_RecallTip>Aktive Drohnen unterbrechen und zurück zu ihren Stationen schicken. Neue Starts werden verhindert, bis die Sperre aufgehoben wird.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>Sperre aufheben. Stationen können Drohnen starten, wenn Strom vorhanden ist, Drohnen verfügbar sind und Aufgaben bestehen. Zurückkehrende Drohnen beenden ihre Rückreise.</RFE_DroneControl_PermitTip>
+</LanguageData>

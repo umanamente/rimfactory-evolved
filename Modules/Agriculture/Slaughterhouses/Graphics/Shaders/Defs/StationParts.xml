@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_StationParts</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_StationParts.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_StationParts.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_StationParts</defName>
+    <shaderPath>Map/RFE_StationParts</shaderPath>
+  </ShaderTypeDef>
+</Defs>

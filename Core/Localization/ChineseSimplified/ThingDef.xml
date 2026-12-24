@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--<PRF_Shearer.label>自动剪毛站</PRF_Shearer.label>-->
+  <!--<PRF_Shearer.description>自动剪毛站是一个2x2的饲养箱，但在箱子下方是一套机器臂和剪刀用于剪毛，并将毛料放在动物站立的地方。 适用于任何已被驯服的动物。</PRF_Shearer.description>-->
+  <!--<PRF_Shearer_Blueprint.label>自动剪毛站（蓝图）</PRF_Shearer_Blueprint.label>-->
+  <!--<PRF_Shearer_Frame.label>自动剪毛站（建造中）</PRF_Shearer_Frame.label>-->
+  <!--<PRF_Shearer_Frame.description>自动剪毛站是一个2x2的饲养箱，但在箱子下方是一套机器臂和剪刀用于剪毛，并将毛料放在动物站立的地方。 适用于任何已被驯服的动物。</PRF_Shearer_Frame.description>-->
+
+  <!--<PRF_Milker.label>自动挤奶站</PRF_Milker.label>-->
+  <!--<PRF_Milker.description>自动挤奶站是一个2x2的饲养箱，在箱子下面是一组复杂的机器臂和收集结构，用于采集动物的奶。 适用于任何已被驯服的动物。</PRF_Milker.description>-->
+  <!--<PRF_Milker_Blueprint.label>自动挤奶站（蓝图）</PRF_Milker_Blueprint.label>-->
+  <!--<PRF_Milker_Frame.label>自动挤奶站（建造中）</PRF_Milker_Frame.label>-->
+  <!--<PRF_Milker_Frame.description>自动挤奶站是一个2x2的饲养箱，在箱子下面是一组复杂的机器臂和收集结构，用于获动物的奶。 适用于任何已被驯服的动物。</PRF_Milker_Frame.description>-->
+
+  <!--<PRF_GenericAnimalHarvester.label>通用动物饲养站</PRF_GenericAnimalHarvester.label>-->
+  <!--<PRF_GenericAnimalHarvester.description>可以从动物身上挤奶/剪毛的高级版本自动饲养站。</PRF_GenericAnimalHarvester.description>-->
+  <!--<PRF_GenericAnimalHarvester_Blueprint.label>通用动物饲养站（蓝图）</PRF_GenericAnimalHarvester_Blueprint.label>-->
+  <!--<PRF_GenericAnimalHarvester_Frame.label>通用动物饲养站（建造中）</PRF_GenericAnimalHarvester_Frame.label>-->
+  <!--<PRF_GenericAnimalHarvester_Frame.description>可以从动物身上挤奶/剪毛的高级版本自动饲养站。</PRF_GenericAnimalHarvester_Frame.description>-->
+
+
+
+
+  <!--<PRF_TypeTwoAssembler_I.label>机械学习工作站</PRF_TypeTwoAssembler_I.label>-->
+  <!--<PRF_TypeTwoAssembler_I.description>一个由计算机控制的自动工作站。刚获得配方时工作效率较低，随着工作时间增长逐渐提高效率。</PRF_TypeTwoAssembler_I.description>-->
+  <!--<PRF_TypeTwoAssembler_I_Blueprint.label>机械学习工作站(蓝图)</PRF_TypeTwoAssembler_I_Blueprint.label>-->
+  <!--<PRF_TypeTwoAssembler_I_Blueprint_Install.label>机械学习工作站(蓝图)</PRF_TypeTwoAssembler_I_Blueprint_Install.label>-->
+  <!--<PRF_TypeTwoAssembler_I_Frame.label>机械学习工作站(建造中)</PRF_TypeTwoAssembler_I_Frame.label>-->
+  <!--<PRF_TypeTwoAssembler_I_Frame.description>一个由计算机控制的自动工作站。刚获得配方时工作效率较低，随着工作时间增长逐渐提高效率。</PRF_TypeTwoAssembler_I_Frame.description>-->
+
+  <!--<PRF_TypeOneAssembler_I.label>通用工作站</PRF_TypeOneAssembler_I.label>-->
+  <!--<PRF_TypeOneAssembler_I.description>一个由计算机控制的工作站。从配方数据库中读取配方指令。</PRF_TypeOneAssembler_I.description>-->
+  <!--<PRF_TypeOneAssembler_I_Blueprint.label>通用工作站（蓝图）</PRF_TypeOneAssembler_I_Blueprint.label>-->
+  <!--<PRF_TypeOneAssembler_I_Blueprint_Install.label>通用工作站（蓝图）</PRF_TypeOneAssembler_I_Blueprint_Install.label>-->
+  <!--<PRF_TypeOneAssembler_I_Frame.label>通用工作站（建造中）</PRF_TypeOneAssembler_I_Frame.label>-->
+  <!--<PRF_TypeOneAssembler_I_Frame.description>一个由计算机控制的工作站。从配方数据库中读取配方指令。</PRF_TypeOneAssembler_I_Frame.description>-->
+
+  <!--<PRF_SelfCookerI.label>自动烹饪机</PRF_SelfCookerI.label>-->
+  <!--<PRF_SelfCookerI.description>一个会自己做饭的自动烹饪机，你只需要看着它做饭就行了。</PRF_SelfCookerI.description>-->
+  <!--<PRF_SelfCookerI_Blueprint.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint.label>-->
+  <!--<PRF_SelfCookerI_Blueprint_Install.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint_Install.label>-->
+  <!--<PRF_SelfCookerI_Frame.label>自动烹饪机（建造中）</PRF_SelfCookerI_Frame.label>-->
+  <!--<PRF_SelfCookerI_Frame.description>一个会自己做饭的自动烹饪机，你只需要看着它做饭就行了。</PRF_SelfCookerI_Frame.description>-->
+
+
+  <!-- Recipe database -->
+
+  <!--<PRF_RecipeDatabase.label>配方数据库</PRF_RecipeDatabase.label>-->
+  <!--<PRF_RecipeDatabase.description>存储配方供智能工作站使用，并从相邻的工作台中导出配方。 我不知道这么多按钮干...</PRF_RecipeDatabase.description>-->
+  <!--<PRF_RecipeDatabase_Blueprint.label>配方数据库（蓝图）</PRF_RecipeDatabase_Blueprint.label>-->
+  <!--<PRF_RecipeDatabase_Blueprint_Install.label>配方数据库（蓝图）</PRF_RecipeDatabase_Blueprint_Install.label>-->
+  <!--<PRF_RecipeDatabase_Frame.label>配方数据库（建造中）</PRF_RecipeDatabase_Frame.label>-->
+  <!--<PRF_RecipeDatabase_Frame.description>存储配方供智能工作站使用，并从相邻的工作台中导出配方。 我不知道这么多按钮干...</PRF_RecipeDatabase_Frame.description>-->
+
+
+
+
+  <!-- Cultivator -->
+
+  <!--<CultivatorTools_Cultivator.label>耕作机</CultivatorTools_Cultivator.label>-->
+  <!--<CultivatorTools_Cultivator.description>耕种机可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</CultivatorTools_Cultivator.description>-->
+  <!--<CultivatorTools_Cultivator_Blueprint.label>耕作机（蓝图）</CultivatorTools_Cultivator_Blueprint.label>-->
+  <!--<CultivatorTools_Cultivator_Frame.label>耕作机（建造中）</CultivatorTools_Cultivator_Frame.label>-->
+  <!--<CultivatorTools_Cultivator_Frame.description>耕种机可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</CultivatorTools_Cultivator_Frame.description>-->
+
+  <!--<PRF_DroneCultivator_II_sun.label>太阳灯耕作机</PRF_DroneCultivator_II_sun.label>-->
+  <!--<PRF_DroneCultivator_II_sun.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun.description>-->
+  <!--<PRF_DroneCultivator_II_sun_Blueprint.label>太阳灯耕作机（蓝图）</PRF_DroneCultivator_II_sun_Blueprint.label>-->
+  <!--<PRF_DroneCultivator_II_sun_Frame.label>太阳灯耕作机（建造中）</PRF_DroneCultivator_II_sun_Frame.label>-->
+  <!--<PRF_DroneCultivator_II_sun_Frame.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun_Frame.description>-->
+
+
+  <!-- Sprinkler -->
+
+  <!--<PRF_Sprinkler_I.label>洒水器</PRF_Sprinkler_I.label>-->
+  <!--<PRF_Sprinkler_I.description>一个大范围的洒水器，每次洒水增加植物生长一小时。 效果是可堆迭的，即使植物休息也可以起作用。</PRF_Sprinkler_I.description>-->
+  <!--<PRF_Sprinkler_I_Blueprint.label>洒水器（蓝图）</PRF_Sprinkler_I_Blueprint.label>-->
+  <!--<PRF_Sprinkler_I_Frame.label>洒水器（建造中）</PRF_Sprinkler_I_Frame.label>-->
+  <!--<PRF_Sprinkler_I_Frame.description>一个大范围的洒水器，每次洒水增加植物生长一小时。 效果是可堆迭的，即使植物休息也可以起作用。</PRF_Sprinkler_I_Frame.description>-->
+
+  <!--<PRF_DeepQuarry_mkII.label>深矿机</PRF_DeepQuarry_mkII.label>-->
+  <!--<PRF_DeepQuarry_mkII.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料等。每6小时生产一次随机资源。</PRF_DeepQuarry_mkII.description>-->
+  <!--<PRF_DeepQuarry_Blueprint.label>深矿机（蓝图）</PRF_DeepQuarry_Blueprint.label>-->
+  <!--<PRF_DeepQuarry_Frame.label>深矿机（建造中）</PRF_DeepQuarry_Frame.label>-->
+  <!--<PRF_DeepQuarry_Frame.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料等。每6小时生产一次随机资源。</PRF_DeepQuarry_Frame.description>-->
+
+
+</LanguageData>

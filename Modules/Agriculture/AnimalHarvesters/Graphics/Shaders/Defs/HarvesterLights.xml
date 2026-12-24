@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_HarvesterLights</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_HarvesterLights.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_HarvesterLights</defName>
+    <shaderPath>Map/RFE_HarvesterLights</shaderPath>
+  </ShaderTypeDef>
+</Defs>

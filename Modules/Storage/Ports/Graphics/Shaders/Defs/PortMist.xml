@@ -1,0 +1,21 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_PortMist</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_PortMist.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_PortMist.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>2900</renderQueue>
+      <textureWrapOverrides>
+        <li><key>_MainTex</key><value>Clamp</value></li>
+      </textureWrapOverrides>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_PortMist</defName>
+    <shaderPath>Map/RFE_PortMist</shaderPath>
+  </ShaderTypeDef>
+</Defs>

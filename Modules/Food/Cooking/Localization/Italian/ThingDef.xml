@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI.label>cucina industriale</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Una cucina industriale che prepara automaticamente cibi semplici. Richiede ingredienti grezzi ed energia. Abilità di cucina: {cookingSkill}. Velocità di lavoro: ×{workSpeed}. Le celle bianche mostrano l'intervallo di input; la cella gialla mostra l'output.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>cucinatore automatico moderno</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Un cucinatore automatizzato che utilizza ricette da fornello elettrico. Abilità culinaria: {cookingSkill}. Velocità di lavoro: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>cucinatore avanzato</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Un cucinatore automatizzato avanzato che utilizza ricette da fornello elettrico. Abilità culinaria: {cookingSkill}. Velocità di lavoro: ×{workSpeed}. Non provoca avvelenamento alimentare durante la produzione.</PRF_SelfCookerIII.description></LanguageData>

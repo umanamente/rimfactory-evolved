@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_FurnaceI.label>高爐</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>簡單的早期熔爐，可焚燒多餘衣物，並把原料熔煉成可用材料。\n\n自動從周圍一格的白色區域取得物品，並將成品送到指定的黃色輸出格。請及時清空輸出格，以免堵住。\n以木材為燃料。</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>工業熔爐</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>第二代工業熔爐，可焚燒物品及熔煉原料。需要燃料和電力，效率比上一代高。</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>進階熔爐</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>先進的熔爐，可比前兩代更快焚燒物品和熔煉原料。\n\n是 Project RimFactory 中最快的熔爐，可匯入電力熔爐及焚化爐的所有配方。</PRF_FurnaceIII.description></LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <PRF_IOPort_I.label>porta E/S</PRF_IOPort_I.label>
+    <PRF_IOPort_I.description>Transfere itens para ou de um depósito vinculado em qualquer ponto do mapa.</PRF_IOPort_I.description>
+
+  <PRF_IOPort_II.label>porta avançada de E/S</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Colonos podem retirar itens do depósito vinculado e entregá-los pela mesma porta quando ela encurta o trajeto. O depósito controla quais itens aceita. Máquinas ao alcance podem retirar materiais enquanto os colonos usam a porta.</PRF_IOPort_II.description></LanguageData>

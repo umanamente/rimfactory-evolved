@@ -1,0 +1,18 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_MachinePickup</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_MachinePickup.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_MachinePickup.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3158</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_MachinePickup</defName>
+    <shaderPath>Map/RFE_MachinePickup</shaderPath>
+  </ShaderTypeDef>
+</Defs>

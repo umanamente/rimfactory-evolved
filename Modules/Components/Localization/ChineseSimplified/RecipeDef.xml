@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MakeDataDisk.label>制作数据磁带</MakeDataDisk.label>
+  <MakeDataDisk.description>制作一卷数据磁带。</MakeDataDisk.description>
+  <MakeDataDisk.jobString>正在制作数据磁带。</MakeDataDisk.jobString>
+
+
+
+
+  <!--<MakeDataDisk.label>制作配方数据磁带</MakeDataDisk.label>
+  <MakeDataDisk.description>制作一卷磁性数据磁带。</MakeDataDisk.description>
+  <MakeDataDisk.jobString>正在制作配方数据磁带。</MakeDataDisk.jobString>
+
+  <MakePaperclips.label>制作回形针（1个物品）</MakePaperclips.label>
+  <MakePaperclips.description>制作回形针，一次处理1个物品（小体积材料，比如黄金消耗X10）。</MakePaperclips.description>
+  <MakePaperclips.jobString>正在制作回形针。</MakePaperclips.jobString>
+
+  <MakePaperclipsTake10Items.label>制作回形针（10个物品）</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>制作回形针，一次处理10个物品（小体积材料，比如黄金消耗X100）。</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>正在制作回形针。</MakePaperclipsTake10Items.jobString>
+
+  <MakePaperclipsTake75Items.label>制作回形针（75个物品）</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>制作回形针，一次处理75个物品（小体积材料，比如黄金消耗X750）。</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>正在制作回形针。</MakePaperclipsTake75Items.jobString> -->
+
+
+  <MakeSmallFrame.label>制作机械框架（小）</MakeSmallFrame.label>
+  <MakeSmallFrame.description>制作机械框架（小）。</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>正在制作机械框架（小）。</MakeSmallFrame.jobString>
+
+  <MakeMediumFrame.label>制作机械框架</MakeMediumFrame.label>
+  <MakeMediumFrame.description>制作机械框架。</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>正在制作机械框架。</MakeMediumFrame.jobString>
+
+  <MakeLargeFrame.label>制作机械框架（大）</MakeLargeFrame.label>
+  <MakeLargeFrame.description>制作机械框架（大）。</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>正在制作机械框架（大）。</MakeLargeFrame.jobString>
+
+
+  <MakePRF_DroneModule.label>制作打包无人机</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>制作一个打包无人机。</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>正在制作打包无人机。</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>制作基础 AI 芯片</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>制作一个基础 AI 芯片。</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>正在制作基础 AI 芯片。</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>制作高级 AI 核心</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>制作一个高级 AI 核心。</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>正在制作高级 AI 核心。</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>制作量子位处理器</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>制作一个量子位处理器。</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>正在制作量子位处理器。</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>制作机械臂</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>制作一个机械臂。</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>正在制作机械臂。</MakePRF_RoboticArm.jobString>
+</LanguageData>

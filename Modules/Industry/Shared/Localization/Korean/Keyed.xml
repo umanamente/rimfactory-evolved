@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_MasonButton>석재 가공</RFE_MasonButton>
+  <RFE_RecyclerButton>분쇄기</RFE_RecyclerButton>
+  <RFE_PrinterButton>3D 프린터</RFE_PrinterButton>
+  <RFE_RefineryButton>정제기</RFE_RefineryButton>
+  <RFE_PartsButton>부품</RFE_PartsButton>
+  <RFE_PartArm>로봇 팔</RFE_PartArm>
+  <RFE_PartFrameSmall>소형 프레임</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>중형 프레임</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>대형 프레임</RFE_PartFrameLarge>
+  <RFE_RotorLights>분쇄기 조명</RFE_RotorLights>
+  <RFE_RotorLightsDesc>이 분쇄기의 상태별 조명 색상을 선택하세요.</RFE_RotorLightsDesc>
+  <RFE_LightWorking>작동 중</RFE_LightWorking>
+  <RFE_LightWaiting>대기</RFE_LightWaiting>
+  <RFE_LightFault>고장</RFE_LightFault>
+  <RFE_RotorAmber>호박색</RFE_RotorAmber>
+  <RFE_RotorIce>청록색</RFE_RotorIce>
+  <RFE_RotorRed>빨간색</RFE_RotorRed>
+  <RFE_RotorOff>꺼짐</RFE_RotorOff>
+  <RFE_RecycleApparel>의류</RFE_RecycleApparel>
+  <RFE_RecycleWeapon>무기</RFE_RecycleWeapon>
+  <RFE_RecycleWaste>고철</RFE_RecycleWaste>
+  <RFE_RecycleMech>메카노이드</RFE_RecycleMech>
+  <RFE_RecycleChunks>암석 덩어리</RFE_RecycleChunks>
+  <RFE_PrintSmall>소형</RFE_PrintSmall>
+  <RFE_PrintLarge>대형</RFE_PrintLarge>
+  <RFE_PrintGrand>초대형</RFE_PrintGrand>
+  <RFE_MachineIdle>준비</RFE_MachineIdle>
+  <RFE_MachineFault>오류</RFE_MachineFault>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.label>Виробити гранитні блоки масово</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Розрізайте гранитні шматки на придатні гранитні блоки в масовому режимі.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>Виробити вапнякові блоки масово</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Розрізайте вапнякові шматки на придатні вапнякові блоки в масовому режимі.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>Виробити мармурові блоки масово</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Розрізайте мармурові шматки на придатні мармурові блоки в масовому режимі.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>Виробити піщані блоки масово</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Розрізайте піщані шматки на придатні піщані блоки в масовому режимі.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>Виробити сланцеві блоки масово</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Розрізайте сланцеві шматки на придатні сланцеві блоки в масовому режимі.</PRF_SlateBlocksBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>Виробити будь‑які кам’яні блоки масово</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Розрізайте кам’яні шматки на придатні кам’яні блоки в масовому режимі.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>Розрізання кам’яних блоків із куска</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Розрізання кам’яних блоків із куска</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Розрізання кам’яних блоків із куска</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Розрізання кам’яних блоків із куска</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Розрізання кам’яних блоків із куска</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Розрізання кам’яних блоків із куска</PRF_StoneBlocksAnyBulk.jobString>
+</LanguageData>

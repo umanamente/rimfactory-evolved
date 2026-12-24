@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="96" viewBox="0 0 224 96"
+     stroke="#151b18" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>Robotic machining table · construction icon</title>
+  <path d="M4 38H220V79L211 88H148L140 81H84L76 88H13L4 79Z" fill="#515e47"/>
+  <path d="M4 25L13 16H211L220 25V67L211 76H148L140 70H84L76 76H13L4 67Z" fill="#a1ab7e"/>
+  <rect x="15" y="25" width="26" height="42" rx="4" fill="#394437"/>
+  <path d="M22 32V40L28 45L34 40V32M28 45V59" fill="none" stroke="#e3dfd3" stroke-width="6"/>
+  <rect x="51" y="24" width="114" height="40" rx="5" fill="#19343e"/>
+  <path d="M95 54V47L111 33H123V43" fill="none" stroke="#e4ae4c" stroke-width="7"/>
+  <path d="M77 29V59" stroke="#96faf1" stroke-width="5"/>
+  <rect x="176" y="36" width="29" height="26" rx="5" fill="#363d3a"/>
+  <path d="M190 47L185 13L150 25V36" stroke-width="17" fill="none"/>
+  <path d="M190 47L185 13L150 25V36" stroke-width="9" stroke="#cdccc0" fill="none"/>
+  <circle cx="185" cy="13" r="9" fill="#969b88"/>
+  <rect x="142" y="30" width="16" height="15" rx="3" fill="#96eee9"/>
+</svg>

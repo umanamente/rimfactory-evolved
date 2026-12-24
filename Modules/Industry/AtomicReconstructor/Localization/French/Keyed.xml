@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AtomicReconstructorProgress>Progression de reconstruction : {0}</AtomicReconstructorProgress>
+  <PRFAtomicReconstructionTab>Configuration</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>En production :</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>Coût EMC :</AtomicReconstructionTab_PaperclipCost>
+  <AtomicReconstructionTab_ConsumptionPerSecond>Consommation par seconde :</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_Progress>Progression :</AtomicReconstructionTab_Progress>
+  <AtomicReconstructionTab_Speed>Multiplicateur de vitesse : {0} (modificateur de consommation EMC : {1}x)</AtomicReconstructionTab_Speed></LanguageData>

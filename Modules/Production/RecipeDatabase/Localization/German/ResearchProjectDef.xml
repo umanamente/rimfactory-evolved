@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MagneticTape.label>Magnetband</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>Ein spezielles industrielles Band zum Aufzeichnen von Audio, eine nützliche Methode zur Archivierung wichtiger Anweisungen und allgemeiner Informationen.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Über: Einführung in die Rezeptdatenbank</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Du hast gelernt, wie man alte Magnetbänder herstellt und verwendet, um Anweisungen zu speichern.\nErstelle Datenträger an der Maschinenarbeitsstation.\nDamit kannst du Rezepte von jeder Werkbank in deine Rezeptdatenbank importieren.\nDu tust dies, indem du das Band neben einer Werkbank platzierst und auf "Import" klickst, um die gewünschten Rezepte zu speichern. Danach kannst du es an eine andere Werkbank bewegen und weitere kopieren. Oder du bewegst es zum Montageautomaten, den du damit verknüpfen möchtest.\nRezepte werden für immer in deiner Datenbank gespeichert, und du kannst das Band sicher herumtragen. Beachte bitte, dass bei Entfernung von deinen Montageautomaten die konfigurierten Aufträge verloren gehen.</PRF_MagneticTape.discoveredLetterText></LanguageData>

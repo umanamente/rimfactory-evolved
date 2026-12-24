@@ -1,0 +1,22 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_FactoryFloor</defName>
+    <shaderProgram>
+      <vertexShaderFileName>MapWorldUV.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_FactoryFloor.frag.glsl</fragmentShaderFileName>
+      <flipTextureST>false</flipTextureST>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2000</renderQueue>
+      <textureWrapOverrides>
+        <li>
+          <key>_BurnTex</key>
+          <value>Repeat</value>
+        </li>
+      </textureWrapOverrides>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_FactoryFloor</defName>
+    <shaderPath>Map/RFE_FactoryFloor</shaderPath>
+  </ShaderTypeDef>
+</Defs>

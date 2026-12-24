@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase_HelpText>Sijoita reseptitietokanta työpöydän kantaman sisään. Avaa Reseptit-välilehti, valitse resepti ja opeta se tietokannalle. Asenna tietokanta uudelleen kokoonpanokoneen tietokantakantaman sisälle, jotta kone voi käyttää opittuja reseptejä. Tietokanta voi tallentaa useiden työpöytien reseptejä.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeTab_TabName>Reseptit</PRF_RecipeTab_TabName>
+  <PRF_RecipeTab_FilterSaved>Näytä tallennetut</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>Näytä opittavat</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Näytä jonossa olevat</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_Button_Learn>Opeta</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_Button_Cancel>Peruuta</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Forget>Unohda</PRF_RecipeTab_Button_Forget>
+  <PRF_RecipeTab_Button_Abort>( {0} ) Peruuta</PRF_RecipeTab_Button_Abort>
+  <SALMessage_NoDataDiskFound>Lisää ensin tietolevy lähelle.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Tuo resepti...</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Tuo uusi resepti lähellä olevista työpöydistä.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>Peru tilaukset</SALDataCancelBills>
+  <SAL3_StoredRecipes>Tallennetut reseptit: {0}</SAL3_StoredRecipes></LanguageData>

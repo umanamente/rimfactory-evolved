@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>мобильные склады</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Строительство передвижного склада с автоподбором материалов для ближайших строек. Колонисты пополняют запасы, а игрок управляет перемещением.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>сетевые вагончики</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Подключайте вагончики к нескольким цифровым складам и поручайте им самостоятельно выбирать стройки на карте.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>модернизация вагончиков</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Устанавливайте на отдельные машины более вместительные кузова, двигатели, приёмники и шарнирные рамы.</RFE_WagonUpgrades.description>
+</LanguageData>

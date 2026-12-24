@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AtomicReconstructorProgress>Uudelleenkonstruktion eteneminen: {0}</AtomicReconstructorProgress>
+  <PRFAtomicReconstructionTab>Asetukset</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>Tuotetaan:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>EMC:n hinta:</AtomicReconstructionTab_PaperclipCost>
+  <AtomicReconstructionTab_ConsumptionPerSecond>Kulutus sekunnissa:</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_Progress>Eteneminen:</AtomicReconstructionTab_Progress>
+  <AtomicReconstructionTab_Speed>Nopeuskerroin: {0} (EMC:n kulutuksen tekijä: {1}k)</AtomicReconstructionTab_Speed></LanguageData>

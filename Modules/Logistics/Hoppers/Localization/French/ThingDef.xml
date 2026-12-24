@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper.label>collecteur intelligent</PRF_SmartHopper.label>
+  <PRF_SmartHopper.description>Un collecteur intelligent qui récupère les objets dans sa zone d’entrée (cellules blanches). Il peut être activé pour ne récupérer que les éléments des stockpiles. Il ne pousse pas les objets ailleurs, il ne fait que les rassembler et peut également prendre des articles depuis les convoyeurs proches. Ce dispositif n’est pas lié à un distributeur de nutriments ni compatible avec celui‑ci.</PRF_SmartHopper.description>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery_HelpText>4 kW·d in einer Zelle. Ladeeffizienz 50 %. Unter einem Dach halten.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>16 kW·d in zwei Zellen. Ladeeffizienz 50 %. Beide Zellen vor Regen schützen.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>64 kW·d bei 90 % Ladeeffizienz. Im Regen sicher, kann aber ausfallen.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>256 kW·d bei 100 % Ladeeffizienz. Regen und Ausfall unterbrechen nicht die Operation.</PRF_256k_Battery_HelpText></LanguageData>

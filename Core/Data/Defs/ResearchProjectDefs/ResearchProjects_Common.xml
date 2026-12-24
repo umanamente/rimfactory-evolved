@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--============================================== Common Research base ============================================-->
+  <ResearchProjectDef Name="PRF_CommonResearch" Abstract="True">
+    <tab>Automation</tab>
+    <researchViewY>3</researchViewY>
+    <techLevel>Industrial</techLevel>
+  </ResearchProjectDef>
+
+  <!-- Tier 0 -->
+  <!-- ==================== Main Tier 0 - Clockwork Principle ============================= -->
+  <ResearchProjectDef ParentName="PRF_CommonResearch">
+    <defName>PRF_CoreTierO</defName>
+    <!-- Translators: Research tree node for early gear-driven industrial automation; clockwork refers to
+         mechanical cogs, not a timekeeping device. -->
+    <label>clockwork principle</label>
+    <techLevel>Medieval</techLevel>
+    <baseCost>400</baseCost>
+    <!-- Translators: Description describing early industrialization: simple cog‑and‑chute machines powered by
+         wood/coal that convert waste into useful products; appears on the research page. -->
+    <description>Early industrialization, teaches you how to set up a more advanced way of gathering resources and process them into more useful things. Trash, raw materials, or scrap metal goes in one side and useful products come out the other.\nThese very early devices are made with cogs and chutes and are powered by wood and coal.</description>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <!-- Translators: Title of the letter displayed when early automation research is completed. Keep the title
+         brief. -->
+    <discoveredLetterTitle>Early automation</discoveredLetterTitle>
+    <!-- Translators: Research completion letter combining onboarding, real-world history and inherited project
+         credits. Preserve the Antikythera mechanism, 1901, 50 BC, 30 gears, all credits, usernames and names.
+         The closing Rest In Productivity adapts the epitaph Rest in Peace to this factory-automation mod as an
+         affectionate tribute to Thornsworth and Nobo. Choose a respectful local phrase that echoes the
+         conventional epitaph while substituting productivity or productive work; avoid a literal awkward command
+         and do not explain the wordplay to players. Keep the dedication and credits as separate lines. -->
+    <discoveredLetterText>Welcome to Project RimFactory Beta!\n\nWe invite you on a trip through automation, starting with wood and coal-fueled smelters and advancing through AI-controlled self-improving assemblers.\n\nGeneral Usage: Store materials in the white designation input area for the machine to consume. After a bit of work, the machine will place the finished product on its yellow output tile.\n\nThe oldest known clockwork machine is the Antikythera mechanism, found in 1901 in a shipwreck dated 50 BC and Greek in origin. A series of 30 gears was used to predict eclipses and other astronomical phenomena as well as the passage of years. Advanced clockwork mechanisms reached new heights in Europe during the 1800s, and even today automation without computers is used in industry.\n\nCode by:spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\nArt by: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\nTested by Malkav, Extrien, Daemon976, AerosAtar, and the mandatory Steam volunteers.\nTranslated by: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob.\nSpecial thanks Thornsworth and Nobo, who are no longer with us.\nRest In Productivity.</discoveredLetterText>
+  </ResearchProjectDef>
+
+  <!-- Tier 1 -->
+  <!-- ==================== Main Tier 1 - Euler's identity ============================= -->
+  <ResearchProjectDef ParentName="PRF_CommonResearch">
+    <defName>PRF_CoreTierI</defName>
+    <!-- Translators: Research node named after the mathematical identity by Leonhard Euler. Use the conventional
+         local term for Euler’s identity. -->
+    <label>Euler's identity</label>
+    <baseCost>750</baseCost>
+    <!-- Translators: Research tree description of early mathematical automation. Use the conventional local
+         spelling of the mathematician Leonhard Euler (Leonard in the inherited English). Bills are production
+         work orders; the white outlined input area and green output cell are in-game markers. -->
+    <description>Leonard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone bricks and simple art is possible.\nPlace items within the white designation for the bills to consume, they will be output to the adjustable green tile.</description>
+    <prerequisites>
+      <li>Electricity</li>
+      <li>Machining</li>
+      <li>PRF_CoreTierO</li>
+    </prerequisites>
+    <researchViewX>2</researchViewX>
+    <!-- Translators: Title of the notification sent upon unlocking this research; signals the start of true
+         automation. -->
+    <discoveredLetterTitle>True automation begins</discoveredLetterTitle>
+    <!-- Translators: Text of the research-completion letter. Use the established local name Leonhard Euler;
+         bills are production work orders, with the white input area and adjustable green output cell referring
+         to map markers. -->
+    <discoveredLetterText>Leonard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone bricks and simple art is possible.\nPlace items within the white designation for the bills to consume, they will be output to the adjustable green tile</discoveredLetterText>
+  </ResearchProjectDef>
+
+
+  <!-- Tier 2 -->
+  <!-- ==================== Main Tier 2 - Machine Learning ============================= -->
+  <ResearchProjectDef ParentName="PRF_CommonResearch">
+    <defName>PRF_CoreTierII</defName>
+    <!-- Translators: Label for a research project that unlocks machine learning technology, shown in the
+         research tree. -->
+    <label>machine learning</label>
+    <baseCost>2000</baseCost>
+    <!-- Translators: Description explaining how predictive machines improve design and require a factory
+         terminal linked to a high‑tech bench; appears under the research project's info card. -->
+    <description>A machine that can predict outcomes will solve many of the design flaws we have been facing. Imagine a machine that could improve itself...\nWe will need a factory research terminal linked to our hi-tech research bench to go further.</description>
+    <prerequisites>
+      <li>PRF_CoreTierI</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>5</researchViewX>
+    <!-- Translators: Title of the discovery letter sent when the core tier II research is completed; displayed
+         as a notification popup. -->
+    <discoveredLetterTitle>Machine learning</discoveredLetterTitle>
+    <!-- Translators: Research completion letter. Preserve the corrected historical dates 1837 (Thomas Davenport
+         US electric motor patent with Emily Davenport) and 1838 (Moritz von Jacobi’s electric boat), not the old
+         1845 date. Recipe databases learn crafting recipes from nearby worktables; the blue region is data
+         transfer range. -->
+    <discoveredLetterText>The mathematical models developed in the 1700s began an industrial revolution all over the world, a series of gears and pressurization allowed the mass processing of basic materials with coal and electricity.\nIn 1837, Thomas Davenport received the first US patent for an electric motor, developed with Emily Davenport. In 1838, Moritz von Jacobi demonstrated an electrically powered boat.\nRecipe databases learn recipes from nearby worktables and share them with assemblers.\nThe blue region around assemblers and recipe databases indicates the data transfer area.</discoveredLetterText>
+  </ResearchProjectDef>
+
+
+  <!-- Tier 3 -->
+  <!-- ==================== Main Tier 3 - Binary System ============================= -->
+  <ResearchProjectDef ParentName="PRF_CommonResearch">
+    <defName>PRF_CoreTierIII</defName>
+    <!-- Translators: Research tree node for the binary numeral system (base two), as used by computers. -->
+    <label>binary system</label>
+    <techLevel>Spacer</techLevel>
+    <baseCost>3500</baseCost>
+    <!-- Translators: Description explaining that any information can be encoded as bits if enough are available;
+         displayed under the research project's info card. -->
+    <description>Anything can be described as a series of 1s and 0s as long as there enough 1s and 0s.</description>
+    <prerequisites>
+      <li>PRF_CoreTierII</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+    <researchViewX>8</researchViewX>
+    <!-- Translators: Title of the discovery letter for core tier III research; appears as a notification popup. -->
+    <discoveredLetterTitle>Binary system</discoveredLetterTitle>
+    <!-- Translators: Discovery letter text describing advanced machine refinements and mechanite swarm behavior;
+         shown in the letter window upon completion. -->
+    <discoveredLetterText>Refinements to machinery allow sophisticated machines, such as those that self-correct (get faster the more times they complete a job), drills with object recognition to only mine what you want and the first mechanite swarm technologies.\nMechanite machines interact with a couple of random tiles in the area every second.</discoveredLetterText>
+  </ResearchProjectDef>
+
+
+  <!-- Tier 4 -->
+  <!-- ==================== Main Tier 4 - Quantum Bit technology ============================= -->
+  <ResearchProjectDef ParentName="PRF_CommonResearch">
+    <defName>PRF_CoreTierIV</defName>
+    <!-- Translators: Research label appearing in the tree and on its discovery notice; denotes quantum bit
+         technology, a high‑tier computing advancement. -->
+    <label>quantum bit technology</label>
+    <techLevel>Ultra</techLevel>
+    <baseCost>5000</baseCost>
+    <!-- Translators: Description seen when inspecting the project; highlights exponential computational power
+         gained by exploiting quantum reality. -->
+    <description>Leveraging the quantum nature of reality itself to solve exponentially more demanding computational problems.</description>
+    <prerequisites>
+      <li>PRF_CoreTierIII</li>
+      <li>ShipBasics</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+    <researchViewX>11</researchViewX>
+    <!-- Translators: Title of the notification sent when this tier is unlocked; announces the availability of
+         qubit tech at level 4. -->
+    <discoveredLetterTitle>Quantum bit technology: Tier 4 unlocked</discoveredLetterTitle>
+    <!-- Translators: Late-game research letter. The aside about the brink of insanity hints at the Insanity
+         add-on; the punctuation corruption following the question is a playful suggestion of unstable advanced
+         technology. Preserve the informal, slightly glitchy tone without translating the punctuation as ordinary
+         words. Workshop and Discord are platform names. -->
+    <discoveredLetterText>Qubit technology is all about advanced computing, high-end machines and technology, this might even be on the brink of insanity? whats next?!¤%.\nDrop us suggestions on our Workshop page or Discord.\n\nThanks for playing!</discoveredLetterText>
+  </ResearchProjectDef>
+
+</Defs>

@@ -1,0 +1,29 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Milking</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Milking.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Milking.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Milking</defName>
+    <shaderPath>Map/RFE_Milking</shaderPath>
+  </ShaderTypeDef>
+
+  <!-- Other mods can add a mapping for any product of CompMilkable. -->
+  <ProjectRimFactory.AnimalStation.MilkingFluidDef>
+    <defName>RFE_Milking_Milk</defName>
+    <product>Milk</product>
+    <color>(1,0.965,0.86,1)</color>
+  </ProjectRimFactory.AnimalStation.MilkingFluidDef>
+  <ProjectRimFactory.AnimalStation.MilkingFluidDef>
+    <defName>RFE_Milking_Chemfuel</defName>
+    <product>Chemfuel</product>
+    <color>(1,0.54,0.075,1)</color>
+  </ProjectRimFactory.AnimalStation.MilkingFluidDef>
+</Defs>

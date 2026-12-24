@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Drones">
+  <Map From="Graphics/Textures/Control.png" To="Textures/Drones/Control.png" />
+  <Map From="Graphics/Textures/DroneColumn.png" To="Textures/Drones/DroneColumn.png" />
+  <Map From="Graphics/Textures/DroneColumnIcon.png" To="Textures/Drones/DroneColumnIcon.png" />
+  <Map From="Graphics/Textures/DroneColumn_m.png" To="Textures/Drones/DroneColumn_m.png" />
+  <Map From="Graphics/Textures/LaunchControl.png" To="Textures/Drones/LaunchControl.png" />
+  <Map From="Graphics/Textures/MiniDroneStation.png" To="Textures/Drones/MiniDroneStation.png" />
+  <Map From="Graphics/Textures/MiniDroneStationAtomic.png" To="Textures/Drones/MiniDroneStationAtomic.png" />
+  <Map From="Graphics/Textures/MiniDroneStationFishing.png" To="Textures/Drones/MiniDroneStationFishing.png" />
+  <Map From="Graphics/Textures/RFE_PackedDrone.png" To="Textures/Common/RFE_PackedDrone.png" />
+  <Map From="Graphics/Textures/RecallControl.png" To="Textures/Drones/RecallControl.png" />
+</Module>

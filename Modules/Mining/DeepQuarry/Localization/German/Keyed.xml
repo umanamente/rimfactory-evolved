@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkI_HelpText>Erzeugt etwa alle 8 Stunden eine zufällige Ressource. Häufige Ressourcen sind wahrscheinlicher. Kann Insektoidenbefall auslösen.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Erzeugt etwa alle 3 Stunden eine zufällige Ressource. Häufige Ressourcen sind wahrscheinlicher. Kann Insektoidenbefall auslösen.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>Der Stufe‑3-Pulsbohrer Mk.II erzeugt regelmäßig zufällige Rohstoffe, aber keine Gesteinsstücke und verursacht keine Infestationen, sodass die Rückgabe wertvoller Materialien deutlich höher ist.\n\nMods, die zusätzliche Materialien hinzufügen, werden automatisch einbezogen, es gibt jedoch keinen Weg zu erkennen, ob ein Mod mehr Gesteinsstücke hinzufügt. Wenn dieser Bohrer Gesteinsstücke produziert, muss der betreffende Mod gepatcht werden.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Gesamtzahl der bisher abgebauten Steine: {0}</DeepQuarry_TotalSoFar></LanguageData>

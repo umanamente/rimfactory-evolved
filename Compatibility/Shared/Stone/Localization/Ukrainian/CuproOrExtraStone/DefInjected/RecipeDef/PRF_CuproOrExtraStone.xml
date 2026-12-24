@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>видобути андезит</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Видобуває андезит.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Видобуває андезит.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>видобути дуніт</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Видобуває дуніт.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Видобуває дуніт.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>видобути габро</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Видобуває габро.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Видобуває габро.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Granite.label>видобути синій граніт</PRF_Excavate_Blue_Granite.label>
+  <PRF_Excavate_Blue_Granite.description>Видобуває синій граніт.</PRF_Excavate_Blue_Granite.description>
+  <PRF_Excavate_Blue_Granite.jobString>Видобуває синій граніт.</PRF_Excavate_Blue_Granite.jobString>
+  <PRF_Excavate_Green_Marble.label>видобути зелений мармур</PRF_Excavate_Green_Marble.label>
+  <PRF_Excavate_Green_Marble.description>Видобуває зелений мармур.</PRF_Excavate_Green_Marble.description>
+  <PRF_Excavate_Green_Marble.jobString>Видобуває зелений мармур.</PRF_Excavate_Green_Marble.jobString>
+  <PRF_Excavate_Pink_Marble.label>видобути рожевий мармур</PRF_Excavate_Pink_Marble.label>
+  <PRF_Excavate_Pink_Marble.description>Видобуває рожевий мармур.</PRF_Excavate_Pink_Marble.description>
+  <PRF_Excavate_Pink_Marble.jobString>Видобуває рожевий мармур.</PRF_Excavate_Pink_Marble.jobString>
+</LanguageData>

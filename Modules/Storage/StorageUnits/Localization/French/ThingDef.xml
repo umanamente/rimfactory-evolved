@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I.label>stockage numérique</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Stocke {capacity} piles et consomme {powerPerStack} W par pile stockée. La capacité peut être modifiée dans les paramètres du mod. Les articles restent sûrs en cas de panne d’alimentation.</PRF_DigitalStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.label>unité d'archivage</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Stocke jusqu’à {capacity} piles et consomme {powerPerStack} W par pile stockée. Les objets stockés restent en sécurité en cas de coupure de courant. Les colons accèdent aux objets de l’archive par les ports E/S.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>poussoir E/S</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Ce port E/S modifié vous permet de pousser des éléments directement dans la cellule suivante, sur un convoyeur ou ailleurs, économisant ainsi de l’espace au lieu d’utiliser un extracteur.\n Plus un port de sortie qu’un port d’entrée/sortie.</PRF_IOPPusher_I.description></LanguageData>

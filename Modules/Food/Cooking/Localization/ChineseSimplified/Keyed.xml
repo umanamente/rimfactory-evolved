@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI_HelpText>按所需顺序添加工作清单，选择输出格，提供原料和电力。只能执行有限的配方。烹饪技能：8。</PRF_SelfCookerI_HelpText>
+  <PRF_SelfCookerII_HelpText>按所需顺序添加工作清单，选择输出格，提供原料和电力。执行需要烹饪技能不超过 12 的电炉配方。</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>按所需顺序添加工作清单，选择输出格，提供原料和电力。使用电炉配方。烹饪技能：20。生产时不会引起食物中毒。</PRF_SelfCookerIII_HelpText></LanguageData>

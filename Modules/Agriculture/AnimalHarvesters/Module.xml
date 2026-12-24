@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Agriculture.AnimalHarvesters">
+  <Map From="Graphics/Textures/Feed.png" To="Textures/Farm/Feed.png" />
+  <Map From="Graphics/Textures/Harvester.png" To="Textures/Farm/Harvester.png" />
+  <Map From="Graphics/Textures/HarvesterIcon.png" To="Textures/Farm/HarvesterIcon.png" />
+  <Map From="Graphics/Textures/HarvesterModeBoth.png" To="Textures/PRFUi/HarvesterModeBoth.png" />
+  <Map From="Graphics/Textures/HarvesterModeMilking.png" To="Textures/PRFUi/HarvesterModeMilking.png" />
+  <Map From="Graphics/Textures/HarvesterModeShearing.png" To="Textures/PRFUi/HarvesterModeShearing.png" />
+  <Map From="Graphics/Textures/HarvesterT3.png" To="Textures/Farm/HarvesterT3.png" />
+  <Map From="Graphics/Textures/HarvesterT3Icon.png" To="Textures/Farm/HarvesterT3Icon.png" />
+  <Map From="Graphics/Textures/Milker.png" To="Textures/Farm/Milker.png" />
+  <Map From="Graphics/Textures/MilkerIcon.png" To="Textures/Farm/MilkerIcon.png" />
+  <Map From="Graphics/Textures/MilkingCup.png" To="Textures/Farm/MilkingCup.png" />
+  <Map From="Graphics/Textures/Shearer.png" To="Textures/Farm/Shearer.png" />
+  <Map From="Graphics/Textures/ShearerIcon.png" To="Textures/Farm/ShearerIcon.png" />
+  <Map From="Graphics/Textures/ShearingTools.png" To="Textures/Farm/ShearingTools.png" />
+</Module>

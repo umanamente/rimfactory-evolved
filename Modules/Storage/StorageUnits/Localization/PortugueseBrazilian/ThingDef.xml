@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <PRF_DigitalStorageUnit_I.label>unidade de armazenamento digital</PRF_DigitalStorageUnit_I.label>
+    <PRF_DigitalStorageUnit_I.description>Armazena {capacity} pilhas e consome {powerPerStack} W por pilha. A capacidade pode ser alterada nos ajustes do mod. Os itens armazenados ficam seguros durante uma queda de energia.</PRF_DigitalStorageUnit_I.description>
+
+
+  
+  
+
+  <PRF_ColdStorageUnit_I.label>unidade de armazenamento de arquivo</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Armazena até {capacity} pilhas e consome {powerPerStack} W por pilha. Os itens ficam seguros durante uma queda de energia. Colonos acessam o arquivo pelas portas de E/S.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>empurrador de E/S</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Porta de E/S modificada. Empurra itens diretamente para a célula seguinte, para uma esteira ou para o chão. Economiza o espaço de um extrator e funciona principalmente como saída.</PRF_IOPPusher_I.description></LanguageData>

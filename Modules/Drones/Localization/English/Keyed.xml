@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Translators: Inspection string showing how many drones are stored in a drone station, used on the
+       station's info panel. Format arguments: {0} = number of stored drones. Reference:
+       Building_DroneStation.cs. -->
+  <PRFDroneStation_NumberOfDrones>Stored drones: {0}</PRFDroneStation_NumberOfDrones>
+  <!-- Translators: Generic name displayed for all drone backstories and titles; appears in UI elements referring
+       to drones. Reference: DroneBackstories.cs. -->
+  <PRFDroneName>Drone</PRFDroneName>
+  <!-- Translators: Label for the lockdown action available on a drone station. -->
+  <PRFDroneStationLockdown>Lockdown</PRFDroneStationLockdown>
+  <!-- Translators: Description of what happens when a drone station is locked down: active drones are recalled
+       and the station disabled. -->
+  <PRFDroneStationLockdownDesc>Recall all active drones and disable the drone station.</PRFDroneStationLockdownDesc>
+  <!-- Translators: Option label that locks down all drone stations simultaneously. -->
+  <PRFDroneStationLockdownAll>Lockdown all</PRFDroneStationLockdownAll>
+  <!-- Translators: Button that activates lockdown on all drone stations across the map. -->
+  <PRFDroneStationLockdownAllDesc>Activate the lockdown for all drone stations on the map.</PRFDroneStationLockdownAllDesc>
+  <!-- Translators: Button that reactivates every locked‑down drone station. -->
+  <PRFDroneStationLiftLockdownAll>Reactivate all</PRFDroneStationLiftLockdownAll>
+  <!-- Translators: Tooltip for the button in 281, explaining it restores all stations. -->
+  <PRFDroneStationLiftLockdownAllDesc>Reactivate all drone stations on the map.</PRFDroneStationLiftLockdownAllDesc>
+  <!-- Translators: Label shown when selecting a drone area; {0} is the area name or "Unrestricted" if none
+       selected. Format arguments: {0} = area name. Reference: Building_DroneStation.cs. -->
+  <PRFDroneStationSelectArea>{0}\nSelect area</PRFDroneStationSelectArea>
+  <!-- Translators: Placeholder text used when no specific area is chosen – indicates drones can operate
+       anywhere. Reference: Building_DroneStation.cs. -->
+  <PRFDroneStationUnrestricted>Unrestricted</PRFDroneStationUnrestricted>
+
+  <!-- Translators: Tab header label for the settings pane of a drone station. -->
+  <ITab_DroneStation_labelKey>Settings</ITab_DroneStation_labelKey>
+  <!-- Translators: Tooltip explaining that toggling this tab enables/disables jobs for the station’s drones.
+       Reference: ITab_DroneStation.cs. -->
+  <ITab_DroneStation_InfoLabel>Toggle jobs for this drone station</ITab_DroneStation_InfoLabel>
+  <!-- Translators: Header displayed at the top of the drone station settings tab. Reference:
+       ITab_DroneStation.cs. -->
+  <ITab_DroneStation_HeaderLabel>Drone station settings</ITab_DroneStation_HeaderLabel>
+  <!-- Translators: Label preceding a numeric field showing the average skill level relevant to the station’s
+       drones; layout adjusts based on text length. Reference: ITab_DroneStation.cs. -->
+  <ITab_DroneStation_averageskill>Avg. relevant skills: </ITab_DroneStation_averageskill>
+
+  <!-- Translators: Section title indicating sleep schedules for drones, with times highlighted in red when
+       active. Reference: ITab_DroneStation.cs. -->
+  <ITab_DroneStation_Sleeptimes>Drone station sleep times (marked in red)</ITab_DroneStation_Sleeptimes>
+  <!-- Translators: Label for the input that sets the target fuel level of the drone station’s refuelable
+       component. Reference: ITab_DroneStation.cs. -->
+  <ITab_DroneStation_SetTargetFuel>Drone station fuel level</ITab_DroneStation_SetTargetFuel>
+  <!-- Translators: Drone control dialog for robot stations, map and groups. A station is the drones’ home base. -->
+  <!-- Translators: Title of the drone control window; appears as a header with an icon and close button.
+       Reference: DroneControlCommand.cs, DroneControlWindow.cs. -->
+  <RFE_DroneControl_Title>Drones</RFE_DroneControl_Title>
+  <!-- Translators: Tooltip explaining that the dialog manages recall/launch permissions for stations, groups or
+       all stations on the map. Reference: DroneControlCommand.cs. -->
+  <RFE_DroneControl_Tip>Manage drone recall and launch permission for selected stations, their groups, or all of your stations on this map.</RFE_DroneControl_Tip>
+  <!-- Translators: Header label for the list of station groups displayed in the dialog. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Groups>Groups</RFE_DroneControl_Groups>
+  <!-- Translators: Option representing the entire map scope when selecting stations to apply actions. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Map>Entire map</RFE_DroneControl_Map>
+  <!-- Translators: Title shown when a single station is selected; otherwise shows 'Selected × N'. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_ThisStation>This station</RFE_DroneControl_ThisStation>
+  <!-- Translators: Label used in the title row when multiple stations are selected. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Selected>Selected</RFE_DroneControl_Selected>
+  <!-- Translators: Row header displaying the name of a specific group; placeholder {0} is replaced by the group
+       name. Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_GroupName>Group: {0}</RFE_DroneControl_GroupName>
+  <!-- Translators: Button label for opening the group assignment menu for a station or selection. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Assign>Assign group…</RFE_DroneControl_Assign>
+  <!-- Translators: Text shown when a station has no assigned group; also an option to ungroup in menus.
+       Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_Ungrouped>No group</RFE_DroneControl_Ungrouped>
+  <!-- Translators: Status text indicating selected stations belong to different groups. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_MixedGroups>Different groups</RFE_DroneControl_MixedGroups>
+  <!-- Translators: Menu entry for creating a new group and assigning it to a station. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_NewGroup>New group</RFE_DroneControl_NewGroup>
+  <!-- Translators: Button label confirming creation of a new group in the dialog. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Create>Create</RFE_DroneControl_Create>
+  <!-- Translators: Error message prompting the user to enter a unique name when creating a group. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_InvalidName>Enter a unique group name.</RFE_DroneControl_InvalidName>
+  <!-- Translators: Message shown when no groups exist; instructs to assign one to create. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_NoGroups>No groups yet. Assign a group to create one.</RFE_DroneControl_NoGroups>
+  <!-- Translators: Label displayed when there are no stations available for management. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Empty>No stations</RFE_DroneControl_Empty>
+  <!-- Translators: Status showing how many selected stations are blocked versus total, e.g., '3 of 5 blocked';
+       placeholders {0} and {1} are blocked count and total count respectively. Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_Count>{0} of {1} blocked</RFE_DroneControl_Count>
+  <!-- Translators: Text indicating that launch is permitted for the selected station(s). Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Allowed>Launch permitted</RFE_DroneControl_Allowed>
+  <!-- Translators: Text indicating that launch is blocked for the selected station(s). Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Blocked>Launch blocked</RFE_DroneControl_Blocked>
+  <!-- Translators: Button label to recall drones from a station or group; disabled if all already recalled.
+       Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_Recall>Recall</RFE_DroneControl_Recall>
+  <!-- Translators: Button label to permit drone launches; disabled if no stations are blocked. Reference:
+       DroneControlWindow.cs. -->
+  <RFE_DroneControl_Permit>Permit launch</RFE_DroneControl_Permit>
+  <!-- Translators: Tooltip explaining the recall action: interrupts active drones and prevents new launches
+       until lockdown lifted. Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_RecallTip>Interrupt active drones and return them to their stations. Prevent new launches until the lockdown is lifted.</RFE_DroneControl_RecallTip>
+  <!-- Translators: Tooltip explaining the permit action: lifts lockdown, allowing launches when conditions
+       allow. Reference: DroneControlWindow.cs. -->
+  <RFE_DroneControl_PermitTip>Lift the lockdown. Stations can launch drones when they have power, available drones and jobs. Returning drones finish their return.</RFE_DroneControl_PermitTip>
+</LanguageData>

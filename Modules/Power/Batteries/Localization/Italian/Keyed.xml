@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery_HelpText>4 kW·d in una cella. Efficienza di carica 50%. Mantienila sotto un tetto.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>16 kW·d in due celle. Efficienza di carica 50%. Proteggi entrambe le celle dalla pioggia.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>64 kW·d a 90% di efficienza di carica. Sicuro nella pioggia, ma soggetto a guasti.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>256 kW·d al 100% di efficienza di carica. Pioggia e guasti non interrompono l’operazione.</PRF_256k_Battery_HelpText></LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkI_HelpText>Produce un recurso aleatorio cada 8 horas aproximadamente. Los recursos comunes son más probables. Puede provocar infestaciones de insectoides.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Produce un recurso aleatorio cada 3 horas aproximadamente. Los recursos comunes son más probables. Puede provocar infestaciones de insectoides.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>El taladro de pulso Mk.II de nivel 3 producirá automáticamente recursos aleatorios para ti con regularidad, pero no producirá fragmentos de roca ni causará infestaciones, lo que significa que el retorno en materiales valiosos es mucho mayor.\n\nLos mods que añaden materiales adicionales se incluyen automáticamente, pero no hay forma de saber si un mod está añadiendo más fragmentos de roca. Si este taladro produce fragmentos de roca, el mod en cuestión requerirá una corrección.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Número total de rocas extraídas hasta ahora: {0}</DeepQuarry_TotalSoFar></LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Автоматически стрижёт животных, когда они подходят к станции. Держите в станции корм: он служит приманкой.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Автоматически доит животных, когда они подходят к станции. Держите в станции корм: он служит приманкой.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Автоматически собирает продукты животноводства, когда животные подходят к станции. Держите в станции корм: он служит приманкой.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Оба</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Стрижка</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Дойка</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Разные</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Только стрижка</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Только дойка</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Стрижка и дойка</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Выберите стрижку, дойку или оба режима. Сбор остальных продуктов животноводства продолжится.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Режим сбора: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

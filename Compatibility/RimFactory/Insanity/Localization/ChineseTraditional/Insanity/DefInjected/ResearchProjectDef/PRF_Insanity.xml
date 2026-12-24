@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputing.label>量子計算</PRFQuantumComputing.label>
+  <PRFQuantumComputing.description>解如何創建量子計算機來幫助研究項目.</PRFQuantumComputing.description>
+  <PRFAtomicReconstruction.label>原子重建</PRFAtomicReconstruction.label>
+  <PRFAtomicReconstruction.description>允許殖民者將迴紋針變成原材料.</PRFAtomicReconstruction.description>
+  <PRFNanoMaterials.label>奈米材料</PRFNanoMaterials.label>
+  <PRFNanoMaterials.description>允許原子設計人員創建X-複合和Y-複合.</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>物質合成</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>通過操縱迴紋針的分子結構來創建物品.</PRFEdiblesSynthesis.description>
+  <PRFManufacturablesProduction.label>技術生產</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>允許殖民者還將迴紋針轉換為“生產”類別中的物品.</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>AI核心生產</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>允許殖民者製作低階AI芯片以構成AI核心.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Ordo雜亂訊號</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>AI研究人員發現了一個擾亂的無線電信號，該信號源於地球上廣播《鄂爾多史》的記錄的深度。 擴展信號並蒐索記錄，以發現更多技術.</PRFOrdoDataRummaging.description>
+  <PRFRiemannHypothesis.label>黎曼假設</PRFRiemannHypothesis.label>
+  <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0，其中 g 為葛立恆數，π 為質數計數函數。\n\nOrdo Historia，記錄 {fb640e1a-1021-474b-b4ba-5ffe61bd2649}，上次與銀河核心同步於 1208YYtp 前。</PRFRiemannHypothesis.description>
+  <PRFPVersusNP.label>P與NP</PRFPVersusNP.label>
+  <PRFPVersusNP.description>為了破壞RSA加密，您所需要的就是治愈癌症。\n\nOrdo歷史記錄{490c3481-b420-4cf9-aa6d-88bcfe651cb0}，最後同步到銀河系核心1208YYtp 返回.</PRFPVersusNP.description>
+  <PRFFermiParadox.label>費米悖論</PRFFermiParadox.label>
+  <PRFFermiParadox.description>外星人？什麼外星人？\n— 一臺完全無辜的機械體\n\nOrdo Historia，記錄 {43039413-a9ad-436d-99e1-63ec2cd944e5}，首次發表於 &lt;i&gt;Euterpe Musings&lt;/i&gt;（公元 4256 年）。\n\n上次與銀河核心同步於 1208YYtp 前。</PRFFermiParadox.description>
+  <PRFVanometrics.label>Vanometrics</PRFVanometrics.label>
+  <PRFVanometrics.description>用於生產容積式動力電池，環形化學反應器以及其他建築和建築。還能解鎖原子反應器中Z-複合物的產生.</PRFVanometrics.description>
+  <PRFSimulationHypothesis.label>考古技術</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>了解如何創建計算設備以改善現有AI核心的智能.</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>心理學</PRFPsychics.label>
+  <PRFPsychics.description>解鎖心理物品的生產.</PRFPsychics.description>
+  <PRFTheoryOfEverything.label>萬有理論</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>破解這一模擬，理解它真正的運行原理。</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>奇怪的感覺涌上殖民者心頭。他們猜測精神感應信號可能來自自己的量子裝置。也許它試圖告訴你些什麼……</PRFTheoryOfEverything.researchMods.0.text>
+  <PaperclipProduction.label>迴紋針生產</PaperclipProduction.label>
+  <PaperclipProduction.description>允許殖民者建立一個工廠，該工廠可以用任何材料創建迴紋針，並可以使用一台機器從迴紋針中產生能量.</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>迴紋針生產器：自我改進</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>除非切斷燃料供應，否則迴紋針生產器會緩慢增加迴紋針的功率（最多500％）。.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>迴紋針生產器：自我改進</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>將迴紋針生產器的最大效率提高到1000%.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>迴紋針生產器：量子操作</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>將迴紋針生產器的最大效率已提高到1000%.</PaperclipGeneratorQuantumFoamManipulation.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_T1_Aquaculture.label>Süßwasser‑Fischfarm</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Eine automatisierte Fischfangmaschine, die im Süßwasser fängt. Um diese Maschine zu nutzen, legen Sie einfach einen Auftrag ein und die Maschine erledigt die Aufgabe.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>Salzwasser‑Fischfarm</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Eine automatisierte Fischfangmaschine, die im Salzwasser fängt. Um diese Maschine zu nutzen, legen Sie einfach einen Auftrag ein und die Maschine erledigt die Aufgabe.</PRF_T2_Aquaculture.description>
+  <PRF_FishFood.label>Fischfutter</PRF_FishFood.label>
+  <PRF_FishFood.description>Tierfutter aus gemischten Fleisch- und Pflanzenquellen, zum Füttern von Fischen in Tanks verwendet. Humanoide sollten es nicht essen.</PRF_FishFood.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <AtomicReconstructorProgress>재구성 진행률: {0}</AtomicReconstructorProgress>
+  <PRFAtomicReconstructionTab>설정</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>생산 중:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>EMC 비용:</AtomicReconstructionTab_PaperclipCost>
+  <AtomicReconstructionTab_ConsumptionPerSecond>초당 소모량:</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_Progress>진행률:</AtomicReconstructionTab_Progress>
+  <AtomicReconstructionTab_Speed>속도 배율: {0} (EMC 소모 배율: {1}배)</AtomicReconstructionTab_Speed></LanguageData>

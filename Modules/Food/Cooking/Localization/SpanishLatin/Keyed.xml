@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI_HelpText>Agrega los proyectos en el orden deseado, selecciona la casilla de salida, proporciona los ingredientes y conecta la alimentación eléctrica. Este cocinador dispone de una selección limitada de recetas. Habilidad de cocina: 8.</PRF_SelfCookerI_HelpText>
+  <PRF_SelfCookerII_HelpText>Agrega los proyectos en el orden deseado, selecciona la casilla de salida, proporciona los ingredientes y conecta la alimentación eléctrica. Utiliza las recetas de la cocina eléctrica que requieren una habilidad de cocina de 12 o menos.</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>Agrega los proyectos en el orden deseado, selecciona la casilla de salida, proporciona los ingredientes y conecta la alimentación eléctrica. Utiliza las recetas de la cocina eléctrica. Habilidad de cocina: 20. No provoca intoxicaciones alimentarias durante la preparación.</PRF_SelfCookerIII_HelpText></LanguageData>

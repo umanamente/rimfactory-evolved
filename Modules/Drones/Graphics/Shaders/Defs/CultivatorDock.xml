@@ -1,0 +1,28 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Dock</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_Dock.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2901</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Dock</defName>
+    <shaderPath>Map/RFE_Dock</shaderPath>
+  </ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_MiniDock</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_MiniDock.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2901</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_MiniDock</defName>
+    <shaderPath>Map/RFE_MiniDock</shaderPath>
+  </ShaderTypeDef>
+</Defs>

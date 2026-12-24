@@ -1,0 +1,73 @@
+---
+id: device/PRF_SimplePuller_I
+defName: PRF_SimplePuller_I
+category: Logistics
+family: transfer-arm
+related: [PRF_SimplePuller_II, PRF_SimplePuller_II_Side, PRF_SimplePuller_II_Wall, PRF_Conveyor_Simple_I, PRF_IOPort_I]
+requires: []
+scene: scene/puller
+language: en
+---
+# Transfer arm Mk.I
+
+## What it does
+
+Moves items from one adjacent cell to another. It connects stockpiles, crates, belts, ports and machines.
+
+## How to build
+
+Open the **Industrial** menu and choose the device from its group. It requires **basic sorting systems** research.
+
+The white cell is the input and the yellow cell is the output.
+
+See the [device catalog](../../README.md) for size, cost and power. The object can be uninstalled and moved.
+
+## Configuration
+
+The arm is **off** after construction. Select it and open **Extraction**.
+
+| Option | Choices |
+|---|---|
+| Operation | On or off |
+| At a time | One item or a whole stack |
+| Forbidden items | Skip them or take them. Delivered items become allowed |
+
+Choose the pickup and drop-off cells with **Route**. Set the allowed items on the **Storage** tab. The **Overclock** tab trades power for speed.
+
+## Example
+
+Place the arm between a stockpile and a machine. Allow only the ingredient and take one item at a time. The machine should receive items one by one.
+
+## Operating states
+
+| State | Meaning |
+|---|---|
+| Off | The arm waits until you turn on Operation |
+| Searching | No allowed item is available at the input |
+| Moving | The arm carries an item |
+| Waiting to place | The output is full or refuses the item. The arm keeps holding it |
+| No power | Movement stops |
+
+## Common problems
+
+| Symptom | What to check |
+|---|---|
+| The new arm does nothing | Open **Extraction** and turn on **Operation** |
+| It ignores an item | Check the filter, whether the item is forbidden and whether a colonist has reserved it |
+| It holds an item and waits | Free the output cell or change the receiver's filter |
+| It takes items from another part of a stockpile | When the input belongs to a stockpile, the whole stockpile is searched |
+
+## Related devices
+
+- [Transfer arm Mk.II](PRF_SimplePuller_II.md)
+- [Angled transfer arm Mk.II](PRF_SimplePuller_II_Side.md)
+- [Wall transfer arm Mk.II](PRF_SimplePuller_II_Wall.md)
+- [Conveyor belt](../Conveyors/PRF_Conveyor_Simple_I.md)
+- [I/O port](../../Storage/Ports/PRF_IOPort_I.md)
+- [How transfer arms work](README.md)
+
+## Technical details
+
+All four transfer arms share the same work cycle. They keep the picked item in their own container until the output accepts it.
+
+The definition is in [Buildings_Logistics.xml](../../../../../Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml). Developers can read about [logistics systems](../../../../maintainers/GameSystems/Logistics.md).

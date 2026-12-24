@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I_HelpText>A unidade de armazenamento digital reúne os itens armazenados na célula central. A capacidade padrão é de 768 pilhas e pode ser ajustada nas configurações do mod.\n\nUse a busca na aba Itens para encontrar o que está armazenado. Clique com o botão direito em um item para ver as ações disponíveis. O botão de acesso dos peões controla se eles podem usar os itens diretamente ou se precisam de portas de E/S.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Cores avançadas de depósito</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Abra o editor completo para ajustar valores RGB, colorir cartuchos e blocos, personalizar efeitos de refrigeração e copiar a aparência. Desativado, escolha uma cor para todo o conteúdo. Trocar de modo preserva as cores existentes.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Cor do depósito</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Escolha uma cor para todo o conteúdo do depósito. Ative o editor avançado nos ajustes do mod para mais opções.</RFE_DisplayColorTip>
+  <RFE_DisplayBlue>Azul</RFE_DisplayBlue>
+  <RFE_DisplaySky>Azul-celeste</RFE_DisplaySky>
+  <RFE_DisplayMint>Menta</RFE_DisplayMint>
+  <RFE_DisplayGreen>Verde</RFE_DisplayGreen>
+  <RFE_DisplayAmber>Âmbar</RFE_DisplayAmber>
+  <RFE_DisplayCoral>Coral</RFE_DisplayCoral>
+  <RFE_DisplayPink>Rosa</RFE_DisplayPink>
+  <RFE_DisplayLilac>Lilás</RFE_DisplayLilac>
+  <RFE_DisplayWhite>Branco</RFE_DisplayWhite>
+  <RFE_DisplayTitle>Aparência do depósito</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Ajuste cores e efeitos visuais. Copie ou cole a aparência de um depósito do mesmo tipo.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Todos os espaços</RFE_DisplayAll>
+  <RFE_DisplayPixels>Pixels</RFE_DisplayPixels>
+  <RFE_DisplayBrick>Bloco {0}</RFE_DisplayBrick>
+  <RFE_DisplayCassette>Cartucho {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>Várias cores</RFE_DisplayMixed>
+  <RFE_DisplayFrost>Geada na janela</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Estalactites de gelo</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Luz de fundo</RFE_DisplayLight>
+  <RFE_DisplayCopy>Copiar</RFE_DisplayCopy>
+  <RFE_DisplayPaste>Colar</RFE_DisplayPaste>
+  <RFE_DisplayReset>Padrões</RFE_DisplayReset>
+  <RFE_DisplayCopied>Aparência do depósito copiada.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Cole cores e efeitos de um depósito do mesmo tipo. Os filtros e o conteúdo são preservados.</RFE_DisplayPasteTip>
+</LanguageData>

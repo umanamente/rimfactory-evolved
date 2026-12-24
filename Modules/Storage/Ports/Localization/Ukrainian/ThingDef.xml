@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I.label>порт введення-виведення</PRF_IOPort_I.label>
+  <PRF_IOPort_I.description>Переносить предмети до або з пов’язаного сховища в будь‑якому місці карти.</PRF_IOPort_I.description>
+
+  <PRF_IOPort_II.label>розширений I/O порт</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Колоністи можуть піднімати предмети з пов’язаного сховища і доставляти товари через той самий порт, скорочуючи їхній шлях. Сховище визначає, які предмети приймає. Машини в діапазоні збору можуть витягувати матеріали, поки колоніст використовує порт.</PRF_IOPort_II.description></LanguageData>

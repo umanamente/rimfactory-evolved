@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>louhi siniliusketta</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>Louhii siniliusketta.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>Louhii siniliusketta.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>louhi Creole-marmoria</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>Louhii Creole-marmoria.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>Louhii Creole-marmoria.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>louhi Emperador Dark -marmoria</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>Louhii Emperador Dark -marmoria.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>Louhii Emperador Dark -marmoria.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>louhi Etowah-marmoria</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>Louhii Etowah-marmoria.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>Louhii Etowah-marmoria.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>louhi vihreäliusketta</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>Louhii vihreäliusketta.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>Louhii vihreäliusketta.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>louhi tummaa andesiittia</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>Louhii tummaa andesiittia.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>Louhii tummaa andesiittia.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>louhi vihreää gabroa</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>Louhii vihreää gabroa.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>Louhii vihreää gabroa.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>louhi kirkasta duniittia</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>Louhii kirkasta duniittia.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>Louhii kirkasta duniittia.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

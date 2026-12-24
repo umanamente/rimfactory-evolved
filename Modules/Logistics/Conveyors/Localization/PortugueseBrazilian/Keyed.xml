@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- BeltConveyor -->
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>muito alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>Alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normal</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>baixo</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <!-- FilterTab(BeltConveyor) -->
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filtro</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Defina o filtro para itens na direção de saída.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Desconectado)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Selecione a cópia de</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>A produção para quando a quantidade de produtos ou itens atinge o limite. Você pode definir a zona de contagem. Confira se os produtos podem ser colocados nela.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Defina o número máximo de itens ou pilhas.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.Conveyor.IsAtEndOfLine>Fim da esteira</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>Esteira de retenção</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Ative se esta for a última esteira da linha ou se ela alimentar uma montadora. Os itens ficam na esteira até serem retirados. Com a opção desativada, seguem para a próxima esteira ou são largados no chão, se houver espaço.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>O divisor precisa de pelo menos uma saída ativa!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF_DropFromConveyorDesc>Deposite o item transportado no chão próximo, inclusive de esteiras subterrâneas.</PRF_DropFromConveyorDesc>
+  <PRF_Conveyor_Simple_I_HelpText>As esteiras se conectam automaticamente, exceto quando duas saídas estão voltadas uma para a outra. Divisores no mesmo nível dividem pilhas e filtram itens. Para unir níveis diferentes, use entradas ou saídas subterrâneas. Extratores dispensam essa conexão.\n\nA esteira descarrega à frente, em uma célula livre, depósito ou área de estoque. Ative a saída para toda a área se precisar. As esteiras ignoram os filtros de armazenamento. Use um extrator quando precisar respeitar o filtro.\n\nUma esteira de retenção segura itens para uma montadora sem precisar de prateleira ou funil.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Uma esteira de parede funciona como a normal e mantém os cômodos isolados. Conecta-se a outras esteiras e a todos os tipos de extrator e pode descarregar diretamente no armazenamento.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Defina as direções de saída, prioridades e filtros em Rota. O distribuidor escolhe a saída disponível de maior prioridade e alterna entre saídas elegíveis de mesma prioridade.</PRF_Conveyor_Splitter_I_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Saída subterrânea: necessária para conectar esteiras subterrâneas a depósitos, estoques e esteiras de superfície. Sem saída, a carga permanece na esteira subterrânea até ser retirada ou a esteira ser ampliada.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Entrada subterrânea: conecta esteiras de superfície às subterrâneas. Um extrator de superfície pode alimentar uma esteira subterrânea diretamente.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Esteiras subterrâneas passam por baixo de máquinas e paredes. Entradas e saídas as conectam à superfície. Para retirar itens, use um extrator ou saída subterrânea. Use distribuidores no mesmo nível da esteira.</PRF_Conveyor_UG_I_HelpText>
+  <RFE_Belt_Start>Segure o botão esquerdo e arraste para colocar a esteira.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Girar a saída deste trecho nesta direção.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Girar este trecho. As saídas ficarão frente a frente e as esteiras não poderão transferir itens entre si.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Segure o botão esquerdo do mouse e arraste para estender a esteira. Volte pelo mesmo caminho para encurtá-la. Solte o botão para colocar os projetos ou pressione Esc para cancelar.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Trechos ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Caminho bloqueado. Volte à última célula válida.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Desfazer</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Cancelar os {0} projetos colocados no último arrasto (Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>Rota</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Distribuidores</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Defina direções de saída, prioridades e filtros de itens de um ou mais distribuidores.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Editar</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Todas selecionadas</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>{0} selecionados</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Entrada</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>Saída</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>Aberto</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Fechado</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>Abrir</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>Fechar</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>Sem rota</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>Chão</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Entrada automática</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>Sem saídas editáveis deste lado.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} de {1} abertas</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>Prioridade</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Filtro de itens</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Todos os itens · Editar</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Filtros diferentes · Editar</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} tipos permitidos · Editar</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Copiar filtro do depósito…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Esquerdo — selecionar · Direito — alternar</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Filtro compartilhado de {0} saídas.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Filtros diferentes. A primeira saída é o modelo para as {0} saídas.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Aplicar a {0} saídas</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>Mostre as esteiras subterrâneas de todo o mapa.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Escolha uma saída · {0} trechos subterrâneos</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Escolha uma célula à frente da entrada.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>Não é possível construir uma esteira subterrânea aqui.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Gire a saída para que não fique voltada para a esteira de chegada.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>A entrada não está conectada a uma saída de esteira subterrânea.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>A saída não está conectada a uma entrada de esteira subterrânea.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>Túnel interrompido</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>Conectar túnel</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>Planeja os trechos subterrâneos que faltam e orienta os trechos existentes para a saída. Também gira a entrada ou a saída se necessário.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

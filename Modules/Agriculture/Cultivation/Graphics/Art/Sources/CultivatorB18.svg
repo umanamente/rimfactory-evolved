@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" stroke-linejoin="round" stroke-linecap="round">
+  <title>Nano cultivator with sun lamp</title>
+  <defs>
+    <linearGradient id="base" x2=".23" y2="1">
+      <stop offset="0" stop-color="#6c7375"/>
+      <stop offset="0.3333333333333333" stop-color="#a5a7a7"/>
+      <stop offset="0.6666666666666666" stop-color="#909497"/>
+      <stop offset="1" stop-color="#83888a"/>
+    </linearGradient>
+    <linearGradient id="porcelain" x2=".23" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2e7e8"/>
+    </linearGradient>
+    <linearGradient id="deck" x2=".23" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#f9faf9"/>
+      <stop offset="1" stop-color="#edf1f2"/>
+    </linearGradient>
+    <linearGradient id="edges" x2="1" y2="0">
+      <stop offset="0" stop-color="#52585d"/>
+      <stop offset="0.5" stop-color="#aab2b4"/>
+      <stop offset="1" stop-color="#697579"/>
+    </linearGradient>
+    <radialGradient id="green">
+      <stop stop-color="#6fff3a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#6fff3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ice">
+      <stop stop-color="#75d1ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#75d1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop offset="0" stop-color="#ef5dbb"/>
+      <stop offset="0.3333333333333333" stop-color="#ff92e0"/>
+      <stop offset="0.6666666666666666" stop-color="#ffb5f3"/>
+      <stop offset="1" stop-color="#ff70da"/>
+    </linearGradient>
+  </defs>
+  <g id="case">
+    <rect x="6" y="6" width="288" height="288" rx="16" fill="url(#base)" stroke="#101417" stroke-width="12"/>
+    <path d="M12 123H288V268Q288 288 268 288H32Q12 288 12 268Z" fill="url(#edges)" opacity=".35"/>
+    <path d="M20 149H280V267Q280 279 268 279H32Q20 279 20 267Z" fill="url(#base)"/>
+    <g id="sun-lamp">
+      <path d="M12 151H288V192Q288 204 276 204H24Q12 204 12 192Z" fill="#575660"/>
+      <rect x="12" y="165" width="276" height="34" rx="10" fill="url(#sun)"/>
+      <rect x="19" y="183" width="262" height="6" rx="3" fill="#ffd8f7"/>
+    </g>
+    <path d="M12 138H288V162Q288 175 276 175H24Q12 175 12 162Z" fill="#565f64"/>
+    <path d="M12 138H288V157Q288 170 276 170H24Q12 170 12 157Z" fill="#a4aaae"/>
+  </g>
+  <g id="split-cover">
+    <rect x="12" y="12" width="276" height="150" rx="11" fill="url(#porcelain)"/>
+    <rect x="25" y="25" width="250" height="125" rx="9" fill="url(#deck)" stroke="#696f72" stroke-width="7"/>
+    <path d="M30 40Q30 30 40 30H123V38H43Q36 38 36 45V137H30Z" fill="#696f72" opacity=".24"/>
+    <path d="M121 25H129V72L179 97V150H171V104L121 79Z" fill="#696f72"/>
+    <path d="M133 33V70L182 94V142" fill="none" stroke="#fff" stroke-width="3"/>
+  </g>
+  <g id="front-panel">
+    <ellipse cx="66" cy="235" rx="53" ry="28" fill="url(#ice)"/>
+    <rect x="28" y="227" width="76" height="16" rx="8" fill="#243139"/>
+    <rect x="31" y="230" width="70" height="10" rx="5" fill="#a2e3ff"/>
+    <path d="M47.099999999999994 233.1h37.800000000000004" fill="none" stroke="#fff" stroke-width="2.8" opacity=".66"/>
+    <ellipse cx="256" cy="219" rx="33.6" ry="28" fill="url(#green)"/>
+    <rect x="242.5" y="211" width="27" height="16" rx="8" fill="#243139"/>
+    <rect x="245.5" y="214" width="21" height="10" rx="5" fill="#65ff49"/>
+    <path d="M250.33 217.1h11.34" fill="none" stroke="#fff" stroke-width="2.8" opacity=".66"/>
+    <ellipse cx="256" cy="236" rx="33.6" ry="28" fill="url(#green)"/>
+    <rect x="242.5" y="228" width="27" height="16" rx="8" fill="#243139"/>
+    <rect x="245.5" y="231" width="21" height="10" rx="5" fill="#65ff49"/>
+    <path d="M250.33 234.1h11.34" fill="none" stroke="#fff" stroke-width="2.8" opacity=".66"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Infrastructure.ResearchTerminal">
+  <Map From="Graphics/Textures/" To="Textures/Common/" />
+</Module>

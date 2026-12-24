@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Storage.Ports">
+  <Map From="Graphics/Textures/IO_Advanced.png" To="Textures/Storage/IO_Advanced.png" />
+  <Map From="Graphics/Textures/IO_AdvancedIcon.png" To="Textures/Storage/IO_AdvancedIcon.png" />
+  <Map From="Graphics/Textures/IO_Advanced_m.png" To="Textures/Storage/IO_Advanced_m.png" />
+  <Map From="Graphics/Textures/IO_Fridge.png" To="Textures/Storage/IO_Fridge.png" />
+  <Map From="Graphics/Textures/IO_FridgeIcon.png" To="Textures/Storage/IO_FridgeIcon.png" />
+  <Map From="Graphics/Textures/IO_Fridge_m.png" To="Textures/Storage/IO_Fridge_m.png" />
+  <Map From="Graphics/Textures/IO_Port.png" To="Textures/Storage/IO_Port.png" />
+  <Map From="Graphics/Textures/IO_PortIcon.png" To="Textures/Storage/IO_PortIcon.png" />
+  <Map From="Graphics/Textures/IO_Port_m.png" To="Textures/Storage/IO_Port_m.png" />
+  <Map From="Graphics/Textures/IO_PusherIcon.png" To="Textures/Storage/IO_PusherIcon.png" />
+  <Map From="Graphics/Textures/IO_Pusher_east.png" To="Textures/Storage/IO_Pusher_east.png" />
+  <Map From="Graphics/Textures/IO_Pusher_eastm.png" To="Textures/Storage/IO_Pusher_eastm.png" />
+  <Map From="Graphics/Textures/IO_Pusher_north.png" To="Textures/Storage/IO_Pusher_north.png" />
+  <Map From="Graphics/Textures/IO_Pusher_northm.png" To="Textures/Storage/IO_Pusher_northm.png" />
+  <Map From="Graphics/Textures/IO_Pusher_south.png" To="Textures/Storage/IO_Pusher_south.png" />
+  <Map From="Graphics/Textures/IO_Pusher_southm.png" To="Textures/Storage/IO_Pusher_southm.png" />
+  <Map From="Graphics/Textures/IO_Pusher_west.png" To="Textures/Storage/IO_Pusher_west.png" />
+  <Map From="Graphics/Textures/IO_Pusher_westm.png" To="Textures/Storage/IO_Pusher_westm.png" />
+  <Map From="Graphics/Textures/IoIcon.png" To="Textures/PRFUi/IoIcon.png" />
+  <Map From="Graphics/Textures/PortArrow.png" To="Textures/Storage/PortArrow.png" />
+  <Map From="Graphics/Textures/PortBand.png" To="Textures/Storage/PortBand.png" />
+  <Map From="Graphics/Textures/PortBandSplit.png" To="Textures/Storage/PortBandSplit.png" />
+  <Map From="Graphics/Textures/PortBillows.png" To="Textures/Storage/PortBillows.png" />
+  <Map From="Graphics/Textures/PortCold.png" To="Textures/Storage/PortCold.png" />
+  <Map From="Graphics/Textures/PortGlass.png" To="Textures/Storage/PortGlass.png" />
+  <Map From="Graphics/Textures/PortInMark.png" To="Textures/Storage/PortInMark.png" />
+  <Map From="Graphics/Textures/PortIntake.png" To="Textures/Storage/PortIntake.png" />
+  <Map From="Graphics/Textures/PortLift.png" To="Textures/Storage/PortLift.png" />
+  <Map From="Graphics/Textures/PortOutMark.png" To="Textures/Storage/PortOutMark.png" />
+  <Map From="Graphics/Textures/PortOutlet.png" To="Textures/Storage/PortOutlet.png" />
+  <Map From="Graphics/Textures/PortPiston.png" To="Textures/Storage/PortPiston.png" />
+  <Map From="Graphics/Textures/PortRectTray.png" To="Textures/Storage/PortRectTray.png" />
+  <Map From="Graphics/Textures/PortRod.png" To="Textures/Storage/PortRod.png" />
+</Module>

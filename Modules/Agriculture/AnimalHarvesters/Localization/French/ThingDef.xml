@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer.label>tondeuse</PRF_Shearer.label>
+  <PRF_Shearer.description>Une station équipée de tondeuses industrielles à détection de mouvement. Récupère rapidement et automatiquement la laine des animaux de votre colonie.\n\nMaintenez une réserve de nourriture pour attirer les animaux. Dépose la production sur la case où se tient l’animal tondu.</PRF_Shearer.description>
+  <PRF_Milker.label>trayeuse</PRF_Milker.label>
+  <PRF_Milker.description>Une station équipée de tuyaux à servomoteurs, qui repèrent les glandes mammaires pour traire vos animaux d’élevage.\n\nMaintenez une réserve de nourriture pour attirer les animaux. Dépose la production sur la case où se tient l’animal trait.</PRF_Milker.description>
+  <PRF_GenericAnimalHarvester.label>récolteur de produits animaux T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Une installation sophistiquée dotée de divers outils pour recueillir en douceur tout type de produit animal, même chez les espèces les plus exotiques.\n\nMaintenez une réserve de nourriture pour attirer les animaux. Dépose la production sur la case où se tient l’animal.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>T3 Récolteur d'animaux</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Il s'agit d'un récolteur d'animaux avancé capable de récupérer une large gamme de produits animaux. Il possède une zone d'extraction frontale pouvant être agrandie grâce à un amplificateur de puissance. Si RimFridge est installé, il refroidit la nourriture pour éviter qu'elle ne se gâte avec le temps.</PRF_GenericAnimalHarvester_II.description></LanguageData>

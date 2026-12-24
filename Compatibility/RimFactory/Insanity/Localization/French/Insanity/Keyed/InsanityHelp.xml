@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFactory_OrdoText>&lt;b&gt;Archives de normalisation Ordo Historia - OHS 15616 - Trombone servant de matière première à un dispositif standard d’impression atomique 3D (OHS 6011)&lt;/b&gt;
+Section 1.1 - Propriétés physiques
+- Un trombone doit peser 1.0 ± 1*10^-8 gramme.
+- Il peut être fabriqué avec toute forme de matière, y compris des matières exotiques (OHS 11279) telles que le dalekanium, l’unobtainium ou le vibranium ; le produit final doit toutefois présenter les propriétés d’un métal : souplesse, ductilité et malléabilité.
+- Les trombones doivent avoir une masse réelle positive.
+- Pour les instructions de fabrication de trombones à partir de matière, voir la méthode Lantz-Foddy (OHS 58281)
+- Les trombones doi&lt;color=red&gt;&lt;b&gt;[TRANSMISSION INTERROMPUE - VIOLATION POTENTIELLE DE LA SÉCURITÉ DÉTECTÉE]&lt;/b&gt;&lt;/color&gt;
+</PaperclipFactory_OrdoText>
+  <PaperclipFactory_HelpText>Produit de l'EMC à partir de la masse combinée des matériaux d'entrée. Chaque kilogramme donne 250 EMC, arrondi à une unité entière.</PaperclipFactory_HelpText>
+  <AtomicReconstructor_HelpText>Alimentez l'EMC et l'alimentation, puis sélectionnez l'objet à produire. Le coût en EMC par objet varie avec le carré du multiplicateur de vitesse. À ×2 vitesse, un objet coûte ×4 EMC. Les objets chers prennent généralement plus longtemps, et les objets lourds coûtent plus d'EMC. Les objets nécessitant un matériau spécifique ne peuvent pas être reconstruit.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>Produit de l'énergie à partir de l'EMC. Ajustez la consommation de carburant par seconde pour modifier la puissance produite. Après avoir recherché l'amélioration personnelle, l'efficacité augmente pendant le fonctionnement du générateur. Éteindre ou épuiser le carburant réinitialise l'efficacité à 100 %.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>Stocke et duplique l'EMC, augmentant le solde de 5 % par jour. Reliez une unité de stockage pour déposer ou retirer de l'EMC.\n\nSolde actuel = solde initial × 1,05^jours écoulés.</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

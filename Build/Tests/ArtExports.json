@@ -1,0 +1,114 @@
+[
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_DataDisk.png",
+    "package": "Textures/Common/TablePart_PRF_DataDisk.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_DroneModule.png",
+    "package": "Textures/Common/TablePart_PRF_DroneModule.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_ElectronicChip_I.png",
+    "package": "Textures/Common/TablePart_PRF_ElectronicChip_I.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_ElectronicChip_II.png",
+    "package": "Textures/Common/TablePart_PRF_ElectronicChip_II.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_ElectronicChip_III.png",
+    "package": "Textures/Common/TablePart_PRF_ElectronicChip_III.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_MachineFrame_I.png",
+    "package": "Textures/Common/TablePart_PRF_MachineFrame_I.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_MachineFrame_II.png",
+    "package": "Textures/Common/TablePart_PRF_MachineFrame_II.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_MachineFrame_III.png",
+    "package": "Textures/Common/TablePart_PRF_MachineFrame_III.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Components/Graphics/Textures/TablePart_PRF_RoboticArm.png",
+    "package": "Textures/Common/TablePart_PRF_RoboticArm.png",
+    "owner": "Components",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Production/RoboticMachining/Graphics/Textures/TableRoboticsIcon.png",
+    "package": "Textures/Common/TableRoboticsIcon.png",
+    "owner": "Production.RoboticMachining",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Production/RoboticMachining/Graphics/Textures/TableRobotics_east.png",
+    "package": "Textures/Common/TableRobotics_east.png",
+    "owner": "Production.RoboticMachining",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Production/RoboticMachining/Graphics/Textures/TableRobotics_north.png",
+    "package": "Textures/Common/TableRobotics_north.png",
+    "owner": "Production.RoboticMachining",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Production/RoboticMachining/Graphics/Textures/TableRobotics_south.png",
+    "package": "Textures/Common/TableRobotics_south.png",
+    "owner": "Production.RoboticMachining",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Production/RoboticMachining/Graphics/Art/Scripts/export.cjs",
+    "source": "Modules/Production/RoboticMachining/Graphics/Textures/TableRobotics_west.png",
+    "package": "Textures/Common/TableRobotics_west.png",
+    "owner": "Production.RoboticMachining",
+    "codec": "sharp"
+  },
+  {
+    "script": "Modules/Storage/Ports/Graphics/Art/Scripts/PortCommands.cjs",
+    "source": "Modules/Storage/Ports/Graphics/Textures/IoIcon.png",
+    "package": "Textures/PRFUi/IoIcon.png",
+    "owner": "Storage.Ports",
+    "codec": "canvas"
+  },
+  {
+    "script": "Modules/Storage/Ports/Graphics/Art/Scripts/PortCommands.cjs",
+    "source": "Modules/Storage/StorageUnits/Graphics/Textures/StorageCommand.png",
+    "package": "Textures/PRFUi/StorageCommand.png",
+    "owner": "Storage.StorageUnits",
+    "codec": "canvas"
+  }
+]

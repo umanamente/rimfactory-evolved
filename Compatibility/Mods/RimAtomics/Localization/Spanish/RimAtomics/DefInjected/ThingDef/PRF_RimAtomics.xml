@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniHelperAtomic.label>miniestación RimAtomics</PRF_MiniHelperAtomic.label>
+  <PRF_MiniHelperAtomic.description>Un pequeño asistente de taller de RimAtomics para mantener y abastecer de combustible los reactores. Puede accionar interruptores, transportar objetos, realizar tareas nucleares y apagar incendios.</PRF_MiniHelperAtomic.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Archo.Things.FieldCaseBatteryPaletteDef Name="PRF_FieldCasePaletteBase" Abstract="True">
+    <redBelow>0.10</redBelow>
+    <yellowBelow>0.40</yellowBelow>
+    <nearFullAbove>0.98</nearFullAbove>
+    <red>(0.92,0.17,0.12,1)</red>
+    <yellow>(0.98,0.79,0.18,1)</yellow>
+    <green>(0.54,0.84,0.14,1)</green>
+    <nearFull>(0.2078431,0.8901961,0.3254902,1)</nearFull>
+  </ProjectRimFactory.Archo.Things.FieldCaseBatteryPaletteDef>
+
+  <!-- A battery comp can reference another palette through its palette field. -->
+  <ProjectRimFactory.Archo.Things.FieldCaseBatteryPaletteDef ParentName="PRF_FieldCasePaletteBase">
+    <defName>PRF_FieldCaseDefaultPalette</defName>
+  </ProjectRimFactory.Archo.Things.FieldCaseBatteryPaletteDef>
+</Defs>

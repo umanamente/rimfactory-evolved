@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Cupro's Stones</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<!-- Remove/Exclude Cupro's Stones from Mark III -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_DeepQuarry_mkIII"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_Miner"]/excludeOres</xpath>
+					<value>
+						<li>ChunkClaystone</li>
+						<li>ChunkAndesite</li>
+						<li>ChunkSyenite</li>
+						<li>ChunkGneiss</li>
+						<li>ChunkQuartzite</li>
+						<li>ChunkSchist</li>
+						<li>ChunkGabbro</li>
+						<li>ChunkDiorite</li>
+						<li>ChunkDunite</li>
+						<li>ChunkPegmatite</li>
+					</value>
+				</li>
+				<!-- Define new recipes for excavating rocks from the mod -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs</xpath>
+					<value>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Claystone</defName>
+							<!-- Translators: Label for a recipe that mines claystone, shown in the build menu or bills. -->
+							<label>mine claystone</label>
+							<!-- Translators: Recipe description detailing the extraction of claystone. -->
+							<description>Mining claystone.</description>
+							<!-- Translators: Job string shown while a pawn is mining claystone. -->
+							<jobString>Mining claystone.</jobString>
+							<products>
+								<ChunkClaystone>1</ChunkClaystone>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Andesite</defName>
+							<!-- Translators: Label for a recipe that lets the player mine andesite in the build menu or bill list. -->
+							<label>mine andesite</label>
+							<!-- Translators: Description shown on the recipe card explaining the action of mining andesite. -->
+							<description>Mining andesite.</description>
+							<!-- Translators: Job string displayed while a pawn is actively mining andesite. -->
+							<jobString>Mining andesite.</jobString>
+							<products>
+								<ChunkAndesite>1</ChunkAndesite>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Syenite</defName>
+							<!-- Translators: Label for a recipe enabling extraction of syenite stone blocks. -->
+							<label>mine syenite</label>
+							<!-- Translators: Description clarifying that the recipe mines syenite from the environment. -->
+							<description>Mining syenite.</description>
+							<!-- Translators: Job string shown during the act of mining syenite. -->
+							<jobString>Mining syenite.</jobString>
+							<products>
+								<ChunkSyenite>1</ChunkSyenite>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Gneiss</defName>
+							<!-- Translators: Label for a recipe that mines gneiss, used in build menus and bill lists. -->
+							<label>mine gneiss</label>
+							<!-- Translators: Recipe description indicating how to mine gneiss. -->
+							<description>Mining gneiss.</description>
+							<!-- Translators: Job string shown while a pawn is extracting gneiss. -->
+							<jobString>Mining gneiss.</jobString>
+							<products>
+								<ChunkGneiss>1</ChunkGneiss>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Quartzite</defName>
+							<!-- Translators: Label for a recipe to mine quartzite, shown in menus and bill lists. -->
+							<label>mine quartzite</label>
+							<!-- Translators: Recipe description detailing the extraction of quartzite. -->
+							<description>Mining quartzite.</description>
+							<!-- Translators: Job string shown while a pawn is mining quartzite. -->
+							<jobString>Mining quartzite.</jobString>
+							<products>
+								<ChunkQuartzite>1</ChunkQuartzite>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Schist</defName>
+							<!-- Translators: Label for a mining recipe that allows players to extract schist from the ground. -->
+							<label>mine schist</label>
+							<!-- Translators: Short description shown in the recipe card explaining the action of extracting schist. -->
+							<description>Mining schist.</description>
+							<!-- Translators: On‑the‑fly job string displayed while a pawn is performing the schist mining task. -->
+							<jobString>Mining schist.</jobString>
+							<products>
+								<ChunkSchist>1</ChunkSchist>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Gabbro</defName>
+							<!-- Translators: Label for a recipe that mines gabbro, used in the build menu and bill list. -->
+							<label>mine gabbro</label>
+							<!-- Translators: Description explaining how to mine gabbro on the recipe card. -->
+							<description>Mining gabbro.</description>
+							<!-- Translators: Job string displayed during the mining of gabbro by a pawn. -->
+							<jobString>Mining gabbro.</jobString>
+							<products>
+								<ChunkGabbro>1</ChunkGabbro>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Diorite</defName>
+							<!-- Translators: Label for a recipe to mine diorite, appearing in menus and bills. -->
+							<label>mine diorite</label>
+							<!-- Translators: Description on the recipe card explaining diorite mining. -->
+							<description>Mining diorite.</description>
+							<!-- Translators: Job string displayed during the mining of diorite by a pawn. -->
+							<jobString>Mining diorite.</jobString>
+							<products>
+								<ChunkDiorite>1</ChunkDiorite>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Dunite</defName>
+							<!-- Translators: Label for a recipe to mine dunite, appearing in the build menu or bills. -->
+							<label>mine dunite</label>
+							<!-- Translators: Recipe description indicating the process of extracting dunite. -->
+							<description>Mining dunite.</description>
+							<!-- Translators: Ongoing job text shown when a pawn mines dunite. -->
+							<jobString>Mining dunite.</jobString>
+							<products>
+								<ChunkDunite>1</ChunkDunite>
+							</products>
+						</RecipeDef>
+						<RecipeDef ParentName="PRF_MiningWork">
+							<defName>PRF_Excavate_Pegmatite</defName>
+							<!-- Translators: Label for a recipe that mines pegmatite, visible in the build menu or bills. -->
+							<label>mine pegmatite</label>
+							<!-- Translators: Description on the recipe card explaining pegmatite mining. -->
+							<description>Mining pegmatite.</description>
+							<!-- Translators: Job string displayed during the mining of pegmatite by a pawn. -->
+							<jobString>Mining pegmatite.</jobString>
+							<products>
+								<ChunkPegmatite>1</ChunkPegmatite>
+							</products>
+						</RecipeDef>
+					</value>
+				</li>
+				<!-- Add the new recipes to the Mine Shaft for manual acquisition -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_MineShaft"]/recipes</xpath>
+					<value>
+						<li>PRF_Excavate_Andesite</li>
+						<li>PRF_Excavate_Claystone</li>
+						<li>PRF_Excavate_Diorite</li>
+						<li>PRF_Excavate_Dunite</li>
+						<li>PRF_Excavate_Gabbro</li>
+						<li>PRF_Excavate_Gneiss</li>
+						<li>PRF_Excavate_Pegmatite</li>
+						<li>PRF_Excavate_Schist</li>
+						<li>PRF_Excavate_Syenite</li>
+						<li>PRF_Excavate_Quartzite</li>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>

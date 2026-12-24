@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkII.label>foreuse pulsée Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Une carrière automatisée qui extrait continuellement des ressources du sol, y compris des morceaux de roche, matériaux et composants. Produit une ressource aléatoire environ toutes les {period}.\n\nATTENTION : Les opérations minières automatiques peuvent attirer des infestations insectoïdes vers votre emplacement !</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkI.label>foreuse à tarière</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Un puits de carrière automatisé précoce qui extrait continuellement des ressources du sol, y compris des blocs de roche, matériaux et composants. Produit une ressource aléatoire environ toutes les {period}.\n\nATTENTION : Les opérations minières automatisées peuvent attirer des infestations d’insectoïdes vers votre emplacement!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>foreuse pulsée Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>La forme la plus avancée de l’extraction automatisée, ce dispositif utilise des techniques avancées pour miner en toute sécurité sans attirer l’attention des insectoïdes. Il ne produit que des minéraux précieux, jamais de pierre.</PRF_DeepQuarry_mkIII.description></LanguageData>

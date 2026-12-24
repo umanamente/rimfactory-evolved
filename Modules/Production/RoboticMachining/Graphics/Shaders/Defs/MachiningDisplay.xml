@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_MachiningDisplay</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_MachiningDisplay.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_MachiningDisplay</defName>
+    <shaderPath>Map/RFE_MachiningDisplay</shaderPath>
+  </ShaderTypeDef>
+</Defs>

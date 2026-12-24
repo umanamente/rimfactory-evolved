@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="720" height="720" stroke-linejoin="round" stroke-linecap="round"><title>archive-B-east</title><defs>
+<linearGradient id="putty" x2=".13" y2="1"><stop offset="0" stop-color="#d0cabe"/><stop offset="0.5" stop-color="#b6afa3"/><stop offset="1" stop-color="#9e9a92"/></linearGradient>
+<linearGradient id="bed" x2=".13" y2="1"><stop offset="0" stop-color="#495056"/><stop offset="1" stop-color="#2b3034"/></linearGradient>
+<linearGradient id="rail" x2=".13" y2="1"><stop offset="0" stop-color="#d2d6d3"/><stop offset="0.5" stop-color="#adb6b7"/><stop offset="1" stop-color="#808b8d"/></linearGradient>
+<linearGradient id="bone" x2=".13" y2="1"><stop offset="0" stop-color="#e5e0d4"/><stop offset="1" stop-color="#b6b3a9"/></linearGradient>
+<linearGradient id="glass" x2=".13" y2="1"><stop offset="0" stop-color="#253137"/><stop offset="1" stop-color="#182125"/></linearGradient>
+</defs>
+<g transform="rotate(90 120 120)" opacity="1">
+<path d="M70 62V35Q70 17 88 17H152Q170 17 170 35V62" fill="none" stroke="#181d20" stroke-width="25"/>
+<path d="M70 62V35Q70 17 88 17H152Q170 17 170 35V62" fill="none" stroke="url(#putty)" stroke-width="12"/>
+<g transform="translate(0 18)" opacity="1">
+<path d="M32 48h176a23 23 0 0 1 23 23v112a23 23 0 0 1 -23 23h-176a23 23 0 0 1 -23 -23v-112a23 23 0 0 1 23 -23Z" fill="url(#bed)" stroke="#181d20" stroke-width="6.9"/>
+</g>
+<path d="M32 48h176a23 23 0 0 1 23 23v112a23 23 0 0 1 -23 23h-176a23 23 0 0 1 -23 -23v-112a23 23 0 0 1 23 -23Z" fill="url(#putty)" stroke="#181d20" stroke-width="6.4"/>
+<g transform="translate(3.6 3.6) scale(.97 .969)" opacity="0.43">
+<path d="M32 48h176a23 23 0 0 1 23 23v112a23 23 0 0 1 -23 23h-176a23 23 0 0 1 -23 -23v-112a23 23 0 0 1 23 -23Z" fill="none" stroke="#f9f9f4" stroke-width="1.8"/>
+</g>
+<rect x="21" y="109" width="19" height="46" rx="5" fill="url(#bed)" stroke="#181d20" stroke-width="3.5"/>
+<rect x="22" y="115" width="17" height="25" rx="4" fill="url(#rail)" />
+<g transform="translate(240 0) scale(-1 1)" opacity="1">
+<rect x="21" y="109" width="19" height="46" rx="5" fill="url(#bed)" stroke="#181d20" stroke-width="3.5"/>
+<rect x="22" y="115" width="17" height="25" rx="4" fill="url(#rail)" />
+</g>
+<rect x="50" y="67" width="140" height="123" rx="14" fill="#eff1eb" />
+<rect x="50" y="65" width="140" height="123" rx="14" fill="#22292c" stroke="#181d20" stroke-width="2.3"/>
+<rect x="54" y="69" width="132" height="115" rx="11" fill="url(#glass)" stroke="#101719" stroke-width="1.5"/>
+<rect x="90" y="207" width="60" height="11" rx="3" fill="url(#bone)" />
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_IOPort_I.label>порт ввода-вывода</PRF_IOPort_I.label>
+  <PRF_IOPort_I.description>Перемещает предметы в подключённое хранилище и обратно из любой точки карты.</PRF_IOPort_I.description>
+
+
+  <PRF_IOPort_II.label>продвинутый порт ввода-вывода</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Поселенцы могут забирать предметы из подключённого хранилища и сдавать их через тот же порт, если так короче идти. Какие предметы можно сдать, определяет фильтр хранилища. Автоматы в зоне забора могут получать материалы одновременно с поселенцами.</PRF_IOPort_II.description></LanguageData>

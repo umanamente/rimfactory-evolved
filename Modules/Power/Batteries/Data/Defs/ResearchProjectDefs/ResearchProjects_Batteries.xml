@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef Name="PRF_BatteriesResearch" Abstract="True">
+    <tab>Automation</tab>
+    <techLevel>Industrial</techLevel>
+    <researchViewY>3.5</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_BatteriesResearch">
+    <defName>PRF_EnhancedBatteries</defName>
+    <researchViewX>3</researchViewX>
+    <researchViewY>3</researchViewY>
+    <baseCost>750</baseCost>
+    <!-- Translators: Label for compact power storage, shown as the research title. -->
+    <label>compact power storage</label>
+    <!-- Translators: Description noting a single cell can store 4 kW·d and requires a roof to protect wiring;
+         appears under the research project. -->
+    <description>Fit a 4 kW·d reserve into a single cell. The battery needs a roof to protect its wiring from rain.</description>
+    <prerequisites>
+      <li>Batteries</li>
+      <li>PRF_CoreTierI</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_BatteriesResearch">
+    <defName>PRF_LargeBatteries</defName>
+    <researchViewX>6</researchViewX>
+    <baseCost>1200</baseCost>
+    <!-- Translators: Label for paired power cells, used in the research tree. -->
+    <label>paired power cells</label>
+    <!-- Translators: Description explaining two cells can be combined into a 16 kW·d battery that must stay dry;
+         shown on the research page. -->
+    <description>Connect two cells in one housing to build a 16 kW·d battery. Keep the installation dry.</description>
+    <prerequisites>
+      <li>PRF_EnhancedBatteries</li>
+      <li>PRF_CoreTierII</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_BatteriesResearch">
+    <defName>PRF_VeryLargeBatteries</defName>
+    <researchViewX>9</researchViewX>
+    <techLevel>Spacer</techLevel>
+    <baseCost>2000</baseCost>
+    <!-- Translators: Label for sealed battery banks, appearing in the research tree. -->
+    <label>sealed battery banks</label>
+    <!-- Translators: Description detailing weather‑proof batteries of 64 and 256 kW·d with improved charging
+         circuits; displayed under the research project. -->
+    <description>Build weatherproof batteries with capacities of 64 and 256 kW·d. Improved charging circuits reduce the energy lost during charging.</description>
+    <prerequisites>
+      <li>PRF_LargeBatteries</li>
+      <li>PRF_CoreTierIII</li>
+    </prerequisites>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+      <li>PRF_ResearchTerminal</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

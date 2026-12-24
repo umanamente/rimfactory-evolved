@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Pilhas de contagem</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Conta as pilhas de itens em vez do total de unidades.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>Número total de pilhas: {0}</PRF_TotalStacksNum>
+  <PRFItemsTab>Itens</PRFItemsTab>
+  <PRFStorageBuildingGainsName>Este edifício de armazenamento agora se chama {0}.</PRFStorageBuildingGainsName>
+  <PRFItemsTabLabel>Pilhas: {0} · Resultados: {1}</PRFItemsTabLabel>
+  <PRFItemsTabLabel_Crate>Pilhas: {0}/{1} · Resultados: {2}</PRFItemsTabLabel_Crate>
+  <PRFRenameMassStorageUnitLabel>Renomear</PRFRenameMassStorageUnitLabel>
+  <PRFRenameMassStorageUnitDesc>Renomeie este edifício.</PRFRenameMassStorageUnitDesc>
+  <PRFMassStorageUIThingLabel>{0} pilhas</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>{0}/{1} pilhas</PRFCrateUIThingLabel>
+  <PRFMassStorageRightClickSelectPawn>Selecione o colono ...</PRFMassStorageRightClickSelectPawn>
+  
+  <PRFReorganize>Reorganizar</PRFReorganize>
+  <PRFReorganize_Desc>Registre novamente as portas de E/S, reorganize e empilhe itens novamente.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Reorganização completa.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Fonte do item</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC no depósito: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Nenhuma unidade de armazenamento vinculada.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>A unidade de armazenamento vinculada não está disponível para transferência de itens.</PRFBoundStorageUnitNotAvailableForIO>
+  <PRF.Common.ObeysStorageFilters>Respeitar filtros</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Produz saída apenas de itens aceitos pelo filtro de destino. Retém produtos até haver um destino válido.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFItemsTabLabel_Empty>Nenhum item armazenado.</PRFItemsTabLabel_Empty>
+  <RFE_Stock_Resize>Arraste a borda direita para redimensionar. Clique duas vezes para restaurar a largura padrão.</RFE_Stock_Resize>
+  <RFE_Stock_All>Todos</RFE_Stock_All>
+  <RFE_Stock_Materials>Materiais</RFE_Stock_Materials>
+  <RFE_Stock_Food>Alimentos</RFE_Stock_Food>
+  <RFE_Stock_Products>Produtos</RFE_Stock_Products>
+  <RFE_Stock_Medical>Médicos</RFE_Stock_Medical>
+  <RFE_Stock_Gear>Equipamentos</RFE_Stock_Gear>
+  <RFE_Stock_Other>Outros</RFE_Stock_Other>
+  <RFE_Stock_Stacks>Pilhas</RFE_Stock_Stacks>
+  <RFE_Stock_Kinds>Tipos</RFE_Stock_Kinds>
+  <RFE_Stock_Units>{0} unidades</RFE_Stock_Units>
+  <RFE_Stock_Available>Disponíveis {0}</RFE_Stock_Available>
+  <RFE_Stock_Locked>Proibidos {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>Buscar todos os itens</RFE_Stock_Search>
+  <RFE_Stock_ClearSearch>Limpar busca</RFE_Stock_ClearSearch>
+  <RFE_Stock_Families>Todas as subcategorias</RFE_Stock_Families>
+  <RFE_Stock_Most>Mais itens primeiro</RFE_Stock_Most>
+  <RFE_Stock_Least>Menos itens primeiro</RFE_Stock_Least>
+  <RFE_Stock_Name>Por nome</RFE_Stock_Name>
+  <RFE_Stock_StackOrder>Mais pilhas primeiro</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>Só itens fixados</RFE_Stock_Favorites>
+  <RFE_Stock_Compact>Grade compacta</RFE_Stock_Compact>
+  <RFE_Stock_Normal>Mostrar nomes</RFE_Stock_Normal>
+  <RFE_Stock_First>Primeira página</RFE_Stock_First>
+  <RFE_Stock_Last>Última página</RFE_Stock_Last>
+  <RFE_Stock_Previous>Página anterior</RFE_Stock_Previous>
+  <RFE_Stock_Next>Próxima página</RFE_Stock_Next>
+  <RFE_Stock_Range>{0}–{1} de {2}</RFE_Stock_Range>
+  <RFE_Stock_Pin>Fixar este tipo</RFE_Stock_Pin>
+  <RFE_Stock_Unpin>Desafixar este tipo</RFE_Stock_Unpin>
+  <RFE_Stock_Reset>Limpar filtros</RFE_Stock_Reset>
+  <RFE_Stock_Empty>Nenhum item correspondente</RFE_Stock_Empty>
+  <RFE_Stock_Material>Material</RFE_Stock_Material>
+  <RFE_Stock_Quality>Qualidade</RFE_Stock_Quality>
+  <RFE_Stock_AnyMaterial>Todos os materiais</RFE_Stock_AnyMaterial>
+  <RFE_Stock_AnyQuality>Todas as qualidades</RFE_Stock_AnyQuality>
+  <RFE_Stock_AnySize>Todos os tamanhos</RFE_Stock_AnySize>
+  <RFE_Stock_Allowed>Permitidos</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>Proibidos</RFE_Stock_Forbidden>
+  <RFE_Stock_Allow>Permitir</RFE_Stock_Allow>
+  <RFE_Stock_Forbid>Proibir</RFE_Stock_Forbid>
+  <RFE_Stock_Total>Total</RFE_Stock_Total>
+  <RFE_Stock_Full>Pilhas completas</RFE_Stock_Full>
+  <RFE_Stock_Partial>Pilhas parciais</RFE_Stock_Partial>
+  <RFE_Stock_Single>Itens individuais</RFE_Stock_Single>
+  <RFE_Stock_Instances>Itens individuais</RFE_Stock_Instances>
+  <RFE_Stock_AllStacks>Todas as pilhas</RFE_Stock_AllStacks>
+  <RFE_Stock_Close>Recolher detalhes</RFE_Stock_Close>
+  <RFE_Stock_Back>Voltar ao depósito</RFE_Stock_Back>
+  <RFE_Stock_Actions>Ordens aos colonos</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>Nenhuma ordem disponível</RFE_Stock_NoOrders>
+  <RFE_Stock_Drop>Ejetar</RFE_Stock_Drop>
+  <RFE_Stock_Failed>Não foi possível ejetar a pilha selecionada.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Não foi possível devolver a pilha. Verifique reservas, filtros e espaço disponível.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Undo>Desfazer</RFE_Stock_Undo>
+  <RFE_Stock_Ejected>Ejetado: {0}</RFE_Stock_Ejected>
+  <RFE_Stock_Details>Mostrar itens correspondentes</RFE_Stock_Details>
+  <RFE_Stock_Durability>Pontos de vida</RFE_Stock_Durability>
+</LanguageData>

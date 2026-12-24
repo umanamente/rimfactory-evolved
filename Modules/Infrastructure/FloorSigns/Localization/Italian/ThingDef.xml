@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconExit.description>
+  <PRF_IconFire.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconGears.description>
+  <PRF_IconGun.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Un segnale fluorescente poco luminoso, collocabile sul pavimento o sopra macchinari e altri edifici.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>segnale di ingresso</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>segnale di uscita</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>freccia gialla da pavimento</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>X rossa da pavimento</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>freccia verde da pavimento</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>freccia rossa da pavimento</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>segnale filo spinato</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>segnale abbigliamento</PRF_IconClothes.label>
+  <PRF_IconCold.label>segnale freddo</PRF_IconCold.label>
+  <PRF_IconDanger.label>segnale pericolo</PRF_IconDanger.label>
+  <PRF_IconExit.label>segnale via d’uscita</PRF_IconExit.label>
+  <PRF_IconFire.label>segnale calore</PRF_IconFire.label>
+  <PRF_IconGasmask.label>segnale maschera antigas</PRF_IconGasmask.label>
+  <PRF_IconGears.label>segnale ingranaggi</PRF_IconGears.label>
+  <PRF_IconGun.label>segnale arma</PRF_IconGun.label>
+  <PRF_IconHospital.label>segnale ospedale</PRF_IconHospital.label>
+  <PRF_IconPower.label>segnale elettricità</PRF_IconPower.label>
+  <PRF_IconPrison.label>segnale prigione</PRF_IconPrison.label>
+  <PRF_IconResearch.label>segnale ricerca</PRF_IconResearch.label>
+  <PRF_IconSkull.label>segnale teschio</PRF_IconSkull.label>
+  <PRF_IconToxic.label>segnale sostanze tossiche</PRF_IconToxic.label>
+</LanguageData>

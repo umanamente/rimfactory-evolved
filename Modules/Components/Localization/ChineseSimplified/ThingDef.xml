@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_RoboticArm.label>机械臂</PRF_RoboticArm.label>
+  <PRF_RoboticArm.description>由电机驱动的机械臂，用于建造一些自动化建筑。</PRF_RoboticArm.description>
+
+  <PRF_ElectronicChip_I.label>弱AI芯片</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>包含最基础AI的张量处理单元。</PRF_ElectronicChip_I.description>
+
+  <PRF_MachineFrame_II.label>机械框架</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>用于构建中型自动化建筑的空壳。</PRF_MachineFrame_II.description>
+
+  <PRF_MachineFrame_I.label>机械框架（小）</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>用于构建小型自动化建筑的空壳。</PRF_MachineFrame_I.description>
+
+  <PRF_MachineFrame_III.label>机械框架（大）</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>用于构建大型自动化建筑的空壳。</PRF_MachineFrame_III.description>
+
+  <PRF_DroneModule.label>无人机模块</PRF_DroneModule.label>
+  <PRF_DroneModule.description>处于休眠状态的四轴飞行器，能够进行低空飞行。</PRF_DroneModule.description>
+
+
+
+
+  <PRF_ElectronicChip_II.label>高级 AI 核心</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>内置高端 AI 的先进处理单元，用于制造高级机器和机器人。</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>量子位处理器</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>量子位是量子信息的基本单位，对应经典二进制中的比特。它可以由两能级量子系统实现，是体现量子力学特性的最简单系统之一。</PRF_ElectronicChip_III.description>
+
+
+  <PRF_DataDisk.label>配方数据磁带</PRF_DataDisk.label>
+  <PRF_DataDisk.description>一卷数据磁带。显然，它可以储存64兆字节（MB）数据。多么原始…</PRF_DataDisk.description>
+
+
+</LanguageData>

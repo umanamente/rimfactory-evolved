@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MetalFromSlagBulk.label>переплавить шлак (партия)</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>Нагреть партию шлака и извлечь из неё пригодный металл мощными электромагнитами.</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>Выплавляет металл из шлака.</PRF_MetalFromSlagBulk.jobString></LanguageData>

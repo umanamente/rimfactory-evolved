@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>préparer du gin ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Préparer du gin ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Prépare du gin.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>préparer une boisson gazeuse ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Préparer une boisson gazeuse ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Prépare une boisson gazeuse.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>préparer de la tequila ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Préparer de la tequila ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Prépare de la tequila.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>préparer de la vodka ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Préparer de la vodka ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Prépare de la vodka.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>préparer du whisky ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Préparer du whisky ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Prépare du whisky.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

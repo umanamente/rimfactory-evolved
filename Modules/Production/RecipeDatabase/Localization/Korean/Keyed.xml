@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!--================================ Assemblers ==============================-->
+  <PRF_RecipeDatabase_HelpText>데이터베이스를 작업대 범위에 설치하세요. 제작법 탭에서 제작법을 선택해 학습합니다. 학습한 제작법을 공유하려면 조립기의 데이터베이스 범위에 다시 설치하세요. 여러 작업대의 제작법을 저장할 수 있습니다.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeTab_Button_Abort>({0}) 중단</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>취소</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Learn>학습</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>학습 가능한 제작법 표시</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>대기 중인 제작법 표시</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>저장된 제작법 표시</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>제작법</PRF_RecipeTab_TabName>
+  <PRF_RecipeTab_Button_Forget>잊기</PRF_RecipeTab_Button_Forget>
+
+  <SALMessage_NoDataDiskFound>먼저 근처에 데이터 디스크를 놓으세요.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>계획서 내려받는 중...</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>인접한 작업대에서 계획서를 내려받습니다.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>작업 지시 취소</SALDataCancelBills>
+  <SAL3_StoredRecipes>저장된 제작법: {0}</SAL3_StoredRecipes></LanguageData>

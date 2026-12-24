@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--====================Meat Grinder====================-->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_MeatGrinder</defName>
+    <!-- Translators: Label for a grinder that processes corpses into meat, leather, etc.; seen when building or
+         inspecting the machine. -->
+    <label>meat grinder</label>
+    <!-- Translators: Describes the grinder’s precise processing of corpses into usable materials; shown in its
+         description panel. -->
+    <description>A precise grinder which processes corpses into piles of usable materials: meat, leather, etc.</description>
+    <graphicData>
+      <texPath>SAL3/smart_butcher</texPath>
+      <drawSize>(2.1,2.1)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <MarketValue>1430</MarketValue>
+      <Beauty>-25</Beauty>      <!-- this is pretty gross -->
+      <Cleanliness>0</Cleanliness>      <!-- INFO -->
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_GrinderDisplay"/>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>2</heatPerSecond>
+      </li>
+    </comps>
+    <recipes>
+    </recipes>
+    <researchPrerequisites>
+      <li>PRF_SelfCooking</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <importRecipesFrom>
+          <li>TableButcher</li>
+        </importRecipesFrom>
+        <drawStatus>true</drawStatus>
+        <doEffect>true</doEffect>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>10</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+    <placeWorkers>      <!-- Restrictor when placing the building. -->
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <!--==================== Food Prepper ====================-->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_SelfPrepper</defName>
+    <!-- Translators: Name of an industrial machine that boils, grinds, or mills raw foods into cooking
+         ingredients; appears on build list and inspection. -->
+    <label>industrial food processor</label>
+    <!-- Translators: Explains the processor prepares raw resources for cooking and brewing; displayed in
+         description tooltip. -->
+    <description>A machine designed to boil, grind, or mill raw food resources into ingredients more suitable for cooking and brewing.</description>
+    <graphicData>
+      <texPath>SAL3/smart_prepper</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiIconScale>0.7</uiIconScale>
+    <uiIconOffset>(0,-0.16)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>2000</WorkToBuild>
+      <MarketValue>1380</MarketValue>
+      <MaxHitPoints>200</MaxHitPoints>
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>10</Steel>
+    </costList>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_PrepperDisplay"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+      </li>
+    </comps>
+    <recipes>
+    </recipes>
+    <building>
+      <canPlaceOverWall>true</canPlaceOverWall>      <!-- To be able to build as walls -->
+    </building>
+    <researchPrerequisites>
+      <li>PRF_SelfCooking</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <importRecipesFrom>
+          <li>Brewery</li>
+        </importRecipesFrom>
+        <doEffect>false</doEffect>
+        <drawStatus>false</drawStatus>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>10</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Anorthosite.label>extraer anortosita</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>Extrayendo anortosita.</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>Extrayendo anortosita.</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Basalt.label>extraer basalto</PRF_Excavate_Basalt.label>
+  <PRF_Excavate_Basalt.description>Extrayendo basalto.</PRF_Excavate_Basalt.description>
+  <PRF_Excavate_Basalt.jobString>Extrayendo basalto.</PRF_Excavate_Basalt.jobString>
+  <PRF_Excavate_Chalk.label>extraer creta</PRF_Excavate_Chalk.label>
+  <PRF_Excavate_Chalk.description>Extrayendo creta.</PRF_Excavate_Chalk.description>
+  <PRF_Excavate_Chalk.jobString>Extrayendo creta.</PRF_Excavate_Chalk.jobString>
+  <PRF_Excavate_Charnockite.label>extraer charnockita</PRF_Excavate_Charnockite.label>
+  <PRF_Excavate_Charnockite.description>Extrayendo charnockita.</PRF_Excavate_Charnockite.description>
+  <PRF_Excavate_Charnockite.jobString>Extrayendo charnockita.</PRF_Excavate_Charnockite.jobString>
+  <PRF_Excavate_Dacite.label>extraer dacita</PRF_Excavate_Dacite.label>
+  <PRF_Excavate_Dacite.description>Extrayendo dacita.</PRF_Excavate_Dacite.description>
+  <PRF_Excavate_Dacite.jobString>Extrayendo dacita.</PRF_Excavate_Dacite.jobString>
+  <PRF_Excavate_Jaspillite.label>extraer jaspilita</PRF_Excavate_Jaspillite.label>
+  <PRF_Excavate_Jaspillite.description>Extrayendo jaspilita.</PRF_Excavate_Jaspillite.description>
+  <PRF_Excavate_Jaspillite.jobString>Extrayendo jaspilita.</PRF_Excavate_Jaspillite.jobString>
+  <PRF_Excavate_Lepidolite.label>extraer lepidolita</PRF_Excavate_Lepidolite.label>
+  <PRF_Excavate_Lepidolite.description>Extrayendo lepidolita.</PRF_Excavate_Lepidolite.description>
+  <PRF_Excavate_Lepidolite.jobString>Extrayendo lepidolita.</PRF_Excavate_Lepidolite.jobString>
+  <PRF_Excavate_Lherzolite.label>extraer lherzolita</PRF_Excavate_Lherzolite.label>
+  <PRF_Excavate_Lherzolite.description>Extrayendo lherzolita.</PRF_Excavate_Lherzolite.description>
+  <PRF_Excavate_Lherzolite.jobString>Extrayendo lherzolita.</PRF_Excavate_Lherzolite.jobString>
+  <PRF_Excavate_Lignite.label>extraer lignito</PRF_Excavate_Lignite.label>
+  <PRF_Excavate_Lignite.description>Extrayendo lignito.</PRF_Excavate_Lignite.description>
+  <PRF_Excavate_Lignite.jobString>Extrayendo lignito.</PRF_Excavate_Lignite.jobString>
+  <PRF_Excavate_Migmatite.label>extraer migmatita</PRF_Excavate_Migmatite.label>
+  <PRF_Excavate_Migmatite.description>Extrayendo migmatita.</PRF_Excavate_Migmatite.description>
+  <PRF_Excavate_Migmatite.jobString>Extrayendo migmatita.</PRF_Excavate_Migmatite.jobString>
+  <PRF_Excavate_Monzonite.label>extraer monzonita</PRF_Excavate_Monzonite.label>
+  <PRF_Excavate_Monzonite.description>Extrayendo monzonita.</PRF_Excavate_Monzonite.description>
+  <PRF_Excavate_Monzonite.jobString>Extrayendo monzonita.</PRF_Excavate_Monzonite.jobString>
+  <PRF_Excavate_Obsidian.label>extraer obsidiana</PRF_Excavate_Obsidian.label>
+  <PRF_Excavate_Obsidian.description>Extrayendo obsidiana.</PRF_Excavate_Obsidian.description>
+  <PRF_Excavate_Obsidian.jobString>Extrayendo obsidiana.</PRF_Excavate_Obsidian.jobString>
+  <PRF_Excavate_Rhyolite.label>extraer riolita</PRF_Excavate_Rhyolite.label>
+  <PRF_Excavate_Rhyolite.description>Extrayendo riolita.</PRF_Excavate_Rhyolite.description>
+  <PRF_Excavate_Rhyolite.jobString>Extrayendo riolita.</PRF_Excavate_Rhyolite.jobString>
+  <PRF_Excavate_Scoria.label>extraer escoria volcánica</PRF_Excavate_Scoria.label>
+  <PRF_Excavate_Scoria.description>Extrayendo escoria volcánica.</PRF_Excavate_Scoria.description>
+  <PRF_Excavate_Scoria.jobString>Extrayendo escoria volcánica.</PRF_Excavate_Scoria.jobString>
+  <PRF_Excavate_Serpentinite.label>extraer serpentinita</PRF_Excavate_Serpentinite.label>
+  <PRF_Excavate_Serpentinite.description>Extrayendo serpentinita.</PRF_Excavate_Serpentinite.description>
+  <PRF_Excavate_Serpentinite.jobString>Extrayendo serpentinita.</PRF_Excavate_Serpentinite.jobString>
+  <PRF_Excavate_Siltstone.label>extraer limolita</PRF_Excavate_Siltstone.label>
+  <PRF_Excavate_Siltstone.description>Extrayendo limolita.</PRF_Excavate_Siltstone.description>
+  <PRF_Excavate_Siltstone.jobString>Extrayendo limolita.</PRF_Excavate_Siltstone.jobString>
+  <PRF_Excavate_Sovite.label>extraer sovita</PRF_Excavate_Sovite.label>
+  <PRF_Excavate_Sovite.description>Extrayendo sovita.</PRF_Excavate_Sovite.description>
+  <PRF_Excavate_Sovite.jobString>Extrayendo sovita.</PRF_Excavate_Sovite.jobString>
+  <PRF_Excavate_Thometzekite.label>extraer thometzekita</PRF_Excavate_Thometzekite.label>
+  <PRF_Excavate_Thometzekite.description>Extrayendo thometzekita.</PRF_Excavate_Thometzekite.description>
+  <PRF_Excavate_Thometzekite.jobString>Extrayendo thometzekita.</PRF_Excavate_Thometzekite.jobString>
+</LanguageData>

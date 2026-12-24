@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE.Conflict.Title>Дві версії RimFactory увімкнено</RFE.Conflict.Title>
+  <RFE.Conflict.TitleThree>Три версії RimFactory увімкнено</RFE.Conflict.TitleThree>
+  <RFE.Conflict.TitleRestart>Перезапустити RimWorld</RFE.Conflict.TitleRestart>
+  <RFE.Conflict.Revived>RimFactory Evolved та Project RimFactory Revived одночасно активовані. Щоб уникнути конфліктів, гра пропустила будівлі й функції Evolved.\n\nВимкніть Project RimFactory Revived і залиште лише RimFactory Evolved увімкненим.</RFE.Conflict.Revived>
+  <RFE.Conflict.Lite>RimFactory Evolved та Project RimFactory Lite одночасно активовані. Щоб уникнути конфліктів, гра пропустила будівлі й функції Evolved.\n\nВідкрити список модифікацій, вимкніть Lite і залиште лише RimFactory Evolved увімкненим. Перезапустіть RimWorld.</RFE.Conflict.Lite>
+  <RFE.Conflict.Both>Evolved, Revived та Lite одночасно активовані. Щоб уникнути конфліктів, гра пропустила будівлі й функції Evolved.\n\nВідкрити список модифікацій, вимкніть Revived і Lite і залиште лише RimFactory Evolved увімкненим. Перезапустіть RimWorld.</RFE.Conflict.Both>
+  <RFE.Conflict.QuickSwitch>Кнопка нижче вимикає Revived та перезапускає RimWorld. Інші моди залишаються в тому ж порядку.</RFE.Conflict.QuickSwitch>
+  <RFE.Conflict.BackupSave>Для існуючої колонії збережіть оригінальний сейв і протестуйте перемикання на копії.</RFE.Conflict.BackupSave>
+  <RFE.Conflict.Disable>Вимкнути Revived і перезапустити</RFE.Conflict.Disable>
+  <RFE.Conflict.Mods>Відкрити список модифікацій</RFE.Conflict.Mods>
+  <RFE.Conflict.Exit>Вийти з гри</RFE.Conflict.Exit>
+  <RFE.Conflict.CommandLine>Параметр запуску -mod керує активним списком. Видаліть інші версії RimFactory з цього параметра й перезапустіть RimWorld.</RFE.Conflict.CommandLine>
+  <RFE.Conflict.Mismatch>Активні моди не збігаються із збереженим профілем, або пакет перелічено двічі. Перевірте список модифікацій вручну.</RFE.Conflict.Mismatch>
+  <RFE.Conflict.Order>Перевірте порядок завантаження для {0}. Використайте команду сортування у списку модів перед перезапуском.</RFE.Conflict.Order>
+  <RFE.Conflict.Unverified>Безпечний перемик не підтверджено для {0}. Перевірте сумісність у списку модів перед вимкненням Revived.</RFE.Conflict.Unverified>
+  <RFE.Conflict.ReadFailed>Не вдалося перевірити цей профіль. Перевірте ModsConfig.xml та список модів вручну.</RFE.Conflict.ReadFailed>
+  <RFE.Conflict.BackupFailed>Не вдалося перевірити резервну копію ModsConfig.xml. Гра залишиться відкритою. Перевірте права доступу до файлу й папки.</RFE.Conflict.BackupFailed>
+  <RFE.Conflict.WriteFailed>Не вдалося перевірити новий список модифікацій. Перевірте ModsConfig.xml перед перезапуском. Оригінал було збережено у \n{0}</RFE.Conflict.WriteFailed>
+  <RFE.Conflict.Restarting>Revived вимкнено. Перезапускаємо RimWorld… Якщо гра залишається відкритою, вийдіть і запустіть її ще раз.</RFE.Conflict.Restarting>
+  <RFE.Conflict.ManualRestart>Зміни набудуть чинності після перезапуску. Якщо гра залишається відкритою, вийдіть і запустіть її ще раз.</RFE.Conflict.ManualRestart>
+  <RFE.Conflict.OutsideMenu>Будівлі й функції Evolved недоступні поза меню. Вийдіть без збереження. Вимкніть автоматичне завантаження, залиште лише RimFactory Evolved увімкненим та перезапустіть RimWorld.</RFE.Conflict.OutsideMenu>
+</LanguageData>

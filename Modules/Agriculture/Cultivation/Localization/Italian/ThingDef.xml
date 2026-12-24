@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DroneCultivator_I.label>cultivatore a drone</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>Il primo coltivatore automatizzato, questo dispositivo utilizza semplici droni per seminare, annaffiare e raccogliere le tue colture. È lento ma rappresenta comunque un buon primo passo verso l’agricoltura automatizzata.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_II_sun.label>cultivatore a drone Mk.II (lampada solare)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>Il coltivatore automatizzato Mark II. Utilizzando droni migliorati per svolgere i lavori agricoli, la funzionalità delle operazioni di agricoltura automatizzata è notevolmente aumentata. I droni trasportano le merci a un deposito, una porta I/O o una cassa se entro portata. Questa versione include una lampada solare integrata e con ricerca specializzata i droni inclusi possono essere aggiornati al livello {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+  <PRF_Sprinkler_I.label>aspersore</PRF_Sprinkler_I.label>
+  <PRF_Sprinkler_I.description>Un piccolo aspersore che annaffia le tue piante e aumenta la loro crescita di {growth} per turno. Gli effetti sono anche accumulabili!</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_II.label>cultivatore a drone Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>Il coltivatore automatizzato Mark II. Utilizzando droni migliorati per svolgere i lavori agricoli, la funzionalità delle operazioni di agricoltura automatizzata è notevolmente aumentata. I droni trasportano le merci a un deposito, una porta I/O o una cassa se entro portata.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>cultivatore a drone Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>Il coltivatore automatizzato Mark III. Con l’uso di droni estremamente avanzati, questo dispositivo può portare le operazioni agricole al livello successivo. I droni inclusi trasportano le merci a un deposito, una porta I/O o una cassa se entro portata.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>cultivatore nano</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Una forma alternativa del coltivatore ad alta tecnologia che ospita meccaniti operai invece di droni. I meccaniti possono seminare, raccogliere e mantenere una zona di crescita o un impianto idroponico. Esporterà inoltre su una cella per ulteriori lavorazioni.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>cultivatore nano (lampada solare)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Una forma alternativa del coltivatore ad alta tecnologia che ospita meccaniti operai invece di droni. I meccaniti possono seminare, raccogliere e mantenere una zona di crescita o un impianto idroponico. Esporterà inoltre su una cella per ulteriori lavorazioni. Questo modello include una lampada solare integrata.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>cultivatore nano Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Un coltivatore XL altamente avanzato che ospita meccaniti operai invece di droni. I meccaniti inclusi seminano, raccolgono e mantengono una zona di crescita o un impianto idroponico. Esporterà inoltre su una cella per ulteriori lavorazioni.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>aspersore Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>Un aspersore aggiornato che utilizza IA avanzata per calcolare e distribuire le esigenze di fertilizzante di ogni pianta in ogni spruzzo, ottimizzando il tasso di crescita di ogni pianta. Le piante interessate hanno la crescita aumentata di {growth} per turno. Gli effetti sono accumulabili.</PRF_Sprinkler_II.description>
+</LanguageData>

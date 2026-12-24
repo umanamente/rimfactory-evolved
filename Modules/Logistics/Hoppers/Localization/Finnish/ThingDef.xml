@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper.label>älykäs kerääjä</PRF_SmartHopper.label>
+  <PRF_SmartHopper.description>Älykäs kerääjä kerää esineet syöttöalueelta (valkoiset ruudut). Sen voi asettaa keräämään vain varastoalueilla olevat esineet. Laite vain kerää, eikä siirrä esineitä eteenpäin. Se kerää niitä myös läheisiltä kuljetinhihnoilta. Laitteella ei ole yhteyttä ravintopastajakelijan syöttösuppiloon, eikä se toimi ravintopastajakelijan kanssa.</PRF_SmartHopper.description>
+</LanguageData>

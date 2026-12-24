@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RecipeDatabase_HelpText>Posiziona il database delle ricette entro la portata di un banco da lavoro. Apri la scheda Ricette, seleziona una ricetta e avviane l’apprendimento. Reinstalla il database entro la portata dati di un assemblatore per condividere le ricette apprese. Può memorizzare ricette di più banchi da lavoro.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeTab_TabName>Ricette</PRF_RecipeTab_TabName>
+  <PRF_RecipeTab_FilterSaved>Mostra salvate</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>Mostra apprendibili</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Mostra in coda</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_Button_Learn>Impara</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_Button_Cancel>Cancella</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Forget>Dimentica</PRF_RecipeTab_Button_Forget>
+  <PRF_RecipeTab_Button_Abort>({0}) Annulla</PRF_RecipeTab_Button_Abort>
+  <SALMessage_NoDataDiskFound>Posiziona prima un disco dati nelle vicinanze.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Importa ricetta...</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Importa una nuova ricetta dalle tavole di lavoro vicine.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>Annulla ordini</SALDataCancelBills>
+  <SAL3_StoredRecipes>Ricette memorizzate: {0}</SAL3_StoredRecipes></LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_SelfCookerI.label>Автоматическая плита</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Промышленная плита автоматически готовит простую пищу. Требуются сырые продукты и питание. Навык кулинарии: {cookingSkill}. Скорость работы: ×{workSpeed}. Белые клетки обозначают зону приёма, жёлтая — выдачу.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>современная автоматическая кухня</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Автоматическая плита выполняет рецепты электрической плиты. Навык кулинарии: {cookingSkill}. Скорость работы: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>высокотехнологичная автоматическая кухня</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Продвинутая автоматическая плита выполняет рецепты электрической плиты. Навык кулинарии: {cookingSkill}. Скорость работы: ×{workSpeed}. Не вызывает пищевого отравления при приготовлении.</PRF_SelfCookerIII.description></LanguageData>

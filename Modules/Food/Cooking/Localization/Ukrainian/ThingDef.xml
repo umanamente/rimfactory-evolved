@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI.label>промислова печа</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Промислова печа, яка автоматично готує просту їжу. Потребує сирих інгредієнтів і живлення. Рівень кулінарії: {cookingSkill}. Швидкість роботи: ×{workSpeed}. Білі клітинки показують діапазон вводу; жовта – вихід.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>сучасний авто-кухар</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Автоматизований кухар, що використовує рецепти електричної плити. Кулінарна майстерність: {cookingSkill}. Швидкість роботи: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>передовий авто-кухар</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Передовий автоматизований кухар, що використовує рецепти електричної плити. Кулінарна майстерність: {cookingSkill}. Швидкість роботи: ×{workSpeed}. Не викликає отруєння їжею під час виробництва.</PRF_SelfCookerIII.description></LanguageData>

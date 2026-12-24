@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="896" height="448" viewBox="0 0 896 448" stroke-linecap="round" stroke-linejoin="round">
+  <title>Robotic machining table · product scanner</title>
+  <defs>
+    <linearGradient id="olive" x2="0" y2="1">
+      <stop stop-color="#aab188" offset="0"/>
+      <stop stop-color="#959e74" offset="0.5"/>
+      <stop stop-color="#798665" offset="1"/>
+    </linearGradient>
+    <linearGradient id="mat" x2="0" y2="1">
+      <stop stop-color="#2f3235" offset="0"/>
+      <stop stop-color="#414548" offset="1"/>
+    </linearGradient>
+    <linearGradient id="pale" x2="0" y2="1">
+      <stop stop-color="#d2d1c6" offset="0"/>
+      <stop stop-color="#aaa99e" offset="1"/>
+    </linearGradient>
+    <g id="front">
+      <path d="M35 47L46 35H400L413 48V154L402 165H283L273 155H175L165 165H46L35 154Z" fill="#555e49" stroke="#181a19" stroke-width="5.5"/>
+    </g>
+    <path id="back" d="M35 60V154L46 165H402L413 154V60Z" fill="#555e49" stroke="#181a19" stroke-width="5.5"/>
+    <path id="end" d="M-57 159V193L-46 204H45L56 193V159Z" fill="#555e49" stroke="#181a19" stroke-width="5.5"/>
+    <g id="deck">
+      <path d="M35 47L46 35H400L413 48V137L402 148H283L273 138H175L165 148H46L35 137Z" fill="url(#olive)" stroke="#181a19" stroke-width="5"/>
+      <path d="M41 49L48 41H396" fill="none" stroke="#d0d4b4" stroke-width="3.5"/>
+      <g id="monitor">
+        <rect x="119" y="44" width="197" height="86" rx="9" fill="#48524e" stroke="#151c1a" stroke-width="4"/>
+        <rect x="124" y="49" width="187" height="76" rx="5" fill="#0c1a1d" stroke="#121b1a" stroke-width="3"/>
+      </g>
+      <rect x="57" y="49" width="48" height="84" rx="5" fill="#50594e" stroke="#181a19" stroke-width="3"/>
+      <g transform="translate(82 92) scale(1.03)">
+        <g transform="translate(2 4)" opacity="0.29">
+          <path d="M-6 27V-9Q-21-19-8-32L-6-20 2-17 8-23 6-33Q21-25 6-10L7 27Q7 35 0 35Q-7 35-6 27Z" fill="#181a19" stroke="#181a19" stroke-width="2"/>
+        </g>
+        <path d="M-6 27V-9Q-21-19-8-32L-6-20 2-17 8-23 6-33Q21-25 6-10L7 27Q7 35 0 35Q-7 35-6 27Z" fill="url(#pale)" stroke="#181a19" stroke-width="2.8"/>
+        <circle cx="0" cy="27" r="2.8" fill="#364041" stroke="#181a19" stroke-width="0"/>
+      </g>
+      <rect x="174" y="135" width="100" height="7" rx="3" fill="#48534b" stroke="#181a19" stroke-width="2"/>
+      <path d="M200 138H248" fill="none" stroke="#c4d8a1" stroke-width="3"/>
+      <rect x="331" y="73" width="62" height="48" rx="8" fill="#151616" stroke="#181a19" stroke-width="2"/>
+      <rect x="331" y="69" width="62" height="48" rx="8" fill="url(#mat)" stroke="#181a19" stroke-width="3"/>
+      <circle cx="360" cy="90" r="19" fill="#858f80" stroke="#181a19" stroke-width="4"/>
+      <g transform="translate(3 8)" opacity="0.29">
+        <path d="M360 89L349.68 39.06 289 56" fill="none" stroke="#181a19" stroke-width="24"/>
+      </g>
+      <g transform="translate(349.68 39.06) rotate(78.32)">
+        <rect x="-10" y="-10" width="71" height="20" rx="10" fill="url(#pale)" stroke="#181a19" stroke-width="4"/>
+      </g>
+      <circle cx="360" cy="89" r="12.4" fill="#43484b" stroke="#181a19" stroke-width="3.6"/>
+      <g transform="translate(289 56) rotate(344.4)">
+        <rect x="-10" y="-10" width="83" height="20" rx="10" fill="url(#pale)" stroke="#181a19" stroke-width="4"/>
+      </g>
+      <circle cx="349.68" cy="39.06" r="14" fill="#43484b" stroke="#181a19" stroke-width="3.6"/>
+      <circle cx="349.68" cy="39.06" r="5.8" fill="url(#pale)" stroke="#181a19" stroke-width="0"/>
+      <rect x="279" y="50" width="20" height="30" rx="6" fill="#45494a" stroke="#181a19" stroke-width="4"/>
+      <rect x="282" y="73" width="14" height="11" rx="2" fill="#99ece3" stroke="#181a19" stroke-width="2"/>
+    </g>
+  </defs>
+  <!-- The shared deck pivots about (224,91). The front lip always faces the operator. -->
+  <g id="north">
+    <use xlink:href="#front"/>
+    <use xlink:href="#deck"/>
+  </g>
+  <g id="south" transform="translate(0 256)">
+    <use xlink:href="#back"/>
+    <use xlink:href="#deck" transform="rotate(180 224 91)"/>
+  </g>
+  <g id="east" transform="translate(576 219)">
+    <use xlink:href="#end"/>
+    <use xlink:href="#deck" transform="rotate(90) translate(-224 -91)"/>
+  </g>
+  <g id="west" transform="translate(800 219)">
+    <use xlink:href="#end" transform="scale(-1 1)"/>
+    <use xlink:href="#deck" transform="rotate(-90) translate(-224 -91)"/>
+  </g>
+</svg>

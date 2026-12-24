@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="512" viewBox="0 0 256 512">
+  <defs>
+    <linearGradient id="front-shade" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dce6ef" />
+      <stop offset="1" stop-color="#becbd9" />
+    </linearGradient>
+    <rect id="meter-mask-bounds" x="24" y="25" width="208" height="374" />
+    <clipPath id="meter-window">
+      <rect x="24" y="25" width="208" height="374" rx="3" />
+    </clipPath>
+    <g id="charge-meter-segments" clip-path="url(#meter-window)">
+      <rect x="24" y="25" width="208" height="26.17" rx="2" />
+      <rect x="24" y="56.17" width="208" height="26.17" rx="2" />
+      <rect x="24" y="87.33" width="208" height="26.17" rx="2" />
+      <rect x="24" y="118.5" width="208" height="26.17" rx="2" />
+      <rect x="24" y="149.67" width="208" height="26.17" rx="2" />
+      <rect x="24" y="180.83" width="208" height="26.17" rx="2" />
+      <rect x="24" y="212" width="208" height="26.17" rx="2" />
+      <rect x="24" y="243.17" width="208" height="26.17" rx="2" />
+      <rect x="24" y="274.33" width="208" height="26.17" rx="2" />
+      <rect x="24" y="305.5" width="208" height="26.17" rx="2" />
+      <rect x="24" y="336.67" width="208" height="26.17" rx="2" />
+      <rect x="24" y="367.83" width="208" height="31.17" rx="2" />
+    </g>
+  </defs>
+  <path d="M22 8H234L249 23V488L233 504H23L7 488V23Z" fill="#a3b4c9" stroke="#283748" stroke-width="4" stroke-linejoin="round" id="housing" />
+  <path d="M19 426H237V487L230 498H26L19 487Z" fill="url(#front-shade)" id="front" />
+  <path d="M22 12H234L245 24V411L236 417H20L11 411V24Z" fill="#f1f5fa" id="roof" />
+  <path d="M24 16H232L239 23V409H17V23Z" fill="#fafcff" id="roof-plate" />
+  <path d="M12 414L20 417H236L244 414V419L236 426H20L12 419Z" fill="#f9fbff" id="front-bevel" />
+  <g id="meter">
+    <rect x="19" y="20" width="218" height="384" rx="7" fill="#b5c3d3" />
+    <rect x="23" y="24" width="210" height="376" rx="4" fill="#121b26" />
+    <use href="#charge-meter-segments" fill="#4b5c70" />
+  </g>
+  <rect x="32" y="429" width="192" height="67" rx="6" fill="#9dacc0" id="lcd-bevel" />
+  <rect x="36" y="433" width="184" height="59" rx="4" fill="#101923" id="lcd" />
+  <g id="damage" display="none">
+    <path fill="#32333e" d="M27 163L77 180L96 157L124 202L170 184L159 228L211 247L162 275L175 317L136 306L149 346L93 329L77 367L47 317L29 322L54 263L24 228Z" />
+    <path fill="#15191f" d="M39 182L84 196L94 178L117 219L152 204L142 237L187 250L141 265L155 298L118 288L129 325L93 312L77 347L62 303L43 309L71 257L39 227Z" />
+    <path fill="none" stroke="#ef6949" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M55 199L103 223L77 249L142 253L101 279L114 306L77 339" />
+    <path fill="none" stroke="#acb9c8" stroke-width="3" stroke-linecap="round" d="M94 329L78 366L46 318M175 317L160 275L210 246" />
+  </g>
+</svg>

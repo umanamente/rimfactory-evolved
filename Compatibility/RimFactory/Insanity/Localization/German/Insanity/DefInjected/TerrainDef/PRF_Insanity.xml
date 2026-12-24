@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFXCompositeTile.label>X-Composite-Fliesen</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>X‑Composite-Fliesen mit kunstvollen Mustern graviert. Sie sind unglaublich schön. Perfekt, um als Glitzerwelt-Quindecillionär zu glänzen.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Y-Composite-Fliesen</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Y‑Composite-Fliesen. Viel weniger schön als X‑Composite, aber einfacher zu bauen und bietet einen großen Sauberkeitsbonus.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Z-Composite-Fliesen</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Z‑Composite-Fliesen mit 3‑d-Hologrammen graviert. Lächerlich schön und gewährt moderate Sauberkeit.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>KI-Boden</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Blinkende Lichter im Boden, die furchterregend wirken. Ridikant teuer. Bietet moderate Schönheit. Ich frage mich, wofür diese überhaupt benutzt werden…</PRFFloorComputer.description>
+</LanguageData>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="green" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="14" y2="64">
+    <stop stop-color="#73c366"/><stop offset=".40" stop-color="#58b44e"/><stop offset="1" stop-color="#4a9943"/>
+  </linearGradient>
+  <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="14" y2="64">
+    <stop stop-color="#d16b66"/><stop offset=".40" stop-color="#b44e4e"/><stop offset="1" stop-color="#973e3e"/>
+  </linearGradient>
+  <clipPath id="upper"><polygon points="0,0 64,0 0,64"/></clipPath>
+  <clipPath id="lower"><polygon points="64,0 64,64 0,64"/></clipPath>
+  <mask id="shape" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15 C13 19.5 8.5 26.2 8.5 34 C8.5 46.5 19 56 32 56 C45 56 55.5 46.5 55.5 34 C55.5 26.2 51 19.5 44 15" stroke="white" stroke-width="8"/><path d="M32 7.5 V31.5" stroke="white" stroke-width="8"/></g>
+  </mask>
+ </defs>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 15 C13 19.5 8.5 26.2 8.5 34 C8.5 46.5 19 56 32 56 C45 56 55.5 46.5 55.5 34 C55.5 26.2 51 19.5 44 15" stroke="#101718" stroke-width="14"/><path d="M32 7.5 V31.5" stroke="#101718" stroke-width="14"/>
+  <path d="M20 15 C13 19.5 8.5 26.2 8.5 34 C8.5 46.5 19 56 32 56 C45 56 55.5 46.5 55.5 34 C55.5 26.2 51 19.5 44 15" stroke="#323c3d" stroke-width="11"/><path d="M32 7.5 V31.5" stroke="#323c3d" stroke-width="11"/>
+  <g clip-path="url(#upper)"><path d="M20 15 C13 19.5 8.5 26.2 8.5 34 C8.5 46.5 19 56 32 56 C45 56 55.5 46.5 55.5 34 C55.5 26.2 51 19.5 44 15" stroke="url(#red)" stroke-width="8.4"/><path d="M32 7.5 V31.5" stroke="url(#red)" stroke-width="8.4"/></g>
+  <g clip-path="url(#lower)"><path d="M20 15 C13 19.5 8.5 26.2 8.5 34 C8.5 46.5 19 56 32 56 C45 56 55.5 46.5 55.5 34 C55.5 26.2 51 19.5 44 15" stroke="url(#green)" stroke-width="8.4"/><path d="M32 7.5 V31.5" stroke="url(#green)" stroke-width="8.4"/></g>
+  <path d="M64 0 0 64" stroke="#202a29" stroke-width="1.1" mask="url(#shape)" opacity=".7"/>
+ </g>
+</svg>

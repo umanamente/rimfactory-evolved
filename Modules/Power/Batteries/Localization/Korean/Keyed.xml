@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery_HelpText>용량 4 kW·일, 충전 효율 50%. 지붕 아래에 설치하세요.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>용량 16 kW·일, 충전 효율 50%. 두 칸 모두 지붕이 필요합니다.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>용량 64 kW·일, 충전 효율 90%. 실외 설치가 가능하며 수리가 필요할 수 있습니다.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>용량 256 kW·일, 충전 효율 100%. 방수 기능이 있으며 무작위 고장이 없습니다.</PRF_256k_Battery_HelpText></LanguageData>

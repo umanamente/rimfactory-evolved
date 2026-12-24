@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFXCompositeTile.label>Плитка X-Composite</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Плитки X‑Composite вирізані складними візерунками. Вони неймовірно красиві. Ідеально підходять, щоб показати себе як блискучий мільярдер.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Плитка Y-Composite</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Плитки Y‑Composite. Багато менш гарні, ніж X‑Composite, але легше будувати і дають великий приріст чистоти.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Плитка Z-Composite</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Плитки Z‑Composite з голографічними 3‑Д візерунками. Надзвичайно красиві й забезпечують помірний приріст чистоти.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>Підлога AI</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Виглядає жахливо: мерехтливі світла, вставлені у підлогу. Дуже дорогий. Надає помірну красу. Чи справді потрібні ці штуки…</PRFFloorComputer.description>
+</LanguageData>

@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Brewing Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs</xpath>
+          <value>
+            <RecipeDef>
+              <defName>Brew_VBE_Ambrandy</defName>
+              <!-- Translators: Brew ambrandy x10 recipe in the crafting menu; it yields ten servings of Ambrandy
+                   from fermentation ingredients. -->
+              <label>brew ambrandy x10</label>
+              <!-- Translators: Describes the ambrandy brewing process, confirming the output quantity is ten
+                   units. -->
+              <description>Brew ambrandy x10.</description>
+              <!-- Translators: Job string shown on the pawn’s status bar while executing the ambrandy brewing
+                   recipe—“Brewing ambrandy.” -->
+              <jobString>Brewing ambrandy.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>900000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_AmbrandyMush</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_AmbrandyMush</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Ambrandy>10</VBE_Ambrandy>
+              </products>
+            </RecipeDef>
+
+            <RecipeDef>
+              <defName>Brew_VBE_Gin</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of gin, shown on the bill and in
+                   the recipe list. -->
+              <label>brew gin x10</label>
+              <!-- Translators: Description explaining the recipe makes ten gin portions; appears under the
+                   recipe in the bill editor. -->
+              <description>Brew gin x10.</description>
+              <!-- Translators: Job string displayed while a pawn is brewing gin, used in the work progress UI. -->
+              <jobString>Brewing gin.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>480000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_GinMush</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_GinMush</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Gin>10</VBE_Gin>
+              </products>
+            </RecipeDef>
+
+            <RecipeDef>
+              <defName>Brew_VBE_Tequila</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of tequila, shown on the bill and
+                   in the recipe list. -->
+              <label>brew tequila x10</label>
+              <!-- Translators: Description explaining the recipe makes ten tequila portions; appears under the
+                   recipe in the bill editor. -->
+              <description>Brew tequila x10.</description>
+              <!-- Translators: Job string displayed while a pawn is brewing tequila, used in the work progress
+                   UI. -->
+              <jobString>Brewing tequila.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>180000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_TequilaMust</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_TequilaMust</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Tequila>10</VBE_Tequila>
+              </products>
+            </RecipeDef>
+
+            <RecipeDef>
+              <defName>Brew_VBE_Vodka</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of vodka, shown on the bill and in
+                   the recipe list. -->
+              <label>brew vodka x10</label>
+              <!-- Translators: Description indicating the recipe creates ten vodka portions; shown under the
+                   recipe in the bill editor. -->
+              <description>Brew vodka x10.</description>
+              <!-- Translators: Job string shown during the brewing of vodka, displayed in the work progress UI. -->
+              <jobString>Brewing vodka.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>420000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_VodkaMash</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_VodkaMash</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Vodka>10</VBE_Vodka>
+              </products>
+            </RecipeDef>
+
+            <RecipeDef>
+              <defName>Brew_VBE_Whiskey</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of whiskey, shown on the bill and
+                   in the recipe list. -->
+              <label>brew whiskey x10</label>
+              <!-- Translators: Description explaining the recipe makes ten whiskey portions; appears under the
+                   recipe in the bill editor. -->
+              <description>Brew whiskey x10.</description>
+              <!-- Translators: Job string displayed while a pawn is brewing whiskey, used in the work progress
+                   UI. -->
+              <jobString>Brewing whiskey.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>420000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_WhiskeyMash</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_WhiskeyMash</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Whiskey>10</VBE_Whiskey>
+              </products>
+            </RecipeDef>
+
+            <RecipeDef>
+              <defName>Brew_VBE_Soda</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of soda, shown on the bill and in
+                   the recipe list. -->
+              <label>brew soda x10</label>
+              <!-- Translators: Description indicating the recipe creates ten soda portions; shown under the
+                   recipe in the bill editor. -->
+              <description>Brew soda x10.</description>
+              <!-- Translators: Job string shown during the brewing of soda, displayed in the work progress UI. -->
+              <jobString>Brewing soda.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>60000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VBE_SodaSyrup</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VBE_SodaSyrup</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VBE_Soda>10</VBE_Soda>
+              </products>
+            </RecipeDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Brewing Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Plants Expanded</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationAdd">
+            <xpath>/Defs</xpath>
+            <value>
+              <RecipeDef>
+                <defName>Brew_VBE_Cider</defName>
+                <!-- Translators: Brew cider x10 recipe appears in the crafting menu; it produces ten servings of
+                     cider from fermentation ingredients. -->
+                <label>brew cider x10</label>
+                <!-- Translators: Describes the cider brewing process, confirming the output quantity is ten
+                     units. -->
+                <description>Brew cider x10.</description>
+                <!-- Translators: Job string shown on the pawn’s status bar while executing the cider brewing
+                     recipe—“Brewing cider.” -->
+                <jobString>Brewing cider.</jobString>
+                <effectWorking>Cook</effectWorking>
+                <workSkill>Cooking</workSkill>
+                <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+                <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+                <workAmount>600000</workAmount>
+                <ingredients>
+                  <li>
+                    <filter>
+                      <thingDefs>
+                        <li>VBE_UnfermentedCider</li>
+                      </thingDefs>
+                    </filter>
+                    <count>10</count>
+                  </li>
+                </ingredients>
+                <fixedIngredientFilter>
+                  <thingDefs>
+                    <li>VBE_UnfermentedCider</li>
+                  </thingDefs>
+                </fixedIngredientFilter>
+                <products>
+                  <VBE_Cider>10</VBE_Cider>
+                </products>
+              </RecipeDef>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Medieval</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs</xpath>
+          <value>
+            <RecipeDef>
+              <defName>Brew_VFEM_Wine</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of wine, shown on the bill and in
+                   the recipe list. -->
+              <label>brew wine x10</label>
+              <!-- Translators: Description indicating the recipe creates ten wine portions; shown under the
+                   recipe in the bill editor. -->
+              <description>Brew wine x10.</description>
+              <!-- Translators: Job string displayed while a pawn is brewing wine, used in the work progress UI. -->
+              <jobString>Brewing wine.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>900000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VFEM_Must</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VFEM_Must</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VFEM_Wine>10</VFEM_Wine>
+              </products>
+            </RecipeDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Vikings</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs</xpath>
+          <value>
+            <RecipeDef>
+              <defName>Brew_VFEV_Mead</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of mead, shown on the bill and in
+                   the recipe list. -->
+              <label>brew mead x10</label>
+              <!-- Translators: Description explaining the recipe makes ten mead portions; appears under the
+                   recipe in the bill editor. -->
+              <description>Brew mead x10.</description>
+              <!-- Translators: Job string shown during the brewing of mead, displayed in the work progress UI. -->
+              <jobString>Brewing mead.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>450000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VFEV_Honey</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VFEV_Honey</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VFEV_Mead>10</VFEV_Mead>
+              </products>
+            </RecipeDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+
+
+</Patch>

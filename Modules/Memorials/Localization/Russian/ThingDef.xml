@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_SteleAncientConveyor.label>Древний конвейер</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Каменная стела в форме старинного конвейера с поворотом у основания.</RFE_SteleAncientConveyor.description>
+
+  <RFE_StelePegasusWing.label>Крыло Пегаса</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Величественная стела с рельефом взлетающего Пегаса. Верх плиты вырезан по контуру его крыла.</RFE_StelePegasusWing.description>
+
+  <RFE_SteleSplitter.label>Разделитель</RFE_SteleSplitter.label>
+  <RFE_SteleSplitter.description>Каменная стела в форме конвейерной развилки. Две ветви ленты расходятся над корпусом разделителя.</RFE_SteleSplitter.description>
+</LanguageData>

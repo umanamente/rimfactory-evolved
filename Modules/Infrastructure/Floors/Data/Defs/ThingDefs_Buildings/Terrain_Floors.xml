@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_ConcreteFloorGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_StripedFloorGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <!-- Keep soil, sand and gravel below the finished edge, and water above it.
+       The normal texture paths are Architect swatches. The map shader generates both surfaces. -->
+  <TerrainDef Name="RFE_FactoryFloorBase" ParentName="FloorBase" Abstract="True">
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>380</renderPrecedence>
+    <customShader>RFE_FactoryFloor</customShader>
+    <customShaderParameters>
+      <_Wear>0.6</_Wear>
+    </customShaderParameters>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">RFE_FactoryFloor</pollutionShaderType>
+    <pollutedTexturePath MayRequire="Ludeon.RimWorld.Biotech">Terrain/Surfaces/PollutionFloorSmooth</pollutedTexturePath>
+    <cropIcon>false</cropIcon>
+  </TerrainDef>
+
+  <TerrainDef Name="PRF_ConcreteFloorBase" ParentName="RFE_FactoryFloorBase" Abstract="True">
+    <texturePath>UI/FactoryFloor/Concrete</texturePath>
+    <!-- Translators: Player-facing description in the Terrain information panel; preserve technical meaning and
+         numerical details. Related label:. -->
+    <description>A continuous floor of tinted concrete. Use different colors to mark work areas and walkways.</description>
+    <designatorDropdown>PRF_ConcreteFloorGroup</designatorDropdown>
+    <designationHotKey>Misc6</designationHotKey>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToBuild>125</WorkToBuild>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="PRF_ConcreteFloorBase">
+    <defName>PRF_ConcreteYellow</defName>
+    <!-- Translators: Terrain label displayed on the map editor and in terrain info cards for a yellow concrete
+         floor. -->
+    <label>concrete yellow</label>
+    <color>(189,138,43)</color>
+  </TerrainDef>
+  <TerrainDef ParentName="PRF_ConcreteFloorBase">
+    <defName>PRF_ConcreteBlack</defName>
+    <!-- Translators: Label for a black tinted concrete floor, visible in the map editor and terrain info. -->
+    <label>concrete black</label>
+    <color>(37,44,49)</color>
+  </TerrainDef>
+  <TerrainDef ParentName="PRF_ConcreteFloorBase">
+    <defName>PRF_ConcreteDarkGrey</defName>
+    <!-- Translators: Label for a dark‑grey tinted concrete floor used in the same way as other colored
+         concretes. -->
+    <label>concrete dark grey</label>
+    <color>(83,91,94)</color>
+  </TerrainDef>
+  <TerrainDef ParentName="PRF_ConcreteFloorBase">
+    <defName>PRF_ConcreteWhite</defName>
+    <!-- Translators: Label for a white tinted concrete floor, shown in the map editor and info card. -->
+    <label>concrete white</label>
+    <color>(201,206,204)</color>
+  </TerrainDef>
+
+  <!-- The original two floor types were inspired by Floored by EsseCoisa and Curundir. -->
+  <TerrainDef Name="PRF_FloorBase" ParentName="RFE_FactoryFloorBase" Abstract="True">
+    <designatorDropdown>PRF_StripedFloorGroup</designatorDropdown>
+    <designationHotKey>Misc9</designationHotKey>
+    <researchPrerequisites>
+      <li>Machining</li>
+    </researchPrerequisites>
+    <costList>
+      <Steel>7</Steel>
+    </costList>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <WorkToBuild>800</WorkToBuild>
+    </statBases>
+    <filthAcceptanceMask>
+      <li>Terrain</li>
+      <li>Natural</li>
+      <li>Unnatural</li>
+    </filthAcceptanceMask>
+  </TerrainDef>
+
+  <!-- Polluted tiles share a Core overlay. Separate queues keep both directions
+       distinct in the terrain material cache, which ignores custom parameters. -->
+  <TerrainDef ParentName="PRF_FloorBase">
+    <defName>PRF_StripedTileRight</defName>
+    <!-- Translators: Terrain label for a steel tile with yellow stripes sloping right; appears in the map
+         editor. -->
+    <label>striped tile right</label>
+    <!-- Translators: Description explaining that this tile has right‑slanted yellow stripes and should be paired
+         with its left counterpart to form corners. -->
+    <description>Steel flooring with yellow stripes rising to the right. Pair it with the opposite slope to mark a corner.</description>
+    <texturePath>UI/FactoryFloor/Right</texturePath>
+    <renderPrecedence>381</renderPrecedence>
+    <customShaderParameters>
+      <_Slope>1</_Slope>
+    </customShaderParameters>
+  </TerrainDef>
+  <TerrainDef ParentName="PRF_FloorBase">
+    <defName>PRF_StripedTileLeft</defName>
+    <!-- Translators: Label for a steel tile with yellow stripes sloping left, used alongside the right variant. -->
+    <label>striped tile left</label>
+    <!-- Translators: Description noting that this tile’s stripes rise leftward and must be combined with the
+         opposite slope to create corner markings. -->
+    <description>Steel flooring with yellow stripes rising to the left. Pair it with the opposite slope to mark a corner.</description>
+    <texturePath>UI/FactoryFloor/Left</texturePath>
+    <renderPrecedence>382</renderPrecedence>
+    <customShaderParameters>
+      <_Slope>-1</_Slope>
+    </customShaderParameters>
+  </TerrainDef>
+</Defs>

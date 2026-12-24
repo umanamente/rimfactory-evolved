@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Dedication on memorial artwork. Be respectful, preserve author names and project name as
+       proper names. -->
+  <!-- Translators: Title of the original memorial sculpture. Pegasus is the mythological winged horse;
+       Thornsworth is the artist’s name and must be preserved. -->
+  <PRF.ThornyMemorialTitle>Thornsworth's Pegasus</PRF.ThornyMemorialTitle>
+  <!-- Translators: Original memorial text combines absurd, intentionally crude visual humor (a Pegasus appears
+       to defecate cupcakes) and a sincere personal tribute. Keep the strange image recognizable with a natural,
+       lightly humorous expression, without mocking the deceased or adding a joke about his eyesight. RIP and d
+       are memorial abbreviations; the inherited English misspelling Septober is rendered as September in the
+       established translation. Preserve 19 September 2020, the name Thornsworth and the final expression of
+       loss. Retain the separate paragraphs. -->
+  <PRF.ThornyMemorialDesc>This pegasus appears to be pooping cupcakes. This art represents the last work of the great artist and coder Thornsworth, as he was going blind. The pegasus is surrounded by a community of happy friends.\n\nRIP Thornsworth, d 19 Septober 2020.\n\nWe will miss you.</PRF.ThornyMemorialDesc>
+  <!-- Translators: Artwork author credit. Proper name Thornsworth; do not translate or adapt it. -->
+  <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
+
+  <!-- Translators: Memorial collection progress and collectible art catalog. Collect means register/acquire a
+       crafted memorial, not deliver raw materials; credit is acknowledgment. -->
+  <!-- Translators: Inspection tab label on Thornsworth’s art machine; use a short noun for a curated set of
+       unique sculptures. Reference: ITab_MemorialCollection.cs, MemorialLetter.cs. -->
+  <RFE.Collection.Tab>Collection</RFE.Collection.Tab>
+  <!-- Translators: Title of the original collection in the art-machine tab; Thornsworth is the artist’s proper
+       name. Reference: ITab_MemorialCollection.cs. -->
+  <RFE.Collection.Title>Thornsworth collection</RFE.Collection.Title>
+  <!-- Translators: Notification title when the art machine makes a special legendary sculpture; Legendary is the
+       vanilla item quality level. Reference: MemorialLetter.cs, MemorialWindow.cs. -->
+  <RFE.Collection.Legendary>Legendary sculpture</RFE.Collection.Legendary>
+  <!-- Translators: Placeholder {0} is the machine name that created a unique sculpture; placeholder {1} is the
+       title of that sculpture. Reference: MemorialLetter.cs. -->
+  <RFE.Collection.Created>{0} has created a unique sculpture, “{1}”. It is the only one of its kind in this world.</RFE.Collection.Created>
+  <!-- Translators: Notification instructions after making a unique sculpture. Masterwork is the vanilla item
+       quality; only large sculptures qualify. Reference: MemorialLetter.cs. -->
+  <RFE.Collection.Collect>Read its story and complete the collection. Order more large sculptures from the machine. Each masterwork has a chance to become a new piece in the series.</RFE.Collection.Collect>
+  <!-- Translators: Placeholder {0} is the localized name of the art machine’s Collection tab, referenced in the
+       completion notification. Reference: MemorialLetter.cs. -->
+  <RFE.Collection.Collected>You’ve completed the collection! Read the story of the final sculpture. You can revisit every story in the machine’s {0} tab.</RFE.Collection.Collected>
+  <!-- Translators: Placeholder {0} is the creator (the art machine) credited for the sculpture; it notes that no
+       further copies will be made. Reference: MemorialWindow.cs. -->
+  <RFE.Collection.Credit>{0} created this sculpture. It will never make another like it.</RFE.Collection.Credit>
+  <!-- Translators: Placeholders {0}, {1}, and {2} display respectively: the number of unique sculptures already
+       created, the total catalog size, and the remaining number to complete the collection. Reference:
+       MemorialLetter.cs. -->
+  <RFE.Collection.Progress>Created {0} of {1}   ·   {2} left</RFE.Collection.Progress>
+  <!-- Translators: Compact status header for a finished collection; {0} is created count, {1} is total possible
+       count. Format arguments: {0} = created memorial count, {1} = total memorials. Reference:
+       MemorialLetter.cs. -->
+  <RFE.Collection.Complete>Created {0} of {1}   ·   Collection complete</RFE.Collection.Complete>
+  <!-- Translators: Caption for a placeholder before its unique sculpture has been created. This is production
+       progress, not a lock requiring a key. Reference: MemorialWindow.cs. -->
+  <RFE.Collection.Locked>Not yet made</RFE.Collection.Locked>
+  <!-- Translators: Empty collection tab instructions; Masterwork and Legendary are vanilla quality levels, and
+       the qualifying product is a large sculpture. Reference: MemorialWindow.cs. -->
+  <RFE.Collection.Empty>Memorial sculptures will appear here. Order a large sculpture from Thornsworth’s art machine. Each masterwork has a chance to become a unique legendary sculpture.</RFE.Collection.Empty>
+  <!-- Translators: Button that selects/navigates to an existing sculpture on the map. Keep short. Reference:
+       MemorialWindow.cs. -->
+  <RFE.Collection.Jump>Jump to sculpture</RFE.Collection.Jump>
+  <!-- Translators: Heading for other memorial collections; {0} is the localized collection name, which may be a
+       proper name. Format arguments: {0} = collection name. Reference: ITab_MemorialCollection.cs. -->
+  <RFE.Collection.Series>{0} collection</RFE.Collection.Series>
+  <!-- Translators: Compact header showing overall progress across all series; {0} created, {1} total possible.
+       Format arguments: {0} = total created memorials, {1} = total memorials. Reference:
+       ITab_MemorialCollection.cs. -->
+  <RFE.Collection.Total>Total {0} of {1}</RFE.Collection.Total>
+  <!-- Translators: Compact collection category pagination label; {0} current page (one-based), {1} total pages.
+       Format arguments: {0} = current page number, {1} = total pages. Reference: ITab_MemorialCollection.cs. -->
+  <RFE.Collection.Page>Page {0} of {1}</RFE.Collection.Page>
+  <!-- Translators: Empty individual series, with the same production rules as the original collection.
+       Reference: MemorialWindow.cs. -->
+  <RFE.Collection.EmptySeries>Unique sculptures will appear here. Order a large sculpture from Thornsworth’s art machine. Each masterwork has a chance to become a unique legendary sculpture.</RFE.Collection.EmptySeries>
+
+  <!-- Translators: Artwork titles and in-game art descriptions. Reverent literary tone, faithful visual
+       description, preserve Thornsworth’s name and dedication. Titles are brief and evocative. -->
+  <!-- Translators: Short title of a sculptural miniature of Thornsworth’s 3D printer. Use the ordinary local
+       term for 3D printing; the plot twist belongs only in the description. -->
+  <RFE.Memorial.Printer.Title>3D printing</RFE.Memorial.Printer.Title>
+  <!-- Translators: The English story names the gray goo scenario (also spelled grey goo).
+       A printer makes a smaller copy of itself. The material on its print bed then copies itself too.
+       Keep the matter-of-fact tone and the exact overnight doubling. Local versions may leave the
+       allusion implicit. Keep the dedication in a separate paragraph and preserve both proper names.
+       Background: https://en.wikipedia.org/wiki/Gray_goo -->
+  <RFE.Memorial.Printer.Description>Thornsworth's art machine printed a miniature copy of itself. By evening, a little gray goo had collected on the copy's print bed. By morning, there was twice as much.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+
+  <!-- Translators: Short art title. Circuit means one complete trip around the infinitely looping conveyor, with
+       a quiet suggestion of continuing the work; avoid an electrical circuit or a literal translation that loses
+       the motion. -->
+  <RFE.Memorial.InfinityBelt.Title>One more circuit</RFE.Memorial.InfinityBelt.Title>
+  <!-- Translators: The sculpture depicts a closed figure-eight conveyor with an overpass. The small cube must
+       cross the center twice on different levels to return to the starting bend. Preserve the physical geometry
+       and the suggestion of recurring work; do not turn the infinity sign into a paradox or an electrical
+       circuit. Keep the memorial dedication separate. -->
+  <RFE.Memorial.InfinityBelt.Description>A conveyor belt traces the sign for infinity. A little cube sits on the nearer bend. To get back to this spot, it will pass through the middle of the figure eight twice, once over the belt and once under it.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+
+  <!-- Translators: Art title with a double meaning: a physical handoff of the plate between mechanical arms and
+       the continuation of Thornsworth’s work by his teammates. Choose a natural expression for passing something
+       onward, ideally one that can imply both meanings. -->
+  <RFE.Memorial.Handover.Title>From hand to hand</RFE.Memorial.Handover.Title>
+  <!-- Translators: The two mechanical arms hold a plate at opposite corners; one already supports the load while
+       the other still holds it. The scene symbolizes the team taking over the deceased artist’s work without
+       erasing it. Keep the account of the December 2020 conveyor/splitter release factual and respectful.
+       Preserve both the physical handoff and the emotional metaphor without explaining it in the player text. -->
+  <RFE.Memorial.Handover.Description>Two mechanical arms hold a plate bearing the plans for a conveyor by its corners. One has taken the weight. The other has yet to let go.\n\nAfter Thornsworth died, his teammates continued working on Project RimFactory Revived. In December 2020 they released an update featuring the conveyor belts and splitters he drew.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+
+  <!-- Translators: Short artwork title about a jointly authored technical drawing (a conveyor plan), not a
+       shared timetable or an abstract future plan. -->
+  <RFE.Memorial.SharedPlan.Title>A shared drawing</RFE.Memorial.SharedPlan.Title>
+  <!-- Translators: The different hands in the margins refer to different handwriting styles and contributors,
+       while the continuous conveyor curve makes authorship indistinguishable. Preserve the contrast between
+       individual annotations and a single coherent drawing; it is a metaphor for collaborative development. Do
+       not make the hands literal objects or explain the metaphor to players. -->
+  <RFE.Memorial.SharedPlan.Description>Three colonists lean over a drawing of a conveyor. Three different hands are easy to distinguish in the notes in the margins. Along the smooth curve of the belt, it is impossible to tell where one hand left off and another picked up the line.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+
+  <!-- Translators: Short title of the winged horse in Greek mythology. Use the conventional local name Pegasus,
+       not a transliteration of the artist’s name. -->
+  <RFE.Memorial.Pegasus.Title>Pegasus</RFE.Memorial.Pegasus.Title>
+  <!-- Translators: The visible fine grooves are the horizontal layers left by additive 3D printing. The
+       miniature winged horse rises onto its hind legs; describe its shape naturally and preserve the restrained
+       dedication. -->
+  <RFE.Memorial.Pegasus.Description>A small Pegasus rears up, head held high. The statue looks as though it came from a 3D printer. Fine, even lines along the neck and flanks make it possible to count the layers.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
+
+  <!-- Translators: Artwork title: an obsolete early industrial conveyor, portrayed on a stone memorial. Ancient
+       is an intentional evocation of industrial history. -->
+  <RFE.Memorial.AncientConveyor.Title>Ancient conveyor</RFE.Memorial.AncientConveyor.Title>
+  <!-- Translators: Stele means an upright carved memorial slab. The old hinged conveyor plates fan out around a
+       bend; their design anticipates later sorting machines and part feeders. Preserve the quiet historical
+       progression and avoid a generic description of an archaeological artifact. -->
+  <RFE.Memorial.AncientConveyor.Description>An ancient conveyor is carved into the stele. At the base the belt turns, its plates spreading out like a fan. The design has long since fallen out of use, but it laid the groundwork for modern sorters and parts feeders.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
+
+  <!-- Translators: Artwork title. The wing belongs to the mythical horse Pegasus; use the conventional
+       possessive construction in the target language. -->
+  <RFE.Memorial.PegasusWing.Title>Pegasus’s wing</RFE.Memorial.PegasusWing.Title>
+  <!-- Translators: Stele is an upright stone memorial slab, whose upper outline is formed by the long feathers
+       of the wing. The head, chest and forelegs project in relief, and the carved tail blends into the pattern
+       below. Preserve the physical image and restrained tribute. -->
+  <RFE.Memorial.PegasusWing.Description>The head, chest and forelegs of a Pegasus taking flight emerge from the stone slab. At the base, strands of its tail intertwine with the carved pattern. The long feathers of an outstretched wing form the upper edge of the stele.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+
+  <!-- Translators: Artwork title. Splitter is the logistics device that divides one conveyor flow into two
+       paths, not a wood splitter or signal splitter. -->
+  <RFE.Memorial.Splitter.Title>Splitter</RFE.Memorial.Splitter.Title>
+  <!-- Translators: The carved conveyor rises to the splitter housing, where two output belts bend apart. The
+       repeating stepped links make the input and outputs visually continuous. Use the same technical term for
+       splitter as in the actual building and keep the dedication separate. -->
+  <RFE.Memorial.Splitter.Description>A single conveyor belt rises from the foot of the stele to the housing of a splitter. Two belts emerge and curve gently apart. Both repeat the stepped pattern of links on the first belt.\n\nIn memory of Thornsworth, artist and developer on Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+</LanguageData>

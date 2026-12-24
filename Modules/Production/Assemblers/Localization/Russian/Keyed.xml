@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeTwoAssembler_I_HelpText>Сборщик повышает скорость и качество при работе с рецептом. При простое бонус скорости уменьшается. Добавьте задания, укажите клетку выдачи, подайте сырьё и питание. Для изучения и передачи рецептов используйте переносную базу данных.\n\nУровень навыка: 20. Искусство: 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <PRF_TypeOneAssembler_I_HelpText>Добавьте задания по порядку, укажите клетку выдачи, подайте сырьё и питание. Изучите рецепты соседних верстаков с помощью переносной базы данных, а затем установите её в зоне подключения сборщика.\n\nУровень навыка: 10. Искусство: 9.</PRF_TypeOneAssembler_I_HelpText>
+  <SAL3_BillReport>Текущий счет: {0} (Работы осталось: {1})</SAL3_BillReport>
+  <SAL3_Products>Продукция, ожидающая размещения: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>Рецепты не найдены.</SALMessage_NoRecipes>
+  <SAL_Name>машина</SAL_Name>
+  <SALInspect_RecipeReport>Текущий рецепт: {0}\nРаботы осталось: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Некоторые задания были удалены, так как интеллектуальный ассемблер больше не может их создавать.</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>Задания</SAL3_BillsTabLabel>
+  <SALToggleForbidden>Переключить разрешение на запрещенное</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Разрешить/запретить авто-ассемблеру принимать запрещенные предметы. Тик означает разрешить.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Скорость производства для текущего рецепта ({0}): {1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>Сводка</RFE.Quantum.Command>
+  <RFE.Quantum.Description>Показать выпуск легендарных изделий и шедевров всеми улучшенными квантовыми сборщиками на этой карте. В сводке можно отключить уведомления.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Квантовые сборщики</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Легендарные ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Шедевры ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Квантовые сборщики на этой карте\n\nС прошлого просмотра\nЛегендарные изделия ×{0}\nШедевры ×{1}\n\nНажмите, чтобы открыть сводку.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>С прошлого просмотра</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>За всё время</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Item>Изделие</RFE.Quantum.Item>
+  <RFE.Quantum.Legendary>Легендарные</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Шедевры</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Total>Всего</RFE.Quantum.Total>
+  <RFE.Quantum.Empty>Сборщики ещё не выпустили легендарных изделий или шедевров.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>С прошлого просмотра новых изделий нет.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Показывать сводку справа</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>После закрытия сводки строка скрывается на 5 реальных секунд. Она вернётся, только если появятся новые изделия. Настройка действует на всех картах этого сохранения. Статистика всегда доступна на сборщике.</RFE.Quantum.ShowTip>
+</LanguageData>

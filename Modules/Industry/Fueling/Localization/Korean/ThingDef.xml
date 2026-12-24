@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_FuelingMachine.label>자동 연료 공급기</PRF_FuelingMachine.label>
+    <PRF_FuelingMachine.description>발전기, 화로, 박격포 등의 시설물에 자동으로 연료를 공급합니다.\n하얀 영역에 연료가 있는 경우 자동으로 집어서 노란 영역에 위치한 시설로 공급합니다.</PRF_FuelingMachine.description></LanguageData>

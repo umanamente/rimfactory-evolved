@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Production.Assemblers">
+  <Map From="Graphics/Textures/AdaptiveIcon.png" To="Textures/SAL3/Displays/AdaptiveIcon.png" />
+  <Map From="Graphics/Textures/Catalog.png" To="Textures/SAL3/Displays/Catalog.png" />
+  <Map From="Graphics/Textures/Crystal1.png" To="Textures/SAL3/Displays/Crystal1.png" />
+  <Map From="Graphics/Textures/Crystal2.png" To="Textures/SAL3/Displays/Crystal2.png" />
+  <Map From="Graphics/Textures/Crystal3.png" To="Textures/SAL3/Displays/Crystal3.png" />
+  <Map From="Graphics/Textures/Crystal4.png" To="Textures/SAL3/Displays/Crystal4.png" />
+  <Map From="Graphics/Textures/Crystal5.png" To="Textures/SAL3/Displays/Crystal5.png" />
+  <Map From="Graphics/Textures/Crystal6.png" To="Textures/SAL3/Displays/Crystal6.png" />
+  <Map From="Graphics/Textures/Crystal7.png" To="Textures/SAL3/Displays/Crystal7.png" />
+  <Map From="Graphics/Textures/Crystal8.png" To="Textures/SAL3/Displays/Crystal8.png" />
+  <Map From="Graphics/Textures/DatabaseIcon.png" To="Textures/SAL3/Displays/DatabaseIcon.png" />
+  <Map From="Graphics/Textures/ImprovedIcon.png" To="Textures/SAL3/Displays/ImprovedIcon.png" />
+  <Map From="Graphics/Textures/Network1.png" To="Textures/SAL3/Displays/Network1.png" />
+  <Map From="Graphics/Textures/Network2.png" To="Textures/SAL3/Displays/Network2.png" />
+  <Map From="Graphics/Textures/Network3.png" To="Textures/SAL3/Displays/Network3.png" />
+  <Map From="Graphics/Textures/Network4.png" To="Textures/SAL3/Displays/Network4.png" />
+  <Map From="Graphics/Textures/Network5.png" To="Textures/SAL3/Displays/Network5.png" />
+  <Map From="Graphics/Textures/Network6.png" To="Textures/SAL3/Displays/Network6.png" />
+  <Map From="Graphics/Textures/Network7.png" To="Textures/SAL3/Displays/Network7.png" />
+  <Map From="Graphics/Textures/Network8.png" To="Textures/SAL3/Displays/Network8.png" />
+  <Map From="Graphics/Textures/OverclockedIcon.png" To="Textures/SAL3/Displays/OverclockedIcon.png" />
+  <Map From="Graphics/Textures/Speed1.png" To="Textures/SAL3/Displays/Speed1.png" />
+  <Map From="Graphics/Textures/Speed2.png" To="Textures/SAL3/Displays/Speed2.png" />
+  <Map From="Graphics/Textures/Speed3.png" To="Textures/SAL3/Displays/Speed3.png" />
+  <Map From="Graphics/Textures/Speed4.png" To="Textures/SAL3/Displays/Speed4.png" />
+  <Map From="Graphics/Textures/Speed5.png" To="Textures/SAL3/Displays/Speed5.png" />
+  <Map From="Graphics/Textures/T4_assembler_I.png" To="Textures/SAL3/T4_assembler_I.png" />
+  <Map From="Graphics/Textures/T4_assembler_II.png" To="Textures/SAL3/T4_assembler_II.png" />
+  <Map From="Graphics/Textures/UniversalIcon.png" To="Textures/SAL3/Displays/UniversalIcon.png" />
+  <Map From="Graphics/Textures/correcting_assembler.png" To="Textures/SAL3/correcting_assembler.png" />
+  <Map From="Graphics/Textures/smart_assembler.png" To="Textures/SAL3/smart_assembler.png" />
+</Module>

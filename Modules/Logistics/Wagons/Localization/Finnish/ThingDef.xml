@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonPlatform.label>Rakennusvaunu</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Manuaalisesti ohjattu liikkuva varasto. Aseta varastotavoitteet tai anna vaunun valita lähialueen rakennusmateriaali kuljetuksille.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>Rakennuskuriiri</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Kompakti rakennusvaunu, joka voi vastaanottaa tarvikkeita useista linkitetystä digivarastosta. Se voi matkustaa automaattisesti projekteihin.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>Rakennuskaraani</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Laajennettu rakennusvaunu, jossa pidempi runko ja toinen liitos päivityksen yhteydessä. Tukee automaattista lähetystä ja langatonta toimitusta.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>Vaunun parannus</RFE_WagonService.label>
+  <RFE_WagonService.description>Toimita komponentit tänne asentaaksesi valitun moduulin pysäytetyssä rakennusvaunussa.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>Matkalla oleva vaunu</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Liikkuva varasto matkalla. Kuorma on jälleen käytettävissä pysäytettyään.</RFE_WagonTransit.description>
+</LanguageData>

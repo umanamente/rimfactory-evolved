@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutomaticFarmingII.label>Verbesserte automatisierte Landwirtschaft</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>Zusätzliche Verbesserungen der automatisierten Landwirtschaft erhöhen die Ernteerträge erheblich und sorgen für eine sorgfältigere Pflege deiner Farm durch verbesserte Arbeitsdrohnen.</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingI.label>Automatisierte Landwirtschaft</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>Ein landwirtschaftlicher Drohne ist ein unbemanntes Luftfahrzeug, das dazu dient, landwirtschaftliche Operationen zu optimieren, die Ernteerträge zu steigern und das Pflanzenwachstum zu überwachen. Sensoren und digitale Bildgebung können den Landwirten ein umfassenderes Bild ihrer Felder geben.</PRF_AutomaticFarmingI.description>
+
+  <PRF_AutomaticFarmingIII.label>Fortgeschrittene automatische Landwirtschaft</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>Durch den erweiterten Einsatz von Mechaniten und verbesserter KI-Steuerung können Kultivatoren jetzt auch ohne Drohnen arbeiten oder eine verstärkte Drohnenversion nutzen. Sprinkler arbeiten ebenfalls schneller.</PRF_AutomaticFarmingIII.description>
+</LanguageData>

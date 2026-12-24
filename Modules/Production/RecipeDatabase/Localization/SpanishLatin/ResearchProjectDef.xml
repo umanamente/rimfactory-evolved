@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MagneticTape.label>cinta magnética</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>Una cinta industrial especializada utilizada para grabar audio, un método útil para archivar instrucciones importantes e información general.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Acerca de: Introducción a la base de datos de recetas</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Has aprendido a fabricar y usar cinta magnética a la antigua usanza para almacenar instrucciones.\nFabrica discos de datos en la mesa de mecanizado.\nSirven para importar recetas de cualquier banco de trabajo a tu base de datos de recetas.\nColócala cerca de un banco de trabajo y haz clic en importar en las recetas que quieras almacenar. Después puedes trasladarla a otro banco de trabajo y copiar más recetas, o llevarla al ensamblador al que quieras vincularla.\nLas recetas se almacenan indefinidamente en la base de datos y puedes moverla sin problemas. Ten en cuenta que, si la retiras de tus ensambladores, estos perderán las órdenes de producción configuradas.</PRF_MagneticTape.discoveredLetterText></LanguageData>

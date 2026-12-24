@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef>
+    <defName>PRF_MetalFromSlagBulk</defName>
+    <!-- Translators: Label for a bulk recipe that smelts metal out of slag, shown on the recipe card and in bill
+         lists. -->
+    <label>smelt metal from slag in bulk</label>
+    <!-- Translators: Description explaining that heat and electromagnets are used to extract metal from slag;
+         appears under the recipe label. -->
+    <description>Use heat and strong electromagnets to extract useful metal from slag chunks in bulk.</description>
+    <!-- Translators: Job string displayed while a pawn is smelting metal from slag during this bulk recipe. -->
+    <jobString>Smelting metal from slag.</jobString>
+    <workAmount>1000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <recipeUsers>
+      <li>PRF_FurnaceI</li>
+      <li>PRF_FurnaceII</li>
+      <li>PRF_FurnaceIII</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkSlagSteel</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <products>
+      <Steel>60</Steel>
+    </products>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkSlagSteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef></Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Автоматично стриже вовну з тварин, коли вони проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати тварин для стрижки.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Автоматично доїть тварин, коли вони проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати тварин для доїння.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Автоматично збирає продукти тварин, коли ті проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати їх для збору продукції.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Обидва</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Стрижка</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Доїння</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Змішано</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Лише стрижка</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Лише доїння</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Стрижка й доїння</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Виберіть стрижку вовни, доїння або обидва види роботи. Інші продукти тварин збиратимуться як і раніше.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Режим збору: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Prepper</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_Prepper.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Prepper</defName>
+    <shaderPath>Map/RFE_Prepper</shaderPath>
+  </ShaderTypeDef>
+</Defs>

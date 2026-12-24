@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tier 1 -->
+
+  <PRF_SelfCooking.label>PRF：自动化烹饪</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>可以建造自动烹机，它就像是你的私人厨师，并且不会因为各种奇葩理由而精神崩溃。</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>改进型自动烹饪</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>第二级自动烹饪技术，能让自动烹饪机制作出品质更高的食物。</PRF_SelfCookingII.description></LanguageData>

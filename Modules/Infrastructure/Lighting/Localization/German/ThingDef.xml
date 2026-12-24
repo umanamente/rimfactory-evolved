@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>Fußboden-Scheinwerfer</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Eine elektrische Lampe, die einen Bereich beleuchtet.\nDiese Lampe funktioniert sowohl drinnen als auch draußen.\nKommt in farbigen Varianten, wenn du Farblichter erforscht hast.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>Industrie-Lampe</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Eine leistungsstarke elektrische Lampe, die einen großen Bereich beleuchtet.\nSie erleuchtet ein riesiges Gebiet sowohl drinnen als auch draußen und sorgt für eine gut ausgeleuchtete Fabrikhalle.\nDu kannst die Farbe ändern, wenn du Farblichter erforscht hast.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>fortgeschrittene Sonnenwandlampe</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Eine industrielle Wandlampe, die einen Bereich hell genug beleuchtet, um Pflanzen zu wachsen, jedoch einen enormen Stromverbrauch hat. Sie schaltet sich automatisch nachts ab.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>fortgeschrittene Wandlampe</PRF_WallLight.label>
+  <PRF_WallLight.description>Eine elektrische Wandlampe, die einen Bereich beleuchtet. Menschen brauchen Licht, um sich zu bewegen und mit voller Geschwindigkeit zu arbeiten.\n\nDiese Lampen unterscheiden sich von anderen Wandlampen: sie sind mehrseitig und atlasfähig, um verschiedene Wände anzupassen.\nIdeal für kleine Räume oder andere eng gepackte Bereiche.\nDu kannst die Farbe ändern, wenn du Farblichter erforscht hast.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Aus für Pflanzen-Ruhezeit</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

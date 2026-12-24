@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconExit.description>
+  <PRF_IconFire.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconGears.description>
+  <PRF_IconGun.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Una señal fluorescente de poca intensidad que puede colocarse en el suelo o sobre máquinas y otros edificios.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>señal de entrada</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>señal de salida</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>flecha amarilla de suelo</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>aspa roja de suelo</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>flecha verde de suelo</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>flecha roja de suelo</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>señal de alambre de espino</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>señal de ropa</PRF_IconClothes.label>
+  <PRF_IconCold.label>señal de frío</PRF_IconCold.label>
+  <PRF_IconDanger.label>señal de peligro</PRF_IconDanger.label>
+  <PRF_IconExit.label>señal de vía de salida</PRF_IconExit.label>
+  <PRF_IconFire.label>señal de calor</PRF_IconFire.label>
+  <PRF_IconGasmask.label>señal de máscara antigás</PRF_IconGasmask.label>
+  <PRF_IconGears.label>señal de engranajes</PRF_IconGears.label>
+  <PRF_IconGun.label>señal de arma</PRF_IconGun.label>
+  <PRF_IconHospital.label>señal de hospital</PRF_IconHospital.label>
+  <PRF_IconPower.label>señal de electricidad</PRF_IconPower.label>
+  <PRF_IconPrison.label>señal de prisión</PRF_IconPrison.label>
+  <PRF_IconResearch.label>señal de investigación</PRF_IconResearch.label>
+  <PRF_IconSkull.label>señal de calavera</PRF_IconSkull.label>
+  <PRF_IconToxic.label>señal de sustancias tóxicas</PRF_IconToxic.label>
+</LanguageData>

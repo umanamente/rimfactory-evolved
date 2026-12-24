@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="Package" DependsOnTargets="Build">
+    <Exec Command="dotnet &quot;@(PackagerAssembly)&quot; package &quot;$(RepositoryRoot)&quot; &quot;$(TargetPath)&quot; &quot;@(ConflictAssembly)&quot;" />
+  </Target>
+</Project>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <PaperclipFuelConsumption>燃料消耗：{0} EMC/秒</PaperclipFuelConsumption>
+  <PaperclipProductionPerSecond>EMC 產量：{0} EMC/秒</PaperclipProductionPerSecond>
+  <PaperclipGeneratorEfficiency>當前效率:{0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>EMC 耗盡時間：{0}</PaperclipsRunOutIn>
+  <SetPaperclipConsumptionPerSecond>調整 EMC 消耗</SetPaperclipConsumptionPerSecond>
+  <SetPaperclipProductionPerSecond>調整 EMC 產量</SetPaperclipProductionPerSecond>
+  <SetPaperclipConsumptionPerSecond_Desc>變更每秒消耗的 EMC 數量。</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>變更每秒生產的 EMC 數量。</SetPaperclipProductionPerSecond_Desc>
+  <PRFPaperclipDuplicatorTab>複製器設置</PRFPaperclipDuplicatorTab>
+  <PaperclipsInDuplicator>複製器內 EMC：{0}</PaperclipsInDuplicator>
+  <PRFNotEnoughPaperclips>EMC 不足。</PRFNotEnoughPaperclips>
+  <SuccessfullyDepositedPaperclips>已存入 {0} EMC。</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>已取出 {0} EMC。</SuccessfullyWithdrawnPaperclips></LanguageData>

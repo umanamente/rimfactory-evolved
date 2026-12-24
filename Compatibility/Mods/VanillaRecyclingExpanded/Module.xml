@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.VanillaRecyclingExpanded">
+  <Map From="Data/Patches/Vanilla_Recycling_Expanded.xml" To="Patches/Fridge/Vanilla_Recycling_Expanded.xml" />
+</Module>

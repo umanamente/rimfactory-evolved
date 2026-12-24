@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>Blauschiefer abbauen</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>Baut Blauschiefer ab.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>Baut Blauschiefer ab.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>Creole-Marmor abbauen</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>Baut Creole-Marmor ab.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>Baut Creole-Marmor ab.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>Emperador-Dark-Marmor abbauen</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>Baut Emperador-Dark-Marmor ab.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>Baut Emperador-Dark-Marmor ab.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>Etowah-Marmor abbauen</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>Baut Etowah-Marmor ab.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>Baut Etowah-Marmor ab.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>Grünschiefer abbauen</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>Baut Grünschiefer ab.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>Baut Grünschiefer ab.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>dunklen Andesit abbauen</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>Baut dunklen Andesit ab.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>Baut dunklen Andesit ab.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>grünen Gabbro abbauen</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>Baut grünen Gabbro ab.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>Baut grünen Gabbro ab.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>leuchtenden Dunit abbauen</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>Baut leuchtenden Dunit ab.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>Baut leuchtenden Dunit ab.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

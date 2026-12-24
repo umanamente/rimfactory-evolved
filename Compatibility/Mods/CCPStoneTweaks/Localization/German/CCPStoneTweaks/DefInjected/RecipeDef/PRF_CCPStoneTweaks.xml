@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Granite.label>blauen Granit abbauen</PRF_Excavate_Blue_Granite.label>
+  <PRF_Excavate_Blue_Granite.description>Baut blauen Granit ab.</PRF_Excavate_Blue_Granite.description>
+  <PRF_Excavate_Blue_Granite.jobString>Baut blauen Granit ab.</PRF_Excavate_Blue_Granite.jobString>
+  <PRF_Excavate_Green_Marble.label>grünen Marmor abbauen</PRF_Excavate_Green_Marble.label>
+  <PRF_Excavate_Green_Marble.description>Baut grünen Marmor ab.</PRF_Excavate_Green_Marble.description>
+  <PRF_Excavate_Green_Marble.jobString>Baut grünen Marmor ab.</PRF_Excavate_Green_Marble.jobString>
+  <PRF_Excavate_Pink_Marble.label>rosa Marmor abbauen</PRF_Excavate_Pink_Marble.label>
+  <PRF_Excavate_Pink_Marble.description>Baut rosa Marmor ab.</PRF_Excavate_Pink_Marble.description>
+  <PRF_Excavate_Pink_Marble.jobString>Baut rosa Marmor ab.</PRF_Excavate_Pink_Marble.jobString>
+</LanguageData>

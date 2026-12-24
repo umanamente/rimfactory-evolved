@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.Recycler">
+  <Map From="Graphics/Textures/Recycle.png" To="Textures/Industry/Machines/Recycle.png" />
+  <Map From="Graphics/Textures/RecyclerIcon.png" To="Textures/Industry/Machines/RecyclerIcon.png" />
+  <Map From="Graphics/Textures/smart_recycler.png" To="Textures/Industry/smart_recycler.png" />
+</Module>

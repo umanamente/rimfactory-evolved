@@ -1,0 +1,1447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- common -->
+  <!-- Translators: Automatic machinery, power and throughput, work states, conveyor/animal machine settings.
+       Forbid is the RimWorld item prohibition (not general prohibition); output means product destination; range
+       is operating radius in cells. -->
+  <!-- Translators: Used in the placement validation dialog for a wall‑embedded machine; informs the player that
+       the tool must be installed within a wall. Reference: PlaceWorker_WallEmbedded.cs. -->
+  <PRF.AutoMachineTool.MustInWall>Must be installed in a wall.</PRF.AutoMachineTool.MustInWall>
+  <!-- Translators: Tooltip explaining how the finished product is routed: it goes into an output zone or, if
+       overlapping, into the matching stockpile. -->
+  <PRF.AutoMachineTool.SelectOutputDirectionDesc>Specify the output destination of the finished product. The finished product will be placed into the output zone, or into the relevant stockpile if the output zone overlaps with a valid stockpile for the output product.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
+
+
+  <!-- Translators: Label on a toggle button that enables automatic forbidding of items produced by the machine
+       to prevent colonists from moving them manually. -->
+  <PRF.AutoMachineTool.ForbidOutputItemLabel>Forbid output items</PRF.AutoMachineTool.ForbidOutputItemLabel>
+  <!-- Translators: Description for the above toggle; clarifies that the machine will forbid its outputs so they
+       cannot be picked up or moved by colonists. -->
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>The machine will automatically forbid items it outputs so that colonists will not attempt to move them manually.</PRF.AutoMachineTool.ForbidOutputItemDesc>
+
+  <!-- Translators: Option in an output‑direction selector representing the northward direction. -->
+  <PRF.AutoMachineTool.OutputDirectionN>North</PRF.AutoMachineTool.OutputDirectionN>
+  <!-- Translators: Output‑direction option for northeast. -->
+  <PRF.AutoMachineTool.OutputDirectionNE>Northeast</PRF.AutoMachineTool.OutputDirectionNE>
+  <!-- Translators: Output‑direction option for east. -->
+  <PRF.AutoMachineTool.OutputDirectionE>East</PRF.AutoMachineTool.OutputDirectionE>
+  <!-- Translators: Output‑direction option for southeast. -->
+  <PRF.AutoMachineTool.OutputDirectionSE>Southeast</PRF.AutoMachineTool.OutputDirectionSE>
+  <!-- Translators: Output‑direction option for south. -->
+  <PRF.AutoMachineTool.OutputDirectionS>South</PRF.AutoMachineTool.OutputDirectionS>
+  <!-- Translators: Output‑direction option for southwest. -->
+  <PRF.AutoMachineTool.OutputDirectionSW>Southwest</PRF.AutoMachineTool.OutputDirectionSW>
+  <!-- Translators: Output‑direction option for west. -->
+  <PRF.AutoMachineTool.OutputDirectionW>West</PRF.AutoMachineTool.OutputDirectionW>
+  <!-- Translators: Output‑direction option for northwest. -->
+  <PRF.AutoMachineTool.OutputDirectionNW>Northwest</PRF.AutoMachineTool.OutputDirectionNW>
+
+  <!-- Translators: Placement warning shown when the machine is not oriented toward a workbench or placed in an
+       invalid spot; indicates it must face the bench and be positioned correctly. Reference:
+       PlaceWorker_AutoMachineTool.cs. -->
+  <PRF.AutoMachineTool.PlaceNotAllowed>AutoMachineTool must face the work table and be placed in the working position.</PRF.AutoMachineTool.PlaceNotAllowed>
+
+  <!-- Translators: Inspect line for an active work cycle. {0} is work already completed, {1} is total required
+       work, {2} is progress percentage. Keep the compact progress format. Reference: Building_Base.cs. -->
+  <PRF.AutoMachineTool.StatWorking>Working. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatWorking>
+  <!-- Translators: Fallback status shown when the machine has infinite work amount; simply displays "Working."
+       without parameters. Reference: Building_Base.cs. -->
+  <PRF.AutoMachineTool.StatWorkingNotParam>Working.</PRF.AutoMachineTool.StatWorkingNotParam>
+  <!-- Translators: Ready‑state label shown when the machine is idle and ready to start a job. Reference:
+       Building_Base.cs. -->
+  <PRF.AutoMachineTool.StatReady>Ready.</PRF.AutoMachineTool.StatReady>
+  <!-- Translators: Status message indicating that the machine is waiting for an available workbench before it
+       can operate. Reference: Building_AutoMachineTool.cs. -->
+  <PRF.AutoMachineTool.WaitingForBench>Waiting for a workbench.</PRF.AutoMachineTool.WaitingForBench>
+  <!-- Translators: Inspect line for a paused work cycle. {0} is work already completed, {1} is total required
+       work, {2} is progress percentage. Same units as the working status; preserve all three slots. Reference:
+       Building_AutoMachineTool.cs. -->
+  <PRF.AutoMachineTool.StatPaused>Paused. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatPaused>
+  <!-- Translators: Indicates that a product is being placed; {0} is the number of pending placements. Reference:
+       Building_Base.cs. -->
+  <PRF.AutoMachineTool.StatPlacing>Placing. [pending placement {0}]</PRF.AutoMachineTool.StatPlacing>
+  <!-- Translators: Variant of the placing message showing the specific item: "Placing {0}." where {0} = product
+       label. Reference: Building_Base.cs. -->
+  <PRF.AutoMachineTool.PlacingSingle>Placing {0}.</PRF.AutoMachineTool.PlacingSingle>
+
+  <!-- Translators: Generic label for the priority setting of the machine’s job queue. -->
+  <PRF.AutoMachineTool.Priority>priority</PRF.AutoMachineTool.Priority>
+
+  <!-- Translators: Label for selecting an output destination; displays the chosen direction or zone name within
+       brackets: "Output destination. [{0}]". -->
+  <PRF.AutoMachineTool.OutputDirection>Output destination. [{0}]</PRF.AutoMachineTool.OutputDirection>
+  <!-- Translators: Alias for the north direction used in a different context (e.g., a dropdown list). -->
+  <PRF.AutoMachineTool.OutputDirection.N>North</PRF.AutoMachineTool.OutputDirection.N>
+  <!-- Translators: Alias for the northeast direction used in a different context. -->
+  <PRF.AutoMachineTool.OutputDirection.NE>Northeast</PRF.AutoMachineTool.OutputDirection.NE>
+  <!-- Translators: Output direction for conveyor: East, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.E>East</PRF.AutoMachineTool.OutputDirection.E>
+  <!-- Translators: Output direction: Southeast, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.SE>Southeast</PRF.AutoMachineTool.OutputDirection.SE>
+  <!-- Translators: Output direction: South, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.S>South</PRF.AutoMachineTool.OutputDirection.S>
+  <!-- Translators: Output direction: Southwest, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.SW>Southwest</PRF.AutoMachineTool.OutputDirection.SW>
+  <!-- Translators: Output direction: West, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.W>West</PRF.AutoMachineTool.OutputDirection.W>
+  <!-- Translators: Output direction: Northwest, used in machine settings. -->
+  <PRF.AutoMachineTool.OutputDirection.NW>Northwest</PRF.AutoMachineTool.OutputDirection.NW>
+
+  <!-- PowerTab -->
+  <!-- Translators: Tab title for power supply overclocking options on a machine's power tab. Reference:
+       ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.TabName>Overclock</PRF.AutoMachineTool.SupplyPower.TabName>
+  <!-- Translators: Description shown under the speed overclock slider explaining increased power usage raises
+       work speed. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.Description>Overclock power usage to increase work speed</PRF.AutoMachineTool.SupplyPower.Description>
+  <!-- Translators: Description shown under the range overclock slider explaining increased power usage raises
+       work range. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Overclock power usage to increase work range</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <!-- Translators: "Overclock power for speed ({0} W)" – {0} is the wattage allocated to increase work speed.
+       Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Overclock power for speed ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <!-- Translators: "Overclock power for range ({0} W)" – {0} is the wattage allocated to extend operational
+       range. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Overclock power for range ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <!-- Translators: Checkbox label enabling a sun lamp effect on the machine, indicating 2000 W consumption.
+       Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>Sun lamp (power: 2000)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <!-- Translators: "Total power usage:\nBase [{0}] + Work Speed [{1}] + Range [{2}]" – {0}=base consumption,
+       {1}=speed‑overclock contribution, {2}=range‑overclock contribution. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Total power usage:\nBase [{0}] + Work Speed [{1}] + Range [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <!-- Translators: Appended fragment of the power consumption formula, {0} is the label of an additional power
+       draw and {1} is its wattage. Preserve the leading space and plus sign. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append> + {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <!-- Translators: Final fragment of the power formula, {0} is total watts consumed. Preserve the leading space
+       and equals sign. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End> = [{0} W]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <!-- Translators: Format-only wattage label on the power slider. {0} is power in watts; W is the SI unit
+       symbol. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} W</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <!-- Translators: Format-only percentage label. {0} is the numeric work-speed percentage. Preserve the percent
+       sign. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <!-- Translators: "Current work speed {0}%" – shows current speed as a percentage of maximum;
+       {0}=currentSpeedFactor / minSpeedFactor * 100. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Current work speed {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <!-- Translators: "{0} cells" – labels for minimum and maximum cell radius ranges on the power tab; {0}=cell
+       count. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} cells</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <!-- Translators: "Current range radius {0} cells" – centered under the range slider; {0}=current operational
+       radius in cells. Reference: ITab_PowerSupply.cs. -->
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Current range radius {0} cells</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+
+
+
+
+
+
+  <!-- LimitationTab -->
+  <!--<PRF.AutoMachineTool.ProductLimitation.TabName>Settings</PRF.AutoMachineTool.ProductLimitation.TabName>-->
+  <!-- Translators: Title label for the product limitation value field on the production settings tab. Reference:
+       ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Limit value</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <!-- Translators: Checkbox label enabling the activation of the product count limit. Reference:
+       ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Activate limit</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <!-- Translators: Text shown when no specific zone is selected, meaning the entire map area is considered for
+       counting. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.EntierMap>No zone (entire map)</PRF.AutoMachineTool.EntierMap>
+  <!-- Translators: Label prompting the user to choose a zone for counting items in the production settings tab.
+       Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.CountZone>For what zone?</PRF.AutoMachineTool.CountZone>
+  <!-- Translators: Tooltip describing how selecting an area limits counting to that region; choosing "No zone"
+       counts all items on the map. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Select the area in which to count. Selecting "No zone" will count all items</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <!-- Translators: "Male" – gender label used in slaughterhouse settings. Reference: ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Male>Male</PRF.AutoMachineTool.Male>
+  <!-- Translators: "Female" – gender label used in slaughterhouse settings. Reference: ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Female>Female</PRF.AutoMachineTool.Female>
+  <!-- Translators: "None" – option indicating no animals of a particular group should be kept. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.None>None</PRF.AutoMachineTool.None>
+  <!-- Translators: "Adult" – age category label for adult animals in slaughterhouse settings. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Adult>Adult</PRF.AutoMachineTool.Adult>
+  <!-- Translators: "Young" – age category label for young animals in slaughterhouse settings. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.Young>Young</PRF.AutoMachineTool.Young>
+  <!-- Translators: "Race name" – column header showing the animal race in the slaughterhouse tab. Reference:
+       ITab_Slaughterhouse.cs. -->
+  <PRF.AutoMachineTool.RaceName>Race name</PRF.AutoMachineTool.RaceName>
+
+
+  <!-- AutoMiner -->
+  <!-- Translators: Job title shown when an auto‑miner is mining ore; {0} displays the ore name supplied by
+       `defCount.thingDef.label`. Reference: RecipeRegister.cs. -->
+  <PRF.AutoMachineTool.AutoMiner.MineOre>Mining {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <!-- Translators: Description for product limitation setting: explains that processing stops once a specified
+       count is reached, and that the user must ensure output can be placed within the chosen area. -->
+  <PRF.AutoMachineTool.ProductLimitation.Description>Processing stops when the count reaches the limit. You can select an area for the count. Make sure output can be placed there.</PRF.AutoMachineTool.ProductLimitation.Description>
+
+  <!-- Translators: Detailed help window accessible by a selected machine or item. Lore archive text is distinct
+       from practical instructions. Recipe database is a portable machine recipe-learning device. -->
+  <!-- Translators: Button in context menu that opens the help window for the selected machine or item.
+       Reference: CompPRFHelp.cs. -->
+  <PRFHelp>Help</PRFHelp>
+  <!-- Translators: Tooltip explaining that clicking the button will display detailed help about the chosen
+       object. Reference: CompPRFHelp.cs. -->
+  <PRFHelpDesc>View help for this item.</PRFHelpDesc>
+  <!-- Translators: Gizmo label on selected objects with an available Ordo Historia archive. {0} is the
+       item/building label, not a research number. Keep the Latin name Ordo Historia and make the label brief.
+       Reference: CompPRFHelp.cs. -->
+  <PRFViewOrdo>Ordo Historia: {0}</PRFViewOrdo>
+
+  <!--================================ Drone stuff ==============================-->
+
+  <!--   <xxx_HelpText></xxx_HelpText>   -->
+
+  <!-- Translators: Label for base skill value in skill‑related UI elements (e.g., skill requirement display).
+       Reference: ModExtension_Skills.cs. -->
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>Base skill:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <!-- Translators: Label indicating a skill level capped by research progress, used in skill requirement
+       tooltips. Reference: ModExtension_Skills.cs. -->
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Skill level (capped by research):</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <!-- Translators: Label showing maximum skill level determined by research, displayed in skill requirement UI.
+       Reference: ModExtension_Skills.cs. -->
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Maximum skill level (based on research):</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <!-- Translators: Indicator that a skill depends on research; appears in skill requirement descriptions.
+       Reference: ModExtension_Skills.cs. -->
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>Skill depends on research</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <!-- Translators: Placeholder for inserting the base skill name into a string (e.g., “Mining: {0}”); {0}
+       receives the value of `BaseSkill` passed to Translate. Reference: ModExtension_Skills.cs. -->
+  <PRF_UTD_ModExtension_Skills_Base> {0}</PRF_UTD_ModExtension_Skills_Base>
+  <!-- Translators: Speed setting label for power‑working components; {0} is replaced by the speed multiplier
+       string (`tempString`) supplied to Translate. Reference: CompPowerWorkSetting.cs. -->
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Speed: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <!-- Translators: Range displayed in a machine’s help window; {0} shows the range value (`tempString`) passed
+       to Translate. Reference: CompPowerWorkSetting.cs. -->
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Range: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <!-- Translators: Shows the type of range (e.g., radius or square) for a power‑using component; {0} receives
+       `propsRangeType.ToText()` from the translation call. Reference: CompPowerWorkSetting.cs. -->
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Range type: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <!-- Translators: Notes that players can manually change the range type if allowed by the component’s settings.
+       Reference: CompPowerWorkSetting.cs. -->
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>The range type may be changed manually</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <!-- Translators: Indicates the speed multiplier for learning assemblers; {0} is replaced by the percentage
+       string supplied to Translate, derived from `MinSpeed * 100` or a range string. Reference:
+       ModExtension_LearningAssembler.cs. -->
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>Speed factor: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <!-- Translators: Represents an infinite speed limit, shown when no maximum is set on a learning assembler.
+       Reference: ModExtension_LearningAssembler.cs. -->
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <!-- Translators: Displays the quality bounds of items produced by a learning assembler; {0} receives either a
+       single quality value or a range string passed to Translate. Reference: ModExtension_LearningAssembler.cs. -->
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>Quality: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <!-- Translators: Describes how far recipes can be imported from other machines; {0} shows the numeric `range`
+       argument supplied to Translate. Reference: CompRecipeImportRange.cs. -->
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>Recipe import range: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <!-- Translators: Shows the maximum number of drones that a drone station can spawn; {0} is replaced by the
+       integer `maxDrones` passed to Translate. Reference: DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Max. drones: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <!-- Translators: States which drones are spawned with a new station; {0} displays the string returned by
+       `GetDronesOnSpawn(null, propertiesRefuel)` supplied to Translate. Reference:
+       DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Spawns with {0} drones</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <!-- Translators: Lists the times when a drone station will sleep; {0} is replaced by the `Sleeptimes` string
+       passed to Translate. Reference: DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Sleeps at: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <!-- Translators: Displays the operational range of a drone station; if unlimited it shows the translated
+       string for infinity, otherwise {0} receives the integer `SquareJobRadius` supplied to Translate.
+       Reference: DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_Range>Range: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <!-- Translators: Represents an infinite range value for a drone station’s description. Reference:
+       DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <!-- Translators: Header preceding the list of work types that a drone station can perform, in its help text.
+       Reference: DefModExtension_DroneStation.cs. -->
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Work types:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <!-- Translators: Shows the effective radius of a cultivator tool in its tooltip; {0} displays the integer
+       `range` passed to Translate. Reference: CultivatorDefModExtension.cs. -->
+  <PRF_UTD_CultivatorDefModExtension_Range>Range: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <!-- Translators: Indicates how often a cultivator performs work; {0} is replaced by the integer
+       `TickFrequencyDivisor` supplied to Translate. Reference: CultivatorDefModExtension.cs. -->
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>Works every {0} ticks</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <!-- Translators: A period below one hour inside a building description, where {growth} or {period} stands;
+       {0} is the number of minutes. Use an abbreviation if the noun changes with the number. Longer periods come
+       from the game. Reference: DefDescriptionFields.cs. -->
+  <PRF_DescriptionPeriodMinutes>{0} minutes</PRF_DescriptionPeriodMinutes>
+
+  <!-- Translators: Mixed storage, placement, recipes, EMC, settings, and inspection signals. EMC is a resource
+       abbreviation; never reintroduce paperclips into EMC controls merely because a historical key name mentions
+       paperclips. -->
+  <!-- Translators: Used when a building must be placed on natural or smoothed rock; appears in placement
+       validation feedback. Reference: PlaceWorker_NaturalWall.cs. -->
+  <PRF_PlaceWorker_NaturalWall_denied>Must place in natural or smoothed rock.</PRF_PlaceWorker_NaturalWall_denied>
+
+  <!-- Translators: Toggle label for forbidding output items upon placement; appears on a checkbox in settings
+       UI. -->
+  <PRF_Toggle_ForbidOnPlacement>Forbid output</PRF_Toggle_ForbidOnPlacement>
+  <!-- Translators: Tooltip explaining the automatic forbid-on-placement feature; displayed next to the
+       corresponding toggle. -->
+  <PRF_Toggle_ForbidOnPlacementDesc>Automatically forbid items when they are placed.</PRF_Toggle_ForbidOnPlacementDesc>
+  <!-- Translators: Instructional text for rotating an input range clockwise; used as a tooltip or guide in
+       production settings tab. Reference: ITab_ProductionSettings.cs. -->
+  <PRF_SettingsITab_TipSignal_RotInputRange>Rotate the input range clockwise</PRF_SettingsITab_TipSignal_RotInputRange>
+  <!-- Translators: Command button label that drops a specific item from a conveyor belt; {0} is the item's name.
+       Format arguments: {0} = thing to drop. Reference: Building_BeltConveyor.cs. -->
+  <PRF_DropThing>Drop {0}</PRF_DropThing>
+  <!-- Translators: Error message when no valid spot can be found to place an item; {0} is the item's name.
+       Format arguments: {0} = thing to place. Reference: Building_BeltConveyor.cs. -->
+  <PRF_CouldNotPlaceThing>No valid place found to place {0}.</PRF_CouldNotPlaceThing>
+  <!-- Translators: Message shown during placement validation indicating another object blocks placement; {0} is
+       the blocking object's label. Format arguments: {0} = blocking thing. Reference: PlaceWorker_Belts.cs. -->
+  <PRFBlockedBy>Blocked by {0}</PRFBlockedBy>  <!-- Cannot be placed b/c of, etc -->
+  <!-- Some languages are RtoL, and might want "(default) {0}" -->
+  <!-- Translators: Format-only label for a default option. {0} is the localized option name. Right-to-left
+       languages may reposition the parenthetical designation; keep the name placeholder exactly once. -->
+  <PRF_Default_Tag>{0} (default)</PRF_Default_Tag>
+  <!-- Translators: Label for the Settings tab in production settings UI. Reference: ITab_ProductionSettings.cs. -->
+  <PRFSettingsTab>Settings</PRFSettingsTab>
+  <!-- Translators: Checkbox label allowing a machine to output products into any cell of a stockpile; {0} is the
+       localized text. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.OutputToStockpile>Use whole stockpile</PRF.Common.OutputToStockpile>
+  <!-- Translators: Description explaining that outputs can be placed anywhere within the chosen stockpile; shown
+       next to checkbox 197. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.OutputToStockpileDesc>Allow this machine to place products in any available cell of the destination stockpile.</PRF.Common.OutputToStockpileDesc>
+  <!-- Translators: Header text for the output settings section within production settings tabs; formatted as
+       bold HTML to separate sections. Reference: ITab_ProductionSettings.cs. -->
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Output Settings:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <!-- Translators: Header text for the processing limit section in production settings; formatted as bold HTML
+       to delineate limits. Reference: ITab_ProductionSettings.cs. -->
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Processing Limit:&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+
+
+  <!-- Translators: Fallback tooltip when a description is missing; used in UI elements that normally show
+       detailed info. Reference: ITab_AtomicReconstruction.cs. -->
+  <PRFNoDesc>No description.</PRFNoDesc>
+
+  <!-- Translators: Label for the button that changes the zone type used by production components in the settings
+       tab. Reference: ITab_ProductionSettings.cs. -->
+  <PRF_SettingsTab_RangeType_Label>Change zone type</PRF_SettingsTab_RangeType_Label>
+  <!-- Translators: Text option representing a circular area selection for power work zones. Reference:
+       CompPowerWorkSetting.cs. -->
+  <PRF_SettingsTab_RangeType_CircleRange>Circle type</PRF_SettingsTab_RangeType_CircleRange>
+  <!-- Translators: Text option representing a rectangle aligned with the component’s facing direction for power
+       work zones. Reference: CompPowerWorkSetting.cs. -->
+  <PRF_SettingsTab_RangeType_FacingRectRange>Facing rectangle</PRF_SettingsTab_RangeType_FacingRectRange>
+  <!-- Translators: Text option representing a centered square area for power work zones. Reference:
+       CompPowerWorkSetting.cs. -->
+  <PRF_SettingsTab_RangeType_RectRange>Center square</PRF_SettingsTab_RangeType_RectRange>
+
+
+
+<!-- Translators: Prefix used in item descriptions to list which recipes can mine the item, followed by a
+     newline. Reference: UpdateThingDescriptions.cs, Building_DeepQuarry.cs. -->
+<PRF_DescriptionUpdate_CanMine>Can mine:\n</PRF_DescriptionUpdate_CanMine>
+<!-- Translators: Description prefix indicating the percentage chance of obtaining an additional product from a
+     modified recipe; follows with a newline. Format arguments: {0} = additional chance percentage. Reference:
+     ModExtension_ModifyProduct.cs. -->
+<PRF_ModifyProduct_AdditionalChance>{0}% Chance for additional:\n</PRF_ModifyProduct_AdditionalChance>
+<!-- Translators: Describes the percentage chance that a product will be replaced by another during recipe
+     modification; used in tooltip for bonus yield settings. Format arguments: {0} = replacement chance
+     percentage. Reference: ModExtension_ModifyProduct.cs. -->
+<PRF_ModifyProduct_ReplaceChance>{0}% Chance to replace with:\n</PRF_ModifyProduct_ReplaceChance>
+<!-- Translators: Label for the probability field shown next to each additional yield option in the recipe
+     editor. Reference: ModExtension_ModifyProduct.cs. -->
+<PRF_ModifyProduct_Percent>Chance:</PRF_ModifyProduct_Percent>
+<!-- Translators: Title of the designator button that creates a stockpile zone for resource storage. Reference:
+     Building_ProgrammableAssembler.cs. -->
+<PRF_MakeStockpileZoneLabel>Create stockpile zone</PRF_MakeStockpileZoneLabel>
+
+
+  <!-- Translators: Inspection string showing remaining time before an unstable item disintegrates, displayed on
+       the item's info panel. Format arguments: {0} = time remaining until disintegration. Reference:
+       CompUnstable.cs. -->
+  <PRF_TimeLeftToDisintegrate>Time left until disintegrate: {0}</PRF_TimeLeftToDisintegrate>
+  <!-- Translators: Message broadcast when an unstable item has fully disintegrated; includes the item's name.
+       Format arguments: {0} = entity that has disintegrated. Reference: CompUnstable.cs. -->
+  <PRF_DisintegrationMessage>{0} has disintegrated.</PRF_DisintegrationMessage>
+  <!-- Translators: Section heading in the duplicator tab that groups deposit and withdrawal controls. Reference:
+       ITab_PaperclipDuplicator.cs. -->
+  <PRFDepositWithdraw>Deposit/Withdraw</PRFDepositWithdraw>
+  <!-- Translators: Label for the toggle button that switches between Deposit and Withdraw modes in the
+       duplicator UI. Reference: ITab_PaperclipDuplicator.cs. -->
+  <PRFDepositWithdrawMode>Mode:</PRFDepositWithdrawMode>
+  <!-- Translators: Text on the menu option to set the duplicator to Deposit mode. Reference:
+       ITab_PaperclipDuplicator.cs. -->
+  <PRFDeposit>Deposit</PRFDeposit>
+  <!-- Translators: Text on the menu option to set the duplicator to Withdraw mode. Reference:
+       ITab_PaperclipDuplicator.cs. -->
+  <PRFWithdraw>Withdraw</PRFWithdraw>
+  <!-- Translators: Label for the numeric input field where users specify how many EMC units to transfer.
+       Reference: ITab_PaperclipDuplicator.cs. -->
+  <PRFAmount>Amount</PRFAmount>
+  <!-- Translators: Error message displayed when the amount entered is not a positive integer. Reference:
+       ITab_PaperclipDuplicator.cs. -->
+  <PRFInputInvalid>Invalid input.</PRFInputInvalid>
+
+  <!-- Translators: Title used in UI lists or dialogs referring to an item produced by a machine. -->
+  <PRFOutputItems>Output item</PRFOutputItems>
+  <!-- Translators: Button label that toggles whether pawns can access a storage area. Reference:
+       PawnAccessCommand.cs. -->
+  <PRFPawnAccessLabel>Pawn access</PRFPawnAccessLabel>
+  <!-- Translators: Tooltip describing the pawn‑access toggle; identical to 292 but for clarity. Reference:
+       PawnAccessCommand.cs. -->
+  <PRFPawnAccessDesc>Pawn access</PRFPawnAccessDesc>
+  <!--Lamp colors-->
+  <!-- Translators: Gizmo label showing the current color of a light or glow, with {0} replaced by the color
+       name. Format arguments: {0} = color name. Reference: CompGlower_ColorPick_Etc.cs. -->
+  <PRF_ChangeColorGizmo>Color ({0})</PRF_ChangeColorGizmo>
+  <!-- Translators: Localized name for the warm white light color used in color pickers. Reference:
+       CompGlower_ColorPick_Etc.cs, Buildings_Cultivators.xml. -->
+  <PRF_Warm_White>warm white</PRF_Warm_White>
+  <!-- Translators: Localized name for cold white light color (unused in provided refs). -->
+  <PRF_Cool_White>cold white</PRF_Cool_White>
+  <!-- Translators: Localized name for red light color. -->
+  <PRF_Red>red</PRF_Red>
+  <!-- Translators: Localized name for blue light color. -->
+  <PRF_Blue>blue</PRF_Blue>
+  <!-- Translators: Localized name for green light color. -->
+  <PRF_Green>green</PRF_Green>
+  <!-- Translators: Localized name for cyan light color. -->
+  <PRF_Cyan>cyan</PRF_Cyan>
+  <!-- Translators: Localized name for yellow light color. -->
+  <PRF_Yellow>yellow</PRF_Yellow>
+  <!-- Translators: Localized name for magenta light color, used in the color picker UI. Reference:
+       CompGlower_ColorPick_Etc.cs, Buildings_Cultivators.xml. -->
+  <PRF_Magenta>magenta</PRF_Magenta>
+  <!-- Translators: Placeholder text indicating no color selection. -->
+  <PRF_None>none</PRF_None>
+
+  <!-- Translators: Status label displayed while the assembler searches for required ingredients; appears only if
+       bills exist and the machine is active. Reference: Building_ProgrammableAssembler.cs. -->
+  <SearchingForIngredients>Searching for ingredients...</SearchingForIngredients>
+  <!-- Translators: Warning text displayed when the assembler’s output buffer is full, preventing further
+       production until space frees up. Reference: Building_ProgrammableAssembler.cs. -->
+  <PRF_OutputBufferWarning>Output buffer full</PRF_OutputBufferWarning>
+  <!-- Translators: Label for a command that allows the player to set the direction in which produced items are
+       ejected. -->
+  <AdjustDirection_Output>Adjust output direction</AdjustDirection_Output>
+  <!-- Translators: Label displayed on the machine when it is idle and awaiting instructions; used in map labels
+       or status displays. Reference: Building_AtomicReconstructor.cs. -->
+  <AssemblerIdle>Idle</AssemblerIdle>
+  <!-- Translators: Status text shown when the assembler has no active bills to process, indicating it is waiting
+       for new instructions. Reference: Building_ProgrammableAssembler.cs. -->
+  <AssemblerNoBills>Awaiting Instructions</AssemblerNoBills>
+  <!-- Translators: Label indicating the assembler is turned off; appears when power is disabled or flicker
+       switch is off. Reference: Building_ProgrammableAssembler.cs. -->
+  <SwitchedOff>Turned Off</SwitchedOff>
+  <!-- Translators: Message shown when a programmable assembler cannot create a stockpile due to lack of free
+       cells. Reference: Building_ProgrammableAssembler.cs. -->
+  <PRF_CantCreateStockpile>Can't create Stockpile (No free Cells).</PRF_CantCreateStockpile>
+
+  <!--Mod settings-->
+  <!-- Translators: Mod name displayed in settings and other UI elements, translated as "Project RimFactory".
+       Reference: ProjectRimFactory_ModComponent.cs. -->
+  <ProjectRimFactoryModName>Project RimFactory</ProjectRimFactoryModName>
+
+  <!-- Translators: Global RimFactory mod options window. Headings, checkboxes, explanatory hover tips. Lite
+       refers to limited-feature mode/edition. Avoid lengthy checkbox labels. -->
+  <!-- Translators: Header for the PRF Lite Mode toggle section in the mod options window. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Lite_Header>Toggle PRF Lite Mode</PRF_Settings_C_Lite_Header>
+  <!-- Translators: Checkbox label indicating whether PRF Lite Mode is active; used as a button-like checkbox.
+       Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Lite_Label>PRF Lite Mode</PRF_Settings_C_Lite_Label>
+  <!-- Translators: Tooltip explaining that enabling PRF Lite Mode disables all machines while keeping logistics
+       and storage items functional, useful when pairing with other automation mods. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Lite_ToolTip>Checking this item will enable PRF Lite Mode, which will disable all machines while leaving the logistics and storage devices intact.\n\nThis is primarily for those who only want to use the logistics items with another automation mod such as VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <!-- Translators: Header for the Patches subsection in the mod options window. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Patches_Header>Patches</PRF_Settings_C_Patches_Header>
+  <!-- Translators: Tooltip describing the Advanced IO CanReach Patch: allows pawns to access DSU contents via
+       advanced IO ports even if the path is blocked; notes that it may cause performance spikes and is off by
+       default. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Toggles the Advanced IO CanReach Patch.\n\nWhen checked, the patch is active and allows pawns to reach the DSU contents using advanced IO ports even if the path to the DSU is blocked.\n\nThis patch is not active by default as it may cause spikes and is only useful in some cases.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <!-- Translators: Checkbox label toggling the Advanced IO CanReach Patch in the mod options window. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_C_Patches_Reachability_CanReach>Toggle the Advanced IO CanReach Patch</PRF_Settings_C_Patches_Reachability_CanReach>
+  
+  <!-- Translators: Header for the General Options subsection in the mod options window. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_GeneralOptions_Header>General Options</PRF_Settings_GeneralOptions_Header>
+  <!-- Translators: Tooltip for the Fuzzy item search option: shows approximate matches when no stored item name
+       contains the search text. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Show approximate matches if no stored item name contains the search text.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <!-- Translators: Checkbox label enabling fuzzy item search within DSU interfaces. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Fuzzy item search</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  
+  <!-- Translators: Tooltip explaining that a conveyor belt will automatically place a cable during construction
+       if this option is enabled. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Toggle the automatic placement of a cable when constructing a conveyor belt.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <!-- Translators: Checkbox label for auto‑placing cables with conveyor belts in the mod options window.
+       Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Auto place cable with conveyor belt</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+
+  <!-- Translators: Checkbox label in the production settings tab indicating whether machine products should be
+       forbidden upon placement by default. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.ForbidOnPlacingDefault>Forbid items on placement</PRF.Common.ForbidOnPlacingDefault>
+  <!-- Translators: Description of the ForbidOnPlacingDefault setting: when true, machine outputs are
+       automatically forbidden as soon as they are placed. Reference: ITab_ProductionSettings.cs. -->
+  <PRF.Common.ForbidOnPlacingDefaultDesc>When enabled machine products will be automatically forbidden on placement.</PRF.Common.ForbidOnPlacingDefaultDesc>
+
+  <!-- Translators: Prompt asking if the player wants to restart RimWorld to apply changed settings; appears in
+       the mod component dialog. Reference: ProjectRimFactory_ModComponent.cs. -->
+  <PRF.Settings.RequireReboot>Restart RimWorld to apply these settings?</PRF.Settings.RequireReboot>
+  <!-- Translators: Label for a button that opens a float menu to select an option from an enumeration or list
+       within the mod options UI. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <PRF.Settings.Select>Select</PRF.Settings.Select>
+  <!-- Translators: Large‑size warning message displayed when any setting change requires a game restart, styled
+       with red color and bold italics. -->
+  <PRF.Settings.TopMessage><![CDATA[<size=20>Any setting changes will <b><i><color=red>require a restart</color></i></b></size>]]></PRF.Settings.TopMessage>
+  <!-- Translators: Message indicating that closing the settings menu will automatically restart RimWorld if
+       changes were made. -->
+  <PRF.Settings.restartMessage>Any changes will cause RimWorld to automatically restart on closing this menu.</PRF.Settings.restartMessage>
+  <!-- Translators: Section title for assembler-related settings in the mod options window. -->
+  <PRF.Settings.AssemblerMessage>Assembler Settings</PRF.Settings.AssemblerMessage>
+  <!-- Translators: Section title for miscellaneous or other settings in the mod options window. -->
+  <PRF.Settings.OtherMessage>Other Settings</PRF.Settings.OtherMessage>
+  <!-- Translators: Section title for storage-related settings in the mod options window. -->
+  <PRF.Settings.StorageMessage>Storage Settings</PRF.Settings.StorageMessage>
+
+  <!-- Translators: Label for a toggle that hides the Help button on PRF machine command bars. -->
+  <PRF.Settings.TurnOffHelpButton.Label>Disable "Help" button</PRF.Settings.TurnOffHelpButton.Label>
+  <!-- Translators: Description explaining that disabling the Help button removes it from the command bar of PRF
+       machines. -->
+  <PRF.Settings.TurnOffHelpButton.Desc>Enable this to hide the Help button in the command bar of PRF machines.</PRF.Settings.TurnOffHelpButton.Desc>
+
+  <!-- Translators: Label for enabling a pulse glower visual effect on certain PRF elements; appears as a
+       checkbox in settings. -->
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>Enable pulse glower effect</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+  <!-- Translators: Description confirming that the pulse glower effect is enabled when this option is checked. -->
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Enable pulse glower effect</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+
+  <!-- Translators: Checkbox disabling the texture swap effect that changes building textures when active. -->
+  <PRF.Settings.TurnOffSwapTexture.Label>Disable texture swap effect</PRF.Settings.TurnOffSwapTexture.Label>
+  <!-- Translators: Tooltip explaining that dynamic texture switching to a "working" state is turned off. -->
+  <PRF.Settings.TurnOffSwapTexture.Desc>Disables dynamic switching of building textures to a "working" state when they're in use.</PRF.Settings.TurnOffSwapTexture.Desc>
+
+  <!-- Translators: Checkbox turning off status labels displayed over machines during operation. -->
+  <PRF.Settings.TurnOffDrawStatus.Label>Disable working status label</PRF.Settings.TurnOffDrawStatus.Label>
+  <!-- Translators: Tooltip describing removal of written status overlays on working machines. -->
+  <PRF.Settings.TurnOffDrawStatus.Desc>Disables the written labels that appear over a machine announcing its status.</PRF.Settings.TurnOffDrawStatus.Desc>
+
+  <!-- Translators: Checkbox disabling audiovisual effects for recipes, such as sounds and particle animations. -->
+  <PRF.Settings.TurnOffDoEffect.Label>Disable audiovisual effects for recipes</PRF.Settings.TurnOffDoEffect.Label>
+  <!-- Translators: Tooltip detailing the suppression of recipe-related audio and visual cues while machines
+       work. -->
+  <PRF.Settings.TurnOffDoEffect.Desc>Disables sounds and drawings of things like animated food particles over machines while working.</PRF.Settings.TurnOffDoEffect.Desc>
+
+  <!-- Translators: Checkbox enabling storage buildings to accept any item by default, overriding preset filters. -->
+  <PRF.Settings.TurnOffStorageDefault.Label>Disable default storage settings</PRF.Settings.TurnOffStorageDefault.Label>
+  <!-- Translators: Tooltip explaining that crates and similar structures will no longer restrict items unless
+       manually set. -->
+  <PRF.Settings.TurnOffStorageDefault.Desc>Enable this to let crates and other storage buildings accept any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
+
+  <!-- Translators: Checkbox keeping stored items when a digital storage unit (DSU) is manually deconstructed. -->
+  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing the DSU</PRF.Settings.TurnOffDsuDestroy.Label>
+  <!-- Translators: Tooltip indicating that deconstructing the DSU will drop its contents instead of discarding
+       them. -->
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you manually deconstruct the digital storage unit.</PRF.Settings.TurnOffDsuDestroy.Desc>
+
+  <!-- Translators: Checkbox enabling an override slider for DSU storage limits on the right side of the UI. -->
+  <PRF.Settings.DsuLimit.Label>Override DSU storage limit</PRF.Settings.DsuLimit.Label>
+  <!-- Translators: Tooltip noting that checking this reveals the DSU limit adjustment slider. -->
+  <PRF.Settings.DsuLimit.Desc>Check this to enable the override slider on the right.</PRF.Settings.DsuLimit.Desc>
+
+  <!-- Translators: Checkbox enabling an override slider for the recipe database range on the right side of the
+       UI. -->
+  <PRF.Settings.recipeDB.Label>Override range for recipe database</PRF.Settings.recipeDB.Label>
+  <!-- Translators: Tooltip stating that activating this shows the recipe database range slider. -->
+  <PRF.Settings.recipeDB.Desc>Check this to enable the override slider on the right.</PRF.Settings.recipeDB.Desc>
+
+  <!-- Translators: Checkbox disabling infestation visuals for tier 1 and 2 automated miners. -->
+  <PRF.Settings.TurnOffInfestation.Label>Disable infestation for T1/T2 miners</PRF.Settings.TurnOffInfestation.Label>
+  <!-- Translators: Tooltip warning that removing infestations may unbalance gameplay by allowing many miners to
+       operate simultaneously without visual limits. -->
+  <PRF.Settings.TurnOffInfestation.Desc>Stops tier 1 and 2 automated miners from drawing insectoid infestations.\n\nCould be unbalanced, since this is the only real limit on your ability to run fifty of them at a time.</PRF.Settings.TurnOffInfestation.Desc>
+
+  <!-- Translators: Checkbox allowing all miner tiers to mine any ore type, ignoring original restrictions. -->
+  <PRF.Settings.TurnOffMinerNerf.Label>Miners can mine all ore types</PRF.Settings.TurnOffMinerNerf.Label>
+  <!-- Translators: Tooltip explaining the potential imbalance of unlimited ore mining across all tiers. -->
+  <PRF.Settings.TurnOffMinerNerf.Desc>All tiers of miners can now mine any ore, ignoring any limits defined for them.\n\nCould be unbalanced, since you can dig up an infinite amount of whatever you want so long as it's defined as an ore.</PRF.Settings.TurnOffMinerNerf.Desc>
+
+  <!-- Translators: Checkbox disabling certain menu groupings or dropdowns in the architect interface. -->
+  <PRF.Settings.TurnOffGrouping.Label>Disable some of the menu grouping/dropdown</PRF.Settings.TurnOffGrouping.Label>
+  <!-- Translators: Tooltip noting limited effects but that grouped items will appear as separate entries when
+       enabled. -->
+  <PRF.Settings.TurnOffGrouping.Desc>Limited effects right now, but it makes a few of the grouped-up architect menu items unstack into separate entries.</PRF.Settings.TurnOffGrouping.Desc>
+
+  <!-- Translators: Checkbox removing fuel consumption for tier 1 furnaces, making them free to use. -->
+  <PRF.Settings.TurnOffFurnacefuel.Label>Disable fuel use on T1 furnace</PRF.Settings.TurnOffFurnacefuel.Label>
+  <!-- Translators: Tooltip confirming that tier 1 furnaces no longer require fuel after this setting is applied. -->
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Makes the tier 1 furnace free to use.</PRF.Settings.TurnOffFurnacefuel.Desc>
+
+  <!-- Translators: Checkbox disabling the natural generation of coal in the game world. -->
+  <PRF.Settings.TurnOffCoalGen.Label>Disable natural coal generation</PRF.Settings.TurnOffCoalGen.Label>
+  <!-- Translators: Tooltip reiterating that natural coal production will be turned off. -->
+  <PRF.Settings.TurnOffCoalGen.Desc>Disable natural coal generation.</PRF.Settings.TurnOffCoalGen.Desc>
+
+  <!-- Translators: Checkbox for including cold storage contents in colony wealth calculation; appears in
+       settings panel. -->
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Include cold storage in the colony wealth calculation</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <!-- Translators: Tooltip describing that enabling the checkbox adds cold‑stored items to wealth totals. -->
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Enable to include items kept in cold storage when the game calculates colony wealth.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+
+  <!-- Translators: Machine group manager window and contextual menus. Group means a named settings-sharing set.
+       Device/machine is a physical building. Profile is a saved set of settings. Use concise labels. -->
+  <!-- Translators: Title of the machine group management window. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Title>Machine groups</RFE_Group_Title>
+  <!-- Translators: Label for selecting a machine type; used in a dropdown button. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_Group_Type>Machine type</RFE_Group_Type>
+  <!-- Translators: Header showing how many groups exist on the current map. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Groups>Groups on this map</RFE_Group_Groups>
+  <!-- Translators: Displays counts of devices and jobs within a group or candidate; appears under each list
+       entry as "{0} devices · {1} jobs" where {0} is device count and {1} is job count. Reference:
+       GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_GroupCounts>{0} devices · {1} jobs</RFE_Group_GroupCounts>
+  <!-- Translators: Button to create a new machine group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_NewGroup>New group</RFE_Group_NewGroup>
+  <!-- Translators: Bottom sidebar button opening the list of machines not assigned to any production group.
+       Placeholder {0} is their count. The button is at most 202 logical pixels wide and can be narrower on
+       compact screens. Use a compact equivalent of "Without group ({0})" if needed. See MachineGroupWindow.cs. -->
+  <RFE_Group_FreeCount>Ungrouped machines ({0})</RFE_Group_FreeCount>
+  <!-- Translators: Metric label used in the device‑job comparison view. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Devices>Devices</RFE_Group_Devices>
+  <!-- Translators: Tab header showing the number of devices in the selected group; toggles between jobs and
+       members views. Placeholder {0} is the device count for that group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_DevicesCount>Devices ({0})</RFE_Group_DevicesCount>
+  <!-- Translators: Button that opens the add‑devices page for a group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_AddDevices>Add devices</RFE_Group_AddDevices>
+  <!-- Translators: Button that initiates merging of multiple groups into one. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_MergeGroups>Merge groups</RFE_Group_MergeGroups>
+  <!-- Translators: Button to open the manage‑group dialog, where name and settings can be edited. Reference:
+       MachineGroupWindow.cs, SettingsCommands.cs. -->
+  <RFE_Group_Manage>Manage</RFE_Group_Manage>
+  <!-- Translators: Toggle button that pauses or resumes all machines in the selected group. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_Group_Pause>Pause group</RFE_Group_Pause>
+  <!-- Translators: Same toggle as 492; label changes when the group is paused. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Resume>Resume group</RFE_Group_Resume>
+  <!-- Translators: Tab header for viewing jobs assigned to a group. Reference: GroupChangeWindow.cs,
+       MachineGroupWindow.cs. -->
+  <RFE_Group_Jobs>Jobs</RFE_Group_Jobs>
+  <!-- Translators: Metric showing how many devices are actively working on jobs within the group. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_Group_WorkingDevices>Devices working</RFE_Group_WorkingDevices>
+  <!-- Translators: Metric indicating the number of active cycles (jobs currently running) in the group.
+       Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_StartedCycles>Active cycles</RFE_Group_StartedCycles>
+  <!-- Translators: Header for the shared job queue section of the group window. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_Group_Queue>Shared job queue</RFE_Group_Queue>
+  <!-- Translators: Toggle button that switches between shared and individual repeat modes for a group’s jobs.
+       Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Shared>Shared repeats</RFE_Group_Shared>
+  <!-- Translators: Same toggle as 498; label shows the alternative mode when selected. Reference:
+       GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Individual>Individual repeats</RFE_Group_Individual>
+  <!-- Translators: Message displayed in the job queue view when no jobs are queued. Reference:
+       GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_EmptyQueue>The queue is empty.</RFE_Group_EmptyQueue>
+  <!-- Translators: Button to add a new recipe/job to the group's shared queue. Reference: MachineGroupWindow.cs. -->
+  <!-- Translators: Button at the bottom right of the shared queue, 200 logical UI pixels wide and prefixed with a plus sign. Keep the action label brief. -->
+  <RFE_Group_AddJob>Add job</RFE_Group_AddJob>
+  <!-- Translators: Tooltip explaining that changes affect all group members. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_QueueTip>Changes apply to all group members.</RFE_Group_QueueTip>
+  <!-- Translators: Label showing the priority position of a job within the queue; placeholder {0} is the 1‑based
+       index of the job. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Position>Priority {0}</RFE_Group_Position>
+  <!-- Translators: Displays how many instances of a recipe are currently running in the group. Format arguments:
+       {0} = running count. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_RunningCount>Running: {0}</RFE_Group_RunningCount>
+  <!-- Translators: Displays how many machines in the group can run a recipe out of the total available; used as
+       a status label in the group change window. Format arguments: {0} = available machines, {1} = total group
+       members. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_AvailableCount>Available on {0}/{1}</RFE_Group_AvailableCount>
+  <!-- Translators: Button that opens the job configuration dialog for a selected machine within a group; appears
+       in the context menu and group change UI. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Configure>Configure job</RFE_Group_Configure>
+  <!-- Translators: Context‑menu option to remove a job from a group's queue; triggers a confirmation dialog
+       before deletion. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_DeleteJob>Remove job</RFE_Group_DeleteJob>
+  <!-- Translators: Confirmation message shown when removing a job, warning that current cycles will finish
+       before removal. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_ConfirmDeleteJob>Remove this job from the group queue? Running cycles will finish.</RFE_Group_ConfirmDeleteJob>
+  <!-- Translators: Tooltip or label indicating no recipes are available for selection when adding jobs to a
+       group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_NoRecipes>No recipes are currently available.</RFE_Group_NoRecipes>
+  <!-- Translators: Header label for the list of devices belonging to a group in the machine group window.
+       Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_MemberList>Group devices</RFE_Group_MemberList>
+  <!-- Translators: Button that selects all machines on the map that belong to the current group; used in the
+       group member list UI. Reference: MachineGroupWindow.cs. -->
+  <!-- Translators: Button selecting every device of the group on the map. The button is 194 logical UI pixels wide. -->
+  <RFE_Group_SelectMap>Select all on map</RFE_Group_SelectMap>
+  <!-- Translators: Status line showing how many devices are currently selected for an action such as transfer or
+       leave; appears at the bottom of the group window. Format arguments: {0} = selected member count.
+       Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Selected>Selected: {0}</RFE_Group_Selected>
+  <!-- Translators: Label and button text for transferring selected devices into a group; part of the transfer
+       panel in the group window. Reference: MachineGroupWindow.cs. -->
+  <!-- Translators: Button for transferring selected devices to another group. The member-list footer allocates 140 logical UI pixels. -->
+  <RFE_Group_Transfer>Transfer devices</RFE_Group_Transfer>
+  <!-- Translators: Button label for removing selected devices from their current group; used alongside transfer
+       controls. Reference: MachineGroupWindow.cs. -->
+  <!-- Translators: Button for removing selected devices from the group. The member-list footer allocates 140 logical UI pixels. -->
+  <RFE_Group_Leave>Remove devices</RFE_Group_Leave>
+  <!-- Translators: Small button that centers the camera on a specific machine within a group; appears next to
+       each device entry. Reference: MachineGroupWindow.cs. -->
+  <!-- Translators: Button that jumps the camera to an individual machine. The button is 94 logical UI pixels wide, so use a short verb. -->
+  <RFE_Group_Locate>Locate</RFE_Group_Locate>
+  <!-- Translators: Status string indicating a machine is actively working on its assigned job; shown beside
+       machine entries when powered and running. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Working>Working</RFE_Group_Working>
+  <!-- Translators: Status string for machines waiting for input or resources before starting work; displayed
+       when powered but idle. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Waiting>Waiting</RFE_Group_Waiting>
+  <!-- Translators: Status string for machines that are powered off or have no power; used in the machine status
+       column. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Off>No power</RFE_Group_Off>
+  <!-- Translators: Label indicating a machine has not been installed into the game world yet; shown when the
+       machine is unspawned. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Uninstalled>Uninstalled</RFE_Group_Uninstalled>
+  <!-- Translators: Header showing how many jobs (recipes) are assigned to a group or machine; appears in the job
+       summary section. Format arguments: {0} = jobs count. Reference: GroupChangeWindow.cs,
+       MachineGroupWindow.cs. -->
+  <RFE_Group_JobsCount>Jobs: {0}</RFE_Group_JobsCount>
+  <!-- Translators: Title for the list of machines that are currently not part of any group; used on the free
+       devices page. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_FreeDevices>Ungrouped machines</RFE_Group_FreeDevices>
+  <!-- Translators: Label for the text field where users enter or edit a group's name; appears in both creation
+       and editing dialogs. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Name>Name</RFE_Group_Name>
+  <!-- Translators: Message shown when there are no compatible free machines available to add to a group;
+       displayed in the free devices list. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_NoFree>No compatible free devices.</RFE_Group_NoFree>
+  <!-- Translators: Button label that initiates creating a new group from selected free machines; used on the
+       free devices page. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Join>Join group</RFE_Group_Join>
+  <!-- Translators: Primary action button for progressing through the group setup workflow (e.g., continue after
+       naming or selecting jobs). Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Continue>Continue</RFE_Group_Continue>
+  <!-- Translators: Navigation button that returns to the previous step or cancels the current operation in the
+       group configuration flow. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Back>Back</RFE_Group_Back>
+  <!-- Translators: Header label indicating the user is joining an existing group; appears on the join‑existing
+       page of the group window. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_JoinExisting>Join existing group</RFE_Group_JoinExisting>
+  <!-- Translators: Label shown next to a candidate group when it is adjacent to the current selection; used to
+       highlight proximity in the join list. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Adjacent>Adjacent group</RFE_Group_Adjacent>
+  <!-- Translators: Button label for merging groups; tooltip explains that only whole groups are selectable and
+       queues will be compared before merge. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_MergeTip>Select complete groups. Their queues will be compared before applying the merge.</RFE_Group_MergeTip>
+  <!-- Translators: Label indicating the target group when moving or merging; shows current destination or
+       prompts creation of a new group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Destination>Destination group</RFE_Group_Destination>
+  <!-- Translators: Header in change window showing job queue comparison step; used during allocation,
+       reconciliation, or review phases. Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_Group_Compare>Compare job queues</RFE_Group_Compare>
+  <!-- Translators: Tooltip for transfer action; explains that only selected members move while others stay in
+       original group. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_TransferTip>Select a destination. Other group members will remain in their original group.</RFE_Group_TransferTip>
+  <!-- Translators: Button to split selected machines into a brand‑new group; appears after selecting members.
+       Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_SplitNew>Create separate group</RFE_Group_SplitNew>
+  <!-- Translators: Save button in group editor; enabled when the proposed name is valid and not duplicate.
+       Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Save>Save</RFE_Group_Save>
+  <!-- Translators: Section header warning about dissolving a group; styled as danger to indicate irreversible
+       action. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Dissolve>Dissolve group</RFE_Group_Dissolve>
+  <!-- Translators: Tooltip for dissolve: informs that members become independent and remaining jobs must be
+       allocated first. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_DissolveTip>Members will become independent. Allocate the remaining jobs before applying.</RFE_Group_DissolveTip>
+  <!-- Translators: Confirmation dialog asking whether to delete an empty group and its saved queue after
+       dissolution. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_ConfirmEmptyDissolve>Remove the empty group and its saved queue?</RFE_Group_ConfirmEmptyDissolve>
+  <!-- Translators: Step title in change workflow when allocating remaining work to machines. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Allocation>Allocate remaining work</RFE_Group_Allocation>
+  <!-- Translators: Step title in change workflow when reviewing the final allocation result. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Review>Review result</RFE_Group_Review>
+  <!-- Translators: Summary line showing number of source queues and devices involved in a plan; used in header
+       of change window. Format arguments: {0} = source count, {1} = device count. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_PlanSummary>Sources: {0} · devices: {1}</RFE_Group_PlanSummary>
+  <!-- Translators: Label for the panel listing source job queues during comparison or allocation. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Sources>Source queues</RFE_Group_Sources>
+  <!-- Translators: Status text indicating how many machines from a source are moving versus total, plus note if
+       only part of group is included. Format arguments: {0} = moving source machines, {1} = original group size.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_PartOfGroup>Moving {0} of {1}</RFE_Group_PartOfGroup>
+  <!-- Translators: Tooltip explaining that unstarted cycles can be transferred while started ones stay with
+       their devices; remaining quota remains in original group. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_AllocationTip>Choose the unstarted cycles to transfer. Started cycles follow their devices; the remaining quota stays in the original group.</RFE_Group_AllocationTip>
+  <!-- Translators: Display showing count of unstarted jobs available for transfer from a source queue. Format
+       arguments: {0} = unstarted available count. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_FutureAvailable>Unstarted available: {0}</RFE_Group_FutureAvailable>
+  <!-- Translators: Label indicating how many running (started) cycles are being moved from a source queue.
+       Format arguments: {0} = started cycles moving count. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_MovingRunning>Started cycles moving: {0}</RFE_Group_MovingRunning>
+  <!-- Translators: Summary of analysis results: total resulting jobs and number of configuration conflicts
+       detected. Format arguments: {0} = number of resulting jobs, {1} = number of differing configurations.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_AnalysisSummary>Resulting jobs: {0} · differing configurations: {1}</RFE_Group_AnalysisSummary>
+  <!-- Translators: Status label for a job that is unique to the destination; styled as 'New job'. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Unique>New job</RFE_Group_Unique>
+  <!-- Translators: Status label for a job that matches an existing one in the destination; styled as 'Match'.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Equivalent>Match</RFE_Group_Equivalent>
+  <!-- Translators: Status label for a job with differing settings from the destination; styled as 'Different
+       settings'. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Conflict>Different settings</RFE_Group_Conflict>
+  <!-- Translators: Label indicating jobs that are excluded from the transfer decision; shows count or details.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Excluded>Excluded</RFE_Group_Excluded>
+  <!-- Translators: Option text to keep variants separate when deciding how to handle duplicate jobs during
+       transfer. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_KeepSeparate>Keep separate variants</RFE_Group_KeepSeparate>
+  <!-- Translators: Option text to use a specific source machine's configuration for a job during transfer
+       decisions. Format arguments: {0} = name of the source machine. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_UseSource>Use {0}</RFE_Group_UseSource>
+  <!-- Translators: Button or menu option selecting the maximum value for a job queue; used in group change
+       window. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Maximum>Maximum value</RFE_Group_Maximum>
+  <!-- Translators: Option allowing user to specify a custom numeric limit instead of default maximum. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Custom>Custom value</RFE_Group_Custom>
+  <!-- Translators: Menu entry that excludes future runs of selected source jobs from the plan. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Exclude>Exclude future runs</RFE_Group_Exclude>
+  <!-- Translators: Label indicating the chosen action keeps the current job unchanged during planning.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Keep>Keep job</RFE_Group_Keep>
+  <!-- Translators: Action summing remaining quotas across devices for the selected job type. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Sum>Sum remaining quotas</RFE_Group_Sum>
+  <!-- Translators: Sets an upper bound on stock target quantity for a job in the group plan. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_MaxStock>Maximum stock target</RFE_Group_MaxStock>
+  <!-- Translators: Option to merge identical jobs into one to reduce redundancy. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Collapse>Merge identical jobs</RFE_Group_Collapse>
+  <!-- Translators: Button toggling comparison of parameter differences between two job configurations.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_CompareParameters>Compare parameters</RFE_Group_CompareParameters>
+  <!-- Translators: Toggle showing only differing fields when comparing job parameters; otherwise show all
+       fields. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Differences>Show differences</RFE_Group_Differences>
+  <!-- Translators: Switch to display every field during parameter comparison, not just differences. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_AllFields>Show all fields</RFE_Group_AllFields>
+  <!-- Translators: Summary line in the plan view showing booked active cycles and how many will finish
+       separately. Format arguments: {0} = number of booked active cycles, {1} = number of cycles finishing
+       separately. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_ActiveSummary>Booked active cycles: {0} · finish separately: {1}</RFE_Group_ActiveSummary>
+  <!-- Translators: Header for a section displaying detailed results of the group change calculation. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_ResultDetails>Result details</RFE_Group_ResultDetails>
+  <!-- Translators: Label for numeric input specifying quantity of items to process or allocate. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Quantity>Quantity</RFE_Group_Quantity>
+  <!-- Translators: Displays per-device remaining repeat count for individual job allocations. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_IndividualAllocation>Per-device remaining repeats</RFE_Group_IndividualAllocation>
+  <!-- Translators: Button that cancels the current step in the allocation/reconciliation workflow; otherwise
+       acts as back button. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_Cancel>Cancel</RFE_Group_Cancel>
+  <!-- Translators: Status line indicating how many source jobs were excluded from future queueing, with color
+       coding based on validity. Format arguments: {0} = count of excluded source job records. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_ExcludedCount>Source jobs excluded: {0}</RFE_Group_ExcludedCount>
+  <!-- Translators: Message confirming that active cycles will finish when excluding jobs; used in confirmation
+       dialog. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_PreserveCycles>Active cycles will finish.</RFE_Group_PreserveCycles>
+  <!-- Translators: Primary action button applying all planned changes to the group configuration. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_Group_Apply>Apply changes</RFE_Group_Apply>
+  <!-- Translators: Confirmation prompt asking whether to exclude a number of source job records from future
+       queues, noting current cycles will complete. Format arguments: {0} = count of excluded source job records.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_ConfirmExcluded>Exclude {0} source job records from the future queue? Current cycles will finish.</RFE_Group_ConfirmExcluded>
+  <!-- Translators: Alert informing user that device or job changes require reopening comparison to refresh plan.
+       Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_PlanChanged>The devices or their jobs changed. Reopen the comparison to refresh the plan.</RFE_Group_PlanChanged>
+  <!-- Translators: Label representing the entire map as a storage group in the UI; used when no specific storage
+       is selected. Reference: GroupUi.cs. -->
+  <RFE_Group_WholeMap>Whole map</RFE_Group_WholeMap>
+  <!-- Translators: Header for repeat mode setting in the group UI, showing how jobs are repeated across devices.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_Mode>Repeat mode</RFE_Group_Mode>
+  <!-- Translators: Display of allowed ingredient types for a recipe within the group configuration. Reference:
+       GroupUi.cs. -->
+  <RFE_Group_Ingredients>Allowed ingredients</RFE_Group_Ingredients>
+  <!-- Translators: Shows permitted quality levels for ingredients in a job filter. Reference: GroupUi.cs. -->
+  <RFE_Group_IngredientQuality>Ingredient quality</RFE_Group_IngredientQuality>
+  <!-- Translators: Ingredient condition shown in the group settings panel, indicating allowed quality levels,
+       hit‑point percentages and mental break chance. Reference: GroupUi.cs. -->
+  <RFE_Group_Condition>Ingredient condition</RFE_Group_Condition>
+  <!-- Translators: Special filters list for a job, combining any special ThingFilterDef labels and the
+       ingredient search radius. Reference: GroupUi.cs. -->
+  <RFE_Group_SpecialFilters>Special filters</RFE_Group_SpecialFilters>
+  <!-- Translators: Search radius value displayed next to other job parameters; formatted with one decimal place.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_SearchRadius>Search radius</RFE_Group_SearchRadius>
+  <!-- Translators: Worker restriction string showing allowed pawn type (or Any) and skill range, plus slave/mech
+       rules in the same line. Reference: GroupUi.cs. -->
+  <RFE_Group_Worker>Worker restriction</RFE_Group_Worker>
+  <!-- Translators: Placeholder for 'Any' worker type when no specific restriction is set. Reference: GroupUi.cs. -->
+  <RFE_Group_AnyWorker>Any</RFE_Group_AnyWorker>
+  <!-- Translators: Job suspended status indicator, toggled by the bill's suspended flag. Reference: GroupUi.cs. -->
+  <RFE_Group_Paused>Job suspended</RFE_Group_Paused>
+  <!-- Translators: Yes/No toggle used for boolean fields such as paused state or inclusion flags. Reference:
+       GroupUi.cs. -->
+  <RFE_Group_Yes>Yes</RFE_Group_Yes>
+  <!-- Translators: See 583 – No option for booleans in group settings. Reference: GroupUi.cs. -->
+  <RFE_Group_No>No</RFE_Group_No>
+  <!-- Translators: Style field showing selected style label, global style value and variant index; appears in
+       job details panel. Reference: GroupUi.cs. -->
+  <RFE_Group_Style>Style</RFE_Group_Style>
+  <!-- Translators: Default style placeholder when no specific style is chosen. Reference: GroupUi.cs. -->
+  <RFE_Group_Default>Default</RFE_Group_Default>
+  <!-- Translators: Product output section header in the group UI, summarizing store mode and stockpile name.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_Output>Product output</RFE_Group_Output>
+  <!-- Translators: Count stockpile sub‑header indicating which stockpile is counted for product placement.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_CountStock>Count stockpile</RFE_Group_CountStock>
+  <!-- Translators: Combined display of product quality range and hit‑point range for a job's output items.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_ProductQuality>Product quality and condition</RFE_Group_ProductQuality>
+  <!-- Translators: Stock policy line showing whether production pauses when satisfied and the unpause trigger.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_StockPolicy>Stock policy</RFE_Group_StockPolicy>
+  <!-- Translators: Boolean flag in stock policy: pause production once desired stock level is reached.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_PauseSatisfied>Pause when satisfied</RFE_Group_PauseSatisfied>
+  <!-- Translators: Product rules section header, listing inclusion criteria for equipped, tainted and allowed
+       materials. Reference: GroupUi.cs. -->
+  <RFE_Group_ProductRules>Product rules</RFE_Group_ProductRules>
+  <!-- Translators: Equipped rule – whether only equipped items are considered for output. Reference: GroupUi.cs. -->
+  <RFE_Group_Equipped>Equipped</RFE_Group_Equipped>
+  <!-- Translators: Tainted rule – whether tainted items are included in the product list. Reference: GroupUi.cs. -->
+  <RFE_Group_Tainted>Tainted</RFE_Group_Tainted>
+  <!-- Translators: Allowed materials rule – restricts output to specified material types. Reference: GroupUi.cs. -->
+  <RFE_Group_AllowedStuff>Allowed materials only</RFE_Group_AllowedStuff>
+  <!-- Translators: Broken status indicator for a machine; shown when its CompBreakdownable reports
+       BrokenDown=true. Reference: MachineGroupWindow.cs. -->
+  <RFE_Group_Broken>Broken down</RFE_Group_Broken>
+  <!-- Translators: Job name field displaying the bill's label in the group UI. Reference: GroupUi.cs. -->
+  <RFE_Group_JobName>Job name</RFE_Group_JobName>
+  <!-- Translators: Mental break chance value displayed alongside condition parameters for a job. Reference:
+       GroupUi.cs. -->
+  <RFE_Group_MentalBreakChance>Mental break chance</RFE_Group_MentalBreakChance>
+  <!-- Translators: Worker type restrictions line, combining slave/mech/no‑mech flags and paused status.
+       Reference: GroupUi.cs. -->
+  <RFE_Group_WorkerRules>Worker type restrictions</RFE_Group_WorkerRules>
+  <!-- Translators: Slave‑only restriction flag shown in the worker rules section of a job. Reference:
+       GroupUi.cs. -->
+  <RFE_Group_Slaves>Slaves only</RFE_Group_Slaves>
+  <!-- Translators: Label for a setting that restricts the group to mechs only; appears in a tooltip or status
+       line within the machine group UI. Reference: GroupUi.cs. -->
+  <RFE_Group_Mechs>Mechs only</RFE_Group_Mechs>
+  <!-- Translators: Label indicating the group accepts only non-mech workers; used similarly to 601. Reference:
+       GroupUi.cs. -->
+  <RFE_Group_NoMechs>Non-mechs only</RFE_Group_NoMechs>
+  <!-- Translators: Describes the style configuration of a group, showing whether it uses a global style or a
+       specific variant; shown in a status bar or tooltip. Reference: GroupUi.cs. -->
+  <RFE_Group_GlobalStyle>Global style</RFE_Group_GlobalStyle>
+  <!-- Translators: Specifies which graphic variant is applied to the group; appears alongside style info in the
+       UI. Reference: GroupUi.cs. -->
+  <RFE_Group_Variant>Graphic variant</RFE_Group_Variant>
+  <!-- Translators: Shows the precept (behavior rule) assigned to the group; displayed in tooltips or status
+       lines. Reference: GroupUi.cs. -->
+  <RFE_Group_Precept>Precept</RFE_Group_Precept>
+  <!-- Translators: Displays the xenogerm (biological modifier) linked to the group; used in tooltips or status
+       displays. Reference: GroupUi.cs. -->
+  <!-- Translators: Field in the production-bill comparison panel. It refers to the Biotech xenogerm item specified by the bill, and the value is the selected xenogerm name or Default. Use the exact local vanilla Biotech term if one exists. -->
+  <RFE_Group_Xenogerm>Xenogerm</RFE_Group_Xenogerm>
+  <!-- Translators: Button label that resets any invalid stockpile links for a machine group; appears on the
+       change window as a danger button. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_ClearInvalidLinks>Reset invalid stock links</RFE_Group_ClearInvalidLinks>
+  <!-- Translators: Tooltip or status message prompting the user to resolve unavailable stockpile links before
+       applying changes; shown when links are invalid or excluded items exist. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_InvalidLinks>Resolve unavailable stockpile links before applying.</RFE_Group_InvalidLinks>
+  <!-- Translators: Error message displayed when attempting to apply a group change fails; shown in a popup
+       dialog after an unsuccessful operation. Reference: GroupChangeWindow.cs. -->
+  <RFE_Group_ApplyFailed>The group change could not be applied.</RFE_Group_ApplyFailed>
+
+  <!-- Translators: Copy/paste settings, shared group and local overrides, processing/output limits. A buffer is
+       temporary product holding. Keep labels short; text ending Tip is normally hover explanation. -->
+  <!-- Translators: Button label for copying machine settings; appears in a dialog listing the snapshot name.
+       Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Copy>Copy settings</RFE_MachineSettings_Copy>
+  <!-- Translators: Tooltip explaining that all portable settings are copied, with right‑click offering selective
+       copy options. -->
+  <RFE_MachineSettings_CopyTip>Copy all portable settings. Right-click to choose which settings to copy.</RFE_MachineSettings_CopyTip>
+  <!-- Translators: Button label for pasting previously copied machine settings into selected machines.
+       Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Paste>Paste settings</RFE_MachineSettings_Paste>
+  <!-- Translators: Tooltip describing paste action: applies copied settings to chosen machines, right‑click
+       allows section selection or bill appending. -->
+  <RFE_MachineSettings_PasteTip>Apply the copied settings to the selected machines. Right-click to choose sections or append bills.</RFE_MachineSettings_PasteTip>
+  <!-- Translators: Tab or group name indicating a shared bill queue for similar machines. -->
+  <RFE_MachineSettings_Group>Bill group</RFE_MachineSettings_Group>
+  <!-- Translators: Tooltip clarifying that the group manages a common bill queue among same‑type machines. -->
+  <RFE_MachineSettings_GroupTip>Manage a shared bill queue for machines of the same type.</RFE_MachineSettings_GroupTip>
+  <!-- Translators: Display format for a group's name and member count; used in list entries and tooltips. Format
+       arguments: {0} = group name, {1} = member count. Reference: MachineGroupWindow.cs, SettingsCommands.cs. -->
+  <RFE_MachineSettings_GroupName>{0} ({1})</RFE_MachineSettings_GroupName>
+  <!-- Translators: Clipboard status line showing the snapshot label and included sections; appears when a buffer
+       exists. Format arguments: {0} = clipboard label, {1} = comma‑separated list of section names. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_Buffer>Clipboard: {0} — {1}</RFE_MachineSettings_Buffer>
+  <!-- Translators: Message shown when no machine settings have been copied yet; disables copy/paste actions.
+       Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Empty>No machine settings have been copied.</RFE_MachineSettings_Empty>
+  <!-- Translators: Menu option to open an advanced settings selector; triggers a float menu for detailed
+       configuration. Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Advanced>Choose settings...</RFE_MachineSettings_Advanced>
+  <!-- Translators: Option text indicating that only the chosen section will be applied or copied. Format
+       arguments: {0} = name of the chosen section. Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Only>Only: {0}</RFE_MachineSettings_Only>
+  <!-- Translators: Error message when attempting to copy from a source lacking the requested section. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_NoSettings>The selected source does not have this section.</RFE_MachineSettings_NoSettings>
+  <!-- Translators: Button label for opening group management UI; appears in group control panels and context
+       menus. Reference: MachineGroupWindow.cs, SettingsCommands.cs. -->
+  <RFE_MachineSettings_Manage>Manage group…</RFE_MachineSettings_Manage>
+  <!-- Translators: Placeholder {0} displays the snapshot name from which settings were copied. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_Copied>Copied settings from {0}.</RFE_MachineSettings_Copied>
+  <!-- Translators: Placeholder {0} shows the count of machines that received the pasted settings; placeholder
+       {1} lists any incompatible settings or bills that were skipped. Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Pasted>Applied settings to {0} machines. Skipped incompatible settings or bills: {1}.</RFE_MachineSettings_Pasted>
+  <!-- Translators: Error message when no valid target machines are selected for paste operation. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_NoTargets>No compatible machines are selected.</RFE_MachineSettings_NoTargets>
+  <!-- Translators: Placeholder {0} indicates the number of selected machines that will receive the supported
+       copied settings. The message warns that existing bills for entire groups may be replaced and that
+       unavailable settings/recipes will be skipped. Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_ConfirmPaste>Apply the supported copied settings to {0} selected machines? This may replace existing bills for their entire groups. Unavailable settings and recipes will be skipped.</RFE_MachineSettings_ConfirmPaste>
+  <!-- Translators: Label for the queue of bills to be processed by a machine. -->
+  <RFE_MachineSettings_Bills>Bill queue</RFE_MachineSettings_Bills>
+  <!-- Translators: Section header describing production parameters and power consumption settings. -->
+  <RFE_MachineSettings_Production>Production and power</RFE_MachineSettings_Production>
+  <!-- Translators: Section header for storage filters and pickup rules applied to a machine. -->
+  <RFE_MachineSettings_Filters>Storage and pickup filters</RFE_MachineSettings_Filters>
+  <!-- Translators: Section header covering input/output routing configurations. -->
+  <RFE_MachineSettings_Routing>Input and output routing</RFE_MachineSettings_Routing>
+  <!-- Translators: Section header for zone linking and storage link setups. -->
+  <RFE_MachineSettings_Links>Zones and storage links</RFE_MachineSettings_Links>
+  <!-- Translators: Section header for device‑specific configuration options unique to certain machines. -->
+  <RFE_MachineSettings_Specialized>Device-specific settings</RFE_MachineSettings_Specialized>
+  <!-- Translators: Section header for visual appearance and signal handling settings. -->
+  <RFE_MachineSettings_Display>Appearance and signals</RFE_MachineSettings_Display>
+  <!-- Translators: Checkbox in machine settings dialog that lets the user append bills to an already queued
+       list. Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_Append>Append bills to existing queue</RFE_MachineSettings_Append>
+  <!-- Translators: Button that selects every section of a machine’s bill queue for batch operations. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_All>Select all</RFE_MachineSettings_All>
+  <!-- Translators: Button that clears all selected sections, resetting the selection state. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_None>Clear selection</RFE_MachineSettings_None>
+  <!-- Translators: Label and button used when creating or adding devices to a new group; appears at bottom of
+       group window. Reference: MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_NewGroup>New group</RFE_MachineSettings_NewGroup>
+  <!-- Translators: Placeholder {0} displays the count of currently selected ungrouped machines. -->
+  <RFE_MachineSettings_SelectedCount>Selected ungrouped machines: {0}</RFE_MachineSettings_SelectedCount>
+  <!-- Translators: Action button that joins a machine to an existing group manually. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_JoinNearby>Join group</RFE_MachineSettings_JoinNearby>
+  <!-- Translators: Tooltip explaining that the machine is adjacent to a compatible group and can be joined.
+       Reference: SettingsCommands.cs. -->
+  <RFE_MachineSettings_NearbyTip>This machine is next to a compatible group. Choose a group to join it manually.</RFE_MachineSettings_NearbyTip>
+  <!-- Translators: Header or label listing groups that are physically next to the current machine. -->
+  <RFE_MachineSettings_NearbyGroups>Adjacent groups</RFE_MachineSettings_NearbyGroups>
+  <!-- Translators: Placeholder {0} is the name of the group to join; placeholder {1} shows the number of members
+       in that group. -->
+  <RFE_MachineSettings_JoinGroup>Join {0} ({1})</RFE_MachineSettings_JoinGroup>
+  <!-- Translators: Label for the button that creates a new machine group from selected devices. -->
+  <RFE_MachineSettings_Create>Create group</RFE_MachineSettings_Create>
+  <!-- Translators: Placeholder {0} shows how many machines belong to a particular group. -->
+  <RFE_MachineSettings_Members>Members: {0}</RFE_MachineSettings_Members>
+  <!-- Translators: Button that opens the rename dialog for an existing group. -->
+  <RFE_MachineSettings_Rename>Rename group</RFE_MachineSettings_Rename>
+  <!-- Translators: Validation message shown when the user enters an invalid or duplicate group name. Reference:
+       GroupChangeWindow.cs. -->
+  <RFE_MachineSettings_InvalidName>Enter a unique group name of up to 30 characters.</RFE_MachineSettings_InvalidName>
+  <!-- Translators: Toggle that suspends all new jobs across every member of the group. -->
+  <RFE_MachineSettings_PauseGroup>Suspend new jobs for the entire group</RFE_MachineSettings_PauseGroup>
+  <!-- Translators: Short status string indicating a machine is actively working on its current bill. Reference:
+       GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Working>Working</RFE_MachineSettings_Working>
+  <!-- Translators: Status string shown when a machine is powered but idle, waiting for work. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Waiting>Waiting</RFE_MachineSettings_Waiting>
+  <!-- Translators: Status string displayed when a machine is turned off or not receiving power. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Off>Off</RFE_MachineSettings_Off>
+  <!-- Translators: Label used when a machine has been removed from the colony and is no longer installed.
+       Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Uninstalled>Uninstalled</RFE_MachineSettings_Uninstalled>
+  <!-- Translators: Toggle that determines whether repeat counts are shared among all machines in the group.
+       Reference: GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Shared>Share number of repetitions across the group</RFE_MachineSettings_Shared>
+  <!-- Translators: Toggle indicating each machine maintains its own independent repeat counter. Reference:
+       GroupChangeWindow.cs, MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Individual>Each machine has its own repeat counter</RFE_MachineSettings_Individual>
+  <!-- Translators: Tooltip explaining the effect of enabling or disabling shared repeats on order completion. -->
+  <RFE_MachineSettings_SharedTip>Enabled: all machines complete one total order. Disabled: each machine completes the specified number independently. Target stock levels remain shared settings.</RFE_MachineSettings_SharedTip>
+  <!-- Translators: Confirmation prompt asking if the remaining repeats of a selected machine should define the
+       group's total order count. -->
+  <RFE_MachineSettings_ConfirmShared>Use the selected machine's remaining repeats as the total group order?</RFE_MachineSettings_ConfirmShared>
+  <!-- Translators: Confirmation prompt asking whether to give every member an individual repeat counter based on
+       the current remainder. -->
+  <RFE_MachineSettings_ConfirmIndividual>Give each member its own repeat counter, initialized to the current group remainder?</RFE_MachineSettings_ConfirmIndividual>
+  <!-- Translators: Menu option that selects all members of a group for batch editing. Reference:
+       SettingsCommands.cs. -->
+  <RFE_MachineSettings_SelectMembers>Select all members</RFE_MachineSettings_SelectMembers>
+  <!-- Translators: Button that adds the currently selected machines to a group. -->
+  <RFE_MachineSettings_JoinSelected>Add selected machines</RFE_MachineSettings_JoinSelected>
+  <!-- Translators: Confirmation dialog asking if the group's queue should replace the selected machines' queues,
+       noting ongoing cycles will finish. -->
+  <RFE_MachineSettings_ConfirmJoin>Replace the joining machines' bill queues with this group's queue? Current production cycles will finish.</RFE_MachineSettings_ConfirmJoin>
+  <!-- Translators: Button in the machine group window that removes the selected machines from their current
+       group; appears next to a transfer button and is enabled only when members exist. Reference:
+       MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Leave>Leave group (selected machines)</RFE_MachineSettings_Leave>
+  <!-- Translators: Action to dissolve an entire machine group; presented as a danger button with explanatory
+       tooltip about suspending shared orders. Reference: MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_Dissolve>Dissolve group</RFE_MachineSettings_Dissolve>
+  <!-- Translators: Confirmation prompt for dissolving a group while retaining existing bill configurations,
+       explaining that shared finite orders will pause so machines can have individual quotas. -->
+  <RFE_MachineSettings_ConfirmDissolve>Dissolve the group and keep the current bill configuration? Shared finite orders will be suspended so each machine can be assigned its own quota.</RFE_MachineSettings_ConfirmDissolve>
+  <!-- Translators: Label and container for the UI section where users can join an existing machine group;
+       displayed in a paper-themed box at the top of the window. Reference: MachineGroupWindow.cs. -->
+  <RFE_MachineSettings_JoinExisting>Join an existing group</RFE_MachineSettings_JoinExisting>
+  <!-- Translators: Tooltip shown when a machine cannot execute a group's bill because its recipe is unavailable;
+       indicates it will resume once the recipe becomes available. Reference: Building_SmartAssembler.cs,
+       GroupEdits.cs. -->
+  <RFE_MachineSettings_RecipeUnavailable>This machine cannot currently perform this group bill. It will resume when the recipe becomes available.</RFE_MachineSettings_RecipeUnavailable>
+
+  <!-- Translators: Machine health/status signals and their settings matrix. An overlay callout is a visible
+       status marker over a building, not a voice call. Source is input/storage; output is destination/product
+       delivery. -->
+  <!-- Translators: Checkbox in the signal settings panel that toggles an additional warning icon above a device.
+       Reference: SignalSettings.cs. -->
+  <RFE.Signal.Callout>Extra warning icon</RFE.Signal.Callout>
+  <!-- Translators: Tooltip explaining that enabling this shows an extra icon beside the built‑in warning light. -->
+  <RFE.Signal.CalloutDesc>Show an icon above this device in addition to its built-in warning light.</RFE.Signal.CalloutDesc>
+  <!-- Translators: Menu command label for opening the per‑device warning configuration window. Reference:
+       CompSignalCallout.cs, SignalSettings.cs. -->
+  <RFE.Signal.Settings>Warnings</RFE.Signal.Settings>
+  <!-- Translators: Description shown next to the settings button, clarifying it controls how each problem type
+       is displayed. Reference: CompSignalCallout.cs. -->
+  <RFE.Signal.SettingsDesc>Choose how each kind of problem is indicated for this device.</RFE.Signal.SettingsDesc>
+  <!-- Translators: Checkbox controlling whether warnings are muted; when unchecked no icons or lights appear.
+       Reference: SignalSettings.cs. -->
+  <RFE.Signal.Show>Show warnings</RFE.Signal.Show>
+  <!-- Translators: Placeholder {0} displays the color code (as text) representing the inherited signal mode for
+       the selected issue group. Reference: SignalSettings.cs. -->
+  <RFE.Signal.Inherited>Default ({0})</RFE.Signal.Inherited>
+  <!-- Translators: Button to reset all signal settings back to their factory defaults. Reference:
+       SignalSettings.cs. -->
+  <RFE.Signal.Restore>Restore defaults</RFE.Signal.Restore>
+  <!-- Translators: Title of the global device‑warning matrix window, accessed from the mod settings menu.
+       Reference: ProjectRimFactory_ModSettings.cs, SignalSettings.cs. -->
+  <RFE.Signal.Matrix>Device warnings</RFE.Signal.Matrix>
+  <!-- Translators: Instructional text in the matrix window: click a cell to change the default mode for that
+       group; individual devices override it. Reference: SignalSettings.cs. -->
+  <RFE.Signal.MatrixDesc>Click a cell to change the default mode for that group of devices. Individual device settings take priority.</RFE.Signal.MatrixDesc>
+  <!-- Translators: Header label for the column listing each monitored device type. Reference: SignalSettings.cs. -->
+  <RFE.Signal.Device>Device</RFE.Signal.Device>
+  <!-- Translators: Header label for the column summarizing other, non‑specific problems. Reference:
+       SignalSettings.cs. -->
+  <RFE.Signal.Other>Other problems</RFE.Signal.Other>
+  <!-- Translators: Option representing no visual indication for an issue. -->
+  <RFE.Signal.Mode.Off>Off</RFE.Signal.Mode.Off>
+  <!-- Translators: Option for a steady light or icon when an issue is present. -->
+  <RFE.Signal.Mode.Steady>Steady</RFE.Signal.Mode.Steady>
+  <!-- Translators: Option for a pulsing light or icon to draw attention to an issue. -->
+  <RFE.Signal.Mode.Pulse>Pulse</RFE.Signal.Mode.Pulse>
+  <!-- Translators: Name of the warning that appears when a device has no required ingredients. -->
+  <RFE.Signal.Name.Ingredients>No ingredients</RFE.Signal.Name.Ingredients>
+  <!-- Translators: Warning shown when a device’s output channel is blocked. -->
+  <RFE.Signal.Name.Output>Blocked output</RFE.Signal.Name.Output>
+  <!-- Translators: Indicates the device’s buffer is full and cannot accept more items. -->
+  <RFE.Signal.Name.Full>Full buffer</RFE.Signal.Name.Full>
+  <!-- Translators: Alert for devices lacking fuel to operate. -->
+  <RFE.Signal.Name.Fuel>No fuel</RFE.Signal.Name.Fuel>
+  <!-- Translators: Message displayed when a device needs either fuel or ammunition but none are available. -->
+  <RFE.Signal.Name.Supply>No fuel or ammunition</RFE.Signal.Name.Supply>
+  <!-- Translators: Warning that a device has no seeds available for processing. -->
+  <RFE.Signal.Name.Seeds>No seeds</RFE.Signal.Name.Seeds>
+  <!-- Translators: Indicates a drone module is missing from the device’s inventory. -->
+  <RFE.Signal.Name.Modules>No drone modules</RFE.Signal.Name.Modules>
+  <!-- Translators: Alert that a required workbench is unavailable to the device. -->
+  <RFE.Signal.Name.Bench>Unavailable workbench</RFE.Signal.Name.Bench>
+  <!-- Translators: Message shown when a worker lacks sufficient skill to operate the device. -->
+  <RFE.Signal.Name.Skill>Insufficient skill</RFE.Signal.Name.Skill>
+  <!-- Translators: Warning that the storage linked to the device cannot be accessed. -->
+  <RFE.Signal.Name.Link>Unavailable storage</RFE.Signal.Name.Link>
+  <!-- Translators: Signal group name used in the machine health/status matrix overlay, indicating universal,
+       adaptive and quantum assemblers. -->
+  <RFE.Signal.Group.Assemblers>Universal, adaptive and quantum assemblers</RFE.Signal.Group.Assemblers>
+  <!-- Translators: Signal group label displayed on the status overlay for basic parts assembler machines. -->
+  <RFE.Signal.Group.Parts>Basic parts assembler</RFE.Signal.Group.Parts>
+  <!-- Translators: Status overlay signal group representing automatic kitchen units. -->
+  <RFE.Signal.Group.Kitchens>Automatic kitchens</RFE.Signal.Group.Kitchens>
+  <!-- Translators: Overlay signal group identifying meat grinder facilities. -->
+  <RFE.Signal.Group.Grinder>Meat grinder</RFE.Signal.Group.Grinder>
+  <!-- Translators: Group name shown on the overlay for food processors and fermenters. -->
+  <RFE.Signal.Group.FoodProcessing>Food processors and fermenters</RFE.Signal.Group.FoodProcessing>
+  <!-- Translators: Signal group used in the overlay to denote automatic stonecutter buildings. -->
+  <RFE.Signal.Group.Stone>Automatic stonecutter</RFE.Signal.Group.Stone>
+  <!-- Translators: Overlay label indicating recycler and metal refinery structures. -->
+  <RFE.Signal.Group.Recycling>Recycler and metal refinery</RFE.Signal.Group.Recycling>
+  <!-- Translators: Signal group name displayed for art machine buildings on the status matrix. -->
+  <RFE.Signal.Group.Art>Art machine</RFE.Signal.Group.Art>
+  <!-- Translators: Status overlay signal group covering all tiers of furnaces. -->
+  <RFE.Signal.Group.Furnaces>Furnaces, all tiers</RFE.Signal.Group.Furnaces>
+  <!-- Translators: Group name shown on the overlay for fish farm facilities. -->
+  <RFE.Signal.Group.Fish>Fish farms</RFE.Signal.Group.Fish>
+  <!-- Translators: Overlay signal group representing S.A.L. assemblers. -->
+  <RFE.Signal.Group.SalAssemblers>S.A.L. assemblers</RFE.Signal.Group.SalAssemblers>
+  <!-- Translators: Signal group label used in the overlay for S.A.L. cooker units. -->
+  <RFE.Signal.Group.SalKitchen>S.A.L. cooker</RFE.Signal.Group.SalKitchen>
+  <!-- Translators: Overlay signal group indicating S.A.L. art and mining machines. -->
+  <RFE.Signal.Group.SalOther>S.A.L. art and mining machines</RFE.Signal.Group.SalOther>
+  <!-- Translators: Status overlay signal group for robotic machining table and mine shaft structures. -->
+  <RFE.Signal.Group.Manual>Robotic machining table and mine shaft</RFE.Signal.Group.Manual>
+  <!-- Translators: Group name displayed on the overlay for auger and pulse drill buildings. -->
+  <RFE.Signal.Group.Quarry>Auger and pulse drills</RFE.Signal.Group.Quarry>
+  <!-- Translators: Signal group used in the status matrix overlay to denote plasma drill facilities. -->
+  <RFE.Signal.Group.Plasma>Plasma drill</RFE.Signal.Group.Plasma>
+  <!-- Translators: Overlay label representing slaughterhouses and animal harvesters. -->
+  <RFE.Signal.Group.Animal>Slaughterhouses and animal harvesters</RFE.Signal.Group.Animal>
+  <!-- Translators: Signal group name shown on the overlay for nanocultivators. -->
+  <RFE.Signal.Group.Nano>Nanocultivators</RFE.Signal.Group.Nano>
+  <!-- Translators: Status overlay signal group indicating drone cultivator structures. -->
+  <RFE.Signal.Group.DroneCultivators>Drone cultivators</RFE.Signal.Group.DroneCultivators>
+  <!-- Translators: Group name displayed on the overlay for drone stations and columns. -->
+  <RFE.Signal.Group.Drones>Drone stations and columns</RFE.Signal.Group.Drones>
+  <!-- Translators: Overlay signal group used to represent transfer arms of all types. -->
+  <RFE.Signal.Group.Pullers>Transfer arms, all types</RFE.Signal.Group.Pullers>
+  <!-- Translators: Signal group label shown in the status matrix for conveyors and splitters. -->
+  <RFE.Signal.Group.Conveyors>Conveyors and splitters</RFE.Signal.Group.Conveyors>
+  <!-- Translators: Status overlay signal group identifying growzone puller units. -->
+  <RFE.Signal.Group.Growzone>Growzone puller</RFE.Signal.Group.Growzone>
+  <!-- Translators: Overlay signal group representing smart hoppers and chutes. -->
+  <RFE.Signal.Group.HopperSlide>Smart hoppers and chutes</RFE.Signal.Group.HopperSlide>
+  <!-- Translators: I/O ports and pushers – used in the machine status overlay to indicate input/output
+       connectivity. -->
+  <RFE.Signal.Group.Ports>I/O ports and pushers</RFE.Signal.Group.Ports>
+  <!-- Translators: Fueling machine – indicates a machine that requires fuel; appears in status tooltip when fuel
+       is missing. -->
+  <RFE.Signal.Group.Fueler>Fueling machine</RFE.Signal.Group.Fueler>
+  <!-- Translators: Not enough ingredients – shown when a programmable assembler cannot find required items;
+       referenced in code that builds the failure message. Reference: Building_ProgrammableAssembler.cs. -->
+  <RFE.Signal.Shortage>Not enough ingredients</RFE.Signal.Shortage>
+  <!-- Translators: Not enough usable ingredients. Check the input area, filters and reservations. – detailed
+       tooltip for ingredient shortages on machines with input filters. -->
+  <RFE.Signal.Ingredients>Not enough usable ingredients. Check the input area, filters and reservations.</RFE.Signal.Ingredients>
+  <!-- Translators: No suitable fuel available. – status message displayed when a refuelable machine lacks
+       appropriate fuel. -->
+  <RFE.Signal.Fuel>No suitable fuel available.</RFE.Signal.Fuel>
+  <!-- Translators: Supply the dispenser with fuel or ammunition. – used in overlay to prompt user to add
+       ammo/fuel to a dispenser. -->
+  <RFE.Signal.Supply>Supply the dispenser with fuel or ammunition.</RFE.Signal.Supply>
+  <!-- Translators: No suitable seeds were found in the input area. – tooltip for seed‑based machines lacking
+       required seeds. -->
+  <RFE.Signal.Seeds>No suitable seeds were found in the input area.</RFE.Signal.Seeds>
+  <!-- Translators: No drone modules installed. – status indicator when a drone assembler has no modules
+       attached. -->
+  <RFE.Signal.Modules>No drone modules installed.</RFE.Signal.Modules>
+  <!-- Translators: Workstation unavailable. Check the connection, power and repairs. – overlay message for
+       missing or broken workstation connections. -->
+  <RFE.Signal.Bench>Workstation unavailable. Check the connection, power and repairs.</RFE.Signal.Bench>
+  <!-- Translators: This order exceeds the machine's skill level. – shown when a bill requires higher skill than
+       the machine can provide. -->
+  <RFE.Signal.Skill>This order exceeds the machine's skill level.</RFE.Signal.Skill>
+  <!-- Translators: Storage unavailable. Check the port's connection and the storage unit's power. – status
+       tooltip for disconnected or unpowered storage ports. -->
+  <RFE.Signal.Link>Storage unavailable. Check the port's connection and the storage unit's power.</RFE.Signal.Link>
+  <!-- Translators: Waiting to place an item. Check the destination, free space and storage filters. – overlay
+       message indicating output buffer is blocked by lack of space or filter mismatch. -->
+  <RFE.Signal.Output>Waiting to place an item. Check the destination, free space and storage filters.</RFE.Signal.Output>
+  <!-- Translators: Output buffer full. Production will resume when space is available. – compact warning shown
+       on machines with a full output stack. -->
+  <RFE.Signal.Full>Output buffer full. Production will resume when space is available.</RFE.Signal.Full>
+  <!-- Translators: Placeholder {0} expands to the name of the missing ingredient or fuel type required by the
+       machine. Reference: MachineOverlay.cs. -->
+  <RFE.Signal.Need>Required — {0}</RFE.Signal.Need>
+  <!-- Translators: Placeholder {0} shows how many stacks are queued and waiting before production can resume.
+       Reference: MachineOverlay.cs. -->
+  <RFE.Signal.Queue>Stacks waiting — {0}</RFE.Signal.Queue>
+
+  <!-- Translators: Three output modes: allow delivery, retain output inside machine temporarily, or output
+       forbidden items. Forbid is the vanilla colonist reservation flag, not destruction. -->
+  <!-- Translators: Button in production settings tab that opens a menu for selecting how produced items are
+       handled. Reference: ITab_ProductionSettings.cs. -->
+  <RFE_OutputMode>Output</RFE_OutputMode>
+  <!-- Translators: Option indicating normal behavior: items can be hauled to storage and distributed normally.
+       Reference: ITab_ProductionSettings.cs. -->
+  <RFE_OutputNormal>Normal</RFE_OutputNormal>
+  <!-- Translators: Option keeping items at the output cell, making them available for work and manual orders
+       while preventing their distribution across the stockpile. Reference: ITab_ProductionSettings.cs. -->
+  <RFE_OutputKeep>Keep at output</RFE_OutputKeep>
+  <!-- Translators: Option marking newly placed items as forbidden, preventing colonists from using them.
+       Reference: ITab_ProductionSettings.cs. -->
+  <RFE_OutputForbid>Forbid use</RFE_OutputForbid>
+  <!-- Translators: Tooltip explaining the three output modes: normal, keep at output (protects items locally),
+       and forbid use (marks items as forbidden). Reference: ITab_ProductionSettings.cs. -->
+  <RFE_OutputModeTip>Normal output allows hauling to storage.\n\nKeep at output leaves materials available for work and manual orders. It protects all matching items on the output cell while selected and temporarily disables distribution across the whole stockpile.\n\nForbid use marks newly placed items as forbidden.</RFE_OutputModeTip>
+
+  <!-- Translators: Output cell selection and batch settings dialog for crafting machines. Output means
+       delivering physical products. Use short button captions and labels. -->
+  <!-- Translators: Button that opens the output cell selection dialog for a machine. Reference:
+       OutputCommand.cs. -->
+  <RFE_Output_Button>Output</RFE_Output_Button>
+  <!-- Translators: Tooltip explaining how to choose an output cell and set direction for multiple machines.
+       Reference: OutputCommand.cs. -->
+  <RFE_Output_Description>Choose the output cell on the diagram or map. Select several machines to set a common direction or destination.</RFE_Output_Description>
+  <!-- Translators: Label indicating the destination field in the output window. Reference: OutputWindow.cs. -->
+  <RFE_Output_Where>Destination</RFE_Output_Where>
+  <!-- Translators: Displays count of selected machines, right‑aligned within the UI panel. Format arguments: {0}
+       = number of machines. Reference: OutputDrawing.cs. -->
+  <!-- Translators: Right-aligned machine count in the output selection dialog. {0} is the number of selected machines; the header allocates 122 logical UI pixels. -->
+  <RFE_Output_Machines>Machines: {0}</RFE_Output_Machines>
+  <!-- Translators: Prompt shown when selecting a destination; {0} is the number of options available. Format
+       arguments: {0} = destination choice label. Reference: OutputWindow.cs. -->
+  <RFE_Output_Choose>Choose destination ({0})</RFE_Output_Choose>
+  <!-- Translators: Caption for a button that applies the same setting to all selected machines. Reference:
+       OutputDrawing.cs. -->
+  <RFE_Output_All>For all machines</RFE_Output_All>
+  <!-- Translators: Hint text encouraging map cell selection; color changes based on context (valid/blocked).
+       Reference: OutputDrawing.cs. -->
+  <RFE_Output_Hint>You can also select a cell on the map</RFE_Output_Hint>
+  <!-- Translators: Back navigation button, also accessible via Esc key. Reference: OutputWindow.cs. -->
+  <RFE_Output_Back>Back</RFE_Output_Back>
+  <!-- Translators: Button that expands the list of output options beyond the primary ones. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_More>More</RFE_Output_More>
+  <!-- Translators: Label for the 'More options' page in the output dialog. Reference: OutputWindow.cs. -->
+  <RFE_Output_Other>More options</RFE_Output_Other>
+  <!-- Translators: Option label when routing items to a conveyor belt. Reference: OutputSelection.cs. -->
+  <RFE_Output_Conveyor>To conveyor</RFE_Output_Conveyor>
+  <!-- Translators: Option label for using local ports when multiple port types are mixed. Reference:
+       OutputSelection.cs. -->
+  <RFE_Output_Own>Use local ports</RFE_Output_Own>
+  <!-- Translators: Placeholder for an option that routes items directly to a port (no specific text provided). -->
+  <RFE_Output_Port>To port</RFE_Output_Port>
+  <!-- Translators: Option label for sending items to storage; shows distinct storage names if available.
+       Reference: OutputSelection.cs. -->
+  <RFE_Output_Storage>To storage</RFE_Output_Storage>
+  <!-- Translators: Placeholder for an option that drops items onto the ground (no specific text provided). -->
+  <RFE_Output_Ground>On ground</RFE_Output_Ground>
+  <!-- Translators: Label indicating routing via a named destination, e.g., "To “Aluminum”". Format arguments:
+       {0} = destination name. Reference: OutputSelection.cs. -->
+  <RFE_Output_Via>To “{0}”</RFE_Output_Via>
+  <!-- Translators: Formatted string used when grouping output sites; encloses name in quotation marks. Format
+       arguments: {0} = quoted destination name. Reference: OutputSelection.cs. -->
+  <RFE_Output_Quoted>“{0}”</RFE_Output_Quoted>
+  <!-- Translators: Error message shown when attempting to use a port that only dispenses items. -->
+  <RFE_Output_WrongWay>This port only dispenses items</RFE_Output_WrongWay>
+  <!-- Translators: Error message for offline ports or unavailable storage. -->
+  <RFE_Output_Offline>Port offline or storage unavailable</RFE_Output_Offline>
+  <!-- Translators: Message displayed when the chosen cell is blocked; prompts user to pick another. Reference:
+       OutputDrawing.cs. -->
+  <RFE_Output_Blocked>Choose another cell. This one is unavailable.</RFE_Output_Blocked>
+  <!-- Translators: Notice that the selected cell is shared; direction must be set on the diagram. Reference:
+       OutputDrawing.cs, OutputWindow.cs. -->
+  <RFE_Output_Shared>Shared cell. Choose a direction on the diagram.</RFE_Output_Shared>
+  <!-- Translators: Instruction for clicking a cell that offers two destination choices; appears in blue text.
+       Reference: OutputDrawing.cs. -->
+  <RFE_Output_PickCell>Click this cell to choose between two destinations.</RFE_Output_PickCell>
+  <!-- Translators: Instruction shown when hovering over an action button to preview its effect; appears in blue
+       text. Reference: OutputDrawing.cs. -->
+  <RFE_Output_PickAction>Hover over a button to preview the result</RFE_Output_PickAction>
+  <!-- Translators: Alert notifying that output options changed and the picker should be reopened. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_Changed>Output options have changed. Reopen the output picker.</RFE_Output_Changed>
+  <!-- Translators: Displays the number of selected output sites out of total, used in a status label. Format
+       arguments: {0} = number of selected items, {1} = total number of items. Reference: OutputSelection.cs. -->
+  <RFE_Output_Count>{0} of {1}</RFE_Output_Count>
+  <!-- Translators: Button caption applying chosen destinations to all selected machines; shows count of sites
+       and machines. Format arguments: {0} = number of selected sites, {1} = number of machines in selection.
+       Reference: OutputWindow.cs. -->
+  <RFE_Output_Apply>Apply to {0} of {1}</RFE_Output_Apply>
+  <!-- Translators: Tab or button title for reviewing current destination assignments before finalizing.
+       Reference: OutputWindow.cs. -->
+  <RFE_Output_Review>Review destinations</RFE_Output_Review>
+  <!-- Translators: Option to manually pick ports for each machine instead of automatic assignment. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_Manual>Choose ports manually</RFE_Output_Manual>
+  <!-- Translators: Label indicating the specific machine number being configured. Format arguments: {0} = index
+       of machine in list. Reference: OutputWindow.cs. -->
+  <RFE_Output_Machine>Machine {0}</RFE_Output_Machine>
+  <!-- Translators: Placeholder text meaning no change will be made to a machine’s output port. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_Skip>No change</RFE_Output_Skip>
+  <!-- Translators: Link label prompting selection of front, back or side orientation for machines. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_SidesLink>Front, back or side</RFE_Output_SidesLink>
+  <!-- Translators: Question heading asking which side of each machine should receive outputs. Reference:
+       OutputWindow.cs. -->
+  <RFE_Output_Sides>Which side of each machine?</RFE_Output_Sides>
+  <!-- Translators: Tooltip explaining that the arrow indicates the machine's front; appears when hovering over
+       an edge in the drawing view. Reference: OutputDrawing.cs. -->
+  <RFE_Output_RelativeHint>The arrow shows the front of the machine</RFE_Output_RelativeHint>
+  <!-- Translators: Label for the front-facing side of a machine. Reference: OutputWindow.cs. -->
+  <RFE_Output_Front>Front</RFE_Output_Front>
+  <!-- Translators: Label for the rear-facing side of a machine. Reference: OutputWindow.cs. -->
+  <RFE_Output_Rear>Rear</RFE_Output_Rear>
+  <!-- Translators: Label for the left side of a machine. Reference: OutputWindow.cs. -->
+  <RFE_Output_Left>Left</RFE_Output_Left>
+  <!-- Translators: Label for the right side of a machine. Reference: OutputWindow.cs. -->
+  <RFE_Output_Right>Right</RFE_Output_Right>
+
+  <!-- Translators: Right-click colonist orders to take items directly from a storage stack. Count means number
+       of units in a stack, not number of stacks. Whole/single/some are different pickup options. -->
+  <!-- Translators: {0} will pick up {1} from this stack. {0} is the colonist’s name, {1} is the number of units
+       they will take. -->
+  <RFE.Pickup.Stack.Count>{0} will pick up {1} from this stack.</RFE.Pickup.Stack.Count>
+  <!-- Translators: {0} will take what they need from this stack. {0} is the colonist’s name; the amount taken
+       depends on their needs. -->
+  <RFE.Pickup.Stack.Some>{0} will take what they need from this stack.</RFE.Pickup.Stack.Some>
+  <!-- Translators: {0} will pick up this entire stack. {0} is the colonist’s name, and the stack contains all
+       remaining units. -->
+  <RFE.Pickup.Stack.Whole>{0} will pick up this entire stack.</RFE.Pickup.Stack.Whole>
+  <!-- Translators: {0} will pick up this item. {0} is the colonist’s name; the item refers to a single unit in
+       the stack. -->
+  <RFE.Pickup.Stack.Single>{0} will pick up this item.</RFE.Pickup.Stack.Single>
+  <!-- Translators: {0} is using this item. {0} is the colonist’s name; the item is currently being used by them. -->
+  <RFE.Pickup.Stack.InUse>{0} is using this item.</RFE.Pickup.Stack.InUse>
+  <!-- Translators: Generic notice that items are expected to be collected soon, no specific colonist identified. -->
+  <RFE.Pickup.Stack.Unknown>Some items will be picked up soon.</RFE.Pickup.Stack.Unknown>
+  <!-- Translators: Waiting for {0} to pick up {1}. {0} is the colonist’s name, {1} is the number of units they
+       are waiting to collect. -->
+  <RFE.Pickup.Wait.Count>Waiting for {0} to pick up {1}.</RFE.Pickup.Wait.Count>
+  <!-- Translators: Waiting for {0} to take what they need. {0} is the colonist’s name; the amount will be
+       whatever they require. -->
+  <RFE.Pickup.Wait.Some>Waiting for {0} to take what they need.</RFE.Pickup.Wait.Some>
+  <!-- Translators: Waiting for {0} to pick up the stack. {0} is the colonist’s name and the entire stack remains
+       uncollected. -->
+  <RFE.Pickup.Wait.Whole>Waiting for {0} to pick up the stack.</RFE.Pickup.Wait.Whole>
+  <!-- Translators: Waiting for {0} to pick up the item. {0} is the colonist’s name; the item refers to a single
+       unit. -->
+  <RFE.Pickup.Wait.Single>Waiting for {0} to pick up the item.</RFE.Pickup.Wait.Single>
+  <!-- Translators: Waiting for {0} to finish. {0} is the colonist’s name and they are busy with an item that
+       will soon be released. -->
+  <RFE.Pickup.Wait.InUse>Waiting for {0} to finish.</RFE.Pickup.Wait.InUse>
+  <!-- Translators: Generic waiting notice that items are being collected, no specific colonist or quantity
+       specified. -->
+  <RFE.Pickup.Wait.Unknown>Waiting for the items to be picked up.</RFE.Pickup.Wait.Unknown>
+</LanguageData>

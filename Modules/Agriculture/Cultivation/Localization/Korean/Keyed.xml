@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CultivatorTools_AdjustDirection_Desc>누르면 시계 방향으로 회전합니다. 현재 방향: {0}</CultivatorTools_AdjustDirection_Desc>
+  <CultivatorTools_SeedsPleaseActiveDesc>알림: SeedsPlease 모드를 사용 중일 경우 범위 내에 씨앗이 존재해야 합니다.</CultivatorTools_SeedsPleaseActiveDesc>
+  <CultivatorTools_SeedsPleaseInactiveDesc>SeedsPlease 모드가 인식되지 않아 씨앗을 필요로 하지 않습니다.</CultivatorTools_SeedsPleaseInactiveDesc>
+
+
+
+  <!--================================ Batteries ==============================-->
+
+
+  <!--================================ Cultivators ==============================-->
+  <!-- Drone ones -->
+  <PRF_DroneCultivator_I_HelpText>식물을 관리하는 1세대 농업용 드론입니다. 수확물을 저장고까지 운반하지 않습니다.</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_sun_HelpText>작물 관리 속도가 향상된 2세대 농업용 드론입니다. 운반과 식물 자르기도 수행합니다. 내장 태양등으로 어두운 곳에서도 작물을 재배할 수 있습니다.</PRF_DroneCultivator_II_sun_HelpText>
+  <!-- Mecha ones-->
+  <PRF_OldTypeCultivator_I_HelpText>최첨단 나노 기술 재배기입니다. 드론을 사용하지 않으며 농작업을 두 배의 속도로 수행합니다. 작물 재배, 수확, 식물 자르기, 수경재배 관리, 범위 내 보관 구역으로 운반 등을 수행합니다.</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>최첨단 나노 기술 재배기입니다. 드론 없이 두 배의 속도로 재배, 수확, 자르기, 수경재배 관리와 범위 내 운반을 수행합니다. 내장 태양등이 있습니다.</PRF_OldTypeCultivator_Sun_HelpText>
+  <!-- Sprinklers -->
+  <PRF_Sprinkler_I_HelpText>스프링클러는 한 번 작동할 때마다 무작위로 선택한 식물의 성장을 1시간만큼 앞당깁니다. 스프링클러를 선택하면 현재 작동 중인 칸을 확인할 수 있습니다.</PRF_Sprinkler_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>2세대 드론 재배기입니다. 드론이 더 빠르게 작물을 돌보고, 수확물을 나르고, 식물을 벱니다.</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>3세대 드론 재배기입니다. 더 많은 드론을 수용할 수 있고 원예 기술이 뛰어납니다. 작물을 재배하고 수확하며, 범위 안의 비축 구역에 물품을 운반합니다.</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>1세대 나노 재배기의 개선형입니다. 이전 모델보다 다섯 배 빠르게 작동합니다.</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>

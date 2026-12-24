@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>виготовити джин ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Виготовити джин ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Готує джин.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>виготовити газований напій ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Виготовити газований напій ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Готує газований напій.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>виготовити текілу ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Виготовити текілу ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Готує текілу.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>виготовити горілку ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Виготовити горілку ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Готує горілку.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>виготовити віскі ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Виготовити віскі ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Готує віскі.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

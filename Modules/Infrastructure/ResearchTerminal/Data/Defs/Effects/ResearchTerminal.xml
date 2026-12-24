@@ -1,0 +1,11 @@
+<Defs>
+  <EffecterDef>
+    <defName>RFE_TerminalResearch</defName>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_Sustainer</subEffecterClass>
+        <soundDef>Interact_Research</soundDef>
+      </li>
+    </children>
+  </EffecterDef>
+</Defs>

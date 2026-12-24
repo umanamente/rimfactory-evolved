@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>4 千瓦日電池</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>只佔一格的備用電源。充電效率為 {efficiency}，淋雨可能造成短路。</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>16 千瓦日電池</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>雙聯式電池佔兩格，容量是小型電池的四倍。可儲存輸入電能的 {efficiency}，需要屋頂遮雨。</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>64 千瓦日電池</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>佔地 2 × 2 格的密封電池。充電效率為 {efficiency}，能在戶外使用，但仍可能故障。</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>256 千瓦日電池</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>佔地 4 × 2 格的工業備用電源。充電時沒有轉換損耗，能防雨，也不會隨機故障。</PRF_256k_Battery.description>
+</LanguageData>

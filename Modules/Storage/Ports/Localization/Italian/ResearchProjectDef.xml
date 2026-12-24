@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_StorageIO.label>stoccaggio holografico Thornsworth</PRF_StorageIO.label>
+  <PRF_StorageIO.description>Il pittore holografico Thornsworth ha prodotto capolavori per molti anni nonostante lo sviluppo graduale della cecità. Quando la memorizzazione dati in forma di hologramma è stata perfezionata, ha avuto un ruolo fondamentale nello sviluppo dello stoccaggio digitale degli oggetti.\nPermette di archiviare gli oggetti in una unità di stoccaggio digitale, che può trasmettere e ricevere wireless verso qualsiasi porta I/O sulla mappa.\n\nTi mancherai, Thornsworth.</PRF_StorageIO.description>
+
+  <PRF_StorageIO_II.label>magazzino wireless migliorato</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Avanzamenti nel magazzino wireless.\nTi permette di costruire estrattori I/O (e altro, presto).</PRF_StorageIO_II.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFactory_OrdoText>&lt;b&gt;Ordo Historian standardisointiarkisto - OHS 15616 - Tavallisen atomitason 3D-tulostuslaitteen raaka-aineena käytettävä paperiliitin (OHS 6011)&lt;/b&gt;
+Kohta 1.1 - Fysikaaliset ominaisuudet
+- Yhden paperiliittimen on painettava 1.0 ± 1*10^-8 grammaa.
+- Se voidaan valmistaa mistä tahansa aineen muodosta, mukaan lukien eksoottinen aine (OHS 11279), kuten dalekanium, unobtainium tai vibranium; lopputuotteella on kuitenkin oltava metallin ominaisuudet eli sen on oltava taipuisaa, sitkeää ja muokattavaa.
+- Paperiliittimillä on oltava positiivinen reaalinen massa.
+- Ohjeet paperiliittimien valmistamiseen aineesta löytyvät Lantz-Foddy-menetelmästä (OHS 58281)
+- Paperiliittimien täy&lt;color=red&gt;&lt;b&gt;[LÄHETYS KESKEYTETTY - MAHDOLLINEN TIETOTURVALOUKKAUS HAVAITTU]&lt;/b&gt;&lt;/color&gt;
+</PaperclipFactory_OrdoText>
+  <PaperclipFactory_HelpText>Tuottaa EMC:tä syötteiden yhteenlasketusta massasta. Jokainen kilogramma tuottaa 250 EMC:tä, pyöristettynä kokonaislukuksi.</PaperclipFactory_HelpText>
+  <AtomicReconstructor_HelpText>Tarjoa EMC:tä ja virtaa, valitse sitten tuotettava esine. Esineen EMC-kustannus skaalaa nopeuskerroimen neliön mukaan. Nopeudella ×2 kustannus on ×4 EMC. Kalliit esineet kestävät yleensä pidempään, ja raskaammat esineet maksavat enemmän EMC:tä. Esineet, jotka vaativat tietyn materiaalin, eivät voi olla uudelleenkonstruktioita.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>Tuottaa virtaa EMC:stä. Säädä polttoaineen kulutusta sekunnissa muuttaaksesi tehoa. Itseparannuksen tutkimisen jälkeen tehokkuus kasvaa, kun generaattori on käynnissä. Sammuttamalla tai polttoaineen loppumisen yhteydessä tehokkuus palautuu 100 %.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>Tallentaa ja kopioi EMC:tä, lisäämällä saldoa 5 % päivässä. Yhdistä varastounioni talletamaan tai nostamaan EMC:tä.\n\nNykyinen saldo = alkuperäinen saldo × 1.05^päivien määrä.</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

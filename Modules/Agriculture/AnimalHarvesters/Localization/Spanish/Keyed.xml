@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Esquila automáticamente a los animales cuando pasan cerca del edificio. Guarda comida como cebo para atraerlos y esquilarlos.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Ordeña automáticamente a los animales cuando pasan cerca del edificio. Guarda comida como cebo para atraerlos y ordeñarlos.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Recoge automáticamente los productos de los animales cuando pasan cerca del edificio. Guarda comida como cebo para atraerlos y recoger sus productos.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Ambos</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Esquila</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Ordeño</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Mixto</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Solo esquila</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Solo ordeño</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Esquila y ordeño</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Elige si esquilar a los animales, ordeñarlos o ambas cosas. Los demás productos animales se siguen recogiendo.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Modo de recogida: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

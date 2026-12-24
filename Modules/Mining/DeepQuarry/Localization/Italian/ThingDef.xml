@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkII.label>trapano pulsante Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Una cava automatica che estrae continuamente risorse dal terreno, inclusi pezzi di roccia, materiali e componenti. Produce una risorsa casuale circa ogni {period}.\n\nATTENZIONE: le operazioni minerarie automatiche possono attirare infestazioni insettoidi nella tua posizione!</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkI.label>trapano a vite</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Un primo cava automatizzato che estrae continuamente risorse dal terreno, inclusi pezzi di roccia, materiali e componenti. Produce una risorsa casuale circa ogni {period}.\n\nATTENZIONE: Le operazioni di estrazione automatica possono attirare infestazioni insettoidi al tuo luogo!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>trapano a impulsi Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>La forma più avanzata del cava automatico, questo dispositivo utilizza tecniche avanzate per estrarre in sicurezza senza attirare l’attenzione degli insettoidi. Produirà solo minerali preziosi, mai pietra.</PRF_DeepQuarry_mkIII.description></LanguageData>

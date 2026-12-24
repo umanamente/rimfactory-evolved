@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrewBeer_sixpack.label>valmista olutta ×10</BrewBeer_sixpack.label>
+  <BrewBeer_sixpack.description>Valmista olutta 10 yksikön erissä.</BrewBeer_sixpack.description>
+  <BrewBeer_sixpack.jobString>Valmistaa olutta.</BrewBeer_sixpack.jobString>
+  <BrewBeer_case.label>valmista olutta ×25</BrewBeer_case.label>
+  <BrewBeer_case.description>Valmista olutta 25 yksikön erissä.</BrewBeer_case.description>
+  <BrewBeer_case.jobString>Valmistaa olutta.</BrewBeer_case.jobString>
+  <BrewBeer_keg.label>valmista olutta ×50</BrewBeer_keg.label>
+  <BrewBeer_keg.description>Valmista olutta 50 yksikön erissä.</BrewBeer_keg.description>
+  <BrewBeer_keg.jobString>Valmistaa olutta.</BrewBeer_keg.jobString>
+</LanguageData>

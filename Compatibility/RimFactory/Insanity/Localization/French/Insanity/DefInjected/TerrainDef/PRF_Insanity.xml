@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFXCompositeTile.label>Tuile X-Composite</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Les tuiles X‑Composite sont gravées de motifs complexes. Elles sont incroyablement belles. Parfaites pour se vanter en tant que quindécillionaire scintillant.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Tuile Y-Composite</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Les tuiles Y‑Composite. Beaucoup moins belles que X‑Composite mais plus faciles à construire, et offrent un excellent bonus de propreté.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Tuile Z-Composite</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Les tuiles Z‑Composite sont gravées avec des hologrammes 3D. Extrêmement belles et offrent une propreté modérée.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>Sol IA</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Des lumières clignotantes effrayantes intégrées au sol. Ridiculement coûteuses. Apportent une beauté modérée. Je me demande à quoi servent ces choses…</PRFFloorComputer.description>
+</LanguageData>

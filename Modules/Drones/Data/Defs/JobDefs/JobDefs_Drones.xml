@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>PRFDrone_ReturnToStation</defName>
+    <driverClass>ProjectRimFactory.Drones.AI.JobDriver_ReturnToStation</driverClass>
+    <!-- Translators: Job report string shown in the log when a drone returns to its station. -->
+    <reportString>returning to station.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>PRFDrone_SelfTerminate</defName>
+    <driverClass>ProjectRimFactory.Drones.AI.JobDriver_SelfTerminate</driverClass>
+    <!-- Translators: Job report string indicating a drone is self‑terminating, appears in logs. -->
+    <reportString>self-terminating.</reportString>
+  </JobDef></Defs>

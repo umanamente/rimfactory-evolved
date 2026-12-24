@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeDataDisk.label>fabriquer bobine de bande magnétique</MakeDataDisk.label>
+  <MakeDataDisk.description>Fabriquer une bobine de bande magnétique.</MakeDataDisk.description>
+  <MakeDataDisk.jobString>Fabrication d'une bobine de données.</MakeDataDisk.jobString>
+  <MakePRF_DroneModule.label>fabriquer UAV (emballé)</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>Fabriquer un module de drone.</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>Fabrication d'un module de drone.</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>fabriquer puce IA basique</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Fabriquer une puce IA basique.</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Fabrication d'une puce IA basique.</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>fabriquer noyau IA avancé</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Fabriquer un noyau IA avancé.</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Fabrication d'un noyau IA avancé.</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>fabriquer processeur qubit</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Fabriquer un processeur qubit.</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Fabrication d'un processeur qubit.</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>fabriquer bras robotique</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Fabriquer un bras robotique.</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Fabrication d'un bras robotique.</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>fabriquer cadre de machine petit</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Fabriquer un cadre de machine petit pour les bâtiments de l'usine.</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Fabrication d'un cadre.</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>fabriquer cadre de machine moyen</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Fabriquer un cadre de machine moyen pour un bâtiment de l'usine.</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Fabrication d'un cadre.</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>fabriquer cadre de machine avancé</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Fabriquer un cadre de machine avancé pour les bâtiments de l'usine.</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Fabrication d'un cadre.</MakeLargeFrame.jobString>
+</LanguageData>

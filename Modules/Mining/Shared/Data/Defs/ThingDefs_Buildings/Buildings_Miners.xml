@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_MinersGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <!--==================== Miners Base ====================-->
+  <ThingDef Name="PRF_MinersBase" ParentName="PRF_BuildingBase" Abstract="True">
+    <passability>PassThroughOnly</passability>
+    <blockLight>false</blockLight>
+    <blockWind>true</blockWind>
+    <designatorDropdown>PRF_MinersGroup</designatorDropdown>
+    <altitudeLayer>Building</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Flammability>0.8</Flammability>
+      <Mass>80</Mass>
+    </statBases>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <rotatable>false</rotatable>
+    <pathCost>70</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>    <!-- Ground type to build on -->
+    <castEdgeShadows>true</castEdgeShadows>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <building>
+      <uninstallWork>1800</uninstallWork>
+    </building>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+  </ThingDef>
+
+  <!--==================== Quarry T3 Plasma Drill ====================-->
+  <!-- This is a Bill type miner where it will auto add any minable ores as a bill option, This is originally from Nobo's NR AutoMachineTool mod -->
+  <!-- it behave more ore less like omnicore drill(mod), and such just this one is automatic (no pawn needed) -->
+  <ThingDef ParentName="PRF_MinersBase">
+    <defName>PRF_BillTypeMiner_I</defName>
+    <!-- Translators: Label for a plasma drill bill type used by automated miners; appears in research trees and
+         on the bill editor. -->
+    <label>plasma drill</label>
+    <thingClass>ProjectRimFactory.SAL3.Things.Assemblers.Building_Miner</thingClass>
+    <!-- Translators: Description noting advanced spacer tech allows ore selection, power balancing, and
+         occasional rare ore or junk bonuses; shown on the info card. -->
+    <description>With highly advanced spacer technology auto mining has been made more precise than ever, and you can now adjust what ores to mine for and even balance power for speed. It will set the primary ore type and receive occasional bonuses in the form of rare ores and junk.</description>
+    <tickerType>Normal</tickerType>
+    <castEdgeShadows>false</castEdgeShadows>
+    <uiIconPath>Industry/Drills/PlasmaPreview</uiIconPath>
+    <uiIconOffset>(0,-0.065)</uiIconOffset>
+    <graphicData>
+      <texPath>Industry/DrillT3</texPath>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>1000</Steel>
+      <ComponentIndustrial>25</ComponentIndustrial>
+      <ComponentSpacer>10</ComponentSpacer>
+      <Plasteel>100</Plasteel>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <statBases>
+      <WorkToBuild>7600</WorkToBuild>
+      <MaxHitPoints>800</MaxHitPoints>
+      <MarketValue>8663</MarketValue>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMiningIII</li>
+    </researchPrerequisites>
+    <size>(3,3)</size>
+    <comps>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>3000</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>20</heatPerSecond>
+      </li>
+      <li Class="ProjectRimFactory.Industry.Drills.CompProperties_DrillDisplay">
+        <model>Plasma</model>
+        <glowColor>(31,179,208,0)</glowColor>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>45~135</floatrange_SpeedFactor>
+        <powerPerStepSpeed>1000</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>0~0</floatrange_Range>
+        <powerPerStepRange>0</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power boost -->
+      <li>ITab_Bills</li>      <!-- ITab -->
+    </inspectorTabs>
+    <modExtensions>
+      <!--  <li Class="ProjectRimFactory.AutoMachineTool.ModExtension_EffectWorking">
+        <effectWorking>Drill</effectWorking>
+      </li>        -->      <!-- If want Smoke effect on or not comment out to remove smoke -->
+      <li Class="ProjectRimFactory.Common.ModExtension_Miner">
+        <excludeOres>
+          <li>Gold</li>
+          <li>Uranium</li>
+          <li>ComponentIndustrial</li>
+          <li>Plasteel</li>
+          <li>Jade</li>
+          <li>Silver</li>
+        </excludeOres>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_ModifyProduct">
+        <replaceOrigProduct>true</replaceOrigProduct>
+        <bonusYields Chance="0.05">
+          <!-- Junks -->
+          <InsectJelly Weight="0.2" Count="30"/>
+          <Steel Weight="0.2" Count="40"/>
+          <!-- Rares -->
+          <Uranium Weight="0.9" Count="40"/>
+          <Gold Weight="0.4" Count="40"/>
+          <Jade Weight="0.4" Count="40"/>
+          <Silver Weight="0.7" Count="40"/>
+          <Plasteel Weight="0.01" Count="5"/>
+        </bonusYields>
+      </li>
+	  <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>0</BaseSkill>
+        <skills>
+          <li>
+            <def>Mining</def>
+            <levelInt>20</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

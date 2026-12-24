@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  
+  <WorkGiverDef>
+    <defName>DoBillsPRF_MineShaft</defName>
+    <!-- Translators: Work giver label displayed on the pawn’s job list when assigned to bills in a mine shaft. -->
+    <label>do bills at mine shaft</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Mining</workType>
+    <priorityInType>75</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PRF_MineShaft</li>
+    </fixedBillGiverDefs>
+    <verb>mine</verb>
+    <gerund>mining at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+  
+</Defs>

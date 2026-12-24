@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--==================== T1 Industrial Cooker ====================-->
+  <!-- This is using Simple Assembler thingclass, thats more or less a normal assembler just with preset recipes -->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_SelfCookerI</defName>
+    <!-- Translators: Name displayed for an industrial cooker in the build menu and info card; indicates
+         automatic food preparation. -->
+    <label>industrial cooker</label>
+    <!-- Translators: Info card text describing the cooker's power requirement, cooking skill level, work speed
+         multiplier, and input/output cell visualization. -->
+    <description>An industrial cooker that automatically prepares simple food. Requires raw ingredients and power. Cooking skill: {cookingSkill}. Work speed: ×{workSpeed}. White cells show the input range; the yellow cell shows the output.</description>
+    <uiIconScale>0.7</uiIconScale>
+    <graphicData>
+      <texPath>SAL3/cooker1</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <MarketValue>1380</MarketValue>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>10</Steel>
+    </costList>
+    <staticSunShadowHeight>0.14</staticSunShadowHeight>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_CookerDisplay">
+        <model>Steamer</model>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>5</heatPerSecond>
+      </li>
+    </comps>
+    <recipes>      <!-- Defines recipe to make it in ThingDef directly.	 (extra from importrecipesfrom) -->
+      <li>MakeNutrientPaste</li>
+      <li>MakeNutrientPasteBulk</li>
+      <li>CookMealSimple</li>
+      <li>CookMealSimpleBulk</li>
+      <li>Make_Pemmican</li>
+      <li>Make_PemmicanBulk</li>
+    </recipes>
+    <building>
+      <canPlaceOverWall>true</canPlaceOverWall>      <!-- To be able to build as walls -->
+      <isMealSource>true</isMealSource>      <!-- So it's whether or not to show that warning on the right of the screen "need a meal source" "Either build a NPD or a Stove or a Firepit or whatever the description says" -->
+    </building>
+    <researchPrerequisites>
+      <li>PRF_SelfCooking</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <importRecipesFrom>
+          <!-- <li>ElectricStove</li> -->
+        </importRecipesFrom>
+        <workSpeedBaseFactor>1</workSpeedBaseFactor>
+        <drawStatus>false</drawStatus>
+        <doEffect>true</doEffect>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>5</BaseSkill>
+        <skills>
+          <li>
+            <def>Cooking</def>
+            <levelInt>8</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--==================== T2 modern AutoCooker ====================-->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_SelfCookerII</defName>
+    <!-- Translators: Name of an automated cooker using electric stove recipes; appears on build list and
+         inspection. -->
+    <label>modern auto-cooker</label>
+    <!-- Translators: Specifies cooking skill 12, work speed ×1.5 for this cooker; displayed in description
+         tooltip. -->
+    <description>An automated cooker that uses electric stove recipes. Cooking skill: {cookingSkill}. Work speed: ×{workSpeed}.</description>
+    <graphicData>
+      <texPath>SAL3/cooker2</texPath>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>3,3</size>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <MarketValue>1575</MarketValue>
+      <Cleanliness>5</Cleanliness>
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>10</Steel>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+    </costList>
+    <staticSunShadowHeight>0.14</staticSunShadowHeight>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_CookerDisplay">
+        <model>Range</model>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>5</heatPerSecond>
+      </li>
+    </comps>
+    <recipes>      <!-- Defines recipe to make it in ThingDef directly.	 (extra from importrecipesfrom) -->
+      <li>MakeNutrientPaste</li>
+      <li>MakeNutrientPasteBulk</li>
+    </recipes>
+    <building>
+      <canPlaceOverWall>true</canPlaceOverWall>      <!-- To be able to build as walls -->
+      <isMealSource>true</isMealSource>      <!-- So it's whether or not to show that warning on the right of the screen" You need a meal source" "Either build a NPD or a Stove or a Firepit or whatever the description says" -->
+    </building>
+    <researchPrerequisites>
+      <li>PRF_SelfCookingII</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <importRecipesFrom>
+          <li>ElectricStove</li>
+        </importRecipesFrom>        <!-- import same bills as vanilla electric stove have -->
+        <workSpeedBaseFactor>1.5</workSpeedBaseFactor>
+        <drawStatus>false</drawStatus>
+        <doEffect>true</doEffect>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>8</BaseSkill>
+        <skills>
+          <li>
+            <def>Cooking</def>
+            <levelInt>12</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--==================== T3 Spacer Cooker ====================-->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_SelfCookerIII</defName>
+    <!-- Translators: Label for a high‑tech automated cooker; seen in build menu and info card. -->
+    <label>spacer cooker</label>
+    <!-- Translators: Notes cooking skill 20, work speed ×2, no food poisoning risk; shown in its description
+         panel. -->
+    <description>An advanced automated cooker that uses electric stove recipes. Cooking skill: {cookingSkill}. Work speed: ×{workSpeed}. Does not cause food poisoning during production.</description>
+    <graphicData>
+      <texPath>SAL3/SpacerCooker</texPath>
+    </graphicData>
+    <size>3,3</size>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <MarketValue>3580</MarketValue>
+      <Cleanliness>20</Cleanliness>
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <Steel>10</Steel>
+    </costList>
+    <staticSunShadowHeight>0.14</staticSunShadowHeight>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_CookerDisplay">
+        <model>Oven</model>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>600</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>1~3</floatrange_SpeedFactor>
+        <powerPerStepSpeed>1500</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>1~4</floatrange_Range>
+        <powerPerStepRange>500</powerPerStepRange>
+
+        <allowManualRangeTypeChange>true</allowManualRangeTypeChange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>
+        <!-- range color settings
+        <blueprintMin>(1,1,1,1)</blueprintMin>
+        <blueprintMax>(0.5,0.5,0.5,0.6)</blueprintMax>
+        <instance>(1,1,1,1)</instance>
+        <otherInstance>(1,1,1,0.35)</otherInstance>
+        -->
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power boost -->
+    </inspectorTabs>
+    <recipes>      <!-- Defines recipe to make it in ThingDef directly.	 (extra from importrecipesfrom) -->
+      <li>MakeNutrientPaste</li>
+      <li>MakeNutrientPasteBulk</li>
+    </recipes>
+    <building>
+      <canPlaceOverWall>true</canPlaceOverWall>      <!-- To be able to build as walls -->
+      <isMealSource>true</isMealSource>      <!-- So it's whether or not to show that warning on the right of the screen" You need a meal source" "Either build a NPD or a Stove or a Firepit or whatever the description says" -->
+    </building>
+    <researchPrerequisites>
+      <li>PRF_SelfCorrectingAssemblers</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <importRecipesFrom>          <!-- import same bills as vanilla electric stove have -->
+          <li>ElectricStove</li>
+        </importRecipesFrom>
+        <workSpeedBaseFactor>2</workSpeedBaseFactor>
+        <drawStatus>false</drawStatus>
+        <doEffect>true</doEffect>
+        <MayCauseFoodPoisoning>false</MayCauseFoodPoisoning>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>20</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>10</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef></Defs>

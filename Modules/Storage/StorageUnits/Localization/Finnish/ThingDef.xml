@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I.label>digitaalinen varasto</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Varastoi {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Kapasiteettia voi muuttaa modin asetuksissa. Varastoidut tavarat ovat turvassa myös sähkökatkon aikana.</PRF_DigitalStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.label>arkistovarasto</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Varastoi enintään {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Varastoidut tavarat säilyvät turvassa sähkökatkon aikana. Siirtokuntalaiset pääsevät käsiksi arkiston esineisiin tulo-/lähtöporttien kautta.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>työntävä tulo-/lähtöportti</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Muokattu tulo-/lähtöportti työntää tavarat suoraan seuraavaan ruutuun, kuljetinhihnalle tai muuhun kohteeseen. Säästää tilaa verrattuna erilliseen poimijaan.\nToimii lähinnä lähtöporttina.</PRF_IOPPusher_I.description></LanguageData>

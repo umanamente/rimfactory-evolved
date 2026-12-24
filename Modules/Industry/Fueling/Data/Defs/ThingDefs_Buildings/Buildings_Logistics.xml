@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--==================== Fueling Dispenser ====================-->
+  <ThingDef ParentName="PRF_BuildingBase">
+    <defName>PRF_FuelingMachine</defName>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- Translators: Label for a fueling dispenser shown in the build menu and info card. -->
+    <label>fueling dispenser</label>
+    <!-- Translators: Description explains automatic refueling of generators, braziers, mortars, etc., using
+         input to output cells; noted on the info card. -->
+    <description>A simple refueling machine capable of refueling all standard refuelable objects like generators, braziers, and mortars. It will attempt to fuel the output (yellow cell) with objects from the input (white cell).\n\n(Works with "refuelable comp" buildings and some others eg, SoS, CE.)</description>
+    <thingClass>ProjectRimFactory.Industry.Building_FuelingMachine</thingClass>
+    <graphicData>
+      <texPath>Industry/FuelingMachine</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.4)</drawSize>
+    </graphicData>
+    <uiIconPath>Industry/FuelingMachineIcon</uiIconPath>
+    <size>(1,1)</size>
+    <passability>PassThroughOnly</passability>
+    <castEdgeShadows>true</castEdgeShadows>
+    <statBases>
+      <WorkToBuild>450</WorkToBuild>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>1560</MarketValue>
+      <Flammability>1.0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <!-- Cost list for lite
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>-->
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>false</shortCircuitInRain>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <tickerType>Rare</tickerType>
+    <rotatable>true</rotatable>
+    <staticSunShadowHeight>0.1</staticSunShadowHeight>
+    <researchPrerequisites>
+      <li>PRF_BeltsI</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>ProjectRimFactory.Industry.PlaceWorker_FuelingMachine</li>
+    </placeWorkers>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+  </ThingDef></Defs>

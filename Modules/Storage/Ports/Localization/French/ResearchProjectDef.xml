@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_StorageIO.label>Stockage holographique Thornsworth</PRF_StorageIO.label>
+  <PRF_StorageIO.description>Le créateur d’holographie Thornsworth a produit des chefs‑d’œuvre pendant de nombreuses années malgré une cécité progressive. Lorsque le stockage holographique d’objets a été perfectionné, il a joué un rôle clé dans son développement.\nLes objets peuvent être stockés dans une unité de stockage numérique, qui peut transmettre et recevoir sans fil vers n’importe quel port E/S sur la carte.\n\nVous nous manquerez, Thornsworth.</PRF_StorageIO.description>
+
+  <PRF_StorageIO_II.label>stockage sans fil amélioré</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Avancées dans le stockage sans fil. \nVous permet de construire des extracteurs E/S (et plus, bientôt).</PRF_StorageIO_II.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CaretakerDroneStation.label>관리 드론 기지</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>최대 20대의 드론을 수용합니다. 운반, 청소, 스위치 조작, 화재 진압 작업을 수행합니다. 많은 전력을 사용하며 보통 정착지에 하나면 충분합니다.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>건설 드론 기지</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>최대 20대의 드론을 수용합니다. 채굴과 건설을 수행합니다. 많은 전력을 사용하며 보통 정착지에 하나면 충분합니다.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>야생 식물 채취기</GrowingDroneStation.label>
+  <GrowingDroneStation.description>최대 20대의 드론을 수용합니다. 나무와 식물을 채취합니다. 많은 전력을 사용하며 보통 정착지에 하나면 충분합니다.</GrowingDroneStation.description>
+  <WarDroneStation.label>전투 지원 드론 기지</WarDroneStation.label>
+  <WarDroneStation.description>위기 시 정착민을 돕는 드론 기지입니다. 전투 능력은 없지만 화재 진압, 박격포 재보급을 수행하고 호환 패치가 있으면 쓰러진 사람을 구조하거나 체포할 수 있습니다.</WarDroneStation.description>
+</LanguageData>

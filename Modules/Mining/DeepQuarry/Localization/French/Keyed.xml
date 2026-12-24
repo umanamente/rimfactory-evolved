@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkI_HelpText>Produit une ressource aléatoire toutes les 8 heures environ. Les ressources courantes sont plus probables. Peut attirer des infestations d’insectoïdes.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Produit une ressource aléatoire toutes les 3 heures environ. Les ressources courantes sont plus probables. Peut attirer des infestations d’insectoïdes.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>Le forage pulsé Mk.II de niveau 3 produira automatiquement des ressources aléatoires à intervalles réguliers, mais il ne produira pas de blocs de roche ni n’induira d’infestations, ce qui rend le rendement en matériaux précieux beaucoup plus élevé.\n\nLes mods ajoutant des matériaux supplémentaires sont inclus automatiquement, mais il est impossible de savoir si un mod ajoute davantage de blocs de roche. Si ce forage produit des blocs de roche, le mod concerné nécessitera une correction.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Nombre total de roches extraites jusqu'à présent : {0}</DeepQuarry_TotalSoFar></LanguageData>

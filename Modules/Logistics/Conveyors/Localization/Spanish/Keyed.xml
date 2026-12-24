@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Establecer el número máximo de artículos/pilas </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>El procesamiento se detiene cuando se alcanza el límite. Puedes seleccionar un área para contar. Asegúrate de que la salida pueda colocarse allí.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Deja caer el objeto transportado sobre el suelo cercano, incluso desde cintas subterráneas.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>¡Los separadores deben tener un enlace de salida activo!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.Conveyor.IsEndOfLineSetting>Cinta de retención</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>¿Esta cinta es el final de su línea o descarga en un ensamblador? Si está marcada, mantendrá los objetos hasta que alguien los tome. Si no, enviará los objetos al siguiente transportador o los dejará caer al suelo (si hay espacio).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsAtEndOfLine>Final de la línea de cinta</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>muy alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normal</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>bajo</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filtro</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Establece el filtro de objetos para esta dirección de salida.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Desconectado)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Seleccionar copiar desde</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>Las cintas transportadoras enviarán artículos a lo largo de su trayectoria. Se conectan automáticamente a otras cintas, incluidas las que miran en direcciones distintas, excluyendo aquellas que se miran entre sí. Puedes dividir pilas o filtrar selectivamente artículos hacia otras cintas usando distribuidoras (siempre y cuando la cinta y el distribuidor estén por encima o debajo del suelo). Conectar cintas por encima y debajo requiere una entrada o salida subterránea, pero los extractores no necesitan esta conversión independientemente de su posición.\n\nLas cintas no son sofisticadas; empujarán objetos a cualquier espacio vacío delante de ellas, incluidos contenedores y zonas de stockpile. Si quieres colocar artículos en todo el destino objetivo considera habilitar "Puede enviar a todo el stockpile" en la configuración de la cinta. Tampoco obedecen los filtros; esta función requiere extractores.\n\nPuedes establecer cualquier segmento como la "cinta final" en la configuración para que el artículo se detenga y pueda ser usado por un ensamblador, esto no necesita estantería ni hopper.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Las cintas transportadoras de pared funcionan igual que las estándar excepto que aíslan habitaciones entre sí. Funcionan con todos los tipos de extractores y se enlazan sin problemas con cintas estándar. Puedes dirigir su salida a almacenamiento sin usar un extractor.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Las cintas subterráneas pueden pasar bajo maquinaria y paredes sin problema. Sin embargo, no interactúan con las cintas estándar salvo que estén vinculadas mediante entradas y salidas subterráneas. Las cintas subterráneas también requieren un extractor o una salida subterránea para recuperar artículos. Ten en cuenta que los distribuidores deben coincidir: las cintas de superficie usan distribuidoras de superficie, y las subterráneas usan distribuidoras subterráneas.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Entrada subterránea: necesaria para combinar cintas estándar con cintas subterráneas, pero no se necesita para iniciar ninguna longitud de cinta subterránea. En otras palabras, puedes enlazar un extractor de superficie directamente a una cinta subterránea estándar para enviarla bajo tierra.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Salida subterránea: necesaria para que las cintas subterráneas salgan o interactúen con almacenamiento, stockpiles y cintas de superficie. Sin salida, una cinta subterránea sin terminar seguirá transportando artículos hasta que algo los extraiga o se añada otra sección.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Establece direcciones de salida, prioridades y filtros de artículo en Ruta. La mesa giratoria elige la salida con mayor prioridad disponible y alterna entre salidas elegibles de igual prioridad.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Mantén pulsado el botón izquierdo del ratón y arrastra para colocar una cinta.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Gira esta sección para enviar objetos en esa dirección.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Gira esta sección. Las dos cintas se enfrentarán y no podrán transferir objetos entre ellas.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Mantén pulsado el botón izquierdo del ratón y arrastra para extender la cinta. Regresa para acortarla. Suelta para colocar planos, o pulsa Esc para cancelar.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Secciones de cinta ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Ruta bloqueada. Vuelve a la última celda válida.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Deshacer ruta</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Cancelar todas las {0} plantillas del último arrastre (Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>Ruta</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Rodillos</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Establece direcciones de salida, prioridades y filtros de artículos para uno o más rodillos de cinta.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Editar</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Todos seleccionados</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>{0} seleccionados</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Entrada</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>Salida</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>Abierto</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Cerrado</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>Abrir</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>Cerrar</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>Sin ruta</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>Suelo</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Entrada automática</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>No hay salidas editables en este lado.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} de {1} abiertos</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>Prioridad</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Filtro de artículos</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Todos los artículos · Editar</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Filtros diferentes · Editar</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} tipos permitidos · Editar</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Copiar filtro de almacenamiento…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Clic izquierdo — seleccionar · Clic derecho — alternar</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Filtro compartido para {0} salidas.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Filtros diferentes. La primera salida se usa como plantilla para todas las {0}.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Aplicar a {0} salidas</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>Mostrar cintas transportadoras subterráneas en el mapa.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Elige una salida · {0} tramos subterráneos</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Elige una casilla delante de la entrada.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>No se puede construir una cinta subterránea aquí.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Gira la salida para que no apunte hacia la cinta entrante.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>La entrada no está conectada a ninguna salida de cinta subterránea.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>La salida no está conectada a ninguna entrada de cinta subterránea.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>Túnel interrumpido</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>Conectar túnel</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>Planifica los tramos subterráneos que faltan y orienta los existentes hacia la salida. También gira la entrada o la salida si es necesario.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

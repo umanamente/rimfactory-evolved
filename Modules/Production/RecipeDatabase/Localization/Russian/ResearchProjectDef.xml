@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <PRF_MagneticTape.label>Магнитная лента</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>Узнайте, как создавать и использовать магнитную ленту старой школы для хранения инструкций. Делайте диски данных на таблице обработки.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Знакомство с базой рецептов</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Вы научились делать магнитную ленту и записывать на неё инструкции.\nСоздайте на станке диски данных. Они нужны, чтобы импортировать рецепты с верстаков в базу рецептов.\nУстановите базу возле верстака и нажмите «Импортировать» для нужных рецептов. Затем базу можно перенести к другому верстаку, чтобы скопировать ещё рецепты, или установить рядом со сборщиком.\nПри переносе рецепты в базе сохраняются. Если убрать базу из зоны подключения сборщиков, их настроенные задания пропадут.</PRF_MagneticTape.discoveredLetterText></LanguageData>

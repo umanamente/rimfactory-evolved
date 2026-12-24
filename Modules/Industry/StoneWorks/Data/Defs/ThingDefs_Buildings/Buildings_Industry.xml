@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--==================== Stoneworks ====================-->
+  <ThingDef ParentName="PRF_IndustrialBase">
+    <defName>PRF_StoneWorks</defName>
+    <!-- Translators: Label displayed for an automated stone‑cutting device; appears in the build menu and info
+         card. -->
+    <label>industrial automatic mason</label>
+    <thingClass>ProjectRimFactory.SAL3.Things.Assemblers.Building_SimpleAssembler</thingClass>    <!-- Using assembler type -->
+    <graphicData>
+      <texPath>Industry/StoneCutter</texPath>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <uiIconPath>Industry/Machines/MasonIcon</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <designatorDropdown>PRF_IndustryGroup</designatorDropdown>
+    <size>(2,2)</size>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <statBases>
+      <WorkToBuild>1000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <MarketValue>2184</MarketValue>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <!-- Translators: Shown as the device’s description when inspected; describes its CNC‑style operation
+         producing bricks or simple art. -->
+    <description>An automated device akin to an automatic CNC router which is capable of processing stone into bricks, or even some reasonable looking art.</description>
+    <costList>
+      <Steel>400</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+    </costList>
+    <!-- Worktable menus such as Dubs Mint Menus read ThingDef.AllRecipes directly. -->
+    <recipes>
+      <li>Make_StoneBlocksAny</li>
+      <li>Make_StoneBlocksSandstone</li>
+      <li>Make_StoneBlocksGranite</li>
+      <li>Make_StoneBlocksLimestone</li>
+      <li>Make_StoneBlocksSlate</li>
+      <li>Make_StoneBlocksMarble</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">Make_StoneBlocksVacstone</li>
+    </recipes>
+    <comps>
+      <li Class="ProjectRimFactory.Industry.Machines.CompProperties_IndustrialDisplay">
+        <model>Mason</model>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>300</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>5</heatPerSecond>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <drawStatus>true</drawStatus>
+        <doEffect>false</doEffect>
+        <importRecipesFrom>
+          <li>TableStonecutter</li>
+        </importRecipesFrom>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>10</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+    <staticSunShadowHeight>1</staticSunShadowHeight>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <castEdgeShadows>false</castEdgeShadows>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+      <li>PRF_CoreTierI</li>
+    </researchPrerequisites>
+  </ThingDef></Defs>

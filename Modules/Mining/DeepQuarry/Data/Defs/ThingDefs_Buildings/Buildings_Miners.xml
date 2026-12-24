@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--==================== Quarry T1 Auger drill ====================-->
+  <!-- This is old type miner from original prf, it will mine random ores from any minable resource when powered -->
+  <ThingDef ParentName="PRF_MinersBase">
+    <defName>PRF_DeepQuarry_mkI</defName>
+    <!-- Translators: Label for an auger drill (early automated quarry); appears in the build menu and info card. -->
+    <label>auger drill</label>
+    <thingClass>ProjectRimFactory.Industry.Building_DeepQuarry</thingClass>
+    <!-- Translators: Info card text describing continuous extraction of random resources every ~8 hours and
+         warning that it may attract insectoid infestations. -->
+    <description>An early automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
+    <uiIconPath>Industry/Drills/AugerMkIPreview</uiIconPath>
+    <uiIconOffset>(0,-0.065)</uiIconOffset>
+    <graphicData>
+      <texPath>Industry/Drill</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <castEdgeShadows>false</castEdgeShadows>
+    <size>(2,2)</size>
+    <statBases>
+      <WorkToBuild>4000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+      <MarketValue>2175</MarketValue>
+      <Beauty>-25</Beauty>
+      <Mass>35</Mass>
+    </statBases>
+    <costList>
+      <Steel>450</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>10.0</fuelConsumptionRate>
+        <fuelCapacity>100.0</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="ProjectRimFactory.Industry.Drills.CompProperties_DrillDisplay">
+        <model>AugerMkI</model>
+        <glowColor>(144,111,30,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_CreatesInfestations"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>6</heatPerSecond>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_Effecter">
+        <effect>RFE_DrillAudio</effect>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Industry.DeepQuarryDefModExtension">
+        <TickCount>8</TickCount>
+      </li>
+      <!-- excludeOres : exclude ore list. -->
+      <li Class="ProjectRimFactory.Common.ModExtension_Miner">
+        <excludeOres>
+          <li>Gold</li>
+          <li>Uranium</li>
+          <li>ComponentIndustrial</li>
+          <li>Steel</li>
+          <li>Plasteel</li>
+          <li>Jade</li>
+          <li>Silver</li>
+        </excludeOres>
+      </li>
+      <!-- ModifyProduct - give bonus items :
+           Bonus yield ore list. for example: 10% bonus yield chance, Steel bonus : Plasteel bonus = 1 : 2
+               (so 10% of anything, and get twice as much bonus plasteel as bonus steel)
+           <bonusYields Chance="0.1">
+             <Steel Weight="1" Count="10" />
+             <Plasteel Weight="2" Count="15" />
+           </bonusYields>
+           <replaceOrigProduct>true</replaceOrigProduct> - whether to replace product or add bonus in addition; defaults to false (add)
+      -->
+      <li Class="ProjectRimFactory.Common.ModExtension_ModifyProduct">
+        <replaceOrigProduct>true</replaceOrigProduct>
+        <bonusYields Chance="0.18">
+          <ChunkSlagSteel Weight="1" Count="1"/>
+          <Gold Weight="0.02" Count="10"/>
+          <Jade Weight="0.02" Count="10"/>
+          <Silver Weight="0.02" Count="30"/>
+        </bonusYields>
+      </li>
+    </modExtensions>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMining</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!--==================== Quarry T2 ====================-->
+  <ThingDef ParentName="PRF_MinersBase">
+    <defName>PRF_DeepQuarry_mkII</defName>
+    <!-- Translators: Label for a pulse drill Mk.I (deep quarry) displayed in the build menu and info card. -->
+    <label>pulse drill Mk.I</label>
+    <thingClass>ProjectRimFactory.Industry.Building_DeepQuarry</thingClass>
+    <!-- Translators: Info card text describing continuous resource extraction every ~3 hours and warning about
+         attracting insectoid infestations; appears on the info card. -->
+    <description>An automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
+    <castEdgeShadows>false</castEdgeShadows>
+    <uiIconPath>Industry/Drills/PulseMkIPreview</uiIconPath>
+    <uiIconOffset>(0,-0.065)</uiIconOffset>
+    <graphicData>
+      <texPath>Industry/DeepQuarry</texPath>
+      <drawSize>(2.4,2.4)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <statBases>
+      <WorkToBuild>6500</WorkToBuild>
+      <MaxHitPoints>350</MaxHitPoints>
+      <MarketValue>2940</MarketValue>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>400</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <Plasteel>50</Plasteel>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>800</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_CreatesInfestations"/>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>5</heatPerSecond>
+      </li>
+      <li Class="ProjectRimFactory.Industry.Drills.CompProperties_DrillDisplay">
+        <model>PulseMkI</model>
+        <glowColor>(115,45,14,0)</glowColor>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_Effecter">
+        <effect>RFE_DrillAudio</effect>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Industry.DeepQuarryDefModExtension">
+        <TickCount>3</TickCount>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Miner">
+        <excludeOres>
+          <li>ComponentIndustrial</li>
+          <li>Plasteel</li>
+          <li>ChunkSandstone</li>
+          <li>ChunkGranite</li>
+          <li>ChunkLimestone</li>
+          <li>ChunkSlate</li>
+          <li>ChunkMarble</li>
+        </excludeOres>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_ModifyProduct">
+        <replaceOrigProduct>true</replaceOrigProduct>
+        <bonusYields Chance="0.1">
+          <ChunkSandstone Weight="1" Count="1"/>
+          <ChunkGranite Weight="1" Count="1"/>
+          <ChunkLimestone Weight="1" Count="1"/>
+          <ChunkSlate Weight="1" Count="1"/>
+          <ChunkMarble Weight="1" Count="1"/>
+        </bonusYields>
+      </li>
+    </modExtensions>
+    <staticSunShadowHeight>0</staticSunShadowHeight>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMiningII</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!--=========================== Portable Miner MkI ==================================-->
+  <!-- This is a drone/cultivator type miner that can mine in a selected area. -->
+  <!-- <ThingDef ParentName="PRF_MiniDroneStation">
+    <defName>PRF_PortableMinerMkI</defName>
+    <label>portable miner Mk.I</label>
+    <designatorDropdown>PRF_MinersGroup</designatorDropdown>
+    <graphicData>
+      <texPath>Drones/MiniDroneStation</texPath>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <description>This is a portable drone miner Mk.I. It works in much the same way as a cultivator and can be picked and carried when you are traveling around the rim for your remote mining operations. It is also excellent for excavating your new base.\nIt has a base mining level of 10 but can be upgraded with drone research.\nIt will take breaks to not overheat and only work 1-hour shifts.</description>
+    <costList>
+      <PRF_DroneModule>2</PRF_DroneModule>
+      <Steel>30</Steel>
+      <Plasteel>20</Plasteel>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MarketValue>1050</MarketValue>
+      <WorkToBuild>750</WorkToBuild>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Mass>20</Mass>
+    </statBases>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>2</fuelCapacity>
+        <fuelConsumptionPerTickInRain>0</fuelConsumptionPerTickInRain>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelFilter>
+          <thingDefs>
+            <li>PRF_DroneModule</li>
+          </thingDefs>
+        </fuelFilter>
+        <targetFuelLevelConfigurable>true</targetFuelLevelConfigurable>
+        <initialConfigurableTargetFuelLevel>2</initialConfigurableTargetFuelLevel>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+
+
+        <allowManualRangeTypeChange>true</allowManualRangeTypeChange>
+        <minPowerForRange>850</minPowerForRange>
+        <minRange>6</minRange>
+        <maxPowerForRange>1650</maxPowerForRange>
+        <maxRange>12</maxRange>
+        <rangeType>ProjectRimFactory.Common.FacingRectRange</rangeType>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Drones.DefModExtension_DroneStation">
+        <displayDormantDrones>false</displayDormantDrones>
+        <spawnWithFullDrones>true</spawnWithFullDrones>
+        <Sleeptimes>1,3,5,7,9,11,13,15,17,19,21,23</Sleeptimes>
+        <workTypes>
+          <li>Mining</li>
+        </workTypes>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ReserchOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+          <li>
+            <def>Mining</def>
+            <levelInt>10</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMiningII</li>
+      <li>PRF_BasicDrones</li>
+    </researchPrerequisites>
+  </ThingDef> -->
+
+  <!--=========================== Portable Miner MkII ==================================-->
+  <!-- <ThingDef ParentName="PRF_MiniDroneStation">
+    <defName>PRF_PortableMinerMkII</defName>
+    <label>portable miner Mk.II</label>
+    <designatorDropdown>PRF_MinersGroup</designatorDropdown>
+    <graphicData>
+      <texPath>Drones/MiniDroneStation</texPath>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>true</rotatable>
+    <description>This is a portable drone miner Mk.II. It works in much the same way as a cultivator and can be picked and carried when you are traveling around the rim for your remote mining operations. It is also excellent for excavating your new base.\nIt has a base mining level of 10 but can be upgraded with drone research.\nIt will take breaks to not overheat and only work 1-hour shifts.</description>
+    <costList>
+      <PRF_DroneModule>4</PRF_DroneModule>
+      <Steel>10</Steel>
+      <Plasteel>30</Plasteel>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MarketValue>4080</MarketValue>
+      <WorkToBuild>1200</WorkToBuild>
+      <MaxHitPoints>125</MaxHitPoints>
+      <Mass>35</Mass>
+    </statBases>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>
+    </inspectorTabs>
+    <comps Inherit="false">
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlantSolar</compClass>
+        <basePowerConsumption>-1</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>4</fuelCapacity>
+        <fuelConsumptionPerTickInRain>0</fuelConsumptionPerTickInRain>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelFilter>
+          <thingDefs>
+            <li>PRF_DroneModule</li>
+          </thingDefs>
+        </fuelFilter>
+        <targetFuelLevelConfigurable>true</targetFuelLevelConfigurable>
+        <initialConfigurableTargetFuelLevel>4</initialConfigurableTargetFuelLevel>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+
+
+        <allowManualRangeTypeChange>true</allowManualRangeTypeChange>
+
+        <minRange>8</minRange>
+        <maxPowerForRange>1700</maxPowerForRange>
+        <maxRange>20</maxRange>
+        <rangeType>ProjectRimFactory.Common.FacingRectRange</rangeType>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Drones.DefModExtension_DroneStation">
+        <displayDormantDrones>false</displayDormantDrones>
+        <spawnWithFullDrones>true</spawnWithFullDrones>
+        <Sleeptimes>1,2,3,4,5,19,20,21,22,23,0</Sleeptimes>
+        <workTypes>
+          <li>Mining</li>
+          <li>Hauling</li>
+        </workTypes>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ReserchOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+          <li>
+            <def>Mining</def>
+            <levelInt>10</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMiningIII</li>
+      <li>PRF_BasicDrones</li>
+    </researchPrerequisites>
+  </ThingDef> -->
+
+  <!--==================== Quarry T3.2  ====================-->
+  <ThingDef ParentName="PRF_MinersBase">
+    <defName>PRF_DeepQuarry_mkIII</defName>
+    <!-- Translators: Label for a pulse drill Mk.II, the most advanced automated quarry; shown in the build menu
+         and info card. -->
+    <label>pulse drill Mk.II</label>
+    <!-- Translators: Description explaining it mines safely without attracting insectoids and only produces
+         valuable minerals, never stone; appears on the info card. -->
+    <description>The most advanced form of the automated quarry, this device uses advanced techniques to safely mine without drawing the attention of insectoids. It will also only produce valuable minerals, never stone.</description>
+    <thingClass>ProjectRimFactory.Industry.Building_DeepQuarry</thingClass>
+    <castEdgeShadows>false</castEdgeShadows>
+    <uiIconPath>Industry/Drills/PulseMkIIPreview</uiIconPath>
+    <uiIconOffset>(0,-0.065)</uiIconOffset>
+    <graphicData>
+      <texPath>Industry/DrillT32</texPath>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <statBases>
+      <WorkToBuild>6800</WorkToBuild>
+      <MaxHitPoints>800</MaxHitPoints>
+      <MarketValue>6893</MarketValue>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <costList>
+      <Steel>1000</Steel>
+      <ComponentIndustrial>25</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Plasteel>50</Plasteel>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>5000</basePowerConsumption>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>20</heatPerSecond>
+      </li>
+      <li Class="ProjectRimFactory.Industry.Drills.CompProperties_DrillDisplay">
+        <model>PulseMkII</model>
+        <glowColor>(151,76,216,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Industry.DeepQuarryDefModExtension">
+        <TickCount>2</TickCount>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Miner">
+        <excludeOres>
+          <li>ComponentIndustrial</li>
+          <li>Plasteel</li>
+          <li>ChunkSandstone</li>
+          <li>ChunkGranite</li>
+          <li>ChunkLimestone</li>
+          <li>ChunkSlate</li>
+          <li>ChunkMarble</li>
+        </excludeOres>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_ModifyProduct">
+        <replaceOrigProduct>true</replaceOrigProduct>
+        <bonusYields Chance="0.1">
+          <!-- Junks -->
+          <InsectJelly Weight="0.2" Count="30"/>
+          <Steel Weight="0.18" Count="40"/>
+          <ComponentIndustrial Weight="0.02" Count="5"/>
+          <!-- Rares -->
+          <Uranium Weight="0.9" Count="40"/>
+          <Gold Weight="0.4" Count="40"/>
+          <Jade Weight="0.4" Count="40"/>
+          <Silver Weight="0.6" Count="40"/>
+          <Plasteel Weight="0.03" Count="5"/>
+        </bonusYields>
+      </li>
+    </modExtensions>
+
+    <staticSunShadowHeight>0</staticSunShadowHeight>
+    <researchPrerequisites>
+      <li>PRF_AutonomousMiningIII</li>
+    </researchPrerequisites>
+  </ThingDef></Defs>

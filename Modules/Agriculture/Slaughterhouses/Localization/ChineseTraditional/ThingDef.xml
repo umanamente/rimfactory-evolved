@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>進階屠宰機</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>先進的機器人屠宰設備，可宰殺牲畜、精確切割並收集肉及其他產物，完成後自動輸出。</PRF_Slaughterhouse.description>
+
+  <PRF_Slaughterhouse_II.label>裝甲屠宰場</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>根據設定的畜群上限自動屠宰多余動物，將完整尸體送到選定輸出格。裝甲屠宰室可容納屠宰時的爆炸和毒氣云。請在屠宰設定中檢查可能繞過防護的未知效果。</PRF_Slaughterhouse_II.description>
+</LanguageData>

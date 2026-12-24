@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>이동식 보관 구역</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>인근 공사에 필요한 자재를 선택하는 이동식 보관 구역을 건설합니다. 정착민이 보급하고 플레이어가 주차 위치를 정합니다.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>네트워크 건설 수레</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>건설 수레를 여러 디지털 저장고에 연결하고 지도 내의 자재 운송을 조정합니다.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>수레 현대화</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>개별 수레에 개선된 적재함, 조향장치, 구동장치, 수신기와 관절형 차체를 설치합니다.</RFE_WagonUpgrades.description>
+</LanguageData>

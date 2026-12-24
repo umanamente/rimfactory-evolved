@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <PRF_UniversalAutocrafting.label>Универсальная автоматическая обработка</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Создавайте здания, которые могут обрабатывать рецепты, предоставленные им через базу данных рецептов. Как и ваш преданный кратер, но не будет иметь умственных разрывов по глупым причинам.</PRF_UniversalAutocrafting.description>
+  
+  <PRF_SelfCorrectingAssemblers.label>Самокорректирующие сборщики</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Узнайте, как сделать новый тип ассемблера, который медленно улучшает скорость создания.</PRF_SelfCorrectingAssemblers.description>
+
+
+
+  <PRF_MachineLearning.label>Машинное обучение</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Научите машины, как улучшить свои способности самостоятельно. Разблокирует ИИ-иследователя. Также позволяет создавать модули дронов на роботизированной рабочей таблице.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>квантовые самообучающиеся сборщики</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Открывает два вида адаптивных сборщиков. Один работает очень быстро, но выпускает предметы низкого качества. Другой медленный, зато начинает с более высокого качества.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Знакомство со сборщиками</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Вы открыли первый универсальный сборщик. Он может создавать те же предметы, что и обычные верстаки. Скопируйте рецепты в базу и установите её возле сборщика, чтобы рецепты стали доступны.\nСборщик расходует исходные предметы и не может вернуть тот же предмет. Рецепты, которым это требуется, например из Mend and Recycle, не работают.\n\nНавыки сборщика равны 10. В списке появятся только рецепты с требованиями до 10 включительно. У сборщика следующего уровня навыки выше.\nСкорость этой модели постоянна и со временем не растёт, в отличие от следующей модели.</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

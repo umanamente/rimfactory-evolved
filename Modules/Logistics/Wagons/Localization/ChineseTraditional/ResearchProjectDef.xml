@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>移動庫存區</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>建造可為附近工地自動選擇物料的輪式庫存區。殖民者補貨，由玩家指定停車位置。</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>聯網施工運輸車</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>將施工車輛連接到多個數位倉儲，協調全地圖的補給運輸。</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>運輸車現代化</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>為單個車輛安裝改進的貨臺、轉向機構、傳動裝置、接收器和鉸接底盤。</RFE_WagonUpgrades.description>
+</LanguageData>

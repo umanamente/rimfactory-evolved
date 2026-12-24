@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper_HelpText>Le chariot intelligent attire les articles proches du sol ou des cellules de stockage sur lui et les retient afin qu'ils puissent être utilisés par un assembleur.\n\nSi vous l'utilisez sur un assembleur, n'oubliez pas d'activer l'option « Autoriser interdits » de l'assembleur pour permettre le tirage depuis le chariot.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Définir quantités min/max</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>Utiliser le minimum ?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>Utiliser le maximum ?</SmartHopper_Maximum_Label>
+  <SmartHopper_MaximumKeyword>Maximum</SmartHopper_MaximumKeyword>
+  <SmartHopper_MinimumKeyword>Minimum</SmartHopper_MinimumKeyword>
+  <SmartHopper_Minimum>Limite minimale actuelle : {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Limite maximale actuelle : {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Lorsqu'il est activé, le distributeur intelligent désinterdit ses objets si la pile stockée a moins de X unités. Il ne prendra également des objets que s'il y en a suffisamment autour pour dépasser le minimum.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Lorsqu'il est activé, le distributeur intelligent cessera de prendre des objets si la pile est pleine ou si sa taille dépasse ou atteint X.</SmartHopper_Maximum_UseTooltip>
+  <PRF.SmartHopper.ITab.Name>Ramassage</PRF.SmartHopper.ITab.Name>
+  <PRF.SmartHopper.ITab.Description>Paramètres de ramassage :</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.AllowGround>Sol</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Zone de stockage</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Bâtiment de stockage</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowForbidden>Autoriser les interdits</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>Autoriser le convoyeur</PRF.SmartHopper.ITab.AllowBelt>
+  <SmartHopper_PickupFromGround>Ramasser du sol</SmartHopper_PickupFromGround>
+</LanguageData>

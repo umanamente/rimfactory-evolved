@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Help text for a basic self-cooker: bill ordering, output selection, ingredient supply, power
+       connection; limited recipe set, cooking skill 8. -->
+  <PRF_SelfCookerI_HelpText>Add bills in the desired order, select the output cell, supply ingredients and connect power. This cooker has a limited selection of recipes. Cooking skill: 8.</PRF_SelfCookerI_HelpText>
+  <!-- Translators: Help text for an intermediate self-cooker: similar setup, uses electric stove recipes
+       requiring cooking skill ≤12. -->
+  <PRF_SelfCookerII_HelpText>Add bills in the desired order, select the output cell, supply ingredients and connect power. Uses electric stove recipes that require cooking skill 12 or less.</PRF_SelfCookerII_HelpText>
+  <!-- Translators: Help text for an advanced self-cooker: similar setup, uses electric stove recipes, cooking
+       skill 20, and guarantees no food poisoning during production. -->
+  <PRF_SelfCookerIII_HelpText>Add bills in the desired order, select the output cell, supply ingredients and connect power. Uses electric stove recipes. Cooking skill: 20. Does not cause food poisoning during production.</PRF_SelfCookerIII_HelpText></LanguageData>

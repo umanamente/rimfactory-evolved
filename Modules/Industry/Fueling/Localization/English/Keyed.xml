@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Translators: Describes fueling machine operation: robotic arm points at target structure, fuel placed in
+       white cells, power supplied; refuels standard units, mortars, and certain modded turrets (CE, SoS
+       Torpedos). -->
+  <PRF_FuelingMachine_HelpText>The fueling machine is quite simple to use. Point the robotic arm designated by the yellow cell at the structure you want to fuel, place fuel next to it in the white cells, and give it power.\n\nRefuels most standard refuelables.\nIt is also capable of fueling mortars and some modded mortars/turrets.\n(Supports CE turrets and SoS Torpedos.)</PRF_FuelingMachine_HelpText></LanguageData>

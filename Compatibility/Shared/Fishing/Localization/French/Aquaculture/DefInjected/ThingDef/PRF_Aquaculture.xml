@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_T1_Aquaculture.label>ferme piscicole d'eau douce</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Machine automatisée de pêche en eau douce. Pour l'utiliser, il suffit d'insérer une tâche et la machine effectuera son travail.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>ferme piscicole d'eau salée</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Machine automatisée de pêche en eau salée. Pour l'utiliser, il suffit d'insérer une tâche et la machine effectuera son travail.</PRF_T2_Aquaculture.description>
+  <PRF_FishFood.label>nourriture pour poissons</PRF_FishFood.label>
+  <PRF_FishFood.description>Nourriture animale composée de viande et de plantes mélangées, utilisée pour nourrir les poissons dans les réservoirs. Les humanoïdes ne doivent pas la consommer.</PRF_FishFood.description>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.label>hacer bloques de granito en masa</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Corta trozos de granito en bloques de granito utilizables en masa.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>hacer bloques de caliza en masa</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Corta trozos de caliza en bloques de caliza utilizables en masa.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>hacer bloques de mármol en masa</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Corta trozos de mármol en bloques de mármol utilizables en masa.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>hacer bloques de arenisca en masa</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Corta trozos de arenisca en bloques de arenisca utilizables en masa.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>hacer bloques de pizarra en masa</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Corta trozos de pizarra en bloques de pizarra utilizables en masa.</PRF_SlateBlocksBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>hacer bloques de piedra en masa</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Corta trozos de roca en bloques de piedra utilizables en masa.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>Cortando bloques de piedra del trozo.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Cortando bloques de piedra del trozo.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Cortando bloques de piedra del trozo.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Cortando bloques de piedra del trozo.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Cortando bloques de piedra del trozo.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Cortando bloques de piedra del trozo.</PRF_StoneBlocksAnyBulk.jobString>
+</LanguageData>

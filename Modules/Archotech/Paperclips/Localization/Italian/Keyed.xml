@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFuelConsumption>Consumo di carburante: {0} EMC/s</PaperclipFuelConsumption>
+  <PaperclipProductionPerSecond>Produzione di EMC: {0} EMC/s</PaperclipProductionPerSecond>
+  <PaperclipGeneratorEfficiency>Efficienza attuale: {0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>Esaurimento di EMC in: {0}</PaperclipsRunOutIn>
+  <SetPaperclipConsumptionPerSecond>Regola consumo di EMC</SetPaperclipConsumptionPerSecond>
+  <SetPaperclipProductionPerSecond>Regola produzione di EMC</SetPaperclipProductionPerSecond>
+  <SetPaperclipConsumptionPerSecond_Desc>Modifica il numero di EMC consumati al secondo.</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>Modifica il numero di EMC prodotti al secondo.</SetPaperclipProductionPerSecond_Desc>
+  <PRFPaperclipDuplicatorTab>Duplicatore</PRFPaperclipDuplicatorTab>
+  <PaperclipsInDuplicator>EMC nel duplicatore: {0}</PaperclipsInDuplicator>
+  <PRFNotEnoughPaperclips>EMC insufficiente.</PRFNotEnoughPaperclips>
+  <SuccessfullyDepositedPaperclips>Depositi con successo {0} EMC.</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>Prelevati con successo {0} EMC.</SuccessfullyWithdrawnPaperclips></LanguageData>

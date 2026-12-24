@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.CuprosStones">
+  <Map From="Data/Patches/Cupros_Stones.xml" To="Patches/Stone_Patches/Cupros_Stones.xml" />
+  <Load Version="v1.7" Ordinal="7" Folder="Compatibility/CuprosStones" IfModActive="Ogliss.Cupro.CuprosStones" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

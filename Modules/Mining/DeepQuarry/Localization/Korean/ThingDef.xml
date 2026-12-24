@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+   
+    <PRF_DeepQuarry_mkI.label>나선 드릴 (T1)</PRF_DeepQuarry_mkI.label>
+    <PRF_DeepQuarry_mkI.description>지하에 묻혀있는 바위 덩어리와 각종 금속, 부품 등을 계속해서 캐내는 자동화된 채굴 시설.\n나무를 태워 작동하며, 약 {period}마다 무작위 자원을 채굴합니다.\n\n곤충 군락과 이어진 터널을 뚫을 수 있으니 주의하세요!</PRF_DeepQuarry_mkI.description>
+
+    <PRF_DeepQuarry_mkII.label>펄스 드릴 (T2)</PRF_DeepQuarry_mkII.label>
+    <PRF_DeepQuarry_mkII.description>지하에 묻혀있는 바위 덩어리와 각종 금속, 부품 등을 계속해서 캐내는 자동화된 채굴 시설.\n전기로 작동하며, 약 {period}마다 무작위 자원을 채굴합니다.\n\n곤충 군락과 이어진 터널을 뚫을 수 있으니 주의하세요!</PRF_DeepQuarry_mkII.description>
+   
+  
+
+    <PRF_DeepQuarry_mkIII.label>랜덤 펄스 드릴(T3)</PRF_DeepQuarry_mkIII.label>
+    <PRF_DeepQuarry_mkIII.description>무작위 자원을 채굴하는 드릴의 최종 완성형입니다.\n곤충 군락을 자극하지도 않으며, 바위 덩어리를 제외한 희소 자원만 선택적으로 캐냅니다.</PRF_DeepQuarry_mkIII.description></LanguageData>

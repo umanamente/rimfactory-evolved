@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Keritsee eläimet automaattisesti, kun ne kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet kerittäviksi.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Lypsää eläimet automaattisesti, kun ne kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet lypsettäviksi.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Kerää eläimistä saatavat tuotteet automaattisesti, kun eläimet kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet tuotteiden keruuseen.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Molemmat</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Kerintä</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Lypsy</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Sekoitettu</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Vain kerintä</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Vain lypsy</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Kerintä ja lypsy</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Valitse kerintä, lypsy tai molemmat. Muut eläintuotteet kerätään edelleen.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Keruutila: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

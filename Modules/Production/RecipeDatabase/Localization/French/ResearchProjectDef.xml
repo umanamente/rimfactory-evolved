@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MagneticTape.label>bande magnétique</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>Une bande industrielle spécialisée utilisée pour enregistrer de l'audio, un moyen utile d'archiver des instructions importantes et des informations générales.</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>À propos : Introduction à la base de recettes</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Vous avez appris à fabriquer et utiliser de la bande magnétique rétro pour stocker des instructions.\nFabriquez des disques de données sur l’établi de machinerie.\nCette méthode sert à importer des recettes depuis n’importe quel établi vers votre base de recettes.\nPour ce faire, placez‑la près d’un établi et cliquez sur Importer pour les recettes que vous souhaitez y stocker. Ensuite, vous pouvez la déplacer vers un autre établi et copier davantage. Ou bien vous pouvez la placer sur l’assembleur auquel vous voulez la relier.\nLes recettes seront conservées indéfiniment dans votre base de données, et vous pourrez la déplacer en toute sécurité. Notez que si vous retirez la bande de vos assembleurs, ils perdront leurs ordres configurés.</PRF_MagneticTape.discoveredLetterText></LanguageData>

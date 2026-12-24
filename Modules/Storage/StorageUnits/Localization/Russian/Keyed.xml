@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I_HelpText>Цифровое хранилище (DSU) собирает предметы в центральной клетке. По умолчанию оно вмещает 768 стопок. Вместимость можно изменить в настройках мода.\n\nИщите предметы через строку поиска на вкладке «Предметы». Список доступных действий открывается правой кнопкой мыши. Кнопка «Доступ для поселенцев» определяет, могут ли они брать предметы напрямую или должны пользоваться портами ввода-вывода.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Расширенная настройка цветов хранилищ</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Открывать редактор с настройкой RGB, отдельных кассет и брикетов, эффектов охлаждения и копированием оформления. Если выключено, можно выбрать один цвет для всего содержимого. Переключение режима сохраняет выбранные цвета.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Цвет хранилища</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Выбрать один цвет для всего содержимого хранилища. Расширенный редактор можно включить в настройках мода.</RFE_DisplayColorTip>
+  <RFE_DisplayBlue>Синий</RFE_DisplayBlue>
+  <RFE_DisplaySky>Голубой</RFE_DisplaySky>
+  <RFE_DisplayMint>Мятный</RFE_DisplayMint>
+  <RFE_DisplayGreen>Зелёный</RFE_DisplayGreen>
+  <RFE_DisplayAmber>Янтарный</RFE_DisplayAmber>
+  <RFE_DisplayCoral>Коралловый</RFE_DisplayCoral>
+  <RFE_DisplayPink>Розовый</RFE_DisplayPink>
+  <RFE_DisplayLilac>Сиреневый</RFE_DisplayLilac>
+  <RFE_DisplayWhite>Белый</RFE_DisplayWhite>
+  <RFE_DisplayTitle>Оформление хранилища</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Настроить цвета и эффекты. Здесь можно скопировать оформление и применить его к хранилищу того же типа.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Все ячейки</RFE_DisplayAll>
+  <RFE_DisplayPixels>Пиксели</RFE_DisplayPixels>
+  <RFE_DisplayBrick>Брикет {0}</RFE_DisplayBrick>
+  <RFE_DisplayCassette>Кассета {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>Разные цвета</RFE_DisplayMixed>
+  <RFE_DisplayFrost>Иней на стекле</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Сосульки</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Подсветка</RFE_DisplayLight>
+  <RFE_DisplayCopy>Копировать</RFE_DisplayCopy>
+  <RFE_DisplayPaste>Вставить</RFE_DisplayPaste>
+  <RFE_DisplayReset>Сбросить</RFE_DisplayReset>
+  <RFE_DisplayCopied>Оформление хранилища скопировано.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Перенести цвета и эффекты с хранилища того же типа. Содержимое и фильтры не изменятся.</RFE_DisplayPasteTip>
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I_HelpText>數位儲存單元（DSU）會將儲存的物品集中在中央一格。預設容量為 768 疊，可在模組設定中調整。\n\n可以用「物品」分頁的搜尋欄查找物品。對物品按右鍵即可查看可用操作。「殖民者存取」按鈕可設定殖民者能否直接取用物品，或必須使用 I/O 連接埠。</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>高級倉儲配色</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>打開完整編輯器以調整 RGB 值、為單個盒和塊配色、自定義冷卻效果并複製外觀。關閉時為全部內容選擇一種顏色。切換模式保留現有顏色。</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>倉儲顏色</RFE_DisplayColor>
+  <RFE_DisplayColorTip>為倉儲的所有內容選擇一種顏色。在模群組設定中開啟高級編輯器以查看更多選項。</RFE_DisplayColorTip>
+  <RFE_DisplayBlue>藍色</RFE_DisplayBlue>
+  <RFE_DisplaySky>天藍色</RFE_DisplaySky>
+  <RFE_DisplayMint>薄荷色</RFE_DisplayMint>
+  <RFE_DisplayGreen>綠色</RFE_DisplayGreen>
+  <RFE_DisplayAmber>琥珀色</RFE_DisplayAmber>
+  <RFE_DisplayCoral>珊瑚色</RFE_DisplayCoral>
+  <RFE_DisplayPink>粉色</RFE_DisplayPink>
+  <RFE_DisplayLilac>淡紫色</RFE_DisplayLilac>
+  <RFE_DisplayWhite>白色</RFE_DisplayWhite>
+  <RFE_DisplayTitle>倉儲外觀</RFE_DisplayTitle>
+  <RFE_DisplayDescription>調整顏色和視覺效果。可複製或粘貼同類型倉儲外觀。</RFE_DisplayDescription>
+  <RFE_DisplayAll>所有槽位</RFE_DisplayAll>
+  <RFE_DisplayPixels>像素</RFE_DisplayPixels>
+  <RFE_DisplayBrick>塊 {0}</RFE_DisplayBrick>
+  <RFE_DisplayCassette>盒 {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>多種顏色</RFE_DisplayMixed>
+  <RFE_DisplayFrost>窗霜</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>冰柱</RFE_DisplayIcicles>
+  <RFE_DisplayLight>背光</RFE_DisplayLight>
+  <RFE_DisplayCopy>複製</RFE_DisplayCopy>
+  <RFE_DisplayPaste>粘貼</RFE_DisplayPaste>
+  <RFE_DisplayReset>預設</RFE_DisplayReset>
+  <RFE_DisplayCopied>已複製倉儲外觀。</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>粘貼同類型倉儲的顏色和效果。倉儲篩選器和內容保持不變。</RFE_DisplayPasteTip>
+</LanguageData>

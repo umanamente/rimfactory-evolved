@@ -1,0 +1,35 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_PortCargo</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_PortCargo.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_PortCargo.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_PortCargo</defName>
+    <shaderPath>Map/RFE_PortCargo</shaderPath>
+  </ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_PortCargoTransparent</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_PortCargo.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_PortCargo.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2900</renderQueue>
+      <textureWrapOverrides>
+        <li><key>_PortTexture</key><value>Clamp</value></li>
+      </textureWrapOverrides>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_PortCargoTransparent</defName>
+    <shaderPath>Map/RFE_PortCargoTransparent</shaderPath>
+  </ShaderTypeDef>
+</Defs>

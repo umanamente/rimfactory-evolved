@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_ResearchDisplay</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_ResearchDisplay.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_ResearchDisplay</defName>
+    <shaderPath>Map/RFE_ResearchDisplay</shaderPath>
+  </ShaderTypeDef>
+</Defs>

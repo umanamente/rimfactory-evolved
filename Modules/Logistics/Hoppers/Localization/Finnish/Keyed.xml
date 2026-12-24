@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper_HelpText>Älysuppilo vetää lähistöllä olevat esineet maasta tai varastoalueilta omaan ruutuunsa ja pitää niitä siinä kokoonpanokoneen käytettävissä.\n\nJos käytät sitä kokoonpanokoneen kanssa, muista sallia koneen asetuksissa kiellettyjen esineiden käyttö, jotta kone voi ottaa tavarat suppilosta.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Aseta min/max määrät</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>Käytä minimiä?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>Käytä maksimiä?</SmartHopper_Maximum_Label>
+  <SmartHopper_MaximumKeyword>Maksimi</SmartHopper_MaximumKeyword>
+  <SmartHopper_MinimumKeyword>Minimi</SmartHopper_MinimumKeyword>
+  <SmartHopper_Minimum>Nykyinen minimi raja: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Nykyinen maksimi raja: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Kun tämä on käytössä, älykäs hylly poistaa kielletyn tilan jos varastossa on vähemmän kuin X kappaletta. Se ottaa myös esineitä vain jos riittävästi ympärillä.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Kun tämä on käytössä, älykäs hylly pysäyttää esineiden ottamisen, jos pino täyttyy tai koko on &gt;= X.</SmartHopper_Maximum_UseTooltip>
+  <PRF.SmartHopper.ITab.Name>Nouto</PRF.SmartHopper.ITab.Name>
+  <PRF.SmartHopper.ITab.Description>Noutosäädöt:</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.AllowGround>Maalla</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Varastoalue</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Varastorakennus</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowForbidden>Salli kielletyt</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>Salli Hihna</PRF.SmartHopper.ITab.AllowBelt>
+  <SmartHopper_PickupFromGround>Nosta maalta</SmartHopper_PickupFromGround>
+</LanguageData>

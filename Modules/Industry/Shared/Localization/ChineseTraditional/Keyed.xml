@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_MasonButton>石材加工</RFE_MasonButton>
+  <RFE_RecyclerButton>粉碎機</RFE_RecyclerButton>
+  <RFE_PrinterButton>3D 列印機</RFE_PrinterButton>
+  <RFE_RefineryButton>精煉機</RFE_RefineryButton>
+  <RFE_PartsButton>零件</RFE_PartsButton>
+  <RFE_PartArm>機械臂</RFE_PartArm>
+  <RFE_PartFrameSmall>小型框架</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>中型框架</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>大型框架</RFE_PartFrameLarge>
+  <RFE_RotorLights>粉碎機燈光</RFE_RotorLights>
+  <RFE_RotorLightsDesc>為此粉碎機的每種狀態選擇燈光顏色。</RFE_RotorLightsDesc>
+  <RFE_LightWorking>運行中</RFE_LightWorking>
+  <RFE_LightWaiting>空閑</RFE_LightWaiting>
+  <RFE_LightFault>故障</RFE_LightFault>
+  <RFE_RotorAmber>琥珀色</RFE_RotorAmber>
+  <RFE_RotorIce>青綠色</RFE_RotorIce>
+  <RFE_RotorRed>紅色</RFE_RotorRed>
+  <RFE_RotorOff>關閉</RFE_RotorOff>
+  <RFE_RecycleApparel>服裝</RFE_RecycleApparel>
+  <RFE_RecycleWeapon>武器</RFE_RecycleWeapon>
+  <RFE_RecycleWaste>廢料</RFE_RecycleWaste>
+  <RFE_RecycleMech>機械體</RFE_RecycleMech>
+  <RFE_RecycleChunks>石塊</RFE_RecycleChunks>
+  <RFE_PrintSmall>小型</RFE_PrintSmall>
+  <RFE_PrintLarge>大型</RFE_PrintLarge>
+  <RFE_PrintGrand>巨型</RFE_PrintGrand>
+  <RFE_MachineIdle>就緒</RFE_MachineIdle>
+  <RFE_MachineFault>故障</RFE_MachineFault>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFDrone.label>Drohne</PRFDrone.label>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>linker Sichtsensor</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>rechter Sichtsensor</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>linker Hörsensor</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>rechter Hörsensor</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.customLabel>linkes Armgelenk</PRFDrone.corePart.parts.left_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>linker Arm</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>linke Zange</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.customLabel>rechtes Armgelenk</PRFDrone.corePart.parts.right_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>rechter Arm</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>rechte Zange</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.customLabel>linker Propeller</PRFDrone.corePart.parts.left_propeller.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>linkes Propellerblatt</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.customLabel>rechter Propeller</PRFDrone.corePart.parts.right_propeller.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>rechtes Propellerblatt</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+</LanguageData>

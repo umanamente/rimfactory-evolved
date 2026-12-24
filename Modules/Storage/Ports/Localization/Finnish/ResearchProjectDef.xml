@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_StorageIO.label>Thornsworthin holografinen varasto</PRF_StorageIO.label>
+  <PRF_StorageIO.description>Holografinen taiteilija Thornsworth loi vuosien ajan mestariteoksia huolimatta näön vähenevasta kehityksestä. Kun holografinen tietovarasto oli täydellinen, hän oli keskeinen tekijä holografisen esinevaraston kehittämisessä.\nSallii esineiden tallentamisen digitaaliseen varastoon, joka voi lähettää ja vastaanottaa langattomasti mihin tahansa I/O-porttiin kartalla.\n\nOlet jäänyt puutteeksi, Thornsworth.</PRF_StorageIO.description>
+
+  <PRF_StorageIO_II.label>Parannettu langaton varasto</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Edistyslangattomassa varastoinnissa.\nSallii I/O-pushereiden rakentamisen (ja muita laitteita pian).</PRF_StorageIO_II.description>
+</LanguageData>

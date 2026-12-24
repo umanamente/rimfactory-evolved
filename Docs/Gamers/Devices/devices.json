@@ -1,0 +1,3905 @@
+[
+  {
+    "defName": "Building_RTCircuitBreaker_300k",
+    "type": "ThingDef",
+    "label": "breaker 300k",
+    "description": "A set of automatic circuit breakers. Handles up to 300000 Wd discharge, will flick off if tripped.",
+    "module": "Compatibility/Mods/RTFuse",
+    "menu": "Power",
+    "group": null,
+    "requires": [
+      "RT Fuse",
+      "ratys.rtfuse"
+    ],
+    "research": [
+      "ResearchProject_RTCircuitBreakers",
+      "PRF_CoreTierII"
+    ],
+    "size": "1×2",
+    "cost": {
+      "ComponentIndustrial": 20,
+      "Plasteel": 100,
+      "Steel": 800
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3000,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/Breakers/Breaker300k",
+    "icon": "Industry/Breakers/Breaker300kIcon",
+    "source": "Compatibility/Mods/RTFuse/Data/Patches/RT_Fuse.xml"
+  },
+  {
+    "defName": "Building_RTCircuitBreaker_30k",
+    "type": "ThingDef",
+    "label": "breaker 30k",
+    "description": "A set of automatic circuit breakers. Handles up to 30000 Wd discharge, will flick off if tripped.",
+    "module": "Compatibility/Mods/RTFuse",
+    "menu": "Power",
+    "group": null,
+    "requires": [
+      "RT Fuse",
+      "ratys.rtfuse"
+    ],
+    "research": [
+      "ResearchProject_RTCircuitBreakers",
+      "PRF_CoreTierII"
+    ],
+    "size": "1×2",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "Plasteel": 50,
+      "Steel": 400
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1500,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/Breakers/Breaker30k",
+    "icon": "Industry/Breakers/Breaker30kIcon",
+    "source": "Compatibility/Mods/RTFuse/Data/Patches/RT_Fuse.xml"
+  },
+  {
+    "defName": "PRFCoolDSU",
+    "type": "ThingDef",
+    "label": "refrigerated digital storage unit",
+    "description": "An Owlchemist branded, refrigerated version of the digital storage unit that stores up to 512 stacks of food. Consumes 10 W of power per stack of items. In the event of a power outage, items already inside will be safe, but the DSU will not be able to store more.",
+    "module": "Compatibility/Mods/FridgeUtilities",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [
+      "Simple Utilities: Fridge",
+      "RimFridge: Now with Shelves!"
+    ],
+    "research": [
+      "PRF_StorageIO"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 100,
+      "ComponentSpacer": 15,
+      "Gold": 50,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 100,
+      "Silver": 20,
+      "Steel": 300,
+      "Uranium": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5000,
+    "constructionSkill": 10,
+    "powerUse": 500,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/CoolDSU",
+    "icon": "Storage/RefrigeratedIcon",
+    "source": "Compatibility/Mods/FridgeUtilities/Data/Patches/SimpleFridge.xml"
+  },
+  {
+    "defName": "PRF_16k_Battery",
+    "type": "ThingDef",
+    "label": "16 kW·d battery",
+    "description": "A two-cell reserve for short power cuts. It retains 50% of the energy supplied during charging. Install it under a roof.",
+    "module": "Modules/Power/Batteries",
+    "menu": "Power",
+    "group": "PRF_BatteryGroup",
+    "requires": [],
+    "research": [
+      "PRF_LargeBatteries"
+    ],
+    "size": "2×1",
+    "cost": {
+      "ComponentIndustrial": 8,
+      "Plasteel": 25,
+      "Steel": 300
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": 16000,
+    "minifiable": true,
+    "texture": "Industry/Battery/FieldCase/Battery16k",
+    "icon": null,
+    "source": "Modules/Power/Batteries/Data/Defs/ThingDefs_Buildings/Buildings_Batteries.xml"
+  },
+  {
+    "defName": "PRF_256k_Battery",
+    "type": "ThingDef",
+    "label": "256 kW·d battery",
+    "description": "A weatherproof reserve for large factories. It charges without conversion losses and has no breakdown-prone parts.",
+    "module": "Modules/Power/Batteries",
+    "menu": "Power",
+    "group": "PRF_BatteryGroup",
+    "requires": [],
+    "research": [
+      "PRF_VeryLargeBatteries"
+    ],
+    "size": "4×2",
+    "cost": {
+      "AIPersonaCore": 1,
+      "ComponentIndustrial": 30,
+      "ComponentSpacer": 12,
+      "Gold": 200,
+      "PRF_ElectronicChip_II": 1,
+      "Plasteel": 200,
+      "Steel": 1000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": 256000,
+    "minifiable": true,
+    "texture": "Industry/Battery/FieldCase/Battery256k",
+    "icon": null,
+    "source": "Modules/Power/Batteries/Data/Defs/ThingDefs_Buildings/Buildings_Batteries.xml"
+  },
+  {
+    "defName": "PRF_4k_Battery",
+    "type": "ThingDef",
+    "label": "4 kW·d battery",
+    "description": "An indoor battery that occupies one cell. It stores 50% of the power supplied during charging.",
+    "module": "Modules/Power/Batteries",
+    "menu": "Power",
+    "group": "PRF_BatteryGroup",
+    "requires": [],
+    "research": [
+      "PRF_EnhancedBatteries"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 4,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": 4000,
+    "minifiable": true,
+    "texture": "Industry/Battery/FieldCase/Battery4k",
+    "icon": null,
+    "source": "Modules/Power/Batteries/Data/Defs/ThingDefs_Buildings/Buildings_Batteries.xml"
+  },
+  {
+    "defName": "PRF_64k_Battery",
+    "type": "ThingDef",
+    "label": "64 kW·d battery",
+    "description": "A sealed four-cell battery for outdoor grids. It retains 90% of the energy supplied during charging and can still break down.",
+    "module": "Modules/Power/Batteries",
+    "menu": "Power",
+    "group": "PRF_BatteryGroup",
+    "requires": [],
+    "research": [
+      "PRF_VeryLargeBatteries"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 15,
+      "ComponentSpacer": 4,
+      "Gold": 50,
+      "PRF_ElectronicChip_II": 1,
+      "Plasteel": 100,
+      "Steel": 500
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": 64000,
+    "minifiable": true,
+    "texture": "Industry/Battery/FieldCase/Battery64k",
+    "icon": null,
+    "source": "Modules/Power/Batteries/Data/Defs/ThingDefs_Buildings/Buildings_Batteries.xml"
+  },
+  {
+    "defName": "PRF_AutoCrafter",
+    "type": "ThingDef",
+    "label": "S.A.L assembler Mk.II",
+    "description": "The Mark II auto-assembler is the backbone of Project S.A.L, a small but powerful building capable of autonomously crafting recipes. Although more advanced than the basic model with a crafting skill of 12, any art produced by this device is still very basic.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Plasteel": 75,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 10,
+    "powerUse": 1200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/SAL",
+    "icon": "SAL3/Series/CrafterIIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_AutoCrafterSimple",
+    "type": "ThingDef",
+    "label": "S.A.L assembler Mk.I",
+    "description": "A first-generation S.A.L assembler. Crafting skill: 5; other skills vary by task. Place its arrow facing a workbench’s interaction spot.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 8,
+      "ComponentSpacer": 1,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Plasteel": 45,
+      "Steel": 75
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/CrafterI",
+    "icon": "SAL3/Series/CrafterIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_BillTypeMiner_I",
+    "type": "ThingDef",
+    "label": "plasma drill",
+    "description": "With highly advanced spacer technology auto mining has been made more precise than ever, and you can now adjust what ores to mine for and even balance power for speed. It will set the primary ore type and receive occasional bonuses in the form of rare ores and junk.",
+    "module": "Modules/Mining/Shared",
+    "menu": "Industrial",
+    "group": "PRF_MinersGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutonomousMiningIII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 25,
+      "ComponentSpacer": 10,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 100,
+      "Steel": 1000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 7600,
+    "constructionSkill": 8,
+    "powerUse": 3000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/DrillT3",
+    "icon": "Industry/Drills/PlasmaPreview",
+    "source": "Modules/Mining/Shared/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml"
+  },
+  {
+    "defName": "PRF_ColdStorageUnit_I",
+    "type": "ThingDef",
+    "label": "archival storage unit",
+    "description": "Stores up to 10000 stacks and uses 10 W per stored stack. Stored items remain safe during a power outage. Colonists use I/O ports to access items in the archive.",
+    "module": "Modules/Storage/StorageUnits",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [],
+    "research": [
+      "PRF_StorageIO_II"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 90,
+      "ComponentSpacer": 20,
+      "Gold": 50,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 100,
+      "Steel": 300,
+      "Uranium": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5000,
+    "constructionSkill": 10,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/ColdStorageUnit",
+    "icon": "Storage/ArchiveIcon",
+    "source": "Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_ConcreteBlack",
+    "type": "TerrainDef",
+    "label": "concrete black",
+    "description": "A continuous floor of tinted concrete. Use different colors to mark work areas and walkways.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_ConcreteFloorGroup",
+    "requires": [],
+    "research": [
+      "Stonecutting"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 125,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Concrete",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_ConcreteDarkGrey",
+    "type": "TerrainDef",
+    "label": "concrete dark grey",
+    "description": "A continuous floor of tinted concrete. Use different colors to mark work areas and walkways.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_ConcreteFloorGroup",
+    "requires": [],
+    "research": [
+      "Stonecutting"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 125,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Concrete",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_ConcreteWhite",
+    "type": "TerrainDef",
+    "label": "concrete white",
+    "description": "A continuous floor of tinted concrete. Use different colors to mark work areas and walkways.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_ConcreteFloorGroup",
+    "requires": [],
+    "research": [
+      "Stonecutting"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 125,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Concrete",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_ConcreteYellow",
+    "type": "TerrainDef",
+    "label": "concrete yellow",
+    "description": "A continuous floor of tinted concrete. Use different colors to mark work areas and walkways.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_ConcreteFloorGroup",
+    "requires": [],
+    "research": [
+      "Stonecutting"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 125,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Concrete",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Connector_To_Floor",
+    "type": "ThingDef",
+    "label": "underground belt exit",
+    "description": "Connects the underground conveyor belt to the above-ground conveyor. Provides an exit back to the surface and will drop items on the floor if there is no conveyor.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_UgBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Exit",
+    "icon": "Transit/Exit",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Connector_To_UG",
+    "type": "ThingDef",
+    "label": "underground belt entrance",
+    "description": "Connects ground conveyor belts to underground conveyors. This is the entrance to the subterranean passages.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_UgBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Entrance",
+    "icon": "Transit/Entrance",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Simple_I",
+    "type": "ThingDef",
+    "label": "conveyor belt",
+    "description": "An industrial-grade assembly belt used for the transportation of items in a specific direction to a specific location. Useful for automatically hauling products without having your colonists do it themselves. It will dump into storage or stockpiles - or just leave stuff on the ground when the belts end. Because they are rather unsophisticated, they will happily dump whatever they have off the end if there is room.\nA corner can be made by leading the belt into the side of another belt and it will seamlessly continue.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_BeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Belt1",
+    "icon": "Transit/Belt1",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Simple_II",
+    "type": "ThingDef",
+    "label": "fast conveyor belt",
+    "description": "An upgraded version of the conveyor belt which transports at 2 times the speed. Functions similarly to the standard belt, dumping into storage, stockpiles, or empty space.\nA corner can be made by leading the belt into the side of another belt and it will seamlessly continue.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_BeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Belt2",
+    "icon": "Transit/Belt2",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Simple_III",
+    "type": "ThingDef",
+    "label": "express conveyor belt",
+    "description": "An advanced conveyor belt for optimal logistics, moving at 3 times the standard speed (or 1.5x its predecessor). Functions similarly to the standard belt, dumping into storage, stockpiles, or empty space.\nA corner can be made by leading the belt into the side of another belt and it will seamlessly continue.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_BeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Belt3",
+    "icon": "Transit/Belt3",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Splitter_I",
+    "type": "ThingDef",
+    "label": "conveyor turntable",
+    "description": "Merges incoming belts and routes cargo to the enabled outputs. Set filters and priorities for each output or alternate between equally ranked destinations.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_BeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 40,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Table",
+    "icon": "Transit/Table",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Splitter_UG",
+    "type": "ThingDef",
+    "label": "underground turntable",
+    "description": "A subterranean conveyor splitter. Functions similarly to an above-ground splitter, minus the mess.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_UgBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1300,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/TunnelTable",
+    "icon": "Transit/TunnelTable",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Splitter_Wall",
+    "type": "ThingDef",
+    "label": "wall turntable",
+    "description": "A conveyor splitter built into the walls. Functions similarly to standard splitters, connecting to above-ground belts.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_WallBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1300,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/WallTable",
+    "icon": "Transit/WallTable",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_UG_I",
+    "type": "ThingDef",
+    "label": "underground belt",
+    "description": "Underground conveyor belts carry items in tunnels under the ground, safely under walls, machines, and other belts without connecting.\nDoes not require an entrance or exit unless it should merge with a standard above-ground belt.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_UgBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 400,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Tunnel",
+    "icon": "Transit/Tunnel",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Conveyor_Wall_I",
+    "type": "ThingDef",
+    "label": "wall belt",
+    "description": "Moves items - through walls! You can use these to traverse walls or move items along inside them. When items hit the end, they will move out onto the ground, as long as there is room.",
+    "module": "Modules/Logistics/Conveyors",
+    "menu": "Industrial",
+    "group": "PRF_WallBeltsGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 10,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Wall",
+    "icon": "Transit/Wall",
+    "source": "Modules/Logistics/Conveyors/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_DeepQuarry_mkI",
+    "type": "ThingDef",
+    "label": "auger drill",
+    "description": "An early automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every 8 hours.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!",
+    "module": "Modules/Mining/DeepQuarry",
+    "menu": "Industrial",
+    "group": "PRF_MinersGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutonomousMining"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_MachineFrame_I": 1,
+      "Steel": 450
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 4000,
+    "constructionSkill": 4,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/Drill",
+    "icon": "Industry/Drills/AugerMkIPreview",
+    "source": "Modules/Mining/DeepQuarry/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml"
+  },
+  {
+    "defName": "PRF_DeepQuarry_mkII",
+    "type": "ThingDef",
+    "label": "pulse drill Mk.I",
+    "description": "An automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every 3 hours.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!",
+    "module": "Modules/Mining/DeepQuarry",
+    "menu": "Industrial",
+    "group": "PRF_MinersGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutonomousMiningII"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "PRF_MachineFrame_II": 1,
+      "Plasteel": 50,
+      "Steel": 400
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 6500,
+    "constructionSkill": 8,
+    "powerUse": 800,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/DeepQuarry",
+    "icon": "Industry/Drills/PulseMkIPreview",
+    "source": "Modules/Mining/DeepQuarry/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml"
+  },
+  {
+    "defName": "PRF_DeepQuarry_mkIII",
+    "type": "ThingDef",
+    "label": "pulse drill Mk.II",
+    "description": "The most advanced form of the automated quarry, this device uses advanced techniques to safely mine without drawing the attention of insectoids. It will also only produce valuable minerals, never stone.",
+    "module": "Modules/Mining/DeepQuarry",
+    "menu": "Industrial",
+    "group": "PRF_MinersGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutonomousMiningIII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 25,
+      "ComponentSpacer": 5,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 50,
+      "Steel": 1000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 6800,
+    "constructionSkill": 8,
+    "powerUse": 5000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/DrillT32",
+    "icon": "Industry/Drills/PulseMkIIPreview",
+    "source": "Modules/Mining/DeepQuarry/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml"
+  },
+  {
+    "defName": "PRF_DigitalStorageUnit_I",
+    "type": "ThingDef",
+    "label": "digital storage unit",
+    "description": "Stores 768 stacks and uses 10 W per stored stack. The capacity can be changed in the mod settings. Stored items remain safe during a power outage.",
+    "module": "Modules/Storage/StorageUnits",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [],
+    "research": [
+      "PRF_StorageIO"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 100,
+      "ComponentSpacer": 15,
+      "Gold": 50,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 100,
+      "Steel": 300,
+      "Uranium": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5000,
+    "constructionSkill": 10,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/CargoPlatform",
+    "icon": "Storage/DigitalIcon",
+    "source": "Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_DroneCultivator_I",
+    "type": "ThingDef",
+    "label": "drone cultivator",
+    "description": "The first automated cultivator, this device utilizes simple drones to sow, water, and harvest your crops. It is slow but still represents a good first step into automated farming.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "PRF_DroneModule": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 10,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Cultivator",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_DroneCultivator_II",
+    "type": "ThingDef",
+    "label": "drone cultivator Mk.II",
+    "description": "The Mark II automated cultivator. By using improved drones to do your agriculture jobs, the functionality of automated farming operations is greatly improved. The drones will haul to a stockpile, I/O, or crate if it's within range.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "ComponentSpacer": 2,
+      "PRF_DroneModule": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 20,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 600,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorII",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_DroneCultivator_III",
+    "type": "ThingDef",
+    "label": "drone cultivator Mk.III",
+    "description": "The Mark III automated cultivator. With the use of extremely advanced automated drones, this device can take your farming operations to the next level. The included drones will haul to a stockpile, I/O, or crate if it is within range.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 15,
+      "ComponentSpacer": 4,
+      "PRF_DroneModule": 5,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 50,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorIII",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_DroneCultivator_II_sun",
+    "type": "ThingDef",
+    "label": "drone cultivator Mk.II (sun lamp)",
+    "description": "The Mark II automated cultivator. By using improved drones to do your agriculture jobs, the functionality of automated farming operations is greatly improved. The drones will haul to a stockpile, I/O, or crate if it's within range. This version includes an integrated sun lamp, and with specialized research can upgrade the included drones to level 20.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "PRF_DroneModule": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 20,
+      "Silver": 30,
+      "Steel": 65
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 1000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorWithSunLamp",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_FermentingBarrel",
+    "type": "ThingDef",
+    "label": "fermenting tank",
+    "description": "A fully automated tank for fermenting alcoholic beverages. It self-regulates temperature to maintain the best quality.",
+    "module": "Modules/Food/Fermentation",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "Brewing",
+      "PRF_SelfCooking"
+    ],
+    "size": "1×1",
+    "cost": {
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 600,
+    "constructionSkill": 5,
+    "powerUse": 100,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/brewer",
+    "icon": null,
+    "source": "Modules/Food/Fermentation/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_FloorInput",
+    "type": "ThingDef",
+    "label": "input sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Input",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_FloorLampArrow",
+    "type": "ThingDef",
+    "label": "yellow floor sign arrow",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/FloorLamp",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_FloorLampX",
+    "type": "ThingDef",
+    "label": "red floor sign X",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/FloorLampX",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_FloorOutput",
+    "type": "ThingDef",
+    "label": "output sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Output",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_Floorspotlight",
+    "type": "ThingDef",
+    "label": "floor spotlight",
+    "description": "An electrical lamp that lights an area.\nThis lamp works both inside and outside.\nComes in colored variants if you've researched colored lights.",
+    "module": "Modules/Infrastructure/Lighting",
+    "menu": "Furniture",
+    "group": null,
+    "requires": [],
+    "research": [
+      "ColoredLights",
+      "Electricity"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 2,
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 250,
+    "constructionSkill": 5,
+    "powerUse": 25,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Misc/FloorSpotlight",
+    "icon": null,
+    "source": "Modules/Infrastructure/Lighting/Data/Defs/ThingDefs_Buildings/Buildings_Misc.xml"
+  },
+  {
+    "defName": "PRF_FuelingMachine",
+    "type": "ThingDef",
+    "label": "fueling dispenser",
+    "description": "A simple refueling machine capable of refueling all standard refuelable objects like generators, braziers, and mortars. It will attempt to fuel the output (yellow cell) with objects from the input (white cell).\n\n(Works with \"refuelable comp\" buildings and some others eg, SoS, CE.)",
+    "module": "Modules/Industry/Fueling",
+    "menu": "Industrial",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 2,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 6,
+    "powerUse": 50,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/FuelingMachine",
+    "icon": "Industry/FuelingMachineIcon",
+    "source": "Modules/Industry/Fueling/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_FurnaceI",
+    "type": "ThingDef",
+    "label": "blast furnace",
+    "description": "A simple early-stage furnace with minimal automation. It burns unwanted apparel and smelts raw resources into useful materials.\n\nAutomatically takes input materials (or trash) within the white cells surrounding the furnace - it has an input range of one cell - and outputs (yellow cell) any finished metals into a cell you may specify.\n(Remember to remove quickly so it doesn't clog up.)\nUses wood as fuel to smelt.",
+    "module": "Modules/Industry/Furnaces",
+    "menu": "Industrial",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_CoreTierO"
+    ],
+    "size": "5×5",
+    "cost": {
+      "Steel": 150,
+      "WoodLog": 50
+    },
+    "stuffCount": 300,
+    "stuffCategories": [
+      "Stony",
+      "Metallic"
+    ],
+    "workToBuild": 5000,
+    "constructionSkill": 5,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/smelter_t0off",
+    "icon": "Industry/Furnace/Icon",
+    "source": "Modules/Industry/Furnaces/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_FurnaceII",
+    "type": "ThingDef",
+    "label": "industrial furnace",
+    "description": "This second, more advanced, furnace is an advanced industrial device capable of burning items and smelting raw resources into useful materials.\nRequires both fuel and electricity, though it's more efficient than the earlier furnace.",
+    "module": "Modules/Industry/Furnaces",
+    "menu": "Industrial",
+    "group": "PRF_FurnaceGroup",
+    "requires": [],
+    "research": [
+      "PRF_CoreTierI"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 8,
+      "PRF_MachineFrame_II": 1,
+      "Steel": 500
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3500,
+    "constructionSkill": 8,
+    "powerUse": 200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/smelter_t1off",
+    "icon": "Industry/smelter_t1",
+    "source": "Modules/Industry/Furnaces/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_FurnaceIII",
+    "type": "ThingDef",
+    "label": "advanced furnace",
+    "description": "An advanced furnace capable of burning stuff and smelting raw resources into useful materials significantly faster than the previous versions.\n\n(This furnace is the best and fastest in Project RimFactory.)\n\nImports any recipe from the electric smelter and the crematorium.",
+    "module": "Modules/Industry/Furnaces",
+    "menu": "Industrial",
+    "group": "PRF_FurnaceGroup",
+    "requires": [],
+    "research": [
+      "PRF_MachineLearning"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_III": 1,
+      "Plasteel": 200,
+      "Steel": 350
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3500,
+    "constructionSkill": 10,
+    "powerUse": 350,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/smelter_t2off",
+    "icon": "Industry/smelter_t2",
+    "source": "Modules/Industry/Furnaces/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_GenericAnimalHarvester",
+    "type": "ThingDef",
+    "label": "Animal Harvester T2",
+    "description": "A sophisticated facility boasting a variety of tools to gently extract any kind of animal products, even from the more exotic species.\n\nKeep it stocked with food to lure animals in for processing. Drops the produce where the animal is standing.",
+    "module": "Modules/Agriculture/AnimalHarvesters",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStationsII"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Hay": 50,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 4,
+      "Steel": 75
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 8,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Harvester",
+    "icon": "Farm/HarvesterIcon",
+    "source": "Modules/Agriculture/AnimalHarvesters/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_GenericAnimalHarvester_II",
+    "type": "ThingDef",
+    "label": "Animal Harvester T3",
+    "description": "This is an advanced animal harvester that can harvest a wide range of products from animals, it has a front-facing pull zone that can be made larger with a power booster. If RimFridge is installed it will cool food to keep it from spoiling over time.",
+    "module": "Modules/Agriculture/AnimalHarvesters",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStationsII",
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Hay": 50,
+      "PRF_ElectronicChip_I": 2,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 4,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 500,
+    "constructionSkill": 8,
+    "powerUse": 850,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/HarvesterT3",
+    "icon": "Farm/HarvesterT3Icon",
+    "source": "Modules/Agriculture/AnimalHarvesters/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_GodlyCrafter",
+    "type": "ThingDef",
+    "label": "S.A.L prime crafter",
+    "description": "A device to make even the Archotechs sit up and blink, the Godly S.A.L crafter works so quickly it defies all rationality. Perfect for mass-producing high-quality items, this device is probably as valuable as the rest of your colony combined. May or may not incinerate the universe.\nThis might be the first step into insanity?!#...",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALGodlyCrafting"
+    ],
+    "size": "1×1",
+    "cost": {
+      "AIPersonaCore": 5,
+      "ComponentIndustrial": 450,
+      "ComponentSpacer": 50,
+      "PRF_ElectronicChip_III": 5,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 4,
+      "Plasteel": 7500,
+      "Silver": 100000,
+      "Steel": 10000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 18,
+    "powerUse": 20000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/Prime",
+    "icon": "SAL3/Series/PrimeIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_GreenFloorLampArrow",
+    "type": "ThingDef",
+    "label": "green floor sign arrow",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/FloorLampGR",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_GrowzonePuller_I",
+    "type": "ThingDef",
+    "label": "growzone puller",
+    "description": "A specialized puller that will pull from adjacent grow zones. It must be connected to the grow zone to function properly.",
+    "module": "Modules/Logistics/Pullers",
+    "menu": "Industrial",
+    "group": "PRF_PullersGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 300,
+    "constructionSkill": 12,
+    "powerUse": 160,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Belts/Growzone",
+    "icon": "Belts/SproutPullerIcon",
+    "source": "Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_IOPPusher_I",
+    "type": "ThingDef",
+    "label": "I/O pusher",
+    "description": "This modified I/O port allows you to push items directly into the next cell, onto a belt, or anywhere else, saving space instead of using a puller.\nMore of an output port than input/output.",
+    "module": "Modules/Storage/StorageUnits",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [],
+    "research": [
+      "PRF_StorageIO_II"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentSpacer": 1,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": null,
+    "powerUse": 350,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/IO_Pusher",
+    "icon": "Storage/IO_PusherIcon",
+    "source": "Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_IOPort_I",
+    "type": "ThingDef",
+    "label": "I/O port",
+    "description": "Transfers items to or from a linked storage unit anywhere on the map.",
+    "module": "Modules/Storage/Ports",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [],
+    "research": [
+      "PRF_StorageIO"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentSpacer": 1,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_III": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 750,
+    "constructionSkill": null,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/IO_Port",
+    "icon": "Storage/IO_PortIcon",
+    "source": "Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_IOPort_IFridge",
+    "type": "ThingDef",
+    "label": "fridge I/O port",
+    "description": "An advanced connection port for the digital storage unit. It can be set to input/output from any DSU remotely within the map. This version interfaces with Simple Utilities: Fridge branded coolers.",
+    "module": "Compatibility/Mods/FridgeUtilities",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [
+      "Simple Utilities: Fridge",
+      "RimFridge: Now with Shelves!"
+    ],
+    "research": [
+      "PRF_StorageIO",
+      "AirConditioning"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentSpacer": 1,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": 375,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/IO_Fridge",
+    "icon": "Storage/IO_FridgeIcon",
+    "source": "Compatibility/Mods/FridgeUtilities/Data/Patches/SimpleFridge.xml"
+  },
+  {
+    "defName": "PRF_IOPort_II",
+    "type": "ThingDef",
+    "label": "advanced I/O port",
+    "description": "Pawns can pick up items from the linked storage unit and deliver goods through the same port when it shortens their walk. The storage unit controls which items it accepts. Machines within pickup range can draw materials while pawns use the port.",
+    "module": "Modules/Storage/Ports",
+    "menu": "Industrial",
+    "group": "PRF_IoGroup",
+    "requires": [],
+    "research": [
+      "PRF_StorageIO_II"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentSpacer": 1,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 750,
+    "constructionSkill": null,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/IO_Advanced",
+    "icon": "Storage/IO_AdvancedIcon",
+    "source": "Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_IconBarbedWire",
+    "type": "ThingDef",
+    "label": "barbed wire sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/BarbedWire",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconClothes",
+    "type": "ThingDef",
+    "label": "clothes sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Shirt",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconCold",
+    "type": "ThingDef",
+    "label": "cold sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/cold",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconDanger",
+    "type": "ThingDef",
+    "label": "danger sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/danger",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconExit",
+    "type": "ThingDef",
+    "label": "exit sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/exit",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconFire",
+    "type": "ThingDef",
+    "label": "heat sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/fire",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconGasmask",
+    "type": "ThingDef",
+    "label": "gasmask sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Gasmask",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconGears",
+    "type": "ThingDef",
+    "label": "gears sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Gears",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconGun",
+    "type": "ThingDef",
+    "label": "gun sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Gun",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconHospital",
+    "type": "ThingDef",
+    "label": "hospital sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Hospital",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconPower",
+    "type": "ThingDef",
+    "label": "power sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Power",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconPrison",
+    "type": "ThingDef",
+    "label": "prison sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Prison",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconResearch",
+    "type": "ThingDef",
+    "label": "research sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Research",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconSkull",
+    "type": "ThingDef",
+    "label": "skull sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Skull",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IconToxic",
+    "type": "ThingDef",
+    "label": "toxic sign",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/Toxic",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_IndustrialLamp",
+    "type": "ThingDef",
+    "label": "industrial lamp",
+    "description": "A powerful electric lamp that lights a wide area.\nThis lamp lights up a huge area both indoors and outdoors to light up your factory hall.\nYou may change the color if you've researched colored lights.",
+    "module": "Modules/Infrastructure/Lighting",
+    "menu": "Furniture",
+    "group": null,
+    "requires": [],
+    "research": [
+      "ColoredLights",
+      "Electricity"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 1,
+      "Silver": 2,
+      "Steel": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 500,
+    "constructionSkill": 5,
+    "powerUse": 50,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Misc/IndustrialLamp",
+    "icon": null,
+    "source": "Modules/Infrastructure/Lighting/Data/Defs/ThingDefs_Buildings/Buildings_Misc.xml"
+  },
+  {
+    "defName": "PRF_ItemSlide",
+    "type": "ThingDef",
+    "label": "item chute",
+    "description": "This belt chute/hopper is used for pawns or drones to fill a facing belt without the need for a stockpile and a puller. Basically, it's a small stockpile that automatically pushes onto a belt.",
+    "module": "Modules/Storage/ItemSlides",
+    "menu": "Industrial",
+    "group": "PRF_StorageGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Steel": 10,
+      "WoodLog": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 2,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/ItemSlide",
+    "icon": "Storage/ItemSlide",
+    "source": "Modules/Storage/ItemSlides/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_MeatGrinder",
+    "type": "ThingDef",
+    "label": "meat grinder",
+    "description": "A precise grinder which processes corpses into piles of usable materials: meat, leather, etc.",
+    "module": "Modules/Food/Preparation",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCooking"
+    ],
+    "size": "2×2",
+    "cost": {
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/smart_butcher",
+    "icon": null,
+    "source": "Modules/Food/Preparation/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_MetalRefinery",
+    "type": "ThingDef",
+    "label": "metal refinery",
+    "description": "A metal refinery capable of producing rare metals through polymer lamination.",
+    "module": "Modules/Industry/Refinery",
+    "menu": "Industrial",
+    "group": "PRF_IndustryGroup",
+    "requires": [],
+    "research": [
+      "PRF_MetalRefining"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 12,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 25,
+      "Steel": 250
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5000,
+    "constructionSkill": 8,
+    "powerUse": 3000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/MetalRefinery",
+    "icon": "Industry/Machines/RefineryIcon",
+    "source": "Modules/Industry/Refinery/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_Milker",
+    "type": "ThingDef",
+    "label": "milker",
+    "description": "A station equipped with servo-motorized tubes, which seek out mammary glands to milk your farm animals.\n\nKeep it stocked with food to lure animals in for processing. Drops the produce where the milked creature is standing.",
+    "module": "Modules/Agriculture/AnimalHarvesters",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStations"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Hay": 50,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 5,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Milker",
+    "icon": "Farm/MilkerIcon",
+    "source": "Modules/Agriculture/AnimalHarvesters/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_MineShaft",
+    "type": "ThingDef",
+    "label": "mine shaft",
+    "description": "An early mine shaft entrance, which lets you set a target mine operation where a pawn will go into the mountain and mine out what you desire. It also has a slim chance of finding rare/junk bonus items while operating.\nShould be placed in a mountain wall to operate.",
+    "module": "Modules/Mining/MineShaft",
+    "menu": "Production",
+    "group": null,
+    "requires": [],
+    "research": [
+      "Stonecutting"
+    ],
+    "size": "3×1",
+    "cost": {
+      "WoodLog": 50
+    },
+    "stuffCount": 75,
+    "stuffCategories": [
+      "Stony"
+    ],
+    "workToBuild": 3500,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Industry/MiningShaft",
+    "icon": null,
+    "source": "Modules/Mining/MineShaft/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml"
+  },
+  {
+    "defName": "PRF_MiniDroneColumn",
+    "type": "ThingDef",
+    "label": "drone column",
+    "description": "A column filled with 2 handy drones that can clean your throneroom or eating hall, put out fires, refuel your braziers, and move your stuff away from the floor. It's also capable of holding up a roof and looks quite nice.",
+    "module": "Modules/Drones",
+    "menu": "Industrial",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_ImprovedDrones"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "ComponentSpacer": 1,
+      "PRF_DroneModule": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 5,
+      "Steel": 10
+    },
+    "stuffCount": 20,
+    "stuffCategories": [
+      "Metallic",
+      "Stony"
+    ],
+    "workToBuild": 2000,
+    "constructionSkill": 5,
+    "powerUse": 200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Drones/DroneColumn",
+    "icon": "Drones/DroneColumnIcon",
+    "source": "Modules/Drones/Data/Defs/ThingDefs_Buildings/Buildings_Drones.xml"
+  },
+  {
+    "defName": "PRF_MiniHelper",
+    "type": "ThingDef",
+    "label": "workshop drone station",
+    "description": "A mini workshop helper capable of hauling, flicking, firefighting, and cleaning your workshop within a configurable range. Longer ranges will require more power.",
+    "module": "Modules/Drones",
+    "menu": "Industrial",
+    "group": "PRF_MiniDroneStationGroup",
+    "requires": [],
+    "research": [
+      "PRF_ImprovedDrones"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "ComponentSpacer": 1,
+      "PRF_DroneModule": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 20,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1500,
+    "constructionSkill": 5,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Drones/MiniDroneStation",
+    "icon": null,
+    "source": "Modules/Drones/Data/Defs/ThingDefs_Buildings/Buildings_Drones.xml"
+  },
+  {
+    "defName": "PRF_MiniHelperAtomic",
+    "type": "ThingDef",
+    "label": "mini RimAtomic station",
+    "description": "A mini atomic workshop helper for RimAtomics to maintain and fuel your reactors; it can flick, haul, handle nuclear tasks, and firefight.",
+    "module": "Compatibility/Mods/RimAtomics",
+    "menu": "Industrial",
+    "group": "PRF_MiniDroneStationGroup",
+    "requires": [
+      "Dubs Rimatomics",
+      "Rimatomics"
+    ],
+    "research": [
+      "PRF_ImprovedDrones"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "PRF_DroneModule": 2,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 20,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1500,
+    "constructionSkill": 5,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Drones/MiniDroneStationAtomic",
+    "icon": null,
+    "source": "Compatibility/Mods/RimAtomics/Data/Patches/RimAtomics.xml"
+  },
+  {
+    "defName": "PRF_MiniHelperFishing",
+    "type": "ThingDef",
+    "label": "mini fishing station",
+    "description": "A mini fishing station capable of helping you with catching fish. It will take breaks to prevent circuits from getting too wet.",
+    "module": "Compatibility/Mods/VanillaFishingExpanded",
+    "menu": "Industrial",
+    "group": "PRF_MiniDroneStationGroup",
+    "requires": [
+      "Vanilla Fishing Expanded"
+    ],
+    "research": [
+      "PRF_ImprovedDrones"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "ComponentSpacer": 1,
+      "PRF_DroneModule": 1,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "Plasteel": 20,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1500,
+    "constructionSkill": 5,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Drones/MiniDroneStationFishing",
+    "icon": null,
+    "source": "Compatibility/Mods/VanillaFishingExpanded/Data/Patches/Drones/Vanilla_Fishing_Expanded.xml"
+  },
+  {
+    "defName": "PRF_MrTsArtMachine",
+    "type": "ThingDef",
+    "label": "Thornsworth's art machine",
+    "description": "Thornsworth's art machine, capable of producing art with an art level of 14.\nThorny had a big passion for 3D printers and producing art with his large army of assemblers. He made this machine before he passed away, and now it's finally here to produce an army of sculptures well into the future.\nRIP Thornsworth 2020.",
+    "module": "Modules/Industry/ArtPrinter",
+    "menu": "Industrial",
+    "group": "PRF_IndustryGroup",
+    "requires": [],
+    "research": [
+      "PRF_MachineLearning"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 250
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 8,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/ArtPrinter",
+    "icon": "Industry/Machines/PrinterIcon",
+    "source": "Modules/Industry/ArtPrinter/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_OldTypeCultivator_I",
+    "type": "ThingDef",
+    "label": "nano cultivator",
+    "description": "An alternative form of high-tech cultivator that houses worker mechanites instead of drones. The mechanites can sow, harvest and maintain a growzone or hydroponics setup. It will also output onto a cell for further processing.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 3,
+      "Plasteel": 30,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 600,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Cultivator2",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_OldTypeCultivator_Sun",
+    "type": "ThingDef",
+    "label": "nano cultivator (sun lamp)",
+    "description": "An alternative form of the high-tech cultivator that houses worker mechanites instead of drones. The mechanites can sow, harvest and maintain a growzone or hydroponics setup. It will also output onto a cell for further processing. This model has an integrated sun lamp.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 3,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 3,
+      "Plasteel": 30,
+      "Silver": 30,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 1000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorB18",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_OldTypeCultivator_Xl",
+    "type": "ThingDef",
+    "label": "nano cultivator Mk.II",
+    "description": "A highly advanced XL cultivator that houses worker mechanites instead of drones. The included mechanites will sow, harvest and maintain a growzone or hydroponics setup. It will also output onto a cell for further processing.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 20,
+      "ComponentSpacer": 10,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 9,
+      "Plasteel": 200,
+      "Steel": 800
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": 5,
+    "powerUse": 2400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorXL",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_OverclockedAutoAssembler",
+    "type": "ThingDef",
+    "label": "S.A.L overclocked assembler",
+    "description": "An auto-assembler which has been modified to emphasize speed over quality. Any random idiot in your colony could do better, but this machine works at a ridiculous rate and never takes breaks.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchVI"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 40,
+      "ComponentSpacer": 8,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Plasteel": 300,
+      "Silver": 1000,
+      "Steel": 500
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 15,
+    "powerUse": 1700,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/OverclockedI",
+    "icon": "SAL3/Series/OverclockedIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_OverclockedAutoAssemblerII",
+    "type": "ThingDef",
+    "label": "S.A.L overclocked assembler Mk.II",
+    "description": "An advanced overclocked auto-assembler that puts Henry Ford's production lines to shame. The quality is a joke, but it can do the work of an entire team of morons.\n\"So it makes you smarter?\" \"No, it makes you stupid faster.\"",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchVIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 50,
+      "ComponentSpacer": 10,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 600,
+      "Silver": 2000,
+      "Steel": 1000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 15,
+    "powerUse": 1900,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/OverclockedII",
+    "icon": "SAL3/Series/OverclockedIIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_PartAssembler",
+    "type": "ThingDef",
+    "label": "basic assembler",
+    "description": "This is a preset assembler that creates parts for further production such as components, PRF parts, and more.",
+    "module": "Modules/Industry/PartsAssembler",
+    "menu": "Industrial",
+    "group": "PRF_IndustryGroup",
+    "requires": [],
+    "research": [
+      "PRF_MachineLearning"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 12,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 10,
+      "Steel": 120
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5000,
+    "constructionSkill": 8,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/part_assembler",
+    "icon": "Industry/Machines/PartsIcon",
+    "source": "Modules/Industry/PartsAssembler/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_RecipeDatabase",
+    "type": "ThingDef",
+    "label": "portable recipe database",
+    "description": "Stores recipes learned from nearby worktables. Reinstall it within an assembler’s database range to share them. Moving it preserves learned recipes but interrupts the recipe currently being learned. White cells show the import range.",
+    "module": "Modules/Production/RecipeDatabase",
+    "menu": "Industrial",
+    "group": "PRF_AssemblerGroup",
+    "requires": [],
+    "research": [
+      "PRF_MagneticTape"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 1,
+      "PRF_DataDisk": 1,
+      "PRF_MachineFrame_I": 1,
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": 250,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/DISK_HARDWARE4",
+    "icon": "SAL3/Displays/DatabaseIcon",
+    "source": "Modules/Production/RecipeDatabase/Data/Defs/ThingDefs_Buildings/Buildings_Assemblers.xml"
+  },
+  {
+    "defName": "PRF_Recycler",
+    "type": "ThingDef",
+    "label": "smart recycler",
+    "description": "A recycler that turns almost any apparel or weapon into usable resources, though some of the material will be lost in processing.",
+    "module": "Modules/Industry/Recycler",
+    "menu": "Industrial",
+    "group": "PRF_IndustryGroup",
+    "requires": [],
+    "research": [
+      "PRF_MachineLearning"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 250
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 8,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/smart_recycler",
+    "icon": "Industry/Machines/RecyclerIcon",
+    "source": "Modules/Industry/Recycler/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_RedFloorLampArrow",
+    "type": "ThingDef",
+    "label": "red floor sign arrow",
+    "description": "A weak fluorescent sign that can be placed on floors or on top of machines or other buildings.",
+    "module": "Modules/Infrastructure/FloorSigns",
+    "menu": "Industrial",
+    "group": "PRF_FloorIconGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 2
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 110,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Misc/FloorLampR",
+    "icon": null,
+    "source": "Modules/Infrastructure/FloorSigns/Data/Defs/ThingDefs_Buildings/Lighting_FloorLamp.xml"
+  },
+  {
+    "defName": "PRF_ResearchTerminal",
+    "type": "ThingDef",
+    "label": "factory research terminal",
+    "description": "Similar to a multi-analyzer, this device links to high-tech research benches, but with some additional capabilities.\nIt works as a simple research table and can research any research that does not require a high-tech research bench itself.\nIn addition to boosting research speed, this terminal is required for certain high-end factory research.",
+    "module": "Modules/Infrastructure/ResearchTerminal",
+    "menu": "Misc",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_CoreTierII",
+      "MultiAnalyzer"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 6,
+      "ComponentSpacer": 4,
+      "Gold": 50,
+      "PRF_ElectronicChip_I": 4,
+      "Plasteel": 60,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 10000,
+    "constructionSkill": 10,
+    "powerUse": 250,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Common/Terminal",
+    "icon": "Common/TerminalIcon",
+    "source": "Modules/Infrastructure/ResearchTerminal/Data/Defs/ThingDefs_Buildings/Buildings_Common.xml"
+  },
+  {
+    "defName": "PRF_SALAutoCooker",
+    "type": "ThingDef",
+    "label": "S.A.L automated cooker",
+    "description": "A S.A.L assembler specialized in cooking. Its cooking skill of 12 is higher than that of the general S.A.L assemblers Mk.I and Mk.II. It works as fast as the Mk.I and slower than the Mk.II.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchVII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 175,
+      "Silver": 100,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 12,
+    "powerUse": 1200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/Cooker",
+    "icon": "SAL3/Series/CookerIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_SALAutoMinerI",
+    "type": "ThingDef",
+    "label": "S.A.L automated miner",
+    "description": "A modified crafter that is capable of performing high-level mining operations, most useful in front of a deep-core miner.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchIII",
+      "PRF_AutonomousMining"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_RoboticArm": 1,
+      "Plasteel": 75,
+      "Silver": 100,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 12,
+    "powerUse": 1200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/Miner",
+    "icon": "SAL3/Series/MinerIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_SelfCookerI",
+    "type": "ThingDef",
+    "label": "industrial cooker",
+    "description": "An industrial cooker that automatically prepares simple food. Requires raw ingredients and power. Cooking skill: 8. Work speed: ×1. White cells show the input range; the yellow cell shows the output.",
+    "module": "Modules/Food/Cooking",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCooking"
+    ],
+    "size": "2×2",
+    "cost": {
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2000,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/cooker1",
+    "icon": null,
+    "source": "Modules/Food/Cooking/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_SelfCookerII",
+    "type": "ThingDef",
+    "label": "modern auto-cooker",
+    "description": "An automated cooker that uses electric stove recipes. Cooking skill: 12. Work speed: ×1.5.",
+    "module": "Modules/Food/Cooking",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCookingII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/cooker2",
+    "icon": null,
+    "source": "Modules/Food/Cooking/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_SelfCookerIII",
+    "type": "ThingDef",
+    "label": "spacer cooker",
+    "description": "An advanced automated cooker that uses electric stove recipes. Cooking skill: 20. Work speed: ×2. Does not cause food poisoning during production.",
+    "module": "Modules/Food/Cooking",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCorrectingAssemblers"
+    ],
+    "size": "3×3",
+    "cost": {
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3000,
+    "constructionSkill": 5,
+    "powerUse": 600,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/SpacerCooker",
+    "icon": null,
+    "source": "Modules/Food/Cooking/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_SelfPrepper",
+    "type": "ThingDef",
+    "label": "industrial food processor",
+    "description": "A machine designed to boil, grind, or mill raw food resources into ingredients more suitable for cooking and brewing.",
+    "module": "Modules/Food/Preparation",
+    "menu": "Industrial",
+    "group": "PRF_CookingGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCooking"
+    ],
+    "size": "2×2",
+    "cost": {
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 10
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2000,
+    "constructionSkill": 5,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/smart_prepper",
+    "icon": null,
+    "source": "Modules/Food/Preparation/Data/Defs/ThingDefs_Buildings/Buildings_Cooking.xml"
+  },
+  {
+    "defName": "PRF_Shearer",
+    "type": "ThingDef",
+    "label": "shearer",
+    "description": "A station with motion-detecting industrial-size shearing clippers. Swiftly and automatically extracts wool from your colony's animals.\n\nKeep it stocked with food to lure the animals in for processing. Drops the produce where the sheared creature is standing.",
+    "module": "Modules/Agriculture/AnimalHarvesters",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStations"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Hay": 50,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 5,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Shearer",
+    "icon": "Farm/ShearerIcon",
+    "source": "Modules/Agriculture/AnimalHarvesters/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_SimplePuller_I",
+    "type": "ThingDef",
+    "label": "transfer arm Mk.I",
+    "description": "A device that pulls items from the input (white cell) and pushes them to the output (yellow cell). Turn it on after setting the filters.\nThis device is very flexible in its connections and works with stockpiles, storage, belts (all versions), I/O, and others.",
+    "module": "Modules/Logistics/Pullers",
+    "menu": "Industrial",
+    "group": "PRF_PullersGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 1,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 300,
+    "constructionSkill": 12,
+    "powerUse": 160,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Arm1",
+    "icon": "Transit/Arm1",
+    "source": "Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_SimplePuller_II",
+    "type": "ThingDef",
+    "label": "transfer arm Mk.II",
+    "description": "An optimized puller that runs at higher speeds. Pulls from input (white cell) to output (yellow cell). Very flexible in its connections.",
+    "module": "Modules/Logistics/Pullers",
+    "menu": "Industrial",
+    "group": "PRF_PullersGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "ComponentSpacer": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 300,
+    "constructionSkill": 12,
+    "powerUse": 160,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/Arm2",
+    "icon": "Transit/Arm2",
+    "source": "Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_SimplePuller_II_Side",
+    "type": "ThingDef",
+    "label": "angled transfer arm Mk.II",
+    "description": "A transfer arm with a right-angle layout by default. Choose adjacent input and output cells after placement.",
+    "module": "Modules/Logistics/Pullers",
+    "menu": "Industrial",
+    "group": "PRF_PullersGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "ComponentSpacer": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 300,
+    "constructionSkill": 12,
+    "powerUse": 160,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/ArmSide",
+    "icon": "Transit/ArmSide",
+    "source": "Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_SimplePuller_II_Wall",
+    "type": "ThingDef",
+    "label": "wall transfer arm Mk.II",
+    "description": "A specialized item puller that functions as a wall, pushing items from input (white cell) to output (yellow cell). The wall puller is insulated enough for use in freezers and secure enough for prisons.",
+    "module": "Modules/Logistics/Pullers",
+    "menu": "Industrial",
+    "group": "PRF_PullersGroup",
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "ComponentSpacer": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 300,
+    "constructionSkill": 12,
+    "powerUse": 160,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Transit/ArmWall",
+    "icon": "Transit/ArmWall",
+    "source": "Modules/Logistics/Pullers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Slaughterhouse",
+    "type": "ThingDef",
+    "label": "advanced slaughterhouse",
+    "description": "Automatically slaughters excess animals according to your herd limits and delivers whole carcasses to the selected output. Explosive animals such as boomalopes and boomrats detonate inside the machine, damaging it and forcing a repair. Check death effects in the slaughter settings.",
+    "module": "Modules/Agriculture/Slaughterhouses",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStationsIII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 10,
+      "Steel": 120
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 10,
+    "powerUse": 700,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Slaughter",
+    "icon": "Farm/SlaughterIcon",
+    "source": "Modules/Agriculture/Slaughterhouses/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_Slaughterhouse_II",
+    "type": "ThingDef",
+    "label": "armored slaughterhouse T2",
+    "description": "Automatically slaughters excess animals according to your herd limits and delivers whole carcasses to the selected output. The armored chamber traps explosions and toxic clouds during slaughter. Check the slaughter settings for unfamiliar effects that may bypass protection.",
+    "module": "Modules/Agriculture/Slaughterhouses",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [],
+    "research": [
+      "PRF_AnimalStationsIII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 40,
+      "Steel": 120
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 350,
+    "constructionSkill": 10,
+    "powerUse": 700,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/Bolt",
+    "icon": "Farm/BoltIcon",
+    "source": "Modules/Agriculture/Slaughterhouses/Data/Defs/ThingDefs_Buildings/Buildings_AnimalStations.xml"
+  },
+  {
+    "defName": "PRF_SmartHopper",
+    "type": "ThingDef",
+    "label": "smart hopper",
+    "description": "An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. This device is unrelated to a nutrient dispenser hopper and does not interface with a nutrient dispenser.",
+    "module": "Modules/Logistics/Hoppers",
+    "menu": "Industrial",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_BeltsIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_MachineFrame_I": 1,
+      "Steel": 30
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": null,
+    "powerUse": 200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/vacuum",
+    "icon": "Storage/MagneticHopperIcon",
+    "source": "Modules/Logistics/Hoppers/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml"
+  },
+  {
+    "defName": "PRF_Sprinkler_I",
+    "type": "ThingDef",
+    "label": "sprinkler",
+    "description": "A small sprinkler that waters your plants and increases their growth by 48 minutes per round. Effects are also stackable!",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 4,
+      "Plasteel": 10,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 450,
+    "constructionSkill": null,
+    "powerUse": 250,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorTools_Sprinkler",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_Sprinkler_II",
+    "type": "ThingDef",
+    "label": "sprinkler Mk.II",
+    "description": "An upgraded sprinkler using advanced AI to calculate and distribute the fertilizer needs of each plant in each sprinkle, optimizing the growth rate of every plant. Affected plants have their growth increased by 1 hour per round. Effects are stackable.",
+    "module": "Modules/Agriculture/Cultivation",
+    "menu": "Industrial",
+    "group": "PRF_CultivatorGroup",
+    "requires": [],
+    "research": [
+      "PRF_AutomaticFarmingIII"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 8,
+      "Plasteel": 10,
+      "Steel": 50
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": null,
+    "powerUse": 350,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Farm/CultivatorTools_SprinklerSpacer",
+    "icon": null,
+    "source": "Modules/Agriculture/Cultivation/Data/Defs/ThingDefs_Buildings/Buildings_Cultivators.xml"
+  },
+  {
+    "defName": "PRF_SteelCrate_I",
+    "type": "ThingDef",
+    "label": "small steel crate",
+    "description": "A small steel crate that can store 32 stacks. Items stored in the crate do not deteriorate.",
+    "module": "Modules/Storage/Crates",
+    "menu": "Industrial",
+    "group": "PRF_StorageGroup",
+    "requires": [],
+    "research": [
+      "PRF_SteelCrates"
+    ],
+    "size": "2×1",
+    "cost": {
+      "Steel": 60
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 7,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/SteelCrateSmall",
+    "icon": "Storage/SteelCrateSmallIcon",
+    "source": "Modules/Storage/Crates/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_SteelCrate_II",
+    "type": "ThingDef",
+    "label": "steel crate",
+    "description": "A large crate that can store 64 stacks. Items stored in the crate do not deteriorate.",
+    "module": "Modules/Storage/Crates",
+    "menu": "Industrial",
+    "group": "PRF_StorageGroup",
+    "requires": [],
+    "research": [
+      "PRF_SteelCrates"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Steel": 120
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 8,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/Steel_Crate",
+    "icon": "Storage/SteelCrateIcon",
+    "source": "Modules/Storage/Crates/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_StoneWorks",
+    "type": "ThingDef",
+    "label": "industrial automatic mason",
+    "description": "An automated device akin to an automatic CNC router which is capable of processing stone into bricks, or even some reasonable looking art.",
+    "module": "Modules/Industry/StoneWorks",
+    "menu": "Industrial",
+    "group": "PRF_IndustryGroup",
+    "requires": [],
+    "research": [
+      "Stonecutting",
+      "PRF_CoreTierI"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_MachineFrame_II": 1,
+      "PRF_RoboticArm": 2,
+      "Steel": 400
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 4,
+    "powerUse": 300,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/StoneCutter",
+    "icon": "Industry/Machines/MasonIcon",
+    "source": "Modules/Industry/StoneWorks/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml"
+  },
+  {
+    "defName": "PRF_StripedTileLeft",
+    "type": "TerrainDef",
+    "label": "striped tile left",
+    "description": "Steel flooring with yellow stripes rising to the left. Pair it with the opposite slope to mark a corner.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_StripedFloorGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 7
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Left",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_StripedTileRight",
+    "type": "TerrainDef",
+    "label": "striped tile right",
+    "description": "Steel flooring with yellow stripes rising to the right. Pair it with the opposite slope to mark a corner.",
+    "module": "Modules/Infrastructure/Floors",
+    "menu": null,
+    "group": "PRF_StripedFloorGroup",
+    "requires": [],
+    "research": [
+      "Machining"
+    ],
+    "size": null,
+    "cost": {
+      "Steel": 7
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 800,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "UI/FactoryFloor/Right",
+    "icon": null,
+    "source": "Modules/Infrastructure/Floors/Data/Defs/ThingDefs_Buildings/Terrain_Floors.xml"
+  },
+  {
+    "defName": "PRF_SunWallLight",
+    "type": "ThingDef",
+    "label": "adv. sun wall lamp",
+    "description": "An industrial wall lamp which lights an area brightly enough to grow crops, but consumes a huge amount of power. Automatically turns itself off at night.",
+    "module": "Modules/Infrastructure/Lighting",
+    "menu": "Furniture",
+    "group": null,
+    "requires": [],
+    "research": [
+      "ColoredLights",
+      "Electricity"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 2,
+      "Steel": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 330,
+    "constructionSkill": 5,
+    "powerUse": 2900,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Misc/SunWallLight",
+    "icon": "Misc/SunWallLightIcon",
+    "source": "Modules/Infrastructure/Lighting/Data/Defs/ThingDefs_Buildings/Buildings_Misc.xml"
+  },
+  {
+    "defName": "PRF_T1_Aquaculture",
+    "type": "ThingDef",
+    "label": "freshwater fish farm",
+    "description": "An automated fishing machine tasked with fishing in freshwater. To use this machine, simply insert a bill and the machine will perform its task.",
+    "module": "Modules/Agriculture/Aquaculture",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [
+      "FishIndustry",
+      "Fishing Nets",
+      "[RF] Fishing",
+      "Thanks For All The Fish",
+      "Vanilla Fishing Expanded",
+      "Odyssey"
+    ],
+    "research": [
+      "PRF_AnimalStationsII"
+    ],
+    "size": "5×5",
+    "cost": {
+      "ComponentIndustrial": 10,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 200,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 8,
+    "powerUse": 600,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/aquaT1",
+    "icon": "Industry/AquaIcon1",
+    "source": "Modules/Agriculture/Aquaculture/Data/Patches/00_OnlyIfFish.xml"
+  },
+  {
+    "defName": "PRF_T2_Aquaculture",
+    "type": "ThingDef",
+    "label": "saltwater fish farm",
+    "description": "An automated fishing machine tasked with fishing in saltwater. To use this machine, simply insert a bill and the machine will perform its task.",
+    "module": "Modules/Agriculture/Aquaculture",
+    "menu": "Industrial",
+    "group": "PRF_AnimalStationsGroup",
+    "requires": [
+      "FishIndustry",
+      "Fishing Nets",
+      "[RF] Fishing",
+      "Thanks For All The Fish",
+      "Vanilla Fishing Expanded",
+      "Odyssey"
+    ],
+    "research": [
+      "PRF_AnimalStationsIII"
+    ],
+    "size": "5×5",
+    "cost": {
+      "ComponentIndustrial": 15,
+      "ComponentSpacer": 6,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 225,
+      "Steel": 175
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3000,
+    "constructionSkill": 8,
+    "powerUse": 650,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Industry/aquaT2",
+    "icon": "Industry/AquaIcon2",
+    "source": "Modules/Agriculture/Aquaculture/Data/Patches/00_OnlyIfFish.xml"
+  },
+  {
+    "defName": "PRF_TheArtMachine",
+    "type": "ThingDef",
+    "label": "S.A.L art machine Mk.I",
+    "description": "A specially designed auto crafter that uses heuristic algorithms to produce moderately skilled art at a pace no human could ever match - it pumps out art like a firehose pumps out water.",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchIV"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 20,
+      "ComponentSpacer": 4,
+      "PRF_ElectronicChip_I": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 100,
+      "Silver": 300,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 10,
+    "powerUse": 1200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/ArtistI",
+    "icon": "SAL3/Series/ArtistIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_TheArtMaster",
+    "type": "ThingDef",
+    "label": "S.A.L art machine Mk.II",
+    "description": "A highly advanced auto-crafter that uses a database of several thousand years of artistic expression to produce master quality art at an absurd pace - a volcanic explosion of art!",
+    "module": "Modules/Production/SAL",
+    "menu": "Industrial",
+    "group": "PRF_SALGroup",
+    "requires": [],
+    "research": [
+      "PRF_SALResearchV"
+    ],
+    "size": "1×1",
+    "cost": {
+      "ComponentIndustrial": 30,
+      "ComponentSpacer": 5,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_I": 1,
+      "PRF_RoboticArm": 4,
+      "Plasteel": 200,
+      "Silver": 800,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 200,
+    "constructionSkill": 10,
+    "powerUse": 1200,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/Series/ArtistII",
+    "icon": "SAL3/Series/ArtistIIIcon",
+    "source": "Modules/Production/SAL/Data/Defs/ThingDefs_Buildings/Buildings_SAL_Like.xml"
+  },
+  {
+    "defName": "PRF_TypeOneAssembler_I",
+    "type": "ThingDef",
+    "label": "assembler",
+    "description": "An automatic assembler controlled by a computer. Despite being called an assembler, it's also capable of simpler procedures such as cutting stone blocks, and refinery work.\n\nDownloads recipes from an adjacent recipe database.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.",
+    "module": "Modules/Production/Assemblers",
+    "menu": "Industrial",
+    "group": "PRF_AssemblerGroup",
+    "requires": [],
+    "research": [
+      "PRF_UniversalAutocrafting"
+    ],
+    "size": "3×3",
+    "cost": {
+      "PRF_ElectronicChip_I": 2,
+      "PRF_ElectronicChip_II": 1,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 10,
+      "Steel": 120
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 2500,
+    "constructionSkill": 5,
+    "powerUse": 625,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/smart_assembler",
+    "icon": "SAL3/Displays/UniversalIcon",
+    "source": "Modules/Production/Assemblers/Data/Defs/ThingDefs_Buildings/Buildings_Assemblers.xml"
+  },
+  {
+    "defName": "PRF_TypeTwoAssembler_I",
+    "type": "ThingDef",
+    "label": "adaptive assembler",
+    "description": "An automatic assembler controlled by a primitive AI.\n\nThe simple artificial neural network enables it to learn, to be more precise and efficient at individual recipes. Slowly overwrites currently unused recipe algorithms, as it has limited processing and memory capacity.\n\nDownloads recipes from an adjacent recipe database.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.",
+    "module": "Modules/Production/Assemblers",
+    "menu": "Industrial",
+    "group": "PRF_AssemblerGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCorrectingAssemblers"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 2,
+      "PRF_ElectronicChip_I": 4,
+      "PRF_ElectronicChip_II": 2,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 10,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3000,
+    "constructionSkill": 5,
+    "powerUse": 750,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/correcting_assembler",
+    "icon": "SAL3/Displays/AdaptiveIcon",
+    "source": "Modules/Production/Assemblers/Data/Defs/ThingDefs_Buildings/Buildings_Assemblers.xml"
+  },
+  {
+    "defName": "PRF_TypeTwoAssembler_II",
+    "type": "ThingDef",
+    "label": "quantum assembler (prime)",
+    "description": "This assembler is an upgraded version that works very slowly, but it starts at normal quality instead of awful and so will ramp up faster. It also has a huge database input range.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.",
+    "module": "Modules/Production/Assemblers",
+    "menu": "Industrial",
+    "group": "PRF_AssemblerGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCorrectingAssemblersII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_II": 4,
+      "PRF_ElectronicChip_III": 2,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 100,
+      "Steel": 200
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 15000,
+    "constructionSkill": 5,
+    "powerUse": 1000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/T4_assembler_I",
+    "icon": "SAL3/Displays/ImprovedIcon",
+    "source": "Modules/Production/Assemblers/Data/Defs/ThingDefs_Buildings/Buildings_Assemblers.xml"
+  },
+  {
+    "defName": "PRF_TypeTwoAssembler_III",
+    "type": "ThingDef",
+    "label": "quantum assembler (overclocked)",
+    "description": "A high-end assembler that works at a high rate starts faster and can ramp up higher than other assemblers. The output isn't very good quality though. The database input range is huge.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.",
+    "module": "Modules/Production/Assemblers",
+    "menu": "Industrial",
+    "group": "PRF_AssemblerGroup",
+    "requires": [],
+    "research": [
+      "PRF_SelfCorrectingAssemblersII"
+    ],
+    "size": "3×3",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "PRF_ElectronicChip_I": 4,
+      "PRF_ElectronicChip_III": 2,
+      "PRF_MachineFrame_III": 1,
+      "PRF_RoboticArm": 2,
+      "Plasteel": 100,
+      "Steel": 150
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 10000,
+    "constructionSkill": 5,
+    "powerUse": 1000,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "SAL3/T4_assembler_II",
+    "icon": "SAL3/Displays/OverclockedIcon",
+    "source": "Modules/Production/Assemblers/Data/Defs/ThingDefs_Buildings/Buildings_Assemblers.xml"
+  },
+  {
+    "defName": "PRF_WallLight",
+    "type": "ThingDef",
+    "label": "adv. wall lamp",
+    "description": "An electrical wall lamp that lights an area. People need light to move and work at full speed.\n\nThese lamps are unlike other wall lamps, multisided and atlased to fit different walls.\nGood for small rooms or other tightly packed spaces.\nYou may change the color if you've researched colored lights.",
+    "module": "Modules/Infrastructure/Lighting",
+    "menu": "Furniture",
+    "group": null,
+    "requires": [],
+    "research": [
+      "ColoredLights",
+      "Electricity"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 1,
+      "Steel": 20
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 100,
+    "constructionSkill": 5,
+    "powerUse": 30,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Misc/WallLight",
+    "icon": "Misc/WallLightIcon",
+    "source": "Modules/Infrastructure/Lighting/Data/Defs/ThingDefs_Buildings/Buildings_Misc.xml"
+  },
+  {
+    "defName": "PRF_WoodCrate_I",
+    "type": "ThingDef",
+    "label": "small wooden crate",
+    "description": "A small and simplistic crate that stores 8 stacks. Items stored in the crate do not deteriorate.",
+    "module": "Modules/Storage/Crates",
+    "menu": "Industrial",
+    "group": "PRF_StorageGroup",
+    "requires": [],
+    "research": [
+      "PRF_Crates"
+    ],
+    "size": "2×1",
+    "cost": {
+      "Steel": 10,
+      "WoodLog": 40
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 4,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/WoodCrateSmall",
+    "icon": "Storage/WoodCrateSmallIcon",
+    "source": "Modules/Storage/Crates/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "PRF_WoodCrate_II",
+    "type": "ThingDef",
+    "label": "wooden crate",
+    "description": "A large crate that stores 16 stacks. Items stored in the crate do not deteriorate.",
+    "module": "Modules/Storage/Crates",
+    "menu": "Industrial",
+    "group": "PRF_StorageGroup",
+    "requires": [],
+    "research": [
+      "PRF_Crates"
+    ],
+    "size": "2×2",
+    "cost": {
+      "Steel": 20,
+      "WoodLog": 80
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1000,
+    "constructionSkill": 4,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Storage/Wood_Crate6",
+    "icon": null,
+    "source": "Modules/Storage/Crates/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
+  },
+  {
+    "defName": "RFE_SteleAncientConveyor",
+    "type": "ThingDef",
+    "label": "Ancient conveyor",
+    "description": "A stone stele in the shape of an ancient conveyor with a bend at the base.",
+    "module": "Modules/Memorials",
+    "menu": null,
+    "group": "RFE_MemorialSteles",
+    "requires": [],
+    "research": [],
+    "size": "2×2",
+    "cost": {},
+    "stuffCount": 125,
+    "stuffCategories": [],
+    "workToBuild": 8000,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "RFE/Memorial/AncientConveyor",
+    "icon": "RFE/Memorial/AncientConveyor",
+    "source": "Modules/Memorials/Data/Defs/ThingDefs_Buildings/MemorialSteles.xml"
+  },
+  {
+    "defName": "RFE_StelePegasusWing",
+    "type": "ThingDef",
+    "label": "Pegasus’s wing",
+    "description": "A grand stele depicting a Pegasus taking flight. The top of the slab follows the outline of its wing.",
+    "module": "Modules/Memorials",
+    "menu": null,
+    "group": "RFE_MemorialSteles",
+    "requires": [],
+    "research": [],
+    "size": "3×3",
+    "cost": {},
+    "stuffCount": 250,
+    "stuffCategories": [],
+    "workToBuild": 16000,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "RFE/Memorial/PegasusWing",
+    "icon": "RFE/Memorial/PegasusWing",
+    "source": "Modules/Memorials/Data/Defs/ThingDefs_Buildings/MemorialSteles.xml"
+  },
+  {
+    "defName": "RFE_SteleSplitter",
+    "type": "ThingDef",
+    "label": "Splitter",
+    "description": "A stone stele in the shape of a conveyor junction. Two belts branch out above the splitter housing.",
+    "module": "Modules/Memorials",
+    "menu": null,
+    "group": "RFE_MemorialSteles",
+    "requires": [],
+    "research": [],
+    "size": "2×2",
+    "cost": {},
+    "stuffCount": 125,
+    "stuffCategories": [],
+    "workToBuild": 8000,
+    "constructionSkill": null,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "RFE/Memorial/Splitter",
+    "icon": "RFE/Memorial/Splitter",
+    "source": "Modules/Memorials/Data/Defs/ThingDefs_Buildings/MemorialSteles.xml"
+  },
+  {
+    "defName": "RFE_WagonCaravan",
+    "type": "ThingDef",
+    "label": "construction caravan",
+    "description": "An extended construction wagon with a longer chassis and a second joint when upgraded. Supports automatic dispatch and wireless supply.",
+    "module": "Modules/Logistics/Wagons",
+    "menu": "Industrial",
+    "group": "RFE_Wagons",
+    "requires": [],
+    "research": [
+      "RFE_WagonNetwork"
+    ],
+    "size": "1×3",
+    "cost": {
+      "ComponentIndustrial": 6,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_II": 2,
+      "PRF_MachineFrame_III": 2,
+      "Plasteel": 40,
+      "Steel": 180
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 5800,
+    "constructionSkill": 8,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Wagons/Caravan",
+    "icon": "Wagons/CaravanIcon",
+    "source": "Modules/Logistics/Wagons/Data/Defs/ThingDefs_Buildings/Buildings_Wagons.xml"
+  },
+  {
+    "defName": "RFE_WagonCourier",
+    "type": "ThingDef",
+    "label": "construction courier",
+    "description": "A compact construction wagon that can receive supplies from several linked digital stores. Can travel to projects automatically.",
+    "module": "Modules/Logistics/Wagons",
+    "menu": "Industrial",
+    "group": "RFE_Wagons",
+    "requires": [],
+    "research": [
+      "RFE_WagonNetwork"
+    ],
+    "size": "1×2",
+    "cost": {
+      "ComponentIndustrial": 6,
+      "ComponentSpacer": 2,
+      "PRF_ElectronicChip_II": 2,
+      "PRF_MachineFrame_III": 2,
+      "Plasteel": 40,
+      "Steel": 180
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 4800,
+    "constructionSkill": 8,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Wagons/Courier",
+    "icon": "Wagons/CourierIcon",
+    "source": "Modules/Logistics/Wagons/Data/Defs/ThingDefs_Buildings/Buildings_Wagons.xml"
+  },
+  {
+    "defName": "RFE_WagonPlatform",
+    "type": "ThingDef",
+    "label": "construction wagon",
+    "description": "A manually driven mobile stockpile. Set stock targets or let the wagon select nearby construction materials for haulers.",
+    "module": "Modules/Logistics/Wagons",
+    "menu": "Industrial",
+    "group": "RFE_Wagons",
+    "requires": [],
+    "research": [
+      "RFE_WagonLogistics"
+    ],
+    "size": "2×2",
+    "cost": {
+      "ComponentIndustrial": 2,
+      "Steel": 100
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 1900,
+    "constructionSkill": 4,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Wagons/Platform",
+    "icon": "Wagons/PlatformIcon",
+    "source": "Modules/Logistics/Wagons/Data/Defs/ThingDefs_Buildings/Buildings_Wagons.xml"
+  },
+  {
+    "defName": "RFE_WagonService",
+    "type": "ThingDef",
+    "label": "wagon upgrade",
+    "description": "Deliver components here to install the selected module on a parked construction wagon.",
+    "module": "Modules/Logistics/Wagons",
+    "menu": "Industrial",
+    "group": null,
+    "requires": [],
+    "research": [
+      "RFE_WagonUpgrades"
+    ],
+    "size": "1×1",
+    "cost": {
+      "Silver": 20000,
+      "Steel": 10000
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 14000,
+    "constructionSkill": 10,
+    "powerUse": null,
+    "energyCapacity": null,
+    "minifiable": false,
+    "texture": "Wagons/Service",
+    "icon": "Wagons/ServiceIcon",
+    "source": "Modules/Logistics/Wagons/Data/Defs/ThingDefs_Buildings/Buildings_Wagons.xml"
+  },
+  {
+    "defName": "TableRoboticMachining",
+    "type": "ThingDef",
+    "label": "robotic machining table",
+    "description": "A workstation for creating parts, frames, and more for automation buildings.",
+    "module": "Modules/Production/RoboticMachining",
+    "menu": "Production",
+    "group": null,
+    "requires": [],
+    "research": [
+      "PRF_CoreTierO",
+      "Electricity"
+    ],
+    "size": "3×1",
+    "cost": {
+      "ComponentIndustrial": 5,
+      "Steel": 200
+    },
+    "stuffCount": null,
+    "stuffCategories": [],
+    "workToBuild": 3500,
+    "constructionSkill": null,
+    "powerUse": 400,
+    "energyCapacity": null,
+    "minifiable": true,
+    "texture": "Common/TableRobotics",
+    "icon": "Common/TableRoboticsIcon",
+    "source": "Modules/Production/RoboticMachining/Data/Defs/ThingDefs_Buildings/Buildings_Common.xml"
+  }
+]

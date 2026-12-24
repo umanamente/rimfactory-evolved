@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>PRF_FieldCaseMeter</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>PRF_FieldCaseMeter.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>PRF_FieldCaseMeter</defName>
+    <shaderPath>Map/PRF_FieldCaseMeter</shaderPath>
+  </ShaderTypeDef>
+  <ShaderDef>
+    <defName>PRF_FieldCaseGlow</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>PRF_FieldCaseGlow.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>SrcAlpha</blendSrcFactor>
+      <blendDstFactor>One</blendDstFactor>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>PRF_FieldCaseGlow</defName>
+    <shaderPath>Map/PRF_FieldCaseGlow</shaderPath>
+  </ShaderTypeDef>
+</Defs>

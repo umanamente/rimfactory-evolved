@@ -1,0 +1,24 @@
+namespace RimFactory.MachineTests;
+
+internal static class Packages
+{
+    internal const string Evolved = "umanamente.rimfactoryevolved", Revived = "spdskatr.projectrimfactory",
+        Lite = "zymex.prf.lite", Drones = Revived + ".drones", Materials = "prf.materials",
+        Insanity = "com.spdskatr.projectrimfactory.insanity", Xml = "umanamente.rfe.legacyfixture",
+        Menu = "umanamente.rfe.compatibilitytests", Fridge = "rimfridge.kv.rw", Atomic = "dubwise.rimatomics",
+        Fuse = "ratys.rtfuse", Pickup = "mehni.pickupandhaul", Core = "ludeon.rimworld",
+        Royalty = Core + ".royalty", Ideology = Core + ".ideology", Biotech = Core + ".biotech",
+        Odyssey = Core + ".odyssey", Anomaly = Core + ".anomaly";
+    internal static readonly string[] Addons = [Drones, Materials, Insanity, Xml];
+}
+
+internal sealed record Module(string Path, string Hash);
+internal sealed record PackageState(string Id, string Root, string[] Folders, Module[] Modules,
+    bool Supported, int Things, string[] Missing);
+internal sealed record RuntimeState(string Run, int Pid, string Profile, string Version, PackageState[] Mods,
+    string[] Installed, string PortOwner);
+internal sealed record MenuState(string Action, string Message, bool Window, bool Restart, string Backup,
+    string[] Sorted, string[] Checks, string Error);
+internal sealed record FactoryState(int Tick, string[] Ids, string[] Research, string[] Bills, string[] Counts);
+internal sealed record FactoryResult(FactoryState AtEntry, FactoryState AtExit, string[] Jobs, string[] Checks,
+    string Error);

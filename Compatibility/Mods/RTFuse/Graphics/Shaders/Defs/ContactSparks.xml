@@ -1,0 +1,17 @@
+<Defs>
+  <!-- The transparent halo must not mask the building's shadow. -->
+  <ShaderDef>
+    <defName>RFE_ContactSparks</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Industry.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Industry.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3170</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_ContactSparks</defName>
+    <shaderPath>Map/RFE_ContactSparks</shaderPath>
+  </ShaderTypeDef>
+</Defs>

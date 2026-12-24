@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>almacén de energía compacto</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Almacena 4 kW·d en una sola celda. La batería necesita un techo para proteger su cableado de la lluvia.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>celdas de potencia emparejadas</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Conecta dos celdas en una sola carcasa para construir una batería de 16 kW·d. Mantén la instalación seca.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>bancos de baterías sellados</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Construye baterías a prueba de clima con capacidades de 64 y 256 kW·d. Los circuitos de carga mejorados reducen la energía perdida durante la carga.</PRF_VeryLargeBatteries.description>
+</LanguageData>

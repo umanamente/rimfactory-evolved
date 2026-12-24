@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AnimalStations.label>станції для тварин I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>Перше рівень технології станцій для тварин дозволяє автоматично збирати ресурси, що можна врожайно отримати від тварин.</PRF_AnimalStations.description>
+
+  <PRF_AnimalStationsII.label>станції тварин II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>Другий рівень технології станцій тварин дозволяє збільшити збори тварин та автоматизувати їх забиття і контроль розмноження.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>станції тварин III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>Третій рівень технології станцій тварин забезпечує ще більший та кращий автоматизований збір тварин і контроль популяції.</PRF_AnimalStationsIII.description></LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>Fortgeschrittenes Schlachtzentrum</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Schlägt automatisch überschüssige Tiere gemäß Ihren Herdenlimits ab und liefert ganze Kadaver an die ausgewählte Ausgabe. Explosive Tiere wie Boomalopes und Boomrats detonieren im Inneren der Maschine, beschädigen sie und erfordern eine Reparatur. Prüfen Sie die Todeswirkungen in den Schlacht‑Einstellungen.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>Panzerbasiertes Schlachtzentrum T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Schlägt automatisch überschüssige Tiere gemäß Ihren Herdenlimits ab und liefert ganze Kadaver an die ausgewählte Ausgabe. Die gepanzerte Kammer hält Explosionen und giftige Wolken während des Schlachtens zurück. Prüfen Sie die Schlacht‑Einstellungen für unbekannte Effekte, die den Schutz umgehen könnten.</PRF_Slaughterhouse_II.description>
+</LanguageData>

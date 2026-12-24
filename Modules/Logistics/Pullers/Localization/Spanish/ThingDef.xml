@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GrowzonePuller_I.label>extractor de zona de cultivo</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Un extractor especializado que extrae de zonas de cultivo adyacentes. Debe estar conectado a la zona para funcionar correctamente.</PRF_GrowzonePuller_I.description>
+  <PRF_SimplePuller_I.label>brazo de transferencia Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>Dispositivo que extrae artículos del celda de entrada (blanca) y los empuja al celda de salida (amarilla). Actívalo después de configurar filtros.\nEs muy flexible en sus conexiones y funciona con stockpiles, almacenes, cintas (todas las versiones), puertos E/S y otros.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_II.label>brazo de transferencia Mk.II</PRF_SimplePuller_II.label>
+  <PRF_SimplePuller_II.description>Un extractor optimizado que opera a mayor velocidad. Extrae del celda de entrada al celda de salida. Muy flexible en sus conexiones.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II_Side.label>brazo de transferencia angulado Mk.II</PRF_SimplePuller_II_Side.label>
+  <PRF_SimplePuller_II_Side.description>Brazo con configuración por defecto en ángulo recto. Selecciona las celdas de entrada y salida adyacentes tras la colocación.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>brazo de transferencia de pared Mk.II</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>Extractor especializado que funciona como una pared, empujando artículos del celda de entrada al celda de salida. La pared extractor es lo suficientemente aislada para usar en congeladores y segura para prisiones.</PRF_SimplePuller_II_Wall.description>
+</LanguageData>

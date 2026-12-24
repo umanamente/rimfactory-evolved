@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFPaperclipDuplicator.label>回形针复制器</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>巴拿赫-塔斯基复制机能够复制回形针，存储在其中的回形针每天增加5%，任何篡改回形针复制器的企图都会破坏所有存储的回形针。</PRFPaperclipDuplicator.description>
+  <Paperclip.label>回形针</Paperclip.label>
+  <Paperclip.description>一个重量仅有1克的微型金属物体。回形针是理想的原子和分子重组的中间资源。</Paperclip.description>
+  <PRFComputronium.label>计算质</PRFComputronium.label>
+  <PRFComputronium.description>一个集成化电子设备，每秒可进‘10的63次方’次的并行浮点运算。它本身并没有AI，可能是为了容纳超人工智能而制造的。</PRFComputronium.description>
+  <PRFXComposite.label>X型复合材料</PRFXComposite.label>
+  <PRFXComposite.description>一种非常美丽和柔软的材料。其独特的分子结构是的它既可以作为织物也可以作为金属。</PRFXComposite.description>
+  <PRFXComposite.stuffProps.stuffAdjective>X型复合材料</PRFXComposite.stuffProps.stuffAdjective>
+  <PRFYComposite.label>Y型复合材料</PRFYComposite.label>
+  <PRFYComposite.description>一种非常坚硬和坚韧的材料，强度是玻璃钢的四倍，由Y型复合材料制成的武器拥有很短的冷却时间。</PRFYComposite.description>
+  <PRFYComposite.stuffProps.stuffAdjective>Y型复合材料</PRFYComposite.stuffProps.stuffAdjective>
+  <PRFZComposite.label>Z型复合材料</PRFZComposite.label>
+  <PRFZComposite.description>一种特殊的材料，可以作为任何材料的代替品。可以作为木材、金属、石头或织物。它坚硬但易弯曲，锋利但易于塑形。</PRFZComposite.description>
+  <PRFZComposite.stuffProps.stuffAdjective>Z型复合材料</PRFZComposite.stuffProps.stuffAdjective>
+  <PRFVolatiteChunk.label>V型物质</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>此物品不能直接当作原料使用，但可用于制作Z型材料、建造海克斯电容器，它非常不稳定，会在24小时内解体。</PRFVolatiteChunk.description>
+  <AtomicReconstructor.label>原子重构器</AtomicReconstructor.label>
+  <AtomicReconstructor.description>将能量立方体（EMC）转换回原材料。以蓝图数据库的方式将 EMC 重组为原始资源。</AtomicReconstructor.description>
+  <PRFHexCapacitor.label>六角电容器</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>采用六角电芯、可储存 1600 万瓦日能量的电池。效率 100%，且防水。</PRFHexCapacitor.description>
+  <PRFMegaCapacitor.label>巨型电容器</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>可储存 100 万瓦日能量的电池。效率 100%，且防水。</PRFMegaCapacitor.description>
+  <PRFQuantumComputer.label>量子装置</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>研究 Insanity 技术所需的装置，使研究速度提高 75%。需安装在高科技研究台附近，耗电量较大。每个研究台只能连接一台量子装置。</PRFQuantumComputer.description>
+  <PRF_EmcPowerGenerator.label>EMC 发电机</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>消耗 EMC 发电。必须手动补充燃料。</PRF_EmcPowerGenerator.description>
+  <PaperclipFactory.label>能量凝缩器</PaperclipFactory.label>
+  <PaperclipFactory.description>将输入的任意原材料（包括金属、植物或尸体）凝缩成 EMC 的机器。</PaperclipFactory.description>
+</LanguageData>

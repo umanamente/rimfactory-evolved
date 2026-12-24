@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>компактне зберігання енергії</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Вбудуйте резерв 4 кВт·д у одну клітинку. Батарея потребує покриття, щоб захистити проводку від дощу.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>з’єднані енергетичні ячейки</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>З’єднайте дві клітини в одному корпусі, щоб створити батарею потужністю 16 кВт·д. Зберігайте встановлення сухим.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>запечатані банки батарей</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Створіть водонепроникні батареї з ємністю 64 та 256 кВт·д. Покращені схеми заряджання зменшують втрати енергії під час зарядки.</PRF_VeryLargeBatteries.description>
+</LanguageData>

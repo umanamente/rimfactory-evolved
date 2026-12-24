@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_TypeTwoAssembler_I.label>自修正工作站</PRF_TypeTwoAssembler_I.label>
+  <PRF_TypeTwoAssembler_I.description>由初级人工智能控制的自动组装机。神经网络使机器通过执行配方提高速度和品质，并逐渐覆盖不再使用的配方算法。连接附近配方数据库。白色格为输入范围，蓝色格为数据库范围，黄色格为输出。</PRF_TypeTwoAssembler_I.description>
+
+  <PRF_TypeOneAssembler_I.label>通用工作站</PRF_TypeOneAssembler_I.label>
+  <PRF_TypeOneAssembler_I.description>由计算机控制的工作站。需要从配方数据库中读取配方才能正常工作。</PRF_TypeOneAssembler_I.description>
+
+
+  <PRF_TypeTwoAssembler_II.label>量子组装机（高品质型）</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>升级版组装机。工作起初很慢，但起始品质为普通而非极差，因此能更快提升性能。可从很远的配方数据库读取配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出。</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>量子组装机（超频型）</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>高端组装机，初始速度更快，最终可达到的速度也高于其他组装机，但产物品质较低。可从很远的配方数据库读取配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出。</PRF_TypeTwoAssembler_III.description>
+</LanguageData>

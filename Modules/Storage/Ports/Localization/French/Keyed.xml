@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>Liez le port à une unité de stockage, choisissez « Vers stockage » ou « Depuis stockage », puis définissez le filtre d'article et les limites de sortie selon vos besoins.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Cela fonctionne comme un port E/S.\nLe comportement avec RimFridge peut être étrange. Si le port ne fonctionne pas, vérifiez à nouveau les paramètres et basculez entre les modes entrée et sortie. Cela peut être un peu délicat.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Paramètres de sortie...</PRFIOOutputSettings>
+  <PRFIOMode>Mode E/S</PRFIOMode>
+  <PRFIOInput>Entrée</PRFIOInput>
+  <PRFIOOutput>Sortie</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>Lorsque cette option est activée, le port E/S renverra l'objet sortant vers la plateforme de chargement si sa pile est inférieure à X. Il ne prendra également des objets que s'il y a suffisamment d'objets en stockage pour dépasser le minimum.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Lorsque cette option est activée, le port E/S cessera de prendre des objets si la pile est pleine ou si sa taille est supérieure ou égale à X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum>Minimum actuel : {0}</IOPort_Minimum>
+  <IOPort_Maximum>Maximum actuel : {0}</IOPort_Maximum>
+  <RFE_PortPawnIntake>Accepter les livraisons</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>Les colons peuvent déposer des objets ici lorsque ce port est plus proche que leur unité de stockage choisie. L’unité de stockage gère la priorité, les filtres et l’accès. Les récupérations peuvent se poursuivre pendant les livraisons.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Alimenter les machines</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Autoriser les machines disposant de ce port dans leur zone d’entrée à prélever directement des objets non réservés depuis l’unité de stockage liée. Les colons peuvent utiliser le port simultanément.</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Access>Accès colon</RFE_Ports_Access>
+  <RFE_Ports_Back>Retour</RFE_Ports_Back>
+  <RFE_Ports_Choose>Modifier les ports</RFE_Ports_Choose>
+  <RFE_Ports_Close>Fermer</RFE_Ports_Close>
+  <RFE_Ports_Compatible>Éligible</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>Ports liés</RFE_Ports_Connected>
+  <RFE_Ports_Count>Ports</RFE_Ports_Count>
+  <RFE_Ports_Current>Lié</RFE_Ports_Current>
+  <RFE_Ports_Direct>Choisir un stockage sur la carte ou dans la liste</RFE_Ports_Direct>
+  <RFE_Ports_Edit>Renommer</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>Tout</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>Peut changer</RFE_Ports_Editable>
+  <RFE_Ports_Empty>Aucun port lié</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Filtre d'objets</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>Sortie uniquement</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>Sens</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>Interdire les objets délivrés</RFE_Ports_Forbid>
+  <RFE_Ports_From>Du stock</RFE_Ports_From>
+  <RFE_Ports_High>Max</RFE_Ports_High>
+  <RFE_Ports_Hint>Seules les modifications effectuées changeront</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>Entrez un nombre valide. Le minimum ne peut pas dépasser le maximum.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>Paramètres de sortie</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>Changer de stockage</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>Min</RFE_Ports_Low>
+  <RFE_Ports_Map>Choisir ici ou sur la carte</RFE_Ports_Map>
+  <RFE_Ports_MapOver>Cliquez pour sélectionner</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>Aucun lien</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>Aucun stockage compatible trouvé</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Liés</RFE_Ports_Now>
+  <RFE_Ports_OutOf>de</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>Choisir un stockage</RFE_Ports_Picker>
+  <RFE_Ports_Port>Port</RFE_Ports_Port>
+  <RFE_Ports_PortTip>Définir le stockage et le sens pour les ports sélectionnés. Choisissez un stockage directement sur la carte ou dans la liste.</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>Ports</RFE_Ports_Ports>
+  <RFE_Ports_Preview>Aperçu</RFE_Ports_Preview>
+  <RFE_Ports_Search>Rechercher un stockage</RFE_Ports_Search>
+  <RFE_Ports_Shared>Unités de stockage différentes</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Réorganiser</RFE_Ports_Sort>
+  <RFE_Ports_Store>Stockage</RFE_Ports_Store>
+  <RFE_Ports_StoreTip>Gérer le stockage et ses ports connectés.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Nouvelle zone</RFE_Ports_Switch>
+  <RFE_Ports_To>Vers le stock</RFE_Ports_To>
+  <RFE_Ports_Unchanged>Pas de changement</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>Dissocier</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>Mixte</RFE_Ports_Varies>
+  <RFE_Ports_Planned>Plan</RFE_Ports_Planned>
+  <RFE_Ports_Building>Construction</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>Port avancé</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>Poussoir</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>Port froid</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>En attente de construction du stock</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Les ports se connecteront après la construction</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>Sur demande</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>Prise d'ouvriers et accès aux machines</RFE_Ports_Smart>
+</LanguageData>

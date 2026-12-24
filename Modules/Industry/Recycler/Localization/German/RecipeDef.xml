@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Destroy_Anything.label>Alles zerstören</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Alles zerstören. Das entfernt unerwünschte Gegenstände schnell.\nSetze Filter, bevor du diesen Auftrag ausführst, sonst schmelzen deine teuren Sachen.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Zerstörung durchführen</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>Steinstücke zerbrechen</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Unerwünschte Steinstücke zu Staub zerkleinern, um sie vollständig zu vernichten.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Zerbrechen</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>Bekleidung recyceln</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>Bekleidung zurück in Rohstoffe überführen.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Bekleidung recyceln</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>Waffe recyceln</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Waffen zurück in Rohstoffe überführen.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Schmelzen der Waffe</PRF_Recycle_Weapon.jobString>
+</LanguageData>

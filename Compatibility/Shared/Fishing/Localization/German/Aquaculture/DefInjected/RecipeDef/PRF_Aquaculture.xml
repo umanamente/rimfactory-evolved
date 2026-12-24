@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_PRF_FishFood.label>Fischfutter herstellen</Make_PRF_FishFood.label>
+  <Make_PRF_FishFood.description>Herstellung von Fischfutter durch Kombination von rohem Fleisch und Pflanzen.</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.jobString>Fischfutter herstellen.</Make_PRF_FishFood.jobString>
+  <PRF_FreshwaterFish.label>Süßwasserfische züchten</PRF_FreshwaterFish.label>
+  <PRF_FreshwaterFish.description>Start des Prozesses zur Zucht von Süßwasserfischen.</PRF_FreshwaterFish.description>
+  <PRF_FreshwaterFish.jobString>Fischzucht.</PRF_FreshwaterFish.jobString>
+  <PRF_OceanwaterFish.label>Meeresfische züchten</PRF_OceanwaterFish.label>
+  <PRF_OceanwaterFish.description>Start des Prozesses zur Zucht von Meeresfischen.</PRF_OceanwaterFish.description>
+  <PRF_OceanwaterFish.jobString>Fischzucht.</PRF_OceanwaterFish.jobString>
+</LanguageData>

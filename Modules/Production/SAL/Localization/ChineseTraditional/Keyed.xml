@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutoCrafterSimple_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n第一代設備的大部分工作技能為 5，烹飪為 4。沒有藝術技能，作品品質較低。</PRF_AutoCrafterSimple_HelpText>
+  <PRF_AutoCrafter_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n第二代設備的大部分工作技能為 12，烹飪為 8。沒有藝術技能，作品品質較低。</PRF_AutoCrafter_HelpText>
+  <PRF_TheArtMachine_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n藝術專用機的大部分工作技能為 3，手工為 7，藝術為 8。</PRF_TheArtMachine_HelpText>
+  <PRF_TheArtMaster_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n高階藝術專用機的大部分工作技能為 3，手工為 8，藝術為 18。</PRF_TheArtMaster_HelpText>
+  <PRF_OverclockedAutoAssembler_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台超頻組裝機的大部分工作技能只有 1，但速度很快。</PRF_OverclockedAutoAssembler_HelpText>
+  <PRF_OverclockedAutoAssemblerII_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台高階超頻設備的大部分工作技能只有 1，但製造速度極快。</PRF_OverclockedAutoAssemblerII_HelpText>
+  <PRF_SALAutoCooker_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台烹飪專用機的大部分工作技能為 5，烹飪技能為 12，可有效地製作大量優質飯菜。</PRF_SALAutoCooker_HelpText>
+  <PRF_SALAutoMinerI_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台採礦專用機不擅長一般工作，但可用 12 級的採礦技能執行工作。</PRF_SALAutoMinerI_HelpText>
+  <PRF_GodlyCrafter_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n旗艦設備可用 20 級技能完成非藝術工作，藝術技能則是 18。憑它的速度，多製作幾十件藝術品也不費工夫。</PRF_GodlyCrafter_HelpText></LanguageData>

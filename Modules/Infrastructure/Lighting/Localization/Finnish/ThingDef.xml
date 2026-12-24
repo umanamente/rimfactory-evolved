@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>lattiakohdevalo</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Sähkölamppu, joka valaisee alueen.\nToimii sekä sisällä että ulkona.\nSaatavilla on erivärisiä versioita, kun värilliset valot on tutkittu.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>teollisuuslamppu</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Tehokas sähkölamppu, joka valaisee laajan alueen.\nValaisee suuren alueen sisällä tai ulkona ja sopii tehdashallin valaistukseen.\nVäriä voi muuttaa, kun värilliset valot on tutkittu.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>edistynyt seinäaurinkolamppu</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Teollinen seinälamppu, joka valaisee alueen riittävän kirkkaasti kasvien kasvattamiseen. Kuluttaa kuitenkin valtavasti sähköä ja sammuu automaattisesti yöksi.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>edistynyt seinälamppu</PRF_WallLight.label>
+  <PRF_WallLight.description>Sähköinen seinälamppu, joka valaisee alueen. Ihmiset tarvitsevat valoa pystyäkseen liikkumaan ja työskentelemään täydellä nopeudella.\n\nMuista seinälampuista poiketen tämä lamppu sopii usealle sivulle ja mukautuu erilaisiin seiniin.\nSopii pieniin huoneisiin ja muihin ahtaisiin tiloihin.\nVäriä voi muuttaa, kun värilliset valot on tutkittu.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Pois käytöstä kasvien lepoaikana</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

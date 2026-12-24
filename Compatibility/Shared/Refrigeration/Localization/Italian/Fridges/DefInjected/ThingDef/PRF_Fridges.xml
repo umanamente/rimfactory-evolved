@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>unità di stoccaggio digitale refrigerata</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Un’unità di stoccaggio digitale (DSU) refrigerata che contiene fino a {capacity} pile di cibo. Consuma {powerPerStack} W per ogni pila di oggetti. In caso di interruzione della corrente, gli oggetti già all’interno restano al sicuro, ma l’unità non potrà accoglierne altri.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>porta I/O refrigerata</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Una porta di collegamento avanzata per l'unità di stoccaggio digitale. Può essere impostata per input/output da qualsiasi DSU a distanza all'interno della mappa. Questa versione è compatibile con gli stoccaggi refrigerati.</PRF_IOPort_IFridge.description>
+</LanguageData>

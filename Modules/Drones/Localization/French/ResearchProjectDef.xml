@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BasicDrones.label>connaissances de base sur les drones</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>Les premiers véhicules sans pilote furent construits pendant la Première Guerre mondiale. Ces modèles initiaux étaient lancés par catapulte ou pilotés à distance radio. Beaucoup a changé depuis, et les drones sont désormais utilisés pour des tâches plus courantes. \nCette recherche fixe le niveau de base des drones à 10.</PRF_BasicDrones.description>
+  <PRF_ImprovedDrones.label>moteurs de drones améliorés</PRF_ImprovedDrones.label>
+  <PRF_ImprovedDrones.description>Des améliorations supplémentaires ont permis d’utiliser davantage de drones et de mieux contrôler les tâches qu’ils peuvent accomplir. \nCette recherche fixe le niveau de base des drones à 15.</PRF_ImprovedDrones.description>
+  <PRF_AdvancedDrones.label>IA avancée pour les drones</PRF_AdvancedDrones.label>
+  <PRF_AdvancedDrones.description>Des moteurs plus puissants et une IA optimisée ont créé un super drone parfaitement équilibré qui exécutera ses missions mieux que la plupart des colons. \nCette recherche fixe le niveau de base de vos drones à 20.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>À propos : Les drones sont maintenant de niveau 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Vous avez désormais les connaissances de base sur les drones et pouvez commencer à les utiliser pour différentes tâches. \nCela fixera le niveau de base de tout drone à 10. \nSauf si d’autres paramètres spécifiques à une station de drone sont indiqués.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>À propos : Les drones sont maintenant de niveau 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Vous avez amélioré vos drones avec de meilleurs moteurs et batteries, ce qui les rend encore plus efficaces. \nCela fixera le niveau de base de tout drone à 15. \nSauf si d’autres paramètres spécifiques à une station de drone sont indiqués.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>À propos : Les drones sont maintenant de niveau 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Vous avez équipé vos drones de cœurs IA avancés, ce qui leur permettra d’accomplir leurs tâches mieux que la plupart des humains. \nCela fixera le niveau de base de tout drone à 20. \nSauf si d’autres paramètres spécifiques à une station de drone sont indiqués.</PRF_AdvancedDrones.discoveredLetterText>
+</LanguageData>

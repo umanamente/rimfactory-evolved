@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>convoyeur rapide</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Version améliorée du convoyeur qui se déplace {beltSpeed} fois plus vite que le standard. Fonctionne comme un convoyeur classique, déposant dans les stockages, les zones de stockage ou sur le sol. \nUn angle peut être créé en dirigeant le convoyeur vers le côté d’un autre convoyeur et il continuera sans interruption.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>convoyeur express</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Convoyeur avancé pour une logistique optimale, se déplaçant à {beltSpeed} fois la vitesse standard (ou {fastBeltSpeed} × son prédécesseur). Fonctionne comme un convoyeur standard, déposant dans les stockages, les zones de stockage ou sur le sol. \nUn angle peut être créé en dirigeant le convoyeur vers le côté d’un autre convoyeur et il continuera sans interruption.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>sortie de convoyeur souterrain</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Relie le convoyeur souterrain au convoyeur à la surface. Fournit une sortie vers la surface et déposera les objets sur le sol s’il n’y a pas de convoyeur.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>entrée de convoyeur souterrain</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Relie les convoyeurs à la surface aux convoyeurs souterrains. C’est l’entrée des passages souterrains.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>convoyeur</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>Convoyeur industriel utilisé pour transporter des objets dans une direction précise vers un emplacement spécifique. Utile pour déplacer automatiquement des produits sans que vos colons ne le fassent eux‑mêmes. Il déposera dans les stockages ou zones de stockage – ou laissera simplement les objets sur le sol à la fin du convoyeur. Parce qu’ils sont assez simples, ils déposeront volontiers tout ce qu’ils ont si l’espace est disponible. \nUn angle peut être créé en dirigeant le convoyeur vers le côté d’un autre convoyeur et il continuera sans interruption.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>table tournante de convoyeur</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Fusionne les convoyeurs entrants et dirige la cargaison vers les sorties activées. Configurez des filtres et des priorités pour chaque sortie ou alternez entre des destinations de même rang.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>table tournante souterraine</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Séparateur de convoyeur sous‑terrain. Fonctionne comme un séparateur à la surface, sans encombrement.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>table tournante murale</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Table tournante intégrée aux murs. Fonctionne comme les séparateurs standards, se connectant aux convoyeurs à la surface.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>convoyeur souterrain</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Les convoyeurs souterrains transportent des objets dans des tunnels sous le sol, en toute sécurité sous les murs, machines et autres convoyeurs sans connexion. \nIls n’ont pas besoin d’entrée ou de sortie sauf s’ils doivent se fusionner avec un convoyeur à la surface.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>convoyeur mural</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Déplace les objets – à travers les murs ! Vous pouvez les utiliser pour traverser des murs ou déplacer des objets le long d’eux. À l’arrivée, ils sortiront sur le sol si de la place est disponible.</PRF_Conveyor_Wall_I.description></LanguageData>

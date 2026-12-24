@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--============================================== Storage Research base ============================================-->
+  <ResearchProjectDef Name="PRF_StorageResearch" Abstract="True">
+    <tab>Automation</tab>
+    <researchViewY>1.7</researchViewY>
+  </ResearchProjectDef></Defs>

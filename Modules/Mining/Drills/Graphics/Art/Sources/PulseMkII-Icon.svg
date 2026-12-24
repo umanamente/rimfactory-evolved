@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 96 96" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 54H75V78L63 90H33L21 78Z" fill="#9291b0" stroke="#100f1a" stroke-width="5" />
+  <path d="M24 69H72V78H24Z" fill="#eae5ff" stroke="none" stroke-width="0" />
+  <path d="M38 69H49V85H38Z" fill="#fffdf4" stroke="none" stroke-width="0" />
+  <path d="M59 70H72V77L62 87H54Z" fill="#605375" stroke="none" stroke-width="0" />
+  <path d="M25 6H71L80 18V61L70 71H26L16 61V18Z" fill="#423453" stroke="#100f1a" stroke-width="5" />
+  <path d="M26 9H70L76 17H20Z" fill="#f7edff" stroke="none" stroke-width="0" />
+  <path d="M20 17H76V22H20Z" fill="#a69aba" stroke="none" stroke-width="0" />
+  <path d="M17 24H79V39H17Z" fill="#c248ff" stroke="#100f1a" stroke-width="3" />
+  <path d="M21 26H75V31H21Z" fill="#f8bfff" stroke="none" stroke-width="0" />
+  <path d="M32 26H42V37H32Z" fill="#fffdf4" stroke="none" stroke-width="0" />
+  <path d="M17 48H79V63H17Z" fill="#bc42ff" stroke="#100f1a" stroke-width="3" />
+  <path d="M21 50H75V55H21Z" fill="#f4aaff" stroke="none" stroke-width="0" />
+  <path d="M32 50H42V61H32Z" fill="#fffdf4" stroke="none" stroke-width="0" />
+  <path d="M4 29L13 17H23V66H13L4 56Z" fill="#8951d3" stroke="#100f1a" stroke-width="4" />
+  <path d="M7 31L14 22H17V59L7 52Z" fill="#d59bff" stroke="none" stroke-width="0" />
+  <path d="M92 29L83 17H73V66H83L92 56Z" fill="#6732ae" stroke="#100f1a" stroke-width="4" />
+  <path d="M89 31L82 22H79V59L89 52Z" fill="#c77bff" stroke="none" stroke-width="0" />
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--========================================== SIMPLE ASSEMBLERS =========================================-->
+  <!--========================================== Cooking Stuff =========================================-->
+  <ResearchProjectDef ParentName="PRF_AssemblersResearch">
+    <defName>PRF_SelfCooking</defName>
+    <!-- Translators: Label for self‑cooking tech, displayed in the research tree under Assemblers. -->
+    <label>self-cooking</label>
+    <baseCost>1250</baseCost>
+    <prerequisites>
+      <li>PRF_CoreTierI</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <!-- Translators: Found on the research description page; describes building automated cooking devices that
+         never suffer mental breaks. -->
+    <description>The first tier of automated cooking research allows you to make buildings that can cook meals themselves. It's just like your dedicated cook, but these devices won't have mental breaks for silly reasons.\nThis one will unlock simple foodstuff and dedicated machines, a good entry into automation.</description>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="PRF_AssemblersResearch">
+    <defName>PRF_SelfCookingII</defName>
+    <!-- Translators: Label for improved self‑cooking, used as the research title. -->
+    <label>improved self-cooking</label>
+    <baseCost>1500</baseCost>
+    <prerequisites>
+      <li>PRF_SelfCooking</li>
+      <li>PRF_CoreTierII</li>
+    </prerequisites>
+    <researchViewX>7</researchViewX>
+    <!-- Translators: Description stating tier II of automated cooking yields higher quality food; shown under
+         the research project. -->
+    <description>The second tier of automated cooking allows us to produce even better quality foods from our cookers.</description>
+  </ResearchProjectDef></Defs>

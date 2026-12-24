@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Core/Framework/Utilities/DescriptionValues.cs" Link="DescriptionValues.cs" />
+    <Compile Include="../../Core/Framework/Utilities/MachineNumbers.cs" Link="MachineNumbers.cs" />
+    <Compile Include="../../Build/Shared/DefInjectedType.cs" Link="DefInjectedType.cs" />
+    <Compile Include="../Projects/Migration/Migration.cs" Link="Migration.cs" />
+    <Compile Include="../Projects/Interface/Display.cs" Link="Display.cs" />
+    <Compile Include="../Projects/Compatibility/Contract.cs" Link="Contract.cs" />
+    <Compile Include="../Framework/Protocols/RunProtocol.cs" Link="RunProtocol.cs" />
+    <Compile Include="../Framework/Protocols/FilmProtocol.cs" Link="FilmProtocol.cs" />
+    <Compile Include="../Framework/Protocols/ColonyProtocol.cs" Link="ColonyProtocol.cs" />
+    <Compile Include="../Framework/Protocols/PromoProtocol.cs" Link="PromoProtocol.cs" />
+    <Compile Include="../Framework/Protocols/BeltProtocol.cs" Link="BeltProtocol.cs" />
+    <Compile Include="../Framework/Protocols/LogisticsProtocol.cs" Link="LogisticsProtocol.cs" />
+    <Compile Include="../Framework/Protocols/RestartProtocol.cs" Link="RestartProtocol.cs" />
+    <Compile Include="../Framework/Protocols/PairProtocol.cs" Link="PairProtocol.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Diagnostics.Runtime" Version="3.1.512801" />
+  </ItemGroup>
+</Project>

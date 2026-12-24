@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconExit.description>
+  <PRF_IconFire.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconGears.description>
+  <PRF_IconGun.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Himmeä loistevalo-opaste, jonka voi sijoittaa lattialle tai koneiden ja muiden rakennelmien päälle.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>tulo-opaste</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>lähtöopaste</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>keltainen lattianuoli</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>punainen lattiarasti</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>vihreä lattianuoli</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>punainen lattianuoli</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>piikkilankaopaste</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>vaateopaste</PRF_IconClothes.label>
+  <PRF_IconCold.label>kylmäopaste</PRF_IconCold.label>
+  <PRF_IconDanger.label>varoitusmerkki</PRF_IconDanger.label>
+  <PRF_IconExit.label>uloskäyntiopaste</PRF_IconExit.label>
+  <PRF_IconFire.label>kuumuusopaste</PRF_IconFire.label>
+  <PRF_IconGasmask.label>kaasunaamariopaste</PRF_IconGasmask.label>
+  <PRF_IconGears.label>hammasratasopaste</PRF_IconGears.label>
+  <PRF_IconGun.label>aseopaste</PRF_IconGun.label>
+  <PRF_IconHospital.label>sairaalaopaste</PRF_IconHospital.label>
+  <PRF_IconPower.label>sähköopaste</PRF_IconPower.label>
+  <PRF_IconPrison.label>vankilaopaste</PRF_IconPrison.label>
+  <PRF_IconResearch.label>tutkimusopaste</PRF_IconResearch.label>
+  <PRF_IconSkull.label>pääkallomerkki</PRF_IconSkull.label>
+  <PRF_IconToxic.label>myrkkyvaroitus</PRF_IconToxic.label>
+</LanguageData>

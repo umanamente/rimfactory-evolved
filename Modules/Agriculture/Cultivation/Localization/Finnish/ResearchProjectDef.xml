@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutomaticFarmingII.label>Parannettu automatisoitu maatalous</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>Lisäparannukset automatisoituun maatalouteen lisäävät merkittävästi sadon tuotantoa ja huolellisemman hoidon maatilallesi parannetun työluotien avulla.</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingI.label>Automaattinen maatalous</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>Maatalousluoti on ohjaton ilmailulaitteisto, jota käytetään maatalousoperaatioiden optimointiin, sadon tuotannon lisäämiseen ja kasvien kasvun valvontaan. Anturit ja digitaalinen kuvantaminen antavat viljelijöille rikkaamman kuvan maatiloistaan.</PRF_AutomaticFarmingI.description>
+
+  <PRF_AutomaticFarmingIII.label>Kehittynyt automatisoitu maatalous</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>Käyttämällä kehittyneitä mekaniitteja ja parannettua tekoälykontrollia viljelijät voivat nyt työskennellä jopa ilman lennokkia tai vahvistetulla lennokilla. Kastajat toimivat myös nopeammin.</PRF_AutomaticFarmingIII.description>
+</LanguageData>

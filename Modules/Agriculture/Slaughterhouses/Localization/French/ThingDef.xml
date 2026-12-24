@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse.label>Chasseur de bétail avancé</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Tuer automatiquement les animaux excédentaires selon vos limites d'herbe et délivre des carcasses entières vers la sortie sélectionnée. Les animaux explosifs tels que les boomalopes et boomrats detonent à l'intérieur de la machine, endommageant celle-ci et nécessitant une réparation. Vérifiez les effets de mort dans les paramètres du chasseur.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>Chasseur de bétail blindé T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Tuer automatiquement les animaux excédentaires selon vos limites d'herbe et délivre des carcasses entières vers la sortie sélectionnée. La chambre blindée retient explosions et nuages toxiques pendant l'abattage. Vérifiez les paramètres du chasseur pour des effets inattendus pouvant contourner la protection.</PRF_Slaughterhouse_II.description>
+</LanguageData>

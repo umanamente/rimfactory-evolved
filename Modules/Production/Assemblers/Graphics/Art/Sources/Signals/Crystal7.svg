@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 119 200 94" width="600" height="282" stroke-linejoin="round" stroke-linecap="round"><defs><radialGradient id="gsky"><stop stop-color="#9aeaff"/><stop offset=".33" stop-color="#9aeaff" stop-opacity=".72"/><stop offset="1" stop-color="#9aeaff" stop-opacity="0"/></radialGradient>
+<linearGradient id="b1" x2=".13" y2="1"><stop offset="0" stop-color="#2473a5"/><stop offset="1" stop-color="#134479"/></linearGradient>
+<linearGradient id="b2" x2=".13" y2="1"><stop offset="0" stop-color="#46cad0"/><stop offset="1" stop-color="#108897"/></linearGradient>
+<linearGradient id="b3" x2=".13" y2="1"><stop offset="0" stop-color="#aafcfa"/><stop offset="1" stop-color="#42cded"/></linearGradient>
+<linearGradient id="b4" x2=".13" y2="1"><stop offset="0" stop-color="#4a9fdf"/><stop offset="1" stop-color="#0c6881"/></linearGradient>
+</defs>
+<g transform="translate(0 0)" opacity="1">
+<path d="M60 158L83 141L99 158Z" fill="url(#b3)" />
+<path d="M83 141L120 141L99 158Z" fill="url(#b1)" />
+<path d="M99 158L120 141L141 158Z" fill="url(#b4)" />
+<path d="M120 141L157 141L141 158Z" fill="url(#b2)" />
+<path d="M60 158L99 158L120 185Z" fill="url(#b2)" />
+<path d="M99 158L141 158L120 185Z" fill="url(#b3)" />
+<path d="M141 158L180 158L120 185Z" fill="url(#b1)" />
+<path d="M60 158L83 141" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M60 158L83 141" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M83 141L120 141" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M83 141L120 141" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M120 141L157 141" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M120 141L157 141" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M180 158L120 185" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M180 158L120 185" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M120 185L60 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M120 185L60 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M83 141L99 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M83 141L99 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M99 158L120 141" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M99 158L120 141" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M120 141L141 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M120 141L141 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M141 158L157 141" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M141 158L157 141" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M60 158L99 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M60 158L99 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M99 158L141 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M99 158L141 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M141 158L180 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M141 158L180 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M120 185L99 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M120 185L99 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<path d="M120 185L141 158" fill="none" stroke="#134f66" stroke-width="3.25"/>
+<path d="M120 185L141 158" fill="none" stroke="#aff8ff" stroke-width="1.58"/>
+<g transform="translate(120 185)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="120" cy="185" r="4.4" fill="#6cd3f8" />
+<circle cx="120" cy="185" r="3.15" fill="#e6ffff" />
+<g transform="translate(83 141)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="83" cy="141" r="4.4" fill="#6cd3f8" />
+<circle cx="83" cy="141" r="3.15" fill="#e6ffff" />
+<g transform="translate(120 141)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="120" cy="141" r="4.4" fill="#6cd3f8" />
+<circle cx="120" cy="141" r="3.15" fill="#e6ffff" />
+<g transform="translate(157 141)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="157" cy="141" r="4.4" fill="#6cd3f8" />
+<circle cx="157" cy="141" r="3.15" fill="#e6ffff" />
+<g transform="translate(60 158)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="60" cy="158" r="4.4" fill="#6cd3f8" />
+<circle cx="60" cy="158" r="3.15" fill="#e6ffff" />
+<g transform="translate(99 158)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="99" cy="158" r="4.4" fill="#6cd3f8" />
+<circle cx="99" cy="158" r="3.15" fill="#e6ffff" />
+<g transform="translate(141 158)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="141" cy="158" r="4.4" fill="#6cd3f8" />
+<circle cx="141" cy="158" r="3.15" fill="#e6ffff" />
+<g transform="translate(180 158)" opacity="0.39">
+<circle cx="0" cy="0" r="12" fill="url(#gsky)" />
+</g>
+<circle cx="180" cy="158" r="4.4" fill="#6cd3f8" />
+<circle cx="180" cy="158" r="3.15" fill="#e6ffff" />
+</g>
+</svg>

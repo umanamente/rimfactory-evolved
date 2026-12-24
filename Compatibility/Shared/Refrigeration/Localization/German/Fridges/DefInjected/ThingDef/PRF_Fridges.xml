@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>kühlende digitale Lagereinheit</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Eine gekühlte digitale Lagereinheit (DSU) für bis zu {capacity} Stapel Lebensmittel. Verbraucht {powerPerStack} W pro Stapel. Bei einem Stromausfall bleiben die gelagerten Gegenstände sicher, die DSU kann jedoch keine weiteren aufnehmen.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>E/A‑Port für Kühlschränke</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Ein fortschrittlicher Anschlussport für die digitale Lagereinheit. Er kann auf Input/Output von jeder DSU im Kartenbereich eingestellt werden. Diese Version ist mit kompatiblen kühlen Lagerungen verbunden.</PRF_IOPort_IFridge.description>
+</LanguageData>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--====================Fermenting Barrel====================-->
+  <ThingDef ParentName="PRF_CookingBase">
+    <defName>PRF_FermentingBarrel</defName>
+    <!-- Translators: Name of an automated fermenting tank; appears in build menu and info card. -->
+    <label>fermenting tank</label>
+    <!-- Translators: States the tank auto‑regulates temperature for optimal alcohol quality; displayed in its
+         description tooltip. -->
+    <description>A fully automated tank for fermenting alcoholic beverages. It self-regulates temperature to maintain the best quality.</description>
+    <graphicData>
+      <texPath>SAL3/brewer</texPath>
+      <drawSize>(1.8,1.8)</drawSize>
+      <!-- Lift the hatch above the feet of another tank directly to the north. -->
+      <addTopAltitudeBias>true</addTopAltitudeBias>
+    </graphicData>
+    <size>(1,1)</size>
+    <!-- Keep the housing and its display in front of wort stacked behind the tank. -->
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <fillPercent>1.0</fillPercent>
+    <blockWeather>true</blockWeather>
+    <pathCost>60</pathCost>
+    <uiIconScale>0.64</uiIconScale>
+    <statBases>
+      <WorkToBuild>600</WorkToBuild>
+      <Mass>17</Mass>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+      <MarketValue>820</MarketValue>
+    </statBases>
+    <costList>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <Steel>100</Steel>
+    </costList>
+    <comps>
+      <li Class="ProjectRimFactory.SAL3.Things.Assemblers.CompProperties_FermenterDisplay"/>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>100</basePowerConsumption>
+      </li>
+    </comps>
+    <recipes>
+      <li>BrewBeer_sixpack</li>
+      <li>BrewBeer_case</li>
+      <li>BrewBeer_keg</li>
+    </recipes>
+    <researchPrerequisites>
+      <li>Brewing</li>
+      <li>PRF_SelfCooking</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.SAL3.Exposables.AssemblerDefModExtension">
+        <doEffect>false</doEffect>
+        <drawStatus>false</drawStatus>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>10</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef></Defs>

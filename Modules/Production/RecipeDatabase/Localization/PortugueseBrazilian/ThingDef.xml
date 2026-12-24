@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_RecipeDatabase.label>banco de dados de receitas</PRF_RecipeDatabase.label>
+    <PRF_RecipeDatabase.description>Armazena receitas aprendidas de bancadas próximas. Reinstale dentro do alcance da montadora para compartilhá-las. O deslocamento preserva as receitas aprendidas, mas interrompe o aprendizado atual. As células brancas mostram o alcance de importação.</PRF_RecipeDatabase.description></LanguageData>

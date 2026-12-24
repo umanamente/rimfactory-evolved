@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>lennokkipylväs</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>Pylväs, jossa on {drones} kätevää lennokkia. Ne voivat siivota valtaistuin- tai ruokasalin, sammuttaa tulipaloja, täydentää tulimaljojen polttoainetta ja siirtää tavarat pois lattialta. Pylväs tukee myös kattoa ja näyttää varsin hyvältä.</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>työpajan lennokkiasema</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>Pieni työpaja-apulainen, joka kuljettaa tavaroita, käyttää kytkimiä, sammuttaa tulipaloja ja siivoaa säädettävällä toiminta-alueella. Suurempi toiminta-alue kuluttaa enemmän sähköä.</PRF_MiniHelper.description>
+
+  <PRFDrone.label>lennokki</PRFDrone.label>
+  <PRFDrone.description>Pieni, matalalla lentävä lennokki.</PRFDrone.description>
+  <PRFDrone.tools.0.label>pää</PRFDrone.tools.0.label>
+</LanguageData>

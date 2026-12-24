@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>4 kW·d akku</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Yhden ruudun sisäakku. Se varastoi latauksessa {efficiency} syötetystä energiasta.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>16 kW·d akku</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Kahden ruudun vara-akku lyhyitä sähkökatkoja varten. Se varastoi latauksessa {efficiency} syötetystä energiasta. Asenna katon alle.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>64 kW·d akku</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Suljettu neljän ruudun akku ulkona sijaitseviin sähköverkkoihin. Se varastoi {efficiency} latauksessa syötetystä energiasta ja on edelleen altis rikkoutumiselle.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>256 kW·d akku</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Säänkestävä vara-akku suurille tehtaille. Latautuu ilman muunnoshäviöitä eikä sisällä rikkoutuvia osia.</PRF_256k_Battery.description>
+</LanguageData>

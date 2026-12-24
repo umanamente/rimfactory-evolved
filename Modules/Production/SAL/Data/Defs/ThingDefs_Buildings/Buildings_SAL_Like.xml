@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!--==================== Dropdown Groups ====================-->
+  <DesignatorDropdownGroupDef>
+    <defName>PRF_SALGroup</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+
+  <!--======================================== S.A.L Base ========================================-->
+  <!-- S.A.L is what was originally became PRF later, it was a mod before prf came, this is a remake found in
+      Nobo's AutoMachineTool with a few changes to our needs.
+      It was originally removed from PRF and replaced with "assemblers" as a new system, this system is slighhtly more mod compatible
+      and give some other options, so we thought it would be nice to bring back as a addition to assemblers.-->
+  <!--======================================== S.A.L Base ========================================-->
+  <ThingDef Name="PRF_SAL_Base" ParentName="PRF_BuildingBase" Abstract="True">
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <defName>Building_NR_AutoMachineTool_Base</defName>
+    <thingClass>ProjectRimFactory.AutoMachineTool.Building_AutoMachineTool</thingClass>
+    <designatorDropdown>PRF_SALGroup</designatorDropdown>
+    <altitudeLayer>Building</altitudeLayer>
+    <uiIconScale>0.7</uiIconScale>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <MarketValue>2780</MarketValue>
+      <Mass>70</Mass>
+    </statBases>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <fillPercent>0.8</fillPercent>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <pathCost>0</pathCost>
+    <rotatable>true</rotatable>
+    <blockWind>false</blockWind>
+    <castEdgeShadows>false</castEdgeShadows>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <placeWorkers>
+      <li>ProjectRimFactory.AutoMachineTool.PlaceWorker_AutoMachineTool</li>
+      <li>ProjectRimFactory.AutoMachineTool.PlaceWorker_SALTargetCellHilight</li>
+      <li>ProjectRimFactory.PlaceWorker_Arrow</li>
+    </placeWorkers>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <size>(1,1)</size>
+    <passability>Standable</passability>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_ProductionSettings</li>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>
+    </inspectorTabs>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+
+  <!-- auto-assembler Mk-1 -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_AutoCrafterSimple</defName>
+    <graphicData>
+      <texPath>SAL3/Series/CrafterI</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/CrafterIIcon</uiIconPath>
+    <!-- Translators: Label for a first‑generation S.A.L assembler; displayed in the build menu and item card. -->
+    <label>S.A.L assembler Mk.I</label>
+    <!-- Translators: Description noting its crafting skill of 5, variable other skills, and that it must face a
+         workbench’s interaction spot; appears on the item card and inspection panel. -->
+    <description>A first-generation S.A.L assembler. Crafting skill: {craftingSkill}; other skills vary by task. Place its arrow facing a workbench’s interaction spot.</description>
+    <costList>
+      <Steel>75</Steel>
+      <Plasteel>45</Plasteel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>2780</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>0.1~0.1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>1~3</floatrange_Range>
+        <powerPerStepRange>250</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>PRF_SALResearchI</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.PackedAssemblerGraphic">
+        <texPath>SAL3/Series/CrafterIPacked</texPath>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+          <li>
+            <def>Crafting</def>
+            <levelInt>5</levelInt>
+          </li>
+          <li>
+            <def>Cooking</def>
+            <levelInt>4</levelInt>
+          </li>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- auto-assembler Mk-2 -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_AutoCrafter</defName>
+    <graphicData>
+      <texPath>SAL3/SAL</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/CrafterIIIcon</uiIconPath>
+    <!-- Translators: Label for a second‑generation S.A.L assembler; appears in the build menu and item card. -->
+    <label>S.A.L assembler Mk.II</label>
+    <!-- Translators: Description explaining it crafts autonomously with a 12 skill level, producing basic art;
+         shown on the item card and when inspecting the building. -->
+    <description>The Mark II auto-assembler is the backbone of Project S.A.L, a small but powerful building capable of autonomously crafting recipes. Although more advanced than the basic model with a crafting skill of {craftingSkill}, any art produced by this device is still very basic.</description>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <costList>
+      <Steel>100</Steel>
+      <Plasteel>75</Plasteel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>3366</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchII</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>0.2~0.2</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <powerStepFactor>1</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>3~6</floatrange_Range>
+        <powerPerStepRange>250</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.PackedAssemblerGraphic">
+        <texPath>SAL3/Series/CrafterIIPacked</texPath>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>5</BaseSkill>
+        <skills>
+          <li>
+            <def>Crafting</def>
+            <levelInt>12</levelInt>
+          </li>
+          <li>
+            <def>Cooking</def>
+            <levelInt>8</levelInt>
+          </li>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- The Art Machine -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_TheArtMachine</defName>
+    <graphicData>
+      <texPath>SAL3/Series/ArtistI</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/ArtistIIcon</uiIconPath>
+    <!-- Translators: Label shown in the build menu and on the building’s info card; indicates a basic
+         art‑producing machine. -->
+    <label>S.A.L art machine Mk.I</label>
+    <!-- Translators: Description appears when inspecting the building; explains its automated, high‑speed art
+         creation using heuristic algorithms. -->
+    <!-- Translators: Heuristic algorithms are computational problem-solving methods rather than artificial consciousness. The firehose comparison is a humorous metaphor for prolific output: the machine produces art at the rate a fire hose sprays water, not artwork about water or a literal hose. -->
+    <description>A specially designed auto crafter that uses heuristic algorithms to produce moderately skilled art at a pace no human could ever match - it pumps out art like a firehose pumps out water.</description>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>100</Plasteel>
+      <Silver>300</Silver>
+      <ComponentIndustrial>20</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>5108</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchIV</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>0.1~0.1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>3~6</floatrange_Range>
+        <powerPerStepRange>250</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>3</BaseSkill>
+        <skills>
+          <li>
+            <def>Crafting</def>
+            <levelInt>7</levelInt>
+          </li>
+          <li>
+            <def>Artistic</def>
+            <levelInt>8</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- The Art Master -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_TheArtMaster</defName>
+    <graphicData>
+      <texPath>SAL3/Series/ArtistII</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/ArtistIIIcon</uiIconPath>
+    <!-- Translators: Build‑menu label for the upgraded Mk.II version of the art machine. -->
+    <label>S.A.L art machine Mk.II</label>
+    <!-- Translators: Inspection description highlighting the advanced database‑driven art output and extreme
+         speed. -->
+    <description>A highly advanced auto-crafter that uses a database of several thousand years of artistic expression to produce master quality art at an absurd pace - a volcanic explosion of art!</description>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>200</Plasteel>
+      <Silver>800</Silver>
+      <ComponentIndustrial>30</ComponentIndustrial>
+      <ComponentSpacer>5</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <PRF_RoboticArm>4</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>8500</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchV</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>0.1~0.1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1~3</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>3</BaseSkill>
+        <skills>
+          <li>
+            <def>Crafting</def>
+            <levelInt>9</levelInt>
+          </li>
+          <li>
+            <def>Artistic</def>
+            <levelInt>18</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- overclocked auto-assembler -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_OverclockedAutoAssembler</defName>
+    <graphicData>
+      <texPath>SAL3/Series/OverclockedI</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/OverclockedIIcon</uiIconPath>
+    <!-- Translators: Label for an overclocked S.A.L assembler; appears in the build menu and item card. -->
+    <label>S.A.L overclocked assembler</label>
+    <!-- Translators: Description noting it prioritizes speed over quality, operating continuously; shown on the
+         item card and inspection panel. -->
+    <!-- Translators: Comically insulting advertising tone for a machine optimized for speed at the expense of quality. A random idiot is deliberate exaggeration, not a named trait or a target pawn. Preserve the contrast between poor skill and nonstop production. -->
+    <description>An auto-assembler which has been modified to emphasize speed over quality. Any random idiot in your colony could do better, but this machine works at a ridiculous rate and never takes breaks.</description>
+    <constructionSkillPrerequisite>15</constructionSkillPrerequisite>
+    <costList>
+      <Steel>500</Steel>
+      <Plasteel>300</Plasteel>
+      <Silver>1000</Silver>
+      <ComponentIndustrial>40</ComponentIndustrial>
+      <ComponentSpacer>8</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>10575</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchVI</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1700</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <floatrange_SpeedFactor>0.5~0.5</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1~3</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.PackedAssemblerGraphic">
+        <texPath>SAL3/Series/OverclockedIPacked</texPath>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- overclocked auto-assembler mkII (Tier 3) -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_OverclockedAutoAssemblerII</defName>
+    <graphicData>
+      <texPath>SAL3/Series/OverclockedII</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/OverclockedIIIcon</uiIconPath>
+    <!-- Translators: Label for a second‑generation overclocked assembler; displayed in the build menu and item
+         card. -->
+    <label>S.A.L overclocked assembler Mk.II</label>
+    <!-- Translators: Description explaining its absurdly fast output at low quality, with a humorous quote;
+         appears on the item card and when inspecting the building. -->
+    <!-- Translators: This is a deliberate joke about speed at the expense of intelligence or skill. Henry Ford’s assembly lines refer to the historic industrial production pioneer, not a game object. Quality is poor but the device works as fast as many unskilled workers. Preserve the final two-line dialogue’s reversal: the first speaker asks whether it makes you smarter, the second answers that it makes you stupid faster. Use a natural local joke with the paired concepts of intelligence/stupidity and speed; do not turn the second line into a claim that it improves intelligence. -->
+    <description>An advanced overclocked auto-assembler that puts Henry Ford's production lines to shame. The quality is a joke, but it can do the work of an entire team of morons.\n"So it makes you smarter?" "No, it makes you stupid faster."</description>
+    <constructionSkillPrerequisite>15</constructionSkillPrerequisite>
+    <costList>
+      <Steel>1000</Steel>
+      <Plasteel>600</Plasteel>
+      <Silver>2000</Silver>
+      <ComponentIndustrial>50</ComponentIndustrial>
+      <ComponentSpacer>10</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>16147</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchVIII</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1900</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <floatrange_SpeedFactor>1.2~1.2</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1~3</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.PackedAssemblerGraphic">
+        <texPath>SAL3/Series/OverclockedIIPacked</texPath>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- AutoCooker S.A.L -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_SALAutoCooker</defName>
+    <graphicData>
+      <texPath>SAL3/Series/Cooker</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/CookerIcon</uiIconPath>
+    <!-- Translators: Label for an automated cooker; shown in the build menu and item card. -->
+    <label>S.A.L automated cooker</label>
+    <designatorDropdown>PRF_CookingGroup</designatorDropdown>
+    <!-- Translators: Description comparing cooking skill and speed with the general S.A.L assemblers Mk.I and Mk.II;
+         displayed on the item card and inspection panel. Use the names from their labels. -->
+    <description>A S.A.L assembler specialized in cooking. Its cooking skill of {cookingSkill} is higher than that of the general S.A.L assemblers Mk.I and Mk.II. It works as fast as the Mk.I and slower than the Mk.II.</description>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <costList>
+      <Steel>50</Steel>
+      <Plasteel>175</Plasteel>
+      <Silver>100</Silver>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+    </costList>
+    <statBases>
+      <MarketValue>5110</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALResearchVII</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <floatrange_SpeedFactor>0.1~0.1</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1~3</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>5</BaseSkill>
+        <skills>
+          <li>
+            <def>Cooking</def>
+            <levelInt>12</levelInt>
+          </li>
+          <li>
+            <def>Crafting</def>
+            <levelInt>8</levelInt>
+          </li>
+          <li>
+            <def>Artistic</def>
+            <levelInt>0</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- auto-miner S.A.L -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_SALAutoMinerI</defName>
+    <graphicData>
+      <texPath>SAL3/Series/Miner</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/MinerIcon</uiIconPath>
+    <!-- Translators: Label for an automated miner that can perform advanced mining tasks; shown in the build
+         menu and item card. -->
+    <label>S.A.L automated miner</label>
+    <!-- Translators: Description noting its use in front of deep‑core miners for high‑level mining operations;
+         displayed on the item card and inspection panel. -->
+    <description>A modified crafter that is capable of performing high-level mining operations, most useful in front of a deep-core miner.</description>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <costList>
+      <Steel>50</Steel>
+      <Plasteel>75</Plasteel>
+      <Silver>100</Silver>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+      <PRF_RoboticArm>1</PRF_RoboticArm>
+    </costList>
+    <researchPrerequisites>
+      <li>PRF_SALResearchIII</li>
+      <li>PRF_AutonomousMining</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <floatrange_SpeedFactor>0.3~0.3</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1</floatrange_Range>
+        <powerPerStepRange>0</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>1</BaseSkill>
+        <skills>
+          <li>
+            <def>Mining</def>
+            <levelInt>12</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+
+
+  <!-- Tier 4: Godlike -->
+  <ThingDef ParentName="PRF_SAL_Base">
+    <defName>PRF_GodlyCrafter</defName>
+    <graphicData>
+      <texPath>SAL3/Series/Prime</texPath>
+    </graphicData>
+    <uiIconPath>SAL3/Series/PrimeIcon</uiIconPath>
+    <!-- Translators: Label for the top‑tier S.A.L crafter; shown in the build menu and item card. -->
+    <label>S.A.L prime crafter</label>
+    <!-- Translators: Description highlighting its extremely fast production, high quality output, and
+         tongue‑in‑cheek warning about potential universe incineration; displayed on the item card and when
+         inspecting the building. -->
+    <!-- Translators: Comic science-fiction hyperbole. Archotechs are RimWorld’s extraordinarily advanced machine intelligences; sit up and blink is an idiom for astonishment. The machine is exceptionally fast and expensive. Incinerating the universe is an intentionally absurd joke, not a real gameplay warning. The last question hints at the Insanity add-on; retain its glitch-like punctuation and do not explain it. -->
+    <description>A device to make even the Archotechs sit up and blink, the Godly S.A.L crafter works so quickly it defies all rationality. Perfect for mass-producing high-quality items, this device is probably as valuable as the rest of your colony combined. May or may not incinerate the universe.\nThis might be the first step into insanity?!#...</description>
+    <constructionSkillPrerequisite>18</constructionSkillPrerequisite>
+    <costList>
+      <Steel>10000</Steel>
+      <Plasteel>7500</Plasteel>
+      <Silver>100000</Silver>
+      <ComponentIndustrial>450</ComponentIndustrial>
+      <ComponentSpacer>50</ComponentSpacer>
+      <PRF_MachineFrame_I>1</PRF_MachineFrame_I>
+      <PRF_ElectronicChip_III>5</PRF_ElectronicChip_III>
+      <PRF_RoboticArm>4</PRF_RoboticArm>
+      <AIPersonaCore>5</AIPersonaCore>
+    </costList>
+    <statBases>
+      <MarketValue>293000</MarketValue>
+    </statBases>
+    <researchPrerequisites>
+      <li>PRF_SALGodlyCrafting</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(50,0,100,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>15</heatPerSecond>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>20000</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <floatrange_SpeedFactor>6.66~6.66</floatrange_SpeedFactor>
+        <powerPerStepSpeed>0</powerPerStepSpeed>
+        <!-- Range Settings -->
+        <floatrange_Range>1~5</floatrange_Range>
+        <powerPerStepRange>100</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.RectRange</rangeType>        <!--Temp-->
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Common.PackedAssemblerGraphic">
+        <texPath>SAL3/Series/PrimePacked</texPath>
+      </li>
+      <li Class="ProjectRimFactory.Common.ModExtension_Skills">
+        <SkillUsage>ThisOverrides</SkillUsage>
+        <BaseSkill>20</BaseSkill>
+        <skills>
+          <li>
+            <def>Artistic</def>
+            <levelInt>18</levelInt>
+          </li>
+        </skills>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

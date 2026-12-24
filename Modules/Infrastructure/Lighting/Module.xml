@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Infrastructure.Lighting">
+  <Map From="Graphics/Textures/FloorSpotlight.png" To="Textures/Misc/FloorSpotlight.png" />
+  <Map From="Graphics/Textures/IndustrialLamp.png" To="Textures/Misc/IndustrialLamp.png" />
+  <Map From="Graphics/Textures/Lamp.png" To="Textures/PRFUi/Lamp.png" />
+  <Map From="Graphics/Textures/LampMagenta.png" To="Textures/PRFUi/LampMagenta.png" />
+  <Map From="Graphics/Textures/LampMixed.png" To="Textures/PRFUi/LampMixed.png" />
+  <Map From="Graphics/Textures/SunWallLight.png" To="Textures/Misc/SunWallLight.png" />
+  <Map From="Graphics/Textures/SunWallLightIcon.png" To="Textures/Misc/SunWallLightIcon.png" />
+  <Map From="Graphics/Textures/WallLight.png" To="Textures/Misc/WallLight.png" />
+  <Map From="Graphics/Textures/WallLightIcon.png" To="Textures/Misc/WallLightIcon.png" />
+</Module>

@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Shearing</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Shearing.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Shearing.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Shearing</defName>
+    <shaderPath>Map/RFE_Shearing</shaderPath>
+  </ShaderTypeDef>
+</Defs>

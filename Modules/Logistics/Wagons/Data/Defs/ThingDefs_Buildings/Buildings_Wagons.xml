@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>RFE_Wagons</defName>
+    <iconSource>Placed</iconSource>
+  </DesignatorDropdownGroupDef>
+  <ThingDef Name="RFE_WagonBase" ParentName="PRF_BuildingBase" Abstract="True">
+    <thingClass>ProjectRimFactory.Wagons.Wagon</thingClass>
+    <thingCategories Inherit="False" />
+    <designatorDropdown>RFE_Wagons</designatorDropdown>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <rotatable>true</rotatable>
+    <surfaceType>Item</surfaceType>
+    <building>
+      <blueprintClass>ProjectRimFactory.Wagons.WagonBlueprint</blueprintClass>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <storageGroupTag>RFE_ConstructionWagon</storageGroupTag>
+      <maxItemsInCell>2</maxItemsInCell>
+      <fixedStorageSettings>
+        <filter>
+          <categories><li>ResourcesRaw</li><li>Manufactured</li><li>StoneBlocks</li></categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter />
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Wagons.Tab_WagonSupply</li>
+      <li>ProjectRimFactory.Wagons.Tab_WagonNetwork</li>
+      <li>ProjectRimFactory.Wagons.Tab_WagonDrones</li>
+      <li>ProjectRimFactory.Wagons.Tab_WagonUpgrades</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelFilter><thingDefs><li>Chemfuel</li></thingDefs></fuelFilter>
+        <fuelCapacity>20</fuelCapacity>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.25</autoRefuelPercent>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RFE_WagonBase">
+    <defName>RFE_WagonPlatform</defName>
+    <!-- Translators: Label for a mobile construction wagon used to store materials; appears in build menu and
+         inspection panels. -->
+    <label>construction wagon</label>
+    <!-- Translators: Info‑card text explaining that the Wagon Platform is a manually driven stockpile that can
+         auto‑select nearby construction supplies. -->
+    <description>A manually driven mobile stockpile. Set stock targets or let the wagon select nearby construction materials for haulers.</description>
+    <uiIconPath>Wagons/PlatformIcon</uiIconPath>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Wagons/Platform</texPath>
+      <drawSize>(2,2)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <size>(2,2)</size>
+    <statBases>
+      <WorkToBuild>1900</WorkToBuild>
+      <MaxHitPoints>225</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites><li>RFE_WagonLogistics</li></researchPrerequisites>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+  </ThingDef>
+  <ThingDef ParentName="RFE_WagonBase">
+    <defName>RFE_WagonCourier</defName>
+    <!-- Translators: Name of a compact construction wagon that can receive supplies from linked digital stores;
+         shown in menus and info cards. -->
+    <label>construction courier</label>
+    <!-- Translators: Description for the Courier wagon, indicating its ability to automatically choose projects
+         and order materials from multiple storages. -->
+    <description>A compact construction wagon that can receive supplies from several linked digital stores. Can travel to projects automatically.</description>
+    <uiIconPath>Wagons/CourierIcon</uiIconPath>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Wagons/Courier</texPath>
+      <drawSize>(2,2)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <size>(1,2)</size>
+    <statBases>
+      <WorkToBuild>4800</WorkToBuild>
+      <MaxHitPoints>270</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>180</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>40</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <PRF_MachineFrame_III>2</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>2</PRF_ElectronicChip_II>
+    </costList>
+    <researchPrerequisites><li>RFE_WagonNetwork</li></researchPrerequisites>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+  </ThingDef>
+  <ThingDef ParentName="RFE_WagonBase">
+    <defName>RFE_WagonCaravan</defName>
+    <!-- Translators: Label for an extended construction wagon with upgradeable chassis; appears in build menu
+         and on its info card. -->
+    <label>construction caravan</label>
+    <!-- Translators: Info‑card text describing the Caravan wagon’s longer chassis, second joint when upgraded,
+         and support for auto‑dispatch and wireless supply. -->
+    <description>An extended construction wagon with a longer chassis and a second joint when upgraded. Supports automatic dispatch and wireless supply.</description>
+    <uiIconPath>Wagons/CaravanIcon</uiIconPath>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Wagons/Caravan</texPath>
+      <drawSize>(3,3)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <size>(1,3)</size>
+    <statBases>
+      <WorkToBuild>5800</WorkToBuild>
+      <MaxHitPoints>320</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>180</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>40</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <PRF_MachineFrame_III>2</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>2</PRF_ElectronicChip_II>
+    </costList>
+    <researchPrerequisites><li>RFE_WagonNetwork</li></researchPrerequisites>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+  </ThingDef>
+  <ThingDef ParentName="PRF_BuildingBase">
+    <defName>RFE_WagonService</defName>
+    <thingCategories Inherit="False" />
+    <tradeability>None</tradeability>
+    <!-- Translators: Label of the upgrade work site/blueprint created when a module is selected for a parked
+         wagon. This is a construction work order with component deliveries, not a standalone build-menu item. -->
+    <label>wagon upgrade</label>
+    <!-- Translators: Description explaining that components must be delivered here to upgrade a parked
+         construction wagon with the selected module. -->
+    <description>Deliver components here to install the selected module on a parked construction wagon.</description>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <uiIconPath>Wagons/ServiceIcon</uiIconPath>
+    <graphicData><texPath>Wagons/Service</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <building><blueprintClass>ProjectRimFactory.Wagons.WagonBlueprint</blueprintClass></building>
+    <statBases><MaxHitPoints>250</MaxHitPoints><WorkToBuild>14000</WorkToBuild></statBases>
+    <costList><Steel>10000</Steel><Silver>20000</Silver></costList>
+    <researchPrerequisites><li>RFE_WagonUpgrades</li></researchPrerequisites>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+  </ThingDef>
+  <ThingDef>
+    <defName>RFE_WagonTransit</defName>
+    <!-- Translators: Map selection and info-card name of the temporary moving wagon entity. It is not a
+         build-menu item and cargo is inaccessible until the vehicle parks. Use a concise status-like name. -->
+    <label>wagon in transit</label>
+    <!-- Translators: Info‑card text stating that cargo becomes available again once the wagon parks after
+         transit. -->
+    <description>Mobile storage in transit. Cargo becomes available again after parking.</description>
+    <thingClass>ProjectRimFactory.Wagons.WagonTransit</thingClass>
+    <category>Ethereal</category>
+    <hasCustomRectForSelector>true</hasCustomRectForSelector>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <altitudeLayer>Building</altitudeLayer>
+    <graphicData><texPath>Wagons/CourierIcon</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+  </ThingDef>
+</Defs>

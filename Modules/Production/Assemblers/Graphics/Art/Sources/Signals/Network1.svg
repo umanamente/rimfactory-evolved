@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 119 200 94" width="600" height="282" stroke-linejoin="round" stroke-linecap="round"><defs><radialGradient id="gmint"><stop stop-color="#69ffce"/><stop offset=".33" stop-color="#69ffce" stop-opacity=".72"/><stop offset="1" stop-color="#69ffce" stop-opacity="0"/></radialGradient>
+</defs>
+<g transform="translate(0 0)" opacity="1">
+<g transform="translate(56 159)" opacity="0.48">
+<circle cx="0" cy="0" r="18.0975" fill="url(#gmint)" />
+</g>
+<circle cx="56" cy="159" r="6.75" fill="#69ffce" />
+<circle cx="56" cy="159" r="3.6829999999999994" fill="#e5ffff" />
+</g>
+</svg>

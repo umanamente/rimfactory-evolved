@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Встановіть максимальну кількість предметів/стопок </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Обробка зупиняється, коли кількість досягає ліміту. Ви можете вибрати область для підрахунку. Переконайтеся, що вивід можна розмістити там.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Відкинути переносений предмет на близьку землю, включаючи з підземних стрічок.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Розподільник повинен мати активний вихід!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.Conveyor.IsEndOfLineSetting>Утримувати предмети на стрічці</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Чи є ця стрічка кінцем лінії чи розвантажує в складальний автомат? Якщо позначено, вона тримає предмети до їх забрання. Якщо не позначено – передає предмети далі або відкидає на землю (якщо місце є).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsAtEndOfLine>Кінець конвеєрної лінії</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>дуже високий</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>високий</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>звичайний</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>низький</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Фільтр</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Встановіть фільтр предметів для цього напрямку виходу.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(роз’єднано)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Копіювати з…</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>Конвеєрні стрічки надсилають предмети по своєму шляху. Вони автоматично підключаються до інших стрічок, включаючи ті, що спрямовані у різних напрямках, за винятком стрічок, що дивляться одне в одного. Ви можете розділити стопки або вибірково фільтрувати предмети на інші стрічки за допомогою розподільників (поки і стрічка, і розподільник знаходяться над чи під землею). Підключення над- та підземних стрічок потребує підземного входу або виходу; вилучувачі не потребують цього незалежно від позиції.\n\nСтрічки прості: вони просто рухають об’єкти у будь‑яке порожнє місце попереду, включаючи контейнери та зони складу. Якщо ви хочете розмістити предмети по всій цільовій зоні, розгляньте можливість увімкнення «Може виводити до всієї зони» у налаштуваннях стрічки. Вони також не дотримуються фільтрів – для цього потрібні вилучувачі.\n\nУ налаштуваннях можна встановити будь‑який сегмент як «кінцеву стрічку», щоб предмет зупинився і був використаний складальним автоматом; це не потребує полиці чи візка.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Стінові конвеєрні стрічки працюють так само, як звичайні, але із ізоляцією між кімнатами. Вони взаємодіють з усіма типами вилучувачів і безпроблемно підключаються до стандартних стрічок. Ви можете направити їх вихід у сховище без використання вилучувача.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Підземні стрічки можуть проходити під машинами та стінами без проблем. Однак вони не взаємодіють із звичайними стрічками, якщо не підключені через підземний вход/вихід. Підземним стрічкам також потрібен вилучувач або підземний вихід для отримання предметів з підземного рівня. Зверніть увагу, що розподільники мають відповідати: надземні стрічки використовують надземні розподільники, а підземні – підземні.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Підземний вход: потрібен для об’єднання стандартних стрічок із підземними, але не потрібен для початку довжини підземної стрічки. Іншими словами, ви можете безпосередньо зв’язати надземний вилучувач зі стандартною підземною стрічкою, щоб відправити її вниз.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Підземний вихід: потрібен підземним стрічкам для виходу чи взаємодії з надземними сховищами, зонами складу та стрічками. Без виходу підземна стрічка продовжуватиме рух предметів, доки їх не витягне вилучувач або не буде додано інший розділ підземної стрічки.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Налаштуйте напрямки виводу, пріоритети та фільтри предметів у меню «Маршрут». Поворотна платформа обирає доступний вихід із найвищим пріоритетом та чергує придатні виходи з однаковим пріоритетом.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Тримайте ліву кнопку миші і перетягніть, щоб розмістити стрічку.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Поверніть цей сегмент, щоб направити предмети у цьому напрямку.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Поверніть цей сегмент. Дві стрічки будуть спрямовані одна на одну і не зможуть передавати предмети між собою.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Тримайте ліву кнопку миші і перетягніть, щоб розширити стрічку. Поверніться назад, щоб скоротити її. Відпустіть, щоб розмістити креслення, або натисніть Esc, щоб скасувати.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Сегменти стрічки ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Шлях заблоковано. Поверніться до останньої дійсної клітини.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Відмінити шлях</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Скасувати всі {0} креслення з останнього перетягування (Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>Маршрут</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Турніки</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Встановіть напрямки виходу, пріоритети та фільтри предметів для одного або кількох конвеєрних турнік.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Редагувати</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Усі вибрані</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>{0} вибрано</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Вхід</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>Вихід</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>Відкрито</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Закрито</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>Відкрити</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>Закрити</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>Немає маршруту</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>Підлога</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Автоматичний вхід</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>На цій стороні немає редагованих виходів.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} з {1} відкрито</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>Пріоритет</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Фільтр предметів</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Усі предмети · Редагувати</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Різні фільтри · Редагувати</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} типів дозволено · Редагувати</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Копіювати фільтр з сховища…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Ліва кнопка — вибрати · Права кнопка — перемикати</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Спільний фільтр для {0} виходів.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Різні фільтри. Перший вихід використовується як шаблон для всіх {0}.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Застосувати до {0} виходів</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>Показати підземні конвеєри по карті.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Виберіть вихід · підземних секцій: {0}</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Виберіть клітинку перед входом.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>Тут неможливо прокласти підземну стрічку.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Поверніть вихід, щоб він не був спрямований назустріч стрічці.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>Вхід не з'єднаний з виходом підземного конвеєра.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>Вихід не з'єднаний зі входом підземного конвеєра.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>Розрив тунелю</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>З’єднати тунель</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>Створює креслення відсутніх підземних секцій і повертає наявні секції в бік виходу. За потреби повертає вхід або вихід.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

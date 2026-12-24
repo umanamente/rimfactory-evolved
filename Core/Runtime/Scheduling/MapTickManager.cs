@@ -1,0 +1,219 @@
+using RimWorld;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Verse;
+using static ProjectRimFactory.AutoMachineTool.Ops;
+#if DEBUG
+using System.Text;
+using Debug = ProjectRimFactory.Common.Debug;
+using UnityEngine;
+#endif
+
+namespace ProjectRimFactory.AutoMachineTool
+{
+    public class MapTickManager : MapComponent
+    {
+        public MapTickManager(Map map) : base(map)
+        {
+        }
+
+        public override void MapComponentTick()
+        {
+            base.MapComponentTick();
+
+            eachTickSnapshot.AddRange(eachTickActions);
+            foreach (var action in eachTickSnapshot)
+            {
+                if (Exec(action)) completedEachTick.Add(action);
+            }
+            foreach (var action in completedEachTick) eachTickActions.Remove(action);
+            eachTickSnapshot.Clear();
+            completedEachTick.Clear();
+#if DEBUG
+            if ((Debug.activeFlags & Debug.Flag.Benchmark) > 0) {
+                System.Diagnostics.Stopwatch sw = new System.Diagnostics.Stopwatch();
+                sw.Start();
+
+                var beforeCount = GC.CollectionCount(0);
+
+                StringBuilder b = new StringBuilder();
+                var tickers = scheduled.AtTick(Find.TickManager.TicksGame);
+                if (tickers != null) {
+                    foreach (var a in tickers.ToList()) {
+                        System.Diagnostics.Stopwatch sw2 = new System.Diagnostics.Stopwatch();
+                        sw2.Start();
+                        Exec(a);
+                        sw2.Stop();
+                        var micros = (double)sw2.ElapsedTicks / (double)System.Diagnostics.Stopwatch.Frequency * 1000d * 1000d;
+                        b.Append(a.Target.GetType().ToString() + "." + a.Method.Name + " / elapse : " + micros + "micros \n");
+                    }
+                }
+
+                var gcCount = GC.CollectionCount(0) - beforeCount;
+
+                sw.Stop();
+                var millis = (double)sw.ElapsedTicks / (double)System.Diagnostics.Stopwatch.Frequency * 1000d;
+                if (millis > 2d) {
+                    if (gcCount >= 1) {
+                        L("GC called");
+                    } else {
+                        L("millis : " + millis + " / methods : " + b.ToString());
+                    }
+                }
+            } else
+#endif
+            {
+                scheduled.Snapshot(Find.TickManager.TicksGame, due);
+                foreach (var action in due) Exec(action);
+                due.Clear();
+            }
+            scheduled.Complete(Find.TickManager.TicksGame);
+        }
+
+        public void HandleTimeSkip(int newCurrentTick)
+        {
+            //Update Keys in tickActionsDict To be in line with the current Tick
+            var currentTick = Find.TickManager.TicksGame;
+            var offset = newCurrentTick - currentTick;
+
+            scheduled.Shift(offset);
+        }
+
+        private static void Exec(Action act)
+        {
+            try
+            {
+                act();
+            }
+            catch (Exception e)
+            {
+                Log.Error(e.ToString());
+            }
+        }
+
+        private static T Exec<T>(Func<T> func)
+        {
+            try
+            {
+                return func();
+            }
+            catch (Exception e)
+            {
+                Log.Error(e.ToString());
+                return default(T);
+            }
+        }
+
+        public override void MapComponentUpdate()
+        {
+            base.MapComponentUpdate();
+
+            // ここでいいのか・・・？
+            if ((Find.MainTabsRoot.OpenTab?.TabWindow as MainTabWindow_Architect)
+                ?.selectedDesPanel?.def.defName == "Industrial")
+            {
+                OverlayDrawHandler_UGConveyor.DrawOverlayThisFrame();
+            }
+            /*            Option(Find.MainTabsRoot.OpenTab)
+                            .Select(r => r.TabWindow)
+                            .SelectMany(w => Option(w as MainTabWindow_Architect))
+                            .SelectMany(a => Option(a.selectedDesPanel))
+                            .Where(p => p.def.defName == "Industrial")
+                            .ForEach(p => OverlayDrawHandler_UGConveyor.DrawOverlayThisFrame());
+            */
+            if (Find.Selector.FirstSelectedObject is IBeltConveyorLinkable)
+            {
+                OverlayDrawHandler_UGConveyor.DrawOverlayThisFrame();
+            }
+        }
+
+
+        private readonly ScheduledActions<Action> scheduled = new();
+        internal AnimalStation.FarmCycle.CarryBatch VisibleCarries;
+        // Idle cargo buffers only. Dropping the map also drops its entire cache.
+        internal readonly TransitPool<(Section, UnityEngine.Material, bool), TransitBatch> TransitBuffers =
+            new(4 * 1024 * 1024, Waylith.Rendering.InstanceDataBuffer.SlotCount);
+        private readonly List<Action> due = new();
+        private readonly List<Func<bool>> eachTickSnapshot = new();
+        private readonly List<Func<bool>> completedEachTick = new();
+
+        private readonly HashSet<Func<bool>> eachTickActions = [];
+
+        public void AfterAction(int ticks, Action act)
+        {
+            //Enforce a Minimum of 1 "ticks"
+            if (ticks < 1)
+            {
+                ticks = 1;
+            }
+
+            //Register a Given Action to an Expected Completion Tick
+            var executionTick = Find.TickManager.TicksGame + ticks;
+            scheduled.Add(executionTick, act);
+        }
+
+        public void NextAction(Action act)
+        {
+            AfterAction(1, act);
+        }
+
+        public void EachTickAction(Func<bool> act)
+        {
+            eachTickActions.Add(act);
+        }
+
+        public void RemoveAfterAction(Action act)
+        {
+            scheduled.Cancel(act);
+        }
+
+        public void RemoveEachTickAction(Func<bool> act)
+        {
+            eachTickActions.Remove(act);
+        }
+
+        public bool IsExecutingThisTick(Action act)
+        {
+            return scheduled.AtTick(Find.TickManager.TicksGame)?.Contains(act) ?? false;
+        }
+
+#if DEBUG
+        public override void MapComponentOnGUI()
+        {
+            base.MapComponentOnGUI();
+
+            if(Widgets.ButtonText(new Rect(200, 10, 150, 20), "Test(debug)"))
+            {
+                this.map.wealthWatcher.ForceRecount();
+                L("wealth items : " + this.map.wealthWatcher.WealthItems);
+            }
+        }
+#endif
+    }
+
+    public class ThingLister
+    {
+        public ThingLister(Map map)
+        {
+            this.map = map;
+        }
+
+        private readonly Map map;
+
+        private readonly Dictionary<Type, List<ThingDef>> typeDic = new();
+
+        public IEnumerable<T> ForAssignableFrom<T>() where T : Thing
+        {
+            if (!typeDic.TryGetValue(typeof(T), out var defs))
+            {
+                defs = DefDatabase<ThingDef>.AllDefs.Where(d => typeof(T).IsAssignableFrom(d.thingClass)).ToList();
+                typeDic[typeof(T)] = defs;
+#if DEBUG
+                L("ThingLister type : " + typeof(T) + " / defs count : " + defs.Count);
+#endif
+            }
+            return defs.SelectMany(d => map.listerThings.ThingsOfDef(d)).SelectMany(t => Option(t as T));
+        }
+    }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef ParentName="PRF_AssemblersResearch">
+    <defName>PRF_MagneticTape</defName>
+    <!-- Translators: Research label for magnetic tape technology, shown in the research tree under Assemblers. -->
+    <label>magnetic tape</label>
+    <baseCost>1000</baseCost>
+    <prerequisites>
+      <li>PRF_CoreTierII</li>
+    </prerequisites>
+    <researchViewX>6</researchViewX>
+    <!-- Translators: Appears on the research description card; explains using industrial tape to archive
+         instructions and data disks. -->
+    <description>A specialized industrial tape used for recording audio, a useful method for archiving important instructions and general information.</description>
+    <!-- Translators: Title of the discovery letter sent when magnetic tape is unlocked; appears in the
+         notification inbox. -->
+    <discoveredLetterTitle>About: Intro to recipe database</discoveredLetterTitle>
+    <!-- Translators: Body of the discovery letter explaining how to create and use magnetic tape for recipe
+         importation; shown in the notifications panel. -->
+    <discoveredLetterText>You have learned how to make and use old-school magnetic tape to store instructions.\nMake data disks at the machining table.\nThis is used to import recipes from any workbench into your recipe database.\nYou do so by placing it near a workbench and clicking import on those recipes you want it to store. Afterward, you can move it to another workbench and copy more. Or you can move it to the assembler you want to link to it.\nRecipes will be stored forever in your database, and you can safely move it around. Please note that if you remove it from your assemblers, they will lose their configured bills.</discoveredLetterText>
+  </ResearchProjectDef></Defs>

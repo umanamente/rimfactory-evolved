@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFactory_HelpText>按輸入材料的品質生產 EMC。每千克材料產出 250 EMC，按最接近的整數取整。</PaperclipFactory_HelpText>
+  <PaperclipFactory_OrdoText> &lt;b&gt; Ordo Historia標準化檔案-OHS 15616-用作標準原子3d列印設備（OHS 6011）的原料的迴紋針&lt;/b&gt;
+第1.1節-物理特性
+-一個迴紋針應重1.0±1 * 10 ^ -8克。
+-它可以由任何形式的物質製成，包括異味物質（OHS 11279），如Dalecanium，Unobtanium或Vibranium；但是，最終產品必須顯示出金屬的特性，以使其具有柔韌性，韌性和延展性。
+-迴紋針的實際質量必須為正。
+-有關迴紋針製作的說明，請參閱用物質生產迴紋針的Lanz-Foddy方法（OHS 58281）
+-迴紋針&lt;color=red&gt; &lt;b&gt; [傳輸中斷-檢測到可能的安全違規行為] &lt;/b&gt; &lt;/color&gt;
+ </PaperclipFactory_OrdoText>
+  <AtomicReconstructor_HelpText>提供 EMC 和電力，選擇要制造的物品。單件 EMC 成本與速度倍數的平方成正比。速度為 ×2 時，成本為 ×4 EMC。昂貴物品通常需要更多時間，較重的物品需要更多 EMC。不能制造需要指定材料的物品。</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>通過消耗 EMC 發電。調整每秒燃料消耗可改變發電功率。研究自我改進后，持續運行時效率逐漸提高；關閉或耗盡燃料會將效率重置為 100%。</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>儲存并複製 EMC，每天增加余額的 5%。連接倉儲以便存入或取出 EMC。\n\n當前余額 = 初始余額 × 1.05^經過的天數。</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

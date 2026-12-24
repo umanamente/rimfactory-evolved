@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>estrarre andesite</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Estraendo andesite.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Estraendo andesite.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>estrarre dunite</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Estraendo dunite.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Estraendo dunite.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>estrarre gabbro</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Estraendo gabbro.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Estraendo gabbro.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

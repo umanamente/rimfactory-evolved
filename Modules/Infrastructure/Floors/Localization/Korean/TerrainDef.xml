@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>노란색 콘크리트</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>이음매가 없는 콘크리트 바닥입니다. 색상으로 작업 구역과 통로를 구분할 수 있습니다.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>검은색 콘크리트</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>이음매가 없는 콘크리트 바닥입니다. 색상으로 작업 구역과 통로를 구분할 수 있습니다.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>짙은 회색 콘크리트</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>이음매가 없는 콘크리트 바닥입니다. 색상으로 작업 구역과 통로를 구분할 수 있습니다.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>흰색 콘크리트</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>이음매가 없는 콘크리트 바닥입니다. 색상으로 작업 구역과 통로를 구분할 수 있습니다.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>오른쪽 빗금 타일</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>노란 줄무늬가 오른쪽 위로 뻗은 강철 타일입니다. 반대 방향의 타일과 이어 놓으면 모서리를 표시할 수 있습니다.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>왼쪽 빗금 타일</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>노란 줄무늬가 왼쪽 위로 뻗은 강철 타일입니다. 반대 방향의 타일과 이어 놓으면 모서리를 표시할 수 있습니다.</PRF_StripedTileLeft.description>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.CCPStoneTweaks">
+  <Map From="Data/Patches/CCPs_Stone_Tweaks.xml" To="Patches/Stone_Patches/CCPs_Stone_Tweaks.xml" />
+  <Load Version="v1.7" Ordinal="5" Folder="Compatibility/CCPStoneTweaks" IfModActive="cucumpear.stonetweaks" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

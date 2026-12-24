@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>Mobile Lager</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Baue ein fahrbares Lager, das Vorräte für nahe Bauvorhaben auswählt. Kolonisten füllen es und du wählst den Parkplatz.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>Netzwerkierte Bauwagen</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Bauwagen mit mehreren digitalen Lagern verbinden und Lieferungen über die Karte koordinieren.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>Wagenmodernisierung</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Einzelne Wagen mit verbesserten Ladeflächen, Lenkrädern, Antrieben, Empfängern und stufenlosen Karosserien ausstatten.</RFE_WagonUpgrades.description>
+</LanguageData>

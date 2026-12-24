@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>высокий</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>низкий</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>обычный</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>очень высокий</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Выберите источник фильтра</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Настройте фильтр предметов для выбранного направления выгрузки.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Фильтр</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Обработка останавливается при достижении лимита. Можно выбрать зону подсчёта. Убедитесь, что в неё можно выгружать продукцию.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Задайте максимальное число предметов или стопок.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.Conveyor.IsAtEndOfLine>Конец конвейера</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>Удерживать предметы на ленте</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Включите на конце конвейера или при подаче в сборщик. Предметы останутся на ленте, пока их не заберут. Если выключить, они перейдут на следующую ленту или выгрузятся на землю, если есть место.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>У разветвителя должен быть хотя бы один активный выход!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF_DropFromConveyorDesc>Выгружает предмет с конвейера на землю поблизости, в том числе с подземной ленты.</PRF_DropFromConveyorDesc>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Не подключено)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF_Conveyor_Simple_I_HelpText>Ленты соединяются автоматически, кроме встречных. Разветвитель на том же уровне делит стопки и сортирует предметы. Наземные и подземные ленты соединяются через входы и выходы тоннелей. Извлекателям переход не нужен.\n\nЛента выгружает предметы в свободную клетку перед собой, в хранилище или на склад. При необходимости включите выгрузку по всей зоне. Обычная лента игнорирует фильтры хранения. Чтобы учитывать их, используйте извлекатель.\n\nРежим удержания оставляет предметы на ленте, чтобы их мог взять сборщик без полки или загрузчика.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Настенная лента работает как обычная и сохраняет теплоизоляцию помещений. Соединяется с другими лентами и всеми извлекателями. Может выгружать прямо в хранилище.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>В меню «Маршрут» настройте направления выдачи, приоритеты и фильтры предметов. Разветвитель выбирает доступный выход с наибольшим приоритетом и поочерёдно использует подходящие выходы с равным приоритетом.</PRF_Conveyor_Splitter_I_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Подземный выход соединяет подземную ленту с наземными складами, складскими зонами и конвейерами. Без выхода предметы остаются на подземной ленте, пока их не заберёт извлекатель или не будет добавлена следующая секция.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Подземный вход соединяет наземную ленту с подземной. Наземный извлекатель может подавать предметы прямо на подземную ленту без входа.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Подземные ленты проходят под машинами и стенами. Для соединения с наземными лентами нужны подземные входы и выходы. Извлекать предметы можно через извлекатель или подземный выход. Разветвитель должен находиться на том же уровне, что и лента.</PRF_Conveyor_UG_I_HelpText>
+
+  <RFE_Belt_Start>Зажмите ЛКМ и тяните ленту.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Повернуть выход секции в эту сторону.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Повернуть секцию. Ленты будут направлены навстречу друг другу и не смогут передавать груз.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Зажмите ЛКМ на «+» и тяните ленту. Ведите назад, чтобы укоротить её. Отпустите ЛКМ, чтобы поставить чертежи. Esc отменяет протяжку.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Секций ленты ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Путь перекрыт. Вернитесь к последней свободной клетке.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Отменить путь</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Отменить чертежи последней протяжки (Ctrl+Z). Всего чертежей — {0}.</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>Маршрут</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Столы</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Настроить направления выдачи, приоритеты и фильтры одного или нескольких поворотных столов.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Настраивать</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Все выделенные</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>Выделено {0}</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Вход</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>Выход</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>Открыт</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Закрыт</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>Открыть</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>Закрыть</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>Нет пути</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>На пол</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Автоматический вход</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>На этой стороне нет настраиваемых выходов.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} из {1} открыто</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>Приоритет</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Фильтр предметов</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Все предметы · Настроить</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Разные фильтры · Настроить</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} видов разрешено · Настроить</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Копировать фильтр со склада…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>ЛКМ — выбрать · ПКМ — открыть / закрыть</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Общий фильтр для {0} выходов.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Разные фильтры. Шаблон первого из {0} выходов.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Применить к выходам ({0})</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>Показывать подземные конвейеры на всей карте.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Выберите выход · подземных секций: {0}</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Выберите клетку перед входом.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>Здесь нельзя проложить подземную ленту.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Поверните выход, чтобы он был направлен от подходящей ленты.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>Вход не соединён с выходом подземного конвейера.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>Выход не соединён со входом подземного конвейера.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>Разрыв тоннеля</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>Соединить тоннель</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>Создаёт чертежи недостающих подземных секций и поворачивает существующие секции в сторону выхода. При необходимости также поворачивает вход или выход.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

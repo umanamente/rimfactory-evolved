@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper.label>hopper intelligente</PRF_SmartHopper.label>
+  <PRF_SmartHopper.description>Un hopper intelligente che raccoglie gli oggetti entro il suo raggio di ingresso (celle bianche). Può essere attivato per raccogliere solo gli articoli presenti nelle ceste di stoccaggio. Non spinge gli oggetti altrove, ma li raccoglie e può anche prelevare da nastri vicini. Questo dispositivo non è collegato a un dispenser nutrizionale né interagisce con esso.</PRF_SmartHopper.description>
+</LanguageData>

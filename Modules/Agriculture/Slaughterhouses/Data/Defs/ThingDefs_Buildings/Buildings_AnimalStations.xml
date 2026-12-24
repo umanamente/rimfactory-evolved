@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Standard slaughterhouse -->
+  <ThingDef Name="RFE_SlaughterhouseBase" ParentName="PRF_AnimalBase">
+    <defName>PRF_Slaughterhouse</defName>
+    <uiIconPath>Farm/SlaughterIcon</uiIconPath>
+    <thingClass>ProjectRimFactory.AutoMachineTool.Building_Slaughterhouse</thingClass>
+    <!-- Translators: Name appearing in the build menu and info card for an automatic slaughterhouse that
+         processes excess animals. -->
+    <label>advanced slaughterhouse</label>
+    <!-- Translators: Info card text describing how the slaughterhouse auto‑slaughters animals up to herd limits,
+         outputs whole carcasses, and handles explosive animals with damage and repair requirements. -->
+    <description>Automatically slaughters excess animals according to your herd limits and delivers whole carcasses to the selected output. Explosive animals such as boomalopes and boomrats detonate inside the machine, damaging it and forcing a repair. Check death effects in the slaughter settings.</description>
+    <designatorDropdown>PRF_AnimalStationsGroup</designatorDropdown>
+    <altitudeLayer>Building</altitudeLayer>
+    <tickerType>Never</tickerType>
+    <!-- The arm reaches several cells beyond the building and must stay visible when the building is off screen. -->
+    <drawOffscreen>true</drawOffscreen>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <statBases>
+      <Mass>70</Mass>
+      <MarketValue>2200</MarketValue>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <graphicData>
+      <texPath>Farm/Slaughter</texPath>
+      <drawSize>(3.15,3.15)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+    </graphicData>
+    <costList>
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>120</Steel>
+      <Plasteel>10</Plasteel>
+      <PRF_ElectronicChip_I>1</PRF_ElectronicChip_I>
+    </costList>
+    <rotatable>true</rotatable>
+    <researchPrerequisites>
+      <li>PRF_AnimalStationsIII</li>
+    </researchPrerequisites>
+    <fillPercent>1</fillPercent>
+    <passability>Impassable</passability>
+    <size>(3,3)</size>
+    <coversFloor>true</coversFloor>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <building>
+      <canPlaceOverWall>true</canPlaceOverWall>
+    </building>
+    <comps>
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable">
+        <SupportDiagonal>true</SupportDiagonal>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>700</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>10</heatPerSecond>
+      </li>
+      <li Class="ProjectRimFactory.Common.CompProperties_PowerWorkSetting">
+        <!-- Speed Settings -->
+        <floatrange_SpeedFactor>1~2</floatrange_SpeedFactor>
+        <powerPerStepSpeed>1000</powerPerStepSpeed>
+        <powerStepFactor>4</powerStepFactor>
+        <!-- Range Settings -->
+        <floatrange_Range>3~6</floatrange_Range>
+        <powerPerStepRange>750</powerPerStepRange>
+        <rangeType>ProjectRimFactory.Common.FacingRectRange</rangeType>
+
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power option tab -->
+      <li>ProjectRimFactory.Common.ITab_ProductionSettings</li>
+	  <li>ProjectRimFactory.AutoMachineTool.ITab_Slaughterhouse</li>
+    </inspectorTabs>
+    <modExtensions>
+    </modExtensions>
+  </ThingDef>
+
+
+  <!-- Armored slaughterhouse, T2 -->
+  <ThingDef ParentName="RFE_SlaughterhouseBase">
+    <defName>PRF_Slaughterhouse_II</defName>
+    <thingClass>ProjectRimFactory.AutoMachineTool.Building_ArmoredSlaughterhouse</thingClass>
+    <!-- Translators: Label shown for a Tier 2 armored slaughterhouse building in the build menu and inspection
+         panel. -->
+    <label>armored slaughterhouse T2</label>
+    <!-- Translators: Description on the info card of the armored slaughterhouse, noting automatic slaughtering,
+         output of whole carcasses, blast‑proof chamber, and potential bypasses via settings. -->
+    <description>Automatically slaughters excess animals according to your herd limits and delivers whole carcasses to the selected output. The armored chamber traps explosions and toxic clouds during slaughter. Check the slaughter settings for unfamiliar effects that may bypass protection.</description>
+    <uiIconPath>Farm/BoltIcon</uiIconPath>
+    <graphicData>
+      <texPath>Farm/Bolt</texPath>
+    </graphicData>
+    <statBases>
+      <Mass>110</Mass>
+      <MarketValue>3400</MarketValue>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>350</WorkToBuild>
+    </statBases>
+    <costList Inherit="False">
+      <PRF_RoboticArm>2</PRF_RoboticArm>
+      <PRF_MachineFrame_II>1</PRF_MachineFrame_II>
+      <Steel>120</Steel>
+      <Plasteel>40</Plasteel>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+  </ThingDef>
+</Defs>

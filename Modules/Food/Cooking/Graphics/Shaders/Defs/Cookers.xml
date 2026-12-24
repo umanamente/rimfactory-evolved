@@ -1,0 +1,35 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_CookerScreen</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_CookerScreen.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef><defName>RFE_CookerScreen</defName><shaderPath>Map/RFE_CookerScreen</shaderPath></ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_CookerSteam</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_CookerSteam.vert.glsl</vertexShaderFileName>
+      <useTexture>false</useTexture>
+      <cullMode>None</cullMode>
+      <fragmentShaderFileName>RFE_CookerSteam.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3180</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef><defName>RFE_CookerSteam</defName><shaderPath>Map/RFE_CookerSteam</shaderPath></ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_CookerHeat</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_CookerHeat.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3170</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef><defName>RFE_CookerHeat</defName><shaderPath>Map/RFE_CookerHeat</shaderPath></ShaderTypeDef>
+</Defs>

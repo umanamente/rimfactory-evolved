@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" stroke-linejoin="round" stroke-linecap="round">
+<title>Workshop drone station · Marking</title>
+<defs>
+<linearGradient id="base" x2="0.08" y2="1">
+  <stop offset="0" stop-color="#696e70"/>
+  <stop offset="0.14" stop-color="#a5abad"/>
+  <stop offset="0.6" stop-color="#999fa1"/>
+  <stop offset="1" stop-color="#777e80"/>
+</linearGradient>
+<linearGradient id="case-edge" x2="0.12" y2="1">
+  <stop offset="0" stop-color="#ebeeed"/>
+  <stop offset="0.31" stop-color="#c5c9c9"/>
+  <stop offset="0.7" stop-color="#727a7c"/>
+  <stop offset="1" stop-color="#515759"/>
+</linearGradient>
+<linearGradient id="surround" x2="0.09" y2="1">
+  <stop offset="0" stop-color="#ffffff"/>
+  <stop offset="0.52" stop-color="#f3f5f3"/>
+  <stop offset="0.92" stop-color="#d3d7d6"/>
+  <stop offset="1" stop-color="#b7bdbe"/>
+</linearGradient>
+<linearGradient id="ceramic" x2="0.18" y2="1">
+  <stop offset="0" stop-color="#fbfbf6"/>
+  <stop offset="0.46" stop-color="#f2f3f1"/>
+  <stop offset="1" stop-color="#d5dbdc"/>
+</linearGradient>
+<linearGradient id="edge" x2="0.15" y2="1">
+  <stop offset="0" stop-color="#bdc4c5"/>
+  <stop offset="0.3" stop-color="#939a9c"/>
+  <stop offset="1" stop-color="#768184"/>
+</linearGradient>
+<clipPath id="hatch"><rect x="28" y="28" width="244" height="119" rx="5" fill="white"/></clipPath>
+</defs>
+<g id="case" >
+  <rect x="0" y="0" width="300" height="300" rx="20" fill="#101213"/>
+  <rect x="11.5" y="12" width="276.5" height="276" rx="10" fill="url(#case-edge)"/>
+  <rect x="16" y="20" width="267" height="262" rx="7" fill="url(#base)"/>
+  <path d="M16 167V276Q16 282 22 282H276" fill="none" stroke="#cdd3d3" stroke-width="2" opacity=".64"/>
+  <path d="M283 167V275Q283 283 277 283H23" fill="none" stroke="#5a6062" stroke-width="3" />
+  <rect x="12" y="28" width="276" height="141" rx="8" fill="#41484b"/>
+  <rect x="12" y="18" width="276" height="146" rx="8" fill="#858d90"/>
+  <rect x="12" y="12" width="276" height="148" rx="8" fill="url(#surround)"/>
+  <path d="M15 146V21Q15 15 21 15H278" fill="none" stroke="#fff" stroke-width="3" />
+  <path d="M17 157H281" fill="none" stroke="#eef1f1" stroke-width="2" />
+</g>
+<g id="hatch-assembly" >
+  <rect x="21" y="22" width="258" height="133" rx="11" fill="#fff"/>
+  <rect x="21" y="20.5" width="258" height="132.5" rx="11" fill="#646b6e"/>
+  <rect x="23" y="23" width="254" height="128" rx="9" fill="#32393c"/>
+  <rect x="28" y="28" width="244" height="119" rx="5" fill="url(#ceramic)"/>
+  <g id="recess" clip-path="url(#hatch)">
+  <path d="M27 27H273V31H32V148H27Z" fill="#282f33" opacity=".18"/>
+  <path d="M120 26H128V73L178 98V150H168V105L120 81Z" fill="#545d60" opacity=".34"/>
+  <path d="M30 146V139H165L171 146ZM180 146V139H265L272 146Z" fill="url(#edge)" opacity=".76"/>
+  <path d="M265 34L272 28V146L265 139Z" fill="#858d91" opacity=".52"/>
+  <path d="M32 138.5H165 M182 138.5H264V35 M132 33V70L182 95V137" fill="none" stroke="#fff" stroke-width="2.6" opacity=".92"/>
+  <path d="M33 135V33H117 M134 33H264" fill="none" stroke="#fff" stroke-width="3.4" opacity=".95"/>
+  <path d="M125 24V75L175 100V151" fill="none" stroke="#303638" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M121 34V78L170.5 103V138" fill="none" stroke="#929b9e" stroke-width="2.3" stroke-linejoin="miter"/>
+</g>
+  <g id="color-band" >
+  <path d="M33 111H125L150 132H33ZM186 111H264V132H207Z" fill="#485154" />
+  <path d="M33 113H124L144 130H33Z M192 113H264V130H212Z" fill="#b6d75b" />
+  <path d="M34 115H123M200 115H263" fill="none" stroke="#fff" stroke-width="1.6" opacity=".65"/>
+</g>
+</g>
+<g id="console" >
+  <rect x="21" y="175" width="106" height="42" rx="7" fill="#e7e9e8" opacity=".58"/>
+  <rect x="21" y="173" width="106" height="42" rx="7" fill="#3d4244"/>
+  <rect x="24" y="176" width="100" height="35" rx="5" fill="#24272a"/>
+  <rect x="26" y="178" width="68" height="30" rx="3" fill="#342d26"/>
+  <path d="M27 179h65l-9 12H27Z" fill="#493e31" />
+  <path d="M32 184h20m6 0h18 M32 190h10m6 0h16m5 0h16 M32 197h28m6 0h5 M32 202h8m5 0h9m6 0h11m9 0h5" fill="none" stroke="#ffac3e" stroke-width="2.6" />
+  <path d="M31 184h8 M47 190h5 M35 197h8 M64 202h4" fill="none" stroke="#ffdf96" stroke-width="2" />
+  <rect x="100" y="179" width="19" height="7" rx="3.5" fill="#92ee37"/>
+  <rect x="102" y="180" width="15" height="2" rx="1" fill="#e8ffb7"/>
+  <rect x="100" y="190" width="19" height="6" rx="3" fill="#e99824"/>
+  <rect x="100" y="201" width="19" height="5" rx="2.5" fill="#555954"/>
+</g>
+<g id="service-mark" transform="translate(232 238) rotate(44)">
+  <path d="M-8 -36Q-26 -28 -18 -10Q-15 -5 -8 -2L-8 24A8 8 0 0 0 8 24V-2Q19 -7 19 -19Q19 -30 8 -36V-18L0 -13L-8 -18Z M-3.7 23A3.7 3.7 0 1 0 3.7 23A3.7 3.7 0 1 0 -3.7 23Z" fill="#292f31" fill-rule="evenodd"/>
+</g>
+<g id="vents" >
+  <path d="M33 237H104 M33 248H104 M33 259H104" fill="none" stroke="#c1c7c6" stroke-width="6.4" />
+  <path d="M33 235H104 M33 246H104 M33 257H104" fill="none" stroke="#495053" stroke-width="6" />
+  <path d="M34 234H103 M34 245H103 M34 256H103" fill="none" stroke="#303537" stroke-width="2.4" />
+  <rect x="201" y="181" width="65" height="10" rx="3" fill="#444b4d"/>
+  <rect x="204" y="183" width="59" height="5.4" rx="2" fill="#b6d75b"/>
+</g>
+<g id="fasteners" >
+  <circle cx="272" cy="205.2" r="5" fill="#d4d9d9" opacity=".66"/><circle cx="272" cy="204" r="4.4" fill="#363b3d" /><circle cx="272" cy="203.65" r="3.08" fill="#656c6c" /><path d="M270.152 205.848l3.696 -3.696" fill="none" stroke="#303639" stroke-width="1.35" />
+  <circle cx="27" cy="272.2" r="5" fill="#d4d9d9" opacity=".66"/><circle cx="27" cy="271" r="4.4" fill="#363b3d" /><circle cx="27" cy="270.65" r="3.08" fill="#656c6c" /><path d="M25.152 272.848l3.696 -3.696" fill="none" stroke="#303639" stroke-width="1.35" />
+  <circle cx="272" cy="272.2" r="5" fill="#d4d9d9" opacity=".66"/><circle cx="272" cy="271" r="4.4" fill="#363b3d" /><circle cx="272" cy="270.65" r="3.08" fill="#656c6c" /><path d="M270.152 272.848l3.696 -3.696" fill="none" stroke="#303639" stroke-width="1.35" />
+</g>
+</svg>

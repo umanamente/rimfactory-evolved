@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>dispositivo cuántico</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Tecnología imprescindible para las investigaciones más demenciales. Aumenta la velocidad de investigación un 75%. Debe colocarse cerca de un banco de investigación de alta tecnología. Consume una cantidad considerable de energía. Cada banco solo puede vincularse a un dispositivo cuántico.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>condensador de energía</PaperclipFactory.label>
+  <PaperclipFactory.description>Una máquina que condensa EMC a partir de cualquier materia prima que se introduzca: metal, plantas o cadáveres.</PaperclipFactory.description>
+  <AtomicReconstructor.label>reconstructor atómico</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Transmuta los cubos de energía (EMC) de nuevo en materia prima.\nFunciona como una base de datos de planos para convertir el EMC de nuevo en recursos básicos.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>megacondensador</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Una batería capaz de almacenar 1000000 Wd de energía con una eficiencia del 100%. También es impermeable.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>hexacondensador</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Una batería que utiliza celdas hexagonales para almacenar 16 millones de vatios-día de energía. Su eficiencia es del 100%. También es impermeable.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>duplicador de EMC</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>Un duplicador de Banach-Tarski configurado para duplicar EMC. Cada día la cantidad de EMC almacenada aumenta un 5%. Cualquier intento de manipular el duplicador destruirá todo el EMC almacenado.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>EMC</Paperclip.label>
+  <Paperclip.description>El EMC (Energy Matter Covalence, covalencia de energía y materia) se utiliza como «moneda» cuando los objetos se convierten en EMC.\nSe representa mediante pequeños cubos de energía, cada uno de los cuales pesa exactamente 1 g.\nLos cubos se pueden volver a transformar en materia prima o utilizar como combustible para diversos dispositivos. Piensa en un intercambio equivalente.\n\n -El EMC podría estar relacionado incluso con la famosa ecuación E=mc² de Einstein, que muestra la equivalencia entre masa y energía.</Paperclip.description>
+  <PRFComputronium.label>computronio</PRFComputronium.label>
+  <PRFComputronium.description>Un conjunto de componentes electrónicos capaz de realizar más de 10^63 operaciones paralelas de coma flotante por segundo. No contiene ninguna IA en sí mismo; probablemente se fabricó para albergar una superinteligencia artificial.</PRFComputronium.description>
+  <PRFXComposite.label>compuesto X</PRFXComposite.label>
+  <PRFXComposite.description>Un material muy hermoso y blando. Su estructura molecular única permite que funcione tanto como tejido como metal.</PRFXComposite.description>
+  <PRFYComposite.label>compuesto Y</PRFYComposite.label>
+  <PRFYComposite.description>Un material muy rígido y resistente. Tiene cuatro veces los puntos de vida del plastiacero. Las armas fabricadas con compuesto Y tienen un tiempo de recuperación mucho menor.</PRFYComposite.description>
+  <PRFZComposite.label>compuesto Z</PRFZComposite.label>
+  <PRFZComposite.description>Un material exótico que, en las condiciones adecuadas, puede presentar prácticamente cualquier propiedad emergente. Funciona como madera, metal, piedra o tejido. Es rígido pero fácil de doblar, afilado pero fácil de moldear.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>trozo de volatita</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Este objeto no puede utilizarse como material. Se emplea en la fabricación de tecnología vanométrica. Es tan volátil que se desintegra en 24 horas.</PRFVolatiteChunk.description>
+  <PRF_EmcPowerGenerator.label>generador de EMC</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>Genera electricidad consumiendo EMC. Debe abastecerse de combustible manualmente.</PRF_EmcPowerGenerator.description>
+</LanguageData>

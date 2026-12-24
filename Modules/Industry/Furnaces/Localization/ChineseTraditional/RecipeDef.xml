@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MetalFromSlagBulk.label>批次熔煉礦渣</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>利用高溫和強力電磁鐵，從大批礦渣中提煉可用金屬。</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>正在從礦渣熔煉金屬。</PRF_MetalFromSlagBulk.jobString></LanguageData>

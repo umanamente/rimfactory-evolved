@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArchoMakePsychicInsanityLance.label>fabbrica una lancia di follia psichica</ArchoMakePsychicInsanityLance.label>
+  <ArchoMakePsychicInsanityLance.description>Fabbrica una lancia di follia psichica.</ArchoMakePsychicInsanityLance.description>
+  <ArchoMakePsychicInsanityLance.jobString>Fabbricazione: una lancia di follia psichica.</ArchoMakePsychicInsanityLance.jobString>
+  <ArchoMakePsychicShockLance.label>fabbrica una lancia di shock psichico</ArchoMakePsychicShockLance.label>
+  <ArchoMakePsychicShockLance.description>Fabbrica una lancia di shock psichico.</ArchoMakePsychicShockLance.description>
+  <ArchoMakePsychicShockLance.jobString>Fabbricazione: una lancia di shock psichico.</ArchoMakePsychicShockLance.jobString>
+  <ArchoMakePsychicAnimalPulser.label>fabbrica un pulsatore psichico animale</ArchoMakePsychicAnimalPulser.label>
+  <ArchoMakePsychicAnimalPulser.description>Fabbrica un pulsatore psichico animale.</ArchoMakePsychicAnimalPulser.description>
+  <ArchoMakePsychicAnimalPulser.jobString>Fabbricazione: un pulsatore psichico animale.</ArchoMakePsychicAnimalPulser.jobString>
+  <ArchoMakePsychicSoothePulser.label>fabbrica un pulsatore di conforto psichico</ArchoMakePsychicSoothePulser.label>
+  <ArchoMakePsychicSoothePulser.description>Fabbrica un pulsatore di conforto psichico.</ArchoMakePsychicSoothePulser.description>
+  <ArchoMakePsychicSoothePulser.jobString>Fabbricazione: un pulsatore di conforto psichico.</ArchoMakePsychicSoothePulser.jobString>
+  <ArchoMakePsychicEmanator.label>fabbrica un emanatore psichico</ArchoMakePsychicEmanator.label>
+  <ArchoMakePsychicEmanator.description>Fabbrica un emanatore psichico.</ArchoMakePsychicEmanator.description>
+  <ArchoMakePsychicEmanator.jobString>Fabbricazione: un emanatore psichico.</ArchoMakePsychicEmanator.jobString>
+  <ArchoMakeMechSerumHealer.label>fabbrica un siero curativo mech</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>Fabbrica un siero curativo mech.</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>Fabbricazione: un siero curativo mech.</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>fabbrica un siero resuscitatore mech</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>Fabbrica un siero resuscitatore mech.</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>Fabbricazione: un siero resuscitatore mech.</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakeVanometricPowerCell.label>fabbrica una pila vanometrica</ArchoMakeVanometricPowerCell.label>
+  <ArchoMakeVanometricPowerCell.description>Fabbrica una pila vanometrica.</ArchoMakeVanometricPowerCell.description>
+  <ArchoMakeVanometricPowerCell.jobString>Fabbricazione: una pila vanometrica.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeInfiniteChemreactor.label>fabbrica un reattore di chemfuel infinito</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>Fabbrica un reattore di chemfuel infinito.</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>Fabbricazione: un reattore di chemfuel infinito.</ArchoMakeInfiniteChemreactor.jobString>
+  <PRFFuseXAndYCOmposite.label>Fusione di X e Y Composite</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Produci 40 Z‑Composite fondendo 10 X‑Composite e 10 Y‑Composite con la volatita.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Produzione di Z‑Composite.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>Crea EMC (1 oggetto)</MakePaperclips.label>
+  <MakePaperclips.description>Crea EMC, elaborando 1 oggetto (10 per piccola quantità) in una volta.</MakePaperclips.description>
+  <MakePaperclips.jobString>Produzione di EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>Crea EMC (10 oggetti)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Crea EMC, elaborando 10 oggetti (100 per piccola quantità) in una volta.</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Produzione di EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>Crea EMC (75 oggetti)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Crea EMC, elaborando 75 oggetti (750 per piccola quantità) in una volta.</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Produzione di EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>Crea Core di Persona IA da chip IA deboli</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Crea un nucleo di persona IA fondendo insieme 10 chip IA deboli.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Creazione del nucleo di persona IA.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+</LanguageData>

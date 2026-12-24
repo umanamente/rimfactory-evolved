@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer_HelpText>Armazene comida na estação para atrair os animais. A máquina tosquia automaticamente os animais que se aproximam.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Armazene comida na estação para atrair os animais. A máquina ordenha automaticamente os animais que se aproximam.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Armazene comida na estação para atrair os animais. A máquina recolhe automaticamente os produtos dos animais que se aproximam.</PRF_GenericAnimalHarvester_HelpText>
+  <RFE_HarvesterModeBoth>Ambos</RFE_HarvesterModeBoth>
+  <RFE_HarvesterModeShearing>Tosquia</RFE_HarvesterModeShearing>
+  <RFE_HarvesterModeMilking>Ordenha</RFE_HarvesterModeMilking>
+  <RFE_HarvesterModeMixed>Variado</RFE_HarvesterModeMixed>
+  <RFE_HarvesterModeOnlyShearing>Só tosquia</RFE_HarvesterModeOnlyShearing>
+  <RFE_HarvesterModeOnlyMilking>Só ordenha</RFE_HarvesterModeOnlyMilking>
+  <RFE_HarvesterModeShearingAndMilking>Tosquia e ordenha</RFE_HarvesterModeShearingAndMilking>
+  <RFE_HarvesterModeTip>Escolha tosquiar, ordenhar ou ambos. Os outros recursos animais continuam a ser coletados.</RFE_HarvesterModeTip>
+  <RFE_HarvesterModeInspect>Modo de coleta: {0}</RFE_HarvesterModeInspect>
+</LanguageData>

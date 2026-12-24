@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconExit.description>
+  <PRF_IconFire.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconGears.description>
+  <PRF_IconGun.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Un panneau fluorescent peu lumineux qui peut être placé au sol ou sur des machines et d’autres bâtiments.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>panneau d’entrée</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>panneau de sortie</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>flèche jaune au sol</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>croix rouge au sol</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>flèche verte au sol</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>flèche rouge au sol</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>panneau barbelés</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>panneau vêtements</PRF_IconClothes.label>
+  <PRF_IconCold.label>panneau froid</PRF_IconCold.label>
+  <PRF_IconDanger.label>panneau danger</PRF_IconDanger.label>
+  <PRF_IconExit.label>panneau issue</PRF_IconExit.label>
+  <PRF_IconFire.label>panneau chaleur</PRF_IconFire.label>
+  <PRF_IconGasmask.label>panneau masque à gaz</PRF_IconGasmask.label>
+  <PRF_IconGears.label>panneau engrenages</PRF_IconGears.label>
+  <PRF_IconGun.label>panneau arme</PRF_IconGun.label>
+  <PRF_IconHospital.label>panneau hôpital</PRF_IconHospital.label>
+  <PRF_IconPower.label>panneau électricité</PRF_IconPower.label>
+  <PRF_IconPrison.label>panneau prison</PRF_IconPrison.label>
+  <PRF_IconResearch.label>panneau recherche</PRF_IconResearch.label>
+  <PRF_IconSkull.label>panneau crâne</PRF_IconSkull.label>
+  <PRF_IconToxic.label>panneau toxique</PRF_IconToxic.label>
+</LanguageData>

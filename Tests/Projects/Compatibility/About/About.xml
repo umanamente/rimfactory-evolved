@@ -1,0 +1,7 @@
+<ModMetaData>
+  <name>RimFactory Evolved compatibility tests</name>
+  <packageId>umanamente.rfe.compatibilitytests</packageId>
+  <author>Umanamente</author>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Menu observer for disposable compatibility profiles only.</description>
+</ModMetaData>

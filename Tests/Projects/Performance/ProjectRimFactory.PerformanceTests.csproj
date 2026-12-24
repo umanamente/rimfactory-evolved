@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="all" />
+    <ProjectReference Include="../../../Build/ProjectRimFactory.csproj" />
+  </ItemGroup>
+  <ItemGroup Label="Relocated sources">
+    <Compile Include="../../../Core/Tests/Performance/ClosestCandidateTests.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Performance/ColdStorageTickTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/DefChangeTrackerTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Performance/DroneEmptyFieldTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Performance/DroneFieldTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Performance/DroneGrowerOrderTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Performance/DroneLaunchScheduleTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/GeometryCacheTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/GridSearchCursorTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/GroupQuotaTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/IngredientAmountsTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/IngredientGroupOrderTests.cs" />
+    <Compile Include="../../../Compatibility/Mods/SeedsPlease/Tests/Performance/LegacySeedYieldTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/LiteCostsTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/MachineRangeGeometryTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/PauseCacheTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/Slaughterhouses/Tests/Performance/PopulationQuotaTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Performance/PortChoiceTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/ScheduledActionsTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/SearchProgressTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/Slaughterhouses/Tests/Performance/SlaughterEffectTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Tests/Performance/StorageStackIndexTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Tests/Performance/StorageStackMergerTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/TickPhaseTests.cs" />
+    <Compile Include="../../../Core/Tests/Performance/TickWorkQueueTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Shared/Tests/Performance/TransitPoolTests.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <AtomicReconstructorProgress>Прогресс реконструкции: {0}</AtomicReconstructorProgress>
+  <PRFAtomicReconstructionTab>Настройки</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>Производство:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>Стоимость EMC:</AtomicReconstructionTab_PaperclipCost>
+  <AtomicReconstructionTab_ConsumptionPerSecond>Потребление в секунду:</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_Progress>Прогресс:</AtomicReconstructionTab_Progress>
+  <AtomicReconstructionTab_Speed>Скорость: ×{0} (расход EMC: ×{1})</AtomicReconstructionTab_Speed></LanguageData>

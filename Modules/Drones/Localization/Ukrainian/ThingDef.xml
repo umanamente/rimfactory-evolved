@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>колонка дронів</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>Колона зі зручними дронами ({drones}), які можуть прибирати вашу кімнату для трону або їдальню, гасити пожежі, заправляти ваші печі та переносити речі від підлоги. Також здатна підтримувати дах і виглядає досить красиво.</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>станція робочих дронів</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>Міні-робот-майстерня, здатна перевозити, перемикати, гасити пожежі та прибирати ваш майстерний простір у налаштованому діапазоні. Довші діапазони потребуватимуть більше енергії.</PRF_MiniHelper.description>
+
+  <PRFDrone.label>дрон</PRFDrone.label>
+  <PRFDrone.description>Маленький дрон з низьким польотом.</PRFDrone.description>
+  <PRFDrone.tools.0.label>голова</PRFDrone.tools.0.label>
+</LanguageData>

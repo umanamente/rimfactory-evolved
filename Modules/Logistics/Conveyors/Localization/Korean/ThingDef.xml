@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+   
+    <PRF_Conveyor_Simple_I.label>컨베이어 벨트</PRF_Conveyor_Simple_I.label>
+    <PRF_Conveyor_Simple_I.description>컨베이어 벨트는 설치된 방향을 따라서 위에 놓인 물건을 옮겨주는 장치입니다.\n\n벨트의 끝에 저장소나 저장구역이 있을 경우 자동으로 적재할 수도 있으며, 그냥 바닥에 떨어트리도록 할 수도 있습니다. 설정에 따라서 방에 온갖 잡다한 쓰레기를 밀어넣을 수 있으니 주의하세요.\n\n벨트의 진행방향을 중간에 바꾸고 싶다면 설치 방향을 바꾼 뒤 이어붙여 지어주세요.</PRF_Conveyor_Simple_I.description>
+
+    <PRF_Conveyor_Simple_II.label>고속 컨베이어 벨트</PRF_Conveyor_Simple_II.label>
+    <PRF_Conveyor_Simple_II.description>일반 컨베이어 벨트보다 {beltSpeed}배 더 빠르게 작동합니다.\n\n벨트의 끝에 저장소나 저장구역이 있을 경우 자동으로 적재할 수도 있으며, 그냥 바닥에 떨어트리도록 할 수도 있습니다. 설정에 따라서 방에 온갖 잡다한 쓰레기를 밀어넣을 수 있으니 주의하세요.\n\n벨트의 진행방향을 중간에 바꾸고 싶다면 설치 방향을 바꾼 뒤 이어붙여 지어주세요.</PRF_Conveyor_Simple_II.description>
+
+    <PRF_Conveyor_Simple_III.label>초고속 컨베이어 벨트</PRF_Conveyor_Simple_III.label>
+    <PRF_Conveyor_Simple_III.description>일반 컨베이어 벨트보다 {beltSpeed}배 더 빠르고, 고속 컨베이어 벨트보다 {fastBeltSpeed}배 더 빠르게 작동합니다.\n벨트의 끝에 저장소나 저장구역이 있을 경우 자동으로 적재할 수도 있으며, 그냥 바닥에 떨어트리도록 할 수도 있습니다. 설정에 따라서 방에 온갖 잡다한 쓰레기를 밀어넣을 수 있으니 주의하세요.\n\n벨트의 진행방향을 중간에 바꾸고 싶다면 설치 방향을 바꾼 뒤 이어붙여 지어주세요.</PRF_Conveyor_Simple_III.description>
+   
+    <PRF_Conveyor_Wall_I.label>내벽형 컨베이어 벨트</PRF_Conveyor_Wall_I.label>
+    <PRF_Conveyor_Wall_I.description>손에 손 잡고 - 벽을 넘어서 물건을 옮깁니다!\n단순히 벽을 통과시키거나, 벽 내부를 따라서 설치할 수도 있습니다.</PRF_Conveyor_Wall_I.description>
+   
+    <PRF_Conveyor_UG_I.label>지하 컨베이어 벨트</PRF_Conveyor_UG_I.label>
+    <PRF_Conveyor_UG_I.description>지하에 터널을 뚫고 컨베이어 벨트를 설치합니다.\n지표면 아래로 물건을 옮기기 위해선 지하 컨베이어 입구와 출구가 반드시 필요합니다.\n지상에 어떤 구조물이 있더라도 무시하고 설치할 수 있으며, 지상의 컨베이어 벨트와 직접 연결되지 않습니다.\n강이나 호수를 가로질러 설치할 수는 없습니다.</PRF_Conveyor_UG_I.description>
+
+    <PRF_Conveyor_Connector_To_UG.label>지하 컨베이어 입구</PRF_Conveyor_Connector_To_UG.label>
+    <PRF_Conveyor_Connector_To_UG.description>지상 컨베이어 벨트에서 지하 컨베이어 벨트로 이어지는 입구 역할을 합니다.</PRF_Conveyor_Connector_To_UG.description>
+    
+    <PRF_Conveyor_Connector_To_Floor.label>지하 컨베이어 출구</PRF_Conveyor_Connector_To_Floor.label>
+    <PRF_Conveyor_Connector_To_Floor.description>지하 컨베이어 벨트에서 지상 컨베이어 벨트로 이어지는 출구 역할을 합니다.\n벨트의 끝 부분으로도 활용할 수 있습니다.</PRF_Conveyor_Connector_To_Floor.description>
+
+    <PRF_Conveyor_Splitter_I.label>컨베이어 배출기</PRF_Conveyor_Splitter_I.label>
+    <PRF_Conveyor_Splitter_I.description>기본적인 인공지능을 탑재하여 컨베이어 벨트 위에서 움직이는 물건을 지정된 방향으로 옮겨주는 장치.\n상하좌우 네 방향의 필터와 활성 여부를 각각 설정할 수 있습니다.</PRF_Conveyor_Splitter_I.description>
+   
+    <PRF_Conveyor_Splitter_UG.label>지하 컨베이어 배출기</PRF_Conveyor_Splitter_UG.label>
+    <PRF_Conveyor_Splitter_UG.description>컨베이어 배출기를 지하에 설치하면?\n\n지하 컨베이어 배출기!</PRF_Conveyor_Splitter_UG.description>
+
+    <PRF_Conveyor_Splitter_Wall.label>내벽형 컨베이어 배출기</PRF_Conveyor_Splitter_Wall.label>
+    <PRF_Conveyor_Splitter_Wall.description>벽에 매립하여 설치할 수 있는 컨베이어 배출기.\n상하좌우 네 방향의 필터와 활성 여부를 각각 설정할 수 있습니다.</PRF_Conveyor_Splitter_Wall.description>
+</LanguageData>

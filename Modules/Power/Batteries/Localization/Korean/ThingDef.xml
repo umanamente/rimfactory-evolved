@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_4k_Battery.label>4 kW·일 축전지</PRF_4k_Battery.label>
+    <PRF_4k_Battery.description>한 칸을 차지하는 소형 예비 전원입니다. 충전 효율은 {efficiency}이며 비를 맞으면 합선될 수 있습니다.</PRF_4k_Battery.description>
+
+    <PRF_16k_Battery.label>16 kW·일 축전지</PRF_16k_Battery.label>
+    <PRF_16k_Battery.description>두 칸을 차지하고 소형 모델보다 네 배 많은 전력을 저장합니다. 충전 효율은 {efficiency}이며 지붕이 필요합니다.</PRF_16k_Battery.description>
+
+    <PRF_64k_Battery.label>64 kW·일 축전지</PRF_64k_Battery.label>
+    <PRF_64k_Battery.description>2 × 2칸을 차지하는 방수 축전지입니다. 충전 효율은 {efficiency}이며 실외에 설치할 수 있지만 고장이 날 수 있습니다.</PRF_64k_Battery.description>
+
+    <PRF_256k_Battery.label>256 kW·일 축전지</PRF_256k_Battery.label>
+    <PRF_256k_Battery.description>4 × 2칸을 차지하는 산업용 예비 전원입니다. 충전 손실이 없으며 비를 맞아도 안전하고 무작위 고장이 발생하지 않습니다.</PRF_256k_Battery.description>
+</LanguageData>

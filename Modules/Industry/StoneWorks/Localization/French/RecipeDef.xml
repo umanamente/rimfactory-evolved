@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.label>Fabriquer des blocs de granite en vrac</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Découper les gros morceaux de granite en blocs utilisables en une seule opération.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>Fabriquer des blocs de calcaire en vrac</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Découper les gros morceaux de calcaire en blocs utilisables en une seule opération.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>Fabriquer des blocs de marbre en vrac</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Découper les gros morceaux de marbre en blocs utilisables en une seule opération.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>Fabriquer des blocs de grès en vrac</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Découper les gros morceaux de grès en blocs utilisables en une seule opération.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>Fabriquer des blocs d’ardoise en vrac</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Découper les gros morceaux d’ardoise en blocs utilisables en une seule opération.</PRF_SlateBlocksBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>Fabriquer des blocs de pierre quelconque en vrac</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Découper les gros morceaux de roche en blocs utilisables en une seule opération.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Découpe de blocs de pierre à partir d’un morceau.</PRF_StoneBlocksAnyBulk.jobString>
+</LanguageData>

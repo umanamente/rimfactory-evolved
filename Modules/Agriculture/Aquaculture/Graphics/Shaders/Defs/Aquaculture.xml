@@ -1,0 +1,15 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Aquaculture</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RFE_Aquaculture.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2901</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Aquaculture</defName>
+    <shaderPath>Map/RFE_Aquaculture</shaderPath>
+  </ShaderTypeDef>
+</Defs>

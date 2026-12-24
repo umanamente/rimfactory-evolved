@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonPlatform.label>carroça de construção</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Estoque móvel de condução manual. Defina metas de estoque ou deixe a carroça selecionar materiais de construções próximas para os colonos transportarem.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>carroça de construção mensageira</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Carroça compacta que recebe materiais de vários depósitos digitais vinculados. Pode viajar automaticamente até as obras.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>carroça de construção caravana</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Carroça alongada com chassi maior e uma segunda articulação quando aprimorada. Permite despacho automático e suprimento sem fio.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>melhoria de carroça</RFE_WagonService.label>
+  <RFE_WagonService.description>Entregue componentes aqui para instalar o módulo escolhido em uma carroça estacionada.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>carroça em trânsito</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Estoque móvel em trânsito. A carga volta a ficar disponível após estacionar.</RFE_WagonTransit.description>
+</LanguageData>

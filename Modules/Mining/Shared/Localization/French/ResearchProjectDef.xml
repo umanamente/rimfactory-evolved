@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.label>carrières automatiques</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Faire des bâtiments qui peuvent extraire aléatoirement des minéraux et roches du sous‑sol profond. La plupart des formes d’exploitation minière automatisée peuvent attirer l’attention des insectoïdes, alors restez vigilant.</PRF_AutonomousMining.description>
+
+  <PRF_AutonomousMining.discoveredLetterTitle>À propos : Introduction aux mineurs autonomes</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>Carrières automatiques améliorées</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Construisez des mineurs autonomes plus avancés qui fonctionnent plus rapidement, mais ils attireront toujours les infestations au même rythme.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>Carrières de noyau profond</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Construisez deux formes plus avancées de mineurs. L'un ne produira que des ressources sans pierre, l'autre vous permet d'extraire ciblé des ressources spécifiques. Aucun des mineurs du niveau 3 n'attirerait d'infestations grâce à la technologie avancée qu'ils utilisent pour atténuer les vibrations.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Vous avez maintenant recherché le foreuse à tarière. Avec cela, vous avez débloqué le mineur autonome de niveau 1.\nCe mineur creusera des objets aléatoires au fil du temps, il peut déclencher des infestations comme les foreuses classiques.\n\nLe mineur de niveau 2 est du même type d'appareil, c'est juste plus rapide et il extrait de l'acier plutôt que de la boue.\n\nLe niveau 3 comporte deux types de mineurs.\nLe premier est un mineur aléatoire comme les générations précédentes, il extraira des minerais rares sans blocs de pierre.\nLe deuxième est un nouveau type de mineur où vous pouvez définir exactement quel minerai vous voulez. Il extraira principalement celui-là, mais aura aussi une chance d'extraire des déchets et des minerais rares.\n\nSi vous souhaitez activer le mode non équilibré pour les mineurs et débloquer tous les minerais ajoutés par le mod, vous pouvez le changer dans les paramètres du mod.</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>

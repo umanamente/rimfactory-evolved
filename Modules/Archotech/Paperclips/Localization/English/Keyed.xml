@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Translators: Tooltip showing fuel consumption of a EMC power plant, expressed in EMC per second; appears
+       in the plant’s inspection panel. Format arguments: {0} = fuel consumption rate in EMC per second.
+       Reference: CompPaperclipPowerPlant.cs. -->
+  <PaperclipFuelConsumption>Fuel consumption: {0} EMC/second</PaperclipFuelConsumption>
+  <!-- Translators: Label for adjusting the production rate of EMC by a EMC generator; shown in command menus or
+       settings panels. Format arguments: {0} = EMC production rate per second. -->
+  <PaperclipProductionPerSecond>EMC production: {0} EMC/second</PaperclipProductionPerSecond>
+  <!-- Translators: Inspection line indicating current efficiency of a paperclip generator as two percentages
+       (current/max); displayed in the generator’s inspect string. Format arguments: {0} = current efficiency
+       percentage, {1} = maximum efficiency percentage. Reference: CompPaperclipPowerPlant.cs. -->
+  <PaperclipGeneratorEfficiency>Current efficiency: {0}%/{1}%</PaperclipGeneratorEfficiency>
+  <!-- Translators: Inspection line showing estimated time until the EMC power plant runs out of EMC, formatted
+       as a period; appears below efficiency info. Format arguments: {0} = time until EMC runs out. Reference:
+       CompPaperclipPowerPlant.cs. -->
+  <PaperclipsRunOutIn>Runs out of EMC in: {0}</PaperclipsRunOutIn>
+  <!-- Translators: Command label for changing the EMC consumption rate of a EMC power plant; used in the plant’s
+       action menu. Reference: CompPaperclipPowerPlant.cs. -->
+  <SetPaperclipConsumptionPerSecond>Adjust EMC consumption</SetPaperclipConsumptionPerSecond>
+  <!-- Translators: Command label for adjusting the EMC production rate of a EMC generator; appears in the
+       generator’s action menu. -->
+  <SetPaperclipProductionPerSecond>Adjust EMC production</SetPaperclipProductionPerSecond>
+  <!-- Translators: Button in a dialog slider that lets the player set how many EMC units are consumed each
+       second by the EMC power plant. Reference: CompPaperclipPowerPlant.cs. -->
+  <SetPaperclipConsumptionPerSecond_Desc>Change the number of EMC consumed per second.</SetPaperclipConsumptionPerSecond_Desc>
+  <!-- Translators: Tooltip for adjusting the rate at which the EMC power plant generates EMC per second. -->
+  <SetPaperclipProductionPerSecond_Desc>Change the number of EMC produced per second.</SetPaperclipProductionPerSecond_Desc>
+  <!-- Translators: Tab header in the duplicator UI where users configure duplication settings. Reference:
+       ITab_PaperclipDuplicator.cs. -->
+  <PRFPaperclipDuplicatorTab>Duplicator</PRFPaperclipDuplicatorTab>
+  <!-- Translators: Tooltip line indicating how many EMC units are currently inside the duplicator itself. Format
+       arguments: {0} = amount of EMC in the duplicator. Reference: Building_PaperclipDuplicator.cs. -->
+  <PaperclipsInDuplicator>EMC in duplicator: {0}</PaperclipsInDuplicator>
+  <!-- Translators: Error message shown when the user attempts a transfer with insufficient EMC available.
+       Reference: ITab_PaperclipDuplicator.cs. -->
+  <PRFNotEnoughPaperclips>Not enough EMC.</PRFNotEnoughPaperclips>
+  <!-- Translators: Positive confirmation after successfully depositing a specified number of EMC units into the
+       storage unit. Format arguments: {0} = amount of EMC deposited. Reference: ITab_PaperclipDuplicator.cs. -->
+  <SuccessfullyDepositedPaperclips>Successfully deposited {0} EMC.</SuccessfullyDepositedPaperclips>
+  <!-- Translators: Positive confirmation after successfully withdrawing a specified number of EMC units from the
+       storage unit. Format arguments: {0} = amount of EMC withdrawn. Reference: ITab_PaperclipDuplicator.cs. -->
+  <SuccessfullyWithdrawnPaperclips>Successfully withdrew {0} EMC.</SuccessfullyWithdrawnPaperclips></LanguageData>

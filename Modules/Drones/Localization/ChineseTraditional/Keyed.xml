@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <PRFDroneStation_NumberOfDrones>已存儲的無人機: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneName>無人機</PRFDroneName>
+  <PRFDroneStationLockdown>召回</PRFDroneStationLockdown>
+  <PRFDroneStationLockdownDesc>調回所有活動的無人機並禁用無人機工作站.</PRFDroneStationLockdownDesc>
+  <ITab_DroneStation_HeaderLabel>無人機站設定</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_InfoLabel>為此無人機站啟用或停用工作</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_SetTargetFuel>無人機站燃料量</ITab_DroneStation_SetTargetFuel>
+  <ITab_DroneStation_Sleeptimes>無人機站休眠時段（紅色）</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_averageskill>相關技能平均值：</ITab_DroneStation_averageskill>
+  <PRFDroneStationLiftLockdownAll>重新啟用所有站點</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>重新啟用地圖上的所有無人機站。</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationLockdownAll>封鎖所有站點</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>召回無人機，並封鎖地圖上的所有無人機站。</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\n選擇區域</PRFDroneStationSelectArea>
+  <PRFDroneStationUnrestricted>不受限制</PRFDroneStationUnrestricted>
+  <ITab_DroneStation_labelKey>設定</ITab_DroneStation_labelKey>
+  <RFE_DroneControl_Title>無人機</RFE_DroneControl_Title>
+  <RFE_DroneControl_Tip>管理本地圖中選定站點、分群組或所有站點的無人機召回與出動許可。</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Groups>群組</RFE_DroneControl_Groups>
+  <RFE_DroneControl_Map>全地圖</RFE_DroneControl_Map>
+  <RFE_DroneControl_ThisStation>此站點</RFE_DroneControl_ThisStation>
+  <RFE_DroneControl_Selected>已選擇</RFE_DroneControl_Selected>
+  <RFE_DroneControl_GroupName>群組：{0}</RFE_DroneControl_GroupName>
+  <RFE_DroneControl_Assign>分配群組…</RFE_DroneControl_Assign>
+  <RFE_DroneControl_Ungrouped>未分組</RFE_DroneControl_Ungrouped>
+  <RFE_DroneControl_MixedGroups>不同群組</RFE_DroneControl_MixedGroups>
+  <RFE_DroneControl_NewGroup>新建群組</RFE_DroneControl_NewGroup>
+  <RFE_DroneControl_Create>創建</RFE_DroneControl_Create>
+  <RFE_DroneControl_InvalidName>請輸入唯一群組名。</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>尚無群組。分配群組即可創建。</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_Empty>沒有站點</RFE_DroneControl_Empty>
+  <RFE_DroneControl_Count>{0}/{1} 已禁飛</RFE_DroneControl_Count>
+  <RFE_DroneControl_Allowed>允許出動</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>禁止出動</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Recall>召回</RFE_DroneControl_Recall>
+  <RFE_DroneControl_Permit>允許出動</RFE_DroneControl_Permit>
+  <RFE_DroneControl_RecallTip>中斷正在工作的無人機并令其返回站點。解除禁飛前禁止再次出動。</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>解除禁飛。站點在有電力、可用無人機和工作時可出動。正在返回的無人機將完成返航。</RFE_DroneControl_PermitTip>
+</LanguageData>

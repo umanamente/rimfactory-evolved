@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Разрешить забой животных, привязанных к колонистам?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Выберите животных, которых машина может отправлять на забой.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Разрешить машине забивать животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Сколько животных оставить без забоя: {0}, {1}.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Разрешить забой беременных животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Разрешить забой обученных животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Настройки</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+
+  <PRF_Slaughterhouse_HelpText>Автоматически забивает животных по выбранным критериям, например возрасту, полу и численности стада. Для полной автоматизации используйте её вместе с мясорубкой и станциями животноводства.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Забой</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>При гибели</RFE.Slaughter.Effect>
+  <RFE.Slaughter.Blast>Взрыв</RFE.Slaughter.Blast>
+  <RFE.Slaughter.ChanceBlast>Возможен взрыв</RFE.Slaughter.ChanceBlast>
+  <RFE.Slaughter.Gas>Токсичное облако</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Предметы</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Деление</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Без туши</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Unknown>? Неизвестно</RFE.Slaughter.Unknown>
+  <RFE.Slaughter.UnknownTip>Мод добавляет неизвестный эффект при гибели. Камера может его не сдержать. Проверьте животное перед забоем.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — неизвестный эффект при гибели. Забой может быть опасен даже в бронированной камере.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>Бронированная камера удержит взрыв внутри. От него не будет урона и пожара.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>Взрыв произойдёт в самой бойне. Ей понадобится ремонт. Соседние здания и животные могут пострадать.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>Камера удержит токсичный газ внутри.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Токсичный газ распространится вокруг бойни.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>Могут выпасть дополнительные предметы с вероятностью, заданной модом.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>При гибели животного могут появиться новые существа.</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>Этот эффект может уничтожить тело. Бойня может не выдать тушу.</RFE.Slaughter.NoBodyTip>
+</LanguageData>

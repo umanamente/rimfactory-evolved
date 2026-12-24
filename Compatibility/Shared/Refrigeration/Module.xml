@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Shared.Refrigeration">
+  <Load Version="v1.7" Ordinal="12" Folder="Compatibility/Fridges" IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

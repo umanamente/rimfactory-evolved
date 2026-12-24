@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a4d7ee" />
+      <stop offset="1" stop-color="#315b88" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#97b86a" />
+      <stop offset="1" stop-color="#456732" />
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffce7" />
+      <stop offset="1" stop-color="#c6c8aa" />
+    </linearGradient>
+    <linearGradient id="brown" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e3b76d" />
+      <stop offset="1" stop-color="#9d642e" />
+    </linearGradient>
+  </defs>
+  <rect x="3" y="22" width="94" height="56" rx="10" fill="url(#brown)" stroke="#271e18" stroke-width="4" />
+  <rect x="8" y="27" width="40" height="46" rx="6" fill="url(#leaf)" stroke="#27362d" stroke-width="2.5" />
+  <rect x="52" y="27" width="40" height="46" rx="6" fill="url(#blue)" stroke="#27362d" stroke-width="2.5" />
+  <g transform="translate(10 31) scale(.36)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 68L73 13M68 68L27 13" stroke="#172126" stroke-width="13" />
+      <path d="M32 68L73 13M68 68L27 13" stroke="#fff6db" stroke-width="8" />
+      <ellipse cx="27" cy="74" rx="13" ry="16" transform="rotate(26 27 74)" stroke="#172126" stroke-width="13" />
+      <ellipse cx="27" cy="74" rx="13" ry="16" transform="rotate(26 27 74)" stroke="#fff6db" stroke-width="7.5" />
+      <ellipse cx="73" cy="74" rx="13" ry="16" transform="rotate(-26 73 74)" stroke="#172126" stroke-width="13" />
+      <ellipse cx="73" cy="74" rx="13" ry="16" transform="rotate(-26 73 74)" stroke="#fff6db" stroke-width="7.5" />
+      <circle cx="50" cy="44" r="5" fill="#fff6db" stroke="#172126" stroke-width="3" />
+    </g>
+  </g>
+  <g transform="translate(54 31) scale(.36)">
+    <path d="M50 9C44 24 22 46 22 63C22 79 34 90 50 90S78 79 78 63C78 46 56 24 50 9Z" fill="url(#cream)" stroke="#203940" stroke-width="5" stroke-linejoin="round" />
+    <path d="M37 58Q32 68 39 75" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

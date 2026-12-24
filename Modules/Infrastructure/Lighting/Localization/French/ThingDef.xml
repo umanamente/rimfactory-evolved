@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>spot au sol</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Une lampe électrique qui éclaire une zone.\nCette lampe fonctionne à l’intérieur et à l’extérieur.\nDisponible en variantes colorées si vous avez effectué la recherche des lumières colorées.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>lampe industrielle</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Une lampe électrique puissante qui éclaire une large zone.\nElle illumine un vaste espace, à l’intérieur comme à l’extérieur, pour éclairer votre hall de production.\nVous pouvez changer sa couleur si vous avez recherché les lumières colorées.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>lampe murale solaire avancée</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Une lampe murale industrielle qui éclaire une zone suffisamment intensément pour faire pousser des cultures, mais consomme une énorme quantité d’énergie. Elle s’éteint automatiquement la nuit.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>lampe murale avancée</PRF_WallLight.label>
+  <PRF_WallLight.description>Une lampe murale électrique qui éclaire une zone. Les gens ont besoin de lumière pour se déplacer et travailler à pleine vitesse.\n\nCes lampes sont différentes des autres lampes murales, elles sont multisidées et atlases pour s’adapter aux différents murs.\nIdéales pour les petites pièces ou d’autres espaces très serrés.\nVous pouvez changer sa couleur si vous avez recherché les lumières colorées.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Éteint pendant la période de repos des plantes</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

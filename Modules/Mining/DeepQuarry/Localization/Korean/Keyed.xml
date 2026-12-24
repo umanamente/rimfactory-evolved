@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkIII_HelpText>무작위 희귀 광물을 정기적으로 채굴합니다. 일반적인 바위 덩어리를 만들거나 곤충 군락을 불러오지 않습니다. 모드의 광물도 포함되며 모드 추가 암석이 나오면 호환 패치가 필요할 수 있습니다.</PRF_DeepQuarry_mkIII_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>평균 3시간마다 무작위 자원을 채굴합니다. 흔한 자원이 더 자주 나오며 곤충 군락을 불러올 수 있습니다.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>평균 8시간마다 무작위 자원을 채굴합니다. 흔한 자원이 더 자주 나오며 곤충 군락을 불러올 수 있습니다.</PRF_DeepQuarry_mkI_HelpText>
+  <DeepQuarry_TotalSoFar>지금까지 채굴한 암석: {0}</DeepQuarry_TotalSoFar></LanguageData>

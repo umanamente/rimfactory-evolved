@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.ThornyMemorialTitle>El Pegaso de Thornsworth</PRF.ThornyMemorialTitle>
+  <PRF.ThornyMemorialDesc>Este Pegaso parece estar cagando magdalenas. Es la última obra del gran artista y programador Thornsworth, que creó mientras perdía la vista. El Pegaso está rodeado de una comunidad de amigos felices.\n\nDescansa en paz, Thornsworth, 19 de septiembre de 2020.\n\nTe echaremos de menos.</PRF.ThornyMemorialDesc>
+  <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
+
+  <RFE.Collection.Tab>Colección</RFE.Collection.Tab>
+  <RFE.Collection.Title>Colección Thornsworth</RFE.Collection.Title>
+  <RFE.Collection.Legendary>Escultura legendaria</RFE.Collection.Legendary>
+  <RFE.Collection.Created>{0} ha creado una escultura única, “{1}”. Es la única de su tipo en el mundo.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Lee su historia y completa la colección. Encarga más esculturas grandes a la máquina. Cada obra maestra puede convertirse en una nueva pieza de la serie.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>¡Has completado la colección! Lee la historia de la última escultura. Puedes volver a leer cada historia en la pestaña {0} del arte máquina.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} creó esta escultura. Nunca hará otra igual.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Creadas {0} de {1} · {2} restantes</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Creadas {0} de {1} · Colección completa</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Aún no hecho</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Las esculturas conmemorativas aparecerán aquí. Encarga una escultura grande a la máquina artística de Thornsworth. Cada obra maestra puede convertirse en una escultura legendaria única.</RFE.Collection.Empty>
+  <RFE.Collection.Jump>Ir a la escultura</RFE.Collection.Jump>
+  <RFE.Collection.Series>Colección {0}</RFE.Collection.Series>
+  <RFE.Collection.Total>Total {0} de {1}</RFE.Collection.Total>
+  <RFE.Collection.Page>Página {0} de {1}</RFE.Collection.Page>
+  <RFE.Collection.EmptySeries>Las esculturas únicas aparecerán aquí. Encarga una escultura grande a la máquina artística de Thornsworth. Cada obra maestra puede convertirse en una escultura legendaria única.</RFE.Collection.EmptySeries>
+
+  <RFE.Memorial.Printer.Title>Impresión 3D</RFE.Memorial.Printer.Title>
+  <!-- Translators: The grey dust alludes to the grey goo scenario. Preserve the overnight doubling and the understated clue. See the detailed English source comment. -->
+  <RFE.Memorial.Printer.Description>La máquina artística de Thornsworth imprimió una copia en miniatura de sí misma. Al anochecer se había acumulado un poco de polvo gris en la base de impresión de la copia. A la mañana siguiente había el doble.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+  <RFE.Memorial.InfinityBelt.Title>Una vuelta más</RFE.Memorial.InfinityBelt.Title>
+  <RFE.Memorial.InfinityBelt.Description>Una cinta transportadora dibuja el símbolo del infinito. Un pequeño cubo reposa en la curva más cercana. Para volver a este punto, pasará dos veces por el centro del ocho, una vez por encima de la cinta y otra por debajo.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+  <RFE.Memorial.Handover.Title>De mano en mano</RFE.Memorial.Handover.Title>
+  <RFE.Memorial.Handover.Description>Dos brazos mecánicos sostienen por las esquinas una placa con los planos de una cinta transportadora. Uno ya ha asumido su peso. El otro aún no la ha soltado.\n\nTras la muerte de Thornsworth, sus compañeros siguieron trabajando en Project RimFactory Revived. En diciembre de 2020 publicaron una actualización con las cintas transportadoras y los distribuidores que había dibujado.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.SharedPlan.Title>Un plano compartido</RFE.Memorial.SharedPlan.Title>
+  <RFE.Memorial.SharedPlan.Description>Tres colonos se inclinan sobre el dibujo de una cinta transportadora. En las notas al margen se distinguen fácilmente tres caligrafías. En la suave curva de la cinta es imposible saber dónde una mano dejó el trazo y otra lo retomó.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+  <RFE.Memorial.Pegasus.Title>Pegaso</RFE.Memorial.Pegasus.Title>
+  <RFE.Memorial.Pegasus.Description>Un pequeño Pegaso se encabrita con la cabeza en alto. La estatua parece salida de una impresora 3D. Unas líneas finas y uniformes en el cuello y los flancos permiten contar las capas.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
+  <RFE.Memorial.AncientConveyor.Title>Cinta transportadora antigua</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Description>En la estela se ha tallado una cinta transportadora antigua. En la base, la cinta gira y sus placas se abren como un abanico. El diseño cayó en desuso hace tiempo, pero sentó las bases de los clasificadores y alimentadores de piezas modernos.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
+  <RFE.Memorial.PegasusWing.Title>El ala de Pegaso</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>La cabeza, el pecho y las patas delanteras de un Pegaso que alza el vuelo emergen de la losa de piedra. En la base, los mechones de su cola se entrelazan con el motivo tallado. Las largas plumas de un ala desplegada forman el borde superior de la estela.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+  <RFE.Memorial.Splitter.Title>Distribuidor</RFE.Memorial.Splitter.Title>
+  <RFE.Memorial.Splitter.Description>Una sola cinta transportadora se eleva desde el pie de la estela hasta la carcasa de un distribuidor. De ella surgen dos cintas que se separan en suaves curvas. Ambas reproducen el patrón escalonado de los eslabones de la primera cinta.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+</LanguageData>

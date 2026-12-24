@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ItemPuller -->
+  <!-- Translators: "Toggle pulling" – button label to enable or disable the item puller’s operation. -->
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Toggle pulling</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <!-- Translators: Message shown when a puller is inactive until the player toggles it on. Reference:
+       Building_ItemPuller.cs. -->
+  <PRF.NeedToTurnOnPuller>Puller is inactive until toggled on.</PRF.NeedToTurnOnPuller>
+  <!-- Translators: Description for the puller toggle button, indicating it switches the machine between active
+       and inactive states. -->
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Switch the operating status on/off.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <!-- Translators: "Switch output side" – label for the action that changes which side of the puller receives
+       items. Reference: Building_ItemPuller.cs. -->
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Switch output side.</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <!-- Translators: Tooltip for switching the puller’s output side; identical to the label. Reference:
+       Building_ItemPuller.cs. -->
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Switch output side.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <!-- Translators: "Pull forbidden" – option allowing the puller to retrieve items marked as forbidden. -->
+  <PRF.Puller.TakeForbiddenItems>Pull forbidden</PRF.Puller.TakeForbiddenItems>
+  <!-- Translators: Button setting: allows puller to collect forbidden items and automatically unforbid them;
+       per-puller toggle. -->
+  <PRF.Puller.TakeForbiddenItemsDesc>If set, this puller will also take forbidden items. This will automatically unforbid all items taken by the puller. This is a per-puller setting.</PRF.Puller.TakeForbiddenItemsDesc>
+  <!-- Translators: Checkbox: limits puller to one item at a time instead of whole stacks; per-puller option. -->
+  <PRF.Puller.takeSingleItemsHmm>Take single item at a time</PRF.Puller.takeSingleItemsHmm>
+  <!-- Translators: Describes the single‑item behavior of the puller, noting it pulls entire stacks otherwise;
+       per‑puller setting. -->
+  <PRF.Puller.takeSingleItemsDesc>If set, this puller will only take a single item at a time. Otherwise, it pulls entire stacks of items at once! This is a per-puller setting.</PRF.Puller.takeSingleItemsDesc>
+  <!-- FilterTab(puller) -->
+  <!-- Translators: Tab label in puller output filter dialog – shows storage options for items to be pulled out. -->
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Storage</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <!-- Translators: Tooltip explaining that the filter determines which items the puller will extract from its
+       source. -->
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Set filter for what item to be pulled out.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <!-- Translators: Label on a button used to copy filter settings from another puller instance. -->
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+
+  <!-- Translators: Description of a simple puller: slower than newer models, pulls from various sources,
+       requires activation, can be filtered for advanced logic, and will not output if destination blocks it or
+       walls are present. White cells indicate input range; yellow cell indicates output. -->
+  <PRF_SimplePuller_I_HelpText>A simple item puller, slower than later versions.\nIt can pull from belts, crates, DSU, stockpile zones, shelves, and smart hoppers. Is toggled off by default and requires being activated in order to function. Not required to terminate a belt into storage, but can help with more advanced logic. To get better control, set filters and settings. By default, pullers will not output if the item is not allowed in at the target destination or if the output is blocked by a wall or another item.\n\nThe white cells represent the input range, and the yellow cell represents the output.</PRF_SimplePuller_I_HelpText>
+  <!-- Translators: Explanation that a growzone puller behaves like a standard puller but collects items from
+       adjacent growzones, enabling pickup of harvested plants before hauling. -->
+  <PRF_GrowzonePuller_I_HelpText>A growzone puller works like any other puller, but instead of drawing from a stockpile zone, it will collect any items on the floor in an adjacent growzone. This allows it to pick up harvested plants that haven't been hauled yet.</PRF_GrowzonePuller_I_HelpText>
+
+  <!-- Translators: Brief note that Mk.II pullers offer advanced options compared to earlier models. -->
+  <PRF_SimplePuller_II_HelpText>The latest-generation Mk.II pullers with advanced options.</PRF_SimplePuller_II_HelpText>
+  <!-- Translators: Indicates this is the walled variant of the Mk.II puller, implying it can be placed against
+       walls without affecting operation. -->
+  <PRF_SimplePuller_II_Wall_HelpText>This is the walled version of the Mk.II puller.</PRF_SimplePuller_II_Wall_HelpText>
+  <!-- Translators: Describes an angled (90‑degree) puller with white input cells and yellow output cell;
+       direction can be changed post-placement and may suit specific layout needs. -->
+  <PRF_SimplePuller_II_Side_HelpText>An angled puller that works at 90-degree angles. Has similar features to the standard puller, with white cells as input and yellow cells as output. The direction can be changed after placing. Might be useful in some cases.</PRF_SimplePuller_II_Side_HelpText>
+  <!-- Translators: Shows that an input cell for a machine must touch a growing zone; used during construction
+       placement checks. Reference: PlaceWorker_GrowZonePuller.cs. -->
+  <PRF_PlaceWorker_GrowZonePuller>Input cell must touch a growing zone.</PRF_PlaceWorker_GrowZonePuller>
+  <!-- Translators: Item extraction from stock/storage into logistics, use compact option labels. Extraction
+       means taking objects out of storage, different from mining. -->
+  <!-- Translators: Title of the extraction window shown when a puller is selected. Reference:
+       ExtractionCommand.cs. -->
+  <RFE_Extraction_Title>Extraction</RFE_Extraction_Title>
+  <!-- Translators: Tooltip explaining that the extraction panel lets you choose quantity, forbidden items and
+       applies changes immediately. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Tip>Open extraction controls. Choose whether to extract, how much to take at once and whether to take forbidden items. Changes apply to the selected pullers immediately.</RFE_Extraction_Tip>
+  <!-- Translators: Label for the operation row in the extraction UI, indicating whether the machine is active.
+       Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Work>Operation</RFE_Extraction_Work>
+  <!-- Translators: Header for the portion selection row, describing how many items to take at once. Reference:
+       ExtractionCommand.cs. -->
+  <RFE_Extraction_Portion>At a time</RFE_Extraction_Portion>
+  <!-- Translators: Header for the forbidden‑items toggle row, controlling whether restricted items are
+       extracted. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Forbidden>Forbidden items</RFE_Extraction_Forbidden>
+  <!-- Translators: Text on the button that disables the puller’s extraction function. Reference:
+       ExtractionCommand.cs. -->
+  <RFE_Extraction_Off>Off</RFE_Extraction_Off>
+  <!-- Translators: Text on the button that enables the puller’s extraction function. Reference:
+       ExtractionCommand.cs. -->
+  <RFE_Extraction_On>On</RFE_Extraction_On>
+  <!-- Translators: Option to extract a single item from a stack. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Single>One item</RFE_Extraction_Single>
+  <!-- Translators: Option to extract an entire stack of items at once. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Stack>Whole stack</RFE_Extraction_Stack>
+  <!-- Translators: Option to skip extracting forbidden items when pulling. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Skip>Skip</RFE_Extraction_Skip>
+  <!-- Translators: Option to take forbidden items during extraction. Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Take>Take</RFE_Extraction_Take>
+  <!-- Translators: Label shown when multiple pullers share the same setting; indicates mixed configuration.
+       Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Mixed>Mixed</RFE_Extraction_Mixed>
+  <!-- Translators: Dynamic label showing how many machines out of a group are active, e.g., "3 of 5 on";
+       placeholders {0} is the number of active machines and {1} is the total machine count. Reference:
+       ExtractionCommand.cs. -->
+  <RFE_Extraction_MixedWork>{0} of {1} on</RFE_Extraction_MixedWork>
+  <!-- Translators: Note that any delivered items will automatically be marked as allowed (unforbidden).
+       Reference: ExtractionCommand.cs. -->
+  <RFE_Extraction_Unforbid>Delivered items become unforbidden.</RFE_Extraction_Unforbid>
+
+  <!-- Translators: Belt route drag/adjustment, map overlays and selection commands. Straight/turn/reverse
+       describe conveyor path geometry, not travel plans. -->
+  <!-- Translators: Title of the belt routing window; shown when selecting a splitter or arm. Reference:
+       RouteCommand.cs, RouteDrawing.cs. -->
+  <RFE_Route_Title>Route</RFE_Route_Title>
+  <!-- Translators: Label used when multiple arms are involved in a route configuration. Reference:
+       RouteCommand.cs, SplitterRouteCommand.cs. -->
+  <RFE_Route_MixedTitle>Arms</RFE_Route_MixedTitle>
+  <!-- Translators: Tooltip explaining how left‑ and right‑clicks set output/input cells during route editing.
+       Reference: RouteCommand.cs, SplitterRouteCommand.cs. -->
+  <RFE_Route_Tip>Left click sets output, right click sets input. In left-click-only mode choose input first, then output. Each click takes effect immediately.</RFE_Route_Tip>
+  <!-- Translators: Message displayed when a chosen side cannot be used for the current routing action.
+       Reference: RouteCommand.cs, RouteDrawing.cs. -->
+  <RFE_Route_Unavailable>That side cannot be used for this action.</RFE_Route_Unavailable>
+  <!-- Translators: Instruction shown after selecting an input cell, prompting the user to choose where items
+       should drop off. Reference: RouteCommand.cs, RouteDrawing.cs. -->
+  <RFE_Route_Finish>Step 2. Choose the drop-off cell</RFE_Route_Finish>
+  <!-- Translators: Status indicating that arms have been successfully matched to their designated ports during
+       route setup. Reference: RouteCommand.cs. -->
+  <RFE_Route_Matched>Arms matched to ports</RFE_Route_Matched>
+  <!-- Translators: Status showing that routes have been reversed automatically or manually. Reference:
+       RouteCommand.cs. -->
+  <RFE_Route_Reversed>Routes reversed</RFE_Route_Reversed>
+  <!-- Translators: Status meaning no changes were made to the current routing configuration. Reference:
+       RouteCommand.cs. -->
+  <RFE_Route_NoChange>No changes</RFE_Route_NoChange>
+  <!-- Translators: Label for a cell that is available for use in a splitter route. Reference:
+       SplitterRouteDrawing.cs. -->
+  <RFE_Route_Floor>Available cell</RFE_Route_Floor>
+  <!-- Translators: Descriptor for a conveyor belt segment within a route diagram. -->
+  <RFE_Route_Belt>Conveyor belt</RFE_Route_Belt>
+  <!-- Translators: Descriptor for a storage location used as part of a route. -->
+  <RFE_Route_Storage>Storage</RFE_Route_Storage>
+  <!-- Translators: Annotation on an output port, indicating where the arm should pick up items. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Source>Output port — pick up here</RFE_Route_Source>
+  <!-- Translators: Annotation on an input port, indicating where the arm should drop off items. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Sink>Input port — drop off here</RFE_Route_Sink>
+  <!-- Translators: Label marking a cell that is blocked and cannot be routed through. -->
+  <RFE_Route_Wall>Cell blocked</RFE_Route_Wall>
+  <!-- Translators: Warning shown when a port lacks power or storage linkage required for routing. -->
+  <RFE_Route_Offline>Check port power and storage link.</RFE_Route_Offline>
+  <!-- Translators: Message stating that pushers are incompatible with arms in this context. -->
+  <RFE_Route_Pusher>Pushers cannot be used by an arm.</RFE_Route_Pusher>
+  <!-- Translators: Indicator that the selected cell lies outside the map bounds. -->
+  <RFE_Route_Edge>Outside the map</RFE_Route_Edge>
+  <!-- Translators: Label used to denote an input action (take) within a route diagram. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Take>Input</RFE_Route_Take>
+  <!-- Translators: Label used to denote an output action (put) within a route diagram. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Put>Output</RFE_Route_Put>
+  <!-- Translators: Button label for selecting all routes or plans in the routing window. Reference:
+       RouteDrawing.cs, SplitterRouteDrawing.cs. -->
+  <RFE_Route_All>All</RFE_Route_All>
+  <!-- Translators: Button label indicating that both left and right clicks are active during route editing.
+       Reference: RouteDrawing.cs. -->
+  <RFE_Route_Dual>Left + right clicks</RFE_Route_Dual>
+  <!-- Translators: Button label indicating that only left‑click actions are enabled during route editing.
+       Reference: RouteDrawing.cs. -->
+  <RFE_Route_Steps>Left click only</RFE_Route_Steps>
+  <!-- Translators: Text shown near the mouse cursor to indicate a right‑mouse button action (RMB). Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_RMB>Right</RFE_Route_RMB>
+  <!-- Translators: Text shown near the mouse cursor to indicate a left‑mouse button action (LMB). Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_LMB>Left</RFE_Route_LMB>
+  <!-- Translators: Button label for picking up items during route drawing. Reference: RouteDrawing.cs. -->
+  <RFE_Route_Grab>Pick up</RFE_Route_Grab>
+  <!-- Translators: Button label for dropping off items during route drawing. Reference: RouteDrawing.cs. -->
+  <RFE_Route_Drop>Drop off</RFE_Route_Drop>
+  <!-- Translators: Instruction shown when the next left mouse click will assign a route segment. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_LeftAssign>Next left click</RFE_Route_LeftAssign>
+  <!-- Translators: Label indicating that multiple item types are involved in the current step; shows 'Take' or
+       'Put' and either a single name or 'Mixed'. Reference: RouteDrawing.cs. -->
+  <RFE_Route_Mixed>Mixed</RFE_Route_Mixed>
+  <!-- Translators: Button to swap input and output ends of a selected route segment, enabled only when possible.
+       Reference: RouteDrawing.cs. -->
+  <RFE_Route_Swap>Swap ends</RFE_Route_Swap>
+  <!-- Translators: Tooltip explaining that swapping connects the opposite ports where feasible. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_SwapHint>Swap input and output where possible.</RFE_Route_SwapHint>
+  <!-- Translators: Visual marker indicating that the current route configuration is recommended; accompanied by
+       an auto‑match button. Reference: RouteDrawing.cs. -->
+  <RFE_Route_Recommended>Recommended</RFE_Route_Recommended>
+  <!-- Translators: Auto‑match button label that attempts to align ports automatically. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Auto>Match ports</RFE_Route_Auto>
+  <!-- Translators: Tooltip for the auto‑match button, noting it only matches unambiguous ports. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_AutoHint>Match only unambiguous ports.</RFE_Route_AutoHint>
+  <!-- Translators: Contextual hint explaining that the map view shows a single arm while the diagram represents
+       the whole group. Reference: RouteDrawing.cs, SplitterRouteDrawing.cs. -->
+  <RFE_Route_Scope>Map for one arm, diagram for the group.</RFE_Route_Scope>
+  <!-- Translators: Instruction telling users to use the 'All' option to edit the entire group of arms.
+       Reference: RouteDrawing.cs. -->
+  <RFE_Route_Focus>Use All to edit the whole group.</RFE_Route_Focus>
+  <!-- Translators: Tooltip encouraging clicking a cell to immediately change the route. Reference:
+       RouteDrawing.cs. -->
+  <RFE_Route_Hint>Click a cell to change the route immediately.</RFE_Route_Hint>
+  <!-- Translators: Message displayed when left‑mouse‑only mode is active, reminding the user to use the left
+       button. Reference: RouteDrawing.cs. -->
+  <RFE_Route_LeftOnly>Use the left mouse button in this mode.</RFE_Route_LeftOnly>
+  <!-- Translators: Notice that a selected cell is shared by multiple arms; prompts selecting an arm by its
+       number. Reference: RouteDrawing.cs. -->
+  <RFE_Route_Shared>Shared cell. Select an arm by number.</RFE_Route_Shared>
+  <!-- Translators: Instruction for choosing the group drop‑off point on the diagram when batch selection
+       mismatches. Reference: RouteCommand.cs, RouteDrawing.cs. -->
+  <RFE_Route_UseDiagram>Pick the group drop-off on the diagram.</RFE_Route_UseDiagram>
+  <!-- Translators: Warning that the currently selected route must be finished before proceeding to another.
+       Reference: RouteDrawing.cs. -->
+  <RFE_Route_Stay>Finish the selected route first.</RFE_Route_Stay>
+  <!-- Translators: Status message indicating that one or more arms have been updated; shows how many changed out
+       of the total. Reference: RouteCommand.cs. -->
+  <RFE_Route_Updated>Arms changed</RFE_Route_Updated>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.RimFactory.Drones">
+  <Map From="Data/Patches/WarDroneStation.xml" To="Compatibility/Drones/Patches/WarDroneStation.xml" />
+  <Load Version="v1.7" Ordinal="8" Folder="Compatibility/Drones" IfModActive="spdskatr.projectrimfactory.drones" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

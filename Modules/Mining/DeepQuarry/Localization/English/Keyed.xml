@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--================================ Miners ==============================-->
+  <!-- Translators: Help text for a Mk.I deep quarry drill: produces random resources roughly every 8 hours,
+       prefers common items, may attract infestations. -->
+  <PRF_DeepQuarry_mkI_HelpText>Produces a random resource about every 8 hours. Common resources are more likely. May attract insectoid infestations.</PRF_DeepQuarry_mkI_HelpText>
+  <!-- Translators: Help text for a Mk.II deep quarry drill: faster production (~3 hours), same resource bias and
+       infestation risk. -->
+  <PRF_DeepQuarry_mkII_HelpText>Produces a random resource about every 3 hours. Common resources are more likely. May attract insectoid infestations.</PRF_DeepQuarry_mkII_HelpText>
+  <!-- Translators: Help text for a Mk.III deep quarry drill (pulse drill Mk.II): regular random resource output
+       without rock chunks or infestations; notes mod interactions with rock chunk generation. -->
+  <PRF_DeepQuarry_mkIII_HelpText>The tier 3 pulse drill Mk.II will automatically produce random resources for you on a regular basis, but it will not produce rock chunks or cause infestations, meaning that the return in valuable materials is much higher.\n\nMods that add additional materials are automatically included, but there's no way to tell if a mod is adding more rock chunks. If this drill is producing rock chunks, the mod in question will require a patch.</PRF_DeepQuarry_mkIII_HelpText>
+  <!-- Translators: Status line in the deep quarry building reporting the cumulative number of rocks mined so
+       far; placeholder {0} is the total count. Reference: Building_DeepQuarry.cs. -->
+  <DeepQuarry_TotalSoFar>Total number of rocks mined so far: {0}</DeepQuarry_TotalSoFar></LanguageData>

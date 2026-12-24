@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper_HelpText>Умный бункер притягивает соседние предметы на себя. Если вы разместите его рядом с ассемблером, не забудьте включить опцию «разрешить запрещенное» для ассемблера.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Установите мин/макс значения</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>Использовать минимальное значение?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>Использовать максимальное значение?</SmartHopper_Maximum_Label>
+  <SmartHopper_MaximumKeyword>Максимум</SmartHopper_MaximumKeyword>
+  <SmartHopper_MinimumKeyword>Минимум</SmartHopper_MinimumKeyword>
+  <SmartHopper_Minimum>Текущий минимальный лимит: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Текущий максимальный лимит: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Когда включено, порт ввода-вывода вернет выведенный предмет в грузовую платформу, если предмет имеет размер меньше X. Он также будет принимать предметы только в том случае, если количество предметов на складе превышает минимальное.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Когда включено, порт ввода-вывода прекратит принимать предметы, если стак заполнен, или размер стака больше или равен X.</SmartHopper_Maximum_UseTooltip>
+  <PRF.SmartHopper.ITab.AllowBelt>Конвейеры</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowForbidden>Брать запрещённые предметы</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowGround>Земля</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Зоны хранения</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Хранилища</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.Description>Настройки подбора:</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.Name>Подбор</PRF.SmartHopper.ITab.Name>
+  <SmartHopper_PickupFromGround>Подбирать с земли</SmartHopper_PickupFromGround>
+</LanguageData>

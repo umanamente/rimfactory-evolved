@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="all" />
+    <AssemblyMetadata Include="ModRoot" Value="$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../../artifacts/package/RimFactoryEvolved'))" />
+    <AssemblyMetadata Include="SourceRoot" Value="$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../..'))" />
+    <ProjectReference Include="../../../Build/ProjectRimFactory.csproj" ReferenceOutputAssembly="false" Private="false" />
+    <ProjectReference Include="../../../Build/Packager/Packager.csproj" />
+    <Compile Include="../../../Build/Packager/Tests/PackagerTests.cs" />
+    <Compile Include="../../Framework/Protocols/RunProtocol.cs" Link="RunProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/FilmProtocol.cs" Link="FilmProtocol.cs" />
+    <Compile Include="../Compatibility/Contract.cs" Link="Contract.cs" />
+    <Compile Include="../../Runner/Matrix.cs" Link="Matrix.cs" />
+    <Compile Include="../../Runner/KnownRegressions.cs" Link="KnownRegressions.cs" />
+    <Compile Include="../Interface/Display.cs" Link="Display.cs" />
+    <Compile Include="../../Runner/FrameCheck.cs" Link="FrameCheck.cs" />
+    <Compile Include="../../Runner/VideoFrames.cs" Link="VideoFrames.cs" />
+    <Compile Include="../../Runner/MediaCheck.cs" Link="MediaCheck.cs" />
+    <Compile Include="../../Runner/CatalogAudit.cs" Link="CatalogAudit.cs" />
+    <Compile Include="../../Runner/DeviceCatalog.cs" Link="DeviceCatalog.cs" />
+    <Compile Include="../../Runner/XmlDescriptionFields.cs" Link="XmlDescriptionFields.cs" />
+    <Compile Include="../../../Core/Framework/Utilities/DescriptionValues.cs" Link="DescriptionValues.cs" />
+    <Compile Include="../../../Core/Framework/Utilities/MachineNumbers.cs" Link="MachineNumbers.cs" />
+    <Compile Include="../../Runner/DocsAudit.cs" Link="DocsAudit.cs" />
+    <Compile Include="../../Runner/UiRegressions.cs" Link="UiRegressions.cs" />
+    <Compile Include="../Migration/Migration.cs" Link="Migration.cs" />
+    <Compile Include="../../Framework/Protocols/LogisticsProtocol.cs" Link="LogisticsProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/RestartProtocol.cs" Link="RestartProtocol.cs" />
+    <Compile Include="../../Framework/Protocols/PairProtocol.cs" Link="PairProtocol.cs" />
+    <Compile Include="../../Runner/PairVerdict.cs" Link="PairVerdict.cs" />
+    <Compile Include="../../Runner/RestartVerdict.cs" Link="RestartVerdict.cs" />
+    <Compile Include="../../Runner/Verdict.cs" Link="Verdict.cs" />
+    <Compile Include="../../../Modules/Logistics/Shared/Code/Logic/TransitMotion.cs" Link="TransitMotion.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Code/Construction/BeltStroke.cs" Link="BeltStroke.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Code/Logic/FuzzySearch.cs" Link="FuzzySearch.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Code/UI/StockLayout.cs" Link="StockLayout.cs" />
+    <Compile Include="../../../Modules/Storage/Crates/Code/CrateChalkLayout.cs" Link="CrateChalkLayout.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Code/Logic/StorageAppearance.cs" Link="StorageAppearance.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Code/Logic/PortCooling.cs" Link="PortCooling.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Code/Logic/PortMotion.cs" Link="PortMotion.cs" />
+    <Compile Include="../../../Core/Graphics/Code/SpriteRows.cs" Link="SpriteRows.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Code/Logic/StorageIOMode.cs" Link="StorageIOMode.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Code/UI/PortOptions.cs" Link="PortOptions.cs" />
+    <Compile Include="../../../Modules/Drones/Code/Flight/DroneFlight.cs" Link="DroneFlight.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Code/Logic/ShearMotion.cs" Link="ShearMotion.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Code/Logic/FarmCycle.cs" Link="FarmCycle.cs" />
+    <Compile Include="../../../Modules/Drones/Code/Logic/SlingHistory.cs" Link="SlingHistory.cs" />
+    <Compile Include="../../../Modules/Mining/Drills/Code/DrillSignal.cs" Link="DrillSignal.cs" />
+    <Compile Include="../../../Modules/Industry/Shared/Code/Logic/MachineMotion.cs" Link="MachineMotion.cs" />
+    <Compile Include="../../../Modules/Industry/StoneWorks/Code/StonePalette.cs" Link="StonePalette.cs" />
+    <Compile Include="../../../Compatibility/Mods/RTFuse/Code/BreakerMotion.cs" Link="BreakerMotion.cs" />
+    <Compile Include="../../../Modules/Production/Assemblers/Code/Logic/AssemblerSignal.cs" Link="AssemblerSignal.cs" />
+    <Compile Include="../../../Modules/Production/Assemblers/Code/Logic/QuantumProduction.cs" Link="QuantumProduction.cs" />
+    <Compile Include="../../../Modules/Food/Cooking/Code/CookerTiming.cs" Link="CookerTiming.cs" />
+    <Compile Include="../../../Modules/Food/Preparation/Code/GrinderMotion.cs" Link="GrinderMotion.cs" />
+    <Compile Include="../../../Modules/Industry/Furnaces/Code/FurnaceCycle.cs" Link="FurnaceCycle.cs" />
+    <Compile Include="../../../Modules/Food/Fermentation/Code/FermenterState.cs" Link="FermenterState.cs" />
+    <Compile Include="../../../Modules/Food/Preparation/Code/PrepperCycle.cs" Link="PrepperCycle.cs" />
+    <Compile Include="../../../Modules/Food/Cooking/Code/CookerGlass.cs" Link="CookerGlass.cs" />
+    <Compile Include="../../../Core/Machines/Reservations/StockReservations.cs" Link="StockReservations.cs" />
+    <Compile Include="../../../Core/UI/Controls/PickupMessage.cs" Link="PickupMessage.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Materials/Code/MaterialsXml.cs" Link="MaterialsXml.cs" />
+    <Compile Include="../../../Core/UI/Signals/MachineSignal.cs" Link="MachineSignal.cs" />
+    <Compile Include="../../../Core/UI/Signals/SignalPanel.cs" Link="SignalPanel.cs" />
+    <Compile Include="../../../Modules/Memorials/Code/MemorialProgress.cs" Link="MemorialProgress.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Revived/Code/RevivedCompatibility.cs" Link="RevivedCompatibility.cs" />
+    <Compile Include="../../../Core/Bootstrap/CoreProvider.cs" Link="CoreProvider.cs" />
+    <Compile Include="../../../Core/Machines/Output/OutputEdge.cs" Link="OutputEdge.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Conflict/Code/SwitchPlan.cs" Link="SwitchPlan.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Conflict/Code/ModProfile.cs" Link="ModProfile.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonEconomy.cs" Link="WagonEconomy.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonPath.cs" Link="WagonPath.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonDrive.cs" Link="WagonDrive.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonFreeDrive.cs" Link="WagonFreeDrive.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonPlanner.cs" Link="WagonPlanner.cs" />
+  </ItemGroup>
+  <Target Name="PrepareTestPackage" BeforeTargets="VSTest;CoreCompile" Condition="'$(DesignTimeBuild)' != 'true' And '$(PreparedPackage)' != 'true'">
+    <MSBuild Projects="../../../Build/ProjectRimFactory.csproj" Targets="Package" Properties="Configuration=$(Configuration)" />
+  </Target>
+  <ItemGroup Label="Relocated sources">
+    <Compile Include="../../../Modules/Agriculture/Aquaculture/Tests/Unit/AquacultureTests.cs" />
+    <Compile Include="../../../Modules/Production/Assemblers/Tests/Unit/AssemblerDisplayTests.cs" />
+    <Compile Include="../../../Modules/Industry/AtomicReconstructor/Tests/Unit/AtomicReconstructionTranslationTests.cs" />
+    <Compile Include="../../../Modules/Power/Batteries/Tests/Unit/BatteryDefinitionTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Unit/BeltStrokeTests.cs" />
+    <Compile Include="../../../Compatibility/Mods/RTFuse/Tests/Unit/BreakerDisplayTests.cs" />
+    <Compile Include="../../../Compatibility/Mods/RTFuse/Tests/Unit/BreakerReference.cs" />
+    <Compile Include="../../Framework/Unit/CommandTranslationTests.cs" />
+    <Compile Include="../../Framework/Unit/DocsAuditTests.cs" />
+    <Compile Include="../../Framework/Unit/CompatibilityTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Conflict/Tests/Unit/ConflictTests.cs" />
+    <Compile Include="../../../Modules/Food/Cooking/Tests/Unit/CookerTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/CoolingReference.cs" />
+    <Compile Include="../../Framework/Unit/CoreXmlTests.cs" />
+    <Compile Include="../../Framework/Unit/DescriptionValueTests.cs" />
+    <Compile Include="../../../Modules/Storage/Crates/Tests/Unit/CrateChalkTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/Cultivation/Tests/Unit/CultivatorArtTests.cs" />
+    <Compile Include="../../../Modules/Mining/Drills/Tests/Unit/DrillTests.cs" />
+    <Compile Include="../../../Modules/Food/Preparation/Tests/Unit/DriveReference.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Unit/DroneFlightTests.cs" />
+    <Compile Include="../../../Modules/Infrastructure/Floors/Tests/Unit/FactoryFloorTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/FarmCycleTests.cs" />
+    <Compile Include="../../../Modules/Food/Fermentation/Tests/Unit/FermenterTests.cs" />
+    <Compile Include="../../../Modules/Infrastructure/FloorSigns/Tests/Unit/FloorSignTests.cs" />
+    <Compile Include="../../../Modules/Industry/Fueling/Tests/Unit/FuelHoseTests.cs" />
+    <Compile Include="../../../Modules/Industry/Furnaces/Tests/Unit/FurnaceCycleTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Tests/Unit/FuzzySearchTests.cs" />
+    <Compile Include="../../../Modules/Food/Preparation/Tests/Unit/GrinderTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Pullers/Tests/Unit/GrowzonePullerTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/HarvestReference.cs" />
+    <Compile Include="../../../Modules/Industry/Shared/Tests/Unit/IndustryDisplayTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Insanity/Tests/Unit/InsanityResearchTests.cs" />
+    <Compile Include="../../Framework/Unit/InterfaceSuiteTests.cs" />
+    <Compile Include="../../../Modules/Storage/ItemSlides/Tests/Unit/ItemSlideTests.cs" />
+    <Compile Include="../../Framework/Unit/KnownRegressionTests.cs" />
+    <Compile Include="../../Framework/Unit/LocalizationCompletenessTests.cs" />
+    <Compile Include="../../Framework/Unit/LogisticsTests.cs" />
+    <Compile Include="../../Framework/Unit/MachinePairTests.cs" />
+    <Compile Include="../../Framework/Unit/MachineRestartTests.cs" />
+    <Compile Include="../../Framework/Unit/MachineRunnerTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/MachineSignalTests.cs" />
+    <Compile Include="../../../Modules/Production/RoboticMachining/Tests/Unit/MachiningDisplayTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Hoppers/Tests/Unit/MagneticHopperTests.cs" />
+    <Compile Include="../../../Modules/Industry/StoneWorks/Tests/Unit/MasonRecipeTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Materials/Tests/Unit/MaterialsConcreteTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Materials/Tests/Unit/MaterialsFossilTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Materials/Tests/Unit/MaterialsXmlTests.cs" />
+    <Compile Include="../../../Modules/Memorials/Tests/Unit/MemorialArtTests.cs" />
+    <Compile Include="../../Framework/Unit/MigrationTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/MilkingTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Unit/MiniDockTests.cs" />
+    <Compile Include="../../../Modules/Memorials/Tests/Unit/OrdoTextTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/OutputEdgeTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/PickupMessageTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortCoolingTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortDisplayTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortEditTests.cs" />
+    <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortMotionTests.cs" />
+    <Compile Include="../../../Modules/Food/Preparation/Tests/Unit/PrepperTests.cs" />
+    <Compile Include="../../../Modules/Production/Assemblers/Tests/Unit/QuantumProductionTests.cs" />
+    <Compile Include="../../../Modules/Production/RecipeDatabase/Tests/Unit/RecipeTabTranslationTests.cs" />
+    <Compile Include="../../Framework/Unit/RecoveryTests.cs" />
+    <Compile Include="../../../Modules/Infrastructure/ResearchTerminal/Tests/Unit/ResearchTerminalTests.cs" />
+    <Compile Include="../../Framework/Unit/ResourceTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Revived/Tests/Unit/RevivedCompatibilityTests.cs" />
+    <Compile Include="../../../Modules/Production/SAL/Tests/Unit/SalDisplayTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/ShearMotionTests.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Unit/SlingHistoryTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Tests/Unit/StockLayoutTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/StockReservationTests.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageAppearanceTests.cs" />
+    <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageConstructionTests.cs" />
+    <Compile Include="../../../Compatibility/Mods/VanillaCookingExpandedSushi/Tests/Unit/SushiPatchTests.cs" />
+    <Compile Include="../../Framework/Unit/TextureAnalysisTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Unit/TransitTests.cs" />
+    <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/UniversalHarvesterTests.cs" />
+    <Compile Include="../../Framework/Unit/VideoTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonDriveTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonTests.cs" />
+    <Compile Include="../../../Compatibility/RimFactory/Drones/Tests/Unit/WarDroneStationTests.cs" />
+  </ItemGroup>
+</Project>

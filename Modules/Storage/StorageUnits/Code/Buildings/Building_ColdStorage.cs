@@ -1,0 +1,380 @@
+﻿using ProjectRimFactory.Common.HarmonyPatches;
+using ProjectRimFactory.Storage.Editables;
+using ProjectRimFactory.Storage.UI;
+using RimWorld;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using ProjectRimFactory.Common;
+using UnityEngine;
+using Verse;
+
+namespace ProjectRimFactory.Storage
+{
+    [StaticConstructorOnStartup]
+    public abstract class Building_ColdStorage : Building, IRenameable, IHaulDestination, IStoreSettingsParent, ILinkableStorageParent, IThingHolder
+    {
+        private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
+
+        protected ThingOwner<Thing> thingOwner;
+
+        private List<Thing> Items => thingOwner.InnerListForReading;
+
+        private List<Building_StorageUnitIOBase> ports = [];
+
+        public override void Notify_ThingSelected()
+        {
+            base.Notify_ThingSelected();
+            if (Faction == Faction.OfPlayer && Find.Selector.SingleSelectedThing == this &&
+                !StorageConstruction.KeepStorageTab(this))
+                InspectPaneUtility.OpenTab(typeof(ITab_Items));
+        }
+
+        
+        private string uniqueName;
+        //IRenameable
+        public string RenamableLabel
+        {
+            get => uniqueName ?? LabelCapNoCount;
+            set => uniqueName = value;
+        }
+        //IRenameable
+        public string BaseLabel => LabelCapNoCount;
+        //IRenameable
+        public string InspectLabel => LabelCap;
+
+        private StorageSettings settings;
+
+        //Initialized at spawn
+        protected DefModExtension_Crate ModExtensionCrate;
+
+        protected abstract bool CanStoreMoreItems { get; }
+        // The maximum number of item stacks at this.Position:
+        //   One item on each cell and the rest multi-stacked on Position?
+        protected int MaxNumberItemsInternal => (ModExtensionCrate?.limit ?? int.MaxValue)
+                                              - def.Size.Area + 1;
+        public List<Thing> StoredItems => Items;
+        public int StoredItemsCount => Items.Count;
+        public virtual bool CanReceiveIO => true;
+        public virtual bool Powered => true;
+
+        public bool ForbidPawnAccess => ModExtensionCrate?.forbidPawnAccess ?? false;
+
+        IntVec3 IHaulDestination.Position => Position;
+
+        Map IHaulDestination.Map => Map;
+        public bool HaulDestinationEnabled => true;
+
+        bool IStoreSettingsParent.StorageTabVisible => true;
+
+        public bool AdvancedIOAllowed => false;
+
+        public IntVec3 GetPosition => Position;
+
+        public StorageSettings GetSettings => settings;
+
+        public LocalTargetInfo GetTargetInfo => this;
+
+        public bool CanUseIOPort => true;
+
+        private StorageOutputUtil outputUtil;
+
+        public void DeregisterPort(Building_StorageUnitIOBase port)
+        {
+            ports.Remove(port);
+        }
+
+        public void RegisterPort(Building_StorageUnitIOBase port)
+        {
+            ports.Add(port);
+        }
+
+        public override IEnumerable<Gizmo> GetGizmos()
+        {
+            foreach (var g in base.GetGizmos())
+                yield return g;
+            foreach (Gizmo item in StorageSettingsClipboard.CopyPasteGizmosFor(settings))
+            {
+                yield return item;
+            }
+            if (CanUseIOPort && Find.Selector.SingleSelectedThing == this)
+            {
+                yield return new UI.Ports.PortCommand(this);
+                yield break;
+            }
+            yield return new Command_Action
+            {
+                icon = RenameTex,
+                action = () => Find.WindowStack.Add(new Dialog_RenameColdStorage(this)),
+                hotKey = KeyBindingDefOf.Misc1,
+                defaultLabel = "PRFRenameMassStorageUnitLabel".Translate(),
+                defaultDesc = "PRFRenameMassStorageUnitDesc".Translate()
+            };
+        }
+
+        protected virtual string GetUIThingLabel()
+        {
+            return "PRFMassStorageUIThingLabel".Translate(StoredItemsCount);
+        }
+
+        public virtual string GetITabString(int itemsSelected)
+        {
+            return "PRFItemsTabLabel".Translate(StoredItemsCount, itemsSelected);
+        }
+
+        private void RegisterNewItem(Thing newItem)
+        {
+            if (Items.Contains(newItem))
+            {
+                Log.Message($"dup: {newItem}");
+                return;
+            }
+
+            var itemsArr = Items.ToArray();
+            for (var i = 0; i < itemsArr.Length; i++)
+            {
+                var item = itemsArr[i];
+                //CanStackWith is already called by TryAbsorbStack...
+                //Is the Item Check really needed?
+                if (item.def == newItem.def && item.stackCount < item.def.stackLimit
+                    && !StockReservations.Busy(Map, item) && !StockReservations.Busy(Map, newItem))
+                    item.TryAbsorbStack(newItem, true);
+                if (newItem.Destroyed) break;
+            }
+
+            //Add a new stack of a thing
+            if (newItem.Destroyed) return;
+            //Remove current holdingOwner before adding the Item to the Storage
+            newItem.holdingOwner?.Remove(newItem);
+            //TryAdd Could also handle Merging this is disabled for the following reasons
+            //We already handle that above
+            //Our option should be faster
+            thingOwner.TryAdd(newItem, false);
+
+            //What happens if it's full?
+            if (CanStoreMoreItems)
+            {
+                newItem.Position = Position;
+            }
+            if (newItem.Spawned) newItem.DeSpawn();
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Collections.Look(ref ports, "ports", LookMode.Reference);
+            Scribe_Deep.Look(ref thingOwner, "thingowner", this);
+            Scribe_Values.Look(ref uniqueName, "uniqueName");
+            Scribe_Deep.Look(ref settings, "settings", this);
+            ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
+        }
+
+        public override string GetInspectString()
+        {
+            var original = base.GetInspectString();
+            var stringBuilder = new StringBuilder();
+            if (!string.IsNullOrEmpty(original)) stringBuilder.AppendLine(original);
+            stringBuilder.Append("PRF_TotalStacksNum".Translate(Items.Count));
+            return stringBuilder.ToString();
+        }
+
+        public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
+        {
+            PortConstruction.ReplaceStore(Map, this, null);
+            if (!ProjectRimFactory_ModComponent.ModSupport_SOS2_MoveShip && !GravshipTransfer.Departing)
+            {
+                foreach (var held in Items.ToArray())
+                {
+                    var item = thingOwner.Take(held);
+                    if (item == null) continue;
+                    if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
+                        Map.GetComponent<PRFMapComponent>().KeepUnplacedItem(item, Position);
+                }
+            }
+
+            // A ship keeps the cargo, but the archive leaves this map.
+            PatchStorageUtil.GetPRFMapComponent(Map).DeRegisterColdStorageBuilding(this);
+            base.DeSpawn(mode);
+        }
+
+        public override void SpawnSetup(Map map, bool respawningAfterLoad)
+        {
+            if (!respawningAfterLoad) StorageConstruction.Apply(this, map, settings);
+            base.SpawnSetup(map, respawningAfterLoad);
+            PatchStorageUtil.GetPRFMapComponent(Map).RegisterColdStorageBuilding(this);
+            ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
+            outputUtil = new StorageOutputUtil(this);
+            foreach (var port in ports)
+            {
+                if (port?.Spawned ?? false)
+                {
+                    if (port.Map != map)
+                    {
+                        port.BoundStorageUnit = null;
+                    }
+                }
+            }
+
+        }
+
+        public float GetItemWealth()
+        {
+            float output = 0;
+            var itemCount = Items.Count;
+            for (var i = 0; i < itemCount; i++)
+            {
+                var item = Items[i];
+                output += item.MarketValue * item.stackCount;
+            }
+
+            return output;
+        }
+
+        public override void DrawGUIOverlay()
+        {
+            base.DrawGUIOverlay();
+            if (Current.CameraDriver.CurrentZoom > CameraZoomRange.Close) return;
+            if (GetComp<CompStorageDisplay>() == null)
+                GenMapUI.DrawThingLabel(this, RenamableLabel + "\n\r" + GetUIThingLabel());
+            else if (!uniqueName.NullOrEmpty())
+                GenMapUI.DrawThingLabel(this, uniqueName);
+        }
+
+        public bool OutputItem(Thing item)
+        {
+            return outputUtil.OutputItem(item);
+        }
+
+        //-----------    For compatibility with Pick Up And Haul:    -----------
+        //                  (not used internally in any way)
+        // true if can store, capacity is how many can store (more than one stack possible)
+        public bool CapacityAt(Thing thing, IntVec3 cell, Map map, out int capacity)
+        {
+            //Some Sanity Checks
+            capacity = 0;
+            if (thing == null || map == null || map != Map || !Spawned)
+            {
+                Log.Error("PRF DSU CapacityAt Sanity Check Error");
+                return false;
+            }
+            thing = thing.GetInnerIfMinified();
+
+            //Check if thing can be stored based upon the storgae settings
+            if (!Accepts(thing))
+            {
+                return false;
+            }
+
+            //TODO Check if we want to forbid access if power is off
+            //if (!GetComp<CompPowerTrader>().PowerOn) return false;
+
+            //Get List of items stored in the DSU
+            var storedItems = Position.GetThingList(Map).Where(t => t.def.category == ThingCategory.Item);
+
+            //Find the Stack size for the thing
+            int maxstacksize = thing.def.stackLimit;
+            //Get capacity of partial Stacks
+            //  So 45 Steel and 75 Steel and 11 Steel give 30+64 more capacity for steel
+            foreach (Thing partialStack in storedItems.Where(t => t.def == thing.def && t.stackCount < maxstacksize))
+            {
+                capacity += maxstacksize - partialStack.stackCount;
+            }
+
+            //capacity of empy slots
+            capacity += (MaxNumberItemsInternal - storedItems.Count()) * maxstacksize;
+
+            //Access point:
+            if (cell != Position)
+            {
+                var maybeThing = Map.thingGrid.ThingAt(cell, ThingCategory.Item);
+                if (maybeThing != null)
+                {
+                    if (maybeThing.def == thing.def) capacity += (thing.def.stackLimit - maybeThing.stackCount);
+                }
+                else
+                {
+                    capacity += thing.def.stackLimit;
+                }
+            }
+            return capacity > 0;
+        }
+
+        // ...The above? I think?  But without needing to know how many
+        public bool StackableAt(Thing thing, IntVec3 cell, Map map)
+        {
+            return CapacityAt(thing, cell, map, out _);
+        }
+
+        public bool Accepts(Thing t)
+        {
+            return settings.AllowedToAccept(t);
+        }
+
+        StorageSettings IStoreSettingsParent.GetStoreSettings()
+        {
+            return settings;
+        }
+
+        StorageSettings IStoreSettingsParent.GetParentStoreSettings()
+        {
+            var fixedStorageSettings = def.building.fixedStorageSettings;
+            if (fixedStorageSettings != null)
+            {
+                return fixedStorageSettings;
+            }
+            return StorageSettings.EverStorableFixedSettings();
+        }
+
+        public override void PostMake()
+        {
+            base.PostMake();
+            settings = new StorageSettings(this);
+            if (def.building.defaultStorageSettings != null)
+            {
+                settings.CopyFrom(def.building.defaultStorageSettings);
+            }
+        }
+
+        public void HandleNewItem(Thing item)
+        {
+            if (!StockReservations.Busy(Map, item)) RegisterNewItem(item);
+        }
+
+        public void HandleMoveItem(Thing item)
+        {
+            //With the use of thingOwner this check might be redundent
+            if (Items.Contains(item))
+            {
+                Items.Remove(item);
+            }
+        }
+
+        public bool CanReceiveThing(Thing item)
+        {
+            return settings.AllowedToAccept(item) && CanReceiveIO && CanStoreMoreItems;
+        }
+
+        public void GetChildHolders(List<IThingHolder> outChildren)
+        {
+
+        }
+
+        public ThingOwner GetDirectlyHeldThings()
+        {
+            return thingOwner;
+        }
+
+
+        //Only used for Advanced IO
+        public bool HoldsPos(IntVec3 pos)
+        {
+            return false;
+        }
+
+        public void Notify_SettingsChanged()
+        {
+            // Might allow us to cache StorageSettings
+            // unsure about the potential gains / current load
+        }
+    }
+}

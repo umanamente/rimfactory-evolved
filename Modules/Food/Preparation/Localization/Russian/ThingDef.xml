@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MeatGrinder.label>промышленная мясорубка</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Точная машина для переработки трупов в мясо, кожу и другие пригодные материалы.</PRF_MeatGrinder.description>
+  <PRF_SelfPrepper.label>пищевой комбайн</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Варит и измельчает сырые продукты, подготавливая ингредиенты для готовки и пивоварения.</PRF_SelfPrepper.description>
+</LanguageData>

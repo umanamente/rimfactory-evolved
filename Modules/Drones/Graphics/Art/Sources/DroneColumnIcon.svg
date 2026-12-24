@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="19 -3 218 218" stroke-linejoin="round" stroke-linecap="round">
+<title>Drone column build icon</title>
+<defs>
+<linearGradient id="cap" x2="1" y2="0">
+  <stop offset="0" stop-color="#989fa2"/>
+  <stop offset="0.06" stop-color="#c9cece"/>
+  <stop offset="0.15" stop-color="#e8ebea"/>
+  <stop offset="0.55" stop-color="#d2d6d6"/>
+  <stop offset="0.85" stop-color="#b8bfc1"/>
+  <stop offset="0.93" stop-color="#848c8f"/>
+  <stop offset="1" stop-color="#727a7f"/>
+</linearGradient>
+<linearGradient id="shaft" x2="1" y2="0">
+  <stop offset="0" stop-color="#b9bfc1"/>
+  <stop offset="0.07" stop-color="#e5e8e6"/>
+  <stop offset="0.15" stop-color="#fdfef9"/>
+  <stop offset="0.66" stop-color="#eff1ed"/>
+  <stop offset="0.9" stop-color="#d7dddd"/>
+  <stop offset="1" stop-color="#969fa2"/>
+</linearGradient>
+<linearGradient id="lip" x2="0.04" y2="1">
+  <stop offset="0" stop-color="#c8d0d0"/>
+  <stop offset="0.08" stop-color="#fff"/>
+  <stop offset="0.19" stop-color="#f1f3f2"/>
+  <stop offset="0.85" stop-color="#c4cbcb"/>
+  <stop offset="1" stop-color="#8c9699"/>
+</linearGradient>
+<linearGradient id="rim" x2="1" y2="0">
+  <stop offset="0" stop-color="#43494c"/>
+  <stop offset="0.49" stop-color="#666d70"/>
+  <stop offset="0.98" stop-color="#43494c"/>
+</linearGradient>
+<linearGradient id="lamp" x2="0" y2="1">
+  <stop offset="0" stop-color="#da9d4b"/>
+  <stop offset="0.14" stop-color="#ffcb67"/>
+  <stop offset="0.42" stop-color="#fff1aa"/>
+  <stop offset="0.55" stop-color="#fffbe2"/>
+  <stop offset="0.86" stop-color="#ffda7c"/>
+  <stop offset="1" stop-color="#e8ab50"/>
+</linearGradient>
+</defs>
+<g id="support" >
+  <path d="M84.5 3.4H171.4A6.3 6.3 0 0 1 177.7 9.7V79.2A6.25 6.25 0 0 1 171.45 85.45V129.8A6.45 6.45 0 0 1 177.9 136.25V202.6A6.4 6.4 0 0 1 171.5 209H84.4A6.4 6.4 0 0 1 78 202.6V136.2A6.45 6.45 0 0 1 84.45 129.75V85.45A6.35 6.35 0 0 1 78.1 79.1V9.8A6.4 6.4 0 0 1 84.5 3.4Z" fill="#101213" />
+  <path d="M84.5 9.5H171.4V79.2H165.3V136.2H171.4V202.6H84.5V136.2H90.7V79.2H84.5Z" fill="#373e40" />
+  <rect x="90.7" y="72" width="74.6" height="99" rx="0" fill="url(#shaft)"/>
+  <rect x="90.7" y="77" width="74.6" height="6" rx="0" fill="#5f6a6c" opacity=".55"/>
+  <path d="M94 84V164" fill="none" stroke="#fff" stroke-width="1.6" />
+  <rect x="84.5" y="9.5" width="86.9" height="33.5" rx="0" fill="url(#cap)"/>
+  <path d="M84.5 9.5H171.4L165.5 14.5H89.5Z" fill="#edeff0" />
+  <path d="M90 15H165" fill="none" stroke="#fafcfc" stroke-width="1.5" />
+  <path d="M84.5 43V37H171.4V43Z" fill="#40474b" opacity=".34"/>
+  <path d="M84.5 136.2H90.7V164H165.3V136.2H171.4V175H84.5Z" fill="url(#cap)" />
+  <path d="M91 165H165" fill="none" stroke="#a4aaab" stroke-width="2.2" />
+  <rect x="84.5" y="43" width="86.9" height="36.2" rx="0" fill="url(#lip)"/>
+  <rect x="84.5" y="172" width="86.9" height="30.6" rx="0" fill="url(#lip)"/>
+  <path d="M85.4 43.5H170.4 M85.4 172.5H170.4" fill="none" stroke="#fff" stroke-width="1.6" />
+  <rect x="84.5" y="69.5" width="86.9" height="4.5" rx="0" fill="url(#rim)"/>
+  <rect x="84.5" y="194" width="86.9" height="4.5" rx="0" fill="url(#rim)"/>
+  <path d="M85.6 75H170.3 M85.6 199.3H170.3" fill="none" stroke="#fff" stroke-width="1.5" />
+</g>
+<g id="band-50" >
+  <rect x="84.5" y="49" width="86.9" height="14" rx="0" fill="url(#rim)"/>
+  <path d="M85.5 63H170.6" fill="none" stroke="white" stroke-width="1.5" />
+  <rect x="86" y="51" width="84" height="10" rx="1" fill="url(#lamp)"/>
+  <path d="M89 55H166" fill="none" stroke="#fffdee" stroke-width="2" />
+</g>
+<g id="band-176" >
+  <rect x="84.5" y="175" width="86.9" height="14" rx="0" fill="url(#rim)"/>
+  <path d="M85.5 189H170.6" fill="none" stroke="white" stroke-width="1.5" />
+  <rect x="86" y="177" width="84" height="10" rx="1" fill="url(#lamp)"/>
+  <path d="M89 181H166" fill="none" stroke="#fffdee" stroke-width="2" />
+</g>
+<g id="station" >
+  <rect x="93.8" y="90.5" width="68.4" height="35.2" rx="3.9" fill="#fff"/>
+  <rect x="93.8" y="89" width="68.4" height="35.2" rx="3.8" fill="#444c4e"/>
+  <rect x="96" y="91.4" width="64" height="30.6" rx="1.8" fill="#d6dbda"/>
+  <rect x="96" y="93.2" width="64" height="27.4" rx="1.6" fill="#f9f9f4"/>
+  <path d="M121 91V104L135 110V123" fill="none" stroke="#626a6d" stroke-width="2" stroke-linejoin="miter"/>
+  <g id="drone-emblem-108" transform="translate(108 107)">
+  <circle cx="-5.5" cy="-5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="5.5" cy="-5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="-5.5" cy="5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="5.5" cy="5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <path d="M-5 -6L5 6M5 -6L-5 6" fill="none" stroke="#434c50" stroke-width="2.3" />
+  <path d="M0 -8L2.5 -4V5L0 8L-2.5 5V-4Z" fill="#434c50" />
+  <rect x="-0.85" y="-2.8" width="1.7" height="5.6" rx="0.8" fill="#adff49"/>
+</g>
+  <g id="drone-emblem-148" transform="translate(148 107)">
+  <circle cx="-5.5" cy="-5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="5.5" cy="-5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="-5.5" cy="5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <circle cx="5.5" cy="5.5" r="4.6" fill="none" stroke="#434c50" stroke-width="2.3"/>
+  <path d="M-5 -6L5 6M5 -6L-5 6" fill="none" stroke="#434c50" stroke-width="2.3" />
+  <path d="M0 -8L2.5 -4V5L0 8L-2.5 5V-4Z" fill="#434c50" />
+  <rect x="-0.85" y="-2.8" width="1.7" height="5.6" rx="0.8" fill="#adff49"/>
+</g>
+  <g id="console" transform="translate(86 59) scale(.395)">
+  <rect x="21" y="175" width="112" height="42" rx="7" fill="#e7e9e8" opacity=".58"/>
+  <rect x="21" y="173" width="112" height="42" rx="7" fill="#3d4244"/>
+  <rect x="24" y="176" width="106" height="35" rx="5" fill="#24272a"/>
+  <rect x="26" y="178" width="68" height="30" rx="3" fill="#342d26"/>
+  <path d="M27 179h65l-9 12H27Z" fill="#493e31" />
+  <path d="M32 184h20m6 0h18 M32 190h10m6 0h16m5 0h16 M32 197h28m6 0h5 M32 202h8m5 0h9m6 0h11m9 0h5" fill="none" stroke="#ffac3e" stroke-width="3.2" />
+  <path d="M31 184h8 M47 190h5 M35 197h8 M64 202h4" fill="none" stroke="#ffdf96" stroke-width="2" />
+  <rect x="100" y="179" width="25" height="7" rx="3.5" fill="#92ee37"/>
+  <rect x="102" y="180" width="21" height="2" rx="1" fill="#e8ffb7"/>
+  <rect x="100" y="190" width="25" height="6" rx="3" fill="#e99824"/>
+  <rect x="100" y="201" width="25" height="5" rx="2.5" fill="#555954"/>
+</g>
+</g>
+</svg>

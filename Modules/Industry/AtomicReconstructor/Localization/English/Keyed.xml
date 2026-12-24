@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Translators: Status line shown on the atomic reconstructor’s UI, displaying its current reconstruction
+       progress as a percentage. Format arguments: {0} = reconstruction progress percentage. Reference:
+       Building_AtomicReconstructor.cs. -->
+  <AtomicReconstructorProgress>Reconstruction progress: {0}</AtomicReconstructorProgress>
+  <!-- Translators: Label of the configuration tab within the atomic reconstructor interface; used to switch to
+       settings mode. Reference: ITab_AtomicReconstruction.cs. -->
+  <PRFAtomicReconstructionTab>Config</PRFAtomicReconstructionTab>
+  <!-- Translators: Header text in the atomic reconstructor tab indicating the list of items currently being
+       produced. Reference: ITab_AtomicReconstruction.cs. -->
+  <AtomicReconstructionTab_NowProducing>Producing:</AtomicReconstructionTab_NowProducing>
+  <!-- Translators: Label next to the EMC cost value for each item being reconstructed on the atomic
+       reconstructor tab. Reference: ITab_AtomicReconstruction.cs. -->
+  <AtomicReconstructionTab_PaperclipCost>EMC cost:</AtomicReconstructionTab_PaperclipCost>
+  <!-- Translators: Label preceding the numeric field that shows how many EMC units are consumed per second by
+       the reconstructor. Reference: ITab_AtomicReconstruction.cs. -->
+  <AtomicReconstructionTab_ConsumptionPerSecond>Consumption per second:</AtomicReconstructionTab_ConsumptionPerSecond>
+  <!-- Translators: Label before the progress bar or percentage display in the atomic reconstructor tab.
+       Reference: ITab_AtomicReconstruction.cs. -->
+  <AtomicReconstructionTab_Progress>Progress:</AtomicReconstructionTab_Progress>
+  <!-- Translators: Atomic reconstructor configuration line. {0} is the selected speed multiplier, {1} is the EMC
+       consumption factor (quadratic relative to the speed). Preserve both format slots and the distinction
+       between speed and resource cost. Reference: ITab_AtomicReconstruction.cs. -->
+  <AtomicReconstructionTab_Speed>Speed multiplier: {0} (EMC consumption modifier: {1}x)</AtomicReconstructionTab_Speed></LanguageData>

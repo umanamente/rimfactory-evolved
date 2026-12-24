@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFactory_HelpText>Produz EMC conforme a massa dos materiais. Cada quilograma produz 250 EMC, arredondados para a unidade inteira.</PaperclipFactory_HelpText>
+  <PaperclipFactory_OrdoText>&lt;b&gt;Arquivo de Padronização Ordo Historia - OHS 15616 - Um clipe de papel usado como matéria-prima para um dispositivo de impressão 3D atômica padrão(OHS 6011)&lt;/b&gt;
+Seção 1.1 - Propriedades físicas
+- Um único clipe de papel deve pesar 1,0 ± 1 * 10 ^ -8 gramas.
+- Pode ser feito de qualquer forma de matéria, incluindo matéria exótica (OHS 11279), como Dalekanium, Unobtainium ou Vibranium; no entanto, o produto final deve apresentar as propriedades de um metal de tal forma que seja flexível, dúctil e maleável.
+- Os clipes devem ter uma massa real positiva.
+- Para obter instruções sobre como fabricar um clipe de papel, consulte o método Lantz-Foddy para a produção de clipes de papel a partir de matéria (OHS 58281)
+- Clipes de papel dev&lt;color=red&gt;&lt;b&gt;[TRANSMISSÃO ABORTADA - POTENCIAL QUEBRA DE SEGURANÇA DETECTADA]&lt;/b&gt;&lt;/color&gt;
+  </PaperclipFactory_OrdoText>
+  <AtomicReconstructor_HelpText>Forneça EMC e energia e selecione o item. O custo de EMC por item aumenta com o quadrado da velocidade. Velocidade ×2 custa ×4 EMC. Itens mais caros geralmente demoram mais e itens pesados custam mais EMC. Não fabrica itens que exigem um material específico.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>Produz energia consumindo EMC. Ajuste o consumo por segundo para variar a potência. Após pesquisar o autoaperfeiçoamento, a eficiência cresce durante a operação contínua; desligar ou esgotar o combustível retorna a eficiência a 100%.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>Armazena e duplica EMC, aumentando o saldo em 5% por dia. Vincule um depósito para depositar ou retirar EMC.\n\nSaldo atual = saldo inicial × 1,05^dias decorridos.</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

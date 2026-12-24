@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_PRF_FishFood.label>préparer nourriture pour poissons</Make_PRF_FishFood.label>
+  <Make_PRF_FishFood.description>Préparez la nourriture pour poissons en combinant viande crue et plantes.</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.jobString>Préparation de nourriture pour poissons.</Make_PRF_FishFood.jobString>
+  <PRF_FreshwaterFish.label>élever poissons d'eau douce</PRF_FreshwaterFish.label>
+  <PRF_FreshwaterFish.description>Lancez le processus d'élevage des poissons d'eau douce.</PRF_FreshwaterFish.description>
+  <PRF_FreshwaterFish.jobString>Élevage de poissons.</PRF_FreshwaterFish.jobString>
+  <PRF_OceanwaterFish.label>élever poissons d'eau salée</PRF_OceanwaterFish.label>
+  <PRF_OceanwaterFish.description>Lancez le processus d'élevage des poissons d'eau salée.</PRF_OceanwaterFish.description>
+  <PRF_OceanwaterFish.jobString>Élevage de poissons.</PRF_OceanwaterFish.jobString>
+</LanguageData>

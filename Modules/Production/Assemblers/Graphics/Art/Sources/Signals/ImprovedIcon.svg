@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" stroke-linejoin="round" stroke-linecap="round">
+<title>across / prime</title>
+<defs>
+<linearGradient id="ivory" x2=".13" y2="1"><stop offset="0" stop-color="#fbfbf6"/><stop offset="0.5" stop-color="#e8ecea"/><stop offset="1" stop-color="#c7cfd1"/></linearGradient>
+<linearGradient id="bed" x2=".13" y2="1"><stop offset="0" stop-color="#495056"/><stop offset="1" stop-color="#2b3034"/></linearGradient>
+<linearGradient id="glass" x2=".13" y2="1"><stop offset="0" stop-color="#253137"/><stop offset="1" stop-color="#182125"/></linearGradient>
+<radialGradient id="gamber"><stop stop-color="#ffbf57"/><stop offset=".33" stop-color="#ffbf57" stop-opacity=".72"/><stop offset="1" stop-color="#ffbf57" stop-opacity="0"/></radialGradient>
+<linearGradient id="auLight" x2=".13" y2="1"><stop offset="0" stop-color="#fff4b1"/><stop offset="0.5" stop-color="#ffd562"/><stop offset="1" stop-color="#ffc247"/></linearGradient>
+<linearGradient id="auMid" x2=".13" y2="1"><stop offset="0" stop-color="#ffe683"/><stop offset="1" stop-color="#ffb532"/></linearGradient>
+<linearGradient id="auShade" x2=".13" y2="1"><stop offset="0" stop-color="#f9b83a"/><stop offset="1" stop-color="#ce6f18"/></linearGradient>
+<linearGradient id="auDark" x2=".13" y2="1"><stop offset="0" stop-color="#dc8c20"/><stop offset="1" stop-color="#9f500d"/></linearGradient>
+</defs>
+<g transform="translate(0 19)" opacity="1">
+<path d="M27.81,18.19 Q37,9 50.00,9.00 L190.00,9.00 Q203,9 212.19,18.19 L221.81,27.81 Q231,37 231.00,50.00 L231.00,161.00 Q231,174 221.81,183.19 L204.19,200.81 Q195,210 182.00,210.00 L58.00,210.00 Q45,210 35.81,200.81 L18.19,183.19 Q9,174 9.00,161.00 L9.00,50.00 Q9,37 18.19,27.81Z" fill="url(#bed)" stroke="#181d20" stroke-width="5"/>
+</g>
+<path d="M27.81,18.19 Q37,9 50.00,9.00 L190.00,9.00 Q203,9 212.19,18.19 L221.81,27.81 Q231,37 231.00,50.00 L231.00,161.00 Q231,174 221.81,183.19 L204.19,200.81 Q195,210 182.00,210.00 L58.00,210.00 Q45,210 35.81,200.81 L18.19,183.19 Q9,174 9.00,161.00 L9.00,50.00 Q9,37 18.19,27.81Z" fill="url(#ivory)" stroke="#181d20" stroke-width="4.5"/>
+<g transform="translate(3.6 3.6) scale(.97 .969)" opacity="0.43">
+<path d="M27.81,18.19 Q37,9 50.00,9.00 L190.00,9.00 Q203,9 212.19,18.19 L221.81,27.81 Q231,37 231.00,50.00 L231.00,161.00 Q231,174 221.81,183.19 L204.19,200.81 Q195,210 182.00,210.00 L58.00,210.00 Q45,210 35.81,200.81 L18.19,183.19 Q9,174 9.00,161.00 L9.00,50.00 Q9,37 18.19,27.81Z" fill="none" stroke="#f9f9f4" stroke-width="1.8"/>
+</g>
+<rect x="32" y="33" width="176" height="147" rx="20" fill="url(#glass)" stroke="#101719" stroke-width="4"/>
+<g transform="translate(120 89) scale(.98 1.33) translate(-120 -165)"><g transform="translate(0 0)" opacity="1">
+<path d="M60 158L83 141L99 158Z" fill="url(#auMid)" />
+<path d="M83 141L120 141L99 158Z" fill="url(#auDark)" />
+<path d="M99 158L120 141L141 158Z" fill="url(#auLight)" />
+<path d="M120 141L157 141L141 158Z" fill="url(#auShade)" />
+<path d="M157 141L180 158L141 158Z" fill="url(#auLight)" />
+<path d="M60 158L99 158L120 185Z" fill="url(#auShade)" />
+<path d="M99 158L141 158L120 185Z" fill="url(#auMid)" />
+<path d="M141 158L180 158L120 185Z" fill="url(#auDark)" />
+<path d="M60 158L83 141" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M60 158L83 141" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M83 141L120 141" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M83 141L120 141" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M120 141L157 141" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M120 141L157 141" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M157 141L180 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M157 141L180 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M180 158L120 185" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M180 158L120 185" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M120 185L60 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M120 185L60 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M83 141L99 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M83 141L99 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M99 158L120 141" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M99 158L120 141" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M120 141L141 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M120 141L141 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M141 158L157 141" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M141 158L157 141" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M60 158L99 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M60 158L99 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M99 158L141 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M99 158L141 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M141 158L180 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M141 158L180 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M120 185L99 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M120 185L99 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<path d="M120 185L141 158" fill="none" stroke="#8c491c" stroke-width="3.85"/>
+<path d="M120 185L141 158" fill="none" stroke="#fff6bd" stroke-width="1.95"/>
+<g transform="translate(120 185)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="120" cy="185" r="4.85" fill="#ffbc3d" />
+<circle cx="120" cy="185" r="3.5" fill="#fffbe6" />
+<g transform="translate(83 141)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="83" cy="141" r="4.85" fill="#ffbc3d" />
+<circle cx="83" cy="141" r="3.5" fill="#fffbe6" />
+<g transform="translate(120 141)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="120" cy="141" r="4.85" fill="#ffbc3d" />
+<circle cx="120" cy="141" r="3.5" fill="#fffbe6" />
+<g transform="translate(157 141)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="157" cy="141" r="4.85" fill="#ffbc3d" />
+<circle cx="157" cy="141" r="3.5" fill="#fffbe6" />
+<g transform="translate(60 158)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="60" cy="158" r="4.85" fill="#ffbc3d" />
+<circle cx="60" cy="158" r="3.5" fill="#fffbe6" />
+<g transform="translate(99 158)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="99" cy="158" r="4.85" fill="#ffbc3d" />
+<circle cx="99" cy="158" r="3.5" fill="#fffbe6" />
+<g transform="translate(141 158)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="141" cy="158" r="4.85" fill="#ffbc3d" />
+<circle cx="141" cy="158" r="3.5" fill="#fffbe6" />
+<g transform="translate(180 158)" opacity="0.57">
+<circle cx="0" cy="0" r="15" fill="url(#gamber)" />
+</g>
+<circle cx="180" cy="158" r="4.85" fill="#ffbc3d" />
+<circle cx="180" cy="158" r="3.5" fill="#fffbe6" />
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Mining.Drills">
+  <Embed From="Graphics/Models/AugerMkI.mesh" LogicalName="RFE.AugerMkI.mesh" />
+  <Map From="Graphics/Textures/AugerMkIIcon.png" To="Textures/Industry/Drills/AugerMkIIcon.png" />
+  <Map From="Graphics/Textures/AugerMkILights.png" To="Textures/Industry/Drills/AugerMkILights.png" />
+  <Map From="Graphics/Textures/AugerMkIPreview.png" To="Textures/Industry/Drills/AugerMkIPreview.png" />
+  <Map From="Graphics/Textures/Drill.png" To="Textures/Industry/Drill.png" />
+  <Map From="Graphics/Textures/DrillT3.png" To="Textures/Industry/DrillT3.png" />
+  <Map From="Graphics/Textures/DrillT32.png" To="Textures/Industry/DrillT32.png" />
+  <Map From="Graphics/Textures/PlasmaIcon.png" To="Textures/Industry/Drills/PlasmaIcon.png" />
+  <Map From="Graphics/Textures/PlasmaLights.png" To="Textures/Industry/Drills/PlasmaLights.png" />
+  <Map From="Graphics/Textures/PlasmaPreview.png" To="Textures/Industry/Drills/PlasmaPreview.png" />
+  <Map From="Graphics/Textures/PulseMkIIIcon.png" To="Textures/Industry/Drills/PulseMkIIIcon.png" />
+  <Map From="Graphics/Textures/PulseMkIILights.png" To="Textures/Industry/Drills/PulseMkIILights.png" />
+  <Map From="Graphics/Textures/PulseMkIIPreview.png" To="Textures/Industry/Drills/PulseMkIIPreview.png" />
+  <Map From="Graphics/Textures/PulseMkIITool.png" To="Textures/Industry/Drills/PulseMkIITool.png" />
+  <Map From="Graphics/Textures/PulseMkIIcon.png" To="Textures/Industry/Drills/PulseMkIIcon.png" />
+  <Map From="Graphics/Textures/PulseMkILights.png" To="Textures/Industry/Drills/PulseMkILights.png" />
+  <Map From="Graphics/Textures/PulseMkIPreview.png" To="Textures/Industry/Drills/PulseMkIPreview.png" />
+  <Map From="Graphics/Textures/PulseMkITool.png" To="Textures/Industry/Drills/PulseMkITool.png" />
+</Module>

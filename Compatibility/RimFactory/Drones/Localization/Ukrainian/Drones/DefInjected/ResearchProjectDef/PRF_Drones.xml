@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCaretakerDrones.label>дрони-охоронці</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Дозволяє вашій колонії будувати станцію дронів-охоронців. Дрони-охоронці можуть перевозити вантажі, виконувати базові роботи, чистити та гасити пожежі. Модулі дронів виготовляються на роботизованому верстаті.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>дрони-будівельники</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Дозволяє вашій колонії будувати станцію дронів-будівельників. Дрони-будівельники можуть будувати та копати.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>дрони-розростальники</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Дозволяє вашій колонії будувати станцію дронів-розростальників. Дрони-розростальники можуть посаджувати, збирати та зрізати рослини. На відміну від культиватора, вони не мають діапазону.</PRFGrowingDrones.description>
+</LanguageData>

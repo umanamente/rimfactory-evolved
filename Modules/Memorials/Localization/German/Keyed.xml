@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.ThornyMemorialTitle>Thornsworths Pegasus</PRF.ThornyMemorialTitle>
+  <PRF.ThornyMemorialDesc>Dieser Pegasus scheint Cupcakes zu kacken. Dieses Kunstwerk ist die letzte Arbeit des großartigen Künstlers und Programmierers Thornsworth, die er schuf, als er sein Augenlicht verlor. Der Pegasus ist von einer Gemeinschaft glücklicher Freunde umgeben.\n\nRuhe in Frieden, Thornsworth, 19. September 2020.\n\nDu wirst uns fehlen.</PRF.ThornyMemorialDesc>
+  <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
+
+  <RFE.Collection.Tab>Sammlung</RFE.Collection.Tab>
+  <RFE.Collection.Title>Thornsworth‑Sammlung</RFE.Collection.Title>
+  <RFE.Collection.Legendary>Legendäre Skulptur</RFE.Collection.Legendary>
+  <RFE.Collection.Created>{0} hat eine einzigartige Skulptur „{1}“ erschaffen. Sie ist die einzige ihrer Art in dieser Welt.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Lies ihre Geschichte und vervollständige die Sammlung. Gib weitere große Skulpturen an der Maschine in Auftrag. Jedes meisterliche Werk kann ein neues Stück der Serie werden.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>Du hast die Sammlung abgeschlossen! Lies die Geschichte der letzten Skulptur. Du kannst jede Geschichte im Tab {0} der Maschine erneut ansehen.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} hat diese Skulptur geschaffen. Die Maschine wird kein zweites Exemplar davon anfertigen.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Erstellt {0} von {1}   ·   {2} übrig</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Erstellt {0} von {1}   ·   Sammlung abgeschlossen</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Noch nicht hergestellt</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Gedenkskulpturen erscheinen hier. Gib an Thornsworths Kunstmaschine eine große Skulptur in Auftrag. Aus jedem meisterlichen Werk kann eine einzigartige legendäre Skulptur werden.</RFE.Collection.Empty>
+  <RFE.Collection.Jump>Zur Skulptur springen</RFE.Collection.Jump>
+  <RFE.Collection.Series>{0}‑Sammlung</RFE.Collection.Series>
+  <RFE.Collection.Total>Gesamt {0} von {1}</RFE.Collection.Total>
+  <RFE.Collection.Page>Seite {0} von {1}</RFE.Collection.Page>
+  <RFE.Collection.EmptySeries>Einzigartige Skulpturen erscheinen hier. Gib an Thornsworths Kunstmaschine eine große Skulptur in Auftrag. Aus jedem meisterlichen Werk kann eine einzigartige legendäre Skulptur werden.</RFE.Collection.EmptySeries>
+
+  <RFE.Memorial.Printer.Title>3D-Druck</RFE.Memorial.Printer.Title>
+  <!-- Translators: The grey dust alludes to the grey goo scenario. Preserve the overnight doubling and the understated clue. See the detailed English source comment. -->
+  <RFE.Memorial.Printer.Description>Thornsworths Kunstmaschine druckte eine Miniaturkopie von sich selbst. Am Abend hatte sich etwas grauer Staub auf dem Druckbett der Kopie gesammelt. Am Morgen war es doppelt so viel.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+  <RFE.Memorial.InfinityBelt.Title>Noch eine Runde</RFE.Memorial.InfinityBelt.Title>
+  <RFE.Memorial.InfinityBelt.Description>Ein Förderband bildet das Unendlichkeitszeichen. Auf der vorderen Kurve liegt ein kleiner Würfel. Um wieder an diese Stelle zu gelangen, wird er die Mitte der Acht zweimal durchqueren, einmal über und einmal unter dem Band.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+  <RFE.Memorial.Handover.Title>Von Hand zu Hand</RFE.Memorial.Handover.Title>
+  <RFE.Memorial.Handover.Description>Zwei Roboterarme halten eine Platte mit den Plänen für ein Förderband an den Ecken. Einer hat ihr Gewicht bereits übernommen, der andere hat noch nicht losgelassen.\n\nNach Thornsworths Tod arbeiteten seine Teamkollegen weiter an Project RimFactory Revived. Im Dezember 2020 veröffentlichten sie ein Update mit den von ihm entworfenen Förderbändern und Verteilern.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.SharedPlan.Title>Eine gemeinsame Zeichnung</RFE.Memorial.SharedPlan.Title>
+  <RFE.Memorial.SharedPlan.Description>Drei Kolonisten beugen sich über die Zeichnung eines Förderbands. In den Randnotizen sind drei verschiedene Handschriften leicht zu erkennen. An der gleichmäßigen Kurve des Bands lässt sich nicht ausmachen, wo eine Hand aufgehört und eine andere die Linie fortgeführt hat.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+  <RFE.Memorial.Pegasus.Title>Pegasus</RFE.Memorial.Pegasus.Title>
+  <RFE.Memorial.Pegasus.Description>Ein kleiner Pegasus bäumt sich mit hoch erhobenem Kopf auf. Die Statue sieht aus, als käme sie aus einem 3D-Drucker. Feine, gleichmäßige Linien an Hals und Flanken lassen die einzelnen Schichten erkennen.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
+  <RFE.Memorial.AncientConveyor.Title>Ein altes Förderband</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Description>In die Stele ist ein altes Förderband gemeißelt. Am Fuß macht das Band eine Kurve, seine Platten spreizen sich fächerförmig auseinander. Die Konstruktion ist längst außer Gebrauch, legte aber den Grundstein für moderne Sortier- und Teilezuführsysteme.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
+  <RFE.Memorial.PegasusWing.Title>Pegasus’ Flügel</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>Kopf, Brust und Vorderbeine eines Pegasus, der sich in die Luft erhebt, treten aus der Steinplatte hervor. Am Fuß verflechten sich Strähnen seines Schweifs mit dem gemeißelten Muster. Die langen Federn eines ausgebreiteten Flügels bilden den oberen Rand der Stele.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+  <RFE.Memorial.Splitter.Title>Verteiler</RFE.Memorial.Splitter.Title>
+  <RFE.Memorial.Splitter.Description>Ein einzelnes Förderband führt vom Fuß der Stele zum Gehäuse eines Verteilers. Zwei Bänder treten daraus hervor und verlaufen in sanften Kurven auseinander. Beide wiederholen das stufenförmige Gliedermuster des ersten Bands.\n\nIn Erinnerung an Thornsworth, Künstler und Entwickler von Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>batería de 4 kW·d</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Batería interior que ocupa una celda. Almacena el {efficiency} de la energía suministrada durante la carga.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>batería de 16 kW·d</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Reserva de dos celdas para cortes cortos de energía. Retiene el {efficiency} de la energía suministrada durante la carga. Instálala bajo techo.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>batería de 64 kW·d</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Batería sellada de cuatro celdas para redes exteriores. Retiene el {efficiency} de la energía suministrada durante la carga y aún puede fallar.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>batería de 256 kW·d</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Reserva a prueba de clima para fábricas grandes. Se carga sin pérdidas de conversión y no tiene piezas propensas a fallos.</PRF_256k_Battery.description>
+</LanguageData>

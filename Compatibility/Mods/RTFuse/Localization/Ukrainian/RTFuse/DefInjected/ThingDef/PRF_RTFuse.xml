@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Building_RTCircuitBreaker_30k.label>автоматичний вимикач 30k</Building_RTCircuitBreaker_30k.label>
+  <Building_RTCircuitBreaker_30k.description>Набір автоматичних вимикачів. Витримує розряд до {surge} Вт·діб і вимикається в разі спрацювання.</Building_RTCircuitBreaker_30k.description>
+  <Building_RTCircuitBreaker_300k.label>автоматичний вимикач 300k</Building_RTCircuitBreaker_300k.label>
+  <Building_RTCircuitBreaker_300k.description>Набір автоматичних вимикачів. Витримує розряд до {surge} Вт·діб і вимикається в разі спрацювання.</Building_RTCircuitBreaker_300k.description>
+</LanguageData>

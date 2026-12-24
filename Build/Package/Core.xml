@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Core">
+  <Map From="Graphics/Textures/Bench.png" To="Textures/RFE/Signals/Bench.png" />
+  <Map From="Graphics/Textures/Bubble.png" To="Textures/RFE/Signals/Bubble.png" />
+  <Map From="Graphics/Textures/Fuel.png" To="Textures/RFE/Signals/Fuel.png" />
+  <Map From="Graphics/Textures/Full.png" To="Textures/RFE/Signals/Full.png" />
+  <Map From="Graphics/Textures/Industrial.png" To="Textures/UI/ArchitectIcons/Default/Industrial.png" />
+  <Map From="Graphics/Textures/Ingredients.png" To="Textures/RFE/Signals/Ingredients.png" />
+  <Map From="Graphics/Textures/Light.png" To="Textures/RFE/Signals/Light.png" />
+  <Map From="Graphics/Textures/Link.png" To="Textures/RFE/Signals/Link.png" />
+  <Map From="Graphics/Textures/MachineGroup.png" To="Textures/PRFUi/MachineGroup.png" />
+  <Map From="Graphics/Textures/Modules.png" To="Textures/RFE/Signals/Modules.png" />
+  <Map From="Graphics/Textures/Output.png" To="Textures/RFE/Signals/Output.png" />
+  <Map From="Graphics/Textures/Rim.png" To="Textures/RFE/Signals/Rim.png" />
+  <Map From="Graphics/Textures/Seeds.png" To="Textures/RFE/Signals/Seeds.png" />
+  <Map From="Graphics/Textures/Skill.png" To="Textures/RFE/Signals/Skill.png" />
+  <Map From="Graphics/Textures/StockPickup.png" To="Textures/PRFUi/StockPickup.png" />
+  <Map From="Graphics/Textures/Strip.png" To="Textures/RFE/Signals/Strip.png" />
+  <Map From="Graphics/Textures/Toggle.png" To="Textures/RFE/Signals/Toggle.png" />
+</Module>

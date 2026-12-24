@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_SelfCookerI.label>fogão industrial</PRF_SelfCookerI.label>
+    <PRF_SelfCookerI.description>Fogão industrial que prepara alimentos simples automaticamente. Requer ingredientes e energia. Culinária: {cookingSkill}. Velocidade: ×{workSpeed}. Células brancas indicam a entrada, a amarela a saída.</PRF_SelfCookerI.description>
+
+    <PRF_SelfCookerII.label>autocooker moderno</PRF_SelfCookerII.label>
+    <PRF_SelfCookerII.description>Fogão automático que usa receitas do fogão elétrico. Culinária: {cookingSkill}. Velocidade: ×{workSpeed}.</PRF_SelfCookerII.description>
+
+    <PRF_SelfCookerIII.label>espaçador de fogão</PRF_SelfCookerIII.label>
+    <PRF_SelfCookerIII.description>Fogão automático avançado que usa receitas do fogão elétrico. Culinária: {cookingSkill}. Velocidade: ×{workSpeed}. Não causa intoxicação alimentar durante a produção.</PRF_SelfCookerIII.description></LanguageData>

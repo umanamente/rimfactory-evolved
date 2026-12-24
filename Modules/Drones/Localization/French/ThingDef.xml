@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>colonne de drones</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>Une colonne remplie de {drones} drones pratiques pouvant nettoyer votre salle du trône ou la salle à manger, éteindre les incendies, ravitailler vos braziers et déplacer vos objets loin du sol. Elle peut également soutenir un toit et a l'air plutôt jolie.</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>station de drones d'atelier</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>Une mini-assistante d'atelier capable de transporter, balayer, éteindre les incendies et nettoyer votre atelier dans une portée configurable. Des portées plus longues nécessitent plus d'énergie.</PRF_MiniHelper.description>
+
+  <PRFDrone.label>drone</PRFDrone.label>
+  <PRFDrone.description>Un petit drone à basse altitude.</PRFDrone.description>
+  <PRFDrone.tools.0.label>tête</PRFDrone.tools.0.label>
+</LanguageData>

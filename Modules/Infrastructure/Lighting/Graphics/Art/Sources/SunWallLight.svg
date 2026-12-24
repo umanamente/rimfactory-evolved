@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="24" viewBox="0 0 96 24">
+  <title>Twin LED grow light with yellow end caps</title>
+  <rect width="96" height="24" rx="3" fill="#121317"/>
+  <path fill="#f8b82c" d="M2 2h11v20H2z M83 2h11v20H83z"/>
+  <path fill="#ffd770" d="M2 2h11v4H2z M83 2h11v4H83z"/>
+  <path fill="#fffdfa" d="M16 2h64v7H16z M16 15h64v7H16z"/>
+</svg>

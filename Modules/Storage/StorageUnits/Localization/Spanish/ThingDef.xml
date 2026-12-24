@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DigitalStorageUnit_I.label>almacén digital</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Almacena {capacity} pilas y consume {powerPerStack} W por pila almacenada. La capacidad se puede cambiar en la configuración del mod. Los objetos almacenados permanecen seguros durante una interrupción de energía.</PRF_DigitalStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.label>unidad de almacenamiento archivado</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Almacena hasta {capacity} pilas y consume {powerPerStack} W por pila almacenada. Los objetos almacenados permanecen a salvo durante un corte eléctrico. Los colonos acceden a los objetos del archivo mediante los puertos de E/S.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>empujador I/O</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Este puerto I/O modificado te permite empujar artículos directamente al siguiente casillero, a una cinta o a cualquier otro lugar, ahorrando espacio en vez de usar un extractor.\nMás bien es un puerto de salida que envía objetos a los casilleros adyacentes o cintas.</PRF_IOPPusher_I.description></LanguageData>

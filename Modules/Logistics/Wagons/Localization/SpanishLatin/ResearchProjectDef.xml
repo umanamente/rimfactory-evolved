@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonLogistics.label>almacenes móviles</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Construye un almacén con ruedas que selecciona suministros para la construcción cercana. Los colonos lo llenan y tú eliges dónde aparcarlo.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>carros de construcción en red</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Conecta los carros de construcción a varias unidades de almacenamiento digital y coordina las entregas de suministros por todo el mapa.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>modernización de carros</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Equipa cada carro con camas de carga mejoradas, dirección, motores, receptores y chasis articulados.</RFE_WagonUpgrades.description>
+</LanguageData>

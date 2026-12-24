@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>béton jaune</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Un sol continu de béton teinté. Utilisez différentes couleurs pour marquer les zones de travail et les allées.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>béton noir</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Un sol continu de béton teinté. Utilisez différentes couleurs pour marquer les zones de travail et les allées.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>béton gris foncé</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Un sol continu de béton teinté. Utilisez différentes couleurs pour marquer les zones de travail et les allées.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>béton blanc</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Un sol continu de béton teinté. Utilisez différentes couleurs pour marquer les zones de travail et les allées.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>carreau à rayures droite</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Revêtement en acier avec des rayures jaunes montant vers la droite. Associez-le à l'inverse pour marquer un coin.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>carreau à rayures gauche</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Revêtement en acier avec des rayures jaunes montant vers la gauche. Associez-le à l'inverse pour marquer un coin.</PRF_StripedTileLeft.description>
+</LanguageData>

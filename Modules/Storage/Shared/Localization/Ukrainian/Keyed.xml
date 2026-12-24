@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Підраховувати стопки</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Підраховувати стопки предметів замість загальної кількості даного предмету</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>Загальна кількість стопок: {0}</PRF_TotalStacksNum>
+  <PRFItemsTab>Предмети</PRFItemsTab>
+  <PRF.Common.ObeysStorageFilters>Поважати фільтри зберігання</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Виводити лише предмети, що приймаються фільтром призначення. Затримувати продукти до появи дійсного місця.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFStorageBuildingGainsName>Це сховище тепер називається {0}.</PRFStorageBuildingGainsName>
+  <PRFItemsTabLabel>Стопки: {0} · Результати: {1}</PRFItemsTabLabel>
+  <PRFItemsTabLabel_Crate>Стопки: {0}/{1} · Результати: {2}</PRFItemsTabLabel_Crate>
+  <PRFItemsTabLabel_Empty>Наразі немає збережених предметів.</PRFItemsTabLabel_Empty>
+  <PRFRenameMassStorageUnitLabel>Перейменувати</PRFRenameMassStorageUnitLabel>
+  <PRFRenameMassStorageUnitDesc>Перейменувати це будівлю.</PRFRenameMassStorageUnitDesc>
+  <PRFMassStorageUIThingLabel>{0} стопок</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>{0}/{1} стопок</PRFCrateUIThingLabel>
+  <PRFMassStorageRightClickSelectPawn>Вибрати колоніста...</PRFMassStorageRightClickSelectPawn>
+  <PRFReorganize>Перегрупувати</PRFReorganize>
+  <PRFReorganize_Desc>Повторно зареєструвати порти вводу‑виводу, перегрупувати та перетворити стопки предметів.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Перегрупування завершено.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Джерело предметів</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC в сховищі: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Не прив’язано сховище.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>Прив’язані сховище недоступно для передачі предметів.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Перетягніть правий край, щоб змінити розмір. Подвійний клік повертає типовий розмір.</RFE_Stock_Resize>
+  <RFE_Stock_All>Всі</RFE_Stock_All>
+  <RFE_Stock_Materials>Матеріали</RFE_Stock_Materials>
+  <RFE_Stock_Food>Їжа</RFE_Stock_Food>
+  <RFE_Stock_Products>Продукти</RFE_Stock_Products>
+  <RFE_Stock_Medical>Медичні</RFE_Stock_Medical>
+  <RFE_Stock_Gear>Обладнання</RFE_Stock_Gear>
+  <RFE_Stock_Other>Інше</RFE_Stock_Other>
+  <RFE_Stock_Stacks>Стопки</RFE_Stock_Stacks>
+  <RFE_Stock_Kinds>Типи</RFE_Stock_Kinds>
+  <RFE_Stock_Units>{0} одиниць</RFE_Stock_Units>
+  <RFE_Stock_Available>Доступно {0}</RFE_Stock_Available>
+  <RFE_Stock_Locked>Заборонено {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>Пошук усіх предметів</RFE_Stock_Search>
+  <RFE_Stock_ClearSearch>Очистити пошук</RFE_Stock_ClearSearch>
+  <RFE_Stock_Families>Усі підкатегорії</RFE_Stock_Families>
+  <RFE_Stock_Most>Найбільше спочатку</RFE_Stock_Most>
+  <RFE_Stock_Least>Найменше спочатку</RFE_Stock_Least>
+  <RFE_Stock_Name>За назвою</RFE_Stock_Name>
+  <RFE_Stock_StackOrder>Найбільше стопок спочатку</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>Тільки закріплені предмети</RFE_Stock_Favorites>
+  <RFE_Stock_Compact>Компактна сітка</RFE_Stock_Compact>
+  <RFE_Stock_Normal>Показувати назви</RFE_Stock_Normal>
+  <RFE_Stock_First>Перша сторінка</RFE_Stock_First>
+  <RFE_Stock_Last>Остання сторінка</RFE_Stock_Last>
+  <RFE_Stock_Previous>Попередня сторінка</RFE_Stock_Previous>
+  <RFE_Stock_Next>Наступна сторінка</RFE_Stock_Next>
+  <RFE_Stock_Range>від {0} до {1} з {2}</RFE_Stock_Range>
+  <RFE_Stock_Pin>Закріпити цей тип</RFE_Stock_Pin>
+  <RFE_Stock_Unpin>Відкріпити цей тип</RFE_Stock_Unpin>
+  <RFE_Stock_Reset>Очистити фільтри</RFE_Stock_Reset>
+  <RFE_Stock_Empty>Немає відповідних предметів</RFE_Stock_Empty>
+  <RFE_Stock_Material>Матеріал</RFE_Stock_Material>
+  <RFE_Stock_Quality>Якість</RFE_Stock_Quality>
+  <RFE_Stock_AnyMaterial>Усі матеріали</RFE_Stock_AnyMaterial>
+  <RFE_Stock_AnyQuality>Усі якості</RFE_Stock_AnyQuality>
+  <RFE_Stock_AnySize>Усі розміри</RFE_Stock_AnySize>
+  <RFE_Stock_Allowed>Дозволено</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>Заборонено</RFE_Stock_Forbidden>
+  <RFE_Stock_Allow>Дозволити</RFE_Stock_Allow>
+  <RFE_Stock_Forbid>Заборонити</RFE_Stock_Forbid>
+  <RFE_Stock_Total>Загалом</RFE_Stock_Total>
+  <RFE_Stock_Full>Повні стопки</RFE_Stock_Full>
+  <RFE_Stock_Partial>Часткові стопки</RFE_Stock_Partial>
+  <RFE_Stock_Single>Окремі предмети</RFE_Stock_Single>
+  <RFE_Stock_Instances>Показати окремо</RFE_Stock_Instances>
+  <RFE_Stock_AllStacks>Всі стопки</RFE_Stock_AllStacks>
+  <RFE_Stock_Close>Сховати деталі</RFE_Stock_Close>
+  <RFE_Stock_Back>Назад до сховища</RFE_Stock_Back>
+  <RFE_Stock_Actions>Замовлення колоністів</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>Немає доступних замовлень</RFE_Stock_NoOrders>
+  <RFE_Stock_Drop>Викинути</RFE_Stock_Drop>
+  <RFE_Stock_Failed>Не вдалося викинути вибрану стопку.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Не вдалося повернути стопку. Перевірте резервування, фільтри сховища та вільний простір.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Undo>Скасувати</RFE_Stock_Undo>
+  <RFE_Stock_Ejected>Викинуто {0}</RFE_Stock_Ejected>
+  <RFE_Stock_Details>Показати відповідні предмети</RFE_Stock_Details>
+  <RFE_Stock_Durability>Точки живучості</RFE_Stock_Durability>
+</LanguageData>

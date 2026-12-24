@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrewBeer_sixpack.label>elaborar cerveza ×10</BrewBeer_sixpack.label>
+  <BrewBeer_sixpack.description>Elabora cerveza en lotes de 10 unidades.</BrewBeer_sixpack.description>
+  <BrewBeer_sixpack.jobString>Elaborando cerveza.</BrewBeer_sixpack.jobString>
+  <BrewBeer_case.label>elaborar cerveza ×25</BrewBeer_case.label>
+  <BrewBeer_case.description>Elabora cerveza en lotes de 25 unidades.</BrewBeer_case.description>
+  <BrewBeer_case.jobString>Elaborando cerveza.</BrewBeer_case.jobString>
+  <BrewBeer_keg.label>elaborar cerveza ×50</BrewBeer_keg.label>
+  <BrewBeer_keg.description>Elabora cerveza en lotes de 50 unidades.</BrewBeer_keg.description>
+  <BrewBeer_keg.jobString>Elaborando cerveza.</BrewBeer_keg.jobString>
+</LanguageData>

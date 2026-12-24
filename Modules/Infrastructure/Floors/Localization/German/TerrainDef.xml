@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>gelbes Beton</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Ein durchgehender Boden aus gefärbtem Beton. Verwende unterschiedliche Farben, um Arbeitsbereiche und Wege zu kennzeichnen.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>schwarzer Beton</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Ein durchgehender Boden aus gefärbtem Beton. Verwende unterschiedliche Farben, um Arbeitsbereiche und Wege zu kennzeichnen.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>dunkelgrauer Beton</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Ein durchgehender Boden aus gefärbtem Beton. Verwende unterschiedliche Farben, um Arbeitsbereiche und Wege zu kennzeichnen.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>weißer Beton</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Ein durchgehender Boden aus gefärbtem Beton. Verwende unterschiedliche Farben, um Arbeitsbereiche und Wege zu kennzeichnen.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>gestreifte Fliese rechts</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Stahlboden mit gelben Streifen, die nach rechts zeigen. Kombiniere ihn mit der Gegenstück-Variante, um eine Ecke zu markieren.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>gestreifte Fliese links</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Stahlboden mit gelben Streifen, die nach links zeigen. Kombiniere ihn mit der Gegenstück-Variante, um eine Ecke zu markieren.</PRF_StripedTileLeft.description>
+</LanguageData>

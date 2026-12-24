@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PaperclipFactory_HelpText>按输入材料的质量生产 EMC。每千克材料产出 250 EMC，按最接近的整数取整。</PaperclipFactory_HelpText>
+  <PaperclipFactory_OrdoText>&lt;b&gt;奥多数据标准化档案-OHS 15616-用作标准原子3d打印设备（OHS 6011）的原料的回形针&lt;/b&gt;
+第1.1节-物理特性
+-一个回形针应重1.0±1 * 10 ^ -8克。
+-它可以由任何形式的物质制成，包括异味物质（OHS 11279），如Dalecanium，Unobtanium或Vibranium；但是，最终产品必须显示出金属的特性，以使其具有柔韧性，韧性和延展性。
+-回形针的实际质量必须为正。
+-有关回形针制作的说明，请参阅用物质生产回形针的Lanz-Foddy方法（OHS 58281）
+-回形针&lt;color=red&gt;&lt;b&gt;[传输中断-检测到可能的安全违规行为]&lt;/b&gt;&lt;/color&gt;
+</PaperclipFactory_OrdoText>
+  <AtomicReconstructor_HelpText>提供 EMC 和电力，选择要制造的物品。单件 EMC 成本与速度倍数的平方成正比。速度为 ×2 时，成本为 ×4 EMC。昂贵物品通常需要更多时间，较重的物品需要更多 EMC。不能制造需要指定材料的物品。</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>通过消耗 EMC 发电。调整每秒燃料消耗可改变发电功率。研究自我改进后，持续运行时效率逐渐提高；关闭或耗尽燃料会将效率重置为 100%。</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>存储并复制 EMC，每天增加余额的 5%。连接仓储以便存入或取出 EMC。\n\n当前余额 = 初始余额 × 1.05^经过的天数。</PRFPaperclipDuplicator_HelpText>
+</LanguageData>

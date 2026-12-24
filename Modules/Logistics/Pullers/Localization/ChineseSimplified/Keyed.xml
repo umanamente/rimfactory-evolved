@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- ItemPuller -->
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>开关操作状态</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>切换工作状态。</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>开关输出,</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>开关输出.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>提取被禁用的物品</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>启用后，提取器也会取走禁用物品，并自动解除其禁用状态。每台提取器可单独设置。</PRF.Puller.TakeForbiddenItemsDesc>
+  <!-- FilterTab(puller) -->
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>仓储</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>设置要提取的物品筛选器。</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>选择复制来源</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.NeedToTurnOnPuller>提取器在开启前不会工作。</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.takeSingleItemsDesc>启用后，每次只提取一个物品。关闭后，每次提取整堆物品。每台提取器可单独设置。</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>每次提取一个物品</PRF.Puller.takeSingleItemsHmm>
+  <PRF_SimplePuller_II_HelpText>第二层推杆除了工业压路机版本外，还有更多选择，如果红外不能，则可以正确连接。</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>这是第二层推杆的壁装版本，它比工业压路机版本有更多选择，如果红外不能，则可以正确连接。</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>在某些情况下，可以向左/向右拉动的直角具可能会有用</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_SimplePuller_I_HelpText>提取器可从传送带、储物箱、数字存储单元、储存区、货架和智能料斗取物。默认关闭，设置筛选后再启动。目标位置被堵住或拒收物品时，默认不会输出。\n\n白格为输入，黄格为输出。</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>从相邻种植区的地面提取物品。可在殖民者搬运之前取走刚收获的作物。</PRF_GrowzonePuller_I_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>输入格必须接触种植区。</PRF_PlaceWorker_GrowZonePuller>
+  <RFE_Extraction_Title>提取</RFE_Extraction_Title>
+  <RFE_Extraction_Tip>打开提取设置。选择是否提取、每次提取数量以及是否提取禁用物品。更改立即应用于选定提取器。</RFE_Extraction_Tip>
+  <RFE_Extraction_Work>运行</RFE_Extraction_Work>
+  <RFE_Extraction_Portion>每次</RFE_Extraction_Portion>
+  <RFE_Extraction_Forbidden>禁用物品</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Off>关闭</RFE_Extraction_Off>
+  <RFE_Extraction_On>开启</RFE_Extraction_On>
+  <RFE_Extraction_Single>单个物品</RFE_Extraction_Single>
+  <RFE_Extraction_Stack>整堆</RFE_Extraction_Stack>
+  <RFE_Extraction_Skip>跳过</RFE_Extraction_Skip>
+  <RFE_Extraction_Take>提取</RFE_Extraction_Take>
+  <RFE_Extraction_Mixed>混合</RFE_Extraction_Mixed>
+  <RFE_Extraction_MixedWork>{0}/{1} 开启</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>运送的物品将解除禁用。</RFE_Extraction_Unforbid>
+
+  <RFE_Route_Title>路线</RFE_Route_Title>
+  <RFE_Route_MixedTitle>机械臂</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>左键设置输出，右键设置输入。仅左键模式先选输入，再选输出。每次点击立即生效。</RFE_Route_Tip>
+  <RFE_Route_Unavailable>此侧不能用于该操作。</RFE_Route_Unavailable>
+  <RFE_Route_Finish>第 2 步：选择放置格</RFE_Route_Finish>
+  <RFE_Route_Matched>机械臂已匹配端口</RFE_Route_Matched>
+  <RFE_Route_Reversed>路线已反转</RFE_Route_Reversed>
+  <RFE_Route_NoChange>无更改</RFE_Route_NoChange>
+  <RFE_Route_Floor>可用格</RFE_Route_Floor>
+  <RFE_Route_Belt>传送带</RFE_Route_Belt>
+  <RFE_Route_Storage>仓储</RFE_Route_Storage>
+  <RFE_Route_Source>输出端口 — 在此取货</RFE_Route_Source>
+  <RFE_Route_Sink>输入端口 — 在此送货</RFE_Route_Sink>
+  <RFE_Route_Wall>格子被阻挡</RFE_Route_Wall>
+  <RFE_Route_Offline>请检查端口电力和仓储连接。</RFE_Route_Offline>
+  <RFE_Route_Pusher>机械臂无法使用推送器。</RFE_Route_Pusher>
+  <RFE_Route_Edge>地图外</RFE_Route_Edge>
+  <RFE_Route_Take>输入</RFE_Route_Take>
+  <RFE_Route_Put>输出</RFE_Route_Put>
+  <RFE_Route_All>全部</RFE_Route_All>
+  <RFE_Route_Dual>左右键</RFE_Route_Dual>
+  <RFE_Route_Steps>仅左键</RFE_Route_Steps>
+  <RFE_Route_RMB>右键</RFE_Route_RMB>
+  <RFE_Route_LMB>左键</RFE_Route_LMB>
+  <RFE_Route_Grab>取货</RFE_Route_Grab>
+  <RFE_Route_Drop>送货</RFE_Route_Drop>
+  <RFE_Route_LeftAssign>下次左键</RFE_Route_LeftAssign>
+  <RFE_Route_Mixed>混合</RFE_Route_Mixed>
+  <RFE_Route_Swap>交换两端</RFE_Route_Swap>
+  <RFE_Route_SwapHint>在可能的情况下交换输入和输出。</RFE_Route_SwapHint>
+  <RFE_Route_Recommended>推荐</RFE_Route_Recommended>
+  <RFE_Route_Auto>匹配端口</RFE_Route_Auto>
+  <RFE_Route_AutoHint>仅匹配明确的端口。</RFE_Route_AutoHint>
+  <RFE_Route_Scope>单个机械臂使用地图，整个组使用示意图。</RFE_Route_Scope>
+  <RFE_Route_Focus>使用全部编辑整个组。</RFE_Route_Focus>
+  <RFE_Route_Hint>点击格子即可立即更改路线。</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>此模式使用鼠标左键。</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>共用格。按编号选择机械臂。</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>在示意图上选取组的放置格。</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>请先完成选定路线。</RFE_Route_Stay>
+  <RFE_Route_Updated>机械臂已更改</RFE_Route_Updated>
+</LanguageData>

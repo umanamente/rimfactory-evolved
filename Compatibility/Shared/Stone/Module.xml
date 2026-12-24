@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Shared.Stone">
+  <Load Version="v1.7" Ordinal="6" Folder="Compatibility/CuproOrExtraStone" IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="11" Folder="Compatibility/ExtraStoneShared" IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+</Module>

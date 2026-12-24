@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" stroke-linejoin="round" stroke-linecap="round">
+<title>Plasma drill · Live lenses, coolant and liner reflections</title>
+<defs>
+ <radialGradient id="aura"><stop stop-color="#6cffff" stop-opacity=".89"/><stop offset=".42" stop-color="#18f9ff" stop-opacity=".47"/><stop offset="1" stop-color="#00eaff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="wash"><stop stop-color="#08deed" stop-opacity=".6"/><stop offset="1" stop-color="#00efff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="band"><stop stop-color="#00accd" stop-opacity=".02"/><stop offset=".55" stop-color="#32e8ff" stop-opacity=".87"/><stop offset="1" stop-color="#00aab3" stop-opacity=".1"/></linearGradient>
+</defs>
+<g id="linerWest">
+ <ellipse cx="342" cy="748" rx="114" ry="178" fill="url(#wash)"/>
+ <path d="M278 698Q333 620 416 596L410 646Q335 675 280 756ZM282 766Q335 685 411 655L408 696Q335 723 291 803ZM295 816Q350 725 414 705L407 745Q350 769 305 851Z" fill="url(#band)"/>
+ <path d="M291 741Q325 690 383 663M301 788Q333 735 384 709" fill="none" stroke="#34fbff" stroke-width="4" opacity=".65"/>
+</g>
+<g id="linerEast">
+ <ellipse cx="691" cy="748" rx="114" ry="178" fill="url(#wash)"/>
+ <path transform="translate(1032) scale(-1 1)" d="M278 698Q333 620 416 596L410 646Q335 675 280 756ZM282 766Q335 685 411 655L408 696Q335 723 291 803ZM295 816Q350 725 414 705L407 745Q350 769 305 851Z" fill="url(#band)"/>
+ <path d="M741 741Q707 690 649 663M731 788Q699 735 648 709" fill="none" stroke="#34fbff" stroke-width="4" opacity=".65"/>
+</g>
+<g id="emitter">
+ <ellipse cx="526" cy="625" rx="108" ry="64" fill="url(#wash)"/>
+ <path d="M466 603L480 608V637L466 631ZM517 611H535V646H517ZM572 608L586 603V631L572 637Z" fill="#c2ffff" stroke="#0ff5ff" stroke-width="4"/>
+</g>
+<g id="returnA">
+ <ellipse cx="614" cy="212" rx="128" ry="81" fill="url(#wash)" opacity=".35"/>
+ <path d="M538 252C559 188 635 185 709 190" fill="none" stroke="#00deee" stroke-width="15"/>
+ <path d="M538 252C559 188 635 185 709 190" fill="none" stroke="#c4ffff" stroke-width="7"/>
+</g>
+<g id="returnB">
+ <ellipse cx="865" cy="182" rx="110" ry="50" fill="url(#wash)" opacity=".4"/>
+ <path d="M789 194C839 194 900 194 941 167" fill="none" stroke="#00deee" stroke-width="15"/>
+ <path d="M789 194C839 194 900 194 941 167" fill="none" stroke="#b8ffff" stroke-width="7"/>
+</g>
+<g id="north"><ellipse cx="347" cy="232" rx="60" ry="43" fill="url(#aura)"/><rect x="316" y="223" width="61" height="17" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="west"><ellipse cx="130" cy="596" rx="52" ry="88" fill="url(#aura)"/><rect x="122" y="547" width="16" height="97" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="lowerWest"><ellipse cx="164" cy="862" rx="31" ry="68" fill="url(#aura)"/><rect x="157" y="826" width="13" height="74" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="south"><ellipse cx="622" cy="1148" rx="90" ry="45" fill="url(#aura)"/><rect x="573" y="1142" width="98" height="12" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="lowerEast"><ellipse cx="872" cy="861" rx="46" ry="71" fill="url(#aura)"/><rect x="864" y="826" width="16" height="69" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="cooler"><ellipse cx="1065" cy="370" rx="90" ry="42" fill="url(#aura)"/><path d="M1013 376L1019 362H1111L1118 376Z" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+<g id="boom"><ellipse cx="704" cy="466" rx="77" ry="41" fill="url(#aura)"/><rect x="664" y="460" width="79" height="13" rx="3" fill="#bdffff" stroke="#09f4fc" stroke-width="4"/></g>
+</svg>

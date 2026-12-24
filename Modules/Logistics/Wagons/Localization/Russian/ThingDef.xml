@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonPlatform.label>строительный вагончик</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Мобильный склад на шасси 2×2. Выберите стоянку и материалы или включите автоподбор. Груз приносят колонисты.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>вагончик «Курьер»</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Компактный сетевой вагончик 1×2. Может автоматически выбирать стройки и заказывать материалы из нескольких хранилищ.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>вагончик «Караван»</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Длинный сетевой вагончик 1×3. Поддерживает автоматические рейсы, приём грузов и установку двух шарниров.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>модернизация вагончика</RFE_WagonService.label>
+  <RFE_WagonService.description>Для установки выбранного модуля на стоящий вагончик необходимо доставить детали на эту площадку.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>вагончик в пути</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Груз будет доступен после остановки.</RFE_WagonTransit.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SelfCookerI.label>Cuiseur industriel</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Un cuiseur industriel qui prépare automatiquement des plats simples. Nécessite des ingrédients bruts et de l'électricité. Compétence en cuisine : {cookingSkill}. Vitesse de travail : ×{workSpeed}. Les cellules blanches montrent la plage d'entrée ; la cellule jaune montre la sortie.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>autocuiseur moderne</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Cuiseur automatisé utilisant les recettes de cuisinière électrique. Compétence culinaire : {cookingSkill}. Vitesse de travail : ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>cuiseur avancé</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Cuiseur automatisé avancé utilisant les recettes de cuisinière électrique. Compétence culinaire : {cookingSkill}. Vitesse de travail : ×{workSpeed}. Ne provoque pas d’intoxication alimentaire pendant la production.</PRF_SelfCookerIII.description></LanguageData>

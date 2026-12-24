@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" stroke-linejoin="round">
+<title>Pulse drill Mk.II · Charge indicators and bore reflection</title>
+<defs>
+ <radialGradient id="glare"><stop stop-color="#d890ff" stop-opacity=".95"/><stop offset=".56" stop-color="#ac4bff" stop-opacity=".42"/><stop offset="1" stop-color="#862aff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="neon" x2="0" y2="1"><stop stop-color="#e7baff"/><stop offset=".55" stop-color="#c364ff"/><stop offset="1" stop-color="#a830ff"/></linearGradient>
+ <radialGradient id="contact"><stop stop-color="#fff0ff"/><stop offset=".23" stop-color="#de96ff"/><stop offset=".48" stop-color="#ae4fff" stop-opacity=".86"/><stop offset=".8" stop-color="#6924dc" stop-opacity=".34"/><stop offset="1" stop-color="#491595" stop-opacity="0"/></radialGradient>
+ <clipPath id="lip"><path d="M400 800H854V872L822 929L815 962L775 951L742 984L725 987L710 1001L658 1006L637 1017H611L590 1008L529 1004L490 987L452 971L418 928Z"/></clipPath>
+</defs>
+<g id="topLeft">
+ <ellipse cx="236" cy="296" rx="98" ry="96" fill="url(#glare)"/>
+ <path d="M180 286L198 267L264 332L246 351ZM207 259L224 240L291 304L274 323Z" fill="url(#neon)"/>
+ <path d="M184 285L247 346M210 258L274 319" stroke="#f9ddff" stroke-width="4"/>
+</g>
+<g id="topRight">
+ <ellipse cx="1018" cy="296" rx="98" ry="96" fill="url(#glare)"/>
+ <path d="M1074 286L1056 267L990 332L1008 351ZM1047 259L1030 240L963 304L980 323Z" fill="url(#neon)"/>
+ <path d="M1070 285L1007 346M1044 258L980 319" stroke="#f9ddff" stroke-width="4"/>
+</g>
+<g id="sideLeft">
+ <ellipse cx="91" cy="613" rx="41" ry="104" fill="url(#glare)"/>
+ <path d="M81 691V560L100 551L101 668Z" fill="url(#neon)"/>
+ <path d="M84 562V679" stroke="#f1caff" stroke-width="4"/>
+</g>
+<g id="sideRight">
+ <ellipse cx="1163" cy="613" rx="41" ry="104" fill="url(#glare)"/>
+ <path d="M1173 691V560L1154 551L1153 668Z" fill="url(#neon)"/>
+ <path d="M1170 562V679" stroke="#f1caff" stroke-width="4"/>
+</g>
+<g id="base">
+ <ellipse cx="627" cy="1151" rx="85" ry="97" fill="url(#glare)"/>
+ <path d="M593 1094H616V1213H593ZM638 1094H661V1213H638Z" fill="url(#neon)"/>
+ <path d="M597 1097V1209M642 1097V1209" stroke="#f8d9ff" stroke-width="4"/>
+</g>
+<g id="well" clip-path="url(#lip)">
+ <ellipse cx="627" cy="995" rx="254" ry="196" fill="url(#contact)"/>
+ <path d="M465 966Q482 854 627 850Q772 854 789 966" fill="none" stroke="#ce81ff" stroke-width="7" stroke-opacity=".24"/>
+</g>
+</svg>

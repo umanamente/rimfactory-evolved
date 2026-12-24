@@ -1,0 +1,16 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Furnace</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Furnace.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Furnace.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3160</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Furnace</defName>
+    <shaderPath>Map/RFE_Furnace</shaderPath>
+  </ShaderTypeDef>
+</Defs>

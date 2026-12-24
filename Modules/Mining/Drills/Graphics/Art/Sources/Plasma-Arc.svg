@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <title>Plasma drill · Build menu arc</title>
+  <defs>
+    <radialGradient id="arcHalo">
+      <stop stop-color="#e0ffff"/>
+      <stop offset=".25" stop-color="#09fcff" stop-opacity=".96"/>
+      <stop offset=".62" stop-color="#00deff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#00bdff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="arcLip">
+      <path d="M306 690H746V924Q526 1052 306 928Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#arcLip)">
+    <ellipse cx="526" cy="976" rx="201" ry="128" fill="url(#arcHalo)"/>
+    <ellipse cx="526" cy="856" rx="83" ry="173" fill="url(#arcHalo)"/>
+    <ellipse cx="526" cy="734" rx="78" ry="42" fill="url(#arcHalo)"/>
+    <path d="M526 734L519 800L532 860L524 914L526 985" fill="none" stroke="#0afcff" stroke-width="55" stroke-linejoin="round" opacity=".62"/>
+    <path d="M526 734L519 800L532 860L524 914L526 985" fill="none" stroke="#f2ffff" stroke-width="22" stroke-linejoin="round"/>
+  </g>
+</svg>

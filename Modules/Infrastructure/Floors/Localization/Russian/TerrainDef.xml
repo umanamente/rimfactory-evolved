@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_ConcreteYellow.label>жёлтый бетон</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Бесшовное бетонное покрытие. Разными цветами можно выделить рабочие зоны и проходы.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.label>чёрный бетон</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Бесшовное бетонное покрытие. Разными цветами можно выделить рабочие зоны и проходы.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>тёмно-серый бетон</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Бесшовное бетонное покрытие. Разными цветами можно выделить рабочие зоны и проходы.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>белый бетон</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Бесшовное бетонное покрытие. Разными цветами можно выделить рабочие зоны и проходы.</PRF_ConcreteWhite.description>
+  <PRF_StripedTileRight.label>полосы вправо</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Стальная плитка с жёлтыми полосами. Полосы идут вверх вправо. Чтобы разметка повернула за угол, положите рядом плитку с обратным наклоном.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>полосы влево</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Стальная плитка с жёлтыми полосами. Полосы идут вверх влево. Чтобы разметка повернула за угол, положите рядом плитку с обратным наклоном.</PRF_StripedTileLeft.description>
+</LanguageData>

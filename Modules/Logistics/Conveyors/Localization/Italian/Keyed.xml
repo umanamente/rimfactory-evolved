@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Imposta il numero massimo di oggetti/pila </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>La produzione si arresta quando il conteggio raggiunge il limite. Puoi selezionare un'area per il conteggio. Assicurati che l'output possa essere collocato lì.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Lancia l'oggetto trasportato sul terreno circostante, anche dalle cinture sotterranee.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>I deviatore devono avere un collegamento di uscita attivo!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.Conveyor.IsEndOfLineSetting>Nastro di stoccaggio</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>È questo nastro l'ultimo della sua linea o sta scaricando in un assemblatore? Se selezionato, terrà gli oggetti finché non verranno prelevati. Se deselezionato, invierà gli oggetti al prossimo nastro o li lascerà cadere a terra (se c'è spazio).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsAtEndOfLine>Fine della linea di trasporto</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>estremamente alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>alto</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normale</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>basso</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filtro</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Imposta il filtro degli oggetti per questa direzione di uscita.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Scollegato)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Seleziona da copiare</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>I nastri trasportatori inviano gli oggetti lungo il loro percorso. Si collegano automaticamente ad altri nastri, inclusi quelli che puntano in direzioni diverse, escludendo i nastri che si guardano a vicenda. Puoi dividere le pile o filtrare selettivamente gli articoli verso altri nastri usando i deviatori dei nastri (finché il nastro e il deviatore sono entrambi sopra o sotto terra). Collegare nastri sopra e sotto terra richiede un ingresso o uscita sotterranea, ma gli estrattori non necessitano questa conversione indipendentemente dalla loro posizione.\n\nI nastri non sono sofisticati: spingono gli oggetti in qualsiasi spazio vuoto davanti a loro, inclusi contenitori di stoccaggio e depositi. Se vuoi posizionare gli oggetti nell’intero deposito target considera di abilitare "Può uscire verso l’intero deposito" nelle impostazioni del nastro. Non rispettano i filtri; questa funzione richiede estrattori.\n\nPuoi impostare qualsiasi segmento come "nastro finale" nelle impostazioni per far fermare l’oggetto in modo da poterlo usare con un assemblatore, senza bisogno di scaffale o una tramoggia.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>I nastri trasportatori a parete funzionano similmente ai nastri standard ma mantengono le stanze isolate l’una dall’altra. Lavorano con tutti i tipi di puller e si collegano perfettamente ai nastri standard. Puoi indirizzare il loro output verso lo stoccaggio senza usare un puller.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>I nastri sotterranei possono passare sotto macchinari e pareti senza problemi. Tuttavia, non interagiscono con i nastri standard a meno che non siano collegati tramite ingressi/uscite sotterranee. I nastri sotterranei richiedono anche un puller o un’uscita sotterranea per recuperare gli oggetti dal sottosuolo. Tieni presente che i deviatore devono corrispondere: i nastri sopra terra usano deviatore sopra terra, e quelli sotterranei usano deviatore sotterraneo.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Ingresso sotterraneo: necessario per unire i nastri standard con quelli sotterranei, ma non è richiesto per avviare una lunghezza di nastro sotterraneo. In altre parole, puoi collegare direttamente un puller sopra terra a un nastro sotterraneo standard per inviarlo sotto terra.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Uscita sotterranea: necessaria ai nastri sotterranei per uscire o interagire con lo stoccaggio, depositi e nastri sopra terra. Senza un’uscita, un nastro sotterraneo non terminato trasporterà gli oggetti finché qualcosa non li tira o non viene aggiunta un’altra sezione del nastro sotterraneo.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Imposta le direzioni di output, le priorità e i filtri degli articoli in Route. Il giradischi sceglie l’output con la massima priorità disponibile e alterna tra gli output di pari priorità.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Tieni premuto il pulsante sinistro del mouse e trascina per posizionare un nastro trasportatore.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Ruota questa sezione per indirizzare gli oggetti nella direzione desiderata.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Ruota questa sezione. I due nastri si affronteranno e non potranno scambiare oggetti tra loro.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Tieni premuto il pulsante sinistro del mouse e trascina per estendere il nastro trasportatore. Traccia indietro per accorciarlo. Rilascia per posizionare i progetti, oppure premi Esc per annullare.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Sezioni di nastro ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Percorso bloccato. Torna all’ultima cella valida.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Annulla percorso</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Cancella tutti i progetti {0} dall’ultimo trascinamento (Ctrl+Z).</RFE_Belt_UndoTip>
+
+  <RFE_SplitterRoute_Title>Percorso</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Ruote di distribuzione</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Imposta direzioni di uscita, priorità e filtri degli oggetti per una o più ruote di trasporto.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Modifica</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Tutte le selezionate</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>{0} selezionati</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Ingresso</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_Output>Uscita</RFE_SplitterRoute_Output>
+  <RFE_SplitterRoute_Open>Aperto</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Chiuso</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_OpenAction>Apri</RFE_SplitterRoute_OpenAction>
+  <RFE_SplitterRoute_CloseAction>Chiudi</RFE_SplitterRoute_CloseAction>
+  <RFE_SplitterRoute_Unavailable>Nessun percorso</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Floor>Pavimento</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Ingresso automatico</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>Nessuna uscita modificabile su questo lato.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} di {1} aperti</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_Priority>Priorità</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Filtro oggetti</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Tutti gli oggetti · Modifica</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Filtri diversi · Modifica</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} tipi consentiti · Modifica</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Copia filtro dal deposito…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Click sinistro — seleziona · Click destro — alterna</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Filtro condiviso per {0} uscite.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Filtri diversi. La prima uscita è usata come modello per tutti i {0}.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Applica a {0} uscite</RFE_SplitterRoute_ApplyFilter>
+
+  <RFE_TunnelView>Mostra i nastri trasportatori sotterranei sulla mappa.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Scegli un'uscita · {0} sezioni sotterranee</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Scegli una casella davanti all'ingresso.</RFE_Tunnel_Forward>
+  <RFE_Tunnel_Blocked>Non è possibile costruire un nastro sotterraneo qui.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Ruota l'uscita in modo che non punti verso il nastro in arrivo.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>L'ingresso non è collegato a un'uscita del nastro sotterraneo.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>L'uscita non è collegata a un ingresso del nastro sotterraneo.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_LinkName>Tunnel interrotto</RFE_Tunnel_LinkName>
+  <RFE_Tunnel_Connect>Collega il tunnel</RFE_Tunnel_Connect>
+  <RFE_Tunnel_ConnectDesc>Pianifica le sezioni sotterranee mancanti e orienta quelle esistenti verso l’uscita. Ruota anche l’ingresso o l’uscita se necessario.</RFE_Tunnel_ConnectDesc>
+</LanguageData>

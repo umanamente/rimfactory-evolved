@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeOneAssembler_I_HelpText>Ajoutez les tâches dans l’ordre voulu, sélectionnez la case de sortie, fournissez les ingrédients et branchez l’alimentation électrique. Apprenez les recettes des établis proches avec une base de recettes portable, puis installez-la dans la zone de transfert de données de l’assembleur.\n\nNiveau de compétence : 10. Art : 9.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Cet assembleur améliore sa vitesse et la qualité de ses produits avec la pratique. Son bonus de vitesse diminue pendant l’inactivité. Ajoutez les tâches dans l’ordre voulu, sélectionnez la case de sortie, fournissez les ingrédients et branchez l’alimentation électrique. Utilisez une base de recettes portable pour apprendre des recettes et les partager avec l’assembleur.\n\nNiveau de compétence : 20. Art : 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Ordre actuel : {0} ({1} travail restant)</SAL3_BillReport>
+  <SAL3_Products>Produits en attente de placement : {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>Aucune recette trouvée.</SALMessage_NoRecipes>
+  <SAL_Name>une machine</SAL_Name>
+  <SALInspect_RecipeReport>Recette actuelle : {0}\n Travail restant : {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Certains ordres ont été supprimés car l'assembleur intelligent ne peut plus les fabriquer.</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>Tâches</SAL3_BillsTabLabel>
+  <SALToggleForbidden>Autoriser l'utilisation des interdits</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Autoriser/Déautoriser l'auto‑assembleur à prendre des objets interdits. Cocher signifie autoriser.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Vitesse de production pour la recette actuelle ({0}) : {1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>Résumé</RFE.Quantum.Command>
+  <RFE.Quantum.Description>Voir les objets légendaires et d’exception produits par tous les assemblages quantiques principaux sur cette carte et gérer les notifications.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Assemblages quantiques</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Légendaire ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Exception ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Assemblages quantiques sur cette carte\n\nDepuis la dernière consultation\nLégendaire ×{0}\nException ×{1}\n\nCliquez pour ouvrir le résumé.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Depuis la dernière consultation</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>Tout le temps</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Item>Article</RFE.Quantum.Item>
+  <RFE.Quantum.Legendary>légendaire</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>merveille</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Total>Total</RFE.Quantum.Total>
+  <RFE.Quantum.Empty>Les assemblages n’ont encore produit aucun objet légendaire ou d’exception.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Aucun nouvel objet depuis votre dernière visite.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Afficher le résumé à droite</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Fermer le résumé masque l’avertissement pendant 5 secondes de temps réel. Il réapparaît uniquement s’il y a de nouveaux objets. Ce réglage s’applique à chaque carte de cette sauvegarde. Les totaux de production sont toujours disponibles sur l’assemblage.</RFE.Quantum.ShowTip>
+</LanguageData>

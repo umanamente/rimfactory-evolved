@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MineShaft.label>шахта</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Вход в шахту для ручной добычи. Назначьте работу, и поселенец отправится в гору за выбранным ресурсом. Иногда он находит редкие предметы или мусор.\nШахту нужно построить в скальной стене горы.</PRF_MineShaft.description>
+</LanguageData>

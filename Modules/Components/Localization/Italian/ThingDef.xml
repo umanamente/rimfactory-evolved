@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RoboticArm.label>braccio robotico</PRF_RoboticArm.label>
+  <PRF_RoboticArm.description>Un braccio robotico alimentato elettricamente necessario per la costruzione di edifici automatizzati. Può essere realizzato alla tavola di lavorazione robotica.</PRF_RoboticArm.description>
+  <PRF_ElectronicChip_I.label>chip IA di base</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>Un'unità di elaborazione tensoriale contenente l'intelligenza artificiale più rudimentale. Usata per macchine e robot iniziali.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>cornice macchina media</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Una cornice macchina di dimensioni medie usata per la costruzione di macchine più complesse e grandi.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>cornice macchina piccola</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Una cornice macchina piccola ma semplice usata nella costruzione di edifici automatizzati.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>cornice macchina avanzata</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>La scocca vuota di un edificio di automazione avanzato.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>UAV (impacchettato)</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Un veicolo aereo senza equipaggio capace di svolgere compiti semplici. Deve essere installato in una stazione dron per ricevere la programmazione corretta.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>core IA avanzato</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>Un'unità di elaborazione avanzata contenente intelligenza artificiale hi-tech, usata per macchine e robot avanzati.</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>processore qubit</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>Nel calcolo quantistico, un qubit o bit quantico è l'unità base dell'informazione quantistica—la versione quantistica del bit binario classico realizzata fisicamente con un dispositivo a due stati. Un qubit è un sistema quantomeccanico a due stati, uno dei più semplici sistemi quantici che mostra la peculiare natura della meccanica quantistica.</PRF_ElectronicChip_III.description>
+
+  <PRF_DataDisk.label>nastro audio magnetico</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Un nastro di materiale magnetico. Apparentemente può contenere 64 megabyte. Che primitività... Viene usato per creare database delle ricette per le macchine PRF.</PRF_DataDisk.description>
+</LanguageData>

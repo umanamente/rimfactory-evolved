@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>colonna di droni</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>Una colonna con {drones} droni pratici che puliscono la tua stanza del trono o il salone da pranzo, spegnono incendi, riforniscono i tuoi braciere e spostano le tue cose dal pavimento. Può anche sostenere un tetto e ha un aspetto gradevole.</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>stazione di droni per officina</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>Un mini aiuto per l'officina capace di trasportare, sollevare, spegnere incendi e pulire la tua officina entro un raggio configurabile. Raggi più lunghi richiederanno più energia.</PRF_MiniHelper.description>
+
+  <PRFDrone.label>drone</PRFDrone.label>
+  <PRFDrone.description>Un piccolo dronino a bassa quota.</PRFDrone.description>
+  <PRFDrone.tools.0.label>testa</PRFDrone.tools.0.label>
+</LanguageData>

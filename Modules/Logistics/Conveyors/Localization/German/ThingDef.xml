@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>schnelles Förderband</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Ein verbessertes Förderband, das {beltSpeed}-mal so schnell wie ein Standardbalken läuft. Funktioniert ähnlich wie der Standardbalken und gibt die Waren in Lager, Lagerzonen oder freien Raum ab.\nEine Ecke kann gebildet werden, indem man den Balken an die Seite eines anderen Balkens führt – er wird nahtlos weiterlaufen.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>Express-Förderband</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Ein fortschrittlicher Förderbalken für optimale Logistik, der {beltSpeed}-mal so schnell wie ein Standardbalken läuft (oder {fastBeltSpeed}-mal so schnell wie sein Vorgänger). Funktioniert ähnlich wie der Standardbalken und gibt die Waren in Lager, Lagerzonen oder freien Raum ab.\nEine Ecke kann gebildet werden, indem man den Balken an die Seite eines anderen Balkens führt – er wird nahtlos weiterlaufen.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>Untergrundausgang</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Verbindet das Untergrundförderband mit dem Oberflächenbalken. Gibt einen Ausgang zur Oberfläche und lässt die Waren fallen, wenn kein Oberflächenbalken vorhanden ist.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>Untergrundeingang</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Verbindet Oberflächenförderbalken mit Untergrundbalken. Dies ist der Eingang zu den unterirdischen Passagen.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>Förderband</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>Ein industrielles Förderband, das Gegenstände in eine bestimmte Richtung zu einem bestimmten Ort transportiert. Nützlich für die automatische Beförderung von Produkten, ohne dass Kolonisten sie selbst tragen müssen. Es gibt die Waren in Lager oder Lagerzonen ab – oder lässt sie einfach auf dem Boden liegen, wenn der Balken endet. Da sie recht unsophistiziert sind, geben sie gerne alles ab, was sie am Ende haben, wenn Platz vorhanden ist.\nEine Ecke kann gebildet werden, indem man den Balken an die Seite eines anderen Balkens führt – er wird nahtlos weiterlaufen.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>Balkendrehscheibe</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Führt eingehende Balken zusammen und leitet die Waren zu den aktivierten Ausgängen. Setze Filter und Prioritäten für jeden Ausgang oder wechsle zwischen gleichrangigen Zielen abwechselnd.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>Untergrund-Drehkreuz</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Ein unterirdisches Förderband-Drehscheibe. Funktioniert ähnlich wie ein Oberflächen-Drehscheibe, aber ohne das Chaos auf der Oberfläche.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>Wand-Drehkreuz</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Eine in die Wand eingebettete Förderband-Drehscheibe. Funktioniert ähnlich wie Standard-Drehscheiben und verbindet sich mit Oberflächenbalken.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>Untergrundbalken</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Untergrundförderbalken transportieren Gegenstände durch Tunnel unter dem Boden, sicher unter Wänden, Maschinen und anderen Balken ohne Verbindung.\nEr benötigt keinen Eingang oder Ausgang, es sei denn, er soll mit einem Standardoberflächenbalken verbunden werden.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>Wandbalken</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Bewegt Gegenstände – durch die Wand! Du kannst diese benutzen, um Wände zu überqueren oder Gegenstände entlang von ihnen zu bewegen. Wenn die Gegenstände das Ende erreichen, gelangen sie auf den Boden, sofern Platz vorhanden ist.</PRF_Conveyor_Wall_I.description></LanguageData>

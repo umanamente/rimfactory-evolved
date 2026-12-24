@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.label>Granitblöcke in Massen herstellen</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Zerteile Granitschoten zu nutzbaren Granitblöcken in Massen.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>Kalksteinblöcke in Massen herstellen</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Zerteile Kalkschoten zu nutzbaren Kalksteinblöcken in Massen.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>Marmorblöcke in Massen herstellen</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Zerteile Marmorschoten zu nutzbaren Marmorblöcken in Massen.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>Sandsteinblöcke in Massen herstellen</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Zerteile Sandschoten zu nutzbaren Sandsteinblöcken in Massen.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>Schieferblöcke in Massen herstellen</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Zerteile Schieferstücke zu nutzbaren Schieferblöcken in Massen.</PRF_SlateBlocksBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>Beliebige Steinblöcke in Massen herstellen</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Zerteile Gesteinsstücke zu nutzbaren Steinblöcken in Massen.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Steinblöcke aus Stück zerschneiden.</PRF_StoneBlocksAnyBulk.jobString>
+</LanguageData>

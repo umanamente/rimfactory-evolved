@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Startup warning dialog for competing RimFactory mod versions. Preserve all mod/package names,
+       literal filename ModsConfig.xml and -mod launch option. Distinguish mod list from game save; buttons
+       should be short but retain precise action. -->
+  <!-- Translators: Title for dialog when two RimFactory mods are active; indicates conflict. -->
+  <RFE.Conflict.Title>Two versions of RimFactory are enabled</RFE.Conflict.Title>
+  <!-- Translators: Title for dialog when three RimFactory mods are active; indicates more severe conflict. -->
+  <RFE.Conflict.TitleThree>Three versions of RimFactory are enabled</RFE.Conflict.TitleThree>
+  <!-- Translators: Button label that restarts the game after disabling conflicting mod(s). -->
+  <RFE.Conflict.TitleRestart>Restart RimWorld</RFE.Conflict.TitleRestart>
+  <!-- Translators: Explanation shown when both Evolved and Revived are enabled; informs user that Evolved’s
+       content is skipped and advises to disable Revived. -->
+  <RFE.Conflict.Revived>RimFactory Evolved and Project RimFactory Revived are both enabled. To avoid conflicts, the game skipped Evolved’s buildings and features.\n\nDisable Project RimFactory Revived and keep only RimFactory Evolved enabled.</RFE.Conflict.Revived>
+  <!-- Translators: Explanation for Evolved vs Lite conflict; notes that Evolved’s content is skipped, instructs
+       to open mod list, disable Lite, then restart. -->
+  <RFE.Conflict.Lite>RimFactory Evolved and Project RimFactory Lite are both enabled. To avoid conflicts, the game skipped Evolved’s buildings and features.\n\nOpen the mod list, disable Lite and keep only RimFactory Evolved enabled. Restart RimWorld.</RFE.Conflict.Lite>
+  <!-- Translators: Message for all three versions active; states Evolved’s content is skipped and directs user
+       to keep only Evolved enabled after disabling the others and restarting. -->
+  <RFE.Conflict.Both>Evolved, Revived and Lite are all enabled. To avoid conflicts, the game skipped Evolved’s buildings and features.\n\nOpen the mod list, disable Revived and Lite and keep only RimFactory Evolved enabled. Restart RimWorld.</RFE.Conflict.Both>
+  <!-- Translators: Tooltip or note describing the quick‑switch button: it disables Revived and restarts while
+       preserving other mod order. -->
+  <RFE.Conflict.QuickSwitch>The button below disables Revived and restarts RimWorld. All other mods stay in the same order.</RFE.Conflict.QuickSwitch>
+  <!-- Translators: Advice for existing colonies: keep original save, test switch on a copy to avoid data loss. -->
+  <RFE.Conflict.BackupSave>For an existing colony, keep your original save and test the switch on a copy.</RFE.Conflict.BackupSave>
+  <!-- Translators: Button that performs the quick‑switch action—disables Revived and triggers a restart. -->
+  <RFE.Conflict.Disable>Disable Revived and restart</RFE.Conflict.Disable>
+  <!-- Translators: Button that opens the in‑game mod list window for manual adjustments. -->
+  <RFE.Conflict.Mods>Open mod list</RFE.Conflict.Mods>
+  <!-- Translators: Button that exits RimWorld immediately from the conflict dialog. -->
+  <RFE.Conflict.Exit>Quit game</RFE.Conflict.Exit>
+  <!-- Translators: Instruction about the -mod launch option: remove conflicting versions from the command line
+       and restart. -->
+  <RFE.Conflict.CommandLine>The launch option -mod controls the active list. Remove the other RimFactory versions from that option and restart RimWorld.</RFE.Conflict.CommandLine>
+  <!-- Translators: Alert when active mods do not match the saved profile or a package appears twice; suggests
+       checking the mod list manually. -->
+  <RFE.Conflict.Mismatch>The active mods do not match the saved profile, or a package is listed twice. Check the mod list manually.</RFE.Conflict.Mismatch>
+  <!-- Translators: Message indicating load‑order issues for a mod. The placeholder {0} displays the name of the
+       affected mod. Reference: ConflictWindow.cs. -->
+  <RFE.Conflict.Order>Check the load order for {0}. Use the sort command in the mod list before restarting.</RFE.Conflict.Order>
+  <!-- Translators: Warning that no safe switch has been confirmed for a mod. The placeholder {0} shows the mod’s
+       name. Reference: ConflictWindow.cs. -->
+  <RFE.Conflict.Unverified>A safe switch has not been confirmed for {0}. Check compatibility in the mod list before disabling Revived.</RFE.Conflict.Unverified>
+  <!-- Translators: Error when profile verification fails; directs user to check ModsConfig.xml and the mod list
+       manually. -->
+  <RFE.Conflict.ReadFailed>Could not verify this profile. Check ModsConfig.xml and the mod list manually.</RFE.Conflict.ReadFailed>
+  <!-- Translators: Error when backup of ModsConfig.xml cannot be verified; informs that the game will remain
+       open and suggests checking file permissions. -->
+  <RFE.Conflict.BackupFailed>Could not verify a backup of ModsConfig.xml. The game will stay open. Check the file and folder permissions.</RFE.Conflict.BackupFailed>
+  <!-- Translators: Error in the startup conflict dialog. {0} is the path to a backup file, not a mod name.
+       Preserve the literal ModsConfig.xml and the line break before the path. Reference: ConflictWindow.cs. -->
+  <RFE.Conflict.WriteFailed>Could not verify the new mod list. Check ModsConfig.xml before restarting. The original was backed up to\n{0}</RFE.Conflict.WriteFailed>
+  <!-- Translators: Status message displayed while Revived is being disabled and the game restarts; advises
+       quitting if it stays open. -->
+  <RFE.Conflict.Restarting>Revived is disabled. Restarting RimWorld… If the game stays open, quit and start it again.</RFE.Conflict.Restarting>
+  <!-- Translators: Generic notice that changes require a restart; instructs to quit and relaunch if the game
+       remains open. -->
+  <RFE.Conflict.ManualRestart>Changes take effect after a restart. If the game stays open, quit and start it again.</RFE.Conflict.ManualRestart>
+  <!-- Translators: Message shown when Evolved’s content is unavailable outside the menu; recommends quitting
+       without saving, disabling auto‑load, keeping only Evolved enabled, then restarting. -->
+  <RFE.Conflict.OutsideMenu>Evolved’s buildings and features are unavailable. Quit without saving. Turn off automatic loading, keep only RimFactory Evolved enabled and start RimWorld again.</RFE.Conflict.OutsideMenu>
+</LanguageData>

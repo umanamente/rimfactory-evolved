@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <RepositoryRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../..'))</RepositoryRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(RepositoryRoot)/Core/**/*.cs;$(RepositoryRoot)/Modules/**/Code/**/*.cs;$(RepositoryRoot)/Compatibility/Mods/**/Code/**/*.cs;$(RepositoryRoot)/Compatibility/DLC/**/Code/**/*.cs;$(RepositoryRoot)/Compatibility/Shared/**/Code/**/*.cs;$(RepositoryRoot)/Compatibility/RimFactory/**/Code/**/*.cs"
+             Exclude="$(RepositoryRoot)/**/bin/**;$(RepositoryRoot)/**/obj/**;$(RepositoryRoot)/**/Tests/**;$(RepositoryRoot)/Compatibility/RimFactory/Conflict/**" />
+  </ItemGroup>
+</Project>

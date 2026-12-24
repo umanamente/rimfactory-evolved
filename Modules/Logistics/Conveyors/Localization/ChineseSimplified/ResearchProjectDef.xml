@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+
+
+  <!-- Tier 2 -->
+
+
+
+
+
+  <PRF_BeltsI.label>PRF: 工业传送带</PRF_BeltsI.label>
+  <PRF_BeltsI.description>基本工业传送带，直线和转弯。</PRF_BeltsI.description>
+
+  <PRF_BeltsII.label>PRF: 先进传送带</PRF_BeltsII.label>
+  <PRF_BeltsII.description>分离器，入墙式，地下传送带。</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>高级分拣系统</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>先进的物流技术能实现复杂的物品分拣。\n解锁壁内传送带、地下传送带、分流器、智能料斗，以及二型、转角和壁内提取器。</PRF_BeltsIII.description>
+</LanguageData>

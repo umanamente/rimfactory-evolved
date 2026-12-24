@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>RFE_WagonDroneDeliver</defName>
+    <driverClass>ProjectRimFactory.Wagons.JobDriver_WagonDroneDelivery</driverClass>
+    <!-- Translators: Ongoing pawn job report for a wagon drone carrying a construction material to a worksite. Preserve literal TargetA exactly: RimWorld replaces it with the material label. Keep a short natural ongoing-action phrase. -->
+    <reportString>delivering TargetA to construction.</reportString>
+    <suspendable>false</suspendable>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <carryThingAfterJob>true</carryThingAfterJob>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef>
+  <JobDef>
+    <defName>RFE_WagonDroneReturn</defName>
+    <driverClass>ProjectRimFactory.Wagons.JobDriver_WagonDroneReturn</driverClass>
+    <!-- Translators: Ongoing pawn job report while a wagon drone returns to its onboard dock. -->
+    <reportString>returning to wagon.</reportString>
+    <carryThingAfterJob>true</carryThingAfterJob>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef>
+  <JobDef>
+    <defName>RFE_WagonDroneWait</defName>
+    <driverClass>JobDriver_Wait</driverClass>
+    <!-- Translators: Ongoing pawn job report while a drone is waiting for a safe route back to its home wagon. -->
+    <reportString>waiting for a safe return route.</reportString>
+    <carryThingAfterJob>true</carryThingAfterJob>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef>
+</Defs>

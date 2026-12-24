@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Granite.label>louhi graniittia</PRF_Excavate_Granite.label>
+  <PRF_Excavate_Granite.description>Louhii graniittia.</PRF_Excavate_Granite.description>
+  <PRF_Excavate_Granite.jobString>Louhii graniittia.</PRF_Excavate_Granite.jobString>
+  <PRF_Excavate_Limestone.label>louhi kalkkikiveä</PRF_Excavate_Limestone.label>
+  <PRF_Excavate_Limestone.description>Louhii kalkkikiveä.</PRF_Excavate_Limestone.description>
+  <PRF_Excavate_Limestone.jobString>Louhii kalkkikiveä.</PRF_Excavate_Limestone.jobString>
+  <PRF_Excavate_Marble.label>louhi marmoria</PRF_Excavate_Marble.label>
+  <PRF_Excavate_Marble.description>Louhii marmoria.</PRF_Excavate_Marble.description>
+  <PRF_Excavate_Marble.jobString>Louhii marmoria.</PRF_Excavate_Marble.jobString>
+  <PRF_Excavate_Sandstone.label>louhi hiekkakiveä</PRF_Excavate_Sandstone.label>
+  <PRF_Excavate_Sandstone.description>Louhii hiekkakiveä.</PRF_Excavate_Sandstone.description>
+  <PRF_Excavate_Sandstone.jobString>Louhii hiekkakiveä.</PRF_Excavate_Sandstone.jobString>
+  <PRF_Excavate_Slate.label>louhi liusketta</PRF_Excavate_Slate.label>
+  <PRF_Excavate_Slate.description>Louhii liusketta.</PRF_Excavate_Slate.description>
+  <PRF_Excavate_Slate.jobString>Louhii liusketta.</PRF_Excavate_Slate.jobString>
+</LanguageData>

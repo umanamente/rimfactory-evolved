@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.Furnaces">
+  <Map From="Graphics/Textures/Icon.png" To="Textures/Industry/Furnace/Icon.png" />
+  <Map From="Graphics/Textures/Parts.png" To="Textures/Industry/Furnace/Parts.png" />
+  <Map From="Graphics/Textures/smelter_t0off.png" To="Textures/Industry/smelter_t0off.png" />
+  <Map From="Graphics/Textures/smelter_t0off_m.png" To="Textures/Industry/smelter_t0off_m.png" />
+  <Map From="Graphics/Textures/smelter_t1.png" To="Textures/Industry/smelter_t1.png" />
+  <Map From="Graphics/Textures/smelter_t1off.png" To="Textures/Industry/smelter_t1off.png" />
+  <Map From="Graphics/Textures/smelter_t2.png" To="Textures/Industry/smelter_t2.png" />
+  <Map From="Graphics/Textures/smelter_t2off.png" To="Textures/Industry/smelter_t2off.png" />
+</Module>

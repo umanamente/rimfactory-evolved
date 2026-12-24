@@ -1,0 +1,8 @@
+<ModMetaData>
+  <name>RimFactory Evolved interface tests</name>
+  <packageId>umanamente.rfe.interfacetests</packageId>
+  <author>Umanamente</author>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <loadAfter><li>umanamente.rimfactoryevolved</li></loadAfter>
+  <description>Graphical checks for disposable test maps.</description>
+</ModMetaData>

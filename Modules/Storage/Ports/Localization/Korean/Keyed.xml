@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>저장고를 연결하고 반입 또는 반출을 선택한 뒤 필요에 따라 물품 필터와 출력 제한을 설정하세요.</PRF_IOPort_I_HelpText>
+
+  <PRF_IOPort_IFridge_HelpText>입출력 포트처럼 작동합니다. RimFridge 사용 중 문제가 있으면 저장고 연결 및 설정을 확인하고 입력과 출력 모드를 전환해 보세요.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>출력 수량 설정</PRFIOOutputSettings>
+  <PRFIOMode>입출력 설정</PRFIOMode>
+  <PRFIOInput>입력</PRFIOInput>
+  <PRFIOOutput>출력</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>체크할 경우 설정한 수량보다 많은 양의 물품이 스토리지에 존재하는 경우에만 해당 물품을 가져옵니다.\n\n스토리지에 저장된 물건이 설정 수량보다 적은 경우 물건을 스토리지로 되돌려 보냅니다.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>체크할 경우 설정한 수량까지만 물품을 가져옵니다.\n\n포트 위에 설정 수량보다 많은 양이 물품이 있을 경우 초과분은 스토리지로 되돌려 보냅니다.</IOPort_Maximum_UseTooltip>
+
+  <IOPort_Maximum>현재 최댓값: {0}</IOPort_Maximum>
+  <IOPort_Minimum>현재 최솟값: {0}</IOPort_Minimum>
+  <RFE_PortPawnIntake>물품 반입 허용</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>이 포트가 선택한 저장고보다 가까우면 정착민이 여기에 물품을 맡길 수 있습니다. 우선순위, 필터, 접근은 저장고가 제어합니다. 반입 중에도 회수할 수 있습니다.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>기계에 공급</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>입력 구역에 이 포트가 있는 기계는 연결된 저장고에서 예약되지 않은 물품을 직접 가져갈 수 있습니다. 정착민도 동시에 포트를 사용합니다.</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Close>닫기</RFE_Ports_Close>
+  <RFE_Ports_Port>포트</RFE_Ports_Port>
+  <RFE_Ports_Store>저장고</RFE_Ports_Store>
+  <RFE_Ports_Access>정착민 접근</RFE_Ports_Access>
+  <RFE_Ports_Back>뒤로</RFE_Ports_Back>
+  <RFE_Ports_Choose>연결된 포트 편집</RFE_Ports_Choose>
+  <RFE_Ports_Compatible>호환됨</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>연결된 포트</RFE_Ports_Connected>
+  <RFE_Ports_Count>포트</RFE_Ports_Count>
+  <RFE_Ports_Current>연결됨</RFE_Ports_Current>
+  <RFE_Ports_Direct>지도 또는 목록에서 저장고를 선택하세요</RFE_Ports_Direct>
+  <RFE_Ports_Edit>이름 변경</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>모두</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>변경 가능</RFE_Ports_Editable>
+  <RFE_Ports_Empty>연결된 포트 없음</RFE_Ports_Empty>
+  <RFE_Ports_Filter>물품 필터</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>출력 전용</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>방향</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>배출 물품 사용 금지</RFE_Ports_Forbid>
+  <RFE_Ports_From>저장고에서 꺼내기</RFE_Ports_From>
+  <RFE_Ports_High>최대</RFE_Ports_High>
+  <RFE_Ports_Hint>편집한 설정만 변경됩니다</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>유효한 숫자를 입력하세요. 최솟값은 최댓값보다 클 수 없습니다.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>출력 설정</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>저장고 변경</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>최소</RFE_Ports_Low>
+  <RFE_Ports_Map>여기 또는 지도에서 선택</RFE_Ports_Map>
+  <RFE_Ports_MapOver>클릭하여 선택</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>연결 없음</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>호환되는 저장고 없음</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>연결됨</RFE_Ports_Now>
+  <RFE_Ports_OutOf>/</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>저장고 선택</RFE_Ports_Picker>
+  <RFE_Ports_PortTip>선택한 포트의 저장고와 방향을 설정합니다. 지도나 목록에서 저장고를 선택할 수 있습니다.</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>포트</RFE_Ports_Ports>
+  <RFE_Ports_Preview>미리 보기</RFE_Ports_Preview>
+  <RFE_Ports_Search>저장고 검색</RFE_Ports_Search>
+  <RFE_Ports_Shared>서로 다른 저장고</RFE_Ports_Shared>
+  <RFE_Ports_Sort>재정리</RFE_Ports_Sort>
+  <RFE_Ports_StoreTip>저장고와 연결된 포트를 관리합니다.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>새 저장고</RFE_Ports_Switch>
+  <RFE_Ports_To>저장고에 넣기</RFE_Ports_To>
+  <RFE_Ports_Unchanged>변경 없음</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>연결 해제</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>혼합</RFE_Ports_Varies>
+  <RFE_Ports_Planned>설계도</RFE_Ports_Planned>
+  <RFE_Ports_Building>건설 중</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>고급 포트</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>밀어내기 장치</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>냉장 포트</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>저장고 건설 대기</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>건설 완료 후 포트 연결</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>요청 시</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>정착민 반입 및 기계 접근</RFE_Ports_Smart>
+</LanguageData>

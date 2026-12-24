@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
+  <PRF.ThornyMemorialTitle>Пегас Thornsworth</PRF.ThornyMemorialTitle>
+  <PRF.ThornyMemorialDesc>Кажется, этот пегас испражняется кексами. Это последняя работа художника и программиста Thornsworth, созданная им, когда он терял зрение. Пегаса окружает сообщество счастливых друзей.\n\nПокойся с миром, Thornsworth, 19 сентября 2020 года.\n\nМы будем скучать по тебе.</PRF.ThornyMemorialDesc>
+
+  <RFE.Collection.Tab>Коллекция</RFE.Collection.Tab>
+  <RFE.Collection.Title>Коллекция Thornsworth</RFE.Collection.Title>
+  <RFE.Collection.Legendary>Легендарная скульптура</RFE.Collection.Legendary>
+  <RFE.Collection.Created>{0} создал уникальную скульптуру «{1}». Второй такой в этом мире не будет.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Прочитайте её историю и соберите всю коллекцию. Заказывайте у автомата большие скульптуры — каждый шедевр может стать новой работой серии.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>Вы собрали всю коллекцию! Прочитайте историю последней скульптуры. Истории всех работ доступны на вкладке «{0}» у автомата.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} создал эту скульптуру. Второй такой не будет.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Создано {0} из {1}   ·   Осталось {2}</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Создано {0} из {1}   ·   Коллекция собрана</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Не создано</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Здесь появятся памятные скульптуры. Закажите на автомате Thornsworth большую скульптуру. Каждый шедевр может стать уникальной легендарной работой.</RFE.Collection.Empty>
+  <RFE.Collection.Jump>Перейти к скульптуре</RFE.Collection.Jump>
+  <RFE.Collection.Series>Коллекция {0}</RFE.Collection.Series>
+  <RFE.Collection.Total>Всего {0} из {1}</RFE.Collection.Total>
+  <RFE.Collection.Page>Страница {0} из {1}</RFE.Collection.Page>
+  <RFE.Collection.EmptySeries>Здесь появятся уникальные скульптуры. Закажите на автомате Thornsworth большую скульптуру. Каждый шедевр может стать уникальной легендарной работой.</RFE.Collection.EmptySeries>
+
+  <RFE.Memorial.Printer.Title>3D-печать</RFE.Memorial.Printer.Title>
+  <!-- Переводчикам. «Серая пыль» отсылает к фантастическому сценарию grey goo / gray goo («серая слизь»), в котором крошечные автоматы бесконтрольно копируют себя. Сохраните образ обычной серой пыли, которой за ночь становится вдвое больше. Не объясняйте шутку в игровом тексте. -->
+  <RFE.Memorial.Printer.Description>Художественный автомат Thornsworth напечатал уменьшенную копию самого себя. К вечеру на её платформе скопилось немного серой пыли. Утром пыли стало вдвое больше.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+
+  <RFE.Memorial.InfinityBelt.Title>Ещё один круг</RFE.Memorial.InfinityBelt.Title>
+  <RFE.Memorial.InfinityBelt.Description>Конвейерная лента образует знак бесконечности. На ближнем повороте стоит маленький куб. Чтобы вернуться на прежнее место, он дважды пройдёт через середину восьмёрки — один раз над лентой, другой раз под ней.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+
+  <RFE.Memorial.Handover.Title>Из рук в руки</RFE.Memorial.Handover.Title>
+  <RFE.Memorial.Handover.Description>Два манипулятора держат за углы плиту с чертежом конвейера. Один уже принял её вес, другой ещё не разжал захват.\n\nПосле смерти Thornsworth его товарищи продолжили работу над Project RimFactory Revived. В декабре 2020 года они выпустили обновление с нарисованными им конвейерными лентами и разделителями.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+
+  <RFE.Memorial.SharedPlan.Title>Общий чертёж</RFE.Memorial.SharedPlan.Title>
+  <RFE.Memorial.SharedPlan.Description>Трое колонистов склонились над чертежом конвейера. В пометках на полях легко различить три почерка. А на плавном изгибе ленты уже не разобрать, где один закончил линию и другой её продолжил.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+
+  <RFE.Memorial.Pegasus.Title>Пегас</RFE.Memorial.Pegasus.Title>
+  <RFE.Memorial.Pegasus.Description>Маленький Пегас встал на дыбы и высоко поднял голову. Статуя выглядит так, словно её напечатали на 3D-принтере. На шее и боках видны тонкие ровные линии, по которым можно пересчитать слои.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
+
+  <RFE.Memorial.AncientConveyor.Title>Древний конвейер</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Description>На стеле высечен древний конвейер. У самого основания лента поворачивает, и её пластины расходятся веером. Эта модель давно устарела, но её устройство легло в основу современных сортировщиков и механизмов подачи деталей.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
+
+  <RFE.Memorial.PegasusWing.Title>Крыло Пегаса</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>Из каменной плиты выступают голова, грудь и передние ноги взлетающего Пегаса. У основания пряди его хвоста сплетаются с резным узором. Верхний край стелы образуют длинные перья раскрытого крыла.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+
+  <RFE.Memorial.Splitter.Title>Разделитель</RFE.Memorial.Splitter.Title>
+  <RFE.Memorial.Splitter.Description>От подножия стелы к корпусу разделителя поднимается одна конвейерная лента. Из него выходят две и плавно расходятся в стороны. На обеих повторяется ступенчатый узор звеньев первой ленты.\n\nПамяти Thornsworth, художника и разработчика Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+</LanguageData>

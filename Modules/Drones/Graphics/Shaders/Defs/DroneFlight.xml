@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_DroneFlight</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_DroneFlight.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_DroneFlight.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <!-- Draw the load after wall-edge shading, before the map light overlay. -->
+      <renderQueue>2960</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_DroneFlight</defName>
+    <shaderPath>Map/RFE_DroneFlight</shaderPath>
+  </ShaderTypeDef>
+</Defs>

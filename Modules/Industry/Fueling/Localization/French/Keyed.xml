@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FuelingMachine_HelpText>La machine de ravitaillement est très simple à utiliser. Dirigez le bras robotique désigné par la cellule jaune vers la structure que vous souhaitez alimenter, placez du carburant à côté dans les cellules blanches et fournissez-lui l’énergie.\n\nElle recharge la plupart des unités standard pouvant être ravitaillées.\nElle peut également ravitailler les mortiers et certains mortiers/turrets modifiés.\n(Prend en charge les turrets CE et les torpilles SoS.)</PRF_FuelingMachine_HelpText></LanguageData>

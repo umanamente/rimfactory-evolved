@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.ThanksForAllTheFish">
+  <Map From="Data/Patches/Thanks_For_All_The_Fish.xml" To="Patches/Fishing/Thanks_For_All_The_Fish.xml" />
+</Module>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>Квантове Пристрій</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Треба інсанаційна технологія – збільшує швидкість досліджень на 75 %. Потрібно розмістити поблизу високотехнологічного робочого столу. Споживає багато енергії. Один робочий стіл може бути підключений лише до одного квантового пристрою.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>Енергетичний Конденсатор</PaperclipFactory.label>
+  <PaperclipFactory.description>Машина, що конденсує EMC з будь‑якого сировинного матеріалу – металу, рослини чи тіла. Перетворює його в куби EMC.</PaperclipFactory.description>
+  <AtomicReconstructor.label>Атомний Реконструктор</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Перетворює ваші куби EMC назад у сировину.\nВикористовується як база даних креслень для перетворення EMC у ресурси знову.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>Мега‑Капаситор</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Батарея з ємністю 1000000Вт·год. Має 100% ефективність і водонепроникна.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>Гекс‑Капаситор</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Батарея, що використовує гекс‑клітини для зберігання 16 млн ватних днів енергії. Має 100 % ефективність і водонепроникна.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>Дублювальник EMC</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>Набір Банака-Тарскі, налаштований на дублювання EMC. Щодня кількість збереженого EMC збільшується на 5 %. Будь-які спроби порушити його призведуть до знищення всіх збережених EMC.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>EMC</Paperclip.label>
+  <Paperclip.description>EMC (Енергія‑Матеріальна Ковалентність) використовується як «валюта», коли предмети перетворюються у EMC.\nВони представлені маленькими енергетичними кубиками, кожен з яких важить рівно 1 г.\nМожна використовувати для повернення в сирий матеріал або як паливо для різних пристроїв. Подумайте про еквівалентний обмін.\n\n‑EMC навіть може бути пов’язана з відомим рівнянням Ейнштейна E=mc², що демонструє відповідність маси та енергії.</Paperclip.description>
+  <PRFComputronium.label>Компутроній</PRFComputronium.label>
+  <PRFComputronium.description>Комплекс електроніки, здатний виконувати понад 10^63 паралельних операцій з рухомою комою за секунду. Сам по собі не містить ШІ; імовірно, його створили як носій штучного надінтелекту.</PRFComputronium.description>
+  <PRFXComposite.label>X‑Composite – дуже красивий і м’який матеріал. Його унікальна молекулярна структура дозволяє йому функціонувати як тканина й метал.</PRFXComposite.label>
+  <PRFXComposite.description>Дуже красивий і м’який матеріал. Його унікальна молекулярна структура дозволяє йому функціонувати як тканина, так і метал.</PRFXComposite.description>
+  <PRFYComposite.label>Y‑Composite – дуже жорсткий та міцний матеріал. Має чотирираз більше здоров'я, ніж пласталь. Зброї з Y‑Composite мають значно скорочений час перезарядки.</PRFYComposite.label>
+  <PRFYComposite.description>Дуже жорсткий та міцний матеріал. Має чотириразово більше очок здоров'я, ніж пласталь. Зброї з Y‑композиту мають значно скорочений час перезарядки.</PRFYComposite.description>
+  <PRFZComposite.label>Z‑Composite – екзотичний, багатофункціональний матеріал, що може виступати як дерево, метал, камінь або тканина залежно від умов. Він жорсткий, але легко гнучкий; гострий, але легко формований.</PRFZComposite.label>
+  <PRFZComposite.description>Екзотичний матеріал, який за відповідних умов може набувати практично будь-яких емерджентних властивостей. Може слугувати деревиною, металом, каменем або тканиною. Він жорсткий, але легко гнеться, гострий, але легко піддається формуванню.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>Кусок вольатиту</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Цей предмет не можна використовувати як матеріал. Він застосовується у виробництві ванометриків. Через свою волатильність розчиняється через 24 години.</PRFVolatiteChunk.description>
+  <PRF_EmcPowerGenerator.label>Генерує енергію, споживаючи EMC. Потрібно підживлювати вручну.</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>Створює енергію, споживаючи EMC. Потрібно заправляти вручну.</PRF_EmcPowerGenerator.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FurnaceI.label>forno a blast</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Un semplice forno di prima generazione con minima automazione. Brucia l'abbigliamento indesiderato e fonde risorse grezze in materiali utili.\n\nPrende automaticamente i materiali (o rifiuti) nelle celle bianche circostanti il forno - ha un raggio di ingresso di una cella - e produce (cellula gialla) qualsiasi metallo finito in una cella che puoi specificare.\n(Ricorda di rimuoverlo rapidamente così non si intasera).\nUsa legno come combustibile per la fusione.</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>forno industriale</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>Questo secondo, più avanzato, forno è un dispositivo industriale avanzato capace di bruciare oggetti e fondere risorse grezze in materiali utili.\nRichiede sia carburante che elettricità, anche se è più efficiente del forno precedente.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>forno avanzato</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Un forno avanzato capace di bruciare cose e fondere risorse grezze in materiali utili molto più velocemente delle versioni precedenti.\n\n(Questo forno è il migliore e più veloce in Project RimFactory.)\n\nImporta qualsiasi ricetta dall'elettroforno e dal crematorio.</PRF_FurnaceIII.description></LanguageData>

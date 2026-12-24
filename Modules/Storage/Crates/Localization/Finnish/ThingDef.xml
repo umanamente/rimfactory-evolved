@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_WoodCrate_II.label>puulaatikko</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.description>Suuri laatikko, johon mahtuu {capacity} pinoa. Laatikossa olevat esineet eivät vaurioidu säilytyksessä.</PRF_WoodCrate_II.description>
+  <PRF_SteelCrate_II.label>teräslaatikko</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.description>Suuri laatikko, johon mahtuu {capacity} pinoa. Laatikossa olevat esineet eivät vaurioidu säilytyksessä.</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_I.label>pieni teräslaatikko</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>Pieni teräslaatikko, johon mahtuu {capacity} pinoa. Laatikossa olevat esineet eivät vaurioidu säilytyksessä.</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>pieni puulaatikko</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>Pieni ja yksinkertainen laatikko, johon mahtuu {capacity} pinoa. Laatikossa olevat esineet eivät vaurioidu säilytyksessä.</PRF_WoodCrate_I.description>
+</LanguageData>

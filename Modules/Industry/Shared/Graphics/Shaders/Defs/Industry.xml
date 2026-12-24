@@ -1,0 +1,16 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Industry</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Industry.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Industry.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3158</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Industry</defName>
+    <shaderPath>Map/RFE_Industry</shaderPath>
+  </ShaderTypeDef>
+</Defs>

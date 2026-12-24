@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Anorthosite.label>Anorthosit abbauen</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>Baut Anorthosit ab.</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>Baut Anorthosit ab.</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Basalt.label>Basalt abbauen</PRF_Excavate_Basalt.label>
+  <PRF_Excavate_Basalt.description>Baut Basalt ab.</PRF_Excavate_Basalt.description>
+  <PRF_Excavate_Basalt.jobString>Baut Basalt ab.</PRF_Excavate_Basalt.jobString>
+  <PRF_Excavate_Chalk.label>Kreide abbauen</PRF_Excavate_Chalk.label>
+  <PRF_Excavate_Chalk.description>Baut Kreide ab.</PRF_Excavate_Chalk.description>
+  <PRF_Excavate_Chalk.jobString>Baut Kreide ab.</PRF_Excavate_Chalk.jobString>
+  <PRF_Excavate_Charnockite.label>Charnockit abbauen</PRF_Excavate_Charnockite.label>
+  <PRF_Excavate_Charnockite.description>Baut Charnockit ab.</PRF_Excavate_Charnockite.description>
+  <PRF_Excavate_Charnockite.jobString>Baut Charnockit ab.</PRF_Excavate_Charnockite.jobString>
+  <PRF_Excavate_Dacite.label>Dazit abbauen</PRF_Excavate_Dacite.label>
+  <PRF_Excavate_Dacite.description>Baut Dazit ab.</PRF_Excavate_Dacite.description>
+  <PRF_Excavate_Dacite.jobString>Baut Dazit ab.</PRF_Excavate_Dacite.jobString>
+  <PRF_Excavate_Jaspillite.label>Jaspilit abbauen</PRF_Excavate_Jaspillite.label>
+  <PRF_Excavate_Jaspillite.description>Baut Jaspilit ab.</PRF_Excavate_Jaspillite.description>
+  <PRF_Excavate_Jaspillite.jobString>Baut Jaspilit ab.</PRF_Excavate_Jaspillite.jobString>
+  <PRF_Excavate_Lepidolite.label>Lepidolith abbauen</PRF_Excavate_Lepidolite.label>
+  <PRF_Excavate_Lepidolite.description>Baut Lepidolith ab.</PRF_Excavate_Lepidolite.description>
+  <PRF_Excavate_Lepidolite.jobString>Baut Lepidolith ab.</PRF_Excavate_Lepidolite.jobString>
+  <PRF_Excavate_Lherzolite.label>Lherzolith abbauen</PRF_Excavate_Lherzolite.label>
+  <PRF_Excavate_Lherzolite.description>Baut Lherzolith ab.</PRF_Excavate_Lherzolite.description>
+  <PRF_Excavate_Lherzolite.jobString>Baut Lherzolith ab.</PRF_Excavate_Lherzolite.jobString>
+  <PRF_Excavate_Lignite.label>Braunkohle abbauen</PRF_Excavate_Lignite.label>
+  <PRF_Excavate_Lignite.description>Baut Braunkohle ab.</PRF_Excavate_Lignite.description>
+  <PRF_Excavate_Lignite.jobString>Baut Braunkohle ab.</PRF_Excavate_Lignite.jobString>
+  <PRF_Excavate_Migmatite.label>Migmatit abbauen</PRF_Excavate_Migmatite.label>
+  <PRF_Excavate_Migmatite.description>Baut Migmatit ab.</PRF_Excavate_Migmatite.description>
+  <PRF_Excavate_Migmatite.jobString>Baut Migmatit ab.</PRF_Excavate_Migmatite.jobString>
+  <PRF_Excavate_Monzonite.label>Monzonit abbauen</PRF_Excavate_Monzonite.label>
+  <PRF_Excavate_Monzonite.description>Baut Monzonit ab.</PRF_Excavate_Monzonite.description>
+  <PRF_Excavate_Monzonite.jobString>Baut Monzonit ab.</PRF_Excavate_Monzonite.jobString>
+  <PRF_Excavate_Obsidian.label>Obsidian abbauen</PRF_Excavate_Obsidian.label>
+  <PRF_Excavate_Obsidian.description>Baut Obsidian ab.</PRF_Excavate_Obsidian.description>
+  <PRF_Excavate_Obsidian.jobString>Baut Obsidian ab.</PRF_Excavate_Obsidian.jobString>
+  <PRF_Excavate_Rhyolite.label>Rhyolith abbauen</PRF_Excavate_Rhyolite.label>
+  <PRF_Excavate_Rhyolite.description>Baut Rhyolith ab.</PRF_Excavate_Rhyolite.description>
+  <PRF_Excavate_Rhyolite.jobString>Baut Rhyolith ab.</PRF_Excavate_Rhyolite.jobString>
+  <PRF_Excavate_Scoria.label>vulkanische Schlacke abbauen</PRF_Excavate_Scoria.label>
+  <PRF_Excavate_Scoria.description>Baut vulkanische Schlacke ab.</PRF_Excavate_Scoria.description>
+  <PRF_Excavate_Scoria.jobString>Baut vulkanische Schlacke ab.</PRF_Excavate_Scoria.jobString>
+  <PRF_Excavate_Serpentinite.label>Serpentinit abbauen</PRF_Excavate_Serpentinite.label>
+  <PRF_Excavate_Serpentinite.description>Baut Serpentinit ab.</PRF_Excavate_Serpentinite.description>
+  <PRF_Excavate_Serpentinite.jobString>Baut Serpentinit ab.</PRF_Excavate_Serpentinite.jobString>
+  <PRF_Excavate_Siltstone.label>Siltstein abbauen</PRF_Excavate_Siltstone.label>
+  <PRF_Excavate_Siltstone.description>Baut Siltstein ab.</PRF_Excavate_Siltstone.description>
+  <PRF_Excavate_Siltstone.jobString>Baut Siltstein ab.</PRF_Excavate_Siltstone.jobString>
+  <PRF_Excavate_Sovite.label>Sovit abbauen</PRF_Excavate_Sovite.label>
+  <PRF_Excavate_Sovite.description>Baut Sovit ab.</PRF_Excavate_Sovite.description>
+  <PRF_Excavate_Sovite.jobString>Baut Sovit ab.</PRF_Excavate_Sovite.jobString>
+  <PRF_Excavate_Thometzekite.label>Thometzekit abbauen</PRF_Excavate_Thometzekite.label>
+  <PRF_Excavate_Thometzekite.description>Baut Thometzekit ab.</PRF_Excavate_Thometzekite.description>
+  <PRF_Excavate_Thometzekite.jobString>Baut Thometzekit ab.</PRF_Excavate_Thometzekite.jobString>
+</LanguageData>

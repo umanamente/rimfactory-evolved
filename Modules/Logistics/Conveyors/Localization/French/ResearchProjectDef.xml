@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BeltsI.label>réseau de convoyeurs de base</PRF_BeltsI.label>
+  <PRF_BeltsI.description>Le déplacement continu des matières premières et des produits finis dans une usine est fastidieux mais essentiel. Comprendre les bases des réseaux de convoyeurs est crucial pour répondre aux besoins de production et déterminer les taux de fabrication.</PRF_BeltsI.description>
+  <PRF_BeltsII.label>systèmes de tri basiques</PRF_BeltsII.label>
+  <PRF_BeltsII.description>Orienter les objets vers la zone appropriée de l’usine simplifie et diversifie son agencement. \nDébloque : extracteur simple, extracteur de zone de croissance et répartiteur pour convoyeurs normaux.</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>systèmes de tri avancés</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>Une mise en œuvre logistique sophistiquée permet un tri d’objets avancé. \nDébloque : convoyeurs muraux et souterrains, répartiteurs, trieurs intelligents ainsi que les extracteurs Mk.II, d’angle et muraux.</PRF_BeltsIII.description>
+</LanguageData>

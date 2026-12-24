@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.label>produci blocchi di granito in serie</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Taglia i pezzi di granito in blocchi di granito utilizzabili in serie.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>produci blocchi di calcare in serie</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Taglia i pezzi di calcare in blocchi di calcare utilizzabili in serie.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>produci blocchi di marmo in serie</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Taglia i pezzi di marmo in blocchi di marmo utilizzabili in serie.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>produci blocchi di arenaria in serie</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Taglia i pezzi di arenaria in blocchi di arenaria utilizzabili in serie.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>produci blocchi di ardesia in serie</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Taglia i pezzi di ardesia in blocchi di ardesia utilizzabili in serie.</PRF_SlateBlocksBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>produci blocchi di pietra in serie</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Taglia i pezzi di roccia in blocchi di pietra utilizzabili in serie.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_StoneBlocksAnyBulk.jobString>
+</LanguageData>

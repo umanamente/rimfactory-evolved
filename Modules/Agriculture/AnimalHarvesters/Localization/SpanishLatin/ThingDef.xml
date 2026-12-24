@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Shearer.label>esquiladora</PRF_Shearer.label>
+  <PRF_Shearer.description>Una estación con esquiladoras industriales equipadas con sensores de movimiento. Extrae de forma rápida y automática la lana de los animales de tu colonia.\n\nMantén la estación abastecida de alimento para atraer a los animales. Deja el producto en la casilla donde se encuentra el animal esquilado.</PRF_Shearer.description>
+  <PRF_Milker.label>ordeñadora</PRF_Milker.label>
+  <PRF_Milker.description>Una estación equipada con tubos accionados por servomotores que localizan las glándulas mamarias para ordeñar a tus animales de granja.\n\nMantén la estación abastecida de alimento para atraer a los animales. Deja el producto en la casilla donde se encuentra el animal ordeñado.</PRF_Milker.description>
+  <PRF_GenericAnimalHarvester.label>recolector de productos animales T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Una instalación sofisticada con diversas herramientas para recolectar cuidadosamente todo tipo de productos animales, incluso de especies más exóticas.\n\nMantén la estación abastecida de alimento para atraer a los animales. Deja el producto en la casilla donde se encuentra el animal.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>Cosechador de Animales T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Este es un cosechador de animales avanzado que puede recolectar una amplia gama de productos de los animales, cuenta con una zona de extracción frontal que se puede ampliar mediante un potenciador eléctrico. Si instalas RimFridge lo enfriará para evitar que la comida se echa a perder con el tiempo.</PRF_GenericAnimalHarvester_II.description></LanguageData>

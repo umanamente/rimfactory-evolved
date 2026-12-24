@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Translators: Cultivator tools; placement and rotation commands, optional seed mod. SeedsPlease is a mod
+       name. -->
+  <!-- Translators: Button tooltip for rotating a cultivator clockwise; {0} shows the current orientation string
+       passed to the translation call. -->
+  <CultivatorTools_AdjustDirection_Desc>Click to rotate clockwise. Current direction is: {0}</CultivatorTools_AdjustDirection_Desc>
+  <!-- Translators: Detailed description shown when SeedsPlease mod is active, explaining that the device will
+       automatically search its radius (brown zone) for seeds to plant. Reference: Building_Cultivator.cs. -->
+  <CultivatorTools_SeedsPleaseActiveDesc>NOTE: Because you are using SeedsPlease, the cultivator will search for seeds in its radius to plant (brown zone).</CultivatorTools_SeedsPleaseActiveDesc>
+  <!-- Translators: Flavor text displayed when SeedsPlease mod is not detected, indicating the device does not
+       require external seed input. Reference: Building_Cultivator.cs. -->
+  <CultivatorTools_SeedsPleaseInactiveDesc>The mod SeedsPlease has not been detected. This device does not require seeds.</CultivatorTools_SeedsPleaseInactiveDesc>
+
+
+
+  <!--================================ Cultivators ==============================-->
+  <!-- Drone Cultivators -->
+  <!-- Translators: First‑generation agricultural drone description, shown as tooltip when selecting the drone
+       unit. -->
+  <PRF_DroneCultivator_I_HelpText>A first-generation agricultural drone specifically tasked to tend to plants. It will not haul the final product to storage.</PRF_DroneCultivator_I_HelpText>
+  <!-- Translators: Second‑gen drone with sun lamp; tooltip explaining added lighting capability for dark‑area
+       farming. -->
+  <PRF_DroneCultivator_II_sun_HelpText>An improved version of the initial drone cultivator variant. This second-generation drone cultivator is capable of faster tending of crops, hauling, and cutting. This variant has a sun lamp attached to it, allowing crops to grow even in the dark.</PRF_DroneCultivator_II_sun_HelpText>
+  <!-- Translators: Second‑gen drone without lamp; same tooltip as 147 minus light feature. -->
+  <PRF_DroneCultivator_II_HelpText>An improved version of the initial drone cultivator variant. This second-generation drone cultivator is capable of faster tending of crops, hauling, and cutting.</PRF_DroneCultivator_II_HelpText>
+  <!-- Translators: Third‑gen drone with expanded cargo and harvesting functions; tooltip for machine details
+       panel. -->
+  <PRF_DroneCultivator_III_HelpText>A third-generation drone cultivator, and of the latest design. It will work with superior agricultural skills and hold additional drones compared to its predecessor. It will cut, grow, harvest, and haul any items to a stockpile if available within the range.</PRF_DroneCultivator_III_HelpText>
+  <!-- Mechanite Cultivators-->
+  <!-- Translators: Nano‑cultivator that operates autonomously, twice the speed of earlier models; tooltip in
+       machine info window. -->
+  <PRF_OldTypeCultivator_I_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike other computerized cultivators, this variant requires no drones and will perform the same farming tasks at twice the speed. It can cut, grow, harvest, maintain hydroponics, and haul any items to a stockpile if available within the range.</PRF_OldTypeCultivator_I_HelpText>
+  <!-- Translators: Nano‑cultivator variant with sun lamp; tooltip includes note about built‑in lighting. -->
+  <PRF_OldTypeCultivator_Sun_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike other computerized cultivators, this variant requires no drones and will perform the same farming tasks at twice the speed. It can cut, grow, harvest, maintain hydroponics, and haul any items to a stockpile if available within the range.\nThis specific variant features a fully operational sun lamp for your plants.</PRF_OldTypeCultivator_Sun_HelpText>
+  <!-- Translators: Advanced nano‑cultivator, five times faster than first gen; tooltip for machine details
+       panel. -->
+  <PRF_OldTypeCultivator_Xl_HelpText>An advanced version of the first-generation nano cultivator. This variant has been upgraded to operate at five times the speed compared to its predecessors.</PRF_OldTypeCultivator_Xl_HelpText>
+  <!-- Sprinklers -->
+  <!-- Translators: Sprinkler that randomly boosts crop growth by one hour per round; tooltip shows current
+       target cell when selected. -->
+  <PRF_Sprinkler_I_HelpText>The sprinkler randomly boosts the growth of crops and plants by 1 hour each round. You can see which cell it is currently working at by selecting it.</PRF_Sprinkler_I_HelpText></LanguageData>

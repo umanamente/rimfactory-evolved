@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Industry.Refinery">
+  <Map From="Graphics/Textures/MetalRefinery.png" To="Textures/Industry/MetalRefinery.png" />
+  <Map From="Graphics/Textures/RefineryCycle.png" To="Textures/Industry/Machines/RefineryCycle.png" />
+  <Map From="Graphics/Textures/RefineryIcon.png" To="Textures/Industry/Machines/RefineryIcon.png" />
+</Module>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_WagonDroneDeliver.reportString>доставляет TargetA для строительства.</RFE_WagonDroneDeliver.reportString>
+  <RFE_WagonDroneReturn.reportString>возвращается к вагончику.</RFE_WagonDroneReturn.reportString>
+  <RFE_WagonDroneWait.reportString>ожидает безопасного пути возврата.</RFE_WagonDroneWait.reportString>
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeDataDisk.label>виготовити магнітну стрічку даних</MakeDataDisk.label>
+  <MakeDataDisk.description>Виготовлення рулону магнітної стрічки даних</MakeDataDisk.description>
+  <MakeDataDisk.jobString>Виготовлення диска даних</MakeDataDisk.jobString>
+  <MakePRF_DroneModule.label>випакувати безпілотник (UAV)</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>Створення модуля дрону</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>Виготовлення модуля дрону</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>виготовити базовий AI-чіп</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Створення базового AI-чіпа</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Виготовлення базового AI-чіпа</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>випакувати розширений ядро AI</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Створення розширеного ядра AI</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Виготовлення розширеного ядра AI</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>виготовити квантовий процесор</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Створення квантового процесора</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Виготовлення квантового процесора</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>випакувати роботизовану руку</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Створення роботизованої руки</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Виготовлення роботизованої руки</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>виготовити каркас малого машини</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Створення каркасу малого машини для використання в фабричних будівлях</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Виготовлення каркасу</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>випакувати каркас середнього машини</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Створення каркасу середнього машини для фабричної будівлі</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Виготовлення каркасу</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>випакувати розширений каркас машини</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Створення розширеного каркасу машини для фабричних будівель</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Виготовлення каркасу</MakeLargeFrame.jobString>
+</LanguageData>

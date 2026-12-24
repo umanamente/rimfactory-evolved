@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALAutoMinerI.label>Mineur automatisé S.A.L</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Un fabricant modifié capable d'effectuer des opérations de minage avancées, le plus utile devant un mineur à noyau profond.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>Assemblage S.A.L Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>L'assemblage automatique Mk. II est la colonne vertébrale du Projet S.A.L, un bâtiment compact mais puissant capable de fabriquer des recettes de façon autonome. Bien qu'il soit plus avancé que le modèle de base avec une compétence de fabrication de {craftingSkill}, toute œuvre d'art produite par cet appareil reste très basique.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>Assemblage S.A.L Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>Un assemblage S.A.L de première génération. Compétence de fabrication : {craftingSkill} ; les autres compétences varient selon la tâche. Orientez sa flèche vers le point d'interaction du établi.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>Fabricant premier S.A.L</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Un dispositif qui ferait sursauter même les archotechs : l’assembleur divin S.A.L travaille à une vitesse défiant toute logique. Parfait pour produire en masse des objets de haute qualité, il vaut probablement autant que tout le reste de votre colonie réunie. Il pourrait incinérer l’univers. Ou pas.\nSerait-ce le premier pas vers la folie ?!#...</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>Assemblage S.A.L surcadencé</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Un assembleur automatique modifié pour privilégier la vitesse au détriment de la qualité. N’importe quel idiot de votre colonie ferait mieux, mais cette machine travaille à un rythme démentiel et ne prend jamais de pause.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>Assemblage S.A.L surcadencé Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Un assembleur automatique avancé et surcadencé qui ferait honte aux chaînes de production d’Henry Ford. La qualité est une plaisanterie, mais il peut faire le travail de toute une équipe d’idiots.\n« Ça te rend plus intelligent ? » « Non, ça te rend idiot plus vite. »</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>Cuiseur automatisé S.A.L</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Un assembleur S.A.L spécialisé dans la cuisine. Sa compétence en cuisine de {cookingSkill} dépasse celle des assembleurs S.A.L généraux Mk.I et Mk.II. Il travaille aussi vite que le Mk.I et plus lentement que le Mk.II.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>Machine artistique S.A.L Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Un assembleur automatique spécialement conçu qui utilise des algorithmes heuristiques pour produire des œuvres d’art d’une qualité moyenne à une cadence inégalable pour un humain. Il débite de l’art comme une lance d’incendie débite de l’eau.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>Machine artistique S.A.L Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Un fabricant automatique très avancé qui utilise une base de données de plusieurs millénaires d'expression artistique pour produire des œuvres d'art de qualité magistrale à un rythme absurde – une explosion volcanique d’art !</PRF_TheArtMaster.description>
+</LanguageData>

@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Adult>взрослых</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>Добыча: {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.CountZone>В какой зоне считать?</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.EntierMap>Без зоны (вся карта)</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.Female>самок</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.Male>самцов</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.MustInWall>Устанавливается в стену.</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.None>любого пола</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>Автомат нужно ставить на рабочую клетку лицом к верстаку.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>Размещение: {0}.</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Включить ограничение</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Выберите зону подсчёта. Без выбранной зоны учитываются предметы по всей карте.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Лимит</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.RaceName>Вид животного</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.StatPlacing>Выгрузка. Ожидает размещения: {0}.</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.StatReady>Готово.</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.WaitingForBench>Ожидает верстак.</PRF.AutoMachineTool.WaitingForBench>
+  <PRF.AutoMachineTool.StatPaused>Приостановлено. [{0} / {1} ({2}%)]</PRF.AutoMachineTool.StatPaused>
+  <PRF.AutoMachineTool.StatWorking>В работе. [{0} / {1} ({2}%)]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>В работе.</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} Вт]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Общая мощность:\nБазовая [{0}] + Скорость работы [{1}] + Радиус [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>Клеток: {0}</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Текущий радиус работы: {0} кл.</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Текущая скорость работы: {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.Description>Увеличивает скорость работы за счёт дополнительной мощности.</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Увеличивает радиус работы за счёт дополнительной мощности.</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>Солнечная лампа (мощность: 2000 Вт)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.TabName>Разгон</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Доп. мощность для увеличения радиуса ({0} Вт)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Доп. мощность для увеличения скорости ({0} Вт)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} Вт</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.Young>молодых</PRF.AutoMachineTool.Young>
+  <PRF.AutoMachineTool.ProductLimitation.Description>Обработка останавливается при достижении лимита. Можно выбрать зону подсчёта. Убедитесь, что в неё можно выгружать продукцию.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.Priority>приоритет</PRF.AutoMachineTool.Priority>
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>Машина автоматически запрещает выданные предметы, чтобы поселенцы не переносили их вручную.</PRF.AutoMachineTool.ForbidOutputItemDesc>
+  <PRF.AutoMachineTool.ForbidOutputItemLabel>Запрещать продукцию</PRF.AutoMachineTool.ForbidOutputItemLabel>
+  <PRF.AutoMachineTool.OutputDirection>Направление выдачи. [{0}]</PRF.AutoMachineTool.OutputDirection>
+  <PRF.AutoMachineTool.OutputDirection.E>Восток</PRF.AutoMachineTool.OutputDirection.E>
+  <PRF.AutoMachineTool.OutputDirection.N>Север</PRF.AutoMachineTool.OutputDirection.N>
+  <PRF.AutoMachineTool.OutputDirection.NE>Северо-восток</PRF.AutoMachineTool.OutputDirection.NE>
+  <PRF.AutoMachineTool.OutputDirection.NW>Северо-запад</PRF.AutoMachineTool.OutputDirection.NW>
+  <PRF.AutoMachineTool.OutputDirection.S>Юг</PRF.AutoMachineTool.OutputDirection.S>
+  <PRF.AutoMachineTool.OutputDirection.SE>Юго-восток</PRF.AutoMachineTool.OutputDirection.SE>
+  <PRF.AutoMachineTool.OutputDirection.SW>Юго-запад</PRF.AutoMachineTool.OutputDirection.SW>
+  <PRF.AutoMachineTool.OutputDirection.W>Запад</PRF.AutoMachineTool.OutputDirection.W>
+  <PRF.AutoMachineTool.OutputDirectionE>Восток</PRF.AutoMachineTool.OutputDirectionE>
+  <PRF.AutoMachineTool.OutputDirectionN>Север</PRF.AutoMachineTool.OutputDirectionN>
+  <PRF.AutoMachineTool.OutputDirectionNE>Северо-восток</PRF.AutoMachineTool.OutputDirectionNE>
+  <PRF.AutoMachineTool.OutputDirectionNW>Северо-запад</PRF.AutoMachineTool.OutputDirectionNW>
+  <PRF.AutoMachineTool.OutputDirectionS>Юг</PRF.AutoMachineTool.OutputDirectionS>
+  <PRF.AutoMachineTool.OutputDirectionSE>Юго-восток</PRF.AutoMachineTool.OutputDirectionSE>
+  <PRF.AutoMachineTool.OutputDirectionSW>Юго-запад</PRF.AutoMachineTool.OutputDirectionSW>
+  <PRF.AutoMachineTool.OutputDirectionW>Запад</PRF.AutoMachineTool.OutputDirectionW>
+  <PRF.AutoMachineTool.SelectOutputDirectionDesc>Укажите место выдачи продукции. Готовые предметы будут помещены в зону выдачи или в подходящую складскую зону, если она пересекается с зоной выдачи.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
+  <PRFHelp>Информация</PRFHelp>
+  <PRFHelpDesc>Просмотр информации о данном объекте.</PRFHelpDesc>
+  <PRFViewOrdo>История Ордо: {0}</PRFViewOrdo>
+  <CultivatorTools_Cultivator_HelpText>Культиватор работает автоматически, если ему дана энергия. Он будет сеять и собирать урожай в растущих зонах и выводить их в соседнюю камеру. Если у вас также установлен мод SeedsPlease, то культиватор требует, чтобы семена были помещены рядом с ним для посева.</CultivatorTools_Cultivator_HelpText>
+  <CargoPlatform_HelpText>Грузовая платформа функционирует, как и любое другое хранилище, но все элементы, помещенные внутрь, перемещаются в среднюю ячейку, что обеспечивает практически неограниченную емкость.\n\nЧтобы предотвратить значительное отставание в сильно загруженных грузовых платформах, показание элемента на вкладке «Предметы» отображает только первые 500 позиций. Однако вы можете искать нужный предмет с помощью панели поиска.\n\nПРИМЕЧАНИЕ: Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</CargoPlatform_HelpText>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Радиус: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Форма области: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>Форму области можно изменить вручную.</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Скорость: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>Радиус импорта рецептов: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>Радиус: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>Выполняет работу раз в {0} тиков</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_DescriptionPeriodMinutes>{0} мин</PRF_DescriptionPeriodMinutes>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Дронов при постройке: {0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Предел числа дронов: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>Радиус: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Время сна: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Виды работ:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>Качество: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>Множитель скорости: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Уровень навыка, ограниченный исследованиями:</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>Уровень навыка зависит от исследований</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Максимальный уровень навыка с учётом исследований:</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>Базовый уровень навыка:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+
+  <PRFNoDesc>Нет описания.</PRFNoDesc>
+  
+  <PRF_TimeLeftToDisintegrate>Время, оставшееся до дезинтеграции: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_DisintegrationMessage>{0} распалась.</PRF_DisintegrationMessage>
+  <PRFDepositWithdraw>Сдать/Забрать</PRFDepositWithdraw>
+  <PRFDepositWithdrawMode>Режим:</PRFDepositWithdrawMode>
+  <PRFDeposit>Сдать</PRFDeposit>
+  <PRFWithdraw>Забрать</PRFWithdraw>
+  <PRFAmount>Количество</PRFAmount>
+  <PRFInputInvalid>Неправильный ввод.</PRFInputInvalid>
+  <PRF.Common.OutputToStockpile>Выдача во всю складскую зону</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>Позволяет машине размещать продукцию в любой свободной клетке выбранной складской зоны.</PRF.Common.OutputToStockpileDesc>
+  <PRFBlockedBy>Перекрыто: {0}</PRFBlockedBy>
+  <PRFPawnAccessDesc>Доступ для поселенцев</PRFPawnAccessDesc>
+  <PRFPawnAccessLabel>Доступ для поселенцев</PRFPawnAccessLabel>
+  <PRFSettingsTab>Настройки</PRFSettingsTab>
+  <PRF_ChangeColorGizmo>Цвет ({0})</PRF_ChangeColorGizmo>
+  <PRF_CouldNotPlaceThing>Не удалось найти место для {0}.</PRF_CouldNotPlaceThing>
+  <PRF_DescriptionUpdate_CanMine>Можно добывать:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_DropThing>Выгрузить: {0}</PRF_DropThing>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Настройки выгрузки&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Лимит производства&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_Magenta>пурпурный</PRF_Magenta>
+  <PRF_MakeStockpileZoneLabel>Создать зону хранения</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>Вероятность получить дополнительно ({0}%):\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>Вероятность:</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>Вероятность замены ({0}%):\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_NaturalWall_denied>Устанавливается в естественную или сглаженную скальную стену.</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_SettingsITab_TipSignal_RotInputRange>Повернуть область приёма по часовой стрелке</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_SettingsTab_RangeType_CircleRange>Круг</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>Прямоугольник перед машиной</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>Изменить форму области</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_RectRange>Квадрат с центром на машине</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_Toggle_ForbidOnPlacement>Запрещать продукцию</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>Автоматически запрещает предметы при выдаче.</PRF_Toggle_ForbidOnPlacementDesc>
+  <PRF_Warm_White>тёплый белый</PRF_Warm_White>
+  <PRF_None>нет</PRF_None>
+  <PRF_Blue>синий</PRF_Blue>
+  <PRF_Cool_White>холодный белый</PRF_Cool_White>
+  <PRF_Cyan>голубой</PRF_Cyan>
+  <PRF_Green>зелёный</PRF_Green>
+  <PRF_Red>красный</PRF_Red>
+  <PRF_Yellow>жёлтый</PRF_Yellow>
+  <PRFOutputItems>Выдаваемый предмет</PRFOutputItems>
+  <PRF_Default_Tag>{0} (по умолчанию)</PRF_Default_Tag>
+
+  <SearchingForIngredients>Поиск ингридиентов...</SearchingForIngredients>
+  <AdjustDirection_Output>Регулировка направления выхода</AdjustDirection_Output>
+  <AssemblerIdle>Простой</AssemblerIdle>
+  
+  <!--Mod settings-->
+  <ProjectRimFactoryModName>Проект RimFactory</ProjectRimFactoryModName>
+  <AssemblerNoBills>Ожидает указаний</AssemblerNoBills>
+  <PRF_CantCreateStockpile>Нельзя создать зону хранения. Нет свободных клеток.</PRF_CantCreateStockpile>
+  <PRF_OutputBufferWarning>Буфер выгрузки заполнен</PRF_OutputBufferWarning>
+  <SwitchedOff>Выключено</SwitchedOff>
+  <PRF.Common.ForbidOnPlacingDefault>Запрещать при выгрузке</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>Если включено, машина автоматически запрещает использовать выгруженную продукцию.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>Перезапустить RimWorld, чтобы применить настройки?</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>Выбрать</PRF.Settings.Select>
+  <PRF_Settings_C_Lite_Header>Переключение облегчённого режима PRF</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>Облегчённый режим PRF</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>В облегчённом режиме PRF производственные машины отключены, а устройства логистики и хранения доступны.\n\nПодходит для игры с другими модами на автоматизацию, например с VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>Патчи</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>Патч доступности продвинутых портов ввода-вывода</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Если включить патч, поселенцы смогут получать предметы через продвинутые порты ввода-вывода, даже когда путь к цифровому хранилищу перекрыт.\n\nПатч по умолчанию выключен и в некоторых случаях может вызывать кратковременные просадки производительности.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Неточный поиск предметов</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Показывать приблизительные совпадения, если введённый текст не встречается ни в одном названии на складе.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>Общие настройки</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Автоматически прокладывать кабель с конвейером</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>При строительстве конвейера автоматически прокладывается кабель.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;Чтобы применить изменения, &lt;b&gt;&lt;i&gt;&lt;color=red&gt;нужно перезапустить игру&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>Если изменить настройки, RimWorld автоматически перезапустится при закрытии этого меню.</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>Настройки сборщиков</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.TurnOffSwapTexture.Label>Отключить смену текстур</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>Во время работы машины сохраняют обычную текстуру.</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>Скрыть состояние работы</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>Скрывает надписи о состоянии над машинами.</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>Отключить звуки и анимацию при работе</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>Отключает рабочие звуки и визуальные эффекты машин, например частицы над ними во время приготовления пищи.</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.recipeDB.Label>Задать радиус базы рецептов</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>Включите, чтобы задать радиус ползунком справа.</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.StorageMessage>Настройки хранения</PRF.Settings.StorageMessage>
+  <PRF.Settings.TurnOffStorageDefault.Label>Отключить стандартные ограничения хранения</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>Если включить, ящики и другие хранилища по умолчанию будут принимать любые предметы.</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Сохранять предметы при разборке хранилища</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Если включить, при ручной разборке цифрового хранилища предметы из него выпадут на землю.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>Задать вместимость цифрового хранилища</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>Включите, чтобы задать вместимость ползунком справа.</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.OtherMessage>Прочие настройки</PRF.Settings.OtherMessage>
+  <PRF.Settings.TurnOffHelpButton.Label>Скрыть кнопку справки</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>Если включить, в нижней панели выбранной машины PRF скрывается кнопка справки.</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>Отключить часть групп в меню строительства</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>Некоторые сгруппированные постройки будут показаны отдельными пунктами меню строительства.</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>Отключить расход топлива в печи I уровня</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Печь I уровня может работать без топлива.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>Отключить заражения от добытчиков I и II уровня</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>Автоматические добытчики I и II уровня перестают привлекать насекомых.\n\nЭто может повлиять на баланс при использовании большого числа добытчиков.</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>Разрешить добытчикам добывать любую руду</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>Добытчики всех уровней могут добывать руду без ограничений по её виду.\n\nЭто может повлиять на баланс, поскольку любую руду можно добывать неограниченно.</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Учитывать архивное хранилище в богатстве поселения</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Если включено, предметы в архивных хранилищах учитываются при расчёте богатства поселения.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+  <PRF.Settings.TurnOffCoalGen.Desc>Отключает естественное образование угля.</PRF.Settings.TurnOffCoalGen.Desc>
+  <PRF.Settings.TurnOffCoalGen.Label>Отключить образование угля</PRF.Settings.TurnOffCoalGen.Label>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Включает пульсирующее свечение.</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>Пульсирующее свечение</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+
+  <RFE_Group_Title>Группы машин</RFE_Group_Title>
+  <RFE_Group_Type>Тип машины</RFE_Group_Type>
+  <RFE_Group_Groups>Группы на карте</RFE_Group_Groups>
+  <RFE_Group_GroupCounts>Устройств: {0} · заданий: {1}</RFE_Group_GroupCounts>
+  <RFE_Group_NewGroup>Новая группа</RFE_Group_NewGroup>
+  <RFE_Group_FreeCount>Без группы ({0})</RFE_Group_FreeCount>
+  <RFE_Group_Devices>Устройства</RFE_Group_Devices>
+  <RFE_Group_DevicesCount>Устройства ({0})</RFE_Group_DevicesCount>
+  <RFE_Group_AddDevices>Добавить устройства</RFE_Group_AddDevices>
+  <RFE_Group_MergeGroups>Объединить группы</RFE_Group_MergeGroups>
+  <RFE_Group_Manage>Управление</RFE_Group_Manage>
+  <RFE_Group_Pause>Пауза группы</RFE_Group_Pause>
+  <RFE_Group_Resume>Продолжить работу</RFE_Group_Resume>
+  <RFE_Group_Jobs>Задания</RFE_Group_Jobs>
+  <RFE_Group_WorkingDevices>Устройств в работе</RFE_Group_WorkingDevices>
+  <RFE_Group_StartedCycles>Начатых циклов</RFE_Group_StartedCycles>
+  <RFE_Group_Queue>Общая очередь заданий</RFE_Group_Queue>
+  <RFE_Group_Shared>Общий тираж</RFE_Group_Shared>
+  <RFE_Group_Individual>Индивидуальные тиражи</RFE_Group_Individual>
+  <RFE_Group_EmptyQueue>Очередь пуста.</RFE_Group_EmptyQueue>
+  <RFE_Group_AddJob>Добавить задание</RFE_Group_AddJob>
+  <RFE_Group_QueueTip>Изменения применяются ко всем участникам группы.</RFE_Group_QueueTip>
+  <RFE_Group_Position>Позиция {0}</RFE_Group_Position>
+  <RFE_Group_RunningCount>В процессе: {0}</RFE_Group_RunningCount>
+  <RFE_Group_AvailableCount>Доступно {0}/{1}</RFE_Group_AvailableCount>
+  <RFE_Group_Configure>Настроить задание</RFE_Group_Configure>
+  <RFE_Group_DeleteJob>Удалить задание</RFE_Group_DeleteJob>
+  <RFE_Group_ConfirmDeleteJob>Удалить задание из очереди группы? Начатые циклы завершатся.</RFE_Group_ConfirmDeleteJob>
+  <RFE_Group_NoRecipes>Сейчас нет доступных рецептов.</RFE_Group_NoRecipes>
+  <RFE_Group_MemberList>Устройства группы</RFE_Group_MemberList>
+  <RFE_Group_SelectMap>Выделить всех на карте</RFE_Group_SelectMap>
+  <RFE_Group_Selected>Выбрано: {0}</RFE_Group_Selected>
+  <RFE_Group_Transfer>Перенести устройства</RFE_Group_Transfer>
+  <RFE_Group_Leave>Вывести устройства</RFE_Group_Leave>
+  <RFE_Group_Locate>На карте</RFE_Group_Locate>
+  <RFE_Group_Working>Работает</RFE_Group_Working>
+  <RFE_Group_Waiting>Ожидает</RFE_Group_Waiting>
+  <RFE_Group_Off>Нет питания</RFE_Group_Off>
+  <RFE_Group_Uninstalled>Демонтировано</RFE_Group_Uninstalled>
+  <RFE_Group_JobsCount>Заданий: {0}</RFE_Group_JobsCount>
+  <RFE_Group_FreeDevices>Машины без группы</RFE_Group_FreeDevices>
+  <RFE_Group_Name>Название</RFE_Group_Name>
+  <RFE_Group_NoFree>Нет свободных совместимых устройств.</RFE_Group_NoFree>
+  <RFE_Group_Join>В группу</RFE_Group_Join>
+  <RFE_Group_Continue>Продолжить</RFE_Group_Continue>
+  <RFE_Group_Back>Назад</RFE_Group_Back>
+  <RFE_Group_JoinExisting>Присоединить к группе</RFE_Group_JoinExisting>
+  <RFE_Group_Adjacent>Соседняя группа</RFE_Group_Adjacent>
+  <RFE_Group_MergeTip>Выберите целые группы. Их очереди будут сопоставлены перед объединением.</RFE_Group_MergeTip>
+  <RFE_Group_Destination>Группа назначения</RFE_Group_Destination>
+  <RFE_Group_Compare>Сверка очередей заданий</RFE_Group_Compare>
+  <RFE_Group_TransferTip>Выберите назначение. Остальные участники сохранят исходную группу.</RFE_Group_TransferTip>
+  <RFE_Group_SplitNew>Выделить в новую группу</RFE_Group_SplitNew>
+  <RFE_Group_Save>Сохранить</RFE_Group_Save>
+  <RFE_Group_Dissolve>Распустить группу</RFE_Group_Dissolve>
+  <RFE_Group_DissolveTip>Участники станут независимыми. Распределите оставшиеся задания.</RFE_Group_DissolveTip>
+  <RFE_Group_ConfirmEmptyDissolve>Удалить пустую группу и сохранённую очередь?</RFE_Group_ConfirmEmptyDissolve>
+  <RFE_Group_Allocation>Распределение остатка</RFE_Group_Allocation>
+  <RFE_Group_Review>Проверка результата</RFE_Group_Review>
+  <RFE_Group_PlanSummary>Источников: {0} · устройств: {1}</RFE_Group_PlanSummary>
+  <RFE_Group_Sources>Исходные очереди</RFE_Group_Sources>
+  <RFE_Group_PartOfGroup>Перенос {0} из {1}</RFE_Group_PartOfGroup>
+  <RFE_Group_AllocationTip>Укажите ещё не начатые циклы для переноса. Начатые перейдут с устройствами, прочий остаток сохранится в исходной группе.</RFE_Group_AllocationTip>
+  <RFE_Group_FutureAvailable>Доступно не начатых: {0}</RFE_Group_FutureAvailable>
+  <RFE_Group_MovingRunning>Переносится начатых: {0}</RFE_Group_MovingRunning>
+  <RFE_Group_AnalysisSummary>Итоговых заданий: {0} · различий настроек: {1}</RFE_Group_AnalysisSummary>
+  <RFE_Group_Unique>Новое задание</RFE_Group_Unique>
+  <RFE_Group_Equivalent>Совпадают</RFE_Group_Equivalent>
+  <RFE_Group_Conflict>Различаются</RFE_Group_Conflict>
+  <RFE_Group_Excluded>Исключено</RFE_Group_Excluded>
+  <RFE_Group_KeepSeparate>Сохранить варианты</RFE_Group_KeepSeparate>
+  <RFE_Group_UseSource>Взять из {0}</RFE_Group_UseSource>
+  <RFE_Group_Maximum>Максимум</RFE_Group_Maximum>
+  <RFE_Group_Custom>Задать значение</RFE_Group_Custom>
+  <RFE_Group_Exclude>Исключить будущие циклы</RFE_Group_Exclude>
+  <RFE_Group_Keep>Перенести задание</RFE_Group_Keep>
+  <RFE_Group_Sum>Сложить остатки</RFE_Group_Sum>
+  <RFE_Group_MaxStock>Максимальный запас</RFE_Group_MaxStock>
+  <RFE_Group_Collapse>Объединить совпадающие</RFE_Group_Collapse>
+  <RFE_Group_CompareParameters>Сравнение параметров</RFE_Group_CompareParameters>
+  <RFE_Group_Differences>Показать различия</RFE_Group_Differences>
+  <RFE_Group_AllFields>Все параметры</RFE_Group_AllFields>
+  <RFE_Group_ActiveSummary>Учтено текущих циклов: {0} · завершатся отдельно: {1}</RFE_Group_ActiveSummary>
+  <RFE_Group_ResultDetails>Параметры результата</RFE_Group_ResultDetails>
+  <RFE_Group_Quantity>Количество</RFE_Group_Quantity>
+  <RFE_Group_IndividualAllocation>Остатки по устройствам</RFE_Group_IndividualAllocation>
+  <RFE_Group_Cancel>Отмена</RFE_Group_Cancel>
+  <RFE_Group_ExcludedCount>Исключено исходных заданий: {0}</RFE_Group_ExcludedCount>
+  <RFE_Group_PreserveCycles>Начатые циклы завершатся.</RFE_Group_PreserveCycles>
+  <RFE_Group_Apply>Применить изменения</RFE_Group_Apply>
+  <RFE_Group_ConfirmExcluded>Исключить {0} исходных записей из будущей очереди? Начатые циклы завершатся.</RFE_Group_ConfirmExcluded>
+  <RFE_Group_PlanChanged>Устройства или задания изменились. Откройте сверку заново, чтобы обновить план.</RFE_Group_PlanChanged>
+  <RFE_Group_WholeMap>Вся карта</RFE_Group_WholeMap>
+  <RFE_Group_Mode>Режим повторений</RFE_Group_Mode>
+  <RFE_Group_Ingredients>Разрешённое сырьё</RFE_Group_Ingredients>
+  <RFE_Group_IngredientQuality>Качество сырья</RFE_Group_IngredientQuality>
+  <RFE_Group_Condition>Состояние сырья</RFE_Group_Condition>
+  <RFE_Group_SpecialFilters>Особые фильтры</RFE_Group_SpecialFilters>
+  <RFE_Group_SearchRadius>Радиус поиска</RFE_Group_SearchRadius>
+  <RFE_Group_Worker>Ограничение исполнителей</RFE_Group_Worker>
+  <RFE_Group_AnyWorker>Любой</RFE_Group_AnyWorker>
+  <RFE_Group_Paused>Задание приостановлено</RFE_Group_Paused>
+  <RFE_Group_Yes>Да</RFE_Group_Yes>
+  <RFE_Group_No>Нет</RFE_Group_No>
+  <RFE_Group_Style>Стиль</RFE_Group_Style>
+  <RFE_Group_Default>По умолчанию</RFE_Group_Default>
+  <RFE_Group_Output>Выдача продукции</RFE_Group_Output>
+  <RFE_Group_CountStock>Склад подсчёта</RFE_Group_CountStock>
+  <RFE_Group_ProductQuality>Качество и состояние продукции</RFE_Group_ProductQuality>
+  <RFE_Group_StockPolicy>Правила запаса</RFE_Group_StockPolicy>
+  <RFE_Group_PauseSatisfied>Пауза при достижении</RFE_Group_PauseSatisfied>
+  <RFE_Group_ProductRules>Правила учёта продукции</RFE_Group_ProductRules>
+  <RFE_Group_Equipped>Экипированное</RFE_Group_Equipped>
+  <RFE_Group_Tainted>Запятнанное</RFE_Group_Tainted>
+  <RFE_Group_AllowedStuff>Только разрешённые материалы</RFE_Group_AllowedStuff>
+  <RFE_Group_Broken>Поломка</RFE_Group_Broken>
+  <RFE_Group_JobName>Название задания</RFE_Group_JobName>
+  <RFE_Group_MentalBreakChance>Риск нервного срыва</RFE_Group_MentalBreakChance>
+  <RFE_Group_WorkerRules>Тип исполнителя</RFE_Group_WorkerRules>
+  <RFE_Group_Slaves>Только рабы</RFE_Group_Slaves>
+  <RFE_Group_Mechs>Только механоиды</RFE_Group_Mechs>
+  <RFE_Group_NoMechs>Кроме механоидов</RFE_Group_NoMechs>
+  <RFE_Group_GlobalStyle>Общий стиль</RFE_Group_GlobalStyle>
+  <RFE_Group_Variant>Вариант изображения</RFE_Group_Variant>
+  <RFE_Group_Precept>Предписание</RFE_Group_Precept>
+  <RFE_Group_Xenogerm>Ксенозародыш</RFE_Group_Xenogerm>
+  <RFE_Group_ClearInvalidLinks>Сбросить недоступные склады</RFE_Group_ClearInvalidLinks>
+  <RFE_Group_InvalidLinks>Исправьте недоступные привязки к складам.</RFE_Group_InvalidLinks>
+  <RFE_Group_ApplyFailed>Не удалось применить изменения группы.</RFE_Group_ApplyFailed>
+
+  <RFE_MachineSettings_Copy>Копировать настройки</RFE_MachineSettings_Copy>
+  <RFE_MachineSettings_CopyTip>Копировать все переносимые настройки. Правая кнопка мыши позволяет выбрать разделы.</RFE_MachineSettings_CopyTip>
+  <RFE_MachineSettings_Paste>Вставить настройки</RFE_MachineSettings_Paste>
+  <RFE_MachineSettings_PasteTip>Применить скопированные настройки к выбранным устройствам. Правая кнопка мыши позволяет выбрать разделы или дополнить очередь заданий.</RFE_MachineSettings_PasteTip>
+  <RFE_MachineSettings_Group>Группа заданий</RFE_MachineSettings_Group>
+  <RFE_MachineSettings_GroupTip>Управление общей очередью заданий машин одного типа.</RFE_MachineSettings_GroupTip>
+  <RFE_MachineSettings_GroupName>{0} ({1})</RFE_MachineSettings_GroupName>
+  <RFE_MachineSettings_Buffer>Буфер: {0} — {1}</RFE_MachineSettings_Buffer>
+  <RFE_MachineSettings_Empty>Настройки устройств ещё не скопированы.</RFE_MachineSettings_Empty>
+  <RFE_MachineSettings_Advanced>Выбрать настройки…</RFE_MachineSettings_Advanced>
+  <RFE_MachineSettings_Only>Только: {0}</RFE_MachineSettings_Only>
+  <RFE_MachineSettings_NoSettings>У выбранного источника отсутствует этот раздел настроек.</RFE_MachineSettings_NoSettings>
+  <RFE_MachineSettings_Manage>Управлять группой…</RFE_MachineSettings_Manage>
+  <RFE_MachineSettings_Copied>Скопированы настройки устройства «{0}».</RFE_MachineSettings_Copied>
+  <RFE_MachineSettings_Pasted>Настройки применены к устройствам ({0}). Пропущено несовместимых настроек или заданий: {1}.</RFE_MachineSettings_Pasted>
+  <RFE_MachineSettings_NoTargets>Совместимые устройства не выбраны.</RFE_MachineSettings_NoTargets>
+  <RFE_MachineSettings_ConfirmPaste>Применить совместимые настройки к выбранным устройствам ({0})? Это может заменить очередь заданий всей группы. Несовместимые настройки и рецепты будут пропущены.</RFE_MachineSettings_ConfirmPaste>
+  <RFE_MachineSettings_Bills>Очередь заданий</RFE_MachineSettings_Bills>
+  <RFE_MachineSettings_Production>Производство и энергопотребление</RFE_MachineSettings_Production>
+  <RFE_MachineSettings_Filters>Фильтры хранения и извлечения</RFE_MachineSettings_Filters>
+  <RFE_MachineSettings_Routing>Ввод и выдача</RFE_MachineSettings_Routing>
+  <RFE_MachineSettings_Links>Зоны и привязки к складам</RFE_MachineSettings_Links>
+  <RFE_MachineSettings_Specialized>Специальные настройки</RFE_MachineSettings_Specialized>
+  <RFE_MachineSettings_Display>Оформление и сигналы</RFE_MachineSettings_Display>
+  <RFE_MachineSettings_Append>Добавить задания в существующую очередь</RFE_MachineSettings_Append>
+  <RFE_MachineSettings_All>Выбрать всё</RFE_MachineSettings_All>
+  <RFE_MachineSettings_None>Снять выделение</RFE_MachineSettings_None>
+  <RFE_MachineSettings_NewGroup>Новая группа</RFE_MachineSettings_NewGroup>
+  <RFE_MachineSettings_SelectedCount>Выбрано свободных машин: {0}</RFE_MachineSettings_SelectedCount>
+  <RFE_MachineSettings_JoinNearby>В группу</RFE_MachineSettings_JoinNearby>
+  <RFE_MachineSettings_NearbyTip>Машина примыкает к совместимой группе. Выберите группу, чтобы присоединить машину вручную.</RFE_MachineSettings_NearbyTip>
+  <RFE_MachineSettings_NearbyGroups>Соседние группы</RFE_MachineSettings_NearbyGroups>
+  <RFE_MachineSettings_JoinGroup>Присоединить к «{0}» ({1})</RFE_MachineSettings_JoinGroup>
+  <RFE_MachineSettings_Create>Создать группу</RFE_MachineSettings_Create>
+  <RFE_MachineSettings_Members>Участников: {0}</RFE_MachineSettings_Members>
+  <RFE_MachineSettings_Rename>Переименовать группу</RFE_MachineSettings_Rename>
+  <RFE_MachineSettings_InvalidName>Введите уникальное название группы длиной до 30 символов.</RFE_MachineSettings_InvalidName>
+  <RFE_MachineSettings_PauseGroup>Приостановить запуск новых заданий всей группы</RFE_MachineSettings_PauseGroup>
+  <RFE_MachineSettings_Working>Работает</RFE_MachineSettings_Working>
+  <RFE_MachineSettings_Waiting>Ожидает</RFE_MachineSettings_Waiting>
+  <RFE_MachineSettings_Off>Отключена</RFE_MachineSettings_Off>
+  <RFE_MachineSettings_Uninstalled>Демонтирована</RFE_MachineSettings_Uninstalled>
+  <RFE_MachineSettings_Shared>Общее количество повторений на группу</RFE_MachineSettings_Shared>
+  <RFE_MachineSettings_Individual>У каждой машины собственный счётчик повторений</RFE_MachineSettings_Individual>
+  <RFE_MachineSettings_SharedTip>Включено: все машины совместно выполняют один заказ. Выключено: каждая машина самостоятельно выполняет указанное число повторений. Целевой запас продукции остаётся общей настройкой.</RFE_MachineSettings_SharedTip>
+  <RFE_MachineSettings_ConfirmShared>Использовать оставшееся количество повторений выбранной машины как общий тираж группы?</RFE_MachineSettings_ConfirmShared>
+  <RFE_MachineSettings_ConfirmIndividual>Назначить каждой машине собственный счётчик с текущим остатком общего заказа?</RFE_MachineSettings_ConfirmIndividual>
+  <RFE_MachineSettings_SelectMembers>Выделить всех участников</RFE_MachineSettings_SelectMembers>
+  <RFE_MachineSettings_JoinSelected>Добавить выбранные машины</RFE_MachineSettings_JoinSelected>
+  <RFE_MachineSettings_ConfirmJoin>Заменить очереди присоединяемых машин общей очередью группы? Текущие производственные циклы завершатся.</RFE_MachineSettings_ConfirmJoin>
+  <RFE_MachineSettings_Leave>Вывести выбранные машины из группы</RFE_MachineSettings_Leave>
+  <RFE_MachineSettings_Dissolve>Распустить группу</RFE_MachineSettings_Dissolve>
+  <RFE_MachineSettings_ConfirmDissolve>Распустить группу, сохранив текущие настройки заданий? Общие конечные задания будут приостановлены до выбора собственного количества повторений.</RFE_MachineSettings_ConfirmDissolve>
+  <RFE_MachineSettings_JoinExisting>Присоединиться к существующей группе</RFE_MachineSettings_JoinExisting>
+  <RFE_MachineSettings_RecipeUnavailable>Эта машина пока не может выполнить задание. Работа возобновится, когда рецепт станет доступен.</RFE_MachineSettings_RecipeUnavailable>
+
+  <RFE.Signal.Callout>Дополнительный значок над устройством</RFE.Signal.Callout>
+  <RFE.Signal.CalloutDesc>Показывать значок вместе со встроенной подсветкой устройства.</RFE.Signal.CalloutDesc>
+  <RFE.Signal.Settings>Предупреждения</RFE.Signal.Settings>
+  <RFE.Signal.SettingsDesc>Настроить индикацию каждой проблемы для этого устройства.</RFE.Signal.SettingsDesc>
+  <RFE.Signal.Show>Показывать предупреждения</RFE.Signal.Show>
+  <RFE.Signal.Inherited>По умолчанию ({0})</RFE.Signal.Inherited>
+  <RFE.Signal.Restore>Восстановить настройки по умолчанию</RFE.Signal.Restore>
+  <RFE.Signal.Matrix>Предупреждения устройств</RFE.Signal.Matrix>
+  <RFE.Signal.MatrixDesc>Нажмите на ячейку, чтобы изменить режим по умолчанию для группы устройств. Индивидуальные настройки имеют приоритет.</RFE.Signal.MatrixDesc>
+  <RFE.Signal.Device>Устройство</RFE.Signal.Device>
+  <RFE.Signal.Other>Другие проблемы</RFE.Signal.Other>
+  <RFE.Signal.Mode.Off>Выкл.</RFE.Signal.Mode.Off>
+  <RFE.Signal.Mode.Steady>Постоянный</RFE.Signal.Mode.Steady>
+  <RFE.Signal.Mode.Pulse>Пульсация</RFE.Signal.Mode.Pulse>
+  <RFE.Signal.Name.Ingredients>Нет сырья</RFE.Signal.Name.Ingredients>
+  <RFE.Signal.Name.Output>Заблокирован выход</RFE.Signal.Name.Output>
+  <RFE.Signal.Name.Full>Полный буфер</RFE.Signal.Name.Full>
+  <RFE.Signal.Name.Fuel>Нет топлива</RFE.Signal.Name.Fuel>
+  <RFE.Signal.Name.Supply>Нет топлива / боеприпасов</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Seeds>Нет семян</RFE.Signal.Name.Seeds>
+  <RFE.Signal.Name.Modules>Нет модулей дронов</RFE.Signal.Name.Modules>
+  <RFE.Signal.Name.Bench>Недоступен станок</RFE.Signal.Name.Bench>
+  <RFE.Signal.Name.Skill>Недостаточный навык</RFE.Signal.Name.Skill>
+  <RFE.Signal.Name.Link>Недоступно хранилище</RFE.Signal.Name.Link>
+  <RFE.Signal.Group.Assemblers>Универсальные, адаптивные и квантовые сборщики</RFE.Signal.Group.Assemblers>
+  <RFE.Signal.Group.Parts>Базовый сборщик компонентов</RFE.Signal.Group.Parts>
+  <RFE.Signal.Group.Kitchens>Автоматические кухни</RFE.Signal.Group.Kitchens>
+  <RFE.Signal.Group.Grinder>Мясорубка</RFE.Signal.Group.Grinder>
+  <RFE.Signal.Group.FoodProcessing>Пищевые комбайны и бродильные чаны</RFE.Signal.Group.FoodProcessing>
+  <RFE.Signal.Group.Stone>Камнерезный станок</RFE.Signal.Group.Stone>
+  <RFE.Signal.Group.Recycling>Переработчик и очистка металла</RFE.Signal.Group.Recycling>
+  <RFE.Signal.Group.Art>Художественный автомат</RFE.Signal.Group.Art>
+  <RFE.Signal.Group.Furnaces>Печи всех уровней</RFE.Signal.Group.Furnaces>
+  <RFE.Signal.Group.Fish>Рыбные фермы</RFE.Signal.Group.Fish>
+  <RFE.Signal.Group.SalAssemblers>Сборщики S.A.L.</RFE.Signal.Group.SalAssemblers>
+  <RFE.Signal.Group.SalKitchen>Кухонная приставка S.A.L.</RFE.Signal.Group.SalKitchen>
+  <RFE.Signal.Group.SalOther>Художественные и добывающие S.A.L.</RFE.Signal.Group.SalOther>
+  <RFE.Signal.Group.Manual>Роботизированный стол обработки и шахта</RFE.Signal.Group.Manual>
+  <RFE.Signal.Group.Quarry>Шнековые и импульсные буры</RFE.Signal.Group.Quarry>
+  <RFE.Signal.Group.Plasma>Плазменный бур</RFE.Signal.Group.Plasma>
+  <RFE.Signal.Group.Animal>Бойни, доилки и стригальные станции</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.Nano>Нанокультиваторы</RFE.Signal.Group.Nano>
+  <RFE.Signal.Group.DroneCultivators>Дроновые культиваторы</RFE.Signal.Group.DroneCultivators>
+  <RFE.Signal.Group.Drones>Станции дронов и колонны</RFE.Signal.Group.Drones>
+  <RFE.Signal.Group.Pullers>Манипуляторы всех видов</RFE.Signal.Group.Pullers>
+  <RFE.Signal.Group.Conveyors>Конвейеры и разделители</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>Извлекатели зоны выращивания</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>Умные воронки и загрузочные лотки</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>Порты ввода-вывода и выталкиватели</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Fueler>Заправочная машина</RFE.Signal.Group.Fueler>
+  <RFE.Signal.Shortage>Не хватает сырья</RFE.Signal.Shortage>
+  <RFE.Signal.Ingredients>Не хватает сырья. Проверьте зону забора, фильтры и резервы.</RFE.Signal.Ingredients>
+  <RFE.Signal.Fuel>Нет подходящего топлива.</RFE.Signal.Fuel>
+  <RFE.Signal.Supply>Заправщику нужны топливо или боеприпасы.</RFE.Signal.Supply>
+  <RFE.Signal.Seeds>В зоне забора нет подходящих семян.</RFE.Signal.Seeds>
+  <RFE.Signal.Modules>Не установлены модули дронов.</RFE.Signal.Modules>
+  <RFE.Signal.Bench>Станок недоступен. Проверьте подключение, питание и исправность.</RFE.Signal.Bench>
+  <RFE.Signal.Skill>Для этого задания у автомата недостаточно навыка.</RFE.Signal.Skill>
+  <RFE.Signal.Link>Хранилище недоступно. Проверьте привязку порта и питание склада.</RFE.Signal.Link>
+  <RFE.Signal.Output>Продукция ожидает размещения. Проверьте место выгрузки, свободное пространство и фильтры склада.</RFE.Signal.Output>
+  <RFE.Signal.Full>Буфер заполнен. Производство возобновится, когда освободится место.</RFE.Signal.Full>
+  <RFE.Signal.Need>Требуется — {0}</RFE.Signal.Need>
+  <RFE.Signal.Queue>Стопок в очереди — {0}</RFE.Signal.Queue>
+
+  <RFE_OutputMode>Выгрузка</RFE_OutputMode>
+  <RFE_OutputNormal>Обычная</RFE_OutputNormal>
+  <RFE_OutputKeep>Не уносить с выхода</RFE_OutputKeep>
+  <RFE_OutputForbid>Запрещать использование</RFE_OutputForbid>
+  <RFE_OutputModeTip>При обычной выгрузке поселенцы могут унести предметы на склад.\n\n«Не уносить с выхода» оставляет материалы доступными для работы и ручных приказов. Защита действует на все подходящие предметы в клетке выхода, пока выбран этот режим. Выгрузка по всей зоне приостанавливается.\n\n«Запрещать использование» ставит запрет на выгруженные предметы.</RFE_OutputModeTip>
+
+  <RFE_Output_Button>Выход</RFE_Output_Button>
+  <RFE_Output_Description>Выберите клетку выдачи на схеме или на карте. Для нескольких машин можно выбрать общее направление или назначение.</RFE_Output_Description>
+  <RFE_Output_Where>Назначение</RFE_Output_Where>
+  <RFE_Output_Machines>Машин: {0}</RFE_Output_Machines>
+  <RFE_Output_Choose>Выберите выход ({0})</RFE_Output_Choose>
+  <RFE_Output_All>Сразу для всех</RFE_Output_All>
+  <RFE_Output_Hint>Можно выбрать клетку прямо на карте</RFE_Output_Hint>
+  <RFE_Output_Back>Назад</RFE_Output_Back>
+  <RFE_Output_More>Ещё</RFE_Output_More>
+  <RFE_Output_Other>Другие варианты</RFE_Output_Other>
+  <RFE_Output_Conveyor>На конвейер</RFE_Output_Conveyor>
+  <RFE_Output_Own>В свои порты</RFE_Output_Own>
+  <RFE_Output_Port>В порт</RFE_Output_Port>
+  <RFE_Output_Storage>В хранилище</RFE_Output_Storage>
+  <RFE_Output_Ground>На пол</RFE_Output_Ground>
+  <RFE_Output_Via>На склад «{0}»</RFE_Output_Via>
+  <RFE_Output_Quoted>«{0}»</RFE_Output_Quoted>
+  <RFE_Output_WrongWay>Этот порт только выдаёт предметы</RFE_Output_WrongWay>
+  <RFE_Output_Offline>Порт или склад недоступен</RFE_Output_Offline>
+  <RFE_Output_Blocked>Выберите другую клетку. Эта доступна не всем.</RFE_Output_Blocked>
+  <RFE_Output_Shared>Общая клетка. Выберите направление на схеме.</RFE_Output_Shared>
+  <RFE_Output_PickCell>Два варианта. Нажмите на клетку, чтобы выбрать.</RFE_Output_PickCell>
+  <RFE_Output_PickAction>Наведите на кнопку, чтобы увидеть результат</RFE_Output_PickAction>
+  <RFE_Output_Changed>Условия выдачи изменились. Откройте выбор заново.</RFE_Output_Changed>
+  <RFE_Output_Count>{0} из {1}</RFE_Output_Count>
+  <RFE_Output_Apply>Назначить для {0} из {1}</RFE_Output_Apply>
+  <RFE_Output_Review>Проверить назначение</RFE_Output_Review>
+  <RFE_Output_Manual>Выбрать порты вручную</RFE_Output_Manual>
+  <RFE_Output_Machine>Машина {0}</RFE_Output_Machine>
+  <RFE_Output_Skip>Без изменений</RFE_Output_Skip>
+  <RFE_Output_SidesLink>Спереди, сзади или сбоку</RFE_Output_SidesLink>
+  <RFE_Output_Sides>С какой стороны у каждой?</RFE_Output_Sides>
+  <RFE_Output_RelativeHint>Стрелка показывает переднюю сторону машины</RFE_Output_RelativeHint>
+  <RFE_Output_Front>Спереди</RFE_Output_Front>
+  <RFE_Output_Rear>Сзади</RFE_Output_Rear>
+  <RFE_Output_Left>Слева</RFE_Output_Left>
+  <RFE_Output_Right>Справа</RFE_Output_Right>
+
+  <RFE.Pickup.Stack.Count>{0} скоро возьмёт отсюда {1} ед.</RFE.Pickup.Stack.Count>
+  <RFE.Pickup.Stack.Some>{0} скоро возьмёт отсюда нужные предметы.</RFE.Pickup.Stack.Some>
+  <RFE.Pickup.Stack.Whole>{0} скоро заберёт всю стопку.</RFE.Pickup.Stack.Whole>
+  <RFE.Pickup.Stack.Single>{0} скоро заберёт этот предмет.</RFE.Pickup.Stack.Single>
+  <RFE.Pickup.Stack.InUse>{0} сейчас использует этот предмет.</RFE.Pickup.Stack.InUse>
+  <RFE.Pickup.Stack.Unknown>Скоро отсюда заберут нужные предметы.</RFE.Pickup.Stack.Unknown>
+  <RFE.Pickup.Wait.Count>Жду, пока {0} возьмёт {1} ед.</RFE.Pickup.Wait.Count>
+  <RFE.Pickup.Wait.Some>Жду, пока {0} возьмёт нужные предметы.</RFE.Pickup.Wait.Some>
+  <RFE.Pickup.Wait.Whole>Жду, пока {0} заберёт стопку.</RFE.Pickup.Wait.Whole>
+  <RFE.Pickup.Wait.Single>Жду, пока {0} заберёт предмет.</RFE.Pickup.Wait.Single>
+  <RFE.Pickup.Wait.InUse>Жду, пока {0} закончит.</RFE.Pickup.Wait.InUse>
+  <RFE.Pickup.Wait.Unknown>Жду, пока заберут нужные предметы.</RFE.Pickup.Wait.Unknown>
+</LanguageData>

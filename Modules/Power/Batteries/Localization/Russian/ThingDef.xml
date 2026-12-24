@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>Аккумулятор на 4 кВт·сут</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Небольшой запас энергии для тесных помещений. При зарядке сохраняется {efficiency} поступающей энергии. Дождь может вызвать короткое замыкание.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>Аккумулятор на 16 кВт·сут</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Занимает две клетки и вмещает вчетверо больше энергии, чем компактная модель. Работает под крышей и сохраняет {efficiency} энергии при зарядке.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>Аккумулятор на 64 кВт·сут</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Защищённый от дождя аккумулятор размером 2 × 2 клетки. При зарядке сохраняет {efficiency} энергии. Иногда требует ремонта.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>Аккумулятор на 256 кВт·сут</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Резерв для промышленной сети размером 4 × 2 клетки. Заряжается без потерь, не боится дождя и не подвержен случайным поломкам.</PRF_256k_Battery.description>
+</LanguageData>

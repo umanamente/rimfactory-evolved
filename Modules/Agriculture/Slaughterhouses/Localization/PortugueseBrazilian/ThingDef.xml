@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Slaughterhouse_II.label>matadouro blindado</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Abate automaticamente animais excedentes conforme os limites do rebanho e entrega carcaças inteiras na saída escolhida. A câmara blindada contém explosões e nuvens tóxicas durante o abate. Confira nas configurações efeitos desconhecidos que possam escapar à proteção.</PRF_Slaughterhouse_II.description>
+
+
+    <PRF_Slaughterhouse.label>Matadouro</PRF_Slaughterhouse.label>
+    <PRF_Slaughterhouse.description>Um matadouro automático. Usa câmeras e um computador rudimentar para rastrear sua população animal e para mantê-la dentro dos limites definidos.</PRF_Slaughterhouse.description>
+</LanguageData>

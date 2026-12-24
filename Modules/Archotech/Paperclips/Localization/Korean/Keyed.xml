@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PaperclipFuelConsumption>연료 소모량: {0} EMC/초</PaperclipFuelConsumption>
+  <PaperclipProductionPerSecond>EMC 생산량: {0} EMC/초</PaperclipProductionPerSecond>
+  <PaperclipGeneratorEfficiency>현재 효율: {0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>EMC 소진까지: {0}</PaperclipsRunOutIn>
+  <SetPaperclipConsumptionPerSecond>EMC 소모량 조정</SetPaperclipConsumptionPerSecond>
+  <SetPaperclipProductionPerSecond>EMC 생산량 조정</SetPaperclipProductionPerSecond>
+  <SetPaperclipConsumptionPerSecond_Desc>초당 소모하는 EMC의 양을 변경합니다.</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>초당 생산하는 EMC의 양을 변경합니다.</SetPaperclipProductionPerSecond_Desc>
+  <PRFPaperclipDuplicatorTab>복제기</PRFPaperclipDuplicatorTab>
+  <PaperclipsInDuplicator>복제기 내 EMC: {0}</PaperclipsInDuplicator>
+  <PRFNotEnoughPaperclips>EMC가 부족합니다.</PRFNotEnoughPaperclips>
+  <SuccessfullyDepositedPaperclips>EMC {0}개를 예치했습니다.</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>EMC {0}개를 인출했습니다.</SuccessfullyWithdrawnPaperclips></LanguageData>

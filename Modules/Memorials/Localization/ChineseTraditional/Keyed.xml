@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
+  <PRF.ThornyMemorialTitle>Thornsworth 的飛馬</PRF.ThornyMemorialTitle>
+  <PRF.ThornyMemorialDesc>這匹飛馬似乎正在排出紙杯蛋糕。這是偉大的藝術家和程式設計師 Thornsworth 在視力逐漸喪失時創作的最後一件作品。飛馬周圍是一群快樂的朋友。\n\n安息吧，Thornsworth，逝於 2020 年 9 月 19 日。\n\n我們會想念你。</PRF.ThornyMemorialDesc>
+
+  <RFE.Collection.Tab>收藏</RFE.Collection.Tab>
+  <RFE.Collection.Title>Thornsworth 紀念雕塑收藏</RFE.Collection.Title>
+  <RFE.Collection.Legendary>傳奇雕塑</RFE.Collection.Legendary>
+  <RFE.Collection.Created>{0}創作了獨一無二的雕塑《{1}》。這個世界上不會再有第二件。</RFE.Collection.Created>
+  <RFE.Collection.Collect>閱讀這件作品的故事，集齊整套收藏吧！繼續讓藝術機製作大型雕塑，每件大師級作品都有機會成為此系列的新藏品。</RFE.Collection.Collect>
+  <RFE.Collection.Collected>你已集齊整套收藏！來讀讀最後一件作品的故事吧。你可以在藝術機的「{0}」分頁中重溫所有作品的故事。</RFE.Collection.Collected>
+  <RFE.Collection.Credit>這件雕塑由{0}創作，世上僅此一件。</RFE.Collection.Credit>
+  <RFE.Collection.Progress>已製作 {0}/{1}   ·   剩餘 {2}</RFE.Collection.Progress>
+  <RFE.Collection.Complete>已製作 {0}/{1}   ·   已集齊</RFE.Collection.Complete>
+  <RFE.Collection.Locked>尚未製作</RFE.Collection.Locked>
+  <RFE.Collection.Empty>紀念雕塑會顯示在這裡。請給 Thornsworth 藝術機下達製作大型雕塑的訂單。每件大師級作品都有機會成為獨一無二的傳奇雕塑。</RFE.Collection.Empty>
+  <RFE.Collection.Jump>前往雕塑</RFE.Collection.Jump>
+  <RFE.Collection.Series>{0} 系列</RFE.Collection.Series>
+  <RFE.Collection.Total>共 {0} / {1} 件</RFE.Collection.Total>
+  <RFE.Collection.Page>第 {0} 頁，共 {1} 頁</RFE.Collection.Page>
+  <RFE.Collection.EmptySeries>獨特雕塑會顯示在這裡。請給 Thornsworth 藝術機下達製作大型雕塑的訂單。每件大師級作品都有機會成為獨一無二的傳奇雕塑。</RFE.Collection.EmptySeries>
+
+  <RFE.Memorial.Printer.Title>3D 列印</RFE.Memorial.Printer.Title>
+  <!-- 譯者註：「灰色粉塵」暗指科幻作品中的 grey goo / gray goo 情境，也就是微型機器失控地自我複製。請保留看似普通的灰色粉塵在一夜之間恰好變成兩倍的細節，讓玩家自行體會其中的幽默。 -->
+  <RFE.Memorial.Printer.Description>Thornsworth 的藝術機印出了一個縮小版的自己。傍晚時，小機器的列印平台上積了一點灰色粉塵。到了早上，粉塵的量變成了兩倍。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.Printer.Description>
+
+  <RFE.Memorial.InfinityBelt.Title>再繞一圈</RFE.Memorial.InfinityBelt.Title>
+  <RFE.Memorial.InfinityBelt.Description>輸送帶繞成了無限大的符號。靠近眼前的彎道上停著一個小方塊。要回到原處，它得兩次經過八字的正中央，一次從輸送帶上方越過，一次從下方穿過。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.InfinityBelt.Description>
+
+  <RFE.Memorial.Handover.Title>交接</RFE.Memorial.Handover.Title>
+  <RFE.Memorial.Handover.Description>兩隻機械手臂各抓著一角，托住一塊繪有輸送帶設計圖的平板。一隻已經承受了平板的重量，另一隻還沒鬆開夾爪。\n\nThornsworth 過世後，夥伴們繼續開發 Project RimFactory Revived。2020 年 12 月，他們發布了一次更新，其中就有他繪製的輸送帶和分流器。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.Handover.Description>
+
+  <RFE.Memorial.SharedPlan.Title>共同的圖紙</RFE.Memorial.SharedPlan.Title>
+  <RFE.Memorial.SharedPlan.Description>三名殖民者俯身看著一張輸送帶設計圖。頁邊的註記很容易就能辨認出三種筆跡。可順著輸送帶那道流暢的弧線看去，卻分不清誰在哪裡停了筆，又是誰接著畫了下去。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.SharedPlan.Description>
+
+  <RFE.Memorial.Pegasus.Title>飛馬</RFE.Memorial.Pegasus.Title>
+  <RFE.Memorial.Pegasus.Description>一匹小飛馬揚起前蹄，高昂著頭。雕像看起來像是用 3D 印表機印出來的。沿著頸部和身體兩側細密均勻的紋路，甚至能數清列印的層數。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.Pegasus.Description>
+
+  <RFE.Memorial.AncientConveyor.Title>古代輸送帶</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Description>石碑上刻著一條古代輸送帶。輸送帶在碑座旁轉了個彎，鏈板隨之呈扇形展開。這款輸送帶早已淘汰，但它的構造為現代分揀機和零件送料裝置奠定了基礎。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.AncientConveyor.Description>
+
+  <RFE.Memorial.PegasusWing.Title>飛馬之翼</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>一匹正要騰空而起的飛馬從石板上探出頭、胸和前腿。碑座旁，縷縷尾毛與雕花交織在一起。展開的翅膀上，長長的羽毛勾勒出石碑的上緣。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.PegasusWing.Description>
+
+  <RFE.Memorial.Splitter.Title>分流器</RFE.Memorial.Splitter.Title>
+  <RFE.Memorial.Splitter.Description>一條輸送帶從碑腳向上延伸，通入分流器的機殼。兩條輸送帶從中伸出，平緩地向兩側分開。兩條帶上都能看見第一條輸送帶上階梯狀的鏈節紋路。\n\n謹以此紀念 Project RimFactory Revived 的美術師兼開發者 Thornsworth。</RFE.Memorial.Splitter.Description>
+</LanguageData>

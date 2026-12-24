@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SmartHopper.label>cubo inteligente</PRF_SmartHopper.label>
+  <PRF_SmartHopper.description>Un cubo inteligente que recoge objetos dentro de su rango de entrada (celdas blancas). Se puede activar para recoger solo artículos en almacenes. No empuja objetos a otros lugares, sólo los recoge y también toma de cintas transportadoras cercanas. Este dispositivo no está relacionado con el dispensador de nutrientes ni se conecta a él.</PRF_SmartHopper.description>
+</LanguageData>

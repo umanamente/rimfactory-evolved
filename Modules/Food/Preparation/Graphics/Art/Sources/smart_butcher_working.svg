@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254" stroke-linejoin="round" stroke-linecap="round">
+  <title>Meat grinder smart_butcher_working</title>
+  <defs>
+    <linearGradient id="post" x2="0" y2="1">
+      <stop offset="0" stop-color="#c5d6ee"/>
+      <stop offset=".06" stop-color="#f9fbff"/>
+      <stop offset=".095" stop-color="#90a6be"/>
+      <stop offset=".23" stop-color="#7e91ab"/>
+      <stop offset=".43" stop-color="#c1d1e3"/>
+      <stop offset=".51" stop-color="#fff"/>
+      <stop offset=".65" stop-color="#fff"/>
+      <stop offset=".77" stop-color="#72859c"/>
+      <stop offset=".94" stop-color="#405169"/>
+      <stop offset="1" stop-color="#b1c0d1"/>
+    </linearGradient>
+    <linearGradient id="pull" x2="0" y2="1">
+      <stop offset="0" stop-color="#748aa5"/>
+      <stop offset=".15" stop-color="#b5c6da"/>
+      <stop offset=".29" stop-color="#fff"/>
+      <stop offset=".42" stop-color="#fff"/>
+      <stop offset=".52" stop-color="#a1b4cb"/>
+      <stop offset=".78" stop-color="#536780"/>
+      <stop offset=".885" stop-color="#687d99"/>
+      <stop offset="1" stop-color="#bcc8d9"/>
+    </linearGradient>
+    <linearGradient id="bladeHot" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d2330"/>
+      <stop offset="0.16666666666666666" stop-color="#cb4932"/>
+      <stop offset="0.3333333333333333" stop-color="#ffe5b0"/>
+      <stop offset="0.5" stop-color="#ef9b54"/>
+      <stop offset="0.6666666666666666" stop-color="#c26331"/>
+      <stop offset="0.8333333333333334" stop-color="#8b2921"/>
+      <stop offset="1" stop-color="#491521"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2=".4">
+      <stop offset="0" stop-color="#28334b"/>
+      <stop offset="0.125" stop-color="#7e92ab"/>
+      <stop offset="0.25" stop-color="#e9f4ff"/>
+      <stop offset="0.375" stop-color="#7285a1"/>
+      <stop offset="0.5" stop-color="#35415a"/>
+      <stop offset="0.625" stop-color="#b3cae4"/>
+      <stop offset="0.75" stop-color="#fdfefe"/>
+      <stop offset="0.875" stop-color="#849ab9"/>
+      <stop offset="1" stop-color="#3a4861"/>
+    </linearGradient>
+    <linearGradient id="rubber" x2="0" y2="1">
+      <stop offset="0" stop-color="#14191e"/>
+      <stop offset="0.25" stop-color="#262e38"/>
+      <stop offset="0.5" stop-color="#414b55"/>
+      <stop offset="0.75" stop-color="#252c37"/>
+      <stop offset="1" stop-color="#181822"/>
+    </linearGradient>
+    <linearGradient id="lime" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecffcc"/>
+      <stop offset="0.3333333333333333" stop-color="#81ff8c"/>
+      <stop offset="0.6666666666666666" stop-color="#1fe268"/>
+      <stop offset="1" stop-color="#0c853c"/>
+    </linearGradient>
+    <linearGradient id="meat" x2=".22" y2="1">
+      <stop offset="0" stop-color="#ff9380"/>
+      <stop offset="0.25" stop-color="#f0574a"/>
+      <stop offset="0.5" stop-color="#d13335"/>
+      <stop offset="0.75" stop-color="#af2033"/>
+      <stop offset="1" stop-color="#920e21"/>
+    </linearGradient>
+    <linearGradient id="fat" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0cb"/>
+      <stop offset="0.5" stop-color="#ffd3ac"/>
+      <stop offset="1" stop-color="#f9957a"/>
+    </linearGradient>
+    <linearGradient id="chunk" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ff9f84"/>
+      <stop offset="0.3333333333333333" stop-color="#ff7162"/>
+      <stop offset="0.6666666666666666" stop-color="#e54046"/>
+      <stop offset="1" stop-color="#c71e34"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop offset="0" stop-color="#092139"/>
+      <stop offset="0.3333333333333333" stop-color="#124574"/>
+      <stop offset="0.6666666666666666" stop-color="#0e3860"/>
+      <stop offset="1" stop-color="#082740"/>
+    </linearGradient>
+    <g id="steak">
+      <path d="M-157 16C-185-66-97-129-34-123C42-120 39-77 121-70C181-65 200 23 160 71C127 110 50 88 9 122C-48 171-136 119-157 16Z" fill="#8f0d25" stroke="#350913" stroke-width="12" />
+      <path d="M-160-14C-172-72-99-139-33-133C34-129 52-93 109-87C174-80 203-16 166 36C121 97 68 56 9 101C-64 156-146 86-160-14Z" fill="url(#fat)" stroke="#671225" stroke-width="8" />
+      <path d="M-135-15C-142-71-78-119-32-111C30-102 37-71 103-62C162-55 164-11 143 20C109 63 61 28-13 85C-74 127-129 53-135-15Z" fill="url(#meat)" stroke="#d73b41" stroke-width="6" />
+      <path d="M-3-103C31-59-42-2-6 80L12 65C-30-2 59-76 18-94ZM-19-6Q-78-45-111-28Q-61-32-21 12ZM2-21Q49-39 96 1Q51-23 0-6Z" fill="#ffd7b5" />
+      <ellipse cx="-71" cy="-42" rx="31" ry="27" fill="#ffdbb0" stroke="#c33e38" stroke-width="6" />
+      <ellipse cx="-71" cy="-42" rx="15" ry="13" fill="#ee9882" />
+      <path d="M-144-55Q-101-123-46-122M65-78L96-74" fill="none" stroke="#fff5d7" stroke-width="9" />
+    </g>
+    <g id="cube">
+      <path d="M-51-34L-24-56L46-41L54 21L33 54L-43 41Z" fill="#a3192b" stroke="#440f19" stroke-width="7" />
+      <path d="M-51-34L-23-56L46-41L19-19Z" fill="#ffbc93" />
+      <path d="M-51-34L19-19L33 50L-43 41Z" fill="url(#chunk)" />
+      <path d="M-42-23L14-10M28-18L43-34" fill="none" stroke="#ffd6b1" stroke-width="7" />
+    </g>
+  </defs>
+  <g id="rotor">
+    <g transform="translate(200 200) scale(0.967 0.967)" >
+      <ellipse cx="0" cy="0" rx="172" ry="172" fill="#43111a" stroke="#0e0c10" stroke-width="10" />
+      <ellipse cx="0" cy="0" rx="159" ry="159" fill="url(#bladeHot)" stroke="#0c0b0d" stroke-width="6" />
+      <g transform="translate(0 0) rotate(0)" >
+        <path d="M-59 0C-151-74-45-197 60-170Q-33-138 44-37L32 29Z" fill="url(#post)" stroke="#11141b" stroke-width="8" />
+        <path d="M-69-23C-115-101-36-172 60-170Q-58-154-69-23Z" fill="#fff6da" />
+        <path d="M-75-47C-87-114-26-160 35-167" fill="none" stroke="#fff9e6" stroke-width="5" />
+      </g>
+      <g transform="translate(0 0) rotate(90)" >
+        <path d="M-59 0C-151-74-45-197 60-170Q-33-138 44-37L32 29Z" fill="url(#post)" stroke="#11141b" stroke-width="8" />
+        <path d="M-69-23C-115-101-36-172 60-170Q-58-154-69-23Z" fill="#fff6da" />
+        <path d="M-75-47C-87-114-26-160 35-167" fill="none" stroke="#fff9e6" stroke-width="5" />
+      </g>
+      <g transform="translate(0 0) rotate(180)" >
+        <path d="M-59 0C-151-74-45-197 60-170Q-33-138 44-37L32 29Z" fill="url(#post)" stroke="#11141b" stroke-width="8" />
+        <path d="M-69-23C-115-101-36-172 60-170Q-58-154-69-23Z" fill="#fff6da" />
+        <path d="M-75-47C-87-114-26-160 35-167" fill="none" stroke="#fff9e6" stroke-width="5" />
+      </g>
+      <g transform="translate(0 0) rotate(270)" >
+        <path d="M-59 0C-151-74-45-197 60-170Q-33-138 44-37L32 29Z" fill="url(#post)" stroke="#11141b" stroke-width="8" />
+        <path d="M-69-23C-115-101-36-172 60-170Q-58-154-69-23Z" fill="#fff6da" />
+        <path d="M-75-47C-87-114-26-160 35-167" fill="none" stroke="#fff9e6" stroke-width="5" />
+      </g>
+      <ellipse cx="0" cy="0" rx="59" ry="59" fill="url(#rim)" stroke="#111520" stroke-width="11" />
+      <ellipse cx="0" cy="0" rx="42" ry="42" fill="url(#rubber)" stroke="#0c0b0d" stroke-width="4" />
+      <path d="M0-31L26-16L26 14L0 31L-26 14L-26-16Z" fill="url(#pull)" stroke="#0c0b0d" stroke-width="6" />
+      <g transform="translate(0 0) rotate(0)" >
+        <path d="M-151-95Q-45-221 86-158" fill="none" stroke="#ffe6a8" stroke-width="7" opacity=".67"/>
+        <path d="M-136-74Q-75-173 7-158" fill="none" stroke="#ffd185" stroke-width="4" opacity=".54"/>
+      </g>
+      <g transform="translate(0 0) rotate(180)" >
+        <path d="M-151-95Q-45-221 86-158" fill="none" stroke="#ffe6a8" stroke-width="7" opacity=".67"/>
+        <path d="M-136-74Q-75-173 7-158" fill="none" stroke="#ffd185" stroke-width="4" opacity=".54"/>
+      </g>
+    </g>
+  </g>
+  <use xlink:href="#steak" transform="translate(632 192) rotate(0)scale(1 1)"/>
+  <use xlink:href="#cube" transform="translate(980 180) rotate(0)scale(2 2)"/>
+  <g id="reflections">
+    <g transform="translate(0 200) " >
+      <path d="M240 611L675 203H816L270 735H236Z M859 209H901L370 725H325Z M261 321L398 201H469L248 406Z" fill="#e2faff" opacity=".115"/>
+      <path d="M270 379V247Q270 228 291 228H816" fill="none" stroke="#c3e2f5" stroke-width="8" opacity=".4"/>
+    </g>
+  </g>
+  <g id="indicators">
+    <g transform="translate(1035 670) scale(0.8666666666666667 0.875)" >
+      <rect x="0" y="3" width="150" height="56" rx="25" fill="#080b11" stroke="#495057" stroke-width="6" />
+      <rect x="9" y="12" width="132" height="35" rx="16" fill="url(#lime)" />
+      <rect x="19" y="15" width="102" height="10" rx="6" fill="#eeffd6" />
+      <rect x="-10" y="-7" width="170" height="75" rx="35" fill="#83ff70" opacity=".15"/>
+    </g>
+    <g transform="translate(322 965) scale(1.525 1.2)" >
+      <rect x="0" y="0" width="400" height="135" rx="23" fill="#141a20" stroke="#6c7783" stroke-width="8" />
+      <rect x="9" y="9" width="382" height="117" rx="16" fill="url(#panel)" stroke="#020408" stroke-width="8" />
+      <use xlink:href="#steak" transform="translate(81 71) rotate(-32)scale(0.31 0.31)"/>
+      <rect x="156" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="182" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="208" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="234" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="260" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="286" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="312" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <rect x="338" y="45" width="19" height="50" rx="4" fill="#315579" />
+      <path d="M157 103H357" fill="none" stroke="#4595b5" stroke-width="4" />
+      <path d="M26 17H183L134 46H26Z" fill="#effeff" opacity=".07"/>
+    </g>
+  </g>
+</svg>

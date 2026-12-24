@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingCategoryDef>
+    <defName>CorpsesDrone</defName>
+    <!-- Translators: Label for a category listing corpses of drones, used in the build menu and info cards. -->
+    <label>drone corpses</label>
+    <parent>Corpses</parent>
+  </ThingCategoryDef>
+</Defs>

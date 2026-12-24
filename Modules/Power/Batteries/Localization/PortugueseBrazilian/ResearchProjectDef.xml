@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PRF_EnhancedBatteries.label>armazenamento compacto</PRF_EnhancedBatteries.label>
+    <PRF_EnhancedBatteries.description>Desenvolva uma bateria de 4 kW·dia que ocupa uma única célula.</PRF_EnhancedBatteries.description>
+
+    <PRF_LargeBatteries.label>módulos de carga duplos</PRF_LargeBatteries.label>
+    <PRF_LargeBatteries.description>Combine dois módulos em uma só caixa para construir uma bateria de 16 kW·dia.</PRF_LargeBatteries.description>
+
+    <PRF_VeryLargeBatteries.label>bancos de baterias selados</PRF_VeryLargeBatteries.label>
+    <PRF_VeryLargeBatteries.description>Vede a caixa e aperfeiçoe o circuito de carga para construir baterias de 64 e 256 kW·dia ao ar livre.</PRF_VeryLargeBatteries.description>
+</LanguageData>

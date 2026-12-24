@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFXCompositeTile.label>baldosa de compuesto X</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Baldosas de compuesto X grabadas con motivos intrincados. Son de una belleza increíble. Ideales para presumir como un octillonario de un mundo brillante.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>baldosa de compuesto Y</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Baldosas de compuesto Y. Mucho menos hermosas que las de compuesto X, pero más fáciles de construir y aportan una gran mejora de limpieza.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>baldosa de compuesto Z</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Baldosas de compuesto Z grabadas con hologramas 3D. De una belleza descomunal y con una mejora moderada de limpieza.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>suelo de IA</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Luces intermitentes de aspecto inquietante incrustadas en el suelo. Ridículamente caro. Aporta una belleza moderada. Me pregunto para qué servirán...</PRFFloorComputer.description>
+</LanguageData>

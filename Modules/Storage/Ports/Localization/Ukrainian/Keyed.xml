@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_I_HelpText>Пов’яжіть порт із сховищем, виберіть «До сховища» або «З сховища», а потім встановіть фільтр предметів і ліміти виходу за потребою.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Це працює як порт вводу‑виведення.\nПоведінка з RimFridge може бути дивною. Якщо порт не працює, перевірте налаштування й перемикайте його між режимами вхід/вихід. Може вимагати трохи уваги.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Налаштування виводу...</PRFIOOutputSettings>
+  <PRFIOMode>Режим вводу/виводу</PRFIOMode>
+  <PRFIOInput>Вхід</PRFIOInput>
+  <PRFIOOutput>Вихід</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>Коли це увімкнено, порт вводу‑виводу поверне виведений предмет на платформу вантажу, якщо його кількість менша за X стопок. Також він прийматиме предмети лише тоді, коли у сховищі достатньо предметів, щоб перевищити мінімум.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Коли функцію ввімкнено, порт введення-виведення перестає приймати предмети, якщо стопку заповнено або її розмір дорівнює X чи перевищує його.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum>Поточний мінімум: {0}</IOPort_Minimum>
+  <IOPort_Maximum>Поточний максимум: {0}</IOPort_Maximum>
+  <RFE_PortPawnIntake>Приймати доставку</RFE_PortPawnIntake>
+  <RFE_PortPawnIntakeDesc>Колоністи можуть залишати предмети тут, коли цей порт ближче до їхнього вибраного сховища. Сховище керує пріоритетом, фільтрами та доступом. Підбір предметів може продовжуватися під час доставки.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Постачити машини</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Дозволяє машинам з цим портом у їхній області вводу брати невикористані предмети безпосередньо зі зв’язаного сховища. Колоністи можуть одночасно користуватися портом.</RFE_PortMachineAccessDesc>
+
+  <RFE_Ports_Access>Доступ колоністів</RFE_Ports_Access>
+  <RFE_Ports_Back>Назад</RFE_Ports_Back>
+  <RFE_Ports_Choose>Змінити порти</RFE_Ports_Choose>
+  <RFE_Ports_Close>Закрити</RFE_Ports_Close>
+  <RFE_Ports_Compatible>Підходить</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>Пов’язані порти</RFE_Ports_Connected>
+  <RFE_Ports_Count>Порти</RFE_Ports_Count>
+  <RFE_Ports_Current>Пов’язано</RFE_Ports_Current>
+  <RFE_Ports_Direct>Виберіть сховище на карті або зі списку</RFE_Ports_Direct>
+  <RFE_Ports_Edit>Перейменувати</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>Для всіх</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>Може змінюватися</RFE_Ports_Editable>
+  <RFE_Ports_Empty>Портів не пов’язано</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Фільтр предметів</RFE_Ports_Filter>
+  <RFE_Ports_Fixed>Тільки вивід</RFE_Ports_Fixed>
+  <RFE_Ports_Flow>Напрямок</RFE_Ports_Flow>
+  <RFE_Ports_Forbid>Заборонити роздачу предметів</RFE_Ports_Forbid>
+  <RFE_Ports_From>Зі сховища</RFE_Ports_From>
+  <RFE_Ports_High>Макс</RFE_Ports_High>
+  <RFE_Ports_Hint>Тільки змінені налаштування застосуються</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>Введіть дійсний номер. Мінімум не може перевищувати максимум.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Limit>Налаштування виводу</RFE_Ports_Limit>
+  <RFE_Ports_LinkEdit>Змінити сховище</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>Мін</RFE_Ports_Low>
+  <RFE_Ports_Map>Виберіть тут або на карті</RFE_Ports_Map>
+  <RFE_Ports_MapOver>Клацніть, щоб вибрати</RFE_Ports_MapOver>
+  <RFE_Ports_NoLink>Без зв’язку</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>Не знайдено сумісного сховища</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Пов’язано</RFE_Ports_Now>
+  <RFE_Ports_OutOf>з</RFE_Ports_OutOf>
+  <RFE_Ports_Picker>Виберіть сховище</RFE_Ports_Picker>
+  <RFE_Ports_Port>Порт</RFE_Ports_Port>
+  <RFE_Ports_PortTip>Налаштуйте сховище та напрямок для вибраних портів. Виберіть сховище безпосередньо на карті або зі списку.</RFE_Ports_PortTip>
+  <RFE_Ports_Ports>Порти</RFE_Ports_Ports>
+  <RFE_Ports_Preview>Попередній перегляд</RFE_Ports_Preview>
+  <RFE_Ports_Search>Знайти сховище</RFE_Ports_Search>
+  <RFE_Ports_Shared>Різні сховища</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Перегрупувати</RFE_Ports_Sort>
+  <RFE_Ports_Store>Сховище</RFE_Ports_Store>
+  <RFE_Ports_StoreTip>Керуйте сховищем та його підключеними портами.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Нове сховище</RFE_Ports_Switch>
+  <RFE_Ports_To>До сховища</RFE_Ports_To>
+  <RFE_Ports_Unchanged>Без змін</RFE_Ports_Unchanged>
+  <RFE_Ports_Unlink>Відв’язати</RFE_Ports_Unlink>
+  <RFE_Ports_Varies>Змішано</RFE_Ports_Varies>
+  <RFE_Ports_Planned>План</RFE_Ports_Planned>
+  <RFE_Ports_Building>Будівництво</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>Розширений порт</RFE_Ports_SmartPort>
+  <RFE_Ports_Pusher>Відштовхувач</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>Холодний порт</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>Очікування будівництва сховища</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Порти підключаться після завершення будівництва</RFE_Ports_PendingLinks>
+  <RFE_Ports_OnDemand>За потребою</RFE_Ports_OnDemand>
+  <RFE_Ports_Smart>Прийом персонажів і доступ до машини</RFE_Ports_Smart>
+</LanguageData>

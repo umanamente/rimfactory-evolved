@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeOneAssembler_I_HelpText>Füge die Aufträge in der gewünschten Reihenfolge hinzu, wähle das Ausgabefeld, stelle die Zutaten bereit und schließe die Stromversorgung an. Erlerne Rezepte nahe gelegener Werkbänke mithilfe einer tragbaren Rezeptdatenbank und installiere sie dann im Datenbereich des Montageautomaten.\n\nFertigkeitsstufe: 10. Kunst: 9.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Dieser Montageautomat verbessert mit zunehmender Übung seine Geschwindigkeit und die Qualität seiner Produkte. Bei Inaktivität sinkt sein Geschwindigkeitsbonus. Füge die Aufträge in der gewünschten Reihenfolge hinzu, wähle das Ausgabefeld, stelle die Zutaten bereit und schließe die Stromversorgung an. Verwende eine tragbare Rezeptdatenbank, um Rezepte zu erlernen und an den Montageautomaten zu übertragen.\n\nFertigkeitsstufe: 20. Kunst: 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Aktueller Auftrag: {0} ({1} Arbeit übrig)</SAL3_BillReport>
+  <SAL3_Products>Produkte zum Platzieren: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>Keine Rezepte gefunden.</SALMessage_NoRecipes>
+  <SAL_Name>eine Maschine</SAL_Name>
+  <SALInspect_RecipeReport>Aktuelles Rezept: {0}\nVerbleibende Arbeit: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Einige Aufträge wurden gelöscht, da der intelligente Montageautomat sie nicht mehr herstellen kann.</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>Aufträge</SAL3_BillsTabLabel>
+  <SALToggleForbidden>Verbotene Gegenstände zulassen</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Erlaube/Verweigere dem Auto-Assembler, verbotene Gegenstände zu nehmen. Markiert bedeutet erlauben.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Produktionsgeschwindigkeit für aktuelles Rezept ({0}): {1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>Übersicht</RFE.Quantum.Command>
+  <RFE.Quantum.Description>Zeigt legendäre und meisterhafte Gegenstände, die von allen Haupt-Quantenmontageautomaten auf dieser Karte produziert wurden, und ermöglicht Benachrichtigungen.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Quantenmontageautomaten</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Legendär ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Meisterhaft ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Quantenmontageautomaten auf dieser Karte\n\nSeit dem letzten Besuch\nLegendär ×{0}\nMeisterhaft ×{1}\n\nKlicken zum Öffnen der Zusammenfassung.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Seit letztem Besuch</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>Alle Zeit</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Item>Gegenstand</RFE.Quantum.Item>
+  <RFE.Quantum.Legendary>legendär</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>meisterlich</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Total>Summe</RFE.Quantum.Total>
+  <RFE.Quantum.Empty>Die Montageautomaten haben noch keine legendären oder meisterhaften Gegenstände produziert.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Keine neuen Gegenstände seit deinem letzten Besuch.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Zusammenfassung rechts anzeigen</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Das Schließen der Zusammenfassung versteckt die Benachrichtigung für 5 Sekunden in Echtzeit. Sie erscheint nur wieder, wenn neue Gegenstände auftauchen. Diese Einstellung gilt für jede Karte in diesem Speicher. Produktionssummen sind immer am Montageautomaten verfügbar.</RFE.Quantum.ShowTip>
+</LanguageData>

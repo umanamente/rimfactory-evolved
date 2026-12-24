@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_TypeTwoAssembler_I.label>oppiva kokoonpanokone</PRF_TypeTwoAssembler_I.label>
+  <PRF_TypeTwoAssembler_I.description>Alkeellisen tekoälyn ohjaama automaattinen kokoonpanokone.\n\nYksinkertainen neuroverkko oppii valmistamaan yksittäisten reseptien tuotteita entistä tarkemmin ja tehokkaammin. Rajallisen laskenta- ja muistikapasiteetin vuoksi se korvaa vähitellen algoritmit, joita ei käytetä.\n\nHakee reseptit viereisestä reseptitietokannasta.\n\nValkoiset ruudut osoittavat syöttöalueen, siniset tietokanta-alueen ja keltainen lähtöruudun.</PRF_TypeTwoAssembler_I.description>
+  <PRF_TypeOneAssembler_I.label>kokoonpanokone</PRF_TypeOneAssembler_I.label>
+  <PRF_TypeOneAssembler_I.description>Tietokoneohjattu automaattinen kokoonpanokone. Nimestään huolimatta se pystyy myös yksinkertaisempiin töihin, kuten kiviharkkojen leikkaamiseen ja raaka-aineiden jalostamiseen.\n\nHakee reseptit viereisestä reseptitietokannasta.\n\nValkoiset ruudut osoittavat syöttöalueen, siniset tietokanta-alueen ja keltainen lähtöruudun.</PRF_TypeOneAssembler_I.description>
+  <PRF_TypeTwoAssembler_II.label>kvanttikokoonpanokone (laatu)</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>Paranneltu kokoonpanokone, joka toimii hyvin hitaasti. Aluksi sen tuotteiden laatu on normaalitasoa hirveän sijasta, joten se kehittyy nopeammin. Tietokanta-alue on erittäin suuri.\n\nValkoiset ruudut osoittavat syöttöalueen, siniset tietokanta-alueen ja keltainen lähtöruudun.</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>kvanttikokoonpanokone (ylikellotettu)</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>Huipputason kokoonpanokone, joka toimii nopeasti, käynnistyy muita kokoonpanokoneita nopeammin ja voi kehittyä niitä suurempaan nopeuteen. Tuotteiden laatu ei kuitenkaan ole kovin hyvä. Tietokanta-alue on erittäin suuri.\n\nValkoiset ruudut osoittavat syöttöalueen, siniset tietokanta-alueen ja keltainen lähtöruudun.</PRF_TypeTwoAssembler_III.description>
+</LanguageData>

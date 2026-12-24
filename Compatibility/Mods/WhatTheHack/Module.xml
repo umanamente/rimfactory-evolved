@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.WhatTheHack">
+  <Map From="Data/Patches/What_The_Hack.xml" To="Patches/Stone_Patches/What_The_Hack.xml" />
+</Module>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The station uses the inherited store. Both components read the same save
+       fields and would each return modules on deconstruction. -->
+  <Operation Class="PatchOperationRemove">
+    <!-- A revised add-on may already have removed the duplicate. -->
+    <success>Always</success>
+    <xpath>
+      /Defs[ThingDef[@Name="PRF_DroneStationBase"]/comps/li[
+        @Class="CompProperties_Refuelable" and fuelCapacity=20 and fuelFilter/thingDefs/li="PRF_DroneModule"
+      ]]/ThingDef[@ParentName="PRF_DroneStationBase" and defName="WarDroneStation"]
+      /comps[not(@Inherit)]/li[
+        @Class="CompProperties_Refuelable" and fuelCapacity=10 and initialConfigurableTargetFuelLevel=1
+        and count(fuelFilter/*)=1 and count(fuelFilter/thingDefs/li)=1 and fuelFilter/thingDefs/li="PRF_DroneModule"
+      ]
+    </xpath>
+  </Operation>
+</Patch>

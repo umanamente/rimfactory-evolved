@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ================= Red Arrow =================== -->
+
+  <!-- ================= Green Arrow ================= -->
+
+  <!-- ================= Red X ======================= -->
+
+
+
+
+    <PRF_IconClothes.label>服装标志</PRF_IconClothes.label>
+    <PRF_IconClothes.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconClothes.description>
+
+
+    <PRF_IconSkull.label>骷髅标志</PRF_IconSkull.label>
+    <PRF_IconSkull.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconSkull.description>
+
+
+    <PRF_IconToxic.label>毒性符号</PRF_IconToxic.label>
+    <PRF_IconToxic.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconToxic.description>
+
+
+    <PRF_IconPower.label>电力标志符号</PRF_IconPower.label>
+    <PRF_IconPower.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconPower.description>
+
+
+    <PRF_IconGears.label>齿轮标志符号</PRF_IconGears.label>
+    <PRF_IconGears.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconGears.description>
+
+
+    <PRF_IconGun.label>枪械标志符号</PRF_IconGun.label>
+    <PRF_IconGun.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconGun.description>
+
+
+    <PRF_IconGasmask.label>防毒面具标志符号</PRF_IconGasmask.label>
+    <PRF_IconGasmask.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconGasmask.description>
+
+
+    <PRF_IconFire.label>火焰标志符号</PRF_IconFire.label>
+    <PRF_IconFire.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconFire.description>
+
+
+    <PRF_IconCold.label>寒冷标志符号</PRF_IconCold.label>
+    <PRF_IconCold.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconCold.description>
+
+
+    <PRF_IconDanger.label>危险标志符号</PRF_IconDanger.label>
+    <PRF_IconDanger.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconDanger.description>
+
+
+    <PRF_IconExit.label>出口标志符号</PRF_IconExit.label>
+    <PRF_IconExit.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconExit.description>
+
+
+    <PRF_IconPrison.label>监狱标志符号</PRF_IconPrison.label>
+    <PRF_IconPrison.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconPrison.description>
+
+
+    <PRF_IconResearch.label>研究标志符号</PRF_IconResearch.label>
+    <PRF_IconResearch.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconResearch.description>
+
+
+    <PRF_IconHospital.label>医院标志符号</PRF_IconHospital.label>
+    <PRF_IconHospital.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconHospital.description>
+
+
+    <PRF_IconBarbedWire.label>栅栏标志符号</PRF_IconBarbedWire.label>
+    <PRF_IconBarbedWire.description>弱荧光信号灯，可放置在地面或机器或其他建筑物的顶部，以显示指导。</PRF_IconBarbedWire.description>
+
+
+
+
+  <PRF_FloorInput.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_GreenFloorLampArrow.description>
+  <PRF_RedFloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>输入标志</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>输出标志</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>黄色地面箭头</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>红色地面叉号</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>绿色地面箭头</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>红色地面箭头</PRF_RedFloorLampArrow.label>
+</LanguageData>

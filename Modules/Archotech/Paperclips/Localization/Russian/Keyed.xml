@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PaperclipFuelConsumption>Расход топлива: {0} EMC/сек</PaperclipFuelConsumption>
+  <PaperclipProductionPerSecond>Производство: {0} EMC/сек</PaperclipProductionPerSecond>
+  <PaperclipGeneratorEfficiency>Текущая эффективность: {0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>EMC закончится через: {0}</PaperclipsRunOutIn>
+  <SetPaperclipConsumptionPerSecond>Настроить расход EMC</SetPaperclipConsumptionPerSecond>
+  <SetPaperclipProductionPerSecond>Настроить производство EMC</SetPaperclipProductionPerSecond>
+  <SetPaperclipConsumptionPerSecond_Desc>Изменить количество EMC, потребляемое в секунду.</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>Изменить количество EMC, производимое в секунду.</SetPaperclipProductionPerSecond_Desc>
+  <PRFPaperclipDuplicatorTab>Дубликатор</PRFPaperclipDuplicatorTab>
+  <PaperclipsInDuplicator>EMC в дубликаторе: {0}</PaperclipsInDuplicator>
+  <PRFNotEnoughPaperclips>Недостаточно EMC.</PRFNotEnoughPaperclips>
+  <SuccessfullyDepositedPaperclips>Внесено EMC: {0}</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>Снято EMC: {0}</SuccessfullyWithdrawnPaperclips></LanguageData>

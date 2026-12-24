@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>elaborar ginebra ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Elabora ginebra ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Elaborando ginebra.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>elaborar refresco ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Elabora refresco ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Elaborando refresco.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>elaborar tequila ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Elabora tequila ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Elaborando tequila.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>elaborar vodka ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Elabora vodka ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Elaborando vodka.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>elaborar whisky ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Elabora whisky ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Elaborando whisky.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

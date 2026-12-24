@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Granite.label>Granit abbauen</PRF_Excavate_Granite.label>
+  <PRF_Excavate_Granite.description>Baut Granit ab.</PRF_Excavate_Granite.description>
+  <PRF_Excavate_Granite.jobString>Baut Granit ab.</PRF_Excavate_Granite.jobString>
+  <PRF_Excavate_Limestone.label>Kalkstein abbauen</PRF_Excavate_Limestone.label>
+  <PRF_Excavate_Limestone.description>Baut Kalkstein ab.</PRF_Excavate_Limestone.description>
+  <PRF_Excavate_Limestone.jobString>Baut Kalkstein ab.</PRF_Excavate_Limestone.jobString>
+  <PRF_Excavate_Marble.label>Marmor abbauen</PRF_Excavate_Marble.label>
+  <PRF_Excavate_Marble.description>Baut Marmor ab.</PRF_Excavate_Marble.description>
+  <PRF_Excavate_Marble.jobString>Baut Marmor ab.</PRF_Excavate_Marble.jobString>
+  <PRF_Excavate_Sandstone.label>Sandstein abbauen</PRF_Excavate_Sandstone.label>
+  <PRF_Excavate_Sandstone.description>Baut Sandstein ab.</PRF_Excavate_Sandstone.description>
+  <PRF_Excavate_Sandstone.jobString>Baut Sandstein ab.</PRF_Excavate_Sandstone.jobString>
+  <PRF_Excavate_Slate.label>Schiefer abbauen</PRF_Excavate_Slate.label>
+  <PRF_Excavate_Slate.description>Baut Schiefer ab.</PRF_Excavate_Slate.description>
+  <PRF_Excavate_Slate.jobString>Baut Schiefer ab.</PRF_Excavate_Slate.jobString>
+</LanguageData>

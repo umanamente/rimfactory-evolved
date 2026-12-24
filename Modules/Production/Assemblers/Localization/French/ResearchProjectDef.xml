@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_UniversalAutocrafting.label>conception automatique universelle</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Construisez des bâtiments capables de réaliser les recettes données via une base de recettes. Comme vos artisans dédiés, mais ils ne dorment pas ni ne meurent d’une overdose de flocons.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>assembleurs intelligents</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Apprenez à fabriquer un nouveau type d'assembleur qui améliore lentement sa vitesse de fabrication au fil du temps.</PRF_SelfCorrectingAssemblers.description>
+
+  <PRF_MachineLearning.label>applications machines complexes</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Enseignez aux machines comment améliorer leurs capacités par elles‑mêmes. Cela est requis pour les assembleurs intelligents capables d'apprendre n'importe quelle recette.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>assembleurs quantiques intelligents</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Apprenez à fabriquer deux nouveaux types d’assembleurs adaptatifs. L’un est super rapide mais produit des produits de très mauvaise qualité, l’autre est lent mais commence avec une bonne qualité.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>À propos : Introduction aux assembleurs</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Vous avez débloqué votre premier assembleur réel, c’est essentiellement une machine universelle capable de produire tout ce que vos établis peuvent faire. Il suffit de copier les ordres avec une base de recettes et de le placer près de l’assembleur pour afficher les recettes.\nNotez qu’il ne peut PAS renvoyer le même article, donc des mods comme Mend et Recycle ne fonctionneront pas sur les assembleurs, car ils détruisent les produits qu’ils prennent en entrée.\n\nCet assembleur a ses statistiques réglées à 10, ce qui signifie qu’il ne voit QUE les recettes dont le niveau requis est de 10 ou moins dans la base. Si vous passez au prochain niveau, il sera plus intelligent et aura un niveau de compétence supérieur.\nCet assembleur possède une vitesse fixe et ne s’améliorera pas avec le temps comme le fera le prochain niveau.</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

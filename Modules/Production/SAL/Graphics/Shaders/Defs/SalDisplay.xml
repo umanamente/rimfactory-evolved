@@ -1,0 +1,16 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_SalDisplay</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_SalDisplay.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_SalDisplay.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_SalDisplay</defName>
+    <shaderPath>Map/RFE_SalDisplay</shaderPath>
+  </ShaderTypeDef>
+</Defs>

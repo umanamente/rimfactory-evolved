@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PRF_AutomaticFarmingII.label>改良型自動化農業</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>進一步改良自動化農業技術。改良的工作無人機能更細緻地照料農田，大幅提高作物產量。</PRF_AutomaticFarmingII.description>
+
+  <PRF_AutomaticFarmingI.label>自動化農業</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>農業無人機可改善耕作流程、提高產量並監測作物生長。感測器及數位影像設備可協助農民更完整地掌握農田狀況。</PRF_AutomaticFarmingI.description>
+
+
+  <PRF_AutomaticFarmingIII.label>進階自動化農業</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>先進的機械奈米技術及改良的 AI 讓栽培機可搭配強化無人機工作，也能獨立作業。灑水器運作得更快。</PRF_AutomaticFarmingIII.description>
+</LanguageData>

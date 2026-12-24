@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>batterie 4 kW·j</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Une batterie intérieure occupant une case. Elle stocke {efficiency} de l’énergie fournie lors du chargement. Elle peut court‑circuiter lorsqu’elle est mouillée.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>batterie 16 kW·j</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Réserve à deux cellules pour les coupures de courant. Elle conserve {efficiency} de l’énergie fournie lors du chargement. Installez‑la sous un toit.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>batterie 64 kW·j</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Batterie scellée à quatre cellules pour les réseaux extérieurs. Elle conserve {efficiency} de l’énergie fournie lors du chargement et peut tout de même se détériorer.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>batterie 256 kW·j</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Réserve étanche pour les grandes usines. Elle se charge sans pertes de conversion et ne comporte pas de pièces susceptibles de tomber en panne.</PRF_256k_Battery.description>
+</LanguageData>

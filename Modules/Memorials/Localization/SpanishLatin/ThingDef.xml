@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_SteleAncientConveyor.label>Cinta transportadora antigua</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Una estela de piedra con forma de cinta transportadora antigua y una curva en la base.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>Alas del Pégaso</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Una gran estela que representa a un pégaso en pleno vuelo. La parte superior de la losa sigue el contorno de su ala.</RFE_StelePegasusWing.description>
+  <RFE_SteleSplitter.label>Distribuidor</RFE_SteleSplitter.label>
+  <RFE_SteleSplitter.description>Una estela de piedra con forma de unión de cintas transportadoras. Dos cintas se ramifican sobre el compartimento del distribuidor.</RFE_SteleSplitter.description>
+</LanguageData>

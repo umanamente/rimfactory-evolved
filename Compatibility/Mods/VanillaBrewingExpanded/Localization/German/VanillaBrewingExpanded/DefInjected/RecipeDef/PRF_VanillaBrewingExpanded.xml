@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>Gin herstellen ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Gin herstellen ×10.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Stellt Gin her.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>Limonade herstellen ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Limonade herstellen ×10.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Stellt Limonade her.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>Tequila herstellen ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Tequila herstellen ×10.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Stellt Tequila her.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>Wodka herstellen ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Wodka herstellen ×10.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Stellt Wodka her.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>Whisky herstellen ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Whisky herstellen ×10.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Stellt Whisky her.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

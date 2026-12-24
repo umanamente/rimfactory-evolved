@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FuelingMachine.label>dispensatore di carburante</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Una semplice macchina di rifornimento capace di rifornire tutti gli oggetti standard ricaricabili come generatori, braciere e mortai. Cercherà di rifornire l'uscita (cellula gialla) con oggetti dall'ingresso (cellula bianca).\n\n(Funziona con edifici "comp. ricaricabile" e altri come SoS, CE.)</PRF_FuelingMachine.description></LanguageData>

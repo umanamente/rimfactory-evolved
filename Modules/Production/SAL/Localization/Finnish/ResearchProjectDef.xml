@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALGodlyCrafting.label>S.A.L ensisijainen valmistus</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Kun olet tutkinut useita kymmeniä tunteja tutkimusta, saat viimeinkin huippuluokan koneen. Ensimmäinen valmistus tarjoaa tason, jota suurimmalle osalle ihmisistä ei ole koskaan saavutettu. Vain edistyneet yhteiskunnat ovat saavuttaneet tämän ihmeellisen teknologian, mutta millä hinnalla?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>S.A.L autonominen valmistus I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Opi ohjelmoimaan koneita suorittamaan taitavaa työtä.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Tietoja: S.A.L automaatiorobotit</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Tämän tutkimuksen avulla olet avannut S.A.L automaatiorobotit.\nNämä ovat sijoitettavia robotteja, joita liität työpöytään, jossa ihmisen pitäisi seisota, ja ne aloittavat työn kyseisellä pöydällä.\n\nNimi "S.A.L" on kunnianosoitus alkuperäiselle SAL-modille, josta Project RimFactory on kehittynyt.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>S.A.L autonominen valmistus II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Kehitä ohjelmointitaitojasi automaattisten koneiden suhteen, jotta voit tehdä niistä nopeampia, parempia ja tarkempia. Tämä mahdollistaa tehokkaamman tuotannon ja laadukkaammat tuotteet.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>S.A.L erikoistuminen</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Lisäohjelmoinnin avulla voit alkaa erikoistua S.A.L-koneisiin, jotta ne suorittavat tiettyjä tehtäviä entistä tehokkaammin. Erikoistuneet koneet ovat tarkempia ja tuottavampia omissa rooleissaan.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>S.A.L taide I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Opi hyperlaskennan ja hermoverkkojen salat, jotta koneet voivat luoda oikeasti kohtuullista taidetta. Tämä avaa uusia mahdollisuuksia luovalle tuotannolle.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>S.A.L taide II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Yhdistämällä ylikellotuksen avulla voit saada hermoverkkojasi reagoimaan paljon nopeammin, mikä parantaa merkittävästi koneiden tuottaman taiteen laatua.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>S.A.L autonominen ylikellotus I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Useimmat S.A.L-koneet toimivat liian hitaasti ja voivat hidastaa tuotantoa. Ylikellotuksen lisääminen niiden käyttöjärjestelmiin nopeuttaa tuotantoa, mutta pienentää jonkin verran tuotettujen esineiden laatua.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>S.A.L autonominen ruoanlaitto</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Opi antamaan automaattisille kokkareille riittävästi ketteryyttä ja tarkkuutta, jotta ne voivat tehokkaasti korvata keittiösi kokit.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>S.A.L autonominen ylikellotus II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Lisää servojen nopeutta ja sisäisiä visualisointikoneita, jolloin tämä S.A.L-kokkari toimii entistä nopeammin kuin ennen. Henry Ford olisi ylpeä.</PRF_SALResearchVIII.description>
+</LanguageData>

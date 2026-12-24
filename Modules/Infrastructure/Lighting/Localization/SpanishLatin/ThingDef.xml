@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>lámpara de suelo</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Una lámpara eléctrica que ilumina un área.\nEsta lámpara funciona tanto dentro como fuera.\nViene en variantes coloreadas si has investigado luces coloridas.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>lámpara industrial</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Una potente lámpara eléctrica que ilumina un amplio área.\nEsta lámpara ilumina una gran zona tanto dentro como fuera para iluminar tu hall de fábrica.\nPuedes cambiar el color si has investigado luces coloradas.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>lámpara solar avanzada</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Una lámpara industrial de pared que ilumina un área lo suficientemente brillante como para hacer crecer cultivos, pero consume una gran cantidad de energía. Se apaga automáticamente por la noche.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>lámpara de pared avanzada</PRF_WallLight.label>
+  <PRF_WallLight.description>Una lámpara eléctrica de pared que ilumina un área. La gente necesita luz para moverse y trabajar a máxima velocidad.\n\nEstas lámparas son diferentes a otras lámparas de pared, multiestructuradas y adaptables para encajar en distintas paredes.\nBuenas para habitaciones pequeñas u otros espacios compactos.\nPuedes cambiar el color si has investigado luces coloradas.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Apagada por periodo de descanso de las plantas</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

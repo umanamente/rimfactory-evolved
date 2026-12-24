@@ -1,0 +1,37 @@
+# Frequently asked questions
+
+**Can I use Evolved together with Revived?**
+No. Disable Revived and Lite. See [how to switch](Migration.md).
+
+**Can I add the mod to an existing colony?**
+Yes, but try it with a copy of the save first. New devices appear through research.
+
+**Can I remove the mod from a colony?**
+This is not supported. Its buildings and items disappear, and the save can contain errors.
+
+**Do I need DLC?**
+No. Some optional content appears only with certain DLC or mods.
+
+**Is it available on Steam Workshop?**
+Not yet. The mod is in development.
+
+**Why is my new transfer arm idle?**
+It starts switched off so that you can set the filter first. Turn on **Operation** in **Extraction**.
+
+**Do I lose items during a power cut?**
+No. Digital storage, belts and arms keep their items. Refrigerated storage stops cooling, so food can spoil.
+
+**Do I lose items when I deconstruct digital storage?**
+Yes, by default. Empty it first or change the option in the [mod settings](ModSettings.md).
+
+**Can ports work between maps?**
+No. The port and storage unit must be on the same map.
+
+**Do machines train my colonists?**
+No. Machines and drones have their own skills. Keep a colonist at a bench when you want to train them.
+
+**Which machine should I build first?**
+Begin with crates, belts and one transfer arm. The [first line](GettingStarted.md) uses only these.
+
+**Does a large factory slow the game down?**
+Every active device needs some processing. Stop bills at a target amount and avoid items that circle on belts without a destination.

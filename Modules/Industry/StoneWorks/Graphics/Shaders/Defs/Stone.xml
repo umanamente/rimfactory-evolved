@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_Stone</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_Stone.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_Stone.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>3158</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_Stone</defName>
+    <shaderPath>Map/RFE_Stone</shaderPath>
+  </ShaderTypeDef>
+</Defs>

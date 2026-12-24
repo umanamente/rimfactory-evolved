@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" stroke-linejoin="round" stroke-linecap="round">
+  <title>Drone cultivator Mk.III</title>
+  <defs>
+    <linearGradient id="apron" x2="0" y2="1">
+      <stop offset="0" stop-color="#40464c"/>
+      <stop offset="0.5" stop-color="#7a8082"/>
+      <stop offset="1" stop-color="#55585b"/>
+    </linearGradient>
+    <linearGradient id="cast" x2=".23" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3333333333333333" stop-color="#fcffff"/>
+      <stop offset="0.6666666666666666" stop-color="#eff5fa"/>
+      <stop offset="1" stop-color="#c4d2db"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".23" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#f5f9ff"/>
+      <stop offset="1" stop-color="#dce9f1"/>
+    </linearGradient>
+    <linearGradient id="inner" x2="0" y2="1">
+      <stop offset="0" stop-color="#626a71"/>
+      <stop offset="0.5" stop-color="#93999b"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="led">
+      <stop stop-color="#16f7ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#16f7ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="dock">
+    <g id="housing">
+      <path d="M6 52Q6 6 52 6H77L103 31H197L223 6H248Q294 6 294 52V248q0 46 -46 46H52q-46 0 -46 -46Z" fill="url(#apron)" stroke="#0e1013" stroke-width="12"/>
+      <path d="M24 244Q30 268 62 268H238Q270 268 276 244" fill="none" stroke="#12161b" stroke-width="13" opacity=".24"/>
+      <path d="M12 50Q12 12 52 12H75L101 37H199L225 12H248Q288 12 288 50V209Q288 251 250 251H226L201 276H99L74 251H50Q12 251 12 209Z" fill="url(#cast)"/>
+      <path d="M18 50Q18 18 51 18H73L98 43H202L227 18H248Q282 18 282 50" fill="none" stroke="#fff" stroke-width="5" opacity=".52"/>
+      <path d="M93 250L110 266H190L207 250" fill="none" stroke="#9da3a4" stroke-width="5"/>
+      <rect x="125" y="252" width="50" height="6" rx="3" fill="#788488"/>
+      <rect x="129" y="258" width="42" height="3" rx="1" fill="#fff" opacity=".58"/>
+    </g>
+    <g id="recess">
+      <rect x="20" y="44" width="260" height="200" rx="38" fill="url(#inner)"/>
+      <rect x="23" y="48" width="254" height="192" rx="35" fill="#11151a"/>
+      <rect x="25" y="50" width="250" height="188" rx="33" fill="url(#face)"/>
+    </g>
+    <g id="sliding-doors">
+      <path d="M32 97V86Q32 57 60 57H240Q268 57 268 86V97" fill="none" stroke="#ffffff" stroke-width="5" opacity=".47"/>
+      <path d="M32 194V202Q32 231 60 231H240Q268 231 268 202V194" fill="none" stroke="#253342" stroke-width="5" opacity=".23"/>
+      <g id="leaf-and-gear">
+        <g transform="translate(115 151)" fill="#316499">
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(0)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(90)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(135)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(180)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(225)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(270)"/>
+          <rect x="-12" y="-78" width="24" height="23" rx="4" transform="rotate(315)"/>
+          <path d="M8 -60A60 60 0 1 0 60 9" fill="none" stroke="#316499" stroke-width="15"/>
+        </g>
+        <path d="M89 178C62 123 121 104 186 79C180 148 159 201 101 184Z" fill="#2686a8"/>
+        <path d="M84 196L164 109M110 167L108 137M110 167L142 165M135 140L134 117M135 140L158 139" fill="none" stroke="#f4fbff" stroke-width="8"/>
+        <path d="M187 81L200 68H223" fill="none" stroke="#316499" stroke-width="7"/>
+        <circle cx="228" cy="68" r="9" fill="#316499"/>
+        <circle cx="228" cy="68" r="3" fill="#c2f9ff"/>
+        <rect x="195.8" y="96.5" width="32" height="5.7" rx="2.85" fill="#507999"/>
+        <rect x="195.8" y="108.25" width="32" height="5.7" rx="2.85" fill="#507999"/>
+        <rect x="195.8" y="120" width="32" height="5.7" rx="2.85" fill="#507999"/>
+        <rect x="195.8" y="131.75" width="32" height="5.7" rx="2.85" fill="#507999"/>
+        <rect x="195.8" y="143.5" width="32" height="5.7" rx="2.85" fill="#507999"/>
+      </g>
+      <path d="M154 51V237" fill="none" stroke="#fff" stroke-width="3" opacity=".54"/>
+      <path d="M147 50H153V238H147Z" fill="#535e66"/>
+      <path d="M-10 0H10L3 9H-3Z" fill="#11151a" transform="translate(150 50) scale(1 1)"/>
+      <path d="M-10 0H10L3 9H-3Z" fill="#11151a" transform="translate(150 238) scale(1 -1)"/>
+    </g>
+    <g id="dock-lights">
+      <ellipse cx="60" cy="268" rx="40" ry="36.4" fill="url(#led)"/>
+      <rect x="44.5" y="258.5" width="31" height="19" rx="9.5" fill="#243139"/>
+      <rect x="47.5" y="261.5" width="25" height="13" rx="6.5" fill="#3bfbff"/>
+      <path d="M53.25 265.53h13.5" fill="none" stroke="#fff" stroke-width="2.8" opacity=".66"/>
+      <rect x="231" y="263" width="37" height="8" rx="4" fill="#353d42"/>
+    </g>
+  </g>
+</svg>

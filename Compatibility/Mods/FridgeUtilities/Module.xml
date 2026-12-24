@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.FridgeUtilities">
+  <Map From="Data/Patches/SimpleFridge.xml" To="Patches/Fridge/SimpleFridge.xml" />
+</Module>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>extraire de l’andésite</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Extraction de l’andésite.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Extraction de l’andésite.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>extraire de la dunite</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Extraction de la dunite.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Extraction de la dunite.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>extraire du gabbro</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Extraction du gabbro.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Extraction du gabbro.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

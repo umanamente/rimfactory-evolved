@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.RimNauts">
+  <Map From="Data/Patches/RimNauts.xml" To="Patches/Stone_Patches/RimNauts.xml" />
+</Module>
