@@ -32,7 +32,7 @@ Code that handles both must go through `ILinkableStorageParent`.
 
 The port refreshes periodically and after a relevant change. It saves a reference to the unit. Because a port can load before its unit, the link is completed after spawning. When storage closes or loses power, the port stops its transfer and keeps the item on its cell.
 
-The advanced port also accepts deliveries from colonists and lets machines draw ingredients directly. [RemotePortSearch](../../../Modules/Storage/Ports/Code/Harmony/RemotePortSearch.cs) and the related Harmony patches present stored items at a reachable port. A machine reads the same stock through `MachineStock`. The wall pusher is a one-way port that places an item in front of itself.
+The advanced port also accepts deliveries from colonists and lets machines draw ingredients directly. [RemotePortSearch](../../../Modules/Storage/Ports/Code/Harmony/RemotePortSearch.cs) and the related Harmony patches present stored items at a reachable port. [RemoteBillIngredients](../../../Modules/Storage/Ports/Code/Harmony/RemoteBillIngredients.cs) does the same for bills when the storage unit is closed off. A machine reads the same stock through `MachineStock`. The wall pusher is a one-way port that places an item in front of itself.
 
 ## Crates and chutes
 
