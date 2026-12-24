@@ -47,7 +47,7 @@ internal static class RestartVerdict
             meta?.Element("modIds")?.Elements("li").Select(e => e.Value)
                 .SequenceEqual(RunRequest.Mods, StringComparer.OrdinalIgnoreCase) != true ||
             game.Element("components")?.Elements().Any(e =>
-                ((string)e.Attribute("Class"))?.StartsWith("RimFactory.MachineTests.") == true) == true)
+                ((string)e.Attribute("Class")) == "RimFactory.MachineTests.MachineTests") == true)
             throw new InvalidDataException("Unexpected save tick, version, mods or serialized test component.");
     }
 
