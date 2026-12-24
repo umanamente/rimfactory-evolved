@@ -1,0 +1,119 @@
+## Arms keep stock, belts cross walls, storage waits
+
+Arms can keep a machine stocked, and belts can cross a finished base. Deconstructing a storage unit no longer destroys its contents by default.
+
+> [!WARNING]
+> The colony slaughter rules do not protect trained animals. Check the limits before you turn these rules on in a slaughterhouse.
+
+*The notes with a line on the left are for developers.*
+
+### Highlights
+
+**Stock beside a machine**
+A transfer arm can refill its output to a chosen number of each item and stop. For example, it keeps 20 of an ingredient at a machine. Choose "Keep stocked" in "Arm settings", or "Batches" to move a chosen number at a time. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+
+> `ArmRule` holds the job and is saved as `rfeArmJob`, `rfeArmKeep`, `rfeArmBatch` and `rfeArmSmaller`. `takeSingleItems` is still written, and an old save with it loads as a batch of one. `TakeSingleItems` stays public. An idle arm now refuses loads in `AcceptsThing`. 4107565
+
+**Belts past obstacles**
+Drag a belt through a wall or under a machine or another belt to a free cell. The game plans the wall belt or tunnel. Mine natural rock first, and connect the line behind a tunnel to power. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+
+> `BeltStroke` keeps the cheapest way to each cell on the surface and underground, so a tunnel appears only where the surface is impassable. A tunnel without an exit is left out, with everything after it. 2f406cf
+
+**Storage waits for your choice**
+Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+
+> `StorageClearing` holds the choice. Patches on `WorkGiver_RemoveBuilding.HasJobOnThing` and `WorkGiver_ConstructDeliverResources.InstallJob` hold the work back. A unit with an order takes nothing new. If a unit is destroyed, the map saves its contents in `rfeClearingPiles`. fd01439
+
+### Also new
+
+- **The refrigerated storage unit** and the fridge I/O port now cool their items without a fridge mod.
+
+  > `PRFCoolDSU` and `PRF_IOPort_IFridge` are now ordinary definitions with `CompProperties_StorageCooler`. RimFridge and Simple Utilities: Fridge replace it with their own cooling. A postfix on `Thing.AmbientTemperature` gives the items their temperature. The port now has `isHopper`. c4fa521
+
+- **Belts** can collect a chosen amount or a full stack with "Batch". By default, an incomplete stack leaves after 10 seconds without new items.
+
+  > `BeltBatch` holds the rule, saved as `rfeBatch` and related keys. An incomplete stack leaves at once when a different item waits behind it. Tunnels and turntables cannot collect. Copied settings include the rule. 4107565
+
+- **Slaughterhouses** show how many animals you have and can follow the auto-slaughter limits of the colony. Choose in "Slaughter".
+
+  > The choice is saved as `rfeColonyRules` and is off by default, also in old saves. `ISlaughterhouse` has the new property `UseColonyRules`. The machine takes its targets from the `autoSlaughterManager` of the map. e9a552e
+
+- **Construction couriers and caravans** can take materials from an archival storage unit. Connect it in "Links".
+
+  > The type of `SupplyLink.Store` is now `Building` instead of `Building_MassStorageUnit`. Old links still load. An archive only supplies: it also gives chemfuel for network refueling, but takes nothing back. d3be707
+
+- **Items on belts and in archives** now count in the resource list. "Do until you have X" bills count belts too. Colonists still need a port for archived items.
+
+  > The postfix on `ResourceCounter.UpdateResourceCounts` adds both. Bills for a single storage area ignore belts. Bills for meat and stone blocks now count archives too. The alerts for food and medicine leave archived items out. 2f915b1, d3be707
+
+- **Drills** can mark new chunks for hauling. Turn on "Haul chunks" on an auger drill, pulse drill Mk.I or plasma drill.
+
+  > `CompChunkHauling` adds the vanilla `Haul` designation after the chunk is placed. The choice is off by default, saved as `rfeHaulChunks` and part of copied settings. fddfebb
+
+- **The paste grinder** of Vanilla Nutrient Paste Expanded takes food from smart hoppers and from I/O ports in output mode.
+
+  > The grinder finds hoppers only by `VNPE.CompProperties_RegisterToGrinder`. A patch now adds it to `PRF_SmartHopper`, `PRF_IOPort_I` and `PRF_IOPort_IFridge`. The advanced port and the pusher are left out on purpose. cca89c5
+
+### Fixed
+
+- **Gravships** keep their storage units and cargo when you save in flight, load the game and land.
+
+  > `CompOutputAdjustable` turned its output with the ship while `possibleOutputs` was still empty. The landing stopped with an error. The list is now filled first. 604fbe7
+
+- **Colonists** no longer go hungry because their meal waits at an advanced I/O port they cannot reach.
+
+  > The food search used the closest port in a straight line. It now asks `AdvancedIO_PatchHelper.CanUse` for a port of the same storage unit that the pawn can walk to. Other jobs that use ports follow the same rule. c272f24
+
+- **Ports** keep their links while their storage unit is on another map.
+
+  > `PortLinks` now owns the list of ports. A link ends only when the unit is destroyed or its map is gone. Before, spawning an archive on another map changed the list while it was being read. Archive ports and `Building_PaperclipDuplicator` no longer reach storage on another map. e3d55e7
+
+- **Bills** can use a walled-off storage unit through an advanced I/O port when "Toggle the Advanced IO CanReach Patch" is on. It is off by default.
+
+  > The ingredient search of the game never looks into a closed unit. `RemoteBillIngredients` repeats a failed `TryFindBestIngredientsHelper` with the items that a port can hand over. `RemoteBillPickup` waits for each ingredient. 860b22e
+
+- **Bills with a target** no longer count products inside an assembler twice.
+
+  > The resource counter already included the assembler queue, and `CountProducts` added it again. `QueuedInCounter` now marks what the counter has seen. `CountValidThing` checks quality, hit points, material and tainted, also for archived items. 2f915b1
+
+- **Archival storage units** take deliveries and trade only with power. Deliveries also need room and colonist access.
+
+  > The archive now implements `IHaulEnroute`, so several colonists can deliver at once. It holds exactly 10,000 stacks, and a full one still fills partial stacks. Older saves above the limit keep their items. 0a6fdb0
+
+- **Silver** in powered storage units now pays for services.
+
+  > The game counted this silver, but `TradeUtility.LaunchThingsOfType` looks only at the cells of trade beacons. A new prefix takes the payment from powered digital and archival units first. The original method takes the rest. 0a6fdb0
+
+- **Output ports** now hand out packed buildings from a digital storage unit.
+
+  > The search compared the filter with the definition of the package, which no filter lists. `MayAllow` now lets every `MinifiedThing` through to the check of the building inside. 6549040
+
+- **Large archives** slow the game down less. The game no longer checks every stack all the time.
+
+  > `StoredContents` sorts the items by `tickerType` and visits only those that are due, such as food that can rot, at the same moments as before. Ports find stacks through an index by kind. The save format does not change. 6339832
+
+### Good to know
+
+- **Arms and machines with a limit** but no zone may stop earlier, because items on belts and in archives now count. The mod settings can turn this off.
+
+  > The settings are `CountBeltCargo` and `CountArchive`, both on by default. They are saved as `RFE_CountBeltCargo` and `RFE_CountArchive`. Without `CountArchive`, only bills count archived items. 2f915b1, d3be707
+
+- Turn on "Unload storage units before deconstruction" in the mod settings to skip the choice. It replaces the old option to keep items.
+
+  > The option keeps its place in the settings, but `PRF.Settings.TurnOffDsuDestroy.Label` has a new text. It still sets `destroyContainsItems` to false. True now means that the unit waits for an answer instead of destroying the contents. fd01439
+
+- The "Extraction" button on transfer arms is now "Arm settings". Arms in older saves keep their choice.
+
+  > `ArmSettingsCommand` and `ArmSettingsWindow` replace `ExtractionCommand` and `ExtractionWindow`. The language keys now begin with `RFE_ArmSettings_` instead of `RFE_Extraction_`. The button also has a new picture. 4107565, c3a8eab
+
+### Only for developers
+
+- `Patch_WealthWatcher_CalculateWealthItems`, its two language keys and `Building_ColdStorage.GetItemWealth` are removed. The patch was never applied and its option was never shown. The game itself counts the contents of every container. d3be707
+
+- `AdvancedIO_PatchHelper.GetClosestPort` has new parameters: it takes a pawn instead of a map. `Patch_Reachability_CanReach.CanReachThing` is removed. c272f24
+
+- `Building_ColdStorage` implements `IThingHolderTickable` and returns false for `ShouldTickContents`. The archive visits its contents itself. 6339832
+
+- `DevicePanel` is a new base class for small windows above the command bar. The windows for arms and belt batches use it. It also patches `WindowStack.HandleEventsHighPriority`, so typed digits do not change the game speed. 4107565
+
+- The load folder `Compatibility/Fridges` is gone, because both refrigerated buildings are now in the main definitions. The load order numbers of the later compatibility folders moved down by one. c4fa521

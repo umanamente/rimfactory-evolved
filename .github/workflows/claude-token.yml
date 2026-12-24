@@ -1,0 +1,26 @@
+name: Check the Claude token
+
+# The token of the release notes ends a year after its creation. Two months before, this check turns red,
+# and GitHub writes to the person who last changed the schedule below. Nobody else is bothered.
+on:
+  schedule:
+    - cron: '17 9 1,15 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      EXPIRES: ${{ vars.CLAUDE_TOKEN_EXPIRES }}
+    steps:
+      - run: |
+          if [ -z "$EXPIRES" ]; then echo "No end date is stored, so there is nothing to check."; exit; fi
+          days=$(( ($(date -d "$EXPIRES" +%s) - $(date +%s)) / 86400 ))
+          echo "The Claude token ends on $EXPIRES, in $days days." | tee "$GITHUB_STEP_SUMMARY"
+          if [ "$days" -lt 60 ]; then
+            echo "::error title=Renew the Claude token::It ends on $EXPIRES. Run Build/Release/renew-claude-token.ps1 on your computer. See Docs/maintainers/Releases."
+            exit 1
+          fi

@@ -1,0 +1,542 @@
+import copy
+import json
+import os
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import note_backends
+import player_notes
+import release
+from note_backends import Meter
+from note_files import Folder, fingerprint, hints, markdown, parse
+from player_notes import Changes, Writer, problems, update, write_with_first
+from steam_text import steam_text
+
+FILES = {
+    "Docs/Gamers/Arms.md": "Open **Arm settings** and press On.",
+    "Modules/Arms/Code/Arm.cs": "class Arm {}",
+    "Modules/Arms/Localization/English/Keyed.xml": "<A>Arm settings</A>",
+    "Modules/Arms/Localization/German/Keyed.xml": "<A>Armeinstellungen</A>",
+    "Tests/Arm.cs": "class ArmTest {}",
+}
+LOG = "abc1234\nfeat(arms): add settings\n\nBody\n\nCo-Authored-By: X <x@y>\n\0def5678\nfix(arms): keep a stack\0fed8765\ndocs: words"
+
+
+def git(*args):
+    if args[0] == "log":
+        return LOG
+    if args[0] == "diff":
+        return "\0".join(FILES) + "\0" if "--name-only" in args else f"diff {args[-1]}\n+{FILES.get(args[-1], '')}"
+    if args[0] == "show":
+        path = args[1].split(":", 1)[1]
+        if path not in FILES:
+            raise subprocess.CalledProcessError(128, "git")
+        return FILES[path]
+    text = args[args.index("-e") + 1].lower()
+    return "\n".join(f"new:{path}:1:{body}" for path, body in FILES.items() if text in body.lower())
+
+
+def entry(text, *sources, name="", guide="", developers=""):
+    return {"name": name, "text": text, "developers": developers, "guide": guide, "sources": list(sources)}
+
+
+def internal(text, *sources):
+    return {"text": text, "sources": list(sources)}
+
+
+GOOD = {
+    "title": "Better arms", "summary": "Arms do more.", "warning": [],
+    "highlights": [entry('Open "Arm settings" to choose a job.', "abc1234", "Docs/Gamers/Arms.md", name="Arm settings", guide="Docs/Gamers/Arms.md")],
+    "also_new": [], "fixed": [entry("Arms no longer lose a stack.", "def5678", name="Arms", developers="`Arm` forgot it.")], "good_to_know": [],
+    "internal": [internal("Tests are faster.", "fed8765")], "left_out": [], "corrections": [],
+    "for_translators": [{"phrase": "a stack", "meaning": "Items of one kind in one cell."}],
+}
+
+
+def changed(**values):
+    return {**copy.deepcopy(GOOD), **values}
+
+
+class FakeBackend:
+    """Gives prepared answers: notes, a tool call as a tuple, or an error."""
+
+    errors = (ConnectionError,)
+
+    def __init__(self, *answers, price=0.0):
+        self.answers, self.price, self.chats = list(answers), price, []
+        self.meter = Meter({}, 0)
+
+    def estimate(self, model, system, text):
+        return self.price
+
+    def chat(self, model, system, schema, tools, files, task):
+        backend = self
+
+        class Chat:
+            def __init__(self):
+                self.model, self.files, self.task, self.heard = model, files, task, []
+
+            def next(self):
+                answer = backend.answers.pop(0)
+                if isinstance(answer, Exception):
+                    raise answer
+                return ([("t1", *answer)], None) if isinstance(answer, tuple) else ([], copy.deepcopy(answer))
+
+            reply = say = lambda self, value: self.heard.append(value)
+
+        self.chats.append(Chat())
+        return self.chats[-1]
+
+
+BEST = {"writer": "big", "max_cost": 2.0}
+ECONOMY = {"writer": "big", "scout": "small", "max_cost": 2.0}
+
+
+def write(backend, profile=BEST, changes=None):
+    return Writer(backend, changes or Changes("old", "new", git), profile).write("1.1.0")
+
+
+class Packet(unittest.TestCase):
+    def test_guides_texts_and_code_are_always_sent(self):
+        changes = Changes("old", "new", git)
+        packet = changes.packet()
+        self.assertEqual(changes.sent, ["Docs/Gamers/Arms.md", "Modules/Arms/Localization/English/Keyed.xml", "Modules/Arms/Code/Arm.cs"])
+        self.assertIn("Body", packet)
+        for hidden in ("Co-Authored-By", "Armeinstellungen", "ArmTest"):
+            self.assertNotIn(hidden, packet)
+
+    def test_files_that_do_not_fit_are_listed(self):
+        limit, player_notes.PACKET_LIMIT = player_notes.PACKET_LIMIT, 0
+        self.addCleanup(setattr, player_notes, "PACKET_LIMIT", limit)
+        changes = Changes("old", "new", git)
+        self.assertIn("did not fit", changes.packet())
+        self.assertEqual(changes.sent, [])
+
+
+class Checks(unittest.TestCase):
+    def check(self, expected, **values):
+        found = problems(changed(**values), Changes("old", "new", git))
+        self.assertTrue(any(expected in p for p in found), found)
+
+    def test_good_notes_pass(self):
+        self.assertEqual(problems(GOOD, Changes("old", "new", git)), [])
+
+    def test_a_forgotten_commit_is_found(self):
+        self.check("def5678 is neither", fixed=[])
+
+    def test_a_commit_may_be_left_out_with_a_reason(self):
+        notes = changed(fixed=[], for_translators=[], left_out=[{"commit": "def5678", "reason": "Not visible"}])
+        self.assertEqual(problems(notes, Changes("old", "new", git)), [])
+
+    def test_an_invented_source_is_found(self):
+        self.check("Not a commit", also_new=[entry("Arms are new.", "abc1234", "Docs/No.md")])
+
+    def test_an_invented_button_is_found(self):
+        self.check("do not contain", summary='Press "Magic".')
+
+    def test_a_long_entry_is_found(self):
+        self.check("Shorten it to 180", also_new=[entry("word " * 41, "abc1234")])
+        self.check("Shorten it to 280", summary="word " * 61)
+
+    def test_the_parts_have_limits(self):
+        self.check("at most 4", good_to_know=[entry("Arms move.", "abc1234")] * 5)
+        self.check("at most 1", warning=[entry("Arms move.", "abc1234")] * 2)
+
+    def test_names_and_guides_are_checked(self):
+        self.check("must begin with its name", fixed=[entry("Arms move.", "def5678", name="Belts")])
+        self.check("needs a name", highlights=[entry("Arms move.", "abc1234")])
+        for guide in ("Docs/Gamers/No.md", "Tests/Arm.cs", "Docs/Gamers/../../x.md"):
+            self.check("must be a page", highlights=[entry("Arms move.", "abc1234", name="Arms", guide=guide)])
+
+    def test_the_notes_for_developers_are_checked(self):
+        for text, expected in (("Uses `Magic`.", "name `Magic`"), ("See #12", "plain text"), ("A **bold** word", "plain text"), ("word " * 70, "Shorten it to 300")):
+            self.check(expected, internal=[internal(text, "abc1234")])
+            self.check(expected, also_new=[entry("Arms move.", "abc1234", developers=text)])
+        self.check("Not a commit", internal=[internal("Faster.", "Docs/No.md")])
+        self.check("at most 8", internal=[internal("Faster.", "abc1234")] * 9)
+
+    def test_code_may_have_signs(self):
+        self.assertEqual(problems(changed(internal=[internal("Now `class Arm {}`.", "abc1234")]), Changes("old", "new", git)), [])
+
+    def test_a_commit_only_for_developers_is_forgotten(self):
+        self.check("def5678 is neither", fixed=[], internal=[internal("Faster.", "def5678")])
+
+    def test_hints_belong_to_the_text(self):
+        self.check("does not contain the phrase", for_translators=[{"phrase": "a belt", "meaning": "A machine."}])
+        self.check("A hint must have", for_translators=[{"phrase": "a stack", "meaning": ""}])
+        self.check("at most 15", for_translators=GOOD["for_translators"] * 16)
+
+    def test_shouting_is_refused(self):
+        self.check("exclamation", summary="Arms do more!")
+        self.check("emoji", summary="Arms do more \U0001f680")
+
+    def test_formatting_is_refused(self):
+        self.check("plain text", summary="See #12")
+        self.check("plain text", summary="A **bold** word")
+
+
+class Scenario(unittest.TestCase):
+    def test_draft_and_review_share_the_files(self):
+        backend = FakeBackend(GOOD, changed(title="Checked"))
+        self.assertEqual(write(backend)["title"], "Checked")
+        first, second = backend.chats
+        self.assertEqual(first.files, second.files)
+        self.assertIn("Better arms", second.task)
+
+    def test_the_model_can_open_other_files(self):
+        backend = FakeBackend(("read_file", {"path": "Tests/Arm.cs"}), GOOD, GOOD)
+        write(backend)
+        self.assertEqual(backend.chats[0].heard, [[("t1", "class ArmTest {}", False)]])
+
+    def test_the_model_can_look_at_the_previous_release(self):
+        asked = []
+        changes = Changes("old", "new", lambda *args: asked.append(args) or git(*args).replace("new:", f"{args[6]}:") if args[0] == "grep" else git(*args))
+        self.assertEqual(changes.tool("search_before", {"text": "arm settings"})[0].splitlines()[0], "Docs/Gamers/Arms.md:1:Open **Arm settings** and press On.")
+        self.assertIn("old", asked[0])
+
+    def test_the_scout_puts_aside_only_files_it_was_given(self):
+        seen = lambda path, noticeable: {"path": path, "change": "Renamed", "noticeable": noticeable}
+        answer = {"files": [seen("Modules/Arms/Code/Arm.cs", False), seen("Docs/Gamers/Arms.md", False)]}
+        backend, changes = FakeBackend(answer, GOOD, GOOD), Changes("old", "new", git)
+        write(backend, ECONOMY, changes)
+        self.assertEqual([c.model for c in backend.chats], ["small", "big", "big"])
+        self.assertNotIn("Docs/Gamers", backend.chats[0].files)
+        self.assertEqual(list(changes.minor), ["Modules/Arms/Code/Arm.cs"])
+        self.assertIn("Docs/Gamers/Arms.md", changes.sent)
+        self.assertIn("Arm.cs: Renamed", backend.chats[1].files)
+
+    def test_a_file_the_scout_forgets_stays(self):
+        changes = Changes("old", "new", git)
+        write(FakeBackend({"files": []}, GOOD, GOOD), ECONOMY, changes)
+        self.assertIn("Modules/Arms/Code/Arm.cs", changes.sent)
+
+    def test_a_report_replaces_the_code_and_only_the_code(self):
+        told = {"files": [{"path": "Modules/Arms/Code/Arm.cs", "change": "Holds 7 stacks", "check": True}]}
+        backend, helper, changes = FakeBackend(GOOD, GOOD), FakeBackend(told), Changes("old", "new", git)
+        Writer(backend, changes, BEST, (helper, "free")).write("1.1.0")
+        self.assertIn("Arm.cs CHECK: Holds 7 stacks", backend.chats[0].files)
+        self.assertNotIn("class Arm {}", backend.chats[0].files)
+        self.assertIn("Open **Arm settings**", backend.chats[0].files)
+
+    def test_without_the_report_the_writer_reads_everything(self):
+        backend = FakeBackend(GOOD, GOOD)
+        Writer(backend, Changes("old", "new", git), BEST, (FakeBackend(ConnectionError("503")), "free")).write("1.1.0")
+        self.assertIn("class Arm {}", backend.chats[0].files)
+
+    def test_problems_are_sent_back_twice(self):
+        backend = FakeBackend(changed(fixed=[]), GOOD, GOOD)
+        write(backend)
+        self.assertIn("def5678", backend.chats[0].heard[0])
+        with self.assertRaises(RuntimeError):
+            write(FakeBackend(changed(fixed=[]), changed(fixed=[]), changed(fixed=[])))
+
+
+def later(*args):
+    """The same history, but the text knows everything before the fix."""
+    if args[0] == "log" and "--format=%h" in args:
+        return "def5678\n"
+    if args[0] == "diff" and "--name-only" in args and "known" in args:
+        return "Modules/Arms/Code/Arm.cs\0"
+    return git(*args)
+
+
+class Completion(unittest.TestCase):
+    EARLIER = parse(markdown(changed(fixed=[], for_translators=[], also_new=[entry("Arms turn, as I wrote.", "abc1234")])))
+
+    def complete(self, *answers, earlier=EARLIER):
+        changes, backend = Changes("old", "new", later, "known"), FakeBackend(*answers)
+        return Writer(backend, changes, BEST).write("1.1.0", earlier), backend.chats[0], changes
+
+    def test_only_later_changes_are_sent(self):
+        notes = self.EARLIER | {"fixed": GOOD["fixed"]}
+        result, chat, changes = self.complete(notes, notes)
+        self.assertEqual(result, notes)
+        self.assertEqual((changes.must_mention(), changes.sent), (["def5678"], ["Modules/Arms/Code/Arm.cs"]))
+        self.assertIn("def5678 NEW", chat.files)
+        self.assertIn("## abc1234\nfeat(arms): add settings\n\n", chat.files)
+        self.assertIn("as I wrote", chat.task)
+        self.assertIn("Leave the finished entries", chat.heard[0])
+
+    def test_words_of_a_person_are_asked_back(self):
+        wrong = self.EARLIER | {"fixed": GOOD["fixed"], "also_new": [entry("Arms rotate.", "abc1234")]}
+        chat = self.complete(wrong, wrong)[1]
+        self.assertIn("letter by letter, except where the new commits make them wrong:\n- Arms turn, as I wrote.", chat.heard[0])
+
+    def test_the_new_commit_must_appear(self):
+        with self.assertRaises(RuntimeError):
+            self.complete(*[self.EARLIER] * 4)
+
+
+class Saved(unittest.TestCase):
+    """The folder of a version in a real repository."""
+
+    def setUp(self):
+        place = tempfile.TemporaryDirectory()
+        self.addCleanup(place.cleanup)
+        self.root = Path(place.name)
+        self.enterContext(mock.patch.object(release, "ROOT", self.root))
+        release.git("init", "-q", "-b", "main")
+        for key, value in (("user.name", "x"), ("user.email", "x@y"), ("commit.gpgsign", "false")):
+            release.git("config", key, value)
+        self.commit("feat: begin")
+        release.git("tag", "v1.0.0")
+        self.commit("feat(arms): add settings")
+        self.folder = Folder("1.1.0", self.root / "Docs/ReleaseNotes")
+
+    def commit(self, title, file="Arm.cs"):
+        (self.root / file).write_text(title)
+        release.git("add", "-A")
+        release.git("commit", "-q", "-m", title)
+
+    def update(self, notes=GOOD, **options):
+        self.asked = []
+        return update(self.folder, "v1.0.0", "HEAD", lambda changes, earlier: self.asked.append((changes, earlier)) or notes, **options)
+
+    def test_a_finished_text_is_kept(self):
+        self.assertEqual(self.update(), "written")
+        text = self.folder.read("notes.md").replace("Arms do more.", "Arms do what I say.")
+        self.folder.write("notes.md", text)
+        self.commit("docs: explain arms")
+        self.assertEqual((self.update(), self.asked, self.folder.read("notes.md")), ("kept", [], text))
+
+    def test_a_later_feature_completes_it(self):
+        self.update()
+        self.commit("fix(arms): keep a stack")
+        self.assertEqual(self.update(), "completed")
+        changes, earlier = self.asked[0]
+        self.assertEqual((len(changes.commits), len(changes.must_mention()), earlier["title"]), (2, 1, "Better arms"))
+        self.assertIn("### Fixed and improved\n\n- Keep a stack", self.folder.read("commits.md"))
+        self.assertEqual(self.update(), "kept")
+
+    def test_the_status_costs_nothing(self):
+        see = lambda: player_notes.status(self.folder, "v1.0.0", "HEAD")
+        self.assertEqual((see()["text"], len(see()["translations"]["missing"])), ("missing", 29))
+        self.update()
+        self.folder.write("translations/german.md", f"<!-- English text {fingerprint(self.folder.notes())}. Warning: Achtung -->\nText")
+        self.folder.write("translations/french.md", "By hand")
+        self.commit("fix(arms): keep a stack")
+        found = see()
+        self.assertEqual((found["version"], found["text"], len(found["new_commits"])), ("1.1.0", "outdated", 1))
+        self.assertEqual((found["translations"]["finished"], found["translations"]["outdated"], len(found["translations"]["missing"])), (["german"], ["french"], 27))
+
+    def test_a_text_without_a_list_of_commits_is_finished(self):
+        self.folder.write("notes.md", "## By hand\n\nI wrote this.\n\n### Fixed\n- One.\n- Two.")
+        self.assertEqual(self.update(), "kept")
+        self.assertIn("- One.\n\n- Two.\n", self.folder.read("notes.md"))
+
+    def test_it_can_be_written_again(self):
+        self.update()
+        self.assertEqual((self.update(again=True), self.asked[0][1]), ("written", None))
+
+    def test_an_unknown_history_does_not_hurt(self):
+        self.update()
+        self.folder.write("commits.md", "The text knows the commits from v1.0.0 to 0123456789.")
+        self.assertEqual(self.update(), "kept")
+
+    def test_a_rewritten_history_is_compared_by_titles(self):
+        self.commit("docs: explain arms")
+        self.update()
+        release.git("switch", "-q", "--detach", "v1.0.0")
+        for title in ("feat(arms): add settings", "docs: explain arms", "feat: add a crane"):
+            self.commit(title, f"{title[-5:].strip()}.cs")
+        self.assertEqual(self.update(), "completed")
+        changes = self.asked[0][0]
+        self.assertEqual([text for sha, text in changes.commits if sha in changes.new], ["feat: add a crane"])
+
+    def test_a_squashed_release_is_finished(self):
+        self.update()
+        release.git("switch", "-q", "--detach", "v1.0.0")
+        self.commit("feat: release 1.1.0")
+        self.assertEqual(self.update(), "kept")
+
+    def test_the_version_comes_from_the_tags(self):
+        self.assertEqual(player_notes.span(), ("1.1.0", "v1.0.0", "HEAD"))
+        release.git("switch", "-q", "-c", "develop")
+        release.git("switch", "-q", "main")
+        release.git("commit", "-q", "--allow-empty", "-m", "Merge develop")
+        release.git("tag", "v1.1.0")
+        release.git("switch", "-q", "develop")
+        self.assertIsNone(player_notes.span()[0])  # The tag stands on main, but its commits are released.
+        self.commit("fix: more")
+        self.assertEqual(player_notes.span(), ("1.1.1", "v1.1.0", "HEAD"))
+        self.assertEqual(player_notes.span("1.1.0"), ("1.1.0", "v1.0.0", "v1.1.0"))
+
+    @mock.patch.dict(os.environ, {"GITHUB_BASE_REF": "main"})
+    def test_mistakes_of_a_person_are_found(self):
+        def found():
+            heard = []
+            player_notes.check(self.folder, "v1.0.0", "HEAD", heard.append)
+            return heard
+        self.assertEqual(found(), [])
+        self.update()
+        self.folder.write("notes.md", self.folder.read("notes.md").replace("Arms do more", 'Press "Magic"'))
+        self.commit("fix(arms): keep a stack")
+        heard = "\n".join(found())
+        self.assertIn("do not contain the name", heard)
+        self.assertIn("does not know the commit", heard)
+        with mock.patch.dict(os.environ, {"GITHUB_BASE_REF": "develop"}):
+            self.assertNotIn("does not know the commit", "\n".join(found()))
+        for text in ("## T\n\nS\n\n### Magic\n\n- A", "S", "## T\n\n" + "ж" * 4000):
+            self.folder.write("notes.md", text)
+            self.assertRaises(ValueError, found)
+
+
+class Profiles(unittest.TestCase):
+    def run_all(self, **backends):
+        settings = {"profiles": {n: BEST for n in backends}, "prices": {}}
+        connect = lambda settings, name, keys, prices: backends[name]
+        return write_with_first(settings, list(backends), {}, Changes("old", "new", git), "1.1.0", connect)
+
+    def test_the_next_profile_takes_over(self):
+        name, _, notes, failed = self.run_all(
+            nokey=None, empty=FakeBackend(ConnectionError("credit balance is too low")),
+            large=FakeBackend(price=1.5), good=FakeBackend(GOOD, GOOD), unused=FakeBackend())
+        self.assertEqual((name, notes), ("good", GOOD))
+        for part, reason in zip(("nokey: no key", "too low", "too large"), failed, strict=True):
+            self.assertIn(part, reason)
+
+    def test_nothing_is_written_when_all_fail(self):
+        self.assertIsNone(self.run_all(empty=FakeBackend(ConnectionError("down")))[2])
+
+    def test_the_settings_are_complete(self):
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        self.assertIn(settings["use"], settings["modes"])
+        self.assertNotIn("plan", settings["modes"]["api"])
+        for name in {n for names in settings["modes"].values() for n in names}:
+            profile = settings["profiles"][name]
+            self.assertIn(profile["provider"], settings["providers"])
+            if profile["max_cost"]:
+                for model in filter(None, (profile["writer"], profile.get("scout"))):
+                    self.assertIn(model, settings["prices"])
+
+    def test_the_meter_stops_at_the_limit(self):
+        meter = Meter({"big": {"input": 4.0, "output": 20.0}}, max_cost=0.02)
+        meter.start()
+        meter.add("big", input=1000, output=1000, cache_read=None)
+        self.assertAlmostEqual(meter.cost, 0.024)
+        self.assertRaises(RuntimeError, meter.start)
+
+
+class Subscription(unittest.TestCase):
+    """Claude Code itself is replaced, so these tests use no limits."""
+
+    def write(self, *answers):
+        self.runs = []
+
+        def run(command, **options):
+            self.runs.append((command, options))
+            answer = answers[len(self.runs) - 1]
+            return mock.Mock(stdout=json.dumps(answer) if answer else "", stderr="no login", returncode=1)
+
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "paid"}), mock.patch("shutil.which", return_value="claude"), \
+                mock.patch("subprocess.run", run):
+            return write_with_first(settings, ["plan"], {"CLAUDE_CODE_OAUTH_TOKEN": "token\n"}, Changes("old", "new", git), "1.1.0")
+
+    @staticmethod
+    def answer(notes, *calls):
+        return {"session_id": "s1", "usage": {"input_tokens": 9000}, "structured_output": {
+            "open": [{"tool": tool, "value": value} for tool, value in calls], "answer": notes}}
+
+    def test_it_uses_the_token_and_never_the_paid_key(self):
+        name, writer, notes, _ = self.write(self.answer(None), self.answer(GOOD), self.answer(GOOD))
+        self.assertEqual((name, notes, writer.backend.meter.cost), ("plan", GOOD, 0))
+        env = self.runs[0][1]["env"]
+        self.assertEqual(env["CLAUDE_CODE_OAUTH_TOKEN"], "token")
+        self.assertNotIn("ANTHROPIC_API_KEY", env)
+
+    def test_files_are_opened_in_the_same_conversation(self):
+        self.write(self.answer(None), {**self.answer(None, ("read_file", "Tests/Arm.cs")), "session_id": "s2"}, self.answer(GOOD), self.answer(GOOD))
+        self.assertEqual(self.runs[2][0][-2:], ["--resume", "s2"])
+        self.assertIn("class ArmTest {}", self.runs[2][1]["input"])
+
+    def test_the_files_are_sent_once(self):
+        self.write(self.answer(None), self.answer(GOOD), self.answer(GOOD))
+        self.assertEqual(["class Arm {}" in run[1]["input"] for run in self.runs], [True, False, False])
+        self.assertNotIn("--resume", self.runs[0][0])
+        for run in self.runs[1:]:
+            self.assertEqual(run[0][-3:], ["--resume", "s1", "--fork-session"])
+
+    def test_a_used_up_limit_is_a_reason_to_go_on(self):
+        for answers, reason in (([{"is_error": True, "result": "You've hit your session limit"}], "session limit"), ([None], "no login"),
+                                ([self.answer(None), self.answer(None)], "neither notes")):
+            _, _, notes, failed = self.write(*answers)
+            self.assertIsNone(notes)
+            self.assertIn(reason, failed[0])
+
+
+class Text(unittest.TestCase):
+    FULL = changed(warning=[entry("Check the limits.", "abc1234")], also_new=[entry("One.", "abc1234"), entry("Two.", "abc1234")])
+
+    def test_markdown(self):
+        self.assertEqual(markdown(self.FULL, "1.1.0"), """## Better arms
+
+Arms do more.
+
+> [!WARNING]
+> Check the limits.
+
+*The notes with a line on the left are for developers.*
+
+### Highlights
+
+**Arm settings**
+Open "Arm settings" to choose a job. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md)
+
+### Also new
+
+- One.
+
+- Two.
+
+### Fixed
+
+- **Arms** no longer lose a stack.
+
+  > `Arm` forgot it. def5678
+
+### Only for developers
+
+- Tests are faster. fed8765
+""")
+
+    def test_steam_has_no_notes_for_developers(self):
+        self.assertEqual(steam_text(markdown(self.FULL, "1.1.0")), """[h1]Better arms[/h1]
+
+Arms do more.
+
+[b]Warning[/b]
+Check the limits.
+
+[h2]Highlights[/h2]
+
+[b]Arm settings[/b]
+Open "Arm settings" to choose a job. [url=https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md]Read more[/url]
+
+[h2]Also new[/h2]
+
+[list]
+[*]One.
+[*]Two.
+[/list]
+
+[h2]Fixed[/h2]
+
+[list]
+[*][b]Arms[/b] no longer lose a stack.
+[/list]
+""")
+
+    def test_hints_are_not_published(self):
+        self.assertNotIn("one cell", markdown(GOOD))
+        self.assertEqual(hints(GOOD), '- "a stack": Items of one kind in one cell.\n')
+
+    def test_the_guide_reaches_the_model(self):
+        self.assertIn("## Warnings", player_notes.system())
+
+
+if __name__ == "__main__":
+    unittest.main()
