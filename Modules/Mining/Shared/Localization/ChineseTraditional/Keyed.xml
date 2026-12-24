@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>3 級電漿鑽機按訂單產出指定資源。在「選單」分頁選擇你需要的資源。電漿鑽機不會引發蟲災。</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>3 級電漿鑽機按訂單產出指定資源。在「選單」分頁選擇你需要的資源。電漿鑽機不會引發蟲災。</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>運送石塊</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>像「運送」命令一樣，自動標記這台鑽機新產出的石塊和廢料塊。殖民者會把它們運到允許存放的儲存區。已經在地上的不會被標記。</RFE_DrillHaulChunksDesc>
+</LanguageData>

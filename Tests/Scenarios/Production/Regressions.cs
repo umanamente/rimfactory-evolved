@@ -81,6 +81,7 @@ public sealed partial class MachineTests
                         RecipeImport(assemblerFirst: false);
                         break;
                     case 935: QuarryFuel(); break;
+                    case 215: ChunkHauling(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

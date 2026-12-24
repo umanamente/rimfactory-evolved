@@ -45,5 +45,5 @@ Nano cultivators and sprinklers derive from [Building_CellIterator](../../../Mod
 | Quantum quality and output | Unit tests in [Assemblers](../../../Modules/Production/Assemblers/Tests/Unit) |
 | Shared quantities | [GroupQuotaTests](../../../Core/Tests/Performance/GroupQuotaTests.cs) |
 | Ingredient amounts | [IngredientAmountsTests](../../../Core/Tests/Performance/IngredientAmountsTests.cs) |
-| Production, power loss and full output | [Machine regressions](../Testing/Integration.md#run-the-three-machine-regressions) |
+| Production, power loss and full output | [Machine regressions](../Testing/Integration.md#run-the-machine-regressions) |
 | Interrupted S.A.L. work | [S.A.L. refunds](../Testing/Integration.md#interrupted-sal-refunds) |

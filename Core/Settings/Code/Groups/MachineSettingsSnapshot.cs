@@ -177,6 +177,11 @@ internal sealed class MachineSettingsSnapshot
                 return true;
             }));
         }
+        if (source.GetComp<CompChunkHauling>() is { } hauling)
+        {
+            bool mark = hauling.Enabled;
+            AddComp<CompChunkHauling>(SettingsSection.Routing, target => target.Enabled = mark);
+        }
         if (source is Building_StorageUnitIOBase port)
         {
             var options = port.Options;

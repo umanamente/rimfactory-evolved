@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>3 级等离子钻机按订单产出指定资源。在“清单”页面选择你需要的资源。等离子钻机不会引发虫灾。</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>3 级等离子钻机按订单产出指定资源。在“清单”页面选择你需要的资源。等离子钻机不会引发虫灾。</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>搬运石块</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>像“搬运”命令一样，自动标记这台钻机新产出的石块和废料块。殖民者会把它们搬到允许存放的储存区。已经在地上的不会被标记。</RFE_DrillHaulChunksDesc>
+</LanguageData>

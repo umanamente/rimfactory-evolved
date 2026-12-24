@@ -1,6 +1,6 @@
 # Record gameplay scenarios
 
-Run from the checkout root on a Windows desktop with the [game test prerequisites](Integration.md#run-the-three-machine-regressions). Install FFmpeg and ffprobe on PATH with libx264, libwebp, drawtext and SSIM. The belt labels use the Windows Segoe UI Bold font. Allow about 12 GB free for the private runtime, build and uncompressed size estimate for five image sequences. The launcher checks free space before staging.
+Run from the checkout root on a Windows desktop with the [game test prerequisites](Integration.md#run-the-machine-regressions). Install FFmpeg and ffprobe on PATH with libx264, libwebp, drawtext and SSIM. The belt labels use the Windows Segoe UI Bold font. Allow about 12 GB free for the private runtime, build and uncompressed size estimate for five image sequences. The launcher checks free space before staging.
 
 ```powershell
 dotnet run --project Tests/Runner -c Release -- --video

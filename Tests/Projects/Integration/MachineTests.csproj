@@ -66,6 +66,7 @@
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/PortPickerTests.cs" />
     <Compile Include="../../../Modules/Logistics/Pullers/Tests/Integration/PullerDelivery.cs" />
     <Compile Include="../../../Modules/Mining/DeepQuarry/Tests/Integration/QuarryFuel.cs" />
+    <Compile Include="../../../Modules/Mining/Shared/Tests/Integration/ChunkHauling.cs" />
     <Compile Include="../../../Modules/Production/RecipeDatabase/Tests/Integration/RecipeImport.cs" />
     <Compile Include="../../Scenarios/Production/RecipeProducts.cs" />
     <Compile Include="../../Scenarios/Recovery/RecoveryRun.cs" />

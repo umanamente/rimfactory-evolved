@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>La trivella al plasma di livello 3 estrae proprio le risorse volute. Sceglile nella scheda «Ordini». Non causa infestazioni.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>La trivella al plasma di livello 3 estrae proprio le risorse volute. Sceglile nella scheda «Ordini». Non causa infestazioni.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Trasporta blocchi</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Segna per il trasporto i nuovi blocchi estratti da questa trivella, come l'ordine «Trasporta». I coloni li portano in un deposito che accetta i blocchi. Quelli già a terra non vengono segnati.</RFE_DrillHaulChunksDesc>
+</LanguageData>
