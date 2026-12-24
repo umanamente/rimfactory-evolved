@@ -87,6 +87,7 @@ public sealed partial class MachineTests
                     case 464: SlaughterRules(); break;
                     case 740: Batches(); break;
                     case 890: ExhaustedDrill(); break;
+                    case 895: ColdFood(); break;
                     case 2: ArchiveStock(); break;
                     case 3: PortsOnAnotherMap(); break;
                     case 4: ArchiveContents(); break;

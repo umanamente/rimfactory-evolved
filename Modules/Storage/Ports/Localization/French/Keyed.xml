@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Reliez le port à une unité de stockage, choisissez « Vers le stockage » ou « Depuis le stockage » et réglez au besoin les filtres et les limites de sortie.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Fonctionne comme un port E/S.\nL'entente avec RimFridge est parfois capricieuse. Si le port ne marche pas, vérifiez les paramètres et basculez une fois entre entrée et sortie.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Fonctionne comme un port E/S.\nGarde au froid l'objet posé sur sa case tant qu'il est alimenté.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Paramètres de sortie…</PRFIOOutputSettings>
   <PRFIOMode>Mode E/S</PRFIOMode>
   <PRFIOInput>Entrée</PRFIOInput>

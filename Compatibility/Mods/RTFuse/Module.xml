@@ -3,5 +3,5 @@
   <Requires Module="Industry.Shared" />
   <Map From="Graphics/Shaders/Defs/" To="Compatibility/RTFuse/Defs/ShaderDefs/" />
   <Map From="Graphics/Textures/" To="Compatibility/RTFuse/Textures/Industry/Breakers/" />
-  <Load Version="v1.7" Ordinal="14" Folder="Compatibility/RTFuse" IfModActive="ratys.rtfuse" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="13" Folder="Compatibility/RTFuse" IfModActive="ratys.rtfuse" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

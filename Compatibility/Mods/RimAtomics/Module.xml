@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module Schema="1" Id="Compat.Mods.RimAtomics">
   <Map From="Data/Patches/RimAtomics.xml" To="Patches/Drones/RimAtomics.xml" />
-  <Load Version="v1.7" Ordinal="15" Folder="Compatibility/RimAtomics" IfModActive="Dubwise.Rimatomics" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="14" Folder="Compatibility/RimAtomics" IfModActive="Dubwise.Rimatomics" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

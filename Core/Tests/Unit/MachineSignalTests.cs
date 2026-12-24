@@ -117,7 +117,7 @@ public class MachineSignalTests
     public void SignalMachinesEnableMapOverlaysIncludingInheritedAndConditionalDefs()
     {
         var buildings = Directory.GetFiles(Path.Combine(Root, "Defs/ThingDefs_Buildings"), "*.xml")
-            .Concat(new[] { "Fishing/00_OnlyIfFish.xml", "Fridge/RimFridge.xml", "Fridge/SimpleFridge.xml",
+            .Concat(new[] { "Fishing/00_OnlyIfFish.xml",
                 "Drones/RimAtomics.xml", "Drones/Vanilla_Fishing_Expanded.xml" }
                 .Select(file => Path.Combine(Root, "Patches", file)))
             .SelectMany(path => XDocument.Load(path).Descendants("ThingDef")).ToList();

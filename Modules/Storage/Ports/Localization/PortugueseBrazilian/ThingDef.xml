@@ -4,5 +4,8 @@
     <PRF_IOPort_I.label>porta E/S</PRF_IOPort_I.label>
     <PRF_IOPort_I.description>Transfere itens de qualquer ponto do mapa para o depósito vinculado ou o contrário.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>porta E/S refrigerada</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Transfere itens de qualquer ponto do mapa para o depósito vinculado ou o contrário e mantém frio o item na sua célula. O resfriamento precisa de energia.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>porta E/S avançada</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Aqui os colonos podem pegar e entregar os itens do depósito vinculado quando isso encurta o caminho. O filtro do depósito decide o que é aceito. As máquinas com a porta em sua área de entrada podem pegar materiais ao mesmo tempo.</PRF_IOPort_II.description></LanguageData>

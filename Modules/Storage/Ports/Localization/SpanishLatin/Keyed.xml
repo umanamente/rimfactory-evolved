@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Vincula el puerto a una unidad de almacenamiento, elige «Al almacén» o «Del almacén» y, si hace falta, configura los filtros y límites de salida.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funciona como un puerto E/S.\nLa compatibilidad con RimFridge a veces es caprichosa. Si el puerto no trabaja, revisa los ajustes y cambia una vez de entrada a salida y de vuelta.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como un puerto E/S.\nMantiene frío el objeto de su celda mientras tiene electricidad.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Ajustes de salida…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>

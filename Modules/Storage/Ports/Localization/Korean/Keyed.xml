@@ -2,7 +2,7 @@
 <LanguageData>
   <PRF_IOPort_I_HelpText>포트를 저장 장치에 연결하고, 저장고에 넣을지 저장고에서 꺼낼지 고른 뒤 필요에 따라 물품 필터와 출력 한도를 정하세요.</PRF_IOPort_I_HelpText>
 
-  <PRF_IOPort_IFridge_HelpText>입출력 포트와 똑같이 작동합니다.\nRimFridge와 함께 쓰면 이상하게 동작할 수 있습니다. 포트가 작동하지 않으면 설정을 확인하고 입력과 출력 방식을 번갈아 바꿔 보세요. 조금 까다로울 수 있습니다.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>입출력 포트와 똑같이 작동합니다.\n전력이 있는 동안 자기 칸의 물품을 차갑게 유지합니다.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>출력 설정…</PRFIOOutputSettings>
   <PRFIOMode>입출력 방식</PRFIOMode>
   <PRFIOInput>입력</PRFIOInput>

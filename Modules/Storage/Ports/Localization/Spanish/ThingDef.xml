@@ -3,5 +3,8 @@
   <PRF_IOPort_I.label>puerto E/S</PRF_IOPort_I.label>
   <PRF_IOPort_I.description>Transfiere objetos desde cualquier punto del mapa al almacén vinculado o al revés.</PRF_IOPort_I.description>
 
+  <PRF_IOPort_IFridge.label>puerto E/S refrigerado</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Transfiere objetos desde cualquier punto del mapa al almacén vinculado o al revés y mantiene frío el objeto de su celda. La refrigeración necesita electricidad.</PRF_IOPort_IFridge.description>
+
   <PRF_IOPort_II.label>puerto E/S avanzado</PRF_IOPort_II.label>
   <PRF_IOPort_II.description>Aquí los colonos pueden tomar y entregar los objetos del almacén vinculado cuando eso les acorta el camino. El filtro del almacén decide qué se acepta. Las máquinas que tienen el puerto en su área de entrada pueden tomar materiales al mismo tiempo.</PRF_IOPort_II.description></LanguageData>

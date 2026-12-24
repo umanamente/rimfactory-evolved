@@ -3,6 +3,9 @@
 
     <PRF_DigitalStorageUnit_I.label>디지털 저장 장치</PRF_DigitalStorageUnit_I.label>
     <PRF_DigitalStorageUnit_I.description>{capacity}더미를 보관하며 더미당 {powerPerStack} W를 소비합니다. 용량은 모드 설정에서 바꿀 수 있습니다. 정전이 되어도 보관 중인 물품은 안전합니다.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>냉장 디지털 저장 장치</PRFCoolDSU.label>
+  <PRFCoolDSU.description>식품을 보관하는 냉장 디지털 저장 장치입니다. 최대 {capacity}더미를 보관하며 더미당 {powerPerStack} W를 소비합니다. 정전이 되면 물품은 그대로 남아 있지만 온도가 서서히 올라갑니다.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>아카이브 저장 장치</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>최대 {capacity}더미를 보관하며 더미당 {powerPerStack} W를 소비합니다. 정전이 되어도 보관 중인 물품은 안전합니다. 정착민은 입출력 포트로 아카이브의 물품을 넣고 꺼냅니다.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>입출력 푸셔</PRF_IOPPusher_I.label>

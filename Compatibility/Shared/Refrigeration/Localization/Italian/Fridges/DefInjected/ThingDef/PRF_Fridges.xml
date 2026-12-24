@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRFCoolDSU.label>deposito digitale refrigerato</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Un deposito digitale (DSU) refrigerato per un massimo di {capacity} pile di cibo. Consuma {powerPerStack} W per pila. Durante un blackout gli oggetti conservati sono al sicuro, ma non ne accetta di nuovi.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>porta I/O refrigerata</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Una porta avanzata per i depositi digitali. Riceve o distribuisce oggetti per qualsiasi deposito digitale della mappa. Questa versione funziona con i frigoriferi compatibili.</PRF_IOPort_IFridge.description>
-</LanguageData>

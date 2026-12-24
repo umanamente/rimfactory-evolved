@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>deposito digitale</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Conserva {capacity} pile e consuma {powerPerStack} W per ogni pila conservata. La capacità può essere modificata nelle impostazioni del mod. Gli oggetti conservati rimangono al sicuro durante un'interruzione di corrente.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>deposito digitale refrigerato</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Un deposito digitale refrigerato per il cibo. Conserva fino a {capacity} pile e consuma {powerPerStack} W per pila. Durante un blackout gli oggetti restano nel deposito, ma si scaldano lentamente.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>deposito d'archivio</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Conserva fino a {capacity} pile e consuma {powerPerStack} W per ogni pila conservata. Gli oggetti rimangono al sicuro durante un'interruzione di corrente. I coloni accedono agli oggetti dell'archivio tramite le porte I/O.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>spintore I/O</PRF_IOPPusher_I.label>
