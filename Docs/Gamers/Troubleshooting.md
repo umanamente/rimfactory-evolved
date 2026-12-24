@@ -16,9 +16,10 @@ Select the device that has stopped. Its inspection panel usually names the reaso
 
 | Problem | What to check |
 |---|---|
-| A new transfer arm is idle | Turn on **Operation** in **Extraction** |
+| A new transfer arm is idle | Open **Arm settings** and press **On** |
 | An arm holds an item | Its output is full or does not allow the item |
-| A belt has stopped | Check power, direction and the last cell |
+| An arm leaves items at its input | Read the status line in **Arm settings**. The filter may be empty, or the arm waits for a larger stack or has enough at the output |
+| A belt has stopped | Check power, direction and the last cell. A label such as 12 / 20 means that the belt [collects items](Devices/Logistics/Conveyors/README.md#collect-items-on-a-belt) |
 | Items leave through the wrong side | Compare priorities and filters of the [turntable](Devices/Logistics/Conveyors/PRF_Conveyor_Splitter_I.md) |
 | A tunnel is disconnected | Use **Connect tunnel** and look for gaps in the underground overlay |
 

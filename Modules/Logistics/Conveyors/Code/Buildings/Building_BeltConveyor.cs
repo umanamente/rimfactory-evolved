@@ -163,6 +163,8 @@ namespace ProjectRimFactory.AutoMachineTool
                 yield return gizmo;
             }
 
+            if (SupportsBatch && Faction == Faction.OfPlayer) yield return new BatchCommand(this);
+
             if (Products.NullOrEmpty()) yield break;
             var dropThing = Products[0];
             yield return new Command_Action
@@ -261,6 +263,17 @@ namespace ProjectRimFactory.AutoMachineTool
             Scribe_Values.Look(ref supplyPower, "supplyPower", 10f);
             Scribe_Values.Look(ref isEndOfLine, "isEOL", false);
             Scribe_Values.Look(ref matchedSpeed, "rfeMatchedSpeed", 0f);
+            var (mode, amount, timed, seconds) = batch;
+            Scribe_Values.Look(ref mode, "rfeBatch", BeltBatch.Default.Mode);
+            Scribe_Values.Look(ref amount, "rfeBatchAmount", BeltBatch.Default.Amount);
+            Scribe_Values.Look(ref timed, "rfeBatchTimed", BeltBatch.Default.Timed);
+            Scribe_Values.Look(ref seconds, "rfeBatchSeconds", BeltBatch.Default.Seconds);
+            if (Scribe.mode == LoadSaveMode.LoadingVars) batch = BeltBatch.Load(mode, amount, timed, seconds);
+            if (mode != BatchMode.PassThrough)
+            {
+                Scribe_Values.Look(ref batchTick, "rfeBatchTick", 0);
+                Scribe_Values.Look(ref batchSent, "rfeBatchSent", false);
+            }
             Scribe_Deep.Look(ref thingOwnerInt, "thingOwner", new object[] { this });
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
@@ -358,11 +371,12 @@ namespace ProjectRimFactory.AutoMachineTool
         /// </summary>
         internal bool WillBeBlocked(Thing load)
         {
+            if (Collecting) return true;
             if (stuck || State == WorkingState.Ready || OutputBelt() is not Building_BeltConveyor next ||
                 next.IsEndOfLine) return false;
             if (next.Claimant is { } table && table != this) return true;
             if (next.State == WorkingState.Ready || next.HasRoomFor(load)) return false;
-            if (next.stuck) return true;
+            if (next.stuck || next.Collecting) return true;
             int start = Find.TickManager.TicksGame - ElapsedWorkTicks, handoff = HandoffTick;
             // CheckWork runs one tick after the start and then every 30 ticks.
             for (int age = 1; State == WorkingState.Working && start + age < handoff; age += 30)
@@ -372,6 +386,81 @@ namespace ProjectRimFactory.AutoMachineTool
                     break;
                 }
             return next.HandoffTick > handoff;
+        }
+
+        /********* Batches **********/
+        private BeltBatch batch = BeltBatch.Default;
+        // The tick at which the last item joined the stack, and whether the stack may leave already.
+        private int batchTick;
+        private bool batchSent;
+
+        /// <summary>Tunnels cannot show what they hold, and a turntable would block all of its exits.</summary>
+        internal bool SupportsBatch => SupportsBatches(def) && !IsUnderground;
+        internal static bool SupportsBatches(ThingDef def) => def.thingClass == typeof(Building_BeltConveyor);
+
+        internal BeltBatch Batch
+        {
+            get => batch;
+            set
+            {
+                if (batch == value || !SupportsBatch) return;
+                batch = value;
+                batchSent = false;
+                batchTick = Find.TickManager.TicksGame;
+                WakeBatch();
+            }
+        }
+
+        private bool IsIncomplete(Thing load) => batch.Mode != BatchMode.PassThrough && !batchSent &&
+            batch.Holds(load.stackCount, load.def.stackLimit, Find.TickManager.TicksGame - batchTick);
+
+        /// <summary>The stack stays here until its batch is complete. This is not a blocked belt.</summary>
+        internal bool Collecting => batch.Mode != BatchMode.PassThrough && State != WorkingState.Ready &&
+            !IsEndOfLine && CarryingThing() is { } load && IsIncomplete(load);
+
+        internal int BatchGoal(Thing load) => batch.Goal(load.def.stackLimit);
+        internal int BatchSecondsLeft => batch.SecondsLeft(Find.TickManager.TicksGame - batchTick);
+
+        /// <summary>
+        /// Decides whether the stack has to stay. Once it may go, it does not stop again on this belt,
+        /// even if an arm takes a part of it on the way.
+        /// </summary>
+        private bool HoldsBatch(Thing load)
+        {
+            if (batch.Mode == BatchMode.PassThrough || batchSent) return false;
+            if (IsIncomplete(load) && !AnotherLoadWaits(load)) return true;
+            batchSent = true;
+            Transit?.Changed();
+            return false;
+        }
+
+        // Without this a line with several kinds of items would wait for the timer, or forever.
+        private bool AnotherLoadWaits(Thing load)
+        {
+            for (int i = 0; i < 4; i++)
+            {
+                var cell = Position + new Rot4(i).FacingCell;
+                if (!cell.InBounds(Map)) continue;
+                foreach (var thing in cell.GetThingList(Map))
+                    if (thing is Building_BeltConveyor belt && belt.CarryingThing() is { } next && !belt.IsEndOfLine &&
+                        belt.IsActive() && belt.WantsToEnter(this) && (!load.CanStackWith(next) ||
+                        // A turntable gives away whole stacks only.
+                        belt is Building_BeltSplitter && load.stackCount + next.stackCount > load.def.stackLimit))
+                        return true;
+            }
+            return false;
+        }
+
+        private void StartBatch()
+        {
+            batchSent = false;
+            batchTick = Find.TickManager.TicksGame;
+        }
+
+        private void WakeBatch()
+        {
+            Transit?.Changed();
+            if (stuck && !Collecting) NortifyReceivable();
         }
 
         /********* Places kept for turntables **********/
@@ -410,7 +499,7 @@ namespace ProjectRimFactory.AutoMachineTool
         private const int MaxForecast = 16;
 
         /// <summary>The load leaves in this very tick or the next one.</summary>
-        internal bool IsLeaving => State != WorkingState.Ready && !stuck && !IsEndOfLine &&
+        internal bool IsLeaving => State != WorkingState.Ready && !stuck && !IsEndOfLine && !Collecting &&
             HandoffTick <= Find.TickManager.TicksGame + 1;
 
         private bool LeavesBy(int tick, int depth)
@@ -418,7 +507,7 @@ namespace ProjectRimFactory.AutoMachineTool
             if (!IsActive()) return false;
             if (State == WorkingState.Ready) return true;
             int handoff = HandoffTick;
-            if (stuck || IsEndOfLine || handoff > tick) return false;
+            if (stuck || IsEndOfLine || handoff > tick || Collecting) return false;
             if (OutputBelt() is not { } output) return CanOutput(CarryingThing());
             if (output is not Building_BeltConveyor next) return output.CanAcceptNow(CarryingThing());
             if (depth == 0) return !next.stuck;
@@ -442,7 +531,7 @@ namespace ProjectRimFactory.AutoMachineTool
                 if (!cell.InBounds(Map)) continue;
                 foreach (var thing in cell.GetThingList(Map))
                     if (thing is Building_BeltConveyor belt && belt != except && belt.State != WorkingState.Ready &&
-                        !belt.IsEndOfLine && belt.IsActive() && belt.WantsToEnter(this)) return true;
+                        !belt.IsEndOfLine && !belt.Collecting && belt.IsActive() && belt.WantsToEnter(this)) return true;
             }
             return false;
         }
@@ -509,7 +598,8 @@ namespace ProjectRimFactory.AutoMachineTool
             if (carryingThing is null || Find.CameraDriver.CurrentZoom != CameraZoomRange.Closest) return;
             Vector2 result = Find.Camera.WorldToScreenPoint(CarryPosition() + new Vector3(0, 0, -0.4f)) / Prefs.UIScale;
             result.y = (float)UI.screenHeight - result.y;
-            GenMapUI.DrawThingLabel(result, carryingThing.stackCount.ToStringCached(), GenMapUI.DefaultThingLabelColor);
+            var count = Collecting ? carryingThing.stackCount + " / " + BatchGoal(carryingThing) : carryingThing.stackCount.ToStringCached();
+            GenMapUI.DrawThingLabel(result, count, GenMapUI.DefaultThingLabelColor);
         }
 
         public override void DynamicDrawPhaseAt(DrawPhase phase, Vector3 drawLoc, bool flip = false)
@@ -596,6 +686,23 @@ namespace ProjectRimFactory.AutoMachineTool
         /// </summary>
         public float CarriedItemDrawHeight => this.TrueCenter().y + defaultCarriedItemDrawHeight;
 
+        internal Building_BeltConveyor NextBelt => OutputBelt() as Building_BeltConveyor;
+
+        /// <summary>What the belt does with its stack now, in one line.</summary>
+        internal string BatchStatus()
+        {
+            static string Text(string key, params NamedArgument[] values) =>
+                ("RFE_Batch_" + key).Translate(values).ToString();
+            if (IsEndOfLine) return "PRF.Conveyor.IsAtEndOfLine".Translate();
+            if (CarryingThing() is not { } load)
+                return Text(batch.Mode == BatchMode.PassThrough ? "Passing" : "Waiting");
+            if (Collecting)
+                return batch.Timed ? Text("CollectingTimed", load.stackCount, BatchGoal(load), BatchSecondsLeft)
+                    : Text("Collecting", load.stackCount, BatchGoal(load));
+            return batch.Mode == BatchMode.PassThrough ? Text("Passing")
+                : Text(stuck ? "Blocked" : "Sending", load.stackCount);
+        }
+
         public override string GetInspectString()
         {
             var text = base.GetInspectString();
@@ -603,6 +710,7 @@ namespace ProjectRimFactory.AutoMachineTool
             if (FollowsNeighbors)
                 text += "\n" + "PRF_UTD_CompProperties_PowerWorkSetting_Speed".Translate(Speed.ToString("0.##"));
             if (IsEndOfLine) text += "\n" + "PRF.Conveyor.IsAtEndOfLine".Translate();
+            else if (batch.Mode != BatchMode.PassThrough) text += "\n" + BatchStatus();
             return text;
         }
 
@@ -634,6 +742,7 @@ namespace ProjectRimFactory.AutoMachineTool
                     + (newThing.Spawned ? "" : " (not spanwed)"));
                 newThing.Position = Position;
                 NoteArrival(newThing, giver);
+                StartBatch();
                 // A held stack only passes through the job. The placing step then looks for an exit.
                 stuck = HoldsNewStack;
                 ForceStartWork(newThing, stuck ? WorkAmountPerTick : 1f);
@@ -661,7 +770,17 @@ namespace ProjectRimFactory.AutoMachineTool
 
                 Debug.Message(Debug.Flag.Conveyors, "  but busy with " + target +
                                    ". Will try to absorb");
-                return target != newThing && !StockReservations.Busy(Map, target) && target.TryAbsorbStack(newThing, true);
+                if (target == newThing || StockReservations.Busy(Map, target)) return false;
+                int before = target.stackCount;
+                bool absorbed = target.TryAbsorbStack(newThing, true);
+                if (batch.Mode != BatchMode.PassThrough && !batchSent)
+                {
+                    if (target.stackCount > before) batchTick = Find.TickManager.TicksGame;
+                    // An arm or a machine has something else for this belt. Other belts are found by AnotherLoadWaits.
+                    else if (!absorbed) batchSent = true;
+                    WakeBatch();
+                }
+                return absorbed;
             }
         }
 
@@ -737,6 +856,7 @@ namespace ProjectRimFactory.AutoMachineTool
             if (target != null)
             {
                 NoteArrival(target, null);
+                StartBatch();
                 thingOwnerInt.TryAdd(target);
             }
             return target != null;
@@ -813,8 +933,8 @@ namespace ProjectRimFactory.AutoMachineTool
                 return false; // whatever happens in TryUnstick, we're not placing *this* iteration
             }
 
-            // Do Conveyor placement:
-            if (ConveyorPlaceItem(thing)) return true;
+            // Do Conveyor placement. A fast belt gets here before CheckWork could stop an incomplete batch.
+            if (!HoldsBatch(thing) && ConveyorPlaceItem(thing)) return true;
             // 配置失敗.
             // Placement failure
             thingOwnerInt.TryAdd(thing); // put back
@@ -996,6 +1116,7 @@ namespace ProjectRimFactory.AutoMachineTool
             {
                 return true; // Sure? Nothing to place, so can place it trivially.
             }
+            if (HoldsBatch(thing)) return false;
             var belt = OutputBelt();
             if (belt != null)
             {

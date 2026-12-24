@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>La versión de pared del brazo de transferencia Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Un brazo de transferencia que trabaja a 90 grados. Por lo demás es como el normal: la celda blanca es la entrada y la amarilla, la salida. La dirección se puede cambiar después de colocarlo.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>La celda de entrada debe tocar un área de cultivo.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Extracción</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Abre los ajustes de extracción. Elige si el brazo trabaja, cuánto toma cada vez y si toma objetos prohibidos. Los cambios valen de inmediato para los brazos seleccionados.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Funcionamiento</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Cada vez</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Objetos prohibidos</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Apagado</RFE_Extraction_Off>
-  <RFE_Extraction_On>Encendido</RFE_Extraction_On>
-  <RFE_Extraction_Single>Un objeto</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Pila entera</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Omitir</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Tomar</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Mixto</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} de {1} encendidos</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Los objetos que salen quedan permitidos.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Ajustes del brazo</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Elige el trabajo de los brazos seleccionados: mover todo, mantener una reserva en la salida o mover por lotes. Aquí también se encienden y apagan. Los cambios valen de inmediato.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Apagado</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Encendido</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Mover todo</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Mantener reserva</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Por lotes</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Toma pilas enteras mientras haya sitio en la salida.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Mantener {0} de cada objeto en la salida</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Mover exactamente {0} cada vez</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Mover hasta {0} cada vez</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>También pilas menores</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>El brazo cuenta cada tipo de objeto por separado. Si puede llenar toda una zona de almacenamiento, cuenta toda la zona.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>El brazo espera a que una pila sea lo bastante grande. Si el objeto tiene pilas más pequeñas, basta una pila completa.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>Los brazos tienen trabajos distintos. Elige uno para los {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Tomar objetos prohibidos</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Quedan permitidos.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} de {1} encendidos</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Apagado. Ajusta la ruta y el filtro y luego enciéndelo.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Apagado. El brazo no toma nada.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Sin energía.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>El filtro está vacío. Elige qué debe tomar el brazo.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Sujeta {0}. La salida está llena.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Lleva {0} a la salida.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Espera objetos.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Espera una pila de {0} o más.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Reserva completa: {0} de {1} en la salida.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} de {1} en la salida. Tomará {2} más.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Ruta</RFE_Route_Title>
   <RFE_Route_MixedTitle>Brazos</RFE_Route_MixedTitle>

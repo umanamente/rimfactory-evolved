@@ -166,10 +166,10 @@ public sealed partial class MachineTests
             Click(() => PlayerHand.Hit("dir2"),1.4f),
             Click(() => PlayerHand.Hit("dir1"),1.4f),
             Click(() => PlayerHand.Hit("close"),.5f),
-            Click(() => PlayerHand.Gizmo("Extraction"),1),
-            Click(() => PlayerHand.Hit("Portion-False"),1.2f),
-            Click(() => PlayerHand.Hit("Portion-True"),1.2f),
-            Click(() => PlayerHand.Hit("close"),1.5f));
+            Click(() => PlayerHand.Gizmo("Arm settings"),1),
+            Click(() => PlayerHand.Text("Keep stocked"),1.2f),
+            Click(() => PlayerHand.Text("Move everything"),1.2f),
+            Click(() => PlayerHand.Text("×"),1.5f));
 
         private IEnumerable<int> PortLink() => Play(
             Begin("ui-port",9,-1.5f,8.5f),

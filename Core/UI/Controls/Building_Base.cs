@@ -514,7 +514,7 @@ namespace ProjectRimFactory.AutoMachineTool
             if (this is Building_BeltConveyor belt)
             {
                 bool disconnected = belt is Building_BeltConveyorUGConnector { Disconnected: true };
-                bool jammed = belt.IsStuck && Products is { Count: > 0 } &&
+                bool jammed = belt.IsStuck && !belt.Collecting && Products is { Count: > 0 } &&
                     MachineSignal.Jammed(ElapsedWorkTicks, belt.IsEndOfLine) &&
                     (!belt.IsUnderground || OverlayDrawHandler_UGConveyor.ShouldDraw);
                 if (disconnected || jammed)

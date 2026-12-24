@@ -24,7 +24,7 @@ See the [device catalog](../../README.md) for size, cost and power. The object c
 
 ## Configuration
 
-Select a belt to extend or turn the line. **Holding belt** keeps an item at the end until an arm or machine takes it. Without this option the last belt puts the item on the ground or into storage.
+Select a belt to extend or turn the line. **Holding belt** keeps an item at the end until an arm or machine takes it. Without this option the last belt puts the item on the ground or into storage. **Batch** lets the belt [collect items](README.md#collect-items-on-a-belt) before it sends them on.
 
 ## Example
 
@@ -36,6 +36,7 @@ Put a [transfer arm](../TransferArms/PRF_SimplePuller_I.md) beside a crate and c
 |---|---|
 | Empty | The belt is ready for an item |
 | Moving | A stack is travelling to the next cell |
+| Collecting | The belt waits until its batch is complete |
 | Waiting | The next cell cannot accept the stack. It stays on the belt |
 | No power | Movement stops and the stack stays in place |
 

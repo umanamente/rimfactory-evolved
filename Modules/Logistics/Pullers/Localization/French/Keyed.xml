@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>La version murale du bras de transfert Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Un bras de transfert qui travaille à 90 degrés. Pour le reste, il est comme le bras ordinaire : la case blanche est l'entrée, la jaune la sortie. La direction peut être changée après la pose.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>La case d'entrée doit toucher une zone agricole.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Extraction</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Ouvre les paramètres d'extraction. Choisissez si le bras travaille, combien il prend à la fois et s'il prend les objets interdits. Les changements s'appliquent aussitôt aux bras sélectionnés.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Fonctionnement</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>À la fois</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Objets interdits</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Arrêt</RFE_Extraction_Off>
-  <RFE_Extraction_On>Marche</RFE_Extraction_On>
-  <RFE_Extraction_Single>Un seul objet</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Pile entière</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Ignorer</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Prendre</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Mixte</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} sur {1} en marche</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Les objets sortis sont autorisés.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Réglages du bras</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Choisissez la tâche des bras sélectionnés : tout déplacer, garder une réserve à la sortie ou déplacer par lots. Vous pouvez aussi les mettre en marche ou à l'arrêt ici. Les changements s'appliquent aussitôt.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Arrêt</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Marche</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Tout déplacer</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Garder en réserve</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Par lots</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Prend des piles entières tant que la sortie a de la place.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Garder {0} de chaque objet à la sortie</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Déplacer exactement {0} à la fois</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Déplacer jusqu'à {0} à la fois</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>Petites piles aussi</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Le bras compte chaque type d'objet séparément. S'il peut remplir toute une réserve, il compte toute la réserve.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Le bras attend qu'une pile soit assez grande. Si l'objet a des piles plus petites, une pile pleine suffit.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>Les bras ont des tâches différentes. Choisissez-en une pour les {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Prendre les objets interdits</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Ils deviennent autorisés.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} sur {1} en marche</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>À l'arrêt. Réglez l'itinéraire et le filtre, puis mettez en marche.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>À l'arrêt. Le bras ne prend rien.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Pas de courant.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Le filtre est vide. Choisissez ce que le bras doit prendre.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Tient {0}. La sortie est pleine.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Apporte {0} à la sortie.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Attend des objets.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Attend une pile de {0} ou plus.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Réserve complète : {0} sur {1} à la sortie.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} sur {1} à la sortie. Va en prendre encore {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Itinéraire</RFE_Route_Title>
   <RFE_Route_MixedTitle>Bras</RFE_Route_MixedTitle>

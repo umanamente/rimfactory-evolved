@@ -75,4 +75,24 @@
   <RFE_Tunnel_LinkName>터널 연결 끊김</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>터널 연결</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>빠진 지하 구간을 계획하고 기존 구간을 출구 쪽으로 돌립니다. 필요하면 입구나 출구도 돌립니다.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>묶음</RFE_Batch_Title>
+  <RFE_Batch_Tip>선택한 벨트가 물품을 한 더미로 모은 뒤에 보냅니다. 변경 사항은 바로 적용됩니다.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>그냥 통과</RFE_Batch_Pass>
+  <RFE_Batch_Collect>수량 모으기</RFE_Batch_Collect>
+  <RFE_Batch_Fill>더미 채우기</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>모든 더미가 바로 지나갑니다.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>{0}개부터 보내기</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>적어도 이만큼의 물품이 함께 출발합니다. 물품의 최대 더미가 더 작으면 가득 찬 더미가 출발합니다. 벨트 뒤에서 다른 물품이 기다리면 더미가 바로 출발합니다.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>크기와 상관없이 물품의 가득 찬 더미를 보냅니다.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>새 물품 없이 {0}초가 지나면 보내기</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>벨트마다 방식이 다릅니다. 하나를 고르면 {0}개 모두에 적용됩니다.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>더미가 멈추지 않고 지나갑니다.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>물품을 기다리는 중입니다.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>모으는 중: {1}개 중 {0}개.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>모으는 중: {1}개 중 {0}개. 더 오지 않으면 {2}초 뒤에 보냅니다.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>{0}개를 보내는 중입니다.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>{0}개를 들고 있습니다. 앞이 막혔습니다.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>벨트 {0}개가 모두 물품을 붙잡습니다. 라인마다 하나면 충분합니다.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>지금 모으는 벨트: {1} 중 {0}</RFE_Batch_SomeCollect>
 </LanguageData>

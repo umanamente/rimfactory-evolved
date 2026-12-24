@@ -14,8 +14,6 @@
   <Map From="Graphics/Textures/Crosshead.png" To="Textures/Transit/Crosshead.png" />
   <Map From="Graphics/Textures/Elbow.png" To="Textures/Transit/Elbow.png" />
   <Map From="Graphics/Textures/ExtractionCommand.png" To="Textures/Transit/ExtractionCommand.png" />
-  <Map From="Graphics/Textures/ExtractionForbidden.png" To="Textures/Transit/ExtractionForbidden.png" />
-  <Map From="Graphics/Textures/ExtractionPortion.png" To="Textures/Transit/ExtractionPortion.png" />
   <Map From="Graphics/Textures/ExtractionWork.png" To="Textures/Transit/ExtractionWork.png" />
   <Map From="Graphics/Textures/FeedBase1.png" To="Textures/Transit/FeedBase1.png" />
   <Map From="Graphics/Textures/FeedBase2.png" To="Textures/Transit/FeedBase2.png" />
@@ -31,6 +29,9 @@
   <Map From="Graphics/Textures/Growzone_north.png" To="Textures/Belts/Growzone_north.png" />
   <Map From="Graphics/Textures/Growzone_south.png" To="Textures/Belts/Growzone_south.png" />
   <Map From="Graphics/Textures/Growzone_west.png" To="Textures/Belts/Growzone_west.png" />
+  <Map From="Graphics/Textures/JobBatches.png" To="Textures/Transit/JobBatches.png" />
+  <Map From="Graphics/Textures/JobEverything.png" To="Textures/Transit/JobEverything.png" />
+  <Map From="Graphics/Textures/JobKeep.png" To="Textures/Transit/JobKeep.png" />
   <Map From="Graphics/Textures/Shoulder.png" To="Textures/Transit/Shoulder.png" />
   <Map From="Graphics/Textures/SnipL.png" To="Textures/Transit/SnipL.png" />
   <Map From="Graphics/Textures/SnipR.png" To="Textures/Transit/SnipR.png" />

@@ -16,7 +16,10 @@ namespace ProjectRimFactory.AutoMachineTool
 
         private bool active = false;
         protected bool TakeForbiddenItems = true;
+        // Kept in step with the rule for older versions, which read only this field.
         protected bool takeSingleItems = false;
+        private ArmRule rule = ArmRule.Default;
+        private readonly DeliveredStock delivered = new();
         public override Graphic Graphic => def.GetModExtension<ModExtension_Graphic>()?.GetByName(GetGraphicName()) ?? base.Graphic;
         private const float DefaultWorkAmount = 120f;
 
@@ -78,7 +81,7 @@ namespace ProjectRimFactory.AutoMachineTool
         }
         public override void DrawExtraSelectionOverlays()
         {
-            if (Find.WindowStack.WindowOfType<ExtractionWindow>() == null &&
+            if (Find.WindowStack.WindowOfType<ArmSettingsWindow>() == null &&
                 (!IsArm || Find.WindowStack.WindowOfType<RouteWindow>() == null))
                 base.DrawExtraSelectionOverlays();
         }
@@ -105,7 +108,24 @@ namespace ProjectRimFactory.AutoMachineTool
             {
                 if (active == value) return;
                 active = value;
+                if (value) Untouched = false;
                 Transit?.Changed();
+            }
+        }
+
+        // A new arm that has not been switched on yet.
+        internal bool Untouched { get; private set; }
+
+        internal ArmRule Rule
+        {
+            get => rule;
+            set
+            {
+                if (rule == value) return;
+                rule = value;
+                takeSingleItems = rule.SingleItems;
+                // The next search must judge every stack by the new rule.
+                if (Spawned) CancelStockpileSearch();
             }
         }
 
@@ -137,7 +157,11 @@ namespace ProjectRimFactory.AutoMachineTool
         /// <summary>
         /// Whether the puller grabs a single item or the entire stack
         /// </summary>
-        public bool TakeSingleItems { get => takeSingleItems; set => takeSingleItems = value; }
+        public bool TakeSingleItems
+        {
+            get => rule.SingleItems;
+            set => Rule = value ? rule with { Job = ArmJob.Batches, Batch = 1 } : rule with { Job = ArmJob.MoveEverything };
+        }
 
         public override void ExposeData()
         {
@@ -154,6 +178,12 @@ namespace ProjectRimFactory.AutoMachineTool
             Scribe_Deep.Look(ref settings, "settings", new object[] { this });
             Scribe_Values.Look<bool>(ref TakeForbiddenItems, "takeForbidden", true);
             Scribe_Values.Look<bool>(ref takeSingleItems, "takeSingleItems", false);
+            var (job, keep, batch, smaller) = rule;
+            Scribe_Values.Look(ref job, "rfeArmJob", ArmRule.Default.Job);
+            Scribe_Values.Look(ref keep, "rfeArmKeep", ArmRule.Default.Keep);
+            Scribe_Values.Look(ref batch, "rfeArmBatch", ArmRule.Default.Batch);
+            Scribe_Values.Look(ref smaller, "rfeArmSmaller", ArmRule.Default.Smaller);
+            if (Scribe.mode == LoadSaveMode.LoadingVars) rule = ArmRule.Load(job, keep, batch, smaller, takeSingleItems);
         }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -168,8 +198,11 @@ namespace ProjectRimFactory.AutoMachineTool
                 if (!respawningAfterLoad) ConstructionTransition.Created(this, map);
             }
 
-            if (!respawningAfterLoad) Messages.Message("PRF.NeedToTurnOnPuller".Translate(),
-                     this, MessageTypeDefOf.CautionInput);
+            if (!respawningAfterLoad)
+            {
+                Untouched = !active;
+                Messages.Message("PRF.NeedToTurnOnPuller".Translate(), this, MessageTypeDefOf.CautionInput);
+            }
         }
 
         protected override void Reset()
@@ -207,6 +240,14 @@ namespace ProjectRimFactory.AutoMachineTool
             if (pickupWait.HasCandidate && State == WorkingState.Ready && IsActive()) pickupWait.Draw(this);
         }
 
+        /// <summary>How many items of this stack the arm takes now. Zero leaves the stack where it is.</summary>
+        protected int Portion(Thing thing)
+        {
+            if (rule.Job != ArmJob.KeepStocked) return rule.Portion(thing.stackCount, thing.def.stackLimit, 0);
+            int portion = rule.Portion(thing.stackCount, thing.def.stackLimit, delivered.Count(this, thing.def));
+            return portion > 0 && delivered.HasRoom(this, thing) ? portion : 0;
+        }
+
         protected virtual Thing TargetThing()
         {
             var input = InputCell;
@@ -217,7 +258,7 @@ namespace ProjectRimFactory.AutoMachineTool
 
             bool Matches(Thing thing) => !thing.Destroyed && thing.stackCount > 0
                 && (TakeForbiddenItems || !thing.IsForbidden(Faction.OfPlayer)) && settings.AllowedToAccept(thing)
-                && !IsLimit(thing, counted)
+                && !IsLimit(thing, counted) && Portion(thing) > 0
                 && pickupWait.Available(ref scan, thing);
 
             // Dispose the input enumerator before splitting a stack in its collection.
@@ -248,7 +289,7 @@ namespace ProjectRimFactory.AutoMachineTool
             if (target == null || !stock.CanTake(target)) return null;
             PortPickup = IsArm && stock.PortFor(target) != null;
             // The arm's shader carries the very same sprite out of the port.
-            return stock.Take(target, takeSingleItems ? 1 : target.stackCount, animate: !PortPickup);
+            return stock.Take(target, Portion(target), animate: !PortPickup);
         }
 
         private bool AdvanceStockpileSearch(int limit)
@@ -261,6 +302,7 @@ namespace ProjectRimFactory.AutoMachineTool
             }
 
             SelectStockpile(stockpile, InputCell);
+            delivered.Forget();
             var map = Map;
             var scan = new StockReservations.Scan(map);
             Dictionary<ThingDef, bool> counted = ProductLimitation ? new() : null;
@@ -272,7 +314,7 @@ namespace ProjectRimFactory.AutoMachineTool
                 var item = items[itemIndex];
                 bool matches = item.def.category == ThingCategory.Item && item.stackCount > 0
                     && (TakeForbiddenItems || !item.IsForbidden(Faction.OfPlayer)) && settings.AllowedToAccept(item)
-                    && !IsLimit(item, counted)
+                    && !IsLimit(item, counted) && Portion(item) > 0
                     && pickupWait.Available(ref scan, item);
                 return (true, matches, matches ? new StockpileTarget(cell, item.thingIDNumber, itemIndex) : default);
             }, out var target);
@@ -308,6 +350,12 @@ namespace ProjectRimFactory.AutoMachineTool
             base.ClearActions();
         }
 
+        public override string GetInspectString()
+        {
+            var text = base.GetInspectString();
+            return active && Spawned && rule.Job != ArmJob.MoveEverything ? text + "\n" + Status().Text : text;
+        }
+
         public override IntVec3 OutputCell()
         {
             if (IsArm) return Position + DeliverySide.FacingCell;
@@ -322,7 +370,7 @@ namespace ProjectRimFactory.AutoMachineTool
             }
             foreach (Gizmo g2 in StorageSettingsClipboard.CopyPasteGizmosFor(settings))
                 yield return g2;
-            yield return new ExtractionCommand(this);
+            yield return new ArmSettingsCommand(this);
             if (IsArm)
             {
                 yield return new RouteCommand(this, Route);
@@ -355,6 +403,7 @@ namespace ProjectRimFactory.AutoMachineTool
             workAmount = DefaultWorkAmount; // 120
             PortPickup = false;
             if (lastStockpileId == -1) pickupWait = default;
+            delivered.Forget();
             target = TargetThing();
             if (target != null) pickupWait = default;
             if (target?.Spawned == true) target.DeSpawn();
@@ -388,11 +437,44 @@ namespace ProjectRimFactory.AutoMachineTool
         }
         public override bool AcceptsThing(Thing newThing, IPRF_Building giver)
         {
-            if (State != WorkingState.Ready || StockReservations.Busy(Map, newThing)) return false;
+            // An idle arm would drop the load next to itself.
+            if (State != WorkingState.Ready || !IsActive() || StockReservations.Busy(Map, newThing)) return false;
+            delivered.Forget();
+            int portion = Portion(newThing);
+            if (portion == 0) return false;
             ClearActions();
-            if (newThing.Spawned) newThing.DeSpawn();
-            ForceStartWork(newThing, DefaultWorkAmount);
-            return true;
+            // The giver keeps the rest and offers it again.
+            bool whole = portion >= newThing.stackCount;
+            var load = whole ? newThing : newThing.SplitOff(portion);
+            if (load.Spawned) load.DeSpawn();
+            ForceStartWork(load, DefaultWorkAmount);
+            return whole;
+        }
+
+        internal readonly record struct Report(string Text, ArmMood Mood);
+        internal enum ArmMood { Off, Stuck, Waiting, Working }
+
+        /// <summary>What the arm does now or waits for, in one line.</summary>
+        internal Report Status()
+        {
+            if (!active) return new(Text(Untouched && IsArm ? "New" : "Idle"), ArmMood.Off);
+            if (!MotorPowered) return new(Text("NoPower"), ArmMood.Off);
+            var load = State == WorkingState.Working ? Working : Products.Count > 0 ? Products[0] : null;
+            if (load != null)
+                return PlacementFailed ? new(Text("Blocked", load.stackCount), ArmMood.Waiting)
+                    : new(Text("Moving", load.stackCount), ArmMood.Working);
+            if (settings.filter.AllowedDefCount == 0) return new(Text("NoFilter"), ArmMood.Stuck);
+            if (rule.Job == ArmJob.Batches)
+                return new(rule.Smaller || rule.Batch == 1 ? Text("Waiting") : Text("WaitingStack", rule.Batch), ArmMood.Waiting);
+            if (rule.Job == ArmJob.MoveEverything) return new(Text("Waiting"), ArmMood.Waiting);
+            delivered.Forget();
+            int count = delivered.Lowest(this, settings.filter, out var item, out bool several);
+            if (count >= rule.Keep) return new(Text("Stocked", count, rule.Keep), ArmMood.Working);
+            var text = Text("Refill", count, rule.Keep, rule.Keep - count);
+            return new(several ? item.LabelCap + ": " + text : text, ArmMood.Waiting);
+
+            static string Text(string key, params NamedArgument[] values) =>
+                ("RFE_ArmSettings_" + key).Translate(values).ToString();
         }
 
         public void Notify_SettingsChanged()

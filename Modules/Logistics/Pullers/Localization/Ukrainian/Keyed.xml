@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>Настінна версія маніпулятора Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Маніпулятор, який працює під кутом 90 градусів. В усьому іншому він як звичайний: біла клітинка — вхід, жовта — вихід. Напрямок можна змінити після встановлення.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>Клітинка входу має торкатися зони вирощування.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Забирання</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Відкрийте налаштування забирання. Виберіть, чи працює маніпулятор, скільки бере за один раз і чи бере заборонені предмети. Зміни діють одразу для виділених маніпуляторів.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Робота</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>За один раз</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Заборонені</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Вимк.</RFE_Extraction_Off>
-  <RFE_Extraction_On>Увімк.</RFE_Extraction_On>
-  <RFE_Extraction_Single>Один предмет</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Цілий стос</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Пропустити</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Брати</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Різні</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>Увімкнено {0} з {1}</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Видані предмети стають дозволеними.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Налаштувати маніпулятор</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Виберіть роботу для виділених маніпуляторів: переносити все, тримати запас на виході чи переносити партіями. Тут їх також вмикають і вимикають. Зміни діють одразу.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Вимк.</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Увімк.</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Переносити все</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Тримати запас</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Партіями</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Бере цілі стоси, доки на виході є місце.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Тримати на виході по {0} кожного предмета</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Переносити рівно по {0} за раз</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Переносити до {0} за раз</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>І менші стоси</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Кожен вид предметів маніпулятор рахує окремо. Якщо він може заповнювати весь склад, він рахує весь склад.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Маніпулятор чекає, доки стос стане достатньо великим. Якщо предмет складається в менші стоси, вистачить повного стосу.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>У маніпуляторів різна робота. Виберіть одну для всіх {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Брати заборонені предмети</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Вони стають дозволеними.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>Увімкнено {0} з {1}</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Вимкнено. Задайте маршрут і фільтр, потім увімкніть.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Вимкнено. Маніпулятор нічого не бере.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Немає живлення.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Фільтр порожній. Виберіть, що брати.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Тримає {0}. На виході немає місця.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Несе на вихід {0}.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Чекає на предмети.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Чекає на стос від {0} шт.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Запас є: {0} з {1} на виході.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} з {1} на виході. Візьме ще {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Маршрут</RFE_Route_Title>
   <RFE_Route_MixedTitle>Маніпулятори</RFE_Route_MixedTitle>

@@ -72,4 +72,24 @@
   <RFE_Tunnel_LinkName>Túnel interrompido</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Conectar túnel</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Planeja os trechos subterrâneos que faltam e gira os existentes na direção da saída. Se necessário, gira também a entrada ou a saída.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Lote</RFE_Batch_Title>
+  <RFE_Batch_Tip>As esteiras selecionadas juntam itens em uma pilha antes de enviá-la. As mudanças valem na hora.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Deixar passar</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Juntar quantidade</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Encher uma pilha</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Cada pilha segue na hora.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Enviar com {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Pelo menos esta quantidade de itens sai junta. Se o item tem pilhas menores, sai uma pilha cheia. Se um item diferente espera atrás, a pilha sai na hora.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Envia uma pilha cheia do item, seja qual for o tamanho.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Enviar mesmo assim após {0} s sem itens novos</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>As esteiras têm modos diferentes. Escolha um para todas as {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>As pilhas passam sem parar.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Espera itens.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Juntando: {0} de {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Juntando: {0} de {1}. Envia em {2} s se nada chegar.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Envia {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Segura {0}. O caminho está bloqueado.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>As {0} esteiras vão segurar itens. Basta uma por linha.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Juntando agora: {0} de {1}</RFE_Batch_SomeCollect>
 </LanguageData>
