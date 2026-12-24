@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_SmartHopper.label>trémie intelligente</PRF_SmartHopper.label>
-  <PRF_SmartHopper.description>Une trémie intelligente qui rassemble les objets de sa zone d'entrée (cases blanches). On peut la limiter aux zones de stockage. Elle prend aussi les objets des convoyeurs voisins, mais ne les y remet pas. Elle n'a rien à voir avec le réservoir du distributeur de pâte nutritive et ne fonctionne pas avec lui.</PRF_SmartHopper.description>
+  <PRF_SmartHopper.description>Une trémie intelligente qui rassemble les objets de sa zone d'entrée (cases blanches). On peut la limiter aux zones de stockage. Elle prend aussi les objets des convoyeurs voisins, mais ne les y remet pas. Un distributeur de pâte nutritive placé à côté utilise la nourriture qu'elle contient.</PRF_SmartHopper.description>
 </LanguageData>

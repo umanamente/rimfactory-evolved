@@ -81,6 +81,7 @@ public sealed partial class MachineTests
                     if (Has(Drones) || Has(Atomic)) DroneResults();
                     if (Has(Fridge)) Cooling();
                     if (Has(Odyssey)) Cargo();
+                    if (Has(Paste)) Pasted();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
                 }
             }
@@ -195,6 +196,7 @@ public sealed partial class MachineTests
             if (Has(Drones) || Has(Atomic)) Stations();
             if (Has(Fridge)) Refrigerate();
             if (Has(Odyssey)) Move();
+            if (Has(Paste)) Grinders();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
         }
 

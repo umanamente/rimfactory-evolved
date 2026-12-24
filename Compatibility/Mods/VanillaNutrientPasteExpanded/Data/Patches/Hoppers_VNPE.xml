@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The grinder knows a hopper only by this component. It takes food that lies on the building itself.
+       The advanced port and the pusher are left out: their food is on its way to somebody else. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Nutrient Paste Expanded</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName = "PRF_SmartHopper" or defName = "PRF_IOPort_I"]/comps</xpath>
+      <value>
+        <li Class="VNPE.CompProperties_RegisterToGrinder" />
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

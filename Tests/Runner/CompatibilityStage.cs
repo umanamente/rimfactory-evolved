@@ -150,6 +150,9 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
             {
                 // A package bundling an older Harmony can resolve to the already loaded, verified copy.
                 if (pack.Id != "brrainz.harmony" && module == harmony) continue;
+                // The same goes for a system library that the game ships itself.
+                if (Path.GetFileName(module.Path).StartsWith("System.") && Path.GetDirectoryName(Path.GetFullPath(module.Path))
+                    .Equals(Path.GetFullPath(fixture.Game), StringComparison.OrdinalIgnoreCase)) continue;
                 if (!Path.GetFullPath(module.Path).StartsWith(dir + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) ||
                     files.GetValueOrDefault(module.Path) != module.Hash)
                     throw new InvalidDataException("Unexpected loaded DLL " + module.Path);

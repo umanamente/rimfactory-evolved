@@ -96,6 +96,7 @@
     <Compile Include="../../../Modules/Industry/StoneWorks/Tests/Integration/Stonecutting.cs" />
     <Compile Include="../../../Modules/Storage/Shared/Tests/Integration/StorageMenuRegression.cs" />
     <Compile Include="../../../Modules/Storage/Shared/Tests/Integration/StoragePlacement.cs" />
+    <Compile Include="../../../Compatibility/Mods/VanillaNutrientPasteExpanded/Tests/Integration/Grinders.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaCookingExpandedSushi/Tests/Integration/SushiRecipes.cs" />
   </ItemGroup>
 </Project>
