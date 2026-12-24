@@ -69,6 +69,8 @@ jobs:
         run: dotnet run --project Tests/Runner -c Release -- --catalogs
       - name: Documentation
         run: dotnet run --project Tests/Runner -c Release -- --docs
+      - name: Release notes
+        run: python3 -B Build/Release/player_notes.py --check
 
       - uses: actions/upload-artifact@v7
         with:
@@ -77,30 +79,65 @@ jobs:
           retention-days: 7
           compression-level: 0
 
-  release:
+  # Takes the release notes from Docs/ReleaseNotes. Claude adds what is missing there.
+  # If it cannot, the release goes out with the list of commit titles.
+  notes:
     needs: build
     if: needs.build.outputs.version != '' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release-notes.yml
+    with:
+      task: Write the English text
+      version: ${{ needs.build.outputs.version }}
+      commit: ${{ github.sha }}
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+  release:
+    needs: [build, notes]
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.build.outputs.version != '' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
     steps:
       - uses: actions/download-artifact@v8
-        with: { name: RimFactoryEvolved }
+        with: { path: files, merge-multiple: true }
       - name: Create the tag and the release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: v${{ needs.build.outputs.version }}
           NOTES: ${{ needs.build.outputs.notes }}
         run: |
+          cd files
           mv RimFactoryEvolved.zip "RimFactoryEvolved-$TAG.zip"
-          gh release create "$TAG" "RimFactoryEvolved-$TAG.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "RimFactory Evolved $TAG" --notes "$NOTES"
+          [ -f notes.md ] || printf '%s\n' "$NOTES" > notes.md
+          gh release create "$TAG" "RimFactoryEvolved-$TAG.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "RimFactory Evolved $TAG" --notes-file notes.md
 
   steam:
     needs: [build, release]
+    if: ${{ !cancelled() && needs.release.result == 'success' }}
     uses: ./.github/workflows/steam.yml
     with:
       tag: v${{ needs.build.outputs.version }}
     secrets:
       STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
       STEAM_CONFIG_VDF: ${{ secrets.STEAM_CONFIG_VDF }}
+
+  translations:
+    needs: [build, notes, release]
+    if: ${{ !cancelled() && needs.release.result == 'success' && needs.notes.outputs.written }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release-notes.yml
+    with:
+      task: Translate the English text
+      version: ${{ needs.build.outputs.version }}
+      commit: ${{ github.sha }}
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

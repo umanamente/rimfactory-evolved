@@ -3,6 +3,8 @@
 *.sln text eol=crlf
 *.md text eol=lf
 *.py text eol=lf
+# GitHub folds these files in a pull request.
+Docs/ReleaseNotes/*/translations/* linguist-generated
 *.png binary
 *.PNG binary
 *.dll binary

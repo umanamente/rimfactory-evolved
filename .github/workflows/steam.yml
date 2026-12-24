@@ -47,11 +47,10 @@ jobs:
         run: |
           mkdir "$RUNNER_TEMP/item" && cd "$RUNNER_TEMP/item"
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "RimFactoryEvolved-$TAG.zip"
-          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' > body.txt
-          { echo "Version ${TAG#v}"; echo; cat body.txt; } > notes.txt
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' > notes.md
           unzip -q "RimFactoryEvolved-$TAG.zip"
           grep -F "<modVersion>${TAG#v}</modVersion>" RimFactoryEvolved/About/About.xml
-          python3 -B "$GITHUB_WORKSPACE/Build/Release/release.py" steam RimFactoryEvolved notes.txt item.vdf
+          python3 -B "$GITHUB_WORKSPACE/Build/Release/release.py" steam RimFactoryEvolved notes.md item.vdf --version "${TAG#v}"
 
       - name: Install steamcmd
         if: steps.login.outputs.ready
