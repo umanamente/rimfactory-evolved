@@ -32,7 +32,7 @@ For an extension we needed a starting point that would be easy to distinguish fr
 
 *The existing belt runs to the right. The extension goes up past the wall and turns right again. The five new sections cost ten steel.*
 
-The direction of each new section follows the next cell the pointer visits. Going back over the last few cells removes them from the preview. If the pointer runs into an obstacle, the preview stops. Returning to the last valid cell lets the player continue around it without redrawing the first part of the line.
+The direction of each new section follows the next cell the pointer visits. Going back over the last few cells removes them from the preview. If the pointer runs into an obstacle, the preview stops. (Since then, a surface belt [passes walls and obstacles](#through-walls-and-under-obstacles).) Returning to the last valid cell lets the player continue around it without redrawing the first part of the line.
 
 We made one distinction when the pointer reaches another conveyor. If the player draws right up to that belt, the last new section points into it. The existing belt keeps its direction. Dragging past a nearby belt leaves it alone.
 
@@ -47,3 +47,13 @@ Releasing the button places the blueprints. After an extension, the last bluepri
 We also needed two ways to correct a mistake. Escape or a right click cancels the current drag. After release, **Ctrl+Z** removes the last stroke as long as all its sections are still blueprints. Once a colonist starts building one of them, undoing the whole stroke would involve a partially built section and materials already delivered to it.
 
 We checked rotation with a load on the belt, changes to blueprints and reloading a saved line. A loaded section kept its cargo when turned. The same gesture works on the three ordinary belt speeds, wall belts and underground belts. Turntables and tunnel entrances have their own controls.
+
+## Through walls and under obstacles
+
+Players of the original mod had [asked for belts that turn into wall belts](https://github.com/zymex22/Project-RimFactory-Revived/issues/183) when they are dragged through a wall. We added this later, together with tunnels under other obstacles. The player still draws every cell of the route. The tool only chooses which part to build in each cell.
+
+A wall belt is used where only walls are in the way. Any other obstacle needs a tunnel with an entrance in front and an exit behind. One free cell between two obstacles cannot hold both an exit and an entrance, so the tunnel continues under it. A wall that touches another obstacle is passed in the same tunnel.
+
+A tunnel needs a free cell on the far side. Until the pointer gets there, the cells under the obstacle are marked as unfinished. Releasing the button then places the line up to the obstacle. Stopping on an existing belt still joins it, while dragging across it now leads under it.
+
+Wall belts and underground belts chosen from the menu keep the old behavior.

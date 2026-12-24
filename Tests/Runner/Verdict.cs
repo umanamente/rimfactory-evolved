@@ -15,6 +15,7 @@ internal static class Verdict
         [953] = ("Recipe import in both build orders", 20, 13200),
         [935] = ("Auger fuel consumption", 8, 83250),
         [215] = ("Drill chunks marked for hauling", 12, 120),
+        [183] = ("Belts drawn through walls and under obstacles", 9, 1500),
         // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
         [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431)
     };

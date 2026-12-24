@@ -145,7 +145,7 @@ public sealed partial class BeltControls(Map owner) : MapComponent(owner)
             return;
         }
         if (ev.type == EventType.KeyDown && ev.control && ev.keyCode == KeyCode.Z &&
-            !Find.WindowStack.AnySearchWidgetFocused && CanUndo(Selected()))
+            !Find.WindowStack.AnySearchWidgetFocused && CanUndo(Find.Selector.SingleSelectedThing))
         {
             Undo();
             ev.Use();

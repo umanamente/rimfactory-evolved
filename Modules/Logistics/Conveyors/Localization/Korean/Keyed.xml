@@ -33,6 +33,7 @@
   <RFE_Belt_Drag>마우스 왼쪽 버튼을 누른 채 끌면 벨트가 길어집니다. 되돌아가면 짧아집니다. 버튼을 놓으면 청사진이 놓이고 Esc를 누르면 취소됩니다.</RFE_Belt_Drag>
   <RFE_Belt_Count>벨트 구간 ×{0}</RFE_Belt_Count>
   <RFE_Belt_Blocked>경로가 막혔습니다. 마지막으로 놓을 수 있던 칸으로 돌아가세요.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>장애물 너머의 빈 칸까지 벨트를 이으세요. 그러지 않으면 터널이 지어지지 않습니다.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>경로 취소</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>마지막으로 끌어 놓은 청사진 {0}개를 모두 취소합니다(Ctrl+Z).</RFE_Belt_UndoTip>
 

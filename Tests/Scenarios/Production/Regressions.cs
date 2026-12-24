@@ -82,6 +82,7 @@ public sealed partial class MachineTests
                         break;
                     case 935: QuarryFuel(); break;
                     case 215: ChunkHauling(); break;
+                    case 183: BeltObstacles(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

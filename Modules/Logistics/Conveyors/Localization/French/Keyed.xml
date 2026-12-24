@@ -27,6 +27,7 @@
   <RFE_Belt_Drag>Maintenez le clic gauche sur le « + » et faites glisser pour prolonger le convoyeur. Revenez en arrière pour le raccourcir. Relâchez pour poser les plans, Échap pour annuler.</RFE_Belt_Drag>
   <RFE_Belt_Count>Sections de convoyeur ×{0}</RFE_Belt_Count>
   <RFE_Belt_Blocked>Chemin bloqué. Revenez à la dernière case libre.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Menez le convoyeur jusqu'à une case libre derrière l'obstacle. Sinon, le tunnel ne sera pas construit.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Annuler le tracé</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Annuler les {0} plans du dernier tracé (Ctrl+Z).</RFE_Belt_UndoTip>
 

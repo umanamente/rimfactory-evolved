@@ -74,10 +74,53 @@ internal sealed class BeltConstruction
         var cell = source.Position + source.Rotation.FacingCell;
         var map = source.Map;
         if (!cell.InBounds(map) || cell.Fogged(map) || BeltAt(map, cell, def) != null) return null;
+        // Outside the wall the line continues with the belt that leads into it.
+        if (def.defName == WallDef) def = FeedingBelt(source);
         var tool = BuildCopyCommandUtility.FindAllowedDesignator(def);
-        return tool is { Disabled: false } &&
-            GenConstruct.CanPlaceBlueprintAt(def, cell, source.Rotation, map, DebugSettings.godMode)
+        if (tool is not { Disabled: false }) return null;
+        return Fits(def, map, cell, source.Rotation) ||
+            CrossesObstacles(def) && PartTool(WallDef) is { } wall && Fits(wall.PlacingDef, map, cell, source.Rotation)
             ? tool : null;
+    }
+
+    private const string WallDef = "PRF_Conveyor_Wall_I", FirstBeltDef = "PRF_Conveyor_Simple_I";
+
+    // Wall and underground belts chosen by the player stay what they are.
+    private static bool CrossesObstacles(ThingDef def) => def.defName != WallDef &&
+        def.GetModExtension<ModExtension_Conveyor>()?.underground != true;
+
+    private static Designator_Build PartTool(string defName)
+    {
+        var tool = BuildCopyCommandUtility.FindAllowedDesignator(DefDatabase<ThingDef>.GetNamed(defName));
+        return TunnelConstruction.Allowed(tool) ? tool : null;
+    }
+
+    private static bool Fits(BuildableDef def, Map map, IntVec3 cell, Rot4 direction) =>
+        GenConstruct.CanPlaceBlueprintAt(def, cell, direction, map, DebugSettings.godMode).Accepted;
+
+    private static ThingDef FeedingBelt(Thing source)
+    {
+        var map = source.Map;
+        var visited = new HashSet<Thing>();
+        for (var belt = source; belt != null && visited.Add(belt);)
+        {
+            var def = BeltDef(belt);
+            if (def.defName != WallDef)
+            {
+                if (Supports(def)) return def;
+                break;
+            }
+            Thing feeder = null;
+            for (int i = 0; i < 4 && feeder == null; i++)
+            {
+                var side = new Rot4(i);
+                var cell = belt.Position + side.FacingCell;
+                if (side != belt.Rotation && cell.InBounds(map) && BeltAt(map, cell, def) is { } next &&
+                    next.Faction == Faction.OfPlayer && next.Rotation == side.Opposite) feeder = next;
+            }
+            belt = feeder;
+        }
+        return DefDatabase<ThingDef>.GetNamed(FirstBeltDef);
     }
 
     private readonly Map map;
@@ -88,7 +131,7 @@ internal sealed class BeltConstruction
     internal readonly Designator_Build Tool;
     internal Thing Source;
     internal readonly BeltStroke Path;
-    internal readonly List<ThingDefCountClass> Costs;
+    private readonly Designator_Build wall, entrance, tunnel, exit;
     internal string Rejection { get; private set; }
 
     internal BeltConstruction(Map map, Designator_Build tool, Thing source)
@@ -99,7 +142,14 @@ internal sealed class BeltConstruction
         def = (ThingDef)tool.PlacingDef;
         initial = source?.Rotation ?? PlacingRotation(tool);
         instant = DebugSettings.godMode;
-        Costs = def.CostListAdjusted(tool.StuffDef);
+        if (CrossesObstacles(def))
+        {
+            wall = PartTool(WallDef);
+            entrance = PartTool(TunnelConstruction.EntranceDef);
+            tunnel = PartTool(TunnelConstruction.BeltDef);
+            exit = PartTool(TunnelConstruction.ExitDef);
+            if (entrance == null || tunnel == null || exit == null) entrance = tunnel = exit = null;
+        }
         var mouse = UI.MouseMapPosition();
         BeltCell? origin = null;
         if (source != null)
@@ -136,56 +186,78 @@ internal sealed class BeltConstruction
         Path.Move(p.x, p.z);
     }
 
+    private Designator_Build ToolFor(BeltPart part) => part switch
+    {
+        BeltPart.Wall => wall,
+        BeltPart.Entrance => entrance,
+        BeltPart.Tunnel => tunnel,
+        BeltPart.Exit => exit,
+        _ => Tool
+    };
+
+    internal string CostText()
+    {
+        var total = new Dictionary<ThingDef, int>();
+        for (int i = 0; i < Path.Count; i++)
+        {
+            var tool = ToolFor(Path.Part(i));
+            foreach (var cost in tool.PlacingDef.CostListAdjusted(tool.StuffDef))
+                total[cost.thingDef] = total.TryGetValue(cost.thingDef, out int count) ? count + cost.count : cost.count;
+        }
+        string text = "";
+        foreach (var (thing, count) in total) text += "   " + thing.LabelCap + " ×" + count;
+        return text;
+    }
+
     private BeltSpace Inspect(BeltCell cell, int direction)
     {
         var pos = Position(cell);
         if (!pos.InBounds(map) || pos.Fogged(map)) return BeltSpace.Blocked;
-        if (BeltAt(map, pos, def) != null) return BeltSpace.OccupiedBelt;
-        var report = GenConstruct.CanPlaceBlueprintAt(def, pos, new Rot4(direction), map, instant);
-        if (report.Accepted) return BeltSpace.Free;
-        Rejection = report.Reason;
-        return BeltSpace.Blocked;
+        var facing = new Rot4(direction);
+        var space = BeltSpace.Blocked;
+        if (BeltAt(map, pos, def) != null) space = BeltSpace.OccupiedBelt;
+        else
+        {
+            var report = GenConstruct.CanPlaceBlueprintAt(def, pos, facing, map, instant);
+            if (report.Accepted) space = BeltSpace.Free;
+            else
+            {
+                Rejection = report.Reason;
+                if (wall != null && Fits(wall.PlacingDef, map, pos, facing)) space = BeltSpace.Wall;
+            }
+        }
+        if (tunnel == null || BeltAt(map, pos, (ThingDef)tunnel.PlacingDef) != null) return space;
+        if (Fits(tunnel.PlacingDef, map, pos, facing)) space |= BeltSpace.Tunnel;
+        if ((space & BeltSpace.Free) != 0 && Fits(entrance.PlacingDef, map, pos, facing) &&
+            Fits(exit.PlacingDef, map, pos, facing)) space |= BeltSpace.Connector;
+        return space;
     }
 
-    internal bool CanStart() => Inspect(Path[0], initial.AsInt) == BeltSpace.Free;
+    internal bool CanStart() => Path.Count > 0;
 
     // Recheck the whole path, including the final direction of each corner,
     // before asking the game's construction tool to place the first blueprint.
+    // A tunnel without an exit is left out, together with everything after it.
     internal bool Place(List<Blueprint_Build> placed)
     {
-        if (Path.Blocked.HasValue || !Current || !Tool.Visible || Tool.Disabled ||
+        if (Path.Blocked.HasValue && !Path.Unfinished || Path.Count == 0 || !Current || !Tool.Visible || Tool.Disabled ||
             !Verse.Current.Game.Rules.DesignatorAllowed(Tool) || TutorSystem.TutorialMode) return false;
-        if (Path.End is { } end && Inspect(end, 0) != BeltSpace.OccupiedBelt) return false;
-        var original = PlacingRotation(Tool);
-        try
+        if (Path.End is { } end && (Inspect(end, 0) & BeltSpace.OccupiedBelt) == 0) return false;
+        for (int i = 0; i < Path.Count; i++)
         {
-            for (int i = 0; i < Path.Count; i++)
-            {
-                var cell = Position(i);
-                if (!cell.InBounds(map) || cell.Fogged(map) || BeltAt(map, cell, def) != null) return false;
-                PlacingRotation(Tool) = new Rot4(Path.Direction(i));
-                var report = Tool.CanDesignateCell(cell);
-                if (!report.Accepted)
-                {
-                    Rejection = report.Reason;
-                    return false;
-                }
-            }
-            placed.Clear();
-            for (int i = 0; i < Path.Count; i++)
-            {
-                var cell = Position(i);
-                PlacingRotation(Tool) = new Rot4(Path.Direction(i));
-                Tool.DesignateSingleCell(cell);
-                if (BeltAt(map, cell, def) is Blueprint_Build plan && plan.def.entityDefToBuild == def)
-                    placed.Add(plan);
-            }
-            Tool.Finalize(true);
-            return true;
+            var cell = Position(i);
+            var tool = ToolFor(Path.Part(i));
+            if (!cell.InBounds(map) || cell.Fogged(map) || BeltAt(map, cell, (ThingDef)tool.PlacingDef) != null) return false;
+            var report = TunnelConstruction.WithRotation(tool, new Rot4(Path.Direction(i)), () => tool.CanDesignateCell(cell));
+            if (report.Accepted) continue;
+            Rejection = report.Reason;
+            return false;
         }
-        finally
-        {
-            PlacingRotation(Tool) = original;
-        }
+        placed.Clear();
+        for (int i = 0; i < Path.Count; i++)
+            if (TunnelConstruction.PlaceSection(ToolFor(Path.Part(i)), map, Position(i), new Rot4(Path.Direction(i)))
+                is Blueprint_Build plan) placed.Add(plan);
+        Tool.Finalize(true);
+        return true;
     }
 }
