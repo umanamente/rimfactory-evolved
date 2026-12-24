@@ -41,9 +41,12 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                     foreach (var item in belt.CountedCargo)
                         __result += Count(__instance, bill, targetDef, item);
 
-            foreach (var unit in component.ColdStorageBuildings)
-                foreach (var item in unit.StoredItems)
+            // The counter includes the archives as well, unless the player has switched that off.
+            if (!fromCounter)
+                foreach (var item in Storage.ArchiveStock.Items(billMap, targetDef))
                     __result += Count(__instance, bill, targetDef, item);
+            else if (!ProjectRimFactory_ModSettings.CountArchive)
+                __result += Storage.ArchiveStock.Count(billMap, targetDef);
         }
 
         // The same condition as in RecipeWorkerCounter.CountProducts.

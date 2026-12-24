@@ -12,7 +12,7 @@ language: en
 
 ## What it does
 
-Brings materials to construction sites. It can choose sites by itself and receive materials wirelessly from linked digital storage.
+Brings materials to construction sites. It can choose sites by itself and receive materials wirelessly from linked digital or archival storage.
 
 ## How to build
 
@@ -25,7 +25,7 @@ See the [device catalog](../../README.md) for size, cost and power.
 ## Configuration
 
 - **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital storage.
+- **Links** connects a compatible wagon to digital or archival storage.
 - **Drones** controls installed construction drones.
 - **Upgrades** queues modules.
 

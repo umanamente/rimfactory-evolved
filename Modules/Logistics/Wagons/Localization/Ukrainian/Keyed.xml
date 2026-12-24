@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Завантажте незарезервований модуль дрона, щоб замінити втрачений дрон.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Заправлення з мережі</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Поповнює бак із підключених сховищ</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>Архів лише видає предмети й нічого не приймає назад.</RFE_WagonSupplyOnly>
 </LanguageData>

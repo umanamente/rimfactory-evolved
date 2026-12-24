@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>请在货厢中放入一个未被预留的无人机模块，以补充损失的无人机。</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>网络加油</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>从已连接的仓库补充燃料</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>归档存储单元只供货，不会收回物品。</RFE_WagonSupplyOnly>
 </LanguageData>

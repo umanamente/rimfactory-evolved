@@ -18,6 +18,9 @@ Yes. Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/fil
 **Why is my new transfer arm idle?**
 It starts switched off so that you can set the filter first. Open **Arm settings** and press **On**.
 
+**Why did a transfer arm with a limit stop after an update?**
+Items in an archival storage unit now count as colony stock. An arm with **Activate limit** and **No zone** counts them too and may have reached its limit. Raise the limit, choose a zone, or turn off **Count archived items** in the [mod settings](ModSettings.md).
+
 **Do I lose items during a power cut?**
 No. Digital storage, belts and arms keep their items. Refrigerated storage stops cooling, so food can spoil.
 

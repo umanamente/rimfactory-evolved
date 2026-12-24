@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Le four industriel fonctionne uniquement à l'électricité.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Désactiver les gisements naturels de charbon</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Le charbon n'apparaît plus sur les nouvelles cartes.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Compter les stockages d'archives dans la richesse</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Les objets des stockages d'archives comptent dans la richesse de la colonie.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Groupes de machines</RFE_Group_Title>
   <RFE_Group_Type>Type de machine</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>Attend que les objets soient pris.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Compter les objets sur les convoyeurs</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Les commandes qui s'arrêtent à une quantité cible comptent les objets sur les convoyeurs dans le stock. La liste des ressources et les limites des machines qui comptent tous les objets les incluent aussi. Les commandes qui ne comptent qu'un seul stockage les ignorent.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Compter les objets archivés</RFE_CountArchive>
+  <RFE_CountArchiveTip>Les objets d'une unité d'archivage comptent dans le stock de la colonie. La liste des ressources, les commandes avec une quantité cible et les limites des machines qui comptent tous les objets les incluent. Si l'option est désactivée, seules les commandes les comptent.</RFE_CountArchiveTip>
 </LanguageData>

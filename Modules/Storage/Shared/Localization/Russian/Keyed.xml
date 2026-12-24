@@ -81,4 +81,5 @@
   <RFE_Stock_Ejected>Выгружено {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Показать подходящие предметы</RFE_Stock_Details>
   <RFE_Stock_Durability>Прочность</RFE_Stock_Durability>
+  <RFE_InArchive>В архивном хранилище: {0}. Поселенцы смогут взять эти предметы, только когда их выдаст порт.</RFE_InArchive>
 </LanguageData>

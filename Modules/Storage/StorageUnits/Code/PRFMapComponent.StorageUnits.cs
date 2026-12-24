@@ -11,6 +11,9 @@ namespace ProjectRimFactory.Common
     {
         public readonly List<Storage.Building_ColdStorage> ColdStorageBuildings = [];
 
+        // The part of the last ResourceCounter update that lies in archives.
+        internal readonly Dictionary<ThingDef, int> ArchivedInCounter = [];
+
         public void RegisterColdStorageBuilding(Storage.Building_ColdStorage port)
         {
             if (!ColdStorageBuildings.Contains(port))

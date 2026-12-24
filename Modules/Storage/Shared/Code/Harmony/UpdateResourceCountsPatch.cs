@@ -25,6 +25,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         {
             var component = PatchStorageUtil.GetPRFMapComponent(___map);
             component?.QueuedInCounter.Clear();
+            component?.ArchivedInCounter.Clear();
             var gameComponent = Current.Game.GetComponent<PRFGameComponent>();
             for (var i = 0; i < gameComponent.AssemblerQueue.Count; i++)
             {
@@ -36,7 +37,11 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                     if (Add(___countedAmounts, heldThing)) component?.QueuedInCounter.Add(heldThing.thingIDNumber);
             }
 
-            if (component == null || !ProjectRimFactory_ModSettings.CountBeltCargo) return;
+            if (component == null) return;
+            if (ProjectRimFactory_ModSettings.CountArchive)
+                Storage.ArchiveStock.AddTo(___countedAmounts, component.ArchivedInCounter, ___map);
+
+            if (!ProjectRimFactory_ModSettings.CountBeltCargo) return;
             foreach (var belt in component.Belts)
                 foreach (var item in belt.CountedCargo)
                     Add(___countedAmounts, item);

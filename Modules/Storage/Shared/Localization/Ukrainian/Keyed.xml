@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Викинуто: {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Показати відповідні предмети</RFE_Stock_Details>
   <RFE_Stock_Durability>Запас міцності</RFE_Stock_Durability>
+  <RFE_InArchive>В архівному сховищі: {0}. Поселенці зможуть узяти ці предмети, лише коли їх видасть порт.</RFE_InArchive>
 </LanguageData>

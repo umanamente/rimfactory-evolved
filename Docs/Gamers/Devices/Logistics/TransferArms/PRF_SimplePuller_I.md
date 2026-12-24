@@ -61,6 +61,7 @@ Place the arm between a stockpile and a machine. Allow only the ingredient, choo
 | It ignores an item | Check the filter, whether the item is forbidden and whether a colonist has reserved it |
 | It holds an item and waits | Free the output cell or change the receiver's filter |
 | It takes items from another part of a stockpile | When the input belongs to a stockpile, the whole stockpile is searched |
+| It stops at a limit although little stock is in sight | With **Activate limit** and **No zone**, items in an [archival storage unit](../../Storage/PRF_ColdStorageUnit_I.md) count too. Raise the limit, choose a zone, or turn off **Count archived items** in the [mod settings](../../../ModSettings.md) |
 
 ## Related devices
 

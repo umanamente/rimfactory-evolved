@@ -82,14 +82,14 @@ public sealed partial class Wagon
     {
         if (!CanSend || !SendFilter.Allows(item) ||
             !Links.Any(l => l.Enabled && l.Sends && l.Store != null && !l.Store.Destroyed &&
-                (!l.LimitSend || l.SendFilter.Allows(item)) && l.Store.GetStoreSettings().AllowedToAccept(item))) return false;
+                (!l.LimitSend || l.SendFilter.Allows(item)) && l.Depot.GetSettings.AllowedToAccept(item))) return false;
         // Do not haul a stack out of the same network and immediately send
         // it back. This also covers linked output ports and shared warehouses.
         if (item.Spawned && item.Map == Map)
         {
             var parent = item.GetSlotGroup()?.parent;
             if (parent is Building_MassStorageUnit source && Links.Any(l => l.Store == source)) return false;
-            if (parent is Building_StorageUnitIOBase port && Links.Any(l => l.Store == port.BoundStorageUnit)) return false;
+            if (parent is Building_StorageUnitIOBase port && Links.Any(l => l.Depot == port.BoundStorageUnit)) return false;
             if (item.Position.GetEdifice(Map) is Building_MassStorageUnit edifice && Links.Any(l => l.Store == edifice)) return false;
         }
         return true;
@@ -116,15 +116,15 @@ public sealed partial class Wagon
             foreach (var link in Links)
             {
                 if (!link.Sends || !Valid(link) || link.LimitSend && !link.SendFilter.Allows(item) ||
-                    !link.Store.CanReceiveThing(item) || StockReservations.Busy(Map, item)) continue;
+                    !link.Depot.CanReceiveThing(item) || StockReservations.Busy(Map, item)) continue;
                 var source = item.Position;
                 var part = item.SplitOff(quantity);
                 if (part == item && part.Spawned) part.DeSpawn();
                 // HandleNewItem is the same intake used by the storage port.
                 // The capacity/filters and reservations were checked on this
                 // map tick. Never discard an unaccepted remainder.
-                link.Store.HandleNewItem(part);
-                if (part.Destroyed || part.Spawned && link.Store.StoredItems.Contains(part))
+                link.Depot.HandleNewItem(part);
+                if (part.Destroyed || part.Spawned && link.Depot.StoredItems.Contains(part))
                 {
                     Tank.ConsumeFuel(.25f);
                     NextTransfer = now + Interval;

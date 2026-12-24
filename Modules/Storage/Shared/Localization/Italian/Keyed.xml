@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Espulso {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Mostra oggetti corrispondenti</RFE_Stock_Details>
   <RFE_Stock_Durability>Stato</RFE_Stock_Durability>
+  <RFE_InArchive>Nel deposito d'archivio: {0}. I coloni possono usare questi oggetti solo quando una porta li fa uscire.</RFE_InArchive>
 </LanguageData>

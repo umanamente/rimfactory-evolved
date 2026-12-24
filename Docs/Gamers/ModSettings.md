@@ -9,12 +9,12 @@ Open **Options**, then **Mod options**, and choose RimFactory Evolved. Changes t
 | PRF Lite Mode | Disables machines and keeps logistics and storage |
 | Toggle the Advanced IO CanReach Patch | Lets colonists use stored items through an [advanced I/O port](Devices/Storage/Ports/PRF_IOPort_II.md) even when the way to the storage unit is blocked. It is off by default |
 | Fuzzy item search | Shows similar names when no item matches the search exactly |
-| Include cold storage in the colony wealth calculation | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as colony wealth |
 | Auto place cable with conveyor belt | Places a cable while you build surface belts |
 | Count items on belts | Counts items on [belts](Devices/Logistics/Conveyors/README.md) as stock in **Do until you have X** bills, in the resource list and in machine limits without a zone. Bills that count a single storage area ignore belts. It is on by default |
+| Count archived items | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as stock in the resource list and in machine limits without a zone. **Do until you have X** bills count them in any case. It is on by default |
 | Device warnings | Chooses how each kind of problem is shown |
 
-More wealth makes raids stronger. Keep that in mind before you exclude or include archived items.
+Archived items always count as colony wealth, and more wealth makes raids stronger. No setting changes that.
 
 ## Options that need a restart
 
