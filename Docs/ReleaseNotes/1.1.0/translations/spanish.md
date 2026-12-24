@@ -12,13 +12,13 @@ Los brazos pueden mantener abastecida una máquina y las cintas pueden cruzar un
 
 ### Lo más destacado
 
-**Reserva junto a la máquina**
+**Reserva junto a la máquina**\
 Un brazo de transferencia puede reponer objetos en su salida hasta la cantidad que elijas de cada uno y luego parar. Por ejemplo, mantiene 20 unidades de un ingrediente junto a una máquina. Elige «Mantener reserva» en «Ajustes del brazo», o «Por lotes» para mover una cantidad concreta cada vez. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Cintas que salvan obstáculos**
+**Cintas que salvan obstáculos**\
 Arrastra una cinta a través de un muro, o por debajo de una máquina o de otra cinta, hasta una casilla libre. El juego planifica la cinta transportadora de pared o el túnel. Si hay roca natural, excávala antes. Después de un túnel, conecta el siguiente tramo a la red eléctrica. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**El almacén espera tu decisión**
+**El almacén espera tu decisión**\
 Si mandas desmontar, empaquetar o mover un almacén, ahora no se hace hasta que esté vacío. Pasa el ratón por la señal de pausa que tiene encima y elige: esperar, descargar los objetos alrededor o destruirlos. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Más novedades

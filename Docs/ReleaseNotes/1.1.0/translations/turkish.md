@@ -12,13 +12,13 @@ Kollar makinelerin stokunu tamamlayabiliyor, bantlar da bitmiş bir üssün içi
 
 ### Öne çıkanlar
 
-**Makinenin yanında stok**
+**Makinenin yanında stok**\
 Aktarma kolu (transfer arm), çıkışındaki her eşyayı seçtiğiniz sayıya tamamlayıp durabiliyor. Örneğin bir makinenin yanında bir malzemeden hep 20 tane bulunduruyor. Bunun için “Arm settings” penceresinde “Keep stocked” seçeneğini seçin. Her seferinde belirli sayıda eşya taşıtmak isterseniz “Batches” seçeneğini kullanın. [Devamını oku](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Engelleri aşan bantlar**
+**Engelleri aşan bantlar**\
 Bandı bir duvarın içinden, bir makinenin ya da başka bir bandın altından geçirip boş bir hücreye sürükleyin. Duvar bandını veya tüneli oyun planlar. Önce doğal kayayı kazın, tünelden sonraki hattı da elektriğe bağlayın. [Devamını oku](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Depolar sizin seçiminizi bekliyor**
+**Depolar sizin seçiminizi bekliyor**\
 Bir depoyu sökme, paketleme veya taşıma işi artık depo boşalana kadar bekliyor. Fareyle deponun üstündeki duraklatma işaretinin üzerine gelin. Beklemeyi, eşyaları deponun çevresine boşaltmayı ya da yok etmeyi seçebilirsiniz. [Devamını oku](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Diğer yenilikler

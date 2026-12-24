@@ -12,13 +12,13 @@ Les bras peuvent garder une machine approvisionnée, et les convoyeurs peuvent t
 
 ### Points forts
 
-**Une réserve près de la machine**
+**Une réserve près de la machine**\
 Un bras de transfert peut réapprovisionner sa sortie jusqu'au nombre choisi de chaque objet, puis s'arrêter. Par exemple, il garde 20 unités d'un ingrédient près d'une machine. Choisissez « Garder en réserve » dans « Réglages du bras », ou « Par lots » pour déplacer un nombre choisi à la fois. [Lire la suite](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Des convoyeurs qui passent les obstacles**
+**Des convoyeurs qui passent les obstacles**\
 Tracez un convoyeur à travers un mur, ou sous une machine ou un autre convoyeur, jusqu'à une case libre. Le jeu place les plans du convoyeur mural ou du tunnel. Minez d'abord la roche naturelle, et raccordez au courant la ligne à la sortie d'un tunnel. [Lire la suite](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Le stockage attend votre choix**
+**Le stockage attend votre choix**\
 Une unité de stockage n'est plus démontée, désinstallée ou déplacée avant d'être vide. Passez la souris sur le symbole de pause au-dessus d'elle pour choisir : attendre, déposer les objets autour ou les détruire. [Lire la suite](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Autres nouveautés

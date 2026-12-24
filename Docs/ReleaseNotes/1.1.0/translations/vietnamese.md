@@ -12,13 +12,13 @@ Tay chuyển hàng có thể giữ cho máy luôn đủ hàng, còn băng chuy�
 
 ### Nổi bật
 
-**Luôn có sẵn hàng cạnh máy**
+**Luôn có sẵn hàng cạnh máy**\
 Với từng loại vật phẩm, tay chuyển hàng (transfer arm) có thể bù hàng ở đầu ra cho đủ số lượng bạn chọn rồi dừng. Ví dụ, nó giữ sẵn 20 nguyên liệu cùng loại cạnh máy. Chọn "Keep stocked" trong "Arm settings", hoặc "Batches" để mỗi lần chuyển một số lượng đã chọn. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Băng chuyền vượt vật cản**
+**Băng chuyền vượt vật cản**\
 Kéo băng chuyền (conveyor belt) xuyên qua tường, hoặc bên dưới máy hay băng chuyền khác, đến một ô trống. Game sẽ tự đặt bản thiết kế băng chuyền trong tường (wall belt) hoặc băng chuyền ngầm (underground belt). Nếu vướng đá tự nhiên thì hãy đào trước, và nhớ nối điện cho đoạn băng chuyền phía sau đoạn ngầm. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Kho chờ bạn chọn**
+**Kho chờ bạn chọn**\
 Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đến khi kho trống. Trỏ chuột vào biểu tượng tạm dừng phía trên kho để chọn chờ tiếp, dỡ đồ ra xung quanh hoặc hủy đồ. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Điểm mới khác

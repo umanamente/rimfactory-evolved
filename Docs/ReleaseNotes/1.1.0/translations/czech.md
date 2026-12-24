@@ -12,13 +12,13 @@ Ramena umí udržovat zásobu u stroje a pásy projdou i hotovou základnou. Roz
 
 ### Hlavní novinky
 
-**Zásoba u stroje**
+**Zásoba u stroje**\
 Přenosové rameno (transfer arm) umí na svém výstupu doplnit každý předmět do zvoleného počtu a pak se zastaví. U stroje tak třeba udrží 20 kusů některé suroviny. V „Arm settings“ zvolte „Keep stocked“. Pokud má rameno přenášet vždy zvolený počet kusů najednou, zvolte „Batches“. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Pásy přes překážky**
+**Pásy přes překážky**\
 Táhněte pás (conveyor belt) skrz zeď nebo pod strojem či jiným pásem až na volné políčko. Hra sama naplánuje pás ve zdi (wall belt) nebo podzemní pás (underground belt). Přírodní skálu nejdřív vytěžte a úsek za podzemním pásem připojte k elektřině. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Sklad čeká na vaši volbu**
+**Sklad čeká na vaši volbu**\
 Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný. Najeďte myší na značku pauzy nad ním a vyberte, jestli chcete počkat, předměty vyložit kolem skladu, nebo je zničit. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Další novinky

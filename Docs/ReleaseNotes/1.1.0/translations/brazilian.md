@@ -12,13 +12,13 @@ Os braços podem manter uma máquina abastecida, e as esteiras podem atravessar 
 
 ### Destaques
 
-**Reserva ao lado da máquina**
+**Reserva ao lado da máquina**\
 Um braço de transferência pode reabastecer a saída até a quantidade escolhida de cada item e parar. Por exemplo, ele mantém 20 unidades de um ingrediente junto a uma máquina. Em “Ajustes do braço”, escolha “Manter reserva”, ou “Em lotes” para mover uma quantidade escolhida por vez. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Esteiras que passam por obstáculos**
+**Esteiras que passam por obstáculos**\
 Arraste uma esteira até uma célula livre, atravessando uma parede ou passando por baixo de uma máquina ou de outra esteira. O jogo planeja a esteira de parede ou o túnel. Rocha natural precisa ser minerada antes, e o trecho depois de um túnel precisa ser ligado à energia. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**O depósito espera sua escolha**
+**O depósito espera sua escolha**\
 Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio. Aponte para o sinal de pausa acima dele e escolha se quer esperar, descarregar os itens em volta ou destruí-los. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Outras novidades

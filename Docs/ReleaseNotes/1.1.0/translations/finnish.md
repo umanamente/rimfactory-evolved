@@ -12,13 +12,13 @@ Varret voivat pitää koneen varaston täynnä, ja hihnat voi vetää valmiin tu
 
 ### Tärkeimmät uutuudet
 
-**Varasto koneen vieressä**
+**Varasto koneen vieressä**\
 Siirtovarsi voi täydentää lähtöä, kunnes siinä on valittu määrä jokaista esinettä, ja pysähtyä sitten. Se pitää esimerkiksi 20 kappaletta raaka-ainetta koneen vieressä. Valitse ikkunassa ”Varren asetukset” tehtäväksi ”Pidä varasto”. Jos haluat siirtää valitun määrän kerralla, valitse ”Erissä”. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Hihnat esteiden ohi**
+**Hihnat esteiden ohi**\
 Vedä hihna seinän läpi tai koneen tai toisen hihnan ali vapaaseen ruutuun. Peli merkitsee seinäkuljetinhihnan tai tunnelin rakennettavaksi. Louhi luonnonkivi ensin, ja kytke tunnelin jälkeinen linja sähköverkkoon. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Varasto odottaa valintaasi**
+**Varasto odottaa valintaasi**\
 Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on tyhjä. Vie osoitin varaston yllä olevan taukomerkin päälle ja valitse, haluatko odottaa, siirtää esineet varaston ympärille vai tuhota ne. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Muuta uutta

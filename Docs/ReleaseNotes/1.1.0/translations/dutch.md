@@ -12,13 +12,13 @@ Armen kunnen de voorraad bij een machine op peil houden en banden kunnen dwars d
 
 ### Uitgelicht
 
-**Voorraad bij een machine**
+**Voorraad bij een machine**\
 Een overslagarm (transfer arm) kan zijn uitvoerplek aanvullen tot het aantal dat je per item kiest en stopt dan. Zo houdt hij bijvoorbeeld 20 stuks van een ingrediënt klaar bij een machine. Kies “Keep stocked” in “Arm settings”, of “Batches” om telkens een gekozen aantal te verplaatsen. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Banden door en onder obstakels**
+**Banden door en onder obstakels**\
 Sleep een transportband (conveyor belt) door een muur, of onder een machine of andere band door, naar een vrij vakje. Het spel plant de muurband of tunnel dan voor je in. Hak natuurlijke rots eerst weg en sluit de lijn achter een tunnel aan op stroom. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**Opslag wacht op je keuze**
+**Opslag wacht op je keuze**\
 Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als die leeg is. Ga met de muis naar het pauzeteken boven de eenheid en kies of je wacht, de items eromheen neerlegt of ze vernietigt. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### Ook nieuw

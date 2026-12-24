@@ -483,7 +483,7 @@ Arms do more.
 
 ### Highlights
 
-**Arm settings**
+**Arm settings**\\
 Open "Arm settings" to choose a job. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md)
 
 ### Also new

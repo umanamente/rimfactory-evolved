@@ -12,13 +12,13 @@ RimFactory Evolved 1.1.0
 
 ### 주요 변경 사항
 
-**기계 옆에 재고 유지**
+**기계 옆에 재고 유지**\
 물품 이송기가 출력 칸에 물품마다 정한 개수만큼 채우고 멈출 수 있습니다. 예를 들어 기계 옆에 재료 한 종류를 20개로 유지합니다. “이송기 설정”에서 “재고 유지”를 고르세요. 한 번에 정한 개수씩 옮기려면 “묶음으로”를 고르면 됩니다. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**장애물을 지나는 벨트**
+**장애물을 지나는 벨트**\
 벽을 통과하거나 기계 또는 다른 벨트 밑을 지나도록 빈 칸까지 벨트를 드래그하세요. 벽 벨트나 지하 벨트는 게임이 알아서 계획해 줍니다. 자연 암석은 먼저 채굴하고, 지하 벨트 뒤로 이어지는 라인은 전력에 연결하세요. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**선택을 기다리는 저장 장치**
+**선택을 기다리는 저장 장치**\
 저장 장치의 철거, 포장, 이동은 이제 장치가 빌 때까지 미뤄집니다. 장치 위의 일시정지 표시에 마우스를 올리면 계속 기다릴지, 물품을 주변에 내려놓을지, 파괴할지 고를 수 있습니다. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### 그 밖의 새 기능

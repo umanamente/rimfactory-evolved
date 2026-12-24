@@ -12,13 +12,13 @@ A karok készletet tarthatnak egy gép mellett, a szalagok pedig egy kész bázi
 
 ### Fő újdonságok
 
-**Készlet a gép mellett**
+**Készlet a gép mellett**\
 Az átrakókar (transfer arm) minden tárgyból a megadott darabszámig tudja feltölteni a kimenetét, aztán megáll. Például 20 darabot tart egy alapanyagból a gépnél. Ehhez válaszd az „Arm settings” ablakban a „Keep stocked” módot. Ha inkább azt szeretnéd, hogy egyszerre mindig megadott darabszámot vigyen, válaszd a „Batches” módot. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
 
-**Szalagok az akadályokon át**
+**Szalagok az akadályokon át**\
 Húzd a szalagot egy falon át, vagy egy gép, illetve egy másik szalag alatt egy szabad mezőig. A játék megtervezi a fali szalagot vagy az alagutat. A természetes sziklát előbb bányászd ki, az alagút utáni szakaszt pedig kösd rá az áramra. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
 
-**A raktár megvárja a döntésed**
+**A raktár megvárja a döntésed**\
 Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól megvárja, hogy a raktár kiürüljön. Vidd az egeret a raktár fölötti szünetjelre, és döntsd el, hogy vársz, kipakolod a tárgyakat a raktár köré, vagy megsemmisíted őket. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
 
 ### További újdonságok

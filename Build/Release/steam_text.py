@@ -14,7 +14,7 @@ def steam_text(markdown):
     stamp = STAMP.match(text)
     text = text[stamp.end() if stamp else 0:].split("\n" + INTERNAL)[0].replace(LEGEND, "")
     text = text.replace("> [!WARNING]\n> ", f"**{stamp['warning'] if stamp else 'Warning'}**\n")
-    text = re.sub(r"(?m)^ *> .*$", "", text)
+    text = re.sub(r"(?m)^ *> .*$", "", text).replace("\\\n", "\n")  # The backslash keeps a line break on GitHub.
     result, in_list = [], False
     for block in re.split(r"\n\s*\n", text.strip()):
         item = block.startswith("- ")
