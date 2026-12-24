@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Poistaa käytöstä työäänet ja tehosteet, kuten ruoanlaiton hiukkaset koneiden yläpuolella.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Poista varastojen oletussuodattimet käytöstä</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Laatikot ja muut varastorakennukset hyväksyvät oletuksena kaikki tavarat.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Säilytä tavarat varastoa purettaessa</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Kun tämä on päällä, digitaalisen, arkisto- tai jäähdytetyn varaston tavarat putoavat maahan, kun varasto puretaan. Muuten ne tuhoutuvat.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Tyhjennä varastot ennen purkamista</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Kun määräät digitaalisen, arkisto- tai jäähdytetyn varaston purettavaksi tai pakattavaksi, sen sisältö siirretään vähitellen ympärille. Kun asetus on pois päältä, varasto odottaa ja kysyy, mitä sisällölle tehdään.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Muuta digitaalisen varaston kapasiteettia</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Valitse ruutu, niin voit säätää kapasiteettia oikealla olevalla liukusäätimellä.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Muuta reseptien kantamaa</PRF.Settings.recipeDB.Label>

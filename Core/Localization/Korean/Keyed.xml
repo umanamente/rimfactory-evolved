@@ -205,8 +205,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>기본 저장 필터 끄기</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>상자와 그 밖의 저장 건물이 기본적으로 모든 물품을 받습니다.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>저장 장치를 철거할 때 물품 보존</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>켜면 디지털, 아카이브, 냉장 저장 장치를 철거할 때 물품이 바닥에 떨어집니다. 끄면 물품이 파괴됩니다.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>철거 전에 저장 장치 비우기</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>디지털, 아카이브, 냉장 저장 장치의 철거나 포장을 지시하면 내용물을 주변에 조금씩 꺼내 놓습니다. 끄면 저장 장치가 기다리면서 어떻게 할지 묻습니다.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>디지털 저장 장치 용량 변경</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>체크하면 오른쪽 슬라이더로 용량을 정할 수 있습니다.</PRF.Settings.DsuLimit.Desc>

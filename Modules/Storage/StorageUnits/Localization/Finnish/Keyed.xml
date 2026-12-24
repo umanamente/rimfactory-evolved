@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Palauta</RFE_DisplayReset>
   <RFE_DisplayCopied>Varaston ulkoasu kopioitu.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Liitä värit ja tehosteet samantyyppisestä varastosta. Suodattimet ja sisältö eivät muutu.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>sisällä on vielä {0} pinoa</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Purkaminen odottaa. Sisällä {0} pinoa.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Pakkaaminen odottaa. Sisällä {0} pinoa.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Odota, kunnes tyhjä</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Ei ota uutta vastaan. Portit voivat viedä loput.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Tyhjennä ympärille</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Laskee tavarat maahan vähitellen.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Etsitään vapaita ruutuja…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Ulottuu noin {0} ruudun päähän</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} katon alla</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} ulkona, voivat rapistua</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Ei tilaa {0} pinolle. Ne jäävät sisälle.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Tuhoa sisältö</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Kysyy vielä kerran.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Tuhotaanko {0} pinoa? Tätä ei voi perua.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Tuhoa kaikki</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Sen jälkeen varasto puretaan.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Sen jälkeen varasto pakataan.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Takaisin</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Mikään ei muutu.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Peru purkaminen</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Peru pakkaaminen</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Säilyttää varaston ja sen sisällön.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Tyhjennetään ympärille</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>{0} pinoa jäljellä</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Lopeta tyhjennys</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Jo ulkona olevat tavarat jäävät sinne.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Tuhotaan sisältöä</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Lopeta tuhoaminen</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Loput tavarat jäävät sisälle.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Varasto ei ole tyhjä: {0} pinoa</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Varastoa tyhjennetään: {0} pinoa</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Nämä varastot on määrätty purettaviksi tai pakattaviksi, mutta niissä on vielä tavaraa. Napsauta ja valitse, mitä sille tehdään.</RFE_Clearing_AlertDesc>
 </LanguageData>

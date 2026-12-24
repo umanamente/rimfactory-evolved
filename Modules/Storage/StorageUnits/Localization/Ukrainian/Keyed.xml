@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Скинути</RFE_DisplayReset>
   <RFE_DisplayCopied>Вигляд сховища скопійовано.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Вставляє кольори й ефекти сховища того самого типу. Фільтри та вміст не змінюються.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>усередині лишилися предмети, стосів: {0}</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Розбирання призупинено. Стосів усередині: {0}.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Пакування призупинено. Стосів усередині: {0}.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Чекати, доки спорожніє</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Нового не приймає. Решту можуть забрати порти.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Викласти навколо</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Предмети поступово опиняться на землі.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Пошук вільних клітинок…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Займе приблизно {0} клітинок навколо</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>Під дахом: {0}</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>Просто неба: {0}, можуть зіпсуватися</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Бракує місця, стосів: {0}. Вони лишаться всередині.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Знищити вміст</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Потрібне підтвердження.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Знищити все, стосів: {0}? Це не можна скасувати.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Знищити все</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Після цього сховище розберуть.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Після цього сховище запакують.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Назад</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Нічого не зміниться.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Скасувати розбирання</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Скасувати пакування</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Сховище та предмети залишаться.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Предмети викладаються навколо</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>Залишилося стосів: {0}</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Зупинити</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Уже викладені предмети лишаться зовні.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Вміст знищується</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Зупинити</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Решта предметів залишиться всередині.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Сховище не порожнє, стосів: {0}</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Сховище звільняється, стосів: {0}</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Ці сховища треба розібрати або запакувати, але всередині ще є предмети. Натисніть, щоб вибрати, що з ними робити.</RFE_Clearing_AlertDesc>
 </LanguageData>

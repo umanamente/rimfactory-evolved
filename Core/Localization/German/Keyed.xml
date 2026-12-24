@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Deaktiviert Arbeitsgeräusche und Effekte wie die Essenspartikel über den Maschinen.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Standardfilter für Lager deaktivieren</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Kisten und andere Lagergebäude nehmen standardmäßig alle Gegenstände an.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Gegenstände beim Abbau von Lagern behalten</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Wenn aktiviert, fallen die gelagerten Gegenstände beim Abbau eines Digital-, Archiv- oder gekühlten Lagers auf den Boden. Standardmäßig werden sie zerstört.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Lager vor dem Abbau ausräumen</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Wenn ein Digital-, Archiv- oder gekühltes Lager abgebaut oder verpackt werden soll, wird sein Inhalt nach und nach rundherum abgelegt. Ist die Option aus, wartet das Lager und fragt, was damit geschehen soll.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Kapazität des Digitallagers ändern</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Aktivieren, um die Kapazität mit dem Schieberegler rechts festzulegen.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Rezeptreichweite ändern</PRF.Settings.recipeDB.Label>

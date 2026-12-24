@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Zurücksetzen</RFE_DisplayReset>
   <RFE_DisplayCopied>Lageraussehen kopiert.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Farben und Effekte von einem Lager desselben Typs einfügen. Filter und Inhalt bleiben unverändert.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>noch {0} Stapel im Lager</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Abbau angehalten. {0} Stapel im Lager.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Verpacken angehalten. {0} Stapel im Lager.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Warten, bis es leer ist</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Nimmt nichts Neues an. Ports können den Rest abholen.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Rundherum ablegen</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Legt die Gegenstände nach und nach auf den Boden.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Freie Felder werden gesucht…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Reicht etwa {0} Felder weit</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} unter einem Dach</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} im Freien, können verfallen</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Kein Platz für {0} Stapel. Sie bleiben im Lager.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Inhalt zerstören</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Fragt noch einmal nach.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>{0} Stapel zerstören? Das lässt sich nicht rückgängig machen.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Alles zerstören</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Danach wird das Lager abgebaut.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Danach wird das Lager verpackt.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Zurück</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Es ändert sich nichts.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Abbau abbrechen</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Verpacken abbrechen</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Lager und Inhalt bleiben erhalten.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Inhalt wird abgelegt</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>Noch {0} Stapel</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Ablegen beenden</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Was schon draußen liegt, bleibt dort.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Inhalt wird zerstört</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Zerstören beenden</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Was übrig ist, bleibt im Lager.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Lager nicht leer: {0} Stapel</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Lager wird ausgeräumt: {0} Stapel</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Diese Lager sollen abgebaut oder verpackt werden, enthalten aber noch Gegenstände. Klicke, um zu wählen, was damit geschieht.</RFE_Clearing_AlertDesc>
 </LanguageData>
