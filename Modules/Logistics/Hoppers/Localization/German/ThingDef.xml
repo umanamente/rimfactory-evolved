@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_SmartHopper.label>smarter Trichter</PRF_SmartHopper.label>
-  <PRF_SmartHopper.description>Ein smarter Trichter, der Gegenstände in seinem Eingabebereich (weiße Zellen) sammelt. Er lässt sich auf Lagerzonen beschränken. Er nimmt auch Gegenstände von benachbarten Förderbändern, gibt sie aber nicht weiter. Mit dem Trichter des Nährpastenspenders hat er nichts zu tun und funktioniert nicht mit ihm.</PRF_SmartHopper.description>
+  <PRF_SmartHopper.description>Ein smarter Trichter, der Gegenstände in seinem Eingabebereich (weiße Zellen) sammelt. Er lässt sich auf Lagerzonen beschränken. Er nimmt auch Gegenstände von benachbarten Förderbändern, gibt sie aber nicht weiter. Ein Nährpastenspender daneben verwendet die Nahrung, die auf ihm liegt.</PRF_SmartHopper.description>
 </LanguageData>

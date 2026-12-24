@@ -2,6 +2,6 @@
 <LanguageData>
 
   <PRF_SmartHopper.label>智慧進料口</PRF_SmartHopper.label>
-  <PRF_SmartHopper.description>智慧進料口會收集輸入範圍（白色格子）內的物品。可以設定為只從儲存區收集。它不會把物品推到別處，只負責收集，也會從附近的輸送帶上取貨。此設備與營養膏合成機的儲料槽無關，不能與營養膏合成機搭配使用。</PRF_SmartHopper.description>
+  <PRF_SmartHopper.description>智慧進料口會收集輸入範圍（白色格子）內的物品。可以設定為只從儲存區收集。它不會把物品推到別處，只負責收集，也會從附近的輸送帶上取貨。相鄰的營養膏合成機可以取用其上的食物。</PRF_SmartHopper.description>
 
 </LanguageData>

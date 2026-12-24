@@ -3069,7 +3069,7 @@
     "defName": "PRF_SmartHopper",
     "type": "ThingDef",
     "label": "smart hopper",
-    "description": "An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. This device is unrelated to a nutrient dispenser hopper and does not interface with a nutrient dispenser.",
+    "description": "An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. A nutrient paste dispenser next to it uses the food on it.",
     "module": "Modules/Logistics/Hoppers",
     "menu": "Industrial",
     "group": null,

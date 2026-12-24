@@ -2,4 +2,4 @@
 <LanguageData>
     
     <PRF_SmartHopper.label>스마트 흡입기</PRF_SmartHopper.label>
-    <PRF_SmartHopper.description>입력 범위(흰색 칸) 안의 물품을 모으는 똑똑한 흡입기입니다. 저장구역의 물품만 모으도록 바꿀 수 있습니다. 물품을 다른 곳으로 밀어내지는 않고 모으기만 하며, 가까운 벨트에서도 가져옵니다. 이 장치는 영양죽 투입구와 관계가 없으며 영양죽 배급기와 함께 작동하지 않습니다.</PRF_SmartHopper.description></LanguageData>
+    <PRF_SmartHopper.description>입력 범위(흰색 칸) 안의 물품을 모으는 똑똑한 흡입기입니다. 저장구역의 물품만 모으도록 바꿀 수 있습니다. 물품을 다른 곳으로 밀어내지는 않고 모으기만 하며, 가까운 벨트에서도 가져옵니다. 바로 옆의 영양죽 배급기는 이 위에 놓인 음식을 사용합니다.</PRF_SmartHopper.description></LanguageData>
