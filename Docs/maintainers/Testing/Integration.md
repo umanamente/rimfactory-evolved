@@ -227,6 +227,13 @@ enclosed with the port, and selection of the accessible port when another linked
 port is sealed off. A successful job must reserve the actual stack and return it
 intact after cancellation.
 
+The test then lets hungry colonists eat meals from a storage unit behind walls and
+from an open one, with the mode on and off. The game searches for the food and runs
+the job. The nearest port can be walled in or belong to another unit. An unpowered,
+occupied or forbidden port must not give access. Meals are counted after each case.
+Add `-ports-case=<group>` to run only `reach`, `food`, `near` or `denied`, or several
+of them separated by commas. `ports-jobs.txt` in the profile records jobs and deliveries.
+
 ### Storage repair menu
 
 Use a fresh quick-test profile and `-rfe-storage-menu-test` in place of
