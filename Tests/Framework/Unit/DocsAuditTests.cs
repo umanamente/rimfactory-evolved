@@ -122,8 +122,10 @@ public sealed class DocsAuditTests : IDisposable
     {
         File.Delete(Path.Combine(root, Article));
         Write("Docs/Orphan.md", "# Orphan");
+        Write("Docs/ReleaseNotes/Orphan.md", "# Orphan");
+        Write("Docs/ReleaseNotes/1.2.0/translations/german.md", "## Neues");
         Assert.Contains("Crate: no device article.", Errors());
-        Assert.Contains("Docs/Orphan.md: not reachable from Docs/README.md.", Errors());
+        Assert.Equal(["Docs/Orphan.md", "Docs/ReleaseNotes/Orphan.md"], Errors().Where(e => e.Contains("not reachable")).Select(e => e.Split(':')[0]));
     }
 
     private List<string> Errors() => DocsAudit.Check(root, DeviceCatalog.Read(root));

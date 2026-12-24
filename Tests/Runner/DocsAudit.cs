@@ -209,7 +209,8 @@ internal static class DocsAudit
         while (next.TryPop(out var page))
             if (reached.Add(page))
                 foreach (var target in graph.GetValueOrDefault(page, [])) next.Push(target);
-        foreach (var page in graph.Keys.Where(p => p.StartsWith("Docs/", StringComparison.Ordinal) && !reached.Contains(p)))
+        // A program adds the folders of the releases, so no page has to list them.
+        foreach (var page in graph.Keys.Where(p => Regex.IsMatch(p, "^Docs/(?!ReleaseNotes/.+/)") && !reached.Contains(p)))
             errors.Add($"{page}: not reachable from Docs/README.md.");
     }
 

@@ -33,7 +33,7 @@ class Versions(unittest.TestCase):
 
     def test_notes_list_only_changes_of_the_mod(self):
         notes = release.plan("1.0.0", ["fix(ui): close the window", "docs: x", "feat: add a crane"])[1]
-        self.assertEqual(notes, "New:\n- Add a crane\n\nFixed and improved:\n- Close the window")
+        self.assertEqual(notes, "### New\n\n- Add a crane\n\n### Fixed and improved\n\n- Close the window")
 
 
 class Files(unittest.TestCase):
@@ -49,8 +49,8 @@ class Files(unittest.TestCase):
                 self.assertIn(line % b"7.8.9", (folder / name).read_bytes())
 
     def test_steam_receives_only_files_and_notes(self):
-        item = release.steam("/tmp/mod", 'Fix "quotes" \\ and lines\n- b')
-        self.assertIn("\"changenote\" \"Fix 'quotes' / and lines\n- b\"", item)
+        item = release.steam("/tmp/mod", 'Fix "quotes" \\ and 5" lines\n- b')
+        self.assertIn('"changenote" "Fix “quotes” / and 5\' lines\n- b"', item)
         for key in ("visibility", "title", "description", "previewfile"):
             self.assertNotIn(f'"{key}"', item)
 
