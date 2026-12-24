@@ -18,6 +18,7 @@
 | Rebuilding during a pause | [PauseCacheQueue](../../../Core/Runtime/Caching/PauseCacheQueue.cs) | Time per frame, never changes the simulation |
 | Range shapes | [GeometryCache](../../../Core/Runtime/Caching/GeometryCache.cs) | One copy for each shape |
 | Stack lookup | [StorageStackIndex](../../../Modules/Storage/Shared/Code/Logic/StorageStackIndex.cs) | Avoids scanning a full storage unit |
+| Archived items | [StoredContents](../../../Modules/Storage/StorageUnits/Code/Logic/StoredContents.cs) | Visits only the items that are due in this tick. Measure it with case 5 of the machine regressions |
 | Crop lookup | [DroneFieldIndex](../../../Modules/Drones/Code/Logic/DroneFieldIndex.cs) | Shared by stations, revised after changes |
 | Belt drawing | [TransitBatch](../../../Modules/Logistics/Shared/Code/Rendering/TransitBatch.cs) | Uploads after a change, not each frame |
 | Conditional Harmony patches | [ConditionalPatchHelper](../../../Core/Bootstrap/ConditionalPatchHelper.cs) | No patch cost without the related building |

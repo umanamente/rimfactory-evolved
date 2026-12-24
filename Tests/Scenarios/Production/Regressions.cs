@@ -88,6 +88,8 @@ public sealed partial class MachineTests
                     case 740: Batches(); break;
                     case 2: ArchiveStock(); break;
                     case 3: PortsOnAnotherMap(); break;
+                    case 4: ArchiveContents(); break;
+                    case 5: ArchiveTiming(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();
