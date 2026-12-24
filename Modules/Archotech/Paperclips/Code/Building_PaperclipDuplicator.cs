@@ -14,6 +14,7 @@ namespace ProjectRimFactory.Industry
         private long paperclipCount;
         private int lastTick = Find.TickManager.TicksGame;
         public Building_MassStorageUnit BoundStorageUnit;
+        internal bool ReachesStorage => PortLinks.Reaches(this, BoundStorageUnit);
         public long PaperclipsActual
         {
             get
@@ -59,7 +60,11 @@ namespace ProjectRimFactory.Industry
                 builder.AppendLine(str);
             }
             builder.AppendLine("PaperclipsInDuplicator".Translate(PaperclipsActual.ToString()));
-            if (BoundStorageUnit != null)
+            if (BoundStorageUnit is { Destroyed: false } && !ReachesStorage)
+            {
+                builder.AppendLine("RFE_Duplicator_Far".Translate());
+            }
+            else if (ReachesStorage)
             {
                 builder.AppendLine("PaperclipsInStorageUnit".Translate(BoundStorageUnit.StoredItems.Where(t => t.def == PRFDefOf.Paperclip).Sum(t => t.stackCount)));
             }

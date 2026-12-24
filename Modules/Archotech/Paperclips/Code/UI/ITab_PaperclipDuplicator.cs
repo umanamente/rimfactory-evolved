@@ -54,9 +54,14 @@ namespace ProjectRimFactory.Industry.UI
 
         private void HandleDepositWithdrawRequest()
         {
-            if (SelBuilding.BoundStorageUnit == null)
+            if (SelBuilding.BoundStorageUnit is null or { Destroyed: true })
             {
                 Messages.Message("PRFNoBoundStorageUnit".Translate(), MessageTypeDefOf.RejectInput);
+                return;
+            }
+            if (!SelBuilding.ReachesStorage)
+            {
+                Messages.Message("RFE_Duplicator_Far".Translate(), MessageTypeDefOf.RejectInput);
                 return;
             }
             if (!SelBuilding.BoundStorageUnit.CanReceiveIO)

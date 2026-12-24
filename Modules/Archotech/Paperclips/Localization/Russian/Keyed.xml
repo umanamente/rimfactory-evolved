@@ -11,6 +11,7 @@
   <SetPaperclipProductionPerSecond_Desc>Изменить количество EMC, производимое в секунду.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>Копии</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC в дубликаторе: {0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>Склад слишком далеко. Дубликатор не может до него дотянуться.</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>Недостаточно EMC.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>Внесено EMC: {0}</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>Снято EMC: {0}</SuccessfullyWithdrawnPaperclips></LanguageData>

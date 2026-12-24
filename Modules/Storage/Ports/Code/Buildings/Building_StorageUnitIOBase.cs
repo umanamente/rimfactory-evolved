@@ -23,8 +23,15 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     private StorageSettings blocked;
     // The conditional hauling patches may still be inactive when the first
     // storage unit on this map is only a blueprint.
-    bool IHaulDestination.HaulDestinationEnabled => waitingFor == null && HaulDestinationEnabled;
+    bool IHaulDestination.HaulDestinationEnabled => !Closed && HaulDestinationEnabled;
     public ILinkableStorageParent boundStorageUnit => linkedStorageParentBuilding as ILinkableStorageParent;
+    /// <summary>The linked unit if the port can reach it now. Every transfer uses this one.</summary>
+    internal ILinkableStorageParent ReachableStorage =>
+        PortLinks.Reaches(this, linkedStorageParentBuilding) ? boundStorageUnit : null;
+    /// <summary>The unit is on another map or not placed. The link works again when both are on one map.</summary>
+    internal bool Asleep => Spawned && linkedStorageParentBuilding != null && ReachableStorage == null;
+    // Colonists must not bring items to a port that cannot send them on.
+    private bool Closed => waitingFor != null || IOMode == StorageIOMode.Input && Asleep;
     private StorageSettings outputStoreSettings;
     private OutputSettings outputSettings;
 
@@ -42,7 +49,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     {
         base.DrawGUIOverlay();
         if (!PowerTrader.PowerOn) return;
-        var issue = linkedStorageParentBuilding?.Map != Map || boundStorageUnit?.CanReceiveIO != true
+        var issue = ReachableStorage?.CanReceiveIO != true
             ? MachineIssue.Link : MachineIssue.None;
         if (issue == MachineIssue.None && pickupWait.Draw(this)) return;
         var waiting = IOMode == StorageIOMode.Input ? refusedInput : QueuedDelivery;
@@ -107,7 +114,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     {
         get
         {
-            if (waitingFor != null) return true;
+            if (Closed) return true;
             if (IOMode != StorageIOMode.Output || !OutputSettings.UseMax) return false;
             //Only get currentItem if needed
             var currentItem = WorkPosition.GetFirstItem(Map);
@@ -133,6 +140,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     public override string GetInspectString()
     {
         if (waitingFor != null) return base.GetInspectString() + "\n" + PortWindow.T("Waiting");
+        if (Asleep) return base.GetInspectString() + "\n" + PortWindow.T("Far");
         if (OutputSettings.UseMin && OutputSettings.UseMax) 
             return base.GetInspectString() + "\n" + "IOPort_Minimum".Translate(OutputSettings.Min) + "\n" + "IOPort_Maximum".Translate(OutputSettings.Max);
         if (OutputSettings.UseMin && !OutputSettings.UseMax) 
@@ -157,17 +165,9 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         PowerTrader = GetComp<CompPowerTrader>();
         display = PortDisplay.For(def);
 
-        //Issues occurs if the boundStorageUnit spawns after this... Needs a check form the other way
-        if (boundStorageUnit?.Map != map && (linkedStorageParentBuilding?.Spawned ?? false))
-        {
-            BoundStorageUnit = null;
-        }
-        
-        // Unlink on destroyed linkedStorageParentBuilding when placing the Gravship
-        if ((linkedStorageParentBuilding?.Destroyed ?? false) && GravshipTransfer.Landing)
-        {
-            BoundStorageUnit = null;
-        }
+        // The unit can be on another map. The link then sleeps and wakes up when both are together again.
+        if (linkedStorageParentBuilding is { Destroyed: true }) BoundStorageUnit = null;
+        else boundStorageUnit?.RegisterPort(this);
 
         def.building.groupingLabel = LabelCapNoCount;
     }
@@ -196,7 +196,25 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         display?.Release();
         display = null;
         base.DeSpawn(destroyMode);
-        boundStorageUnit?.DeregisterPort(this);
+    }
+
+    // A packed port keeps its link. Only a port that is gone for good leaves the storage unit.
+    public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
+    {
+        base.Destroy(mode);
+        if (Destroyed) boundStorageUnit?.DeregisterPort(this);
+    }
+
+    public override void Notify_MyMapRemoved()
+    {
+        base.Notify_MyMapRemoved();
+        if (Destroyed) boundStorageUnit?.DeregisterPort(this);
+    }
+
+    internal void StorageLost()
+    {
+        linkedStorageParentBuilding = null;
+        RefreshStoreSettings();
     }
 
     protected override void DrawAt(Vector3 drawLoc, bool flip = false)
@@ -215,12 +233,12 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
             drawLoc.y = AltitudeLayer.ItemImportant.AltitudeFor(1);
         base.DrawAt(drawLoc, flip);
         display.Draw(drawLoc, Rotation, transfer, item, sprite,
-            linkedStorageParentBuilding?.Map == Map ? linkedStorageParentBuilding : null);
+            ReachableStorage as Building);
     }
 
     private void RefreshInputWithLift()
     {
-        var item = Spawned && PowerTrader.PowerOn && boundStorageUnit != null
+        var item = ReachableStorage != null && PowerTrader.PowerOn
             ? Position.GetFirstItem(Map) : null;
         // A merge can consume the entire stack. Resolve its graphic before that happens.
         var sprite = item != null && display != null ? PortSprite.Capture(item) : default;
@@ -286,7 +304,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         refreshingOutput = true;
         try
         {
-            bool observe = display != null && PowerTrader.PowerOn && boundStorageUnit != null;
+            bool observe = display != null && PowerTrader.PowerOn && ReachableStorage != null;
             var before = observe ? WorkPosition.GetFirstItem(Map) : null;
             int count = before?.stackCount ?? 0;
             RefreshOutput();
@@ -302,7 +320,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
 
     private void RefreshStoreSettings()
     {
-        if (waitingFor != null)
+        if (Closed)
         {
             settings = blocked ??= new StorageSettings(this);
         }
@@ -328,17 +346,17 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     protected virtual void RefreshInput()
     {
         pickupWait = default;
-        if (!PowerTrader.PowerOn || Mode != StorageIOMode.Input || boundStorageUnit == null) return;
+        if (!PowerTrader.PowerOn || Mode != StorageIOMode.Input || ReachableStorage is not { } storage) return;
         foreach (var item in WorkPosition.GetThingList(Map))
         {
-            if (item.def.category != ThingCategory.Item || !boundStorageUnit.CanReceiveThing(item)) continue;
+            if (item.def.category != ThingCategory.Item || !storage.CanReceiveThing(item)) continue;
             if (StockReservations.Busy(Map, item))
             {
                 pickupWait.Skipped(item);
                 continue;
             }
             pickupWait = default;
-            boundStorageUnit.HandleNewItem(item);
+            storage.HandleNewItem(item);
             return;
         }
     }
@@ -415,7 +433,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         pickupWait = default;
         if (!PowerTrader.PowerOn || GravshipTransfer.Landing || GravshipTransfer.Departing) return;
         var currentItem = WorkPosition.GetFirstItem(Map);
-        if (boundStorageUnit is not { CanReceiveIO: true }) return;
+        if (ReachableStorage is not { CanReceiveIO: true }) return;
         if (currentItem != null && StockReservations.Busy(Map, currentItem))
         {
             pickupWait.Skipped(currentItem);
@@ -530,7 +548,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
 
     public virtual bool OutputItem(Thing thing)
     {
-        if (boundStorageUnit?.CanReceiveIO != true) return false;
+        if (ReachableStorage?.CanReceiveIO != true) return false;
         return StorageOutputUtil.TryEject(thing, WorkPosition, Map, pos =>
         {
             if (pos == WorkPosition && settings.AllowedToAccept(thing) && OutputSettings.SatisfiesMin(thing.stackCount))

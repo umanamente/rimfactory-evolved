@@ -17,7 +17,7 @@ namespace ProjectRimFactory.Storage
     {
         private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
 
-        private List<Building_StorageUnitIOBase> ports = [];
+        private readonly PortLinks ports;
 
         public override void Notify_ThingSelected()
         {
@@ -118,6 +118,8 @@ namespace ProjectRimFactory.Storage
 
         public bool AdvancedIOAllowed => true;
 
+        protected Building_MassStorageUnit() => ports = new PortLinks(this);
+
         public void DeregisterPort(Building_StorageUnitIOBase port)
         {
             ports.Remove(port);
@@ -209,7 +211,7 @@ namespace ProjectRimFactory.Storage
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_Collections.Look(ref ports, "ports", LookMode.Reference);
+            ports.ExposeData();
             Scribe_Values.Look(ref uniqueName, "uniqueName");
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
         }
@@ -253,6 +255,18 @@ namespace ProjectRimFactory.Storage
             ConditionalPatchHelper.Deregister(this);
         }
 
+        public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
+        {
+            base.Destroy(mode);
+            if (Destroyed) ports.Release();
+        }
+
+        public override void Notify_MyMapRemoved()
+        {
+            base.Notify_MyMapRemoved();
+            if (Destroyed) ports.Release();
+        }
+
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             if (!respawningAfterLoad) StorageConstruction.Apply(this, map, settings);
@@ -267,21 +281,6 @@ namespace ProjectRimFactory.Storage
             }
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
             RefreshStorage();
-            foreach (var port in ports.ToList())
-            {
-                if (port is null || !port.Spawned) continue;
-                if (port.Map != map)
-                {
-                    port.BoundStorageUnit = null;
-                }
-            }
-
-            // Remove destroyed ports from th linking
-            if (GravshipTransfer.Landing)
-            {
-                ports.RemoveAll(port => port is null || port.Destroyed);  
-            }
-
             def.building.groupingLabel = LabelCapNoCount;
         }
 

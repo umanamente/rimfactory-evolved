@@ -150,7 +150,7 @@ namespace ProjectRimFactory.Storage
         public void UpdateQueue()
         {
             pickupWait = default;
-            if (placementQueue.Count == 0 || !CanGetNewItem || boundStorageUnit is not { Powered: true }) return;
+            if (placementQueue.Count == 0 || !CanGetNewItem || ReachableStorage is not { Powered: true }) return;
             for (int i = 0; i < placementQueue.Count; i++)
             {
                 var request = placementQueue[i];
@@ -176,7 +176,7 @@ namespace ProjectRimFactory.Storage
         }
 
         private bool IsStored(Thing item) => item is { Spawned: true } && item.Map == Map &&
-            boundStorageUnit is { Powered: true } storage && storage.Map == Map &&
+            ReachableStorage is { Powered: true } storage &&
             storage.HoldsPos(item.Position) && storage.StoredItems.Contains(item);
 
         public void PlaceThingNow(Thing thing) => PlaceThingNow(thing, null, null);

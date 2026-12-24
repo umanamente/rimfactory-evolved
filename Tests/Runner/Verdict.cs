@@ -22,7 +22,8 @@ internal static class Verdict
         // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
         [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431),
         // The archival storage unit. Not a reported issue either.
-        [2] = ("Archive: delivery, capacity, trade and bills", 40, 1260)
+        [2] = ("Archive: delivery, capacity, trade and bills", 40, 1260),
+        [3] = ("Ports and a storage unit on different maps", 97, 1980)
     };
 
     public static GameResult Read(string profile, RunRequest request, int pid)

@@ -10,6 +10,7 @@
   <SetPaperclipProductionPerSecond_Desc>Ändere die Menge an EMC, die pro Sekunde produziert wird.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>Duplikator</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC im Duplikator: {0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>Das Lager ist zu weit entfernt. Der Duplikator kann es nicht erreichen.</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>Nicht genügend EMC.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>{0} EMC eingezahlt.</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>{0} EMC abgehoben.</SuccessfullyWithdrawnPaperclips></LanguageData>

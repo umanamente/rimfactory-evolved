@@ -89,7 +89,7 @@ internal sealed class DeliveredStock
         var slots = cell.GetSlotGroup(map);
         // An input port empties its cell at once. What counts is the storage behind it.
         store = slots?.parent is Building_StorageUnitIOBase { IOMode: StorageIOMode.Input } port
-            ? port.BoundStorageUnit : slots?.parent as Building_MassStorageUnit;
+            ? port.ReachableStorage : slots?.parent as Building_MassStorageUnit;
         if (slots != null && (store == slots.parent || arm.OutputToEntireStockpile && store == null)) group = slots;
         if (store is Building_MassStorageUnit) return;
         if (store != null || group != null)

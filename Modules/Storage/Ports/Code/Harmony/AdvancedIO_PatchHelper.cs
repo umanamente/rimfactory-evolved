@@ -12,7 +12,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
 
         /// <summary>
         /// Gets all Ports that could be used
-        /// They are Powered, connected and the connected DSU is also powered
+        /// They are Powered, connected and the connected DSU is also powered and on the same map
         /// </summary>
         /// <param name="map"></param>
         /// <returns></returns>
@@ -20,7 +20,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         {
             var ports = PatchStorageUtil.GetPRFMapComponent(map).
                 GetAdvancedIOLocations.Where(l =>
-                    (l.Value.boundStorageUnit?.Powered ?? false) && l.Value.CanGetNewItem);
+                    (l.Value.ReachableStorage?.Powered ?? false) && l.Value.CanGetNewItem);
             return ports;
         }
 
@@ -96,7 +96,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         /// <returns></returns>
         public static bool CanMoveItem(Building_AdvancedStorageUnitIOPort port, Thing thing)
         {
-            return port.boundStorageUnit?.StoredItems?.Contains(thing) ?? false;
+            return port.ReachableStorage?.StoredItems?.Contains(thing) ?? false;
         }
 
         /// <summary>
@@ -107,7 +107,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         /// <returns></returns>
         public static bool CanMoveItem(Building_AdvancedStorageUnitIOPort port, IntVec3 thingPos)
         {
-            return port.boundStorageUnit?.HoldsPos(thingPos) ?? false;
+            return port.ReachableStorage?.HoldsPos(thingPos) ?? false;
         }
 
 

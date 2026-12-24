@@ -10,6 +10,7 @@
   <SetPaperclipProductionPerSecond_Desc>Змінює кількість EMC, яка виробляється за секунду.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>Дублікатор</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC у дублікаторі: {0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>Сховище занадто далеко. Дублікатор не може до нього дотягнутися.</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>Недостатньо EMC.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>Покладено EMC: {0}.</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>Забрано EMC: {0}.</SuccessfullyWithdrawnPaperclips></LanguageData>
