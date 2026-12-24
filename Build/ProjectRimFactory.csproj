@@ -59,7 +59,7 @@
     </MonoDevelop>
   </ProjectExtensions>
 
-  <Target Name="SetSourceRevisionId" BeforeTargets="InitializeSourceControlInformation">
+  <Target Name="SetSourceRevisionId" BeforeTargets="InitializeSourceControlInformation" Condition="'$(SourceRevisionId)' == ''">
     <!-- Use git describe with dirty detection if able -->
     <Exec
             Command="git describe --long --always --dirty --exclude=* --abbrev=10"
