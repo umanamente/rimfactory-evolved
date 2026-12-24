@@ -1,17 +1,13 @@
 # Installation
 
-RimFactory Evolved needs RimWorld 1.7 and [Harmony](https://github.com/pardeike/HarmonyRimWorld). DLC are optional.
+RimFactory Evolved needs RimWorld 1.7 and [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). DLC are optional.
 
-The mod is still in development and has no public release. These steps are for testers who received a package.
-
-1. Close RimWorld and back up your saves.
-2. Put the `RimFactoryEvolved` folder into the `Mods` folder of the game.
-3. Start RimWorld and open **Mods**.
+1. Open [RimFactory Evolved on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116) and choose **Subscribe**.
+2. Subscribe to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) too if you do not have it yet.
+3. Wait for Steam to finish the download, start RimWorld and open **Mods**.
 4. Enable Harmony first and RimFactory Evolved after it.
 5. Disable Project RimFactory Revived and Lite.
 6. Let the game restart.
-
-Use a separate test colony while the mod is in development.
 
 ## Check the installation
 
@@ -19,6 +15,6 @@ Start a colony and open the **Industrial** menu. You should see RimFactory devic
 
 ## Update
 
-Close the game before you replace the mod folder. Delete the old folder first, because files removed from a new version must not remain. Keep a copy of the save you made before the update.
+Steam downloads new versions by itself. Restart the game to use them.
 
 If you used Revived before, read [how to switch](Migration.md).

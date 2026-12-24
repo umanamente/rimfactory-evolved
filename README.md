@@ -7,15 +7,16 @@
 </p>
 
 <p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116"><b>Subscribe on Steam Workshop</b></a>
+</p>
+
+<p align="center">
   <a href="Docs/Gamers/GettingStarted.md">Build your first line</a> ·
   <a href="Docs/Gamers/Devices/README.md">Device catalog</a> ·
   <a href="Docs/Gamers/README.md">Player guide</a> ·
   <a href="Docs/Gamers/Troubleshooting.md">Troubleshooting</a> ·
   <a href="Docs/maintainers/README.md">For developers</a>
 </p>
-
-> [!NOTE]
-> **Development version.** There is no public release yet. Use a separate test profile and a copy of your save.
 
 RimFactory Evolved lets a colony run its own workshops. Goods travel by belt, storage hands them out through ports, machines work at your benches and drones look after the fields. It is an independent project based on Project RimFactory Revived 3.0.0 and maintained by Umanamente.
 
@@ -42,12 +43,11 @@ RimFactory Evolved lets a colony run its own workshops. Goods travel by belt, st
 
 ## Getting started
 
-1. Install [Harmony](https://github.com/pardeike/HarmonyRimWorld) and load it first.
-2. Disable Project RimFactory Revived and Lite.
-3. Follow the [installation guide](Docs/Gamers/Installation.md).
-4. Build a [first production line](Docs/Gamers/GettingStarted.md).
+1. Subscribe to [RimFactory Evolved on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116) and to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077), which it requires.
+2. Enable both in the game's mod list, with Harmony first. Disable Project RimFactory Revived and Lite.
+3. Build a [first production line](Docs/Gamers/GettingStarted.md).
 
-The package ID is `umanamente.rimfactoryevolved`. DLC are optional.
+The package ID is `umanamente.rimfactoryevolved`. DLC are optional. See the [installation guide](Docs/Gamers/Installation.md) for more details.
 
 ## Switching from Revived
 

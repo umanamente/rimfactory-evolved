@@ -13,7 +13,7 @@ This is not supported. Its buildings and items disappear, and the save can conta
 No. Some optional content appears only with certain DLC or mods.
 
 **Is it available on Steam Workshop?**
-Not yet. The mod is in development.
+Yes. Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116). See [how to install the mod](Installation.md).
 
 **Why is my new transfer arm idle?**
 It starts switched off so that you can set the filter first. Turn on **Operation** in **Extraction**.

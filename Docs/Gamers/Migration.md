@@ -12,7 +12,7 @@ Make the first launch with a copy of the save.
 
 ## Switch
 
-1. Enable RimFactory Evolved.
+1. Subscribe to [RimFactory Evolved on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116) and enable it.
 2. When the conflict window opens, choose **Disable Revived and restart**.
 3. Load the copied save and check storage, machines and bills.
 
