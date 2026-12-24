@@ -9,7 +9,7 @@ namespace RimFactory.MachineTests;
 
 internal static class Verdict
 {
-    public const int Timing = 5;
+    public const int Timing = 5, Gravship = 6;
 
     public static readonly Dictionary<int, (string Name, int Checks, int Ticks)> Cases = new()
     {
@@ -28,7 +28,9 @@ internal static class Verdict
         [3] = ("Ports and a storage unit on different maps", 97, 1980),
         [4] = ("Archive: contents live as in any container", 51, 17390),
         // Only on request: it measures and has nothing to compare with.
-        [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720)
+        [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720),
+        // Only on request: it needs the Odyssey expansion.
+        [Gravship] = ("Storage units and ports on a gravship", 30, 640)
     };
 
     public static GameResult Read(string profile, RunRequest request, int pid)

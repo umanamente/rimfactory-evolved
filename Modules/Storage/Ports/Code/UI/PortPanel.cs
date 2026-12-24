@@ -104,7 +104,7 @@ internal sealed partial class PortWindow
         bool far = !preview && batch.Any(p => p.Owner is Building_StorageUnitIOBase { Asleep: true });
         var hint = eligible < count ? T("Compatible") + "  " + CountOf(eligible) : preview ? T("Preview") + "   ·   " + T("MapOver") :
           common is Blueprint_Build or Frame ? T("Waiting") :
-          far ? T("Far") : stores.Count == 0 ? T("NoneAvailable") : T("Direct");
+          far ? T("FarShort") : stores.Count == 0 ? T("NoneAvailable") : T("Direct");
         var marker = new Vector2(x + 10, y + 60);
         int tint = preview ? Mint : far ? Gold : Teal;
         Outline(new Rect(marker.x - 5, marker.y - 5, 10, 10), tint, 1.5f);

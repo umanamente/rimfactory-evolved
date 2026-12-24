@@ -67,6 +67,7 @@
   <RFE_Ports_CooledPort>Охолоджуваний порт</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Чекає, доки збудують сховище</RFE_Ports_Waiting>
   <RFE_Ports_Far>Сховище занадто далеко. Порт не може до нього дотягнутися.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Сховище занадто далеко</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Порти буде під'єднано після будівництва</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>За потребою</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Доставка колоністами й доступ машин</RFE_Ports_Smart>

@@ -90,6 +90,7 @@ public sealed partial class MachineTests
                     case 3: PortsOnAnotherMap(); break;
                     case 4: ArchiveContents(); break;
                     case 5: ArchiveTiming(); break;
+                    case 6: StorageOnGravship(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

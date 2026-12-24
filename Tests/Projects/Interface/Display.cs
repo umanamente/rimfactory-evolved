@@ -12,6 +12,8 @@ internal sealed record DisplayPlan(string Name, string Language, int Width, int 
         new("en", "English", 1920, 1080, 1, true),
         new("ru", "Russian", 1920, 1080, 1, true),
         new("compact", "Russian", 1024, 640, 1, false),
+        new("compact-en", "English", 1024, 640, 1, false),
+        new("compact-de", "German", 1024, 640, 1, false),
         new("scaled", "English", 1920, 1080, 1.25f, false),
         new("zh-hans", "ChineseSimplified", 1600, 900, 1, false),
         new("zh-hant", "ChineseTraditional", 1600, 900, 1, false),

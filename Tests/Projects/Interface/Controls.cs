@@ -133,8 +133,24 @@ public sealed partial class InterfaceProbe
         Check("pick", port.BoundStorageUnit == stores[0] && Find.Selector.IsSelected(port) &&
             stores[0].StoredItems.Sum(t => t.stackCount) == 23 && !stores[0].StoredItems.Any(t => Find.Selector.IsSelected(t)),
             $"Map pick at {position} selected {port.BoundStorageUnit} without grabbing stored steel");
-        Touch("close");
+        // A storage unit that left the map, as on a ship.
         Camera();
+        var cell = stores[8].Position;
+        port.BoundStorageUnit = stores[8];
+        stores[8].DeSpawn();
+        // Over a storage unit, the cursor would show a preview in place of the message.
+        Events.Cursor = Window.windowRect.position + new Vector2(120, 25);
+        yield return 12;
+        string far = "RFE_Ports_Far".Translate();
+        string line = "RFE_Ports_FarShort".Translate();
+        Check("far", port.GetInspectString().Contains(far) && OnScreen(Window.windowRect) && result.Labels.Any(l => l.StartsWith(line + " ")) &&
+            !result.Warnings.Any(w => w.StartsWith("Truncated: " + line)), line);
+        Shot("far", Window.windowRect);
+        yield return 5;
+        GenSpawn.Spawn(stores[8], cell, Map);
+        port.BoundStorageUnit = stores[0];
+        yield return 4;
+        Touch("close");
         yield return 4;
         Check("closed", Window == null, "Closed port panel");
     }
