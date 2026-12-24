@@ -91,6 +91,7 @@
     <Compile Include="../../Scenarios/Comparison/RestartScenario.cs" />
     <Compile Include="../../Framework/Protocols/RunProtocol.cs" />
     <Compile Include="../../../Modules/Production/SAL/Tests/Integration/SalRefund.cs" />
+    <Compile Include="../../../Modules/Production/SAL/Tests/Integration/ExhaustedDrill.cs" />
     <Compile Include="../../Scenarios/Logistics/ShipStorage.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaSocialInteractionsExpanded/Tests/Integration/SocialTraits.cs" />
     <Compile Include="../../../Modules/Industry/StoneWorks/Tests/Integration/Stonecutting.cs" />
