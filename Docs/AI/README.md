@@ -1,6 +1,6 @@
 # Documentation for AI agents
 
-These pages help a coding agent work in a clean clone of RimFactory Evolved. Start with the [project overview](ProjectOverview.md), then follow the row that matches the task. The person who gave you the task decides its scope. These pages only describe the project.
+These pages help a coding agent work in a clean clone of RimFactory Evolved. The rules for branches, pull requests and approvals are in [AGENTS.md](../../AGENTS.md). Start with the [project overview](ProjectOverview.md), then follow the row that matches the task. The person who gave you the task decides its scope. These pages only describe the project.
 
 ## Choose a route
 
