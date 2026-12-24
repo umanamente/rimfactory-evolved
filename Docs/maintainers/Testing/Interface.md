@@ -35,6 +35,7 @@ A window rounded by one physical pixel is reported for review. Larger changes or
 - Send synthetic mouse, scroll and key events through game windows and the play UI. Observe a drawn tooltip, text focus, 12/37 limits, speed-key suppression, scrolling nine rows, filtering to Store 08, then picking Store 00 on the map with 23 stored steel. Check the binding and selection, target bounds, overlapping controls and text widths. Change the output on the map. Open the group context menu, enter group creation and dismiss it.
 - Create and cancel a bill through the bill stack API. Cook one meal from ten rice. Observe the drone's in-flight draw position and the removal of a designated oak. Ask the storage tab's real order provider for a fine meal, open its menu, click the order and verify a forced ingest job, consumption within 2,000 ticks and the remaining steel.
 - Switch a transfer arm on, choose a job and type the number of items. The digits must not change the speed of the game. Open the window for two arms with different jobs. Let a belt collect 12 of 20 steel and select a whole line of belts.
+- Point at steel in both forms of the resource list and read the archived amount. Open the links of a wagon with an archive and a digital storage unit.
 - Verify PNG structure, CRC, dimensions, visible region, contrast, distinct captures and day/night brightness. Inspect the screenshots for appearance, overlap and legibility. Pixel checks alone cannot decide artistic quality or translation accuracy.
 
 ## Reading results

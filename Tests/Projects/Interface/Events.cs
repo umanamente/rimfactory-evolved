@@ -18,6 +18,7 @@ internal static class Events
     internal static UiResult Result;
     internal static bool Hover;
     internal static string LastTip;
+    internal static readonly HashSet<string> Tips = [];
     internal static Window Panel(string name) => Find.WindowStack.Windows.FirstOrDefault(w => w.GetType().Name == name);
 
     static Events()
@@ -48,7 +49,7 @@ internal static class Events
     private static void Tip(ActiveTip __instance)
     {
         if (Hover && Event.current.type == EventType.Repaint)
-            LastTip = (string)AccessTools.Property(typeof(ActiveTip), "FinalText").GetValue(__instance);
+            Tips.Add(LastTip = (string)AccessTools.Property(typeof(ActiveTip), "FinalText").GetValue(__instance));
     }
     private static void Label(Rect r, string text, GameFont font)
     {

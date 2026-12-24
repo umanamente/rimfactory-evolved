@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Промислова піч працює лише на електриці.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Вимкнути природні поклади вугілля</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Вугілля більше не з'являється на нових картах.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Враховувати архіви предметів у багатстві</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Предмети в архівах предметів враховуються в багатстві колонії.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Групи машин</RFE_Group_Title>
   <RFE_Group_Type>Тип машини</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>Очікування, доки предмети заберуть.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Враховувати предмети на стрічках</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Замовлення, які зупиняються за потрібної кількості, вважають предмети на стрічках частиною запасу. Вони також входять до списку ресурсів і до лімітів машин, які рахують усі предмети. Замовлення, які рахують лише один склад, їх не враховують.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Враховувати предмети в архіві</RFE_CountArchive>
+  <RFE_CountArchiveTip>Предмети в архівному сховищі входять до запасів поселення. Їх враховують список ресурсів, замовлення з потрібною кількістю та ліміти машин, які рахують усі предмети. Якщо вимкнути, їх враховуватимуть лише замовлення.</RFE_CountArchiveTip>
 </LanguageData>

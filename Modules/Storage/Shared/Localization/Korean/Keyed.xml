@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>{0} 꺼냄</RFE_Stock_Ejected>
   <RFE_Stock_Details>일치 물품 표시</RFE_Stock_Details>
   <RFE_Stock_Durability>내구도</RFE_Stock_Durability>
+  <RFE_InArchive>아카이브 저장 장치: {0}. 포트가 물품을 꺼내야 정착민이 사용할 수 있습니다.</RFE_InArchive>
 </LanguageData>

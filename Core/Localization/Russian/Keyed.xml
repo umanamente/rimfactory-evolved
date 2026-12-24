@@ -183,8 +183,6 @@
   <PRF.Settings.TurnOffInfestation.Desc>Автоматические добытчики I и II уровня перестают привлекать насекомых.\n\nЭто может повлиять на баланс при использовании большого числа добытчиков.</PRF.Settings.TurnOffInfestation.Desc>
   <PRF.Settings.TurnOffMinerNerf.Label>Разрешить добытчикам добывать любую руду</PRF.Settings.TurnOffMinerNerf.Label>
   <PRF.Settings.TurnOffMinerNerf.Desc>Добытчики всех уровней могут добывать руду без ограничений по её виду.\n\nЭто может повлиять на баланс, поскольку любую руду можно добывать неограниченно.</PRF.Settings.TurnOffMinerNerf.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Учитывать архивное хранилище в богатстве поселения</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Если включено, предметы в архивных хранилищах учитываются при расчёте богатства поселения.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
   <PRF.Settings.TurnOffCoalGen.Desc>Отключает естественное образование угля.</PRF.Settings.TurnOffCoalGen.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Отключить образование угля</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Включает пульсирующее свечение.</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
@@ -498,4 +496,6 @@
   <RFE.Pickup.Wait.Unknown>Жду, пока заберут нужные предметы.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Учитывать предметы на конвейерах</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Заказы, которые останавливаются при нужном количестве, считают предметы на конвейерах частью запаса. Они также входят в список ресурсов и в лимиты машин, которые считают все предметы. Заказы, которые считают только один склад, их не учитывают.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Учитывать предметы в архиве</RFE_CountArchive>
+  <RFE_CountArchiveTip>Предметы в архивном хранилище входят в запасы поселения. Их учитывают список ресурсов, заказы с нужным количеством и лимиты машин, которые считают все предметы. Если выключить, их будут учитывать только заказы.</RFE_CountArchiveTip>
 </LanguageData>

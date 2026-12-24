@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>El horno industrial funciona solo con electricidad.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Desactivar los yacimientos naturales de carbón</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>El carbón ya no aparece en los mapas nuevos.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Contar los almacenes de archivo en la riqueza</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Los objetos de los almacenes de archivo cuentan en la riqueza de la colonia.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Grupos de máquinas</RFE_Group_Title>
   <RFE_Group_Type>Tipo de máquina</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>Esperando a que se recojan los objetos.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Contar los objetos de las cintas</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Las tareas que se detienen al alcanzar una cantidad cuentan los objetos de las cintas como existencias. También los incluyen la lista de recursos y los límites de las máquinas que cuentan todos los objetos. Las tareas que cuentan un solo almacén no los incluyen.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Contar los objetos archivados</RFE_CountArchive>
+  <RFE_CountArchiveTip>Los objetos del almacén de archivo cuentan como existencias de la colonia. Los incluyen la lista de recursos, las tareas con una cantidad objetivo y los límites de las máquinas que cuentan todos los objetos. Si se desactiva, solo los cuentan las tareas.</RFE_CountArchiveTip>
 </LanguageData>

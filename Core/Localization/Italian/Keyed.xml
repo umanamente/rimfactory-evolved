@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>La fornace industriale funziona solo a corrente.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Disattiva i giacimenti naturali di carbone</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Il carbone non compare più sulle nuove mappe.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Conta i depositi d'archivio nella ricchezza</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Gli oggetti nei depositi d'archivio contano nella ricchezza della colonia.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Gruppi di macchine</RFE_Group_Title>
   <RFE_Group_Type>Tipo di macchina</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>In attesa che gli oggetti vengano presi.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Conta gli oggetti sui nastri</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Gli ordini che si fermano a una quantità prefissata contano gli oggetti sui nastri come scorte. Anche la lista delle risorse e i limiti delle macchine che contano tutti gli oggetti li includono. Gli ordini che contano un solo deposito li ignorano.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Conta gli oggetti archiviati</RFE_CountArchive>
+  <RFE_CountArchiveTip>Gli oggetti nel deposito d'archivio contano come scorte della colonia. Li includono la lista delle risorse, gli ordini con una quantità prefissata e i limiti delle macchine che contano tutti gli oggetti. Se l'opzione è disattivata, li contano solo gli ordini.</RFE_CountArchiveTip>
 </LanguageData>

@@ -33,14 +33,18 @@ public sealed class StockPin : IExposable
 
 public sealed class SupplyLink : IExposable
 {
-    public Building_MassStorageUnit Store;
+    // A digital storage unit or an archive. Older saves have the same reference.
+    public Building Store;
+    internal ILinkableStorageParent Depot => Store as ILinkableStorageParent;
+    // An archive takes nothing back. It is always a source, whatever the direction says.
+    internal bool SupplyOnly => Store is Building_ColdStorage;
     public bool Enabled = true;
     public int Reserve;
     internal LinkDirection Direction;
     internal bool LimitSend;
     internal ThingFilter SendFilter = new();
-    internal bool Receives => Direction is LinkDirection.Receive or LinkDirection.Both;
-    internal bool Sends => Direction is LinkDirection.Send or LinkDirection.Both;
+    internal bool Receives => SupplyOnly || Direction is LinkDirection.Receive or LinkDirection.Both;
+    internal bool Sends => !SupplyOnly && Direction is LinkDirection.Send or LinkDirection.Both;
     public void ExposeData()
     {
         Scribe_References.Look(ref Store, "store");
@@ -129,7 +133,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
         Scribe_Values.Look(ref ClearRoad, "clearRoad");
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
-            Pins.RemoveAll(p => p.Material == null); Links.RemoveAll(l => l.Store == null);
+            Pins.RemoveAll(p => p.Material == null); Links.RemoveAll(l => l.Depot == null);
             Excluded.RemoveAll(t => t == null);
             if (!Network) Drive = false;
         }
@@ -228,12 +232,23 @@ public sealed partial class Wagon : Building_Storage, IHideItem
             return 0;
         return Math.Min(needed, space + Math.Max(0, Capacity - stacks) * from.def.stackLimit);
     }
-    internal bool Valid(SupplyLink link) => link.Enabled && link.Store is { Spawned: true, Powered: true, CanReceiveIO: true, AdvancedIOAllowed: true, CanUseIOPort: true } store
+    // An archive serves wagons although colonists cannot use it through an advanced port.
+    internal static bool Supplies(Building store) => store is ILinkableStorageParent { CanUseIOPort: true } unit &&
+        (unit.AdvancedIOAllowed || store is Building_ColdStorage);
+    internal bool Valid(SupplyLink link) => link.Enabled && Supplies(link.Store) &&
+        link.Depot is { Powered: true, CanReceiveIO: true } && link.Store is { Spawned: true } store
         && store.Map == MapHeld && store.Faction == Faction && !store.IsBurning();
     internal IEnumerable<Thing> SourceItems(SupplyLink link, ThingDef material = null)
     {
         if (!link.Receives || !Valid(link)) yield break;
-        var store = link.Store;
+        if (link.Store is Building_ColdStorage archive)
+        {
+            var index = archive.OutputIndex();
+            foreach (var item in material == null ? index.Ordered : index.OfDef(material))
+                if (item.ParentHolder == archive && item.stackCount > 0 && !StockReservations.Busy(archive.Map, item)) yield return item;
+            yield break;
+        }
+        var store = (Building_MassStorageUnit)link.Store;
         foreach (var item in store.StoredItems)
             if ((material == null || item.def == material) && item.Spawned && item.Map == store.Map && item.stackCount > 0 && (store.Position == item.Position || store.HoldsPos(item.Position))
                 && !StockReservations.Busy(store.Map, item) && !item.IsBurning()) yield return item;
@@ -260,9 +275,8 @@ public sealed partial class Wagon : Building_Storage, IHideItem
                 if (!link.Receives || !Valid(link)) continue;
                 int available = -link.Reserve;
                 Thing from = null;
-                foreach (var t in SourceItems(link))
+                foreach (var t in SourceItems(link, entry.Key))
                 {
-                    if (t.def != entry.Key) continue;
                     from ??= t;
                     available += t.stackCount;
                     if (available >= 30) break;
@@ -282,7 +296,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
                 if (qty <= 0 || StockReservations.Busy(Map, from)) continue;
                 int previous = Count(entry.Key);
                 var part = from.SplitOff(qty);
-                if (part == from) { link.Store.HandleMoveItem(part); if (part.Spawned) part.DeSpawn(); }
+                if (part == from) { link.Depot.HandleMoveItem(part); if (part.Spawned) part.DeSpawn(); }
                 if (merge == null) GenSpawn.Spawn(part, cell, Map);
                 else if (!merge.TryAbsorbStack(part, true))
                 {

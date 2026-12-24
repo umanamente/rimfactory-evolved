@@ -91,6 +91,8 @@ public sealed partial class MachineTests
                     case 4: ArchiveContents(); break;
                     case 5: ArchiveTiming(); break;
                     case 6: StorageOnGravship(); break;
+                    case 7: ArchiveInStock(); break;
+                    case 8: WagonsFromArchive(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

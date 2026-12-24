@@ -240,8 +240,7 @@ public sealed class Tab_WagonNetwork : WagonTab
         head += 32;
         Label(13, head, 258, T("Source")); Label(283, head, 104, T("Reserve")); Label(396, head, 240, T("Order"));
         head += 30;
-        var stores = w.Links.Select(l => l.Store).Concat(w.Map.listerBuildings.allBuildingsColonist.OfType<Building_MassStorageUnit>()
-            .Where(s => s.CanUseIOPort && s.AdvancedIOAllowed)).Where(s => s != null && !s.Destroyed).Distinct().ToList();
+        var stores = w.Links.Select(l => l.Store).Concat(w.Map.listerBuildings.allBuildingsColonist.Where(Wagon.Supplies)).Where(s => s != null && !s.Destroyed).Distinct().ToList();
         if (stores.Count == 0) Label(13, head + 10, Width, T("NoSources"));
         float rowHeight = w.HasGateway ? 74 : 50;
         StartList(head, stores.Count, rowHeight);
@@ -251,7 +250,7 @@ public sealed class Tab_WagonNetwork : WagonTab
             float y = i++ * rowHeight;
             int id = w.Links.FindIndex(l => l.Store == store);
             Widgets.ThingIcon(new Rect(1, y, 35, 35), store);
-            Label(43, y, 218, store.RenamableLabel + " " + store.Position.ToString());
+            Label(43, y, 218, ((IRenameable)store).RenamableLabel + " " + store.Position.ToString());
             if (id < 0)
             {
                 if (w.Links.Count < w.LinkLimit && Button(385, y, 218, T("Link")))
@@ -270,7 +269,8 @@ public sealed class Tab_WagonNetwork : WagonTab
             if (Button(578, y, 56, "×")) { w.Links.RemoveAt(id); w.Changed(); }
             if (w.HasGateway)
             {
-                if (Button(43, y + 34, 135, T("Direction" + link.Direction)))
+                if (link.SupplyOnly) Label(43, y + 34, Width - 60, T("SupplyOnly"));
+                else if (Button(43, y + 34, 135, T("Direction" + link.Direction)))
                 {
                     link.Direction = (LinkDirection)(((int)link.Direction + 1) % 3);
                     w.Changed();

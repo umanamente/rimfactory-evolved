@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>잃은 드론을 대신하려면 예약되지 않은 드론 모듈을 적재함에 넣으세요.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>네트워크 급유</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>연결된 저장소에서 연료 보충</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>아카이브는 공급만 합니다. 물품을 다시 받지 않습니다.</RFE_WagonSupplyOnly>
 </LanguageData>
