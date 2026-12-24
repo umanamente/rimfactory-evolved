@@ -67,6 +67,7 @@
   <RFE_Ports_CooledPort>冷藏連接埠</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>正在等待倉庫建成</RFE_Ports_Waiting>
   <RFE_Ports_Far>倉庫太遠，連接埠無法連接到它。</RFE_Ports_Far>
+  <RFE_Ports_FarShort>倉庫太遠</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>連接埠會在建成後連接</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>按需</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>殖民者存放和機器取用</RFE_Ports_Smart>

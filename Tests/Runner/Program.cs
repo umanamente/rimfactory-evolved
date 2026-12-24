@@ -8,8 +8,9 @@ internal sealed record Options
     public string Game = Environment.GetEnvironmentVariable("RIMWORLD_DIR");
     public string Harmony = Environment.GetEnvironmentVariable("HARMONY_DIR");
     public string Package, ExpectedHash;
-    public int[] Issues = Verdict.Cases.Keys.Where(k => k != Verdict.Timing).ToArray();
+    public int[] Issues = Verdict.Cases.Keys.Where(k => k is not (Verdict.Timing or Verdict.Gravship)).ToArray();
     public bool SeparateMaps => Issues.Contains(Recovery.Repair) && Issues.Contains(Recovery.Field);
+    public bool Gravship => Issues is [Verdict.Gravship];
     public int[] InitialIssues => SeparateMaps ? Recovery.Initial("R01") : Issues;
     public int Timeout = 180;
     public bool Restart;
@@ -149,7 +150,7 @@ internal static class Program
         if (args is ["--help"])
         {
             Console.WriteLine("Run all three headless machine tests or select one issue.\n" +
-                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|1|2|3|4|5 | --restart | --logistics | --recovery [R01|D01]] " +
+                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|1|2|3|4|5|6 | --restart | --logistics | --recovery [R01|D01]] " +
                 "[--package DIR_OR_ZIP] [--dll-sha256 HEX] [--game DIR] [--harmony DIR] [--timeout SECONDS]\n" +
                 "dotnet run --project Tests/Runner -c Release -- --pair 938 --before DIR_OR_ZIP --after DIR_OR_ZIP " +
                 "[--before-sha256 HEX] [--after-sha256 HEX] [--repeat N] [--baseline RUN_ID]\n" +
@@ -219,6 +220,11 @@ internal static class Program
             if (args is ["--review-regressions", var before] && Guid.TryParseExact(before, "N", out var previous))
                 return KnownRegressions.Review(Path.Combine(root, "artifacts", "machine-tests", previous.ToString("N")), folder);
             options = new Options(args);
+            if (options.Gravship && !Directory.Exists(Path.Combine(options.Game ?? Fixture.FindGame(), "Data/Odyssey")))
+            {
+                Console.WriteLine("SKIPPED This case needs the Odyssey expansion, and the game folder does not have it.");
+                return 0;
+            }
             if (options.Package == null && options.Reencode == null) await PreparePackage(root, folder);
             if (options.Reencode != null) return await new VideoRunner(root,folder,options).Run(null);
             var fixture = new Fixture(root, folder, options);

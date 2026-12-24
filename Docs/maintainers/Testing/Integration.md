@@ -29,6 +29,8 @@ The command builds the probe and Evolved in a new workspace. It copies the game 
 
 Case 5 measures the archival storage unit with 10,000 stacks and one or ten idle ports. It runs only with `--issue 5`. Compare the `MEASURE` lines in results.txt over several runs of both versions, in turns. The lines with `alone` leave out the rest of the map.
 
+Case 6 moves an archival storage unit with 500 stacks, a digital storage unit with 200 stacks and four ports by gravship to a second map and back. Four more ports stay on the ground. The ship lands rotated, and it is saved and loaded in flight before the return. The case calls the launch and landing routines of the game and leaves out the cutscene. It runs only with `--issue 6` and needs the Odyssey expansion. Without Odyssey, the runner prints `SKIPPED`. The `MEASURE` lines give the time of each launch and landing.
+
 ### Storage and pawn logistics
 
 ```powershell

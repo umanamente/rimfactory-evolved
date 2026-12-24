@@ -69,6 +69,7 @@
   <RFE_Ports_CooledPort>냉장 포트</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>저장고 건설을 기다리는 중</RFE_Ports_Waiting>
   <RFE_Ports_Far>저장고가 너무 멀리 있습니다. 포트가 연결할 수 없습니다.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>저장고가 너무 멀리 있습니다</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>건설이 끝나면 포트가 연결됩니다</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>요청 시</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>정착민의 물품 반입과 기계 접근</RFE_Ports_Smart>
