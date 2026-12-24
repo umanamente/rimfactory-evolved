@@ -2,5 +2,5 @@
 <LanguageData>
 
 
-  <PRF_FuelingMachine.label>Заправочная машина</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>Роботизированная рука построена на небольшой раме машины, которая может автоматически подпитывать здание перед ним.</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>заправочный автомат</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Простой автомат заправляет генераторы, жаровни, миномёты и другие постройки, которым нужно топливо. Берёт топливо с белых клеток и подаёт его в постройку на жёлтой клетке.\n\n(Поддерживает постройки со стандартным компонентом заправки, а также некоторые другие, например из модов SoS и CE.)</PRF_FuelingMachine.description></LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FuelingMachine.label>розподільник палива</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>Проста машина заправки, здатна заправляти всі стандартні об'єкти з можливістю заправки, такі як генератори, печі та гарматні установки. Вона спробує заправити вихід (жовта клітинка) з предметів із вхідної (білої клітинки).\n\n(Працює з будівлями «refuelable comp» і деякими іншими, наприклад SoS, CE.)</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>заправна машина</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Проста машина, яка заправляє генератори, жаровні, міномети й інші споруди. Вона заправляє споруду в жовтій клітинці матеріалом із білої клітинки.\n\n(Працює зі спорудами, що мають звичайний паливний компонент, і з деякими іншими, наприклад із SoS і CE.)</PRF_FuelingMachine.description></LanguageData>

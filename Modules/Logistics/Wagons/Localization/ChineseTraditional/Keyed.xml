@@ -1,100 +1,100 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonSupply>補給</RFE_WagonSupply>
+  <RFE_WagonSupply>物資</RFE_WagonSupply>
   <RFE_WagonNetwork>連接</RFE_WagonNetwork>
   <RFE_WagonUpgrades>升級</RFE_WagonUpgrades>
   <RFE_WagonLoad>貨位：{0}/{1}</RFE_WagonLoad>
   <RFE_WagonMove>移動車輛</RFE_WagonMove>
-  <RFE_WagonMoveDesc>選擇停車格。車輛會等待搬運者和貨物預約解除后出發。</RFE_WagonMoveDesc>
+  <RFE_WagonMoveDesc>選擇停車格。運輸車會等搬運者離開、貨物預留解除後再出發。</RFE_WagonMoveDesc>
   <RFE_WagonStop>取消目的地</RFE_WagonStop>
   <RFE_WagonDrive>自動調度</RFE_WagonDrive>
-  <RFE_WagonDriveDesc>按材料需求、行駛時間和節省的搬運量自動派車前往工地。手動移動會關閉自動調度。</RFE_WagonDriveDesc>
+  <RFE_WagonDriveDesc>根據材料需求、行駛時間和節省的搬運量，自動將運輸車派往施工處。手動移動會關閉自動調度。</RFE_WagonDriveDesc>
   <RFE_WagonManual>手動駕駛</RFE_WagonManual>
-  <RFE_WagonTravelling>前往 {0} · {1}/{2}</RFE_WagonTravelling>
-  <RFE_WagonFuel>化學燃料不足</RFE_WagonFuel>
+  <RFE_WagonTravelling>正在前往 {0} · {1}/{2}</RFE_WagonTravelling>
+  <RFE_WagonFuel>化合燃料不足以走完路線</RFE_WagonFuel>
   <RFE_WagonRouting>正在計算路線</RFE_WagonRouting>
   <RFE_WagonWaiting>等待貨物可用</RFE_WagonWaiting>
-  <RFE_WagonNoRoad>無可用路線或停車位</RFE_WagonNoRoad>
-  <RFE_WagonFitting>正在安裝模塊</RFE_WagonFitting>
-  <RFE_WagonServiceSpace>清空相鄰格以安裝模塊</RFE_WagonServiceSpace>
+  <RFE_WagonNoRoad>沒有可用的路線或停車位</RFE_WagonNoRoad>
+  <RFE_WagonFitting>正在安裝模組</RFE_WagonFitting>
+  <RFE_WagonServiceSpace>請騰出一個相鄰格子用於安裝</RFE_WagonServiceSpace>
   <RFE_WagonEnabled>補貨</RFE_WagonEnabled>
-  <RFE_WagonAutomatic>自動填充空貨位</RFE_WagonAutomatic>
-  <RFE_WagonAdvanced>高級</RFE_WagonAdvanced>
-  <RFE_WagonPlans>藍圖</RFE_WagonPlans>
-  <RFE_WagonFrames>施工框架</RFE_WagonFrames>
+  <RFE_WagonAutomatic>自動填滿空位</RFE_WagonAutomatic>
+  <RFE_WagonAdvanced>進階</RFE_WagonAdvanced>
+  <RFE_WagonPlans>預定地</RFE_WagonPlans>
+  <RFE_WagonFrames>框架</RFE_WagonFrames>
   <RFE_WagonRadius>半徑</RFE_WagonRadius>
-  <RFE_WagonSearch>搜索</RFE_WagonSearch>
+  <RFE_WagonSearch>搜尋</RFE_WagonSearch>
   <RFE_WagonMaterial>材料</RFE_WagonMaterial>
   <RFE_WagonTarget>目標</RFE_WagonTarget>
   <RFE_WagonMin>最小</RFE_WagonMin>
   <RFE_WagonMax>最大</RFE_WagonMax>
-  <RFE_WagonOrder>優先級</RFE_WagonOrder>
+  <RFE_WagonOrder>優先順序</RFE_WagonOrder>
   <RFE_WagonUnpin>取消固定</RFE_WagonUnpin>
   <RFE_WagonPin>固定</RFE_WagonPin>
   <RFE_WagonExclude>排除</RFE_WagonExclude>
   <RFE_WagonAllow>允許</RFE_WagonAllow>
-  <RFE_WagonPolicy0>節省搬運量</RFE_WagonPolicy0>
+  <RFE_WagonPolicy0>節省搬運</RFE_WagonPolicy0>
   <RFE_WagonPolicy1>最近優先</RFE_WagonPolicy1>
-  <RFE_WagonPolicy2>小型工程</RFE_WagonPolicy2>
-  <RFE_WagonWireless>無線運送</RFE_WagonWireless>
-  <RFE_WagonNetworkHelp>按順序嘗試貨源。保留量表示每種材料在倉儲中至少保留的單位數。</RFE_WagonNetworkHelp>
-  <RFE_WagonSource>倉儲</RFE_WagonSource>
+  <RFE_WagonPolicy2>小工程</RFE_WagonPolicy2>
+  <RFE_WagonWireless>無線供貨</RFE_WagonWireless>
+  <RFE_WagonNetworkHelp>按順序使用各個來源。保留量是指每種材料在倉庫中留下的數量。</RFE_WagonNetworkHelp>
+  <RFE_WagonSource>倉庫</RFE_WagonSource>
   <RFE_WagonReserve>保留量</RFE_WagonReserve>
-  <RFE_WagonNoSources>本地圖沒有相容的倉儲。</RFE_WagonNoSources>
+  <RFE_WagonNoSources>本地圖沒有相容的倉庫。</RFE_WagonNoSources>
   <RFE_WagonLink>連接</RFE_WagonLink>
-  <RFE_WagonOnline>在線</RFE_WagonOnline>
+  <RFE_WagonOnline>線上</RFE_WagonOnline>
   <RFE_WagonOffline>離線</RFE_WagonOffline>
-  <RFE_WagonOff>關閉</RFE_WagonOff>
+  <RFE_WagonOff>關</RFE_WagonOff>
   <RFE_WagonSlots>已安裝 {0} · 排隊 {1}</RFE_WagonSlots>
-  <RFE_WagonResearch>需要車輛現代化研究。</RFE_WagonResearch>
-  <RFE_WagonInstall>排隊</RFE_WagonInstall>
-  <RFE_WagonCancel>取消隊列</RFE_WagonCancel>
-  <RFE_WagonModuleHold>貨臺</RFE_WagonModuleHold>
+  <RFE_WagonResearch>需要完成「運輸車現代化」研究。</RFE_WagonResearch>
+  <RFE_WagonInstall>加入佇列</RFE_WagonInstall>
+  <RFE_WagonCancel>取消佇列</RFE_WagonCancel>
+  <RFE_WagonModuleHold>貨廂</RFE_WagonModuleHold>
   <RFE_WagonModuleEngine>發動機</RFE_WagonModuleEngine>
-  <RFE_WagonModuleJacks>液壓支腳</RFE_WagonModuleJacks>
+  <RFE_WagonModuleJacks>液壓支腿</RFE_WagonModuleJacks>
   <RFE_WagonModuleTank>燃料系統</RFE_WagonModuleTank>
   <RFE_WagonModuleTyres>越野輪胎</RFE_WagonModuleTyres>
   <RFE_WagonModuleReceiver>接收器</RFE_WagonModuleReceiver>
   <RFE_WagonModuleController>控制器</RFE_WagonModuleController>
   <RFE_WagonModuleSteering>轉向</RFE_WagonModuleSteering>
-  <RFE_WagonEffectHold>額外貨位</RFE_WagonEffectHold>
-  <RFE_WagonEffectEngine>更快行駛</RFE_WagonEffectEngine>
-  <RFE_WagonEffectJacks>更快展開</RFE_WagonEffectJacks>
+  <RFE_WagonEffectHold>增加貨位</RFE_WagonEffectHold>
+  <RFE_WagonEffectEngine>行駛更快</RFE_WagonEffectEngine>
+  <RFE_WagonEffectJacks>展開更快</RFE_WagonEffectJacks>
   <RFE_WagonEffectTank>每單位燃料行駛更多格</RFE_WagonEffectTank>
-  <RFE_WagonEffectTyres>降低地形懲罰</RFE_WagonEffectTyres>
-  <RFE_WagonEffectReceiver>縮短傳輸間隔</RFE_WagonEffectReceiver>
+  <RFE_WagonEffectTyres>減少地形減速</RFE_WagonEffectTyres>
+  <RFE_WagonEffectReceiver>傳輸間隔更短</RFE_WagonEffectReceiver>
   <RFE_WagonEffectController>增加一個連接</RFE_WagonEffectController>
-  <RFE_WagonTurn1>轉向角 45°</RFE_WagonTurn1>
-  <RFE_WagonTurn2>前后軸反向轉向</RFE_WagonTurn2>
+  <RFE_WagonTurn1>轉向角度 45°</RFE_WagonTurn1>
+  <RFE_WagonTurn2>前後軸反向轉向</RFE_WagonTurn2>
   <RFE_WagonTurn3>原地轉向</RFE_WagonTurn3>
-  <RFE_WagonTurn4>伸縮鉸接</RFE_WagonTurn4>
+  <RFE_WagonTurn4>伸縮式鉸接</RFE_WagonTurn4>
   <RFE_WagonReach>停車</RFE_WagonReach>
   <RFE_WagonGrade1>轉向</RFE_WagonGrade1>
   <RFE_WagonGrade2>雙軸</RFE_WagonGrade2>
-  <RFE_WagonGrade3>原地轉動</RFE_WagonGrade3>
+  <RFE_WagonGrade3>原地轉向</RFE_WagonGrade3>
   <RFE_WagonGrade4>鉸接</RFE_WagonGrade4>
   <RFE_WagonTransitOnly>僅供通行</RFE_WagonTransitOnly>
   <RFE_WagonHalt>安全停車</RFE_WagonHalt>
-  <RFE_WagonHaltHelp>在下一個可用停車位置停車，并保持自動調度關閉。</RFE_WagonHaltHelp>
-  <RFE_WagonHalting>正在尋找安全停車位</RFE_WagonHalting>
-  <RFE_WagonStoppedInTransit>途中停止。請選擇新目的地或清理道路。</RFE_WagonStoppedInTransit>
-  <RFE_WagonNoLink>沒有有效貨源。連接倉儲或關閉無線運送。</RFE_WagonNoLink>
-  <RFE_WagonFullPins>更高優先級的材料占用了所有剩余貨位。</RFE_WagonFullPins>
-  <RFE_WagonRetarget>變更目的地</RFE_WagonRetarget>
+  <RFE_WagonHaltHelp>停在下一個空閒的停車位，並保持自動調度關閉。</RFE_WagonHaltHelp>
+  <RFE_WagonHalting>正在尋找安全的停車處</RFE_WagonHalting>
+  <RFE_WagonStoppedInTransit>已在途中停下。請選擇新的目的地或清理路線。</RFE_WagonStoppedInTransit>
+  <RFE_WagonNoLink>沒有可用的來源。請連接倉庫或關閉無線供貨。</RFE_WagonNoLink>
+  <RFE_WagonFullPins>優先順序更高的材料佔用了所有剩餘位置。</RFE_WagonFullPins>
+  <RFE_WagonRetarget>更改目的地</RFE_WagonRetarget>
   <RFE_WagonRetargetDesc>選擇新的停車格。運輸車會在行駛中規劃新路線，並在第一個安全時機改變方向。</RFE_WagonRetargetDesc>
   <RFE_WagonRetargeting>正在重新規劃前往 {0} 的路線</RFE_WagonRetargeting>
-  <RFE_WagonModuleClearing>道路切割器</RFE_WagonModuleClearing>
-  <RFE_WagonEffectClearing>清除路線上的可砍伐樹木</RFE_WagonEffectClearing>
+  <RFE_WagonModuleClearing>清障割刀</RFE_WagonModuleClearing>
+  <RFE_WagonEffectClearing>清除路線上符合條件的樹木</RFE_WagonEffectClearing>
   <RFE_WagonModuleGateway>雙向閘道</RFE_WagonModuleGateway>
-  <RFE_WagonEffectGateway>向連接的倉庫傳輸多餘貨物</RFE_WagonEffectGateway>
+  <RFE_WagonEffectGateway>把多餘貨物送往連接的倉庫</RFE_WagonEffectGateway>
   <RFE_WagonClearRoad>清理道路</RFE_WagonClearRoad>
-  <RFE_WagonClearRoadHelp>若砍樹能縮短行程，則砍伐允許清除的野生樹木。種植、受保護及已預留的樹木仍是障礙。</RFE_WagonClearRoadHelp>
-  <RFE_WagonCutting>正在清理 {0} 的樹木</RFE_WagonCutting>
+  <RFE_WagonClearRoadHelp>行駛時，如果砍伐能節省行程時間，就砍掉符合條件的野生樹木。受保護、人工種植和已被預留的樹木仍是障礙。</RFE_WagonClearRoadHelp>
+  <RFE_WagonCutting>正在清除 {0} 處的樹木</RFE_WagonCutting>
   <RFE_WagonSendEnabled>傳送資源</RFE_WagonSendEnabled>
   <RFE_WagonSendFilter>傳送物品篩選</RFE_WagonSendFilter>
   <RFE_WagonSendQueue>輸入佇列：{0}/{1} 堆</RFE_WagonSendQueue>
-  <RFE_WagonInputSlots>輸入佇列格數</RFE_WagonInputSlots>
-  <RFE_WagonReleaseSurplus>允許傳送現有餘量</RFE_WagonReleaseSurplus>
+  <RFE_WagonInputSlots>輸入佇列位置</RFE_WagonInputSlots>
+  <RFE_WagonReleaseSurplus>釋放現有的多餘貨物</RFE_WagonReleaseSurplus>
   <RFE_WagonDirectionReceive>接收</RFE_WagonDirectionReceive>
   <RFE_WagonDirectionSend>傳送</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>雙向</RFE_WagonDirectionBoth>
@@ -103,16 +103,16 @@
   <RFE_WagonDroneLevel>{0} 架無人機 · 半徑 {1}</RFE_WagonDroneLevel>
   <RFE_WagonDrones>無人機</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>施工無人機</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>從載貨車向附近工地運送材料。車輛接到移動命令後，無人機會完成配送並返回。</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>派出無人機，用這輛運輸車的物資為附近的施工供料。下達移動命令後，無人機會先完成配送並返回，然後運輸車才出發。</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>停靠 {0} · 飛行 {1} · 損失 {2}</RFE_WagonDroneCounts>
-  <RFE_WagonWaitingDrones>等待無人機返回後才能出發</RFE_WagonWaitingDrones>
+  <RFE_WagonWaitingDrones>出發前正在等待無人機返回</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>運送施工材料</RFE_WagonDroneDelivering>
-  <RFE_WagonDroneWaiting>等待安全路線</RFE_WagonDroneWaiting>
-  <RFE_WagonDroneReturning>返回載貨車</RFE_WagonDroneReturning>
+  <RFE_WagonDroneWaiting>正在等待安全路線</RFE_WagonDroneWaiting>
+  <RFE_WagonDroneReturning>返回運輸車</RFE_WagonDroneReturning>
   <RFE_WagonDroneDocked>已停靠</RFE_WagonDroneDocked>
   <RFE_WagonDroneLost>損失的無人機</RFE_WagonDroneLost>
   <RFE_WagonReplaceDrone>替換損失的無人機</RFE_WagonReplaceDrone>
-  <RFE_WagonDroneModuleNeeded>將未被預留的無人機模組裝入車廂進行替換。</RFE_WagonDroneModuleNeeded>
+  <RFE_WagonDroneModuleNeeded>請在貨廂中放入一個未被預留的無人機模組，以補充損失的無人機。</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>網路加油</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>從已連接的倉庫補充燃料</RFE_WagonEffectNetworkRefuel>
 </LanguageData>

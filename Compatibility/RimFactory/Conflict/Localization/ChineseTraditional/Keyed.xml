@@ -2,23 +2,23 @@
 <LanguageData>
   <RFE.Conflict.Title>已啟用兩個 RimFactory 版本</RFE.Conflict.Title>
   <RFE.Conflict.TitleThree>已啟用三個 RimFactory 版本</RFE.Conflict.TitleThree>
-  <RFE.Conflict.TitleRestart>重新啟動 RimWorld</RFE.Conflict.TitleRestart>
-  <RFE.Conflict.Revived>RimFactory Evolved 和 Project RimFactory Revived 同時啟用。為避免沖突，游戲未加載 Evolved 的建筑和功能。\n\n關閉 Project RimFactory Revived，僅保留 RimFactory Evolved。</RFE.Conflict.Revived>
-  <RFE.Conflict.Lite>RimFactory Evolved 和 Project RimFactory Lite 同時啟用。為避免沖突，游戲未加載 Evolved 的建筑和功能。\n\n打開模群組列表，關閉 Lite，僅保留 RimFactory Evolved，然后重新啟動 RimWorld。</RFE.Conflict.Lite>
-  <RFE.Conflict.Both>Evolved、Revived 和 Lite 均已啟用。為避免沖突，游戲未加載 Evolved 的建筑和功能。\n\n打開模群組列表，關閉 Revived 和 Lite，僅保留 RimFactory Evolved，然后重新啟動 RimWorld。</RFE.Conflict.Both>
-  <RFE.Conflict.QuickSwitch>下方按鈕會關閉 Revived 并重新啟動 RimWorld。其他模群組的順序保持不變。</RFE.Conflict.QuickSwitch>
-  <RFE.Conflict.BackupSave>對于已有殖民地，請保留原始存檔，并在副本上測試切換。</RFE.Conflict.BackupSave>
-  <RFE.Conflict.Disable>關閉 Revived 并重啟</RFE.Conflict.Disable>
-  <RFE.Conflict.Mods>打開模群組列表</RFE.Conflict.Mods>
-  <RFE.Conflict.Exit>退出游戲</RFE.Conflict.Exit>
-  <RFE.Conflict.CommandLine>啟動參數 -mod 控制啟用列表。請從該參數中移除其他 RimFactory 版本并重新啟動 RimWorld。</RFE.Conflict.CommandLine>
-  <RFE.Conflict.Mismatch>啟用的模群組與已保存的配置不符，或某個模群組包重復出現。請手動檢查模群組列表。</RFE.Conflict.Mismatch>
-  <RFE.Conflict.Order>檢查 {0} 的加載順序。重新啟動前請使用模群組列表的排序命令。</RFE.Conflict.Order>
-  <RFE.Conflict.Unverified>尚未確認 {0} 能夠安全切換。關閉 Revived 前請在模群組列表檢查相容性。</RFE.Conflict.Unverified>
-  <RFE.Conflict.ReadFailed>無法驗證此配置。請手動檢查 ModsConfig.xml 及模群組列表。</RFE.Conflict.ReadFailed>
-  <RFE.Conflict.BackupFailed>無法驗證 ModsConfig.xml 的備份。游戲將保持運行。請檢查文件和文件夾權限。</RFE.Conflict.BackupFailed>
-  <RFE.Conflict.WriteFailed>無法驗證新模群組列表。重新啟動前請檢查 ModsConfig.xml。原文件備份至\n{0}</RFE.Conflict.WriteFailed>
-  <RFE.Conflict.Restarting>已關閉 Revived。正在重新啟動 RimWorld… 如果游戲未關閉，請手動退出再啟動。</RFE.Conflict.Restarting>
-  <RFE.Conflict.ManualRestart>重新啟動后更改生效。如果游戲未關閉，請手動退出再啟動。</RFE.Conflict.ManualRestart>
-  <RFE.Conflict.OutsideMenu>Evolved 的建筑和功能不可用。請退出游戲且不要保存。關閉自動加載，僅啟用 RimFactory Evolved 并重新啟動 RimWorld。</RFE.Conflict.OutsideMenu>
+  <RFE.Conflict.TitleRestart>請重啟 RimWorld</RFE.Conflict.TitleRestart>
+  <RFE.Conflict.Revived>RimFactory Evolved 和 Project RimFactory Revived 同時處於啟用狀態。為避免衝突，Evolved 的建築和功能沒有載入。\n\n請禁用 Project RimFactory Revived，只保留 RimFactory Evolved。</RFE.Conflict.Revived>
+  <RFE.Conflict.Lite>RimFactory Evolved 和 Project RimFactory Lite 同時處於啟用狀態。為避免衝突，Evolved 的建築和功能沒有載入。\n\n請打開模組列表，禁用 Lite，只保留 RimFactory Evolved，然後重啟 RimWorld。</RFE.Conflict.Lite>
+  <RFE.Conflict.Both>Evolved、Revived 和 Lite 同時處於啟用狀態。為避免衝突，Evolved 的建築和功能沒有載入。\n\n請打開模組列表，禁用 Revived 和 Lite，只保留 RimFactory Evolved，然後重啟 RimWorld。</RFE.Conflict.Both>
+  <RFE.Conflict.QuickSwitch>下方按鈕會禁用 Revived 並重啟 RimWorld。其他模組的順序保持不變。</RFE.Conflict.QuickSwitch>
+  <RFE.Conflict.BackupSave>如果要繼續已有的殖民地，請保留原存檔，並先用副本測試更換。</RFE.Conflict.BackupSave>
+  <RFE.Conflict.Disable>禁用 Revived 並重啟</RFE.Conflict.Disable>
+  <RFE.Conflict.Mods>打開模組列表</RFE.Conflict.Mods>
+  <RFE.Conflict.Exit>退出遊戲</RFE.Conflict.Exit>
+  <RFE.Conflict.CommandLine>啟用的模組列表由啟動參數 -mod 指定。請從中移除其他 RimFactory 版本，然後重啟 RimWorld。</RFE.Conflict.CommandLine>
+  <RFE.Conflict.Mismatch>啟用的模組與儲存的設定不一致，或某個包重複出現。請手動檢查模組列表。</RFE.Conflict.Mismatch>
+  <RFE.Conflict.Order>請檢查 {0} 的載入順序。重啟前請使用模組列表的自動排序。</RFE.Conflict.Order>
+  <RFE.Conflict.Unverified>無法確認 {0} 能否安全更換。禁用 Revived 之前，請在模組列表中檢查相容性。</RFE.Conflict.Unverified>
+  <RFE.Conflict.ReadFailed>無法檢查此設定。請手動檢查 ModsConfig.xml 和模組列表。</RFE.Conflict.ReadFailed>
+  <RFE.Conflict.BackupFailed>無法確認 ModsConfig.xml 的備份。遊戲將保持打開。請檢查檔案和資料夾的權限。</RFE.Conflict.BackupFailed>
+  <RFE.Conflict.WriteFailed>無法確認新的模組列表。重啟前請檢查 ModsConfig.xml。原檔案儲存在：\n{0}</RFE.Conflict.WriteFailed>
+  <RFE.Conflict.Restarting>Revived 已禁用。RimWorld 正在重啟……如果遊戲沒有關閉，請手動關閉並重新啟動。</RFE.Conflict.Restarting>
+  <RFE.Conflict.ManualRestart>更改在重啟後生效。如果遊戲沒有關閉，請手動關閉並重新啟動。</RFE.Conflict.ManualRestart>
+  <RFE.Conflict.OutsideMenu>Evolved 的建築和功能不可用。請不要儲存，直接退出。關閉自動載入，只保留 RimFactory Evolved，然後重新啟動 RimWorld。</RFE.Conflict.OutsideMenu>
 </LanguageData>

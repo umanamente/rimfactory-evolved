@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CultivatorTools_AdjustDirection_Output>调整输出方向</CultivatorTools_AdjustDirection_Output>
-  <CultivatorTools_AdjustDirection_Desc>点击顺时针旋转。 目前的方向是: {0}</CultivatorTools_AdjustDirection_Desc>
-  <CultivatorTools_SeedsPleaseActiveDesc>注意：由于您正在使用自动种植，耕地机将在其半径范围内搜索种子进行种植。</CultivatorTools_SeedsPleaseActiveDesc>
-  <CultivatorTools_SeedsPleaseInactiveDesc>因为mod 自动种植没有被检测到，所以不需要种子。</CultivatorTools_SeedsPleaseInactiveDesc>
+  <CultivatorTools_AdjustDirection_Desc>点击可顺时针旋转。当前方向：{0}</CultivatorTools_AdjustDirection_Desc>
+  <CultivatorTools_SeedsPleaseActiveDesc>注意：你正在使用 SeedsPlease，因此栽培机会在其范围（棕色区域）内寻找种子来播种。</CultivatorTools_SeedsPleaseActiveDesc>
+  <CultivatorTools_SeedsPleaseInactiveDesc>未检测到 SeedsPlease 模组。此设备不需要种子。</CultivatorTools_SeedsPleaseInactiveDesc>
 
 
-  <PRF_OldTypeCultivator_I_HelpText>如果中耕机通电，它将自动运行。 它将在生长区播种和收获农作物，并将其输出到附近的牢房中。 如果您还安装了Mod SeedsPlease，则中耕机需要在其旁边放置种子才能播种。</PRF_OldTypeCultivator_I_HelpText>
-  <PRF_OldTypeCultivator_Sun_HelpText>如果中耕机通电，它将自动运行。 它将在生长区播种和收获农作物，并将其输出到附近的牢房中。 如果您还安装了Mod SeedsPlease，则中耕机需要在其旁边放置种子才能播种。</PRF_OldTypeCultivator_Sun_HelpText>
-  <PRF_DroneCultivator_I_HelpText>如果中耕机通电，它将自动运行。 它将在生长区播种和收获农作物并将其输出到地面，使用生长区拉马器进行收集。 如果您还安装了Mod SeedsPlease，则中耕机需要在其旁边放置种子才能播种。</PRF_DroneCultivator_I_HelpText>
-  <PRF_DroneCultivator_II_sun_HelpText>如果中耕机通电，它将自动运行。 它将在生长区播种和收获农作物，并将其输出到附近的牢房中。 如果您还安装了Mod Seeds Please， 中耕者需要在其旁边放置种子以便播种.</PRF_DroneCultivator_II_sun_HelpText>
-  <PRF_Sprinkler_I_HelpText>洒水器每轮随机增加1小时以促进农作物和植物的生长。 您可以通过选择它来查看当前正在使用的单元格。</PRF_Sprinkler_I_HelpText>
-  <PRF_DroneCultivator_II_HelpText>第二代无人机栽培机照料作物、砍伐和搬运的速度更快。</PRF_DroneCultivator_II_HelpText>
-  <PRF_DroneCultivator_III_HelpText>第三代栽培机可容纳更多无人机，农业技能更高。无人机可种植、砍伐、收获，并将作物搬到范围内的储存区。</PRF_DroneCultivator_III_HelpText>
-  <PRF_OldTypeCultivator_Xl_HelpText>改进的一代纳米栽培机，作业速度是前代的五倍。</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>
+  <PRF_OldTypeCultivator_I_HelpText>采用极其复杂的纳米技术的尖端栽培机。与无人机栽培机不同，它不需要无人机，而是逐格照料自己的区域。它可以割除、种植和收获植物，并照料水栽培植物盆。收获物会放到所选的输出格。</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>采用极其复杂的纳米技术的尖端栽培机。与无人机栽培机不同，它不需要无人机，而是逐格照料自己的区域。它可以割除、种植和收获植物，并照料水栽培植物盆。收获物会放到所选的输出格。\n此型号还为植物配备了功能完整的太阳灯。</PRF_OldTypeCultivator_Sun_HelpText>
+  <PRF_DroneCultivator_I_HelpText>第一代农业无人机，专门照料植物。它不会把收获物搬到仓库。</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_sun_HelpText>最初的无人机栽培机的改进版。第二代无人机栽培机照料作物更快，还能搬运和割除。此型号装有太阳灯，作物在黑暗中也能生长。</PRF_DroneCultivator_II_sun_HelpText>
+  <PRF_Sprinkler_I_HelpText>洒水器从中心向外逐格浇水，每次使植物的生长进度增加 {growth}。选中洒水器即可看到它正在浇灌哪一格。</PRF_Sprinkler_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>最初的无人机栽培机的改进版。第二代无人机栽培机照料作物更快，还能搬运和割除。</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>采用最新设计的第三代无人机栽培机。种植技能更高，无人机数量也比上一代多。它会割除、种植、收获，如果范围内有储存区，还会把物品搬过去。</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>第一代纳米栽培机的先进版本。此型号覆盖的区域大得多，工作速度约为上一代的四倍。</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>

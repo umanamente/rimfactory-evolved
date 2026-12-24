@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RefinePlasteel.label>refinar plastiacero</PRF_RefinePlasteel.label>
-  <PRF_RefinePlasteel.description>Refina plastiacero con biocombustible y acero.</PRF_RefinePlasteel.description>
-  <PRF_RefinePlasteel.jobString>Refinando plastiacero.</PRF_RefinePlasteel.jobString>
+  <PRF_RefinePlasteel.label>fabricar plastiacero</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Fabrica plastiacero con biocombustible y acero.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Fabricando plastiacero.</PRF_RefinePlasteel.jobString>
 </LanguageData>

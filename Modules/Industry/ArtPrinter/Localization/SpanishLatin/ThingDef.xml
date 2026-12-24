@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MrTsArtMachine.label>máquina de arte Thornsworth</PRF_MrTsArtMachine.label>
-  <PRF_MrTsArtMachine.description>Máquina de arte Thornsworth, capaz de producir arte con un nivel artístico de {artisticSkill}.\nThorny tenía una gran pasión por las impresoras 3D y la producción artística con su enorme ejército de ensambladores. Hizo esta máquina antes de fallecer, y ahora finalmente está aquí para producir una legión de esculturas en el futuro lejano.\nRIP Thornsworth 2020.</PRF_MrTsArtMachine.description></LanguageData>
+  <PRF_MrTsArtMachine.label>máquina de arte de Thornsworth</PRF_MrTsArtMachine.label>
+  <PRF_MrTsArtMachine.description>La máquina de arte de Thornsworth crea obras con una habilidad artística de {artisticSkill}.\nThorny adoraba las impresoras 3D y creaba arte con su gran legión de ensambladores. Construyó esta máquina antes de morir, y ahora seguirá produciendo durante mucho tiempo todo un ejército de esculturas.\nDescansa en paz, Thornsworth, 2020.</PRF_MrTsArtMachine.description></LanguageData>

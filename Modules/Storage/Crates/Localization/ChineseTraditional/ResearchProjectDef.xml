@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_Crates.label>PRF: 儲存箱</PRF_Crates.label>
-  <PRF_Crates.description>允許殖民者建造大儲存箱以獲得更緊湊的存儲空間。</PRF_Crates.description>
+  <PRF_Crates.label>木製儲存箱</PRF_Crates.label>
+  <PRF_Crates.description>簡單的儲存箱能讓許多堆物品井井有條，又節省空間。</PRF_Crates.description>
 
-  <PRF_SteelCrates.label>PRF: 高效存儲</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>允許殖民者使用更好的存儲方案。</PRF_SteelCrates.description></LanguageData>
+  <PRF_SteelCrates.label>鋼製儲存箱</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>更堅固的材料可以提供更大的儲存空間。</PRF_SteelCrates.description></LanguageData>

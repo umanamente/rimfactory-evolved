@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonLogistics.label>estoques móveis</RFE_WagonLogistics.label>
-  <RFE_WagonLogistics.description>Construa um estoque sobre rodas que seleciona materiais para obras próximas. Os colonos abastecem a carroça e você escolhe onde estacionar.</RFE_WagonLogistics.description>
-  <RFE_WagonNetwork.label>carroças de construção em rede</RFE_WagonNetwork.label>
-  <RFE_WagonNetwork.description>Vincule carroças de construção a vários depósitos digitais e coordene o fornecimento de materiais pelo mapa.</RFE_WagonNetwork.description>
-  <RFE_WagonUpgrades.label>modernização de carroças</RFE_WagonUpgrades.label>
-  <RFE_WagonUpgrades.description>Instale plataformas, direção, motores, receptores e chassis articulados aprimorados nas carroças.</RFE_WagonUpgrades.description>
+  <RFE_WagonLogistics.label>depósitos móveis</RFE_WagonLogistics.label>
+  <RFE_WagonLogistics.description>Construa um depósito móvel que escolhe os materiais para as obras próximas. Os colonos o enchem e você decide onde estacioná-lo.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>carroças em rede</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Ligue as carroças a vários armazenamentos digitais para que abasteçam as obras do mapa inteiro.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>Módulos de carroça</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Equipe cada carroça com compartimentos maiores, direção, motores, receptores e chassis articulados.</RFE_WagonUpgrades.description>
 </LanguageData>

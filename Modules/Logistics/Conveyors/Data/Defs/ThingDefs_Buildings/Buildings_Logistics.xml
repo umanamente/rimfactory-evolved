@@ -532,9 +532,9 @@
          version of the conveyor turntable. -->
     <label>underground turntable</label>
     <designatorDropdown>PRF_UgBeltsGroup</designatorDropdown>
-    <!-- Translators: Displayed as the underground splitter’s description; notes it functions like its
-         above‑ground counterpart but without surface clutter. -->
-    <description>A subterranean conveyor splitter. Functions similarly to an above-ground splitter, minus the mess.</description>
+    <!-- Translators: Description of the underground turntable. It works like the above‑ground turntable but
+         without surface clutter. -->
+    <description>A subterranean conveyor turntable. Functions similarly to an above-ground turntable, minus the mess.</description>
     <canOverlapZones>true</canOverlapZones>
     <altitudeLayer>FloorEmplacement</altitudeLayer>
     <pathCost>0</pathCost>
@@ -597,9 +597,9 @@
     <!-- Translators: Label for a conveyor splitter that is built into walls, used in the build menu and shown on
          the info card. -->
     <label>wall turntable</label>
-    <!-- Translators: Description explaining it behaves like a standard splitter but connects to above‑ground
-         belts; appears on the info card when inspecting the building. -->
-    <description>A conveyor splitter built into the walls. Functions similarly to standard splitters, connecting to above-ground belts.</description>
+    <!-- Translators: Description of the turntable built into a wall. It works like the standard turntable and
+         connects to above‑ground belts. -->
+    <description>A conveyor turntable built into the walls. Functions similarly to the standard turntable, connecting to above-ground belts.</description>
     <designatorDropdown>PRF_WallBeltsGroup</designatorDropdown>
     <altitudeLayer>BuildingOnTop</altitudeLayer>
     <pathCost>0</pathCost>

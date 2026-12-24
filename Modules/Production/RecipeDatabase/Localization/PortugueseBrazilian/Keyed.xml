@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RecipeDatabase_HelpText>Coloque o banco de dados ao alcance de uma bancada. Abra a aba Receitas, selecione e aprenda uma receita. Reinstale-o no alcance da montadora para compartilhar receitas aprendidas de várias bancadas.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeDatabase_HelpText>Coloque o banco de dados de receitas ao alcance de uma bancada. Abra a aba "Receitas", escolha uma receita e inicie o aprendizado. Depois coloque o banco de dados na área de dados de um montador para transferir as receitas aprendidas. Ele pode guardar receitas de várias bancadas.</PRF_RecipeDatabase_HelpText>
   <PRF_RecipeTab_Button_Abort>({0}) Interromper</PRF_RecipeTab_Button_Abort>
   <PRF_RecipeTab_Button_Cancel>Cancelar</PRF_RecipeTab_Button_Cancel>
   <PRF_RecipeTab_Button_Learn>Aprender</PRF_RecipeTab_Button_Learn>
-  <PRF_RecipeTab_FilterLearnable>Mostrar receitas disponíveis</PRF_RecipeTab_FilterLearnable>
-  <PRF_RecipeTab_FilterQueue>Mostrar receitas na fila</PRF_RecipeTab_FilterQueue>
-  <PRF_RecipeTab_FilterSaved>Mostrar receitas salvas</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>A aprender</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Na fila</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Salvas</PRF_RecipeTab_FilterSaved>
   <PRF_RecipeTab_TabName>Receitas</PRF_RecipeTab_TabName>
   <PRF_RecipeTab_Button_Forget>Esquecer</PRF_RecipeTab_Button_Forget>
 
-  <SALMessage_NoDataDiskFound>Coloque primeiro um disco de dados próximo.</SALMessage_NoDataDiskFound>
-  <SALDataStartEncoding>Importar receita ...</SALDataStartEncoding>
-  <SALDataStartEncoding_Desc>Importe uma nova receita de mesas de trabalho próximas.</SALDataStartEncoding_Desc>
-  <SALDataCancelBills>Cancelar tarefa</SALDataCancelBills>
+  <SALMessage_NoDataDiskFound>Coloque antes um suporte de dados por perto.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Importar receita…</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Importa uma receita nova das bancadas próximas.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>Cancelar tarefas</SALDataCancelBills>
   <SAL3_StoredRecipes>Receitas armazenadas: {0}</SAL3_StoredRecipes></LanguageData>

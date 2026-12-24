@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFQuantumComputer.label>dispositivo cuántico</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>Tecnología imprescindible para las investigaciones más demenciales. Aumenta la velocidad de investigación un 75%. Debe colocarse cerca de un banco de investigación de alta tecnología. Consume una cantidad considerable de energía. Cada banco solo puede vincularse a un dispositivo cuántico.</PRFQuantumComputer.description>
+  <PRFQuantumComputer.description>Necesario para las tecnologías de la locura; aumenta la velocidad de investigación un 75%. Debe colocarse cerca de un banco de investigación avanzado. Consume mucha energía. A cada mesa solo se le puede conectar un dispositivo cuántico.</PRFQuantumComputer.description>
   <PaperclipFactory.label>condensador de energía</PaperclipFactory.label>
-  <PaperclipFactory.description>Una máquina que condensa EMC a partir de cualquier materia prima que se introduzca: metal, plantas o cadáveres.</PaperclipFactory.description>
+  <PaperclipFactory.description>Una máquina que obtiene EMC de cualquier materia prima: metal, plantas o cadáveres.</PaperclipFactory.description>
   <AtomicReconstructor.label>reconstructor atómico</AtomicReconstructor.label>
-  <AtomicReconstructor.description>Transmuta los cubos de energía (EMC) de nuevo en materia prima.\nFunciona como una base de datos de planos para convertir el EMC de nuevo en recursos básicos.</AtomicReconstructor.description>
+  <AtomicReconstructor.description>Vuelve a convertir los cubos de energía (EMC) en materia prima.\nSirve de archivo de planos para transformar el EMC en materiales.</AtomicReconstructor.description>
   <PRFMegaCapacitor.label>megacondensador</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>Una batería capaz de almacenar 1000000 Wd de energía con una eficiencia del 100%. También es impermeable.</PRFMegaCapacitor.description>
+  <PRFMegaCapacitor.description>Una batería que almacena 1000000 Wd de energía. Tiene una eficiencia del 100% y es impermeable.</PRFMegaCapacitor.description>
   <PRFHexCapacitor.label>hexacondensador</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>Una batería que utiliza celdas hexagonales para almacenar 16 millones de vatios-día de energía. Su eficiencia es del 100%. También es impermeable.</PRFHexCapacitor.description>
+  <PRFHexCapacitor.description>Una batería de celdas hexagonales que almacena 16 millones de Wd de energía. Tiene una eficiencia del 100% y es impermeable.</PRFHexCapacitor.description>
   <PRFPaperclipDuplicator.label>duplicador de EMC</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>Un duplicador de Banach-Tarski configurado para duplicar EMC. Cada día la cantidad de EMC almacenada aumenta un 5%. Cualquier intento de manipular el duplicador destruirá todo el EMC almacenado.</PRFPaperclipDuplicator.description>
+  <PRFPaperclipDuplicator.description>Un duplicador de Banach-Tarski ajustado para multiplicar el EMC. La reserva de EMC crece un 5% cada día. Cualquier intento de manipular el duplicador destruye todo el EMC que contiene.</PRFPaperclipDuplicator.description>
   <Paperclip.label>EMC</Paperclip.label>
-  <Paperclip.description>El EMC (Energy Matter Covalence, covalencia de energía y materia) se utiliza como «moneda» cuando los objetos se convierten en EMC.\nSe representa mediante pequeños cubos de energía, cada uno de los cuales pesa exactamente 1 g.\nLos cubos se pueden volver a transformar en materia prima o utilizar como combustible para diversos dispositivos. Piensa en un intercambio equivalente.\n\n -El EMC podría estar relacionado incluso con la famosa ecuación E=mc² de Einstein, que muestra la equivalencia entre masa y energía.</Paperclip.description>
+  <Paperclip.description>El EMC (Energy Matter Covalence, covalencia de energía y materia) hace de «moneda» cuando los objetos se convierten en EMC.\nSon pequeños cubos de energía, cada uno de los cuales pesa exactamente 1 g.\nSe pueden volver a convertir en materias primas o usarse como combustible en varios dispositivos. Piensa en el intercambio equivalente.\n\nPuede que el EMC tenga incluso algo que ver con la famosa ecuación de Einstein E=mc², que expresa la equivalencia entre masa y energía.</Paperclip.description>
   <PRFComputronium.label>computronio</PRFComputronium.label>
   <PRFComputronium.description>Un conjunto de componentes electrónicos capaz de realizar más de 10^63 operaciones paralelas de punto flotante por segundo. No contiene ninguna IA en sí mismo; probablemente se fabricó para albergar una superinteligencia artificial.</PRFComputronium.description>
   <PRFXComposite.label>compuesto X</PRFXComposite.label>
-  <PRFXComposite.description>Un material muy hermoso y blando. Su estructura molecular única permite que funcione tanto como tejido como metal.</PRFXComposite.description>
+  <PRFXComposite.description>Un material muy bello y suave. Su estructura molecular única le permite servir tanto de tejido como de metal.</PRFXComposite.description>
   <PRFYComposite.label>compuesto Y</PRFYComposite.label>
-  <PRFYComposite.description>Un material muy rígido y resistente. Tiene cuatro veces los puntos de vida del plastiacero. Las armas fabricadas con compuesto Y tienen un tiempo de recuperación mucho menor.</PRFYComposite.description>
+  <PRFYComposite.description>Un material muy duro y resistente, con el cuádruple de durabilidad que el plastiacero. Las armas de compuesto Y tienen un tiempo de recarga claramente más corto.</PRFYComposite.description>
   <PRFZComposite.label>compuesto Z</PRFZComposite.label>
-  <PRFZComposite.description>Un material exótico que, en las condiciones adecuadas, puede presentar prácticamente cualquier propiedad emergente. Funciona como madera, metal, piedra o tejido. Es rígido pero fácil de doblar, afilado pero fácil de moldear.</PRFZComposite.description>
+  <PRFZComposite.description>Un material exótico que, en las condiciones adecuadas, puede adoptar casi cualquier propiedad. Sirve de madera, metal, piedra o tejido. Duro, pero fácil de doblar. Afilado, pero fácil de moldear.</PRFZComposite.description>
   <PRFVolatiteChunk.label>trozo de volatita</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>Este objeto no puede utilizarse como material. Se emplea en la fabricación de tecnología vanométrica. Es tan volátil que se desintegra en 24 horas.</PRFVolatiteChunk.description>
-  <PRF_EmcPowerGenerator.label>generador de EMC</PRF_EmcPowerGenerator.label>
-  <PRF_EmcPowerGenerator.description>Genera electricidad consumiendo EMC. Debe abastecerse de combustible manualmente.</PRF_EmcPowerGenerator.description>
+  <PRFVolatiteChunk.description>No sirve como material, pero es necesario para los dispositivos vanométricos. Es tan volátil que se desintegra en 24 horas.</PRFVolatiteChunk.description>
+  <PRF_EmcPowerGenerator.label>generador eléctrico de EMC</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>Produce energía consumiendo EMC. Debe abastecerse a mano.</PRF_EmcPowerGenerator.description>
 </LanguageData>

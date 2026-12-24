@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_UniversalAutocrafting.label>універсальне авто-створення</PRF_UniversalAutocrafting.label>
-  <PRF_UniversalAutocrafting.description>Створюйте будівлі, що можуть виготовляти рецепти за даними з бази рецептів. Як ваші спеціалізовані майстри, але вони не сплять і не помирають від перевантаження крихт.</PRF_UniversalAutocrafting.description>
-  <PRF_SelfCorrectingAssemblers.label>інтелектуальні складальники</PRF_SelfCorrectingAssemblers.label>
-  <PRF_SelfCorrectingAssemblers.description>Дізнайтеся, як виготовити новий тип складальника, що поступово покращує свою швидкість виготовлення з часом.</PRF_SelfCorrectingAssemblers.description>
+  <PRF_UniversalAutocrafting.label>універсальні складальники</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Будуйте споруди, які виконують рецепти з бази даних. Як ваші найкращі ремісники, тільки не сплять і не вмирають від передозування.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>адаптивні складальники</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Відкриває новий складальник, який з часом працює дедалі швидше.</PRF_SelfCorrectingAssemblers.description>
 
-  <PRF_MachineLearning.label>складні машинні застосування</PRF_MachineLearning.label>
-  <PRF_MachineLearning.description>Навчіть машини самостійно покращувати свої здібності. Це необхідно для розумних складальників, які можуть навчитися будь-якому рецепту.</PRF_MachineLearning.description>
-  <PRF_SelfCorrectingAssemblersII.label>квантові інтелектуальні асемблери</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>Дізнайтеся, як виготовити два нові типи адаптивних асемблерів. Один швидкий, але виробляє дуже низьку якість продукції, інший повільний, але починається з хорошої якості.</PRF_SelfCorrectingAssemblersII.description>
-  <PRF_UniversalAutocrafting.discoveredLetterTitle>Про: Вступ до асемблерів</PRF_UniversalAutocrafting.discoveredLetterTitle>
-  <PRF_UniversalAutocrafting.discoveredLetterText>Ви розблокували свій перший справжній тип асемблера, це практично універсальна машина, яка може виробляти все, що ваші робочі столи можуть зробити. Ви просто копіюєте замовлення з базою рецептів і розміщуєте його поруч із вашим асемблером, щоб показати рецепти.\nЗверніть увагу, що він НЕ МОЖЕ повернути той самий предмет, тому моди типу Mend та Recycle не працюватимуть на асемблерах, оскільки вони знищують продукти, які беруть. \n\nЦей асемблер має рівень 10, що означає, що він МОЖЕ бачити лише рецепти із вимогами до рівня 10 або нижче у базі. Якщо ви підвищите його до наступного рівня, він стане розумнішим і матиме вищий рівень навичок.\nЦей асемблер має фіксовану швидкість і не покращуватиметься з часом, як це станеться у наступному рівні.</PRF_UniversalAutocrafting.discoveredLetterText>
+  <PRF_MachineLearning.label>складні машини</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Навчіть машини вдосконалювати себе. Потрібно для розумних складальників, здатних вивчити будь-який рецепт.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>адаптивні квантові складальники</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Відкриває два нові адаптивні складальники. Один дуже швидкий, але дає погану якість. Другий повільний, зате починає з кращої якості.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Довідка: вступ до складальників</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Ви відкрили свій перший справжній складальник. Ця універсальна машина виконує все, що вміють ваші верстаки. Вивчіть рецепти за допомогою бази даних рецептів, а потім поставте її біля складальника, щоб передати їх.\nУвага: складальники НЕ можуть повернути початковий предмет. Тому моди на кшталт Mend and Recycle з ними не працюють. Покладені предмети витрачаються.\n\nЦей складальник має навичку 10, тож виконує ЛИШЕ рецепти, для яких досить рівня 10. Наступне покоління розумніше й вправніше.\nЦей складальник працює з незмінною швидкістю й, на відміну від наступного покоління, не вдосконалюється з часом.</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

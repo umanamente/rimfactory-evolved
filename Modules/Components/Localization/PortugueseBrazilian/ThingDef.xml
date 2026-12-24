@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_RoboticArm.label>braço robótico</PRF_RoboticArm.label>
-    <PRF_RoboticArm.description>Um braço robótico movido por um motor elétrico. Utilizado na construção de alguns edifícios de automação.</PRF_RoboticArm.description>
+    <PRF_RoboticArm.description>Um braço robótico elétrico necessário para construir edifícios automáticos. É fabricado na mesa de usinagem robótica.</PRF_RoboticArm.description>
 
-    <PRF_ElectronicChip_I.label>chip AI fraco</PRF_ElectronicChip_I.label>
-    <PRF_ElectronicChip_I.description>Uma unidade de processamento tensorial contendo o AI mais rudimentar. Usado para as primeiras máquinas e robôs.</PRF_ElectronicChip_I.description>
+    <PRF_ElectronicChip_I.label>chip de IA simples</PRF_ElectronicChip_I.label>
+    <PRF_ElectronicChip_I.description>Uma unidade de cálculo tensorial com uma IA muito simples. Para as primeiras máquinas e robôs.</PRF_ElectronicChip_I.description>
 
-    <PRF_ElectronicChip_II.label>núcleo de IA avançado</PRF_ElectronicChip_II.label>
-    <PRF_ElectronicChip_II.description>Uma unidade de processamento avançada contendo IA de alta tecnologia, que é usada para máquinas e robôs avançados.</PRF_ElectronicChip_II.description>
+    <PRF_ElectronicChip_II.label>núcleo de IA melhorado</PRF_ElectronicChip_II.label>
+    <PRF_ElectronicChip_II.description>Uma unidade de processamento avançada com uma IA de alta tecnologia. Usada em máquinas e robôs avançados.</PRF_ElectronicChip_II.description>
 
-    <PRF_ElectronicChip_III.label>Processador Qubit</PRF_ElectronicChip_III.label>
-    <PRF_ElectronicChip_III.description>Na computação quântica, um qubit ou bit quântico é a unidade básica de informação quântica - a versão quântica do bit binário clássico fisicamente realizado com um dispositivo de dois estados. Um qubit é um sistema de mecânica quântica de dois estados, um dos sistemas quânticos mais simples exibindo as peculiaridades da mecânica quântica.</PRF_ElectronicChip_III.description>
+    <PRF_ElectronicChip_III.label>processador de qubits</PRF_ElectronicChip_III.label>
+    <PRF_ElectronicChip_III.description>Na computação quântica, um qubit ou bit quântico é a unidade básica de informação quântica, o equivalente do bit clássico, realizado fisicamente por um sistema de dois estados. É um dos sistemas quânticos mais simples em que se manifesta a estranheza da mecânica quântica.</PRF_ElectronicChip_III.description>
 
-    <PRF_DroneModule.label>módulo drone</PRF_DroneModule.label>
-    <PRF_DroneModule.description>Um quadro quadricóptero dormente capaz de voar em baixa altitude.</PRF_DroneModule.description>
+    <PRF_DroneModule.label>módulo de drone</PRF_DroneModule.label>
+    <PRF_DroneModule.description>Uma aeronave não tripulada para tarefas simples. Precisa ser instalada em uma estação de drones para receber o programa adequado.</PRF_DroneModule.description>
 
-    <PRF_DataDisk.label>disco de dados de receita</PRF_DataDisk.label>
-    <PRF_DataDisk.description>Um rolo de fita magnética. Aparentemente, ele pode conter 64 megabytes. Que primitivo ... É usado para criar Recipe DataBases (projeto rimfactory)</PRF_DataDisk.description>
+    <PRF_DataDisk.label>carretel de fita magnética</PRF_DataDisk.label>
+    <PRF_DataDisk.description>Um carretel de fita magnética. Parece que contém 64 megabytes. Que primitivo… Serve para construir os bancos de dados de receitas das máquinas PRF.</PRF_DataDisk.description>
 
-    <PRF_MachineFrame_I.label>quadro de máquina simples</PRF_MachineFrame_I.label>
-    <PRF_MachineFrame_I.description>A concha vazia de um pequeno edifício de automação.</PRF_MachineFrame_I.description>
+    <PRF_MachineFrame_I.label>estrutura de máquina pequena</PRF_MachineFrame_I.label>
+    <PRF_MachineFrame_I.description>Uma estrutura pequena e simples para construir edifícios automáticos.</PRF_MachineFrame_I.description>
 
-    <PRF_MachineFrame_II.label>quadro da máquina</PRF_MachineFrame_II.label>
-    <PRF_MachineFrame_II.description>A concha vazia de um edifício de automação de tamanho médio.</PRF_MachineFrame_II.description>
+    <PRF_MachineFrame_II.label>estrutura de máquina média</PRF_MachineFrame_II.label>
+    <PRF_MachineFrame_II.description>Uma estrutura média para máquinas maiores e mais complexas.</PRF_MachineFrame_II.description>
 
-    <PRF_MachineFrame_III.label>quadro da máquina avançado</PRF_MachineFrame_III.label>
-    <PRF_MachineFrame_III.description>A concha vazia de um edifício de automação avançada.</PRF_MachineFrame_III.description>
+    <PRF_MachineFrame_III.label>estrutura de máquina avançada</PRF_MachineFrame_III.label>
+    <PRF_MachineFrame_III.description>A carcaça vazia de um edifício automático avançado.</PRF_MachineFrame_III.description>
 </LanguageData>

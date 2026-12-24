@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_MetalRefinery.label>Refinaria de Metal</PRF_MetalRefinery.label>
-    <PRF_MetalRefinery.description>Uma refinaria de metais capaz de produzir metais raros por meio de laminação de polímero</PRF_MetalRefinery.description></LanguageData>
+    <PRF_MetalRefinery.label>refinaria de metais</PRF_MetalRefinery.label>
+    <PRF_MetalRefinery.description>Uma refinaria que transforma aço e combustível químico em plastiaço por laminação polimérica.</PRF_MetalRefinery.description></LanguageData>

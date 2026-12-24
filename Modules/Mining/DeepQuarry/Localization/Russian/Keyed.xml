@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkII_HelpText>Выдаёт случайный ресурс в среднем раз в 3 часа. Распространённые ресурсы встречаются чаще. Может привлечь насекомых.</PRF_DeepQuarry_mkII_HelpText>
-  <PRF_DeepQuarry_mkI_HelpText>Выдаёт случайный ресурс в среднем раз в 8 часов. Распространённые ресурсы встречаются чаще. Может привлечь насекомых.</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkIII_HelpText>Импульсный бур Mk.II III уровня регулярно добывает случайные минералы без обычных каменных глыб и без риска появления насекомых. Ресурсы из других модов добавляются автоматически. Если бур выдаёт глыбы, добавленные сторонним модом, для них понадобится патч совместимости.</PRF_DeepQuarry_mkIII_HelpText>
-  <DeepQuarry_TotalSoFar>Общее количество добытых пород: {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <PRF_DeepQuarry_mkII_HelpText>Выдаёт случайный ресурс примерно раз в {period}. Распространённые ресурсы встречаются чаще. Может привлечь насекомых.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>Выдаёт случайный ресурс примерно раз в {period}. Распространённые ресурсы встречаются чаще. Может привлечь насекомых.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>Импульсный бур Mk.II регулярно добывает случайные ресурсы. Он не выдаёт каменных глыб и не привлекает насекомых, поэтому ценных материалов получается гораздо больше.\n\nРесурсы из других модов добавляются автоматически. Если бур выдаёт глыбы, добавленные сторонним модом, для них понадобится патч совместимости.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Всего добыто предметов: {0}</DeepQuarry_TotalSoFar></LanguageData>

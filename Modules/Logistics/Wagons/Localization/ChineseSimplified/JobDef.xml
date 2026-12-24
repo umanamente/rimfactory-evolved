@@ -3,7 +3,7 @@
 
 
 
-  <RFE_WagonDroneDeliver.reportString>正在运送施工所需的 TargetA。</RFE_WagonDroneDeliver.reportString>
-  <RFE_WagonDroneReturn.reportString>正在返回载货车。</RFE_WagonDroneReturn.reportString>
+  <RFE_WagonDroneDeliver.reportString>正在将 TargetA 送往施工处。</RFE_WagonDroneDeliver.reportString>
+  <RFE_WagonDroneReturn.reportString>正在返回运输车。</RFE_WagonDroneReturn.reportString>
   <RFE_WagonDroneWait.reportString>正在等待安全的返回路线。</RFE_WagonDroneWait.reportString>
 </LanguageData>

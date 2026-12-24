@@ -322,11 +322,11 @@
 					<value>
 						<RecipeDef>
 							<defName>PRF_OceanwaterFish</defName>
-							<!-- Translators: Label for a recipe that starts farming oceanwater fish, used in the bill menu. -->
-							<label>grow oceanwater fish</label>
-							<!-- Translators: Description for starting oceanwater fish farming, appears in the recipe tooltip. -->
-							<description>Start the process of farming oceanwater fish.</description>
-							<!-- Translators: Job string shown during active oceanwater fish farming. -->
+							<!-- Translators: Label for a recipe that starts farming saltwater fish, used in the bill menu. -->
+							<label>grow saltwater fish</label>
+							<!-- Translators: Description for starting saltwater fish farming, appears in the recipe tooltip. -->
+							<description>Start the process of farming saltwater fish.</description>
+							<!-- Translators: Job string shown during active saltwater fish farming. -->
 							<jobString>Farming fish.</jobString>
 							<effectWorking>Cook</effectWorking>
 							<workSkill>Cooking</workSkill>

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRFDroneStation_NumberOfDrones>대기 중인 드론: {0}기</PRFDroneStation_NumberOfDrones>
+  <PRFDroneStation_NumberOfDrones>보관 중인 드론: {0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>드론</PRFDroneName>
-  <PRFDroneStationLockdown>강제 휴면</PRFDroneStationLockdown>
-  <PRFDroneStationLockdownDesc>작업중인 모든 드론을 불러들이고 드론 스테이션을 비활성시킵니다.</PRFDroneStationLockdownDesc>
-  <PRFDroneStationLockdownAll>전체 휴면</PRFDroneStationLockdownAll>
-  <PRFDroneStationLockdownAllDesc>맵 상에 존재하는 모든 드론 스테이션을 휴면 상태로 전환합니다.</PRFDroneStationLockdownAllDesc>
-  <PRFDroneStationLiftLockdownAll>전체 활성</PRFDroneStationLiftLockdownAll>
-  <PRFDroneStationLiftLockdownAllDesc>맵 상에 존재하는 모든 드론 스테이션을 활성 상태로 전환합니다.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationLockdown>봉쇄</PRFDroneStationLockdown>
+  <PRFDroneStationLockdownDesc>활동 중인 드론을 모두 불러들이고 드론 스테이션을 끕니다.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownAll>모두 봉쇄</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>지도에 있는 모든 드론 스테이션을 봉쇄합니다.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLiftLockdownAll>모두 다시 켜기</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>지도에 있는 모든 드론 스테이션을 다시 켭니다.</PRFDroneStationLiftLockdownAllDesc>
   <PRFDroneStationSelectArea>{0}\n구역 선택</PRFDroneStationSelectArea>
 
   <ITab_DroneStation_labelKey>설정</ITab_DroneStation_labelKey>
-  <ITab_DroneStation_InfoLabel>이 스테이션에서 수행할 작업을 선택해주세요.</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_InfoLabel>이 드론 스테이션의 작업을 켜거나 끕니다</ITab_DroneStation_InfoLabel>
   <ITab_DroneStation_HeaderLabel>드론 스테이션 설정</ITab_DroneStation_HeaderLabel>
-  <ITab_DroneStation_averageskill>평균 작업 레벨 - </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_averageskill>관련 기술 평균: </ITab_DroneStation_averageskill>
 
-  <ITab_DroneStation_Sleeptimes>드론 스테이션 휴면 시간 (빨간색)</ITab_DroneStation_Sleeptimes>
-  <ITab_DroneStation_SetTargetFuel>유지할 드론 대수</ITab_DroneStation_SetTargetFuel>
+  <ITab_DroneStation_Sleeptimes>드론 스테이션 휴식 시간 (빨간색 표시)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_SetTargetFuel>드론 스테이션 연료량</ITab_DroneStation_SetTargetFuel>
   <PRFDroneStationUnrestricted>제한 없음</PRFDroneStationUnrestricted>
   <RFE_DroneControl_Title>드론</RFE_DroneControl_Title>
-  <RFE_DroneControl_Tip>선택한 기지, 그룹 또는 지도 내 모든 기지의 드론 복귀 및 출동 허가를 관리합니다.</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Tip>선택한 스테이션, 그 스테이션이 속한 그룹, 또는 이 지도에 있는 모든 아군 스테이션의 드론 복귀와 출동 허가를 관리합니다.</RFE_DroneControl_Tip>
   <RFE_DroneControl_Groups>그룹</RFE_DroneControl_Groups>
   <RFE_DroneControl_Map>지도 전체</RFE_DroneControl_Map>
-  <RFE_DroneControl_ThisStation>이 기지</RFE_DroneControl_ThisStation>
+  <RFE_DroneControl_ThisStation>이 스테이션</RFE_DroneControl_ThisStation>
   <RFE_DroneControl_Selected>선택됨</RFE_DroneControl_Selected>
   <RFE_DroneControl_GroupName>그룹: {0}</RFE_DroneControl_GroupName>
   <RFE_DroneControl_Assign>그룹 지정…</RFE_DroneControl_Assign>
@@ -31,14 +31,14 @@
   <RFE_DroneControl_MixedGroups>다른 그룹</RFE_DroneControl_MixedGroups>
   <RFE_DroneControl_NewGroup>새 그룹</RFE_DroneControl_NewGroup>
   <RFE_DroneControl_Create>생성</RFE_DroneControl_Create>
-  <RFE_DroneControl_InvalidName>고유한 그룹 이름을 입력하세요.</RFE_DroneControl_InvalidName>
-  <RFE_DroneControl_NoGroups>그룹이 없습니다. 그룹을 지정해 생성하세요.</RFE_DroneControl_NoGroups>
-  <RFE_DroneControl_Empty>기지 없음</RFE_DroneControl_Empty>
-  <RFE_DroneControl_Count>{1}개 중 {0}개 출동 금지</RFE_DroneControl_Count>
-  <RFE_DroneControl_Allowed>출동 허가</RFE_DroneControl_Allowed>
-  <RFE_DroneControl_Blocked>출동 금지</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_InvalidName>겹치지 않는 그룹 이름을 입력하세요.</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>아직 그룹이 없습니다. 그룹을 지정하면 만들어집니다.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_Empty>스테이션 없음</RFE_DroneControl_Empty>
+  <RFE_DroneControl_Count>{1} 중 {0} 금지됨</RFE_DroneControl_Count>
+  <RFE_DroneControl_Allowed>출동 허가됨</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>출동 금지됨</RFE_DroneControl_Blocked>
   <RFE_DroneControl_Recall>복귀</RFE_DroneControl_Recall>
   <RFE_DroneControl_Permit>출동 허가</RFE_DroneControl_Permit>
-  <RFE_DroneControl_RecallTip>작업 중인 드론을 중단시키고 기지로 복귀시킵니다. 출동 금지가 해제될 때까지 새 출동을 막습니다.</RFE_DroneControl_RecallTip>
-  <RFE_DroneControl_PermitTip>출동 금지를 해제합니다. 전력, 가용 드론, 작업이 있으면 기지가 드론을 출동시킵니다. 복귀 중인 드론은 복귀를 완료합니다.</RFE_DroneControl_PermitTip>
+  <RFE_DroneControl_RecallTip>활동 중인 드론을 중단시켜 스테이션으로 돌려보냅니다. 봉쇄를 풀 때까지 다시 출동하지 않습니다.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>봉쇄를 풉니다. 전력, 사용할 수 있는 드론, 할 일이 있으면 드론을 출동시킬 수 있습니다. 돌아오는 중인 드론은 먼저 복귀를 마칩니다.</RFE_DroneControl_PermitTip>
 </LanguageData>

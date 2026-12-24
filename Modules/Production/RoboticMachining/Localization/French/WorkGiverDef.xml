@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsRoboticMachiningTable.label>exécuter tâches sur la table de usinage robotisé</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.label>travailler à l'établi d'usinage robotisé</DoBillsRoboticMachiningTable.label>
   <DoBillsRoboticMachiningTable.verb>travailler</DoBillsRoboticMachiningTable.verb>
-  <DoBillsRoboticMachiningTable.gerund>Travaillant sur</DoBillsRoboticMachiningTable.gerund>
+  <DoBillsRoboticMachiningTable.gerund>travaille à</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

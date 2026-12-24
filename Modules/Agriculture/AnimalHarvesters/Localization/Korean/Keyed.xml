@@ -2,9 +2,9 @@
 <LanguageData>
 
   <!--================================ Animal Stations ==============================-->
-  <PRF_Shearer_HelpText>동물이 건물 주변에 오면 자동으로 털을 깎습니다. 먹이를 넣어 동물을 유인하세요.</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>동물이 건물 주변에 오면 자동으로 젖을 짭니다. 먹이를 넣어 동물을 유인하세요.</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>동물이 건물 주변에 오면 자동으로 축산물을 채취합니다. 먹이를 넣어 동물을 유인하세요.</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>가까이 온 동물의 털을 자동으로 깎습니다. 동물을 유인하려면 스테이션에 먹이를 넣어 두세요.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>가까이 온 동물의 젖을 자동으로 짭니다. 동물을 유인하려면 스테이션에 먹이를 넣어 두세요.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>가까이 온 동물의 산물을 자동으로 수확합니다. 동물을 유인하려면 스테이션에 먹이를 넣어 두세요.</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>둘 다</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>털 깎기</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>젖 짜기</RFE_HarvesterModeMilking>

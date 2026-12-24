@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DroneCultivator_I.label>Культиватор</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>Здание, которое может самостоятельно сажать и собирать урожай в рабочей зоне вокруг него. Не будут затронуты никакие модификаторы.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_I.label>культиватор с дроном</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>Первый автоматический культиватор. Простой дрон сеет и собирает урожай. Работает медленно, но это хороший первый шаг к автоматизации полей.</PRF_DroneCultivator_I.description>
 
-  <PRF_DroneCultivator_II_sun.label>Культиватор (с солнечной лампой)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.label>культиватор с дронами Mk.II (солнечная лампа)</PRF_DroneCultivator_II_sun.label>
   <PRF_DroneCultivator_II_sun.description>Автоматический культиватор Mk.II с улучшенными дронами и встроенной солнечной лампой. Дроны выгружают урожай в зону хранения, порт ввода-вывода или ящик в радиусе работы. Специальное исследование повышает их навыки до {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
 
-  <PRF_Sprinkler_I.label>Спринклер</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>Здание, которое поливает растения в расширяющемся радиусе, увеличивая их рост на {growth} за раунд. Эффекты наращиваемые, и оно работает даже тогда, когда растения отдыхают.</PRF_Sprinkler_I.description>
+  <PRF_Sprinkler_I.label>спринклер</PRF_Sprinkler_I.label>
+  <PRF_Sprinkler_I.description>Небольшой спринклер поливает растения и за каждый проход ускоряет их рост на {growth}. Эффекты нескольких спринклеров складываются.</PRF_Sprinkler_I.description>
 
   <PRF_DroneCultivator_II.label>культиватор с дронами Mk.II</PRF_DroneCultivator_II.label>
   <PRF_DroneCultivator_II.description>Автоматический культиватор второго поколения использует улучшенных дронов. Они разносят урожай по доступным в рабочей области зонам хранения, портам ввода-вывода и ящикам.</PRF_DroneCultivator_II.description>
@@ -21,5 +21,5 @@
   <PRF_OldTypeCultivator_Xl.label>нанокультиватор Mk.II</PRF_OldTypeCultivator_Xl.label>
   <PRF_OldTypeCultivator_Xl.description>Передовой крупный культиватор на рабочих механитах. Ухаживает за полями и гидропоникой, от посева до сбора урожая, и выгружает урожай в отдельную клетку.</PRF_OldTypeCultivator_Xl.description>
   <PRF_Sprinkler_II.label>спринклер Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>Улучшенный спринклер с ИИ дозирует удобрения для каждого растения. За один цикл рост обработанного растения увеличивается на {growth}. Эффекты складываются.</PRF_Sprinkler_II.description>
+  <PRF_Sprinkler_II.description>Улучшенный спринклер с продвинутым ИИ рассчитывает и дозирует удобрения для каждого растения. За каждый проход рост растений ускоряется на {growth}. Эффекты нескольких спринклеров складываются.</PRF_Sprinkler_II.description>
 </LanguageData>

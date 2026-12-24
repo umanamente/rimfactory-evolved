@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MeatGrinder.label>м'ясорубка</PRF_MeatGrinder.label>
-  <PRF_MeatGrinder.description>Точна м'ясорубка, що перетворює трупи на купки корисних матеріалів: м’ясо, шкіра тощо.</PRF_MeatGrinder.description>
-  <PRF_SelfPrepper.label>промисловий обробник їжі</PRF_SelfPrepper.label>
-  <PRF_SelfPrepper.description>Машина, призначена для кип'ятіння, мелення або помелу сирих харчових ресурсів у інгредієнти, більш придатні для приготування їжі та пивоваріння.</PRF_SelfPrepper.description>
+  <PRF_MeatGrinder.label>промислова м'ясорубка</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Точна машина, яка розділяє трупи на корисні матеріали, як-от м'ясо й шкіра.</PRF_MeatGrinder.description>
+  <PRF_SelfPrepper.label>харчовий комбайн</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Варить, подрібнює або меле сиру їжу, щоб отримати кращі інгредієнти для готування й пивоваріння.</PRF_SelfPrepper.description>
 </LanguageData>

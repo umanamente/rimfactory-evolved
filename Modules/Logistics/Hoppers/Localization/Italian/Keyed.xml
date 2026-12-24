@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>Il hopper intelligente tira gli oggetti vicini dal pavimento o dalle celle di deposito sul proprio centro e li tiene così da poterli usare con un assemblatore.\n\nSe vuoi usarlo su un assemblatore, ricordati di abilitare l’opzione "consenti proibiti" dell’assemblatore per permettere il prelievo dal hopper.</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>Imposta quantità min/massimo</SmartHopper_SetTargetAmount>
-  <SmartHopper_Minimum_Label>Usa Min?</SmartHopper_Minimum_Label>
-  <SmartHopper_Maximum_Label>Usa Max?</SmartHopper_Maximum_Label>
+  <PRF_SmartHopper_HelpText>La tramoggia intelligente attira gli oggetti dal suolo e dalle zone deposito vicine e li tiene pronti per un assemblatore.\n\nAttiva «Permetti oggetti vietati» sull'assemblatore perché possa prenderli dalla tramoggia.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Imposta minimo e massimo</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>Usare un minimo?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>Usare un massimo?</SmartHopper_Maximum_Label>
   <SmartHopper_MaximumKeyword>Massimo</SmartHopper_MaximumKeyword>
   <SmartHopper_MinimumKeyword>Minimo</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>Limite minimo attuale dell'oggetto: {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>Limite massimo attuale dell'oggetto: {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>Quando è abilitato, il hopper intelligente sbloccherà i suoi oggetti se la pila memorizzata ha meno di X unità. Inoltre prenderà gli oggetti solo se ce ne sono abbastanza intorno da superare il minimo.</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>Quando è abilitato, il hopper intelligente smetterà di prendere oggetti se la pila è piena o se la dimensione della pila supera o è uguale a X.</SmartHopper_Maximum_UseTooltip>
+  <SmartHopper_Minimum>Minimo attuale: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Massimo attuale: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Se attivo, la tramoggia intelligente permette i suoi oggetti appena la pila scende sotto X. Inoltre raccoglie oggetti solo se nelle vicinanze ce n'è più del minimo.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Se attivo, la tramoggia intelligente non raccoglie più nulla appena la pila è piena o contiene almeno X pezzi.</SmartHopper_Maximum_UseTooltip>
   <PRF.SmartHopper.ITab.Name>Prelievo</PRF.SmartHopper.ITab.Name>
   <PRF.SmartHopper.ITab.Description>Impostazioni prelievo:</PRF.SmartHopper.ITab.Description>
   <PRF.SmartHopper.ITab.AllowGround>Suolo</PRF.SmartHopper.ITab.AllowGround>
-  <PRF.SmartHopper.ITab.AllowStockpile>Deposito</PRF.SmartHopper.ITab.AllowStockpile>
-  <PRF.SmartHopper.ITab.AllowStorage>Edificio di stoccaggio</PRF.SmartHopper.ITab.AllowStorage>
-  <PRF.SmartHopper.ITab.AllowForbidden>Permetti proibiti</PRF.SmartHopper.ITab.AllowForbidden>
-  <PRF.SmartHopper.ITab.AllowBelt>Consenti nastro</PRF.SmartHopper.ITab.AllowBelt>
-  <SmartHopper_PickupFromGround>Raccogli dal suolo</SmartHopper_PickupFromGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Zona deposito</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Edifici di deposito</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowForbidden>Permetti oggetti vietati</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>Nastri trasportatori</PRF.SmartHopper.ITab.AllowBelt>
+  <SmartHopper_PickupFromGround>Raccogli da terra</SmartHopper_PickupFromGround>
 </LanguageData>

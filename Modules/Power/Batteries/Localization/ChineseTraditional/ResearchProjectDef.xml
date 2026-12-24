@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_EnhancedBatteries.label>小型儲能技術</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>研發只佔一格、可儲存 4 千瓦日電能的電池。</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>雙聯式儲能技術</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>把兩組電芯裝進同一個外殼，製成容量為 16 千瓦日的電池。</PRF_LargeBatteries.description>
-  <PRF_VeryLargeBatteries.label>密封式電池組</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>改善充電電路並密封外殼，便能建造容量為 64 和 256 千瓦日的戶外電池。</PRF_VeryLargeBatteries.description>
+  <PRF_EnhancedBatteries.label>緊湊型電力儲存</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>把 4 千瓦日的儲備放進一格。這種電池需要屋頂，以免線路淋雨。</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>雙聯電池</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>把兩個電池組連接在同一外殼中，建造 16 千瓦日的電池。請保持乾燥。</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>密封電池組</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>建造容量為 64 和 256 千瓦日的防水電池。改進的充電電路減少了充電時的能量損失。</PRF_VeryLargeBatteries.description>
 </LanguageData>

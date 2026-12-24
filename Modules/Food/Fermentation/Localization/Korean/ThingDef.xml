@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     
-    <PRF_FermentingBarrel.label>발효 저장조</PRF_FermentingBarrel.label>
-    <PRF_FermentingBarrel.description>전자동 발효 설비. 최상의 발효 품질을 유지하기 위해 스스로 온도를 조절합니다.</PRF_FermentingBarrel.description></LanguageData>
+    <PRF_FermentingBarrel.label>발효조</PRF_FermentingBarrel.label>
+    <PRF_FermentingBarrel.description>술을 발효하는 전자동 발효조입니다. 최상의 품질을 유지하도록 온도를 스스로 조절합니다.</PRF_FermentingBarrel.description></LanguageData>

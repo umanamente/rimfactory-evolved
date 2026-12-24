@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Translators: Explains smart hopper function: pulls nearby items onto itself for assembler use, holds them,
-       and requires enabling the assembler's "toggle allow forbidden" to permit pulling from the hopper. -->
-  <PRF_SmartHopper_HelpText>The smart hopper pulls in nearby items from the ground or stockpile cells onto itself and holds them so that they can be used by an assembler.\n\nIf you want to use it on an assembler, remember to enable the assembler's "toggle allow forbidden" option to allow the assembler to pull from the hopper.</PRF_SmartHopper_HelpText>
+  <!-- Translators: Explains the smart hopper: it gathers nearby items and holds them for an assembler. Use
+       the exact local text of the toggle SALToggleForbidden ("Allow using forbidden") in the quotation
+       marks. -->
+  <PRF_SmartHopper_HelpText>The smart hopper pulls in nearby items from the ground or stockpile cells onto itself and holds them so that they can be used by an assembler.\n\nIf you want to use it on an assembler, remember to turn on the assembler's “Allow using forbidden” option to allow the assembler to take items from the hopper.</PRF_SmartHopper_HelpText>
   <!-- Translators: Title label in a dialog that lets players set minimum/maximum output amounts for a smart
        hopper or similar storage unit. Reference: Dialog_OutputMinMax.cs, Building_SmartHopper.cs. -->
   <SmartHopper_SetTargetAmount>Set min/max amounts</SmartHopper_SetTargetAmount>
@@ -37,7 +38,7 @@
   <PRF.SmartHopper.ITab.Name>Pickup</PRF.SmartHopper.ITab.Name>
   <!-- Translators: Header label inside the Smart Hopper tab describing pickup settings options. Reference:
        ITab_SmartHopper.cs. -->
-  <PRF.SmartHopper.ITab.Description>Pickup Settings:</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.Description>Pickup settings:</PRF.SmartHopper.ITab.Description>
   <!-- Translators: Checkbox option in the Smart Hopper tab allowing items to be picked up from the ground.
        Reference: ITab_SmartHopper.cs. -->
   <PRF.SmartHopper.ITab.AllowGround>Ground</PRF.SmartHopper.ITab.AllowGround>
@@ -46,13 +47,13 @@
   <PRF.SmartHopper.ITab.AllowStockpile>Stockpile</PRF.SmartHopper.ITab.AllowStockpile>
   <!-- Translators: Checkbox option in the Smart Hopper tab allowing items to be picked up from a storage
        building. Reference: ITab_SmartHopper.cs. -->
-  <PRF.SmartHopper.ITab.AllowStorage>Storage Building</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowStorage>Storage building</PRF.SmartHopper.ITab.AllowStorage>
   <!-- Translators: Checkbox option in the Smart Hopper tab permitting the hopper to pick up forbidden items.
        Reference: ITab_SmartHopper.cs. -->
   <PRF.SmartHopper.ITab.AllowForbidden>Allow forbidden</PRF.SmartHopper.ITab.AllowForbidden>
   <!-- Translators: Checkbox option in the Smart Hopper tab enabling pickup of items placed on conveyor belts.
        Reference: ITab_SmartHopper.cs. -->
-  <PRF.SmartHopper.ITab.AllowBelt>Allow Belt</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowBelt>Allow belt</PRF.SmartHopper.ITab.AllowBelt>
   <!-- Translators: "Pickup from ground" is a label used when configuring the Smart Hopper to collect items
        directly from the floor. -->
   <SmartHopper_PickupFromGround>Pickup from ground</SmartHopper_PickupFromGround>

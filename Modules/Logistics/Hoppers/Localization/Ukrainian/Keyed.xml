@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>Розумний бункер підтягує предмети з підлоги або клітинок складу поблизу до своєї клітинки й утримує їх, щоб складальний автомат міг ними скористатися.\n\nЯкщо використовуєте його зі складальним автоматом, не забудьте ввімкнути в автоматі дозвіл на використання заборонених предметів, щоб він міг брати їх із бункера.</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>Встановити мін/макс значення</SmartHopper_SetTargetAmount>
-  <SmartHopper_Minimum_Label>Використовувати Мін?</SmartHopper_Minimum_Label>
-  <SmartHopper_Maximum_Label>Використовувати Макс?</SmartHopper_Maximum_Label>
+  <PRF_SmartHopper_HelpText>Розумний бункер збирає предмети з підлоги й сусідніх зон складу та тримає їх напоготові для складальника.\n\nУвімкніть у складальнику «Дозволити заборонені предмети», щоб він міг брати їх із бункера.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Задати мінімум і максимум</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>Використовувати мінімум?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>Використовувати максимум?</SmartHopper_Maximum_Label>
   <SmartHopper_MaximumKeyword>Максимум</SmartHopper_MaximumKeyword>
   <SmartHopper_MinimumKeyword>Мінімум</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>Поточний мінімальний ліміт предмету: {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>Поточний максимальний ліміт предмету: {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>Якщо ввімкнено, розумний відбірник буде зняти заборону зі своїх предметів, якщо кількість в сховищі менша за X. Також він прийматиме предмети лише тоді, коли навколо достатньо предметів, щоб перевершити мінімум.</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>Якщо ввімкнено, розумний відбірник зупиниться приймати предмети, якщо купа повна або її розмір дорівнює/перевищує X.</SmartHopper_Maximum_UseTooltip>
+  <SmartHopper_Minimum>Поточний мінімум: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Поточний максимум: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Якщо ввімкнено, розумний бункер дозволяє свої предмети, щойно стос стає меншим за X. Крім того, він бере предмети, лише якщо поблизу їх більше за мінімум.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Якщо ввімкнено, розумний бункер перестає брати, щойно стос повний або містить щонайменше X одиниць.</SmartHopper_Maximum_UseTooltip>
   <PRF.SmartHopper.ITab.Name>Підбір</PRF.SmartHopper.ITab.Name>
   <PRF.SmartHopper.ITab.Description>Налаштування підбору:</PRF.SmartHopper.ITab.Description>
-  <PRF.SmartHopper.ITab.AllowGround>З землі</PRF.SmartHopper.ITab.AllowGround>
-  <PRF.SmartHopper.ITab.AllowStockpile>Склад</PRF.SmartHopper.ITab.AllowStockpile>
-  <PRF.SmartHopper.ITab.AllowStorage>Будівля сховища</PRF.SmartHopper.ITab.AllowStorage>
-  <PRF.SmartHopper.ITab.AllowForbidden>Дозволити заборонені</PRF.SmartHopper.ITab.AllowForbidden>
-  <PRF.SmartHopper.ITab.AllowBelt>Дозволити стрічку</PRF.SmartHopper.ITab.AllowBelt>
-  <SmartHopper_PickupFromGround>Збирати з підлоги</SmartHopper_PickupFromGround>
+  <PRF.SmartHopper.ITab.AllowGround>Підлога</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Зони складу</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Сховища</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowForbidden>Брати заборонені предмети</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>Конвеєрні стрічки</PRF.SmartHopper.ITab.AllowBelt>
+  <SmartHopper_PickupFromGround>Брати з підлоги</SmartHopper_PickupFromGround>
 </LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>chute d'objets</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Cette chute/convoyeur est utilisée pour que les colons ou drones remplissent un convoyeur sans avoir besoin d'un stockpile et d'un extracteur. En gros, c’est un petit stockpile qui pousse automatiquement sur un convoyeur.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>toboggan de convoyeur</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Avec ce toboggan, les colons ou les drones remplissent le convoyeur situé devant, sans zone de stockage ni bras de transfert. C'est en fait un petit stockage qui pousse automatiquement son contenu sur le convoyeur.</PRF_ItemSlide.description></LanguageData>

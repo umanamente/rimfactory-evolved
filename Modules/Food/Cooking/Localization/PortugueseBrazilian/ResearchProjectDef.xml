@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_SelfCooking.label>Auto-cozinhado</PRF_SelfCooking.label>
-    <PRF_SelfCooking.description>Faça edifícios que possam cozinhar suas próprias refeições. Como o seu cozinheiro dedicado, mas não terá interrupções mentais por motivos idiotas.\nEste irá desbloquear alimentos simples e máquinas dedicadas, uma boa entrada na automação.</PRF_SelfCooking.description>
+    <PRF_SelfCooking.label>cozinha automática</PRF_SelfCooking.label>
+    <PRF_SelfCooking.description>O primeiro nível da cozinha automática permite edifícios que preparam comida sozinhos. É como ter um cozinheiro, mas sem colapsos mentais por bobagens.\nDesbloqueia alimentos simples e máquinas especiais, um bom começo para a automação.</PRF_SelfCooking.description>
 
-    <PRF_SelfCookingII.label>Auto-cozimento aprimorado</PRF_SelfCookingII.label>
-    <PRF_SelfCookingII.description>Nossos pesquisadores descobriram uma maneira de produzir alimentos de qualidade ainda melhor em nossos fogões.</PRF_SelfCookingII.description></LanguageData>
+    <PRF_SelfCookingII.label>cozinha automática melhorada</PRF_SelfCookingII.label>
+    <PRF_SelfCookingII.description>O segundo nível da cozinha automática permite refeições ainda melhores.</PRF_SelfCookingII.description></LanguageData>

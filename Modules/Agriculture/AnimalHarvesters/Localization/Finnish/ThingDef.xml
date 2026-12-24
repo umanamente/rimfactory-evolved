@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Shearer.label>keritsin</PRF_Shearer.label>
-  <PRF_Shearer.description>Asema, jossa on liiketunnistimilla varustetut teollisuuskokoiset keritsimet. Kerää villan siirtokunnan eläimistä nopeasti ja automaattisesti.\n\nTäytä laite ruoalla eläinten houkuttelemiseksi. Tuotteet jäävät ruutuun, jossa keritty eläin seisoo.</PRF_Shearer.description>
+  <PRF_Shearer.description>Asema, jossa on liiketunnistimet ja teolliset keritsimet. Kerää yhdyskunnan eläinten villan nopeasti ja automaattisesti.\n\nTäytä asema ruoalla, niin se houkuttelee eläimiä. Villa asetetaan valittuun lähtöruutuun.</PRF_Shearer.description>
   <PRF_Milker.label>lypsykone</PRF_Milker.label>
-  <PRF_Milker.description>Servo-ohjatuilla letkuilla varustettu asema, joka etsii tuotantoeläinten maitorauhaset ja lypsää eläimet.\n\nPidä asemassa ruokaa, jotta eläimet tulevat käsiteltäviksi. Maito jätetään siihen ruutuun, jossa eläin seisoo.</PRF_Milker.description>
+  <PRF_Milker.description>Asema, jonka servo-ohjatut lypsyletkut löytävät utareet itse ja lypsävät eläimet.\n\nTäytä asema ruoalla, niin se houkuttelee eläimiä. Maito asetetaan valittuun lähtöruutuun.</PRF_Milker.description>
   <PRF_GenericAnimalHarvester.label>eläintuotteiden keräin T2</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>Kehittynyt asema, jonka erilaisilla työkaluilla voidaan kerätä kaikenlaisia eläintuotteita hellävaraisesti myös eksoottisemmista eläinlajeista.\n\nPidä asemassa ruokaa, jotta eläimet tulevat käsiteltäviksi. Tuotteet jätetään siihen ruutuun, jossa eläin seisoo.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester.description>Hienostunut laitos, jonka monet työkalut keräävät hellävaraisesti kaikenlaisia eläintuotteita, myös eksoottisimmilta lajeilta.\n\nTäytä laitos ruoalla, niin se houkuttelee eläimiä. Tuotteet asetetaan valittuun lähtöruutuun.</PRF_GenericAnimalHarvester.description>
   <PRF_GenericAnimalHarvester_II.label>eläintuotteiden keräin T3</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>Kehittynyt asema, joka kerää eläimistä monenlaisia tuotteita. Edessä olevaa keräysaluetta voi laajentaa tehovahvistimella. Jos RimFridge on asennettu, asema jäähdyttää ruokaa hidastaakseen sen pilaantumista.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+  <PRF_GenericAnimalHarvester_II.description>Edistynyt keräin, joka saa eläimiltä monenlaisia tuotteita. Ylikellotus laajentaa sen keruualuetta. Jos RimFridge on asennettu, keräin jäähdyttää oman ruokansa, jotta se ei pilaannu.</PRF_GenericAnimalHarvester_II.description></LanguageData>

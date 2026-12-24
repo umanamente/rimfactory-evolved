@@ -2,80 +2,80 @@
 <LanguageData>
 
   <!-- ItemPuller -->
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>활성화</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.NeedToTurnOnPuller>활성화 버튼을 누르기 전에는 작동하지 않습니다.</PRF.NeedToTurnOnPuller>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>작동 여부를 설정합니다.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>이송 방향 좌우 전환</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>물건이 빠져나가는 방향을 반대편으로 돌립니다.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
-  <PRF.Puller.TakeForbiddenItems>상호작용 설정 무시</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>켜면 추출기가 금지된 물품도 가져와 자동으로 금지를 해제합니다. 추출기마다 별도로 설정할 수 있습니다.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>한 번에 한 개씩만 이송</PRF.Puller.takeSingleItemsHmm>
-  <PRF.Puller.takeSingleItemsDesc>체크할 경우 물건을 무더기로 옮기지 않고 한 개씩 차례로 이송합니다.\n\n해제할 경우 무더기를 한꺼번에 옮깁니다.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>이송기 켜기/끄기</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>물품 이송기는 켜기 전까지 작동하지 않습니다.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>장치를 켜거나 끕니다.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>출력 쪽 바꾸기</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>출력하는 쪽을 바꿉니다.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>금지된 물품도 가져오기</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>켜면 이 이송기가 금지된 물품도 가져와 자동으로 금지를 풉니다. 이송기마다 따로 설정합니다.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>한 번에 하나씩 가져오기</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>켜면 이 이송기가 한 번에 물품을 하나만 가져옵니다. 끄면 더미 전체를 한꺼번에 가져옵니다! 이송기마다 따로 설정합니다.</PRF.Puller.takeSingleItemsDesc>
   <!-- FilterTab(puller) -->
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>저장고</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>추출할 물품 필터를 설정합니다.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>복사할 원본 선택</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF_SimplePuller_I_HelpText>상위 모델보다 느린 기본 추출기입니다. 컨베이어, 상자, 디지털 저장고, 보관 구역, 선반, 스마트 호퍼에서 물품을 가져올 수 있습니다. 기본 상태에서는 꺼져 있으므로 켜야 작동합니다. 필터와 설정을 조정하여 운반을 제어하세요. 기본적으로 대상이 물품을 받지 않거나 출력이 막히면 배출하지 않습니다. 흰색 칸은 입력 범위, 노란색 칸은 출력입니다.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>일반 추출기와 유사하지만 인접한 재배 구역의 바닥에서 물품을 가져옵니다. 아직 운반되지 않은 수확물을 수집할 수 있습니다.</PRF_GrowzonePuller_I_HelpText>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>필터</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>이 장치가 가져올 수 있는 물품을 고르세요.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>필터 복사 원본…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>단순한 물품 이송기로, 이후 모델보다 느립니다.\n벨트, 상자, 저장 장치, 저장구역, 선반, 스마트 흡입기에서 물품을 가져올 수 있습니다. 기본적으로 꺼져 있으므로 켜야 작동합니다. 벨트를 저장고에 잇는 데는 필요 없지만 더 복잡한 구성을 만들 때 도움이 됩니다. 더 정밀하게 다루려면 필터와 설정을 지정하세요. 기본 설정에서는 목적지가 그 물품을 받지 않거나 출력 위치가 벽이나 다른 물품으로 막혀 있으면 내려놓지 않습니다.\n\n흰색 칸은 입력 위치, 노란색 칸은 출력 위치입니다.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>재배구역 이송기는 물품 이송기처럼 작동하지만, 칸 하나가 아니라 맞닿은 재배구역 바닥에 있는 모든 물품을 모읍니다. 아직 옮기지 않은 수확물도 거둘 수 있습니다.</PRF_GrowzonePuller_I_HelpText>
 
-  <PRF_SimplePuller_II_HelpText>고급 설정을 갖춘 최신 Mk.II 추출기입니다.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Mk.II 추출기의 벽 장착형입니다.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>90도 각도로 작동하는 추출기입니다. 흰색 칸은 입력, 노란색 칸은 출력이며 설치 후 방향을 변경할 수 있습니다.</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>입력 칸은 재배 구역과 접해야 합니다.</PRF_PlaceWorker_GrowZonePuller>
+  <PRF_SimplePuller_II_HelpText>물품 이송기 Mk.II입니다. Mk.I보다 빠르게 작동합니다.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>물품 이송기 Mk.II의 벽 버전입니다.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>90도로 꺾여 작동하는 물품 이송기입니다. 기능은 일반 이송기와 같습니다. 흰색 칸이 입력, 노란색 칸이 출력입니다. 놓은 뒤에 방향을 바꿀 수 있습니다.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>입력 칸이 재배구역과 맞닿아야 합니다.</PRF_PlaceWorker_GrowZonePuller>
   <RFE_Extraction_Title>추출</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>추출 설정을 엽니다. 추출 여부, 한 번에 가져올 양, 금지된 물품을 가져올지 선택하세요. 선택한 추출기에 즉시 적용됩니다.</RFE_Extraction_Tip>
+  <RFE_Extraction_Tip>추출 설정을 엽니다. 추출할지, 한 번에 얼마나 가져올지, 금지된 물품도 가져올지 고르세요. 변경 사항은 선택한 이송기에 바로 적용됩니다.</RFE_Extraction_Tip>
   <RFE_Extraction_Work>작동</RFE_Extraction_Work>
   <RFE_Extraction_Portion>한 번에</RFE_Extraction_Portion>
   <RFE_Extraction_Forbidden>금지된 물품</RFE_Extraction_Forbidden>
   <RFE_Extraction_Off>꺼짐</RFE_Extraction_Off>
   <RFE_Extraction_On>켜짐</RFE_Extraction_On>
   <RFE_Extraction_Single>물품 하나</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>전체 더미</RFE_Extraction_Stack>
+  <RFE_Extraction_Stack>더미 전체</RFE_Extraction_Stack>
   <RFE_Extraction_Skip>건너뛰기</RFE_Extraction_Skip>
   <RFE_Extraction_Take>가져오기</RFE_Extraction_Take>
   <RFE_Extraction_Mixed>혼합</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{1}개 중 {0}개 켜짐</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>운반한 물품의 금지가 해제됩니다.</RFE_Extraction_Unforbid>
+  <RFE_Extraction_MixedWork>{1} 중 {0} 켜짐</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>옮긴 물품은 금지가 풀립니다.</RFE_Extraction_Unforbid>
 
   <RFE_Route_Title>경로</RFE_Route_Title>
-  <RFE_Route_MixedTitle>이송 팔</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>좌클릭으로 출력, 우클릭으로 입력을 설정합니다. 좌클릭 전용 모드에서는 입력부터 선택하세요. 클릭할 때마다 즉시 적용됩니다.</RFE_Route_Tip>
-  <RFE_Route_Unavailable>이쪽에서는 이 동작을 사용할 수 없습니다.</RFE_Route_Unavailable>
-  <RFE_Route_Finish>2단계: 내려놓을 칸 선택</RFE_Route_Finish>
-  <RFE_Route_Matched>팔과 포트 연결 완료</RFE_Route_Matched>
+  <RFE_Route_MixedTitle>이송기</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>좌클릭은 출력, 우클릭은 입력을 정합니다. 좌클릭 전용 방식에서는 입력을 먼저, 출력을 나중에 고르세요. 클릭할 때마다 바로 적용됩니다.</RFE_Route_Tip>
+  <RFE_Route_Unavailable>이쪽은 이 작업에 쓸 수 없습니다.</RFE_Route_Unavailable>
+  <RFE_Route_Finish>2단계. 내려놓을 칸을 고르세요</RFE_Route_Finish>
+  <RFE_Route_Matched>이송기를 포트에 맞춤</RFE_Route_Matched>
   <RFE_Route_Reversed>경로 반전됨</RFE_Route_Reversed>
   <RFE_Route_NoChange>변경 없음</RFE_Route_NoChange>
   <RFE_Route_Floor>사용 가능 칸</RFE_Route_Floor>
   <RFE_Route_Belt>컨베이어</RFE_Route_Belt>
   <RFE_Route_Storage>저장고</RFE_Route_Storage>
-  <RFE_Route_Source>출력 포트 — 여기서 집기</RFE_Route_Source>
-  <RFE_Route_Sink>입력 포트 — 여기서 내려놓기</RFE_Route_Sink>
+  <RFE_Route_Source>출력 포트: 여기서 집기</RFE_Route_Source>
+  <RFE_Route_Sink>입력 포트: 여기에 놓기</RFE_Route_Sink>
   <RFE_Route_Wall>칸 막힘</RFE_Route_Wall>
-  <RFE_Route_Offline>포트 전력과 저장고 연결을 확인하세요.</RFE_Route_Offline>
-  <RFE_Route_Pusher>이송 팔은 밀어내기 장치를 사용할 수 없습니다.</RFE_Route_Pusher>
+  <RFE_Route_Offline>포트의 전력과 저장고 연결을 확인하세요.</RFE_Route_Offline>
+  <RFE_Route_Pusher>이송기는 푸셔를 사용할 수 없습니다.</RFE_Route_Pusher>
   <RFE_Route_Edge>지도 밖</RFE_Route_Edge>
   <RFE_Route_Take>입력</RFE_Route_Take>
   <RFE_Route_Put>출력</RFE_Route_Put>
   <RFE_Route_All>모두</RFE_Route_All>
   <RFE_Route_Dual>좌클릭 + 우클릭</RFE_Route_Dual>
   <RFE_Route_Steps>좌클릭만</RFE_Route_Steps>
-  <RFE_Route_RMB>오른쪽</RFE_Route_RMB>
-  <RFE_Route_LMB>왼쪽</RFE_Route_LMB>
+  <RFE_Route_RMB>우클릭</RFE_Route_RMB>
+  <RFE_Route_LMB>좌클릭</RFE_Route_LMB>
   <RFE_Route_Grab>집기</RFE_Route_Grab>
-  <RFE_Route_Drop>내려놓기</RFE_Route_Drop>
+  <RFE_Route_Drop>놓기</RFE_Route_Drop>
   <RFE_Route_LeftAssign>다음 좌클릭</RFE_Route_LeftAssign>
   <RFE_Route_Mixed>혼합</RFE_Route_Mixed>
-  <RFE_Route_Swap>양끝 교환</RFE_Route_Swap>
-  <RFE_Route_SwapHint>가능하면 입력과 출력을 교환합니다.</RFE_Route_SwapHint>
+  <RFE_Route_Swap>양 끝 바꾸기</RFE_Route_Swap>
+  <RFE_Route_SwapHint>가능하면 입력과 출력을 맞바꿉니다.</RFE_Route_SwapHint>
   <RFE_Route_Recommended>권장</RFE_Route_Recommended>
-  <RFE_Route_Auto>포트 매칭</RFE_Route_Auto>
-  <RFE_Route_AutoHint>명확한 포트만 매칭합니다.</RFE_Route_AutoHint>
-  <RFE_Route_Scope>한 개의 팔은 지도, 그룹은 도식을 사용하세요.</RFE_Route_Scope>
-  <RFE_Route_Focus>모두를 선택해 그룹 전체를 편집하세요.</RFE_Route_Focus>
-  <RFE_Route_Hint>칸을 클릭하면 즉시 경로가 바뀝니다.</RFE_Route_Hint>
-  <RFE_Route_LeftOnly>이 모드에서는 마우스 왼쪽 버튼을 사용하세요.</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>공유 칸입니다. 번호로 팔을 선택하세요.</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>도식에서 그룹의 내려놓을 칸을 고르세요.</RFE_Route_UseDiagram>
-  <RFE_Route_Stay>선택한 경로를 먼저 완료하세요.</RFE_Route_Stay>
-  <RFE_Route_Updated>팔 설정 변경됨</RFE_Route_Updated>
+  <RFE_Route_Auto>포트에 맞추기</RFE_Route_Auto>
+  <RFE_Route_AutoHint>확실한 포트에만 맞춥니다.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>이송기 하나는 지도에서, 그룹은 도식에서.</RFE_Route_Scope>
+  <RFE_Route_Focus>그룹 전체를 편집하려면 ‘모두’를 누르세요.</RFE_Route_Focus>
+  <RFE_Route_Hint>칸을 클릭하면 경로가 바로 바뀝니다.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>이 방식에서는 마우스 왼쪽 버튼을 쓰세요.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>함께 쓰는 칸입니다. 번호로 이송기를 고르세요.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>그룹의 출력 위치는 도식에서 고르세요.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>선택한 경로를 먼저 마치세요.</RFE_Route_Stay>
+  <RFE_Route_Updated>바뀐 이송기</RFE_Route_Updated>
 </LanguageData>

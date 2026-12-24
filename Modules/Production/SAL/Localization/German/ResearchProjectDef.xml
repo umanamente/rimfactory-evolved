@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALGodlyCrafting.label>S.A.L Prime Fertigung</PRF_SALGodlyCrafting.label>
-  <PRF_SALGodlyCrafting.description>Nach mehreren intensiven Forschungsstunden kann man endlich die feinste Maschine erwerben. Prime Fertigung führt Herstellungsstufen ein, die den meisten Menschen unbekannt sind. Nur die fortschrittlichsten Gesellschaften haben dieses Wunder der Technik erreicht – aber zu welchem Preis?</PRF_SALGodlyCrafting.description>
-  <PRF_SALResearchI.label>S.A.L autonome Fertigung I</PRF_SALResearchI.label>
-  <PRF_SALResearchI.description>Lerne, Maschinen so zu programmieren, dass sie geschickte Arbeit verrichten können.</PRF_SALResearchI.description>
-  <PRF_SALResearchI.discoveredLetterTitle>Über: S.A.L Automatisierungsroboter</PRF_SALResearchI.discoveredLetterTitle>
-  <PRF_SALResearchI.discoveredLetterText>Mit dieser Forschung hast du S.A.L Automatisierungsroboter freigeschaltet.\nDies sind platzierbare Roboter, die an einer Werkbank befestigt werden, wo ein Mensch stehen würde, und dann beginnen sie dort zu arbeiten.\n\nDer Name "S.A.L" ist eine Hommage an das ursprüngliche SAL-Mod, aus dem Project RimFactory hervorgegangen ist.</PRF_SALResearchI.discoveredLetterText>
-  <PRF_SALResearchII.label>S.A.L autonome Fertigung II</PRF_SALResearchII.label>
-  <PRF_SALResearchII.description>Vertiefe dein Verständnis der Programmierung autonomer Maschinen, sodass du sie schneller, besser und genauer fertigen lassen kannst.</PRF_SALResearchII.description>
-  <PRF_SALResearchIII.label>S.A.L Spezialisierung</PRF_SALResearchIII.label>
-  <PRF_SALResearchIII.description>Weitere Fortschritte in der Maschinenprogrammierung ermöglichen es dir, deine S.A.L‑Maschinen auf spezifische Rollen zu spezialisieren und diese effizienter auszuführen.</PRF_SALResearchIII.description>
-  <PRF_SALResearchIV.label>S.A.L Kunst I</PRF_SALResearchIV.label>
-  <PRF_SALResearchIV.description>Lerne die Techniken des Hyperrechnens und neuronaler Netzwerke kennen, damit Maschinen angemessene halbwegs ansprechende Kunst schaffen können.</PRF_SALResearchIV.description>
-  <PRF_SALResearchV.label>S.A.L Kunst II</PRF_SALResearchV.label>
-  <PRF_SALResearchV.description>Kombiniert mit Übertaktung lässt sich deine neuronale Netzwerke viel schneller reagieren, was die Qualität der von deinen Maschinen produzierten Kunst drastisch verbessert.</PRF_SALResearchV.description>
-  <PRF_SALResearchVI.label>S.A.L autonome Übertaktung I</PRF_SALResearchVI.label>
-  <PRF_SALResearchVI.description>Allgemeine S.A.L‑Maschinen arbeiten oft zu langsam und führen zu langsamer Produktion. Durch die Möglichkeit, ihre Betriebssysteme zu übertakten, erhöhst du die Produktionsgeschwindigkeit auf Kosten der Qualität einiger Produkte.</PRF_SALResearchVI.description>
-  <PRF_SALResearchVII.label>S.A.L autonome Küche</PRF_SALResearchVII.label>
-  <PRF_SALResearchVII.description>Lerne, Auto‑Assemblern genügend Geschicklichkeit und Präzision zu verleihen, damit sie deine Köche effizient ersetzen können.</PRF_SALResearchVII.description>
-  <PRF_SALResearchVIII.label>S.A.L autonome Übertaktung II</PRF_SALResearchVIII.label>
-  <PRF_SALResearchVIII.description>Erhöhungen der Servoschnelligkeit und interner Visualisierungskomputer lassen diesen S.A.L‑Fertiger noch schneller arbeiten als zuvor. Henry Ford wäre stolz.</PRF_SALResearchVIII.description>
+  <PRF_SALGodlyCrafting.label>S.A.L. Spitzenfertigung</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Nach langer, intensiver Forschung ist endlich die beste Maschine in Reichweite. Diese Stufe der Fertigung kennen nur die fortschrittlichsten Gesellschaften. Aber zu welchem Preis?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>S.A.L. autonome Fertigung I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Lerne, Maschinen für anspruchsvolle Arbeit zu programmieren.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Info: S.A.L. Roboter</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Du hast die S.A.L. Roboter freigeschaltet.\nStelle sie an einer Werkbank dort auf, wo sonst ein Mensch stehen würde, und sie beginnen, die Aufträge abzuarbeiten.\n\nDer Name „S.A.L.“ ist eine Hommage an den ursprünglichen Mod SAL, aus dem Project RimFactory hervorgegangen ist.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>S.A.L. autonome Fertigung II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Ein tieferes Verständnis autonomer Maschinen macht ihre Arbeit schneller, besser und genauer.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>S.A.L. Spezialisierung</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Weitere Fortschritte erlauben es, S.A.L. Maschinen auf bestimmte Aufgaben zu spezialisieren, die sie dann effizienter erledigen.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>S.A.L. Kunst I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Hochleistungsrechnen und neuronale Netze ermöglichen es Maschinen, halbwegs ansehnliche Kunst zu schaffen.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>S.A.L. Kunst II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Übertaktet reagieren deine neuronalen Netze viel schneller. Das verbessert die Qualität der Maschinenkunst enorm.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>S.A.L. autonome Übertaktung I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Allgemeine S.A.L. Maschinen arbeiten oft zu langsam. Übertaktete Betriebssysteme beschleunigen die Produktion auf Kosten der Qualität.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>S.A.L. autonome Küche</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Verleiht Montageautomaten genug Geschick und Präzision, um deine Köche zu ersetzen.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>S.A.L. autonome Übertaktung II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Schnellere Servomotoren und eine bessere Bilderkennung lassen diesen S.A.L. noch schneller arbeiten. Henry Ford wäre stolz.</PRF_SALResearchVIII.description>
 </LanguageData>

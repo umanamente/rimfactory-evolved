@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCookerI.label>teollisuuskeittokone</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>Teollinen keittokone, joka valmistaa automaattisesti yksinkertaisia aterioita. Tarvitsee raaka-aineita ja sähköä. Ruoanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}. Valkoiset ruudut osoittavat syöttöalueen ja keltainen lähtöruudun.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerI.label>teollinen automaattikeitin</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Teollinen automaattikeitin, joka valmistaa yksinkertaisia ruokia. Tarvitsee raakaa ruokaa ja virtaa. Ruuanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}. Valkoiset ruudut näyttävät syöttöalueen, keltainen lähdön.</PRF_SelfCookerI.description>
   <PRF_SelfCookerII.label>moderni automaattikeitin</PRF_SelfCookerII.label>
-  <PRF_SelfCookerII.description>Automaattikeitin, joka käyttää sähkölieden reseptejä. Ruoanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerII.description>Automaattikeitin, joka käyttää sähkölieden reseptejä. Ruuanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}.</PRF_SelfCookerII.description>
   <PRF_SelfCookerIII.label>avaruustekninen automaattikeitin</PRF_SelfCookerIII.label>
-  <PRF_SelfCookerIII.description>Kehittynyt automaattikeitin, joka käyttää sähkölieden reseptejä. Ruoanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}. Tuotanto ei aiheuta ruokamyrkytystä.</PRF_SelfCookerIII.description></LanguageData>
+  <PRF_SelfCookerIII.description>Edistynyt automaattikeitin, joka käyttää sähkölieden reseptejä. Ruuanlaittotaito: {cookingSkill}. Työnopeus: ×{workSpeed}. Ei aiheuta ruokamyrkytyksiä.</PRF_SelfCookerIII.description></LanguageData>

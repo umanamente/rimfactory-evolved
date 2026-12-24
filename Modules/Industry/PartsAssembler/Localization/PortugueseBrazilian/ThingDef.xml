@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_PartAssembler.label>Montador de peça</PRF_PartAssembler.label>
-    <PRF_PartAssembler.description>Este é um montador predefinido que cria peças para produção posterior, como componentes, peças prf e muito mais.</PRF_PartAssembler.description></LanguageData>
+    <PRF_PartAssembler.label>montador básico</PRF_PartAssembler.label>
+    <PRF_PartAssembler.description>Um montador com receitas fixas. Fabrica componentes, peças PRF e outras peças para a produção.</PRF_PartAssembler.description></LanguageData>

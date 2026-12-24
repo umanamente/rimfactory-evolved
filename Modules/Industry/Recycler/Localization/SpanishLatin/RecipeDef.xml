@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Anything.label>destruir cualquier cosa</PRF_Destroy_Anything.label>
-  <PRF_Destroy_Anything.description>Destruir cualquier cosa. Esto eliminará rápidamente cualquier objeto no deseado.\nEstablece filtros antes de ejecutar esta orden o tus colonos derretirán todo tu material caro.</PRF_Destroy_Anything.description>
-  <PRF_Destroy_Anything.jobString>Pulverizando objetos.</PRF_Destroy_Anything.jobString>
-  <PRF_Destroy_Chunks.label>destruir trozos de piedra</PRF_Destroy_Chunks.label>
-  <PRF_Destroy_Chunks.description>Trituramos los trozos de piedra no deseados hasta convertirlos en polvo y destruirlos por completo.</PRF_Destroy_Chunks.description>
-  <PRF_Destroy_Chunks.jobString>Triturando.</PRF_Destroy_Chunks.jobString>
+  <PRF_Destroy_Anything.label>destruir objetos</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Destruye objetos. Así te deshaces rápido de lo que no quieres.\nConfigura antes los filtros o se fundirán tus objetos de valor.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Destruyendo objetos.</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>destruir trozos de roca</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Reduce a polvo los trozos de roca que no quieres.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Triturando trozos de roca.</PRF_Destroy_Chunks.jobString>
   <PRF_Recycle_Apparel.label>reciclar ropa</PRF_Recycle_Apparel.label>
-  <PRF_Recycle_Apparel.description>Recicla la ropa de nuevo en recursos primarios.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.description>Descompón la ropa en materias primas.</PRF_Recycle_Apparel.description>
   <PRF_Recycle_Apparel.jobString>Reciclando ropa.</PRF_Recycle_Apparel.jobString>
-  <PRF_Recycle_Weapon.label>reciclar arma</PRF_Recycle_Weapon.label>
-  <PRF_Recycle_Weapon.description>Recicla las armas de nuevo en recursos primarios.</PRF_Recycle_Weapon.description>
-  <PRF_Recycle_Weapon.jobString>Fundiendo arma.</PRF_Recycle_Weapon.jobString>
+  <PRF_Recycle_Weapon.label>reciclar armas</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Descompón las armas en materias primas.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Reciclando armas.</PRF_Recycle_Weapon.jobString>
 </LanguageData>

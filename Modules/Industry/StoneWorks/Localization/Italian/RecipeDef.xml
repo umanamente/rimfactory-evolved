@@ -10,12 +10,12 @@
   <PRF_SandstoneBlocksBulk.description>Taglia i pezzi di arenaria in blocchi di arenaria utilizzabili in serie.</PRF_SandstoneBlocksBulk.description>
   <PRF_SlateBlocksBulk.label>produci blocchi di ardesia in serie</PRF_SlateBlocksBulk.label>
   <PRF_SlateBlocksBulk.description>Taglia i pezzi di ardesia in blocchi di ardesia utilizzabili in serie.</PRF_SlateBlocksBulk.description>
-  <PRF_StoneBlocksAnyBulk.label>produci blocchi di pietra in serie</PRF_StoneBlocksAnyBulk.label>
-  <PRF_StoneBlocksAnyBulk.description>Taglia i pezzi di roccia in blocchi di pietra utilizzabili in serie.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>taglia blocchi di pietra qualsiasi (in grandi quantità)</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Taglia grandi quantità di roccia in blocchi di pietra.</PRF_StoneBlocksAnyBulk.description>
   <PRF_GraniteBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_GraniteBlocksBulk.jobString>
   <PRF_LimestoneBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_LimestoneBlocksBulk.jobString>
   <PRF_MarbleBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_MarbleBlocksBulk.jobString>
   <PRF_SandstoneBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_SandstoneBlocksBulk.jobString>
   <PRF_SlateBlocksBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_SlateBlocksBulk.jobString>
-  <PRF_StoneBlocksAnyBulk.jobString>Taglio dei blocchi di pietra dal pezzo.</PRF_StoneBlocksAnyBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Taglia blocchi di pietra.</PRF_StoneBlocksAnyBulk.jobString>
 </LanguageData>

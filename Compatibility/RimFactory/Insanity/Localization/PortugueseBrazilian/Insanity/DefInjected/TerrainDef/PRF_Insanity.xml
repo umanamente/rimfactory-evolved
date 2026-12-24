@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFXCompositeTile.label>Bloco X-Composite</PRFXCompositeTile.label>
-  <PRFXCompositeTile.description>Os ladrilhos X-Composite são gravados com padrões complexos. Eles são incrivelmente bonitos. Ideal para se mostrar como um brilho vermelho/prateado.</PRFXCompositeTile.description>
-  <PRFYCompositeTile.label>Bloco Y-Composite</PRFYCompositeTile.label>
-  <PRFYCompositeTile.description>Ladrilhos Y-Composite. Muito menos bonito do que o X-Composite, mas mais fácil de construir e oferece um grande incentivo à limpeza.</PRFYCompositeTile.description>
-  <PRFZCompositeTile.label>Bloco Z-Composite</PRFZCompositeTile.label>
-  <PRFZCompositeTile.description>Ladrilhos Z-composite gravados com hologramas 3D. Ridiculamente bonito e oferece limpeza moderada.</PRFZCompositeTile.description>
-  <PRFFloorComputer.label>Piso AI</PRFFloorComputer.label>
-  <PRFFloorComputer.description>Luzes intermitentes assustadoras estão embutidas no chão. Ridiculamente caro. Oferece beleza moderada. Curiosamente, eles são usados ​​até mesmo para ...</PRFFloorComputer.description>
+  <PRFXCompositeTile.label>ladrilho de X-Composite</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Ladrilhos de X-Composite com gravações elaboradas. Incrivelmente belos. Perfeitos para se exibir como um quindecilionário dos Glitterworlds.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>ladrilho de Y-Composite</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Ladrilhos de Y-Composite. Bem menos belos que os de X-Composite, mas mais fáceis de assentar e com ótima limpeza.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>ladrilho de Z-Composite</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Ladrilhos de Z-Composite com hologramas 3D gravados. Ridiculamente belos e um pouco mais limpos.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>piso de IA</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Luzes piscantes sinistras embutidas no piso. Ridiculamente caro. Moderadamente belo. Vai saber para que serve…</PRFFloorComputer.description>
 </LanguageData>

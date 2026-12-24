@@ -50,7 +50,7 @@ Add a steel bill with **Do until you have X** and a uranium bill below it. Urani
 
 - [Pulse drill Mk.II](PRF_DeepQuarry_mkIII.md)
 - [Metal refinery](../Industry/PRF_MetalRefinery.md)
-- [S.A.L automated miner](../Production/SAL/PRF_SALAutoMinerI.md)
+- [S.A.L. automated miner](../Production/SAL/PRF_SALAutoMinerI.md)
 
 ## Technical details
 

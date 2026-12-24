@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Conta pile</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Conta le pile di oggetti invece del totale dell'oggetto indicato</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Conta le pile</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Conta le pile invece della quantità totale di questo oggetto.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
   <PRF_TotalStacksNum>Numero totale di pile: {0}</PRF_TotalStacksNum>
   <PRFItemsTab>Oggetti</PRFItemsTab>
-  <PRF.Common.ObeysStorageFilters>Rispetta i filtri di stoccaggio</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>Solo gli oggetti accettati dal filtro di destinazione verranno inviati. I prodotti rimarranno in attesa finché non sarà disponibile una destinazione valida.</PRF.Common.ObeysStorageFiltersDesc>
-  <PRFStorageBuildingGainsName>Questo edificio di stoccaggio è ora chiamato {0}.</PRFStorageBuildingGainsName>
+  <PRF.Common.ObeysStorageFilters>Rispetta i filtri del deposito</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Fa uscire solo gli oggetti ammessi dal filtro della destinazione. Gli altri prodotti restano nella macchina finché non si libera una destinazione adatta.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFStorageBuildingGainsName>Questo edificio di deposito ora si chiama {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Pile: {0} · Risultati: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Pile: {0}/{1} · Risultati: {2}</PRFItemsTabLabel_Crate>
-  <PRFItemsTabLabel_Empty>Attualmente non ci sono oggetti immagazzinati.</PRFItemsTabLabel_Empty>
+  <PRFItemsTabLabel_Empty>Al momento non ci sono oggetti nel deposito.</PRFItemsTabLabel_Empty>
   <PRFRenameMassStorageUnitLabel>Rinomina</PRFRenameMassStorageUnitLabel>
   <PRFRenameMassStorageUnitDesc>Rinomina questo edificio.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0} pile</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1} pile</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Seleziona colono...</PRFMassStorageRightClickSelectPawn>
-  <PRFReorganize>Riorganizza</PRFReorganize>
-  <PRFReorganize_Desc>Re‑registra le porte I/O, riorganizza e ripila gli oggetti.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Riorganizzazione completata.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>Fonte di oggetti</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>EMC nell'unità di stoccaggio: {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>Nessun deposito associato.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>Il deposito associato non è disponibile per il trasferimento di oggetti.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>Trascina il bordo destro per ridimensionare. Fai doppio clic per ripristinare la larghezza predefinita.</RFE_Stock_Resize>
+  <PRFMassStorageRightClickSelectPawn>Scegli un colono…</PRFMassStorageRightClickSelectPawn>
+  <PRFReorganize>Riordina</PRFReorganize>
+  <PRFReorganize_Desc>Ricollega le porte I/O, ordina gli oggetti e rifà le pile.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Riordinato.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Origine degli oggetti</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC nel deposito: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Nessuna unità di deposito collegata.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>L'unità di deposito collegata non è disponibile per il trasferimento.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Trascina il bordo destro per cambiare la larghezza. Doppio clic per tornare a quella predefinita.</RFE_Stock_Resize>
   <RFE_Stock_All>Tutti</RFE_Stock_All>
   <RFE_Stock_Materials>Materiali</RFE_Stock_Materials>
   <RFE_Stock_Food>Cibo</RFE_Stock_Food>
   <RFE_Stock_Products>Prodotti</RFE_Stock_Products>
-  <RFE_Stock_Medical>Medicali</RFE_Stock_Medical>
+  <RFE_Stock_Medical>Medicina</RFE_Stock_Medical>
   <RFE_Stock_Gear>Attrezzatura</RFE_Stock_Gear>
   <RFE_Stock_Other>Altro</RFE_Stock_Other>
-  <RFE_Stock_Stacks>Pila</RFE_Stock_Stacks>
+  <RFE_Stock_Stacks>Pile</RFE_Stock_Stacks>
   <RFE_Stock_Kinds>Tipi</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0} unità</RFE_Stock_Units>
   <RFE_Stock_Available>Disponibili {0}</RFE_Stock_Available>
   <RFE_Stock_Locked>Vietati {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>Cerca tutti gli oggetti</RFE_Stock_Search>
+  <RFE_Stock_Search>Cerca nel deposito</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>Cancella ricerca</RFE_Stock_ClearSearch>
-  <RFE_Stock_Families>Tutte le sotto-categorie</RFE_Stock_Families>
-  <RFE_Stock_Most>Più elementi prima</RFE_Stock_Most>
-  <RFE_Stock_Least>Meno elementi prima</RFE_Stock_Least>
+  <RFE_Stock_Families>Tutte le sottocategorie</RFE_Stock_Families>
+  <RFE_Stock_Most>Prima i più numerosi</RFE_Stock_Most>
+  <RFE_Stock_Least>Prima i meno numerosi</RFE_Stock_Least>
   <RFE_Stock_Name>Per nome</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>Pilastri più grandi prima</RFE_Stock_StackOrder>
+  <RFE_Stock_StackOrder>Prima chi ha più pile</RFE_Stock_StackOrder>
   <RFE_Stock_Favorites>Solo oggetti fissati</RFE_Stock_Favorites>
   <RFE_Stock_Compact>Griglia compatta</RFE_Stock_Compact>
   <RFE_Stock_Normal>Mostra nomi</RFE_Stock_Normal>
@@ -59,25 +59,25 @@
   <RFE_Stock_AnyMaterial>Tutti i materiali</RFE_Stock_AnyMaterial>
   <RFE_Stock_AnyQuality>Tutte le qualità</RFE_Stock_AnyQuality>
   <RFE_Stock_AnySize>Tutte le dimensioni</RFE_Stock_AnySize>
-  <RFE_Stock_Allowed>Consentiti</RFE_Stock_Allowed>
+  <RFE_Stock_Allowed>Permessi</RFE_Stock_Allowed>
   <RFE_Stock_Forbidden>Vietati</RFE_Stock_Forbidden>
-  <RFE_Stock_Allow>Autorizza</RFE_Stock_Allow>
+  <RFE_Stock_Allow>Permetti</RFE_Stock_Allow>
   <RFE_Stock_Forbid>Vieta</RFE_Stock_Forbid>
   <RFE_Stock_Total>Totale</RFE_Stock_Total>
   <RFE_Stock_Full>Pile piene</RFE_Stock_Full>
-  <RFE_Stock_Partial>Pile parziali</RFE_Stock_Partial>
+  <RFE_Stock_Partial>Pile incomplete</RFE_Stock_Partial>
   <RFE_Stock_Single>Oggetti singoli</RFE_Stock_Single>
-  <RFE_Stock_Instances>Mostra oggetti singoli</RFE_Stock_Instances>
+  <RFE_Stock_Instances>Singoli esemplari</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>Tutte le pile</RFE_Stock_AllStacks>
   <RFE_Stock_Close>Comprimi dettagli</RFE_Stock_Close>
-  <RFE_Stock_Back>Indietro al deposito</RFE_Stock_Back>
-  <RFE_Stock_Actions>Ordini colono</RFE_Stock_Actions>
+  <RFE_Stock_Back>Torna al deposito</RFE_Stock_Back>
+  <RFE_Stock_Actions>Ordini ai coloni</RFE_Stock_Actions>
   <RFE_Stock_NoOrders>Nessun ordine disponibile</RFE_Stock_NoOrders>
-  <RFE_Stock_Drop>Ejecta</RFE_Stock_Drop>
-  <RFE_Stock_Failed>Impossibile eiettare la pila selezionata.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>Impossibile restituire la pila. Controlla le prenotazioni, i filtri di deposito e lo spazio disponibile.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Drop>Espelli</RFE_Stock_Drop>
+  <RFE_Stock_Failed>Impossibile espellere la pila selezionata.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Impossibile rimettere la pila. Controlla prenotazioni, filtro del deposito e spazio libero.</RFE_Stock_ReturnFailed>
   <RFE_Stock_Undo>Annulla</RFE_Stock_Undo>
-  <RFE_Stock_Ejected>Eiettato {0}</RFE_Stock_Ejected>
+  <RFE_Stock_Ejected>Espulso {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Mostra oggetti corrispondenti</RFE_Stock_Details>
-  <RFE_Stock_Durability>Punti vita</RFE_Stock_Durability>
+  <RFE_Stock_Durability>Stato</RFE_Stock_Durability>
 </LanguageData>

@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>開啟或關閉提取。</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>切換提取</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>切換物品輸出的一側。</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>開啟或關閉此設備。</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>開啟或關閉提取器</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>切換輸出側。</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>切換輸出側</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.NeedToTurnOnPuller>提取器在開啟前不會運作。</PRF.NeedToTurnOnPuller>
+  <PRF.NeedToTurnOnPuller>物品提取器在開啟之前不會工作。</PRF.NeedToTurnOnPuller>
   <PRF.Puller.TakeForbiddenItems>提取被禁用的物品</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>啟用后，提取器也會取走禁用物品，并自動解除其禁用狀態。每臺提取器可單獨設定。</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsDesc>啟用後，每次只提取一個物品。關閉後，每次提取整疊物品。每台提取器可分別設定。</PRF.Puller.takeSingleItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>每次提取一個物品</PRF.Puller.takeSingleItemsHmm>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>選擇複製來源</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>設定要提取的物品篩選器。</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>倉儲</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF_SimplePuller_I_HelpText>提取器可從輸送帶、儲物箱、數位儲存單元、儲存區、貨架和智慧料斗取物。預設關閉，設定篩選後再啟動。目標位置被擋住或不接受物品時，預設不會輸出。\n\n白格是輸入，黃格是輸出。</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>從相鄰種植區地面提取物品。可在殖民者搬運前送出剛收穫的作物。</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>速度更快並有額外設定的二型提取器。</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>可嵌入牆壁的二型提取器。</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>使輸出轉向 90 度。白格是輸入，黃格是輸出。安裝後可切換方向。</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>輸入格必須接觸種植區。</PRF_PlaceWorker_GrowZonePuller>
+  <PRF.Puller.TakeForbiddenItemsDesc>啟用後，此提取器也會取走被禁用的物品，並自動將其解除禁用。每台提取器單獨設定。</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsDesc>啟用後，此提取器每次只取一個物品。否則一次取走整堆！每台提取器單獨設定。</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>每次只取一個物品</PRF.Puller.takeSingleItemsHmm>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>複製篩選設定，來源……</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>選擇此設備可以取走哪些物品。</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>篩選</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF_SimplePuller_I_HelpText>簡單的物品提取器，比後來的型號慢。\n它可以從輸送帶、儲存箱、儲存單元、儲存區、置物架和智慧進料口取走物品。預設關閉，需要開啟才能工作。輸送帶把物品送入倉庫時並不需要它，但它有助於實現更複雜的邏輯。要更好地控制它，請設定篩選和其他選項。預設情況下，如果目的地不接受該物品，或輸出位置被牆壁或其他物品擋住，提取器不會放下物品。\n\n白色格子為輸入位置，黃色格子為輸出位置。</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>種植區提取器的用法與物品提取器類似，但它不是從單個格子取物，而是收集相鄰種植區內地上的所有物品。這樣就能取走尚未搬運的收穫物。</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>物品提取器 Mk.II。工作速度比 Mk.I 快。</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>物品提取器 Mk.II 的牆內版本。</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>以 90 度角工作的物品提取器。功能與普通提取器相同：白色格子為輸入位置，黃色格子為輸出位置。放置後可以更改方向。</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>輸入格必須與種植區相鄰。</PRF_PlaceWorker_GrowZonePuller>
   <RFE_Extraction_Title>提取</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>打開提取設定。選擇是否提取、每次提取數量以及是否提取禁用物品。更改立即套用至選定提取器。</RFE_Extraction_Tip>
+  <RFE_Extraction_Tip>打開提取設定。選擇是否提取、每次取走多少，以及是否取走被禁用的物品。更改會立即應用到選中的提取器。</RFE_Extraction_Tip>
   <RFE_Extraction_Work>運行</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>每次</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>禁用物品</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Portion>每次取走</RFE_Extraction_Portion>
+  <RFE_Extraction_Forbidden>被禁用的物品</RFE_Extraction_Forbidden>
   <RFE_Extraction_Off>關閉</RFE_Extraction_Off>
   <RFE_Extraction_On>開啟</RFE_Extraction_On>
-  <RFE_Extraction_Single>單個物品</RFE_Extraction_Single>
+  <RFE_Extraction_Single>一個物品</RFE_Extraction_Single>
   <RFE_Extraction_Stack>整堆</RFE_Extraction_Stack>
   <RFE_Extraction_Skip>跳過</RFE_Extraction_Skip>
   <RFE_Extraction_Take>提取</RFE_Extraction_Take>
   <RFE_Extraction_Mixed>混合</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0}/{1} 開啟</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>運送的物品將解除禁用。</RFE_Extraction_Unforbid>
+  <RFE_Extraction_MixedWork>已開啟 {0} / {1}</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>送達的物品會解除禁用。</RFE_Extraction_Unforbid>
 
   <RFE_Route_Title>路線</RFE_Route_Title>
-  <RFE_Route_MixedTitle>機械臂</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>左鍵設定輸出，右鍵設定輸入。僅左鍵模式先選輸入，再選輸出。每次點擊立即生效。</RFE_Route_Tip>
-  <RFE_Route_Unavailable>此側不能用於該操作。</RFE_Route_Unavailable>
-  <RFE_Route_Finish>第 2 步：選擇放置格</RFE_Route_Finish>
-  <RFE_Route_Matched>機械臂已匹配連接埠</RFE_Route_Matched>
+  <RFE_Route_MixedTitle>提取器</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>左鍵設定輸出，右鍵設定輸入。在僅用左鍵的模式下，先選擇輸入，再選擇輸出。每次點擊都會立即生效。</RFE_Route_Tip>
+  <RFE_Route_Unavailable>這一側不能用於此操作。</RFE_Route_Unavailable>
+  <RFE_Route_Finish>第 2 步：選擇放下物品的格子</RFE_Route_Finish>
+  <RFE_Route_Matched>提取器已與連接埠配對</RFE_Route_Matched>
   <RFE_Route_Reversed>路線已反轉</RFE_Route_Reversed>
   <RFE_Route_NoChange>無更改</RFE_Route_NoChange>
   <RFE_Route_Floor>可用格</RFE_Route_Floor>
   <RFE_Route_Belt>輸送帶</RFE_Route_Belt>
-  <RFE_Route_Storage>倉儲</RFE_Route_Storage>
-  <RFE_Route_Source>輸出連接埠 — 在此取貨</RFE_Route_Source>
-  <RFE_Route_Sink>輸入連接埠 — 在此送貨</RFE_Route_Sink>
-  <RFE_Route_Wall>格子被阻擋</RFE_Route_Wall>
-  <RFE_Route_Offline>請檢查連接埠電力和倉儲連接。</RFE_Route_Offline>
-  <RFE_Route_Pusher>機械臂無法使用推送器。</RFE_Route_Pusher>
+  <RFE_Route_Storage>倉庫</RFE_Route_Storage>
+  <RFE_Route_Source>輸出連接埠：從這裡取走</RFE_Route_Source>
+  <RFE_Route_Sink>輸入連接埠：放到這裡</RFE_Route_Sink>
+  <RFE_Route_Wall>格子被擋住</RFE_Route_Wall>
+  <RFE_Route_Offline>請檢查連接埠的電力和倉庫連接。</RFE_Route_Offline>
+  <RFE_Route_Pusher>物品提取器無法使用 I/O 推送器。</RFE_Route_Pusher>
   <RFE_Route_Edge>地圖外</RFE_Route_Edge>
   <RFE_Route_Take>輸入</RFE_Route_Take>
   <RFE_Route_Put>輸出</RFE_Route_Put>
   <RFE_Route_All>全部</RFE_Route_All>
-  <RFE_Route_Dual>左右鍵</RFE_Route_Dual>
-  <RFE_Route_Steps>僅左鍵</RFE_Route_Steps>
+  <RFE_Route_Dual>左鍵 + 右鍵</RFE_Route_Dual>
+  <RFE_Route_Steps>僅用左鍵</RFE_Route_Steps>
   <RFE_Route_RMB>右鍵</RFE_Route_RMB>
   <RFE_Route_LMB>左鍵</RFE_Route_LMB>
-  <RFE_Route_Grab>取貨</RFE_Route_Grab>
-  <RFE_Route_Drop>送貨</RFE_Route_Drop>
-  <RFE_Route_LeftAssign>下次左鍵</RFE_Route_LeftAssign>
+  <RFE_Route_Grab>取走</RFE_Route_Grab>
+  <RFE_Route_Drop>放下</RFE_Route_Drop>
+  <RFE_Route_LeftAssign>下次左鍵點擊</RFE_Route_LeftAssign>
   <RFE_Route_Mixed>混合</RFE_Route_Mixed>
   <RFE_Route_Swap>交換兩端</RFE_Route_Swap>
-  <RFE_Route_SwapHint>在可能的情況下交換輸入和輸出。</RFE_Route_SwapHint>
+  <RFE_Route_SwapHint>在可行時交換輸入和輸出。</RFE_Route_SwapHint>
   <RFE_Route_Recommended>推薦</RFE_Route_Recommended>
-  <RFE_Route_Auto>匹配連接埠</RFE_Route_Auto>
-  <RFE_Route_AutoHint>僅匹配明確的連接埠。</RFE_Route_AutoHint>
-  <RFE_Route_Scope>單個機械臂使用地圖，整個群組使用示意圖。</RFE_Route_Scope>
-  <RFE_Route_Focus>使用全部編輯整個群組。</RFE_Route_Focus>
-  <RFE_Route_Hint>點擊格子即可立即更改路線。</RFE_Route_Hint>
-  <RFE_Route_LeftOnly>此模式使用鼠標左鍵。</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>共用格。按編號選擇機械臂。</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>在示意圖上選取群組的放置格。</RFE_Route_UseDiagram>
-  <RFE_Route_Stay>請先完成選定路線。</RFE_Route_Stay>
-  <RFE_Route_Updated>機械臂已更改</RFE_Route_Updated>
+  <RFE_Route_Auto>配對連接埠</RFE_Route_Auto>
+  <RFE_Route_AutoHint>只配對沒有歧義的連接埠。</RFE_Route_AutoHint>
+  <RFE_Route_Scope>單台提取器用地圖，成組設定用示意圖。</RFE_Route_Scope>
+  <RFE_Route_Focus>點擊「全部」可編輯整組。</RFE_Route_Focus>
+  <RFE_Route_Hint>點擊格子可立即更改路線。</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>此模式下請使用滑鼠左鍵。</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>共用格子。請按編號選擇提取器。</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>請在示意圖上選擇整組的輸出位置。</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>請先完成所選路線。</RFE_Route_Stay>
+  <RFE_Route_Updated>已更改的提取器</RFE_Route_Updated>
 </LanguageData>

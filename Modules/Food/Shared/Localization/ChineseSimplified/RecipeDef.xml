@@ -2,11 +2,11 @@
 <LanguageData>
 
     <MakeNutrientPaste.label>制作营养膏</MakeNutrientPaste.label>
-    <MakeNutrientPaste.description>从生食中提取营养膏，制成营养膏。</MakeNutrientPaste.description>
-    <MakeNutrientPaste.jobString>制作营养膏.</MakeNutrientPaste.jobString>
+    <MakeNutrientPaste.description>从生食材中提取营养，制作一份营养膏。</MakeNutrientPaste.description>
+    <MakeNutrientPaste.jobString>正在制作营养膏。</MakeNutrientPaste.jobString>
 
-    <MakeNutrientPasteBulk.label>制作营养膏（10份）</MakeNutrientPasteBulk.label>
-    <MakeNutrientPasteBulk.description>从生食中提取营养膏，制成一批10份营养膏。</MakeNutrientPasteBulk.description>
-    <MakeNutrientPasteBulk.jobString>正在制作营养膏（10份）</MakeNutrientPasteBulk.jobString>
+    <MakeNutrientPasteBulk.label>制作营养膏 x10</MakeNutrientPasteBulk.label>
+    <MakeNutrientPasteBulk.description>从生食材中提取营养，批量制作 10 份营养膏。</MakeNutrientPasteBulk.description>
+    <MakeNutrientPasteBulk.jobString>正在制作营养膏。</MakeNutrientPasteBulk.jobString>
 
 </LanguageData>

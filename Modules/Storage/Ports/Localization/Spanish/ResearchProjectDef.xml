@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StorageIO.label>almacenamiento holográfico Thornsworth</PRF_StorageIO.label>
-  <PRF_StorageIO.description>El artista holográfico Thornsworth produjo obras maestras durante muchos años a pesar de desarrollar gradualmente ceguera. Cuando se perfeccionó el almacenamiento holográfico, fue fundamental en el desarrollo del almacenamiento holográfico de objetos.\nPermite almacenar objetos en una unidad de almacenamiento digital, que puede transmitir y recibir inalámbricamente a cualquier puerto de E/S en el mapa.\n\nTe extrañaremos, Thornsworth.</PRF_StorageIO.description>
+  <PRF_StorageIO.label>almacén holográfico de Thornsworth</PRF_StorageIO.label>
+  <PRF_StorageIO.description>El artista de hologramas Thornsworth creó obras maestras durante muchos años, incluso mientras perdía poco a poco la vista. Cuando la memoria holográfica de datos maduró, contribuyó de forma decisiva a convertirla en un almacén holográfico de objetos.\nLos objetos se guardan en un almacén digital, que los intercambia sin cables con cualquier puerto E/S del mapa.\n\nTe echaremos de menos, Thornsworth.</PRF_StorageIO.description>
 
   <PRF_StorageIO_II.label>almacenamiento inalámbrico mejorado</PRF_StorageIO_II.label>
-  <PRF_StorageIO_II.description>Avances en el almacenamiento inalámbrico.\nTe permite construir empujadores de E/S (y más, pronto).</PRF_StorageIO_II.description>
+  <PRF_StorageIO_II.description>Avances en el almacenamiento inalámbrico.\nPermite construir puertos E/S avanzados, empujadores E/S y almacenes de archivo.</PRF_StorageIO_II.description>
 </LanguageData>

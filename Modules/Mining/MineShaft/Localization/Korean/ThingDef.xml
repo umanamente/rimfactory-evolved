@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_MineShaft.label>광산</PRF_MineShaft.label>
-    <PRF_MineShaft.description>원하는 종류의 암석을 채굴할 수 있는 갱도를 파냅니다.\n희귀한 광물을 캐낼 확률도 약간이나마 있습니다.\n자연 암석으로 된 벽에만 설치할 수 있습니다.</PRF_MineShaft.description></LanguageData>
+    <PRF_MineShaft.label>갱도</PRF_MineShaft.label>
+    <PRF_MineShaft.description>초기 갱도의 입구입니다. 채굴할 대상을 정하면 정착민이 산속으로 들어가 원하는 것을 캐 옵니다. 작업하는 동안 낮은 확률로 희귀한 물품이나 잡동사니를 덤으로 찾기도 합니다.\n작동하려면 산의 암벽에 지어야 합니다.</PRF_MineShaft.description></LanguageData>

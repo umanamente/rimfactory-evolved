@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Excavate_Anorthosite.label>開採斜長岩</PRF_Excavate_Anorthosite.label>
-  <PRF_Excavate_Anorthosite.description>開採斜長岩。</PRF_Excavate_Anorthosite.description>
-  <PRF_Excavate_Anorthosite.jobString>正在開採斜長岩。</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Anorthosite.label>開採斜長巖</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>開採斜長巖。</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>正在開採斜長巖。</PRF_Excavate_Anorthosite.jobString>
   <PRF_Excavate_Basalt.label>開採玄武岩</PRF_Excavate_Basalt.label>
   <PRF_Excavate_Basalt.description>開採玄武岩。</PRF_Excavate_Basalt.description>
   <PRF_Excavate_Basalt.jobString>正在開採玄武岩。</PRF_Excavate_Basalt.jobString>
@@ -12,12 +12,12 @@
   <PRF_Excavate_Charnockite.label>開採紫蘇花崗岩</PRF_Excavate_Charnockite.label>
   <PRF_Excavate_Charnockite.description>開採紫蘇花崗岩。</PRF_Excavate_Charnockite.description>
   <PRF_Excavate_Charnockite.jobString>正在開採紫蘇花崗岩。</PRF_Excavate_Charnockite.jobString>
-  <PRF_Excavate_Dacite.label>開採英安岩</PRF_Excavate_Dacite.label>
-  <PRF_Excavate_Dacite.description>開採英安岩。</PRF_Excavate_Dacite.description>
-  <PRF_Excavate_Dacite.jobString>正在開採英安岩。</PRF_Excavate_Dacite.jobString>
-  <PRF_Excavate_Jaspillite.label>開採鐵質碧玉岩</PRF_Excavate_Jaspillite.label>
-  <PRF_Excavate_Jaspillite.description>開採鐵質碧玉岩。</PRF_Excavate_Jaspillite.description>
-  <PRF_Excavate_Jaspillite.jobString>正在開採鐵質碧玉岩。</PRF_Excavate_Jaspillite.jobString>
+  <PRF_Excavate_Dacite.label>開採英安巖</PRF_Excavate_Dacite.label>
+  <PRF_Excavate_Dacite.description>開採英安巖。</PRF_Excavate_Dacite.description>
+  <PRF_Excavate_Dacite.jobString>正在開採英安巖。</PRF_Excavate_Dacite.jobString>
+  <PRF_Excavate_Jaspillite.label>開採鐵質碧玉巖</PRF_Excavate_Jaspillite.label>
+  <PRF_Excavate_Jaspillite.description>開採鐵質碧玉巖。</PRF_Excavate_Jaspillite.description>
+  <PRF_Excavate_Jaspillite.jobString>正在開採鐵質碧玉巖。</PRF_Excavate_Jaspillite.jobString>
   <PRF_Excavate_Lepidolite.label>開採鋰雲母</PRF_Excavate_Lepidolite.label>
   <PRF_Excavate_Lepidolite.description>開採鋰雲母。</PRF_Excavate_Lepidolite.description>
   <PRF_Excavate_Lepidolite.jobString>正在開採鋰雲母。</PRF_Excavate_Lepidolite.jobString>
@@ -27,12 +27,12 @@
   <PRF_Excavate_Lignite.label>開採褐煤</PRF_Excavate_Lignite.label>
   <PRF_Excavate_Lignite.description>開採褐煤。</PRF_Excavate_Lignite.description>
   <PRF_Excavate_Lignite.jobString>正在開採褐煤。</PRF_Excavate_Lignite.jobString>
-  <PRF_Excavate_Migmatite.label>開採混合岩</PRF_Excavate_Migmatite.label>
-  <PRF_Excavate_Migmatite.description>開採混合岩。</PRF_Excavate_Migmatite.description>
-  <PRF_Excavate_Migmatite.jobString>正在開採混合岩。</PRF_Excavate_Migmatite.jobString>
-  <PRF_Excavate_Monzonite.label>開採二長岩</PRF_Excavate_Monzonite.label>
-  <PRF_Excavate_Monzonite.description>開採二長岩。</PRF_Excavate_Monzonite.description>
-  <PRF_Excavate_Monzonite.jobString>正在開採二長岩。</PRF_Excavate_Monzonite.jobString>
+  <PRF_Excavate_Migmatite.label>開採混合巖</PRF_Excavate_Migmatite.label>
+  <PRF_Excavate_Migmatite.description>開採混合巖。</PRF_Excavate_Migmatite.description>
+  <PRF_Excavate_Migmatite.jobString>正在開採混合巖。</PRF_Excavate_Migmatite.jobString>
+  <PRF_Excavate_Monzonite.label>開採二長巖</PRF_Excavate_Monzonite.label>
+  <PRF_Excavate_Monzonite.description>開採二長巖。</PRF_Excavate_Monzonite.description>
+  <PRF_Excavate_Monzonite.jobString>正在開採二長巖。</PRF_Excavate_Monzonite.jobString>
   <PRF_Excavate_Obsidian.label>開採黑曜石</PRF_Excavate_Obsidian.label>
   <PRF_Excavate_Obsidian.description>開採黑曜石。</PRF_Excavate_Obsidian.description>
   <PRF_Excavate_Obsidian.jobString>正在開採黑曜石。</PRF_Excavate_Obsidian.jobString>

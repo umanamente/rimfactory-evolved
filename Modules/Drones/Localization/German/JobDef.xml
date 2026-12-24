@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFDrone_ReturnToStation.reportString>Zur Station zurückkehren.</PRFDrone_ReturnToStation.reportString>
-  <PRFDrone_SelfTerminate.reportString>Selbstauflösend.</PRFDrone_SelfTerminate.reportString></LanguageData>
+  <PRFDrone_ReturnToStation.reportString>kehrt zur Station zurück.</PRFDrone_ReturnToStation.reportString>
+  <PRFDrone_SelfTerminate.reportString>zerstört sich selbst.</PRFDrone_SelfTerminate.reportString></LanguageData>

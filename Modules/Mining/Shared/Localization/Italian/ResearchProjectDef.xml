@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_AutonomousMining.label>miniere automatiche</PRF_AutonomousMining.label>
-  <PRF_AutonomousMining.description>Crea edifici che possono estrarre minerali e rocce casuali dal sottosuolo profondo. La maggior parte delle forme di miniatura automatica può attirare l’attenzione degli insetoidii, quindi tieni d’occhio.</PRF_AutonomousMining.description>
+  <PRF_AutonomousMining.label>trivelle automatiche</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Permette impianti che estraggono dalle profondità minerali e rocce casuali. Quasi tutte le trivelle automatiche attirano insetti, quindi fai attenzione.</PRF_AutonomousMining.description>
 
-  <PRF_AutonomousMining.discoveredLetterTitle>Informazioni: introduzione agli automine</PRF_AutonomousMining.discoveredLetterTitle>
-  <PRF_AutonomousMiningII.label>miniere automatiche migliorate</PRF_AutonomousMiningII.label>
-  <PRF_AutonomousMiningII.description>Costruisci miniere automatiche più avanzate che lavorano più velocemente, ma continueranno a attirare infestazioni allo stesso ritmo.</PRF_AutonomousMiningII.description>
-  <PRF_AutonomousMiningIII.label>miniere di nucleo profondo</PRF_AutonomousMiningIII.label>
-  <PRF_AutonomousMiningIII.description>Costruisci due forme più avanzate di minatori. Uno produrrà solo risorse senza pietra, l'altro permette di mirare a specifiche risorse. Nessuno dei miniere di livello 3 attirerà infestazioni grazie alla tecnologia avanzata che attenua le vibrazioni.</PRF_AutonomousMiningIII.description>
-  <PRF_AutonomousMining.discoveredLetterText>Hai appena ricercato il trapano a vite. Con questo hai sbloccato la miniera automatica di livello 1.\nQuesta miniera estrarrà oggetti casuali nel tempo, può innescare infestazioni come i trapani vanilla.\n\nLa miniera di livello 2 è dello stesso tipo, ma più veloce e estrarrà acciaio invece di scorie.\n\nIl livello 3 ha due tipi di miniere.\nTipo uno è una miniera casuale come le generazioni precedenti, estrarrà minerali rari senza pezzi di pietra.\nTipo due è un nuovo tipo di miniera dove puoi impostare esattamente quale tipo di minerale vuoi. Estrarrà principalmente quello, ma avrà anche la possibilità di estrarre rifiuti e minerali rari.\n\nSe desideri abilitare la modalità non bilanciata per le miniere e sbloccare tutti i minerali aggiunti dal mod puoi cambiarlo nelle impostazioni del mod.</PRF_AutonomousMining.discoveredLetterText>
+  <PRF_AutonomousMining.discoveredLetterTitle>Info: introduzione all'estrazione automatica</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>trivelle automatiche migliorate</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Permette trivelle automatiche più veloci, che però causano infestazioni altrettanto spesso.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>trivellazione profonda</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Permette due trivelle ancora migliori. Una estrae solo risorse senza roccia, l'altra la risorsa che scegli. Grazie allo smorzamento delle vibrazioni nessuna delle due causa infestazioni.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Hai sbloccato la trivella a coclea, la trivella automatica di livello 1.\nEstrae a poco a poco risorse casuali e può causare infestazioni, come la normale trivella di profondità.\n\nLa trivella di livello 2 funziona allo stesso modo, ma è più veloce e dà acciaio al posto dei rottami.\n\nAl livello 3 ci sono due trivelle.\nLa prima estrae minerali rari casuali, senza blocchi di roccia.\nPer la seconda scegli esattamente quale minerale vuoi. Estrae soprattutto quello, ma a volte anche rottami e minerali rari.\n\nNelle impostazioni del mod puoi togliere i limiti e sbloccare tutti i minerali di altri mod.</PRF_AutonomousMining.discoveredLetterText>
 </LanguageData>

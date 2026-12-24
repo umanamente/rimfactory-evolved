@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery.label>4 kW·d-Batterie</PRF_4k_Battery.label>
-  <PRF_4k_Battery.description>Eine Innenbatterie, die einen Zelle einnimmt. Sie speichert {efficiency} der während des Ladevorgangs zugeführten Energie.</PRF_4k_Battery.description>
-  <PRF_16k_Battery.label>16 kW·d-Batterie</PRF_16k_Battery.label>
-  <PRF_16k_Battery.description>Ein zweizelliger Reserve für kurze Stromausfälle. Beim Laden bleiben {efficiency} der zugeführten Energie erhalten. Installiere sie unter einem Dach.</PRF_16k_Battery.description>
-  <PRF_64k_Battery.label>64 kW·d-Batterie</PRF_64k_Battery.label>
-  <PRF_64k_Battery.description>Eine versiegelte Vierzellenbatterie für Außengitter. Sie behält {efficiency} der zugeführten Energie bei und kann dennoch ausfallen.</PRF_64k_Battery.description>
-  <PRF_256k_Battery.label>256 kW·d-Batterie</PRF_256k_Battery.label>
-  <PRF_256k_Battery.description>Ein wetterfestes Reserve für große Fabriken. Es lädt ohne Umwandlungsverluste und hat keine fehleranfälligen Teile.</PRF_256k_Battery.description>
+  <PRF_4k_Battery.label>4-kWd-Batterie</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Eine Batterie für den Innenbereich, die eine Zelle belegt. Speichert {efficiency} der zugeführten Energie.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>16-kWd-Batterie</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Eine Reserve auf zwei Zellen für kurze Stromausfälle. Speichert {efficiency} der zugeführten Energie. Baue sie unter einem Dach.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>64-kWd-Batterie</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Eine versiegelte Batterie auf vier Zellen für Stromnetze im Freien. Speichert {efficiency} der zugeführten Energie, kann aber ausfallen.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>256-kWd-Batterie</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Eine wetterfeste Reserve für große Fabriken. Lädt verlustfrei und hat keine störanfälligen Teile.</PRF_256k_Battery.description>
 </LanguageData>

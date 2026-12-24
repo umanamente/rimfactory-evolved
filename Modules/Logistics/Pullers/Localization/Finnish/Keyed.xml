@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Vaihda vetäminen</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.NeedToTurnOnPuller>Vetäjä on inaktiivinen, kunnes otetaan käyttöön.</PRF.NeedToTurnOnPuller>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Vaihda toiminta-tilaa päälle/pois.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Käynnistä tai pysäytä varsi</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>Siirtovarsi toimii vasta, kun käynnistät sen.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Ota toiminta käyttöön tai pois käytöstä.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Vaihda lähtöpuolta</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Vaihda lähtöpuolta</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
-  <PRF.Puller.TakeForbiddenItems>Ota rajoitettuja</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>Jos valittu, tämä vetäjä ottaa myös rajoitetut tavarat. Se automaattisesti poistaa rajoitukset kaikista otetuista tavaroista. Tämä on yksittäisen vetäjän asetus.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>Ota yksi kappale kerrallaan</PRF.Puller.takeSingleItemsHmm>
-  <PRF.Puller.takeSingleItemsDesc>Jos valittu, vetäjä ottaa vain yhden kappaleen kerrallaan. Muussa tapauksessa se ottaa koko pinon kerralla! Tämä on yksittäisen vetäjän asetus.</PRF.Puller.takeSingleItemsDesc>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Varasto</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Aseta suodatin, mitä tavaraa viedään pois.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Valitse kopioi tästä</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF_SimplePuller_I_HelpText>Yksinkertainen esinepoimija, joka on uudempiin malleihin verrattuna hitaampi.\nVoi poimia esineitä hihnoilta, laatikoista, digitaalisista varastoista, varastoalueilta, hyllyiltä ja älysuppiloista. Oletuksena pois päältä, joten se on kytkettävä päälle. Hihnan päättäminen varastoon ei edellytä poimijaa, mutta se on hyödyllinen monimutkaisessa ohjauksessa. Säädä suodattimia ja asetuksia tarkempaa hallintaa varten. Oletuksena poimija ei siirrä esinettä lähtöön, jos kohde ei hyväksy sitä tai seinä tai toinen esine tukkii lähdön.\n\nValkoiset ruudut osoittavat tuloalueen ja keltainen ruutu lähdön.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>Viljelyalueen poimija toimii kuten muut poimijat, mutta varastoalueen sijaan se kerää viereisellä viljelyalueella lattialla olevat esineet. Näin se voi poimia korjatut kasvit ennen niiden kuljettamista varastoon.</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>Uusimman sukupolven Mk.II-poimijat, joissa on laajemmat asetusmahdollisuudet.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Mk.II-poimijan seinän läpi toimiva versio.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>Kulmapoimija, joka toimii 90 asteen kulmassa. Ominaisuudet ovat samankaltaiset kuin tavallisella poimijalla: valkoiset ruudut osoittavat tulon ja keltaiset lähdön. Suuntaa voi muuttaa sijoittamisen jälkeen. Hyödyllinen tietyissä tilanteissa.</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>Syöttösolun on koskettava kasvualuetta.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Poisto</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Avaa poiston ohjaimet. Valitse, otetaanko poistettavat, kuinka paljon otetaan kerralla ja otetaanko kiellotut esineet. Muutokset vaikuttavat valittuihin poimijiin välittömästi.</RFE_Extraction_Tip>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Vaihda puolta, jolle esineet asetetaan.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>Ota kielletyt esineet</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Kun tämä on päällä, varsi ottaa myös kielletyt esineet ja sallii ne samalla. Asetus koskee kutakin vartta erikseen.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Ota esineet yksitellen</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>Kun tämä on päällä, varsi ottaa vain yhden esineen kerrallaan. Muuten se ottaa kokonaisia pinoja! Asetus koskee kutakin vartta erikseen.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Suodatin</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Valitse, mitä esineitä tämä laite saa ottaa.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Kopioi suodatin…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>Yksinkertainen siirtovarsi, hitaampi kuin myöhemmät mallit.\nOttaa esineitä kuljetinhihnoilta, laatikoista, varastoista, varastoalueilta, hyllyiltä ja älykkäistä suppiloista. Se on aluksi pois päältä ja täytyy käynnistää. Hihna voi syöttää varastoon ilmankin vartta, mutta varren suodattimilla ja asetuksilla ohjaat kulkua tarkemmin. Tavallisesti varsi ei aseta mitään, jos kohde ei hyväksy esinettä tai jos seinä tai toinen esine tukkii lähdön.\n\nValkoinen ruutu on tulo ja keltainen lähtö.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Kasvatusalueen kerääjä toimii kuten siirtovarsi, mutta ei ota esineitä yhdestä ruudusta, vaan kerää maasta kaikki viereisen kasvatusalueen esineet. Näin se tuo talteen sadon, jota kukaan ei ole vielä vienyt.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Siirtovarsi Mk.II. Nopeampi kuin Mk.I.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>Siirtovarren Mk.II seinämalli.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Siirtovarsi, joka toimii 90 asteen kulmassa. Muuten se on kuin tavallinen: valkoinen ruutu on tulo ja keltainen lähtö. Suuntaa voi vaihtaa sijoittamisen jälkeen.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>Tuloruudun on kosketettava kasvatusaluetta.</PRF_PlaceWorker_GrowZonePuller>
+  <RFE_Extraction_Title>Otto</RFE_Extraction_Title>
+  <RFE_Extraction_Tip>Avaa ottoasetukset. Valitse, toimiiko varsi, paljonko se ottaa kerralla ja ottaako se kiellettyjä esineitä. Muutokset koskevat heti valittuja varsia.</RFE_Extraction_Tip>
   <RFE_Extraction_Work>Toiminta</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Kerran</RFE_Extraction_Portion>
+  <RFE_Extraction_Portion>Kerralla</RFE_Extraction_Portion>
   <RFE_Extraction_Forbidden>Kiellotut esineet</RFE_Extraction_Forbidden>
   <RFE_Extraction_Off>Pois päältä</RFE_Extraction_Off>
   <RFE_Extraction_On>Päällä</RFE_Extraction_On>
-  <RFE_Extraction_Single>Yksi kappale</RFE_Extraction_Single>
+  <RFE_Extraction_Single>Yksi esine</RFE_Extraction_Single>
   <RFE_Extraction_Stack>Koko pino</RFE_Extraction_Stack>
   <RFE_Extraction_Skip>Ohita</RFE_Extraction_Skip>
   <RFE_Extraction_Take>Ota</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Sekalainen</RFE_Extraction_Mixed>
+  <RFE_Extraction_Mixed>Eri asetuksia</RFE_Extraction_Mixed>
   <RFE_Extraction_MixedWork>{0} / {1} päällä</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Toimitetut esineet muuttuvat sallituiksi.</RFE_Extraction_Unforbid>
+  <RFE_Extraction_Unforbid>Siirretyt esineet sallitaan.</RFE_Extraction_Unforbid>
 
   <RFE_Route_Title>Reitti</RFE_Route_Title>
-  <RFE_Route_MixedTitle>Säätimet</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>Vasen klikkaus asettaa lähtön, oikea klikkaus syöttää. Vain vasen klikkaus – valitse ensin syöte, sitten lähtö. Jokainen klikkaus vaikuttaa välittömästi.</RFE_Route_Tip>
-  <RFE_Route_Unavailable>Tätä sivua ei voi käyttää tähän toimintaan.</RFE_Route_Unavailable>
-  <RFE_Route_Finish>Vaihe 2. Valitse pudotussolu</RFE_Route_Finish>
-  <RFE_Route_Matched>Säätimet yhdistetty portteihin</RFE_Route_Matched>
+  <RFE_Route_MixedTitle>Varret</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>Vasen painike asettaa lähdön, oikea tulon. Tilassa "Vain vasen painike" valitse ensin tulo ja sitten lähtö. Jokainen napsautus vaikuttaa heti.</RFE_Route_Tip>
+  <RFE_Route_Unavailable>Tätä puolta ei voi käyttää tähän toimintoon.</RFE_Route_Unavailable>
+  <RFE_Route_Finish>Vaihe 2. Valitse lähtö</RFE_Route_Finish>
+  <RFE_Route_Matched>Varret sovitettu portteihin</RFE_Route_Matched>
   <RFE_Route_Reversed>Reitit käännetty</RFE_Route_Reversed>
   <RFE_Route_NoChange>Ei muutoksia</RFE_Route_NoChange>
-  <RFE_Route_Floor>Saatavilla oleva solu</RFE_Route_Floor>
+  <RFE_Route_Floor>Vapaa ruutu</RFE_Route_Floor>
   <RFE_Route_Belt>Kuljetinhihna</RFE_Route_Belt>
   <RFE_Route_Storage>Varasto</RFE_Route_Storage>
-  <RFE_Route_Source>Lähtöportti — nosta tästä</RFE_Route_Source>
-  <RFE_Route_Sink>Syöttöpportti — pudota tähän</RFE_Route_Sink>
-  <RFE_Route_Wall>Solu estetty</RFE_Route_Wall>
-  <RFE_Route_Offline>Tarkista portin virta ja varastoyhteys.</RFE_Route_Offline>
-  <RFE_Route_Pusher>Työntäjiä ei voi käyttää käsivarren kanssa.</RFE_Route_Pusher>
-  <RFE_Route_Edge>Kartalla ulkopuolella</RFE_Route_Edge>
-  <RFE_Route_Take>Syöte</RFE_Route_Take>
+  <RFE_Route_Source>Lähtöportti — ota täältä</RFE_Route_Source>
+  <RFE_Route_Sink>Tuloportti — aseta tänne</RFE_Route_Sink>
+  <RFE_Route_Wall>Ruutu tukossa</RFE_Route_Wall>
+  <RFE_Route_Offline>Tarkista portin virta ja varastolinkki.</RFE_Route_Offline>
+  <RFE_Route_Pusher>Varsi ei voi käyttää työntöportteja.</RFE_Route_Pusher>
+  <RFE_Route_Edge>Kartan ulkopuolella</RFE_Route_Edge>
+  <RFE_Route_Take>Tulo</RFE_Route_Take>
   <RFE_Route_Put>Lähtö</RFE_Route_Put>
   <RFE_Route_All>Kaikki</RFE_Route_All>
-  <RFE_Route_Dual>Vasen + oikea klikkaus</RFE_Route_Dual>
-  <RFE_Route_Steps>Vain vasen klikkaus</RFE_Route_Steps>
+  <RFE_Route_Dual>Vasen + oikea painike</RFE_Route_Dual>
+  <RFE_Route_Steps>Vain vasen painike</RFE_Route_Steps>
   <RFE_Route_RMB>Oikea</RFE_Route_RMB>
   <RFE_Route_LMB>Vasen</RFE_Route_LMB>
-  <RFE_Route_Grab>Nosta</RFE_Route_Grab>
-  <RFE_Route_Drop>Pudota</RFE_Route_Drop>
-  <RFE_Route_LeftAssign>Seuraava vasen napsaus</RFE_Route_LeftAssign>
-  <RFE_Route_Mixed>Sekalainen</RFE_Route_Mixed>
-  <RFE_Route_Swap>Vaihda päätepisteet</RFE_Route_Swap>
-  <RFE_Route_SwapHint>Vaihda syöte ja lähtö, jos mahdollista.</RFE_Route_SwapHint>
+  <RFE_Route_Grab>Ota</RFE_Route_Grab>
+  <RFE_Route_Drop>Aseta</RFE_Route_Drop>
+  <RFE_Route_LeftAssign>Seuraava vasen napsautus</RFE_Route_LeftAssign>
+  <RFE_Route_Mixed>Eri asetuksia</RFE_Route_Mixed>
+  <RFE_Route_Swap>Vaihda päittäin</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Vaihtaa tulon ja lähdön päittäin, missä se on mahdollista.</RFE_Route_SwapHint>
   <RFE_Route_Recommended>Suositeltu</RFE_Route_Recommended>
-  <RFE_Route_Auto>Sovita portit</RFE_Route_Auto>
-  <RFE_Route_AutoHint>Sovita vain selkeät portit.</RFE_Route_AutoHint>
-  <RFE_Route_Scope>Kartta yhdelle kaulalle, kaavio koko ryhmälle.</RFE_Route_Scope>
-  <RFE_Route_Focus>Käytä Kaikki muokataksesi koko ryhmän.</RFE_Route_Focus>
-  <RFE_Route_Hint>Napsauta solua vaihtaaksesi reittiä välittömästi.</RFE_Route_Hint>
-  <RFE_Route_LeftOnly>Käytä vasenta hiiren painiketta tässä tilassa.</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>Jaettu solu. Valitse kaula numerolla.</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>Valitse ryhmän pudotuskaava kaaviosta.</RFE_Route_UseDiagram>
-  <RFE_Route_Stay>Viimeistele valittu reitti ensin.</RFE_Route_Stay>
-  <RFE_Route_Updated>Kaulat muutettu</RFE_Route_Updated>
+  <RFE_Route_Auto>Porttien mukaan</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Yhdistää vain yksiselitteiset portit.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>Kartta yhdelle varrelle, kaavio ryhmälle.</RFE_Route_Scope>
+  <RFE_Route_Focus>"Kaikki" palaa koko ryhmän säätöön.</RFE_Route_Focus>
+  <RFE_Route_Hint>Vaihda reitti heti napsauttamalla ruutua.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>Käytä tässä tilassa hiiren vasenta painiketta.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>Yhteinen ruutu. Valitse varsi numerosta.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Valitse ryhmän lähtö kaaviosta.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>Tee aloitettu reitti ensin valmiiksi.</RFE_Route_Stay>
+  <RFE_Route_Updated>Varsia muutettu</RFE_Route_Updated>
 </LanguageData>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_BasicDrones.label>Grundlegendes Drohnenwissen</PRF_BasicDrones.label>
-  <PRF_BasicDrones.description>Die ersten unbemanneten Fahrzeuge wurden während des Ersten Weltkriegs gebaut. Diese frühen Modelle wurden per Katapult gestartet oder mit Funksteuerung geflogen. Viel hat sich seitdem geändert und Drohnen werden nun für häufigere Aufgaben eingesetzt.\nDies legt die Basiswerte der Drohnen auf Stufe 10 fest.</PRF_BasicDrones.description>
+  <PRF_BasicDrones.description>Die ersten unbemannten Fluggeräte entstanden im Ersten Weltkrieg. Diese frühen Modelle wurden per Katapult gestartet oder per Funk gesteuert. Seitdem hat sich viel geändert, und Drohnen übernehmen heute auch alltägliche Aufgaben.\nDies hebt die Grundfertigkeit deiner Drohnen auf Stufe {basicDroneSkill}.</PRF_BasicDrones.description>
   <PRF_ImprovedDrones.label>Verbesserte Drohnenmotoren</PRF_ImprovedDrones.label>
-  <PRF_ImprovedDrones.description>Weitere Verbesserungen für Drohnen haben jetzt die Nutzung mehrerer Drohnen ermöglicht und mit größerer Kontrolle über die Aufgaben, die sie ausführen können.\nDies legt die Basiswerte der Drohnen auf Stufe 15 fest.</PRF_ImprovedDrones.description>
+  <PRF_ImprovedDrones.description>Weitere Verbesserungen erlauben den Einsatz von mehr Drohnen und eine genauere Steuerung ihrer Aufgaben.\nDies hebt die Grundfertigkeit deiner Drohnen auf Stufe {improvedDroneSkill}.</PRF_ImprovedDrones.description>
   <PRF_AdvancedDrones.label>Fortgeschrittene Drohnen-KI</PRF_AdvancedDrones.label>
-  <PRF_AdvancedDrones.description>Perfekt aerodynamische höhere Leistungsmotoren und KI haben einen perfekt ausbalancierten Super-Drohnen geschaffen, die Aufgaben besser erledigen als die meisten Pawns je werden.\nDies legt die Basiswerte deiner Drohnen auf Stufe 20 fest.</PRF_AdvancedDrones.description>
-  <PRF_BasicDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 10</PRF_BasicDrones.discoveredLetterTitle>
-  <PRF_BasicDrones.discoveredLetterText>Du hast nun grundlegendes Wissen über Drohnen und kannst sie für verschiedene Aufgaben einsetzen.\nDies legt die Basiswerte jeder Drohne auf 10 fest.\nSofern keine spezifischen Einstellungen für einen bestimmten Drohnenstation angegeben sind.</PRF_BasicDrones.discoveredLetterText>
-  <PRF_ImprovedDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 15</PRF_ImprovedDrones.discoveredLetterTitle>
-  <PRF_ImprovedDrones.discoveredLetterText>Du hast deine Drohnen mit besseren Motoren und Batterien aufgerüstet, sodass sie Aufgaben noch effizienter erledigen.\nDies legt die Basiswerte jeder Drohne auf 15 fest.\nSofern keine spezifischen Einstellungen für einen bestimmten Drohnenstation angegeben sind.</PRF_ImprovedDrones.discoveredLetterText>
-  <PRF_AdvancedDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 20</PRF_AdvancedDrones.discoveredLetterTitle>
-  <PRF_AdvancedDrones.discoveredLetterText>Du hast deine Drohnen mit fortgeschrittenen KI-Kernen aufgerüstet, sodass sie ihre Aufgaben besser erledigen als die meisten Menschen.\nDies legt die Basiswerte jeder Drohne auf 20 fest.\nSofern keine spezifischen Einstellungen für einen bestimmten Drohnenstation angegeben sind.</PRF_AdvancedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.description>Perfekte Aerodynamik, stärkere Motoren und KI ergeben eine ausgewogene Superdrohne, die Aufgaben besser erledigt, als die meisten Menschen es je könnten.\nDies hebt die Grundfertigkeit deiner Drohnen auf Stufe {advancedDroneSkill}.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Du kennst nun die Grundlagen der Drohnen und kannst sie für verschiedene Aufgaben einsetzen.\nDie Grundfertigkeit aller Drohnen beträgt jetzt {basicDroneSkill}, sofern ihre Station keine eigenen Fertigkeiten vorgibt.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Du hast deine Drohnen mit besseren Motoren und Batterien ausgestattet, sodass sie noch effizienter arbeiten.\nDie Grundfertigkeit aller Drohnen beträgt jetzt {improvedDroneSkill}, sofern ihre Station keine eigenen Fertigkeiten vorgibt.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>Info: Drohnen sind jetzt Level 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Du hast deine Drohnen mit fortgeschrittenen KI-Kernen ausgestattet. Damit arbeiten sie besser als die meisten Menschen.\nDie Grundfertigkeit aller Drohnen beträgt jetzt {advancedDroneSkill}, sofern ihre Station keine eigenen Fertigkeiten vorgibt.</PRF_AdvancedDrones.discoveredLetterText>
 </LanguageData>

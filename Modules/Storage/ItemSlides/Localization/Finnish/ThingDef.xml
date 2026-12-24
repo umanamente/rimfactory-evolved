@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>tavarasyöttö</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Siirtokuntalaiset ja lennokit voivat tällä syöttölaitteella toimittaa esineet sen edessä olevalle kuljetinhihnalle ilman varastoaluetta ja poimijaa. Käytännössä kyse on pienestä varastoalueesta, joka työntää tavarat automaattisesti kuljetinhihnalle.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>hihnakouru</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Yhdyskuntalaiset tai lennokit täyttävät tällä kourulla edessä olevan hihnan ilman varastoaluetta tai siirtovartta. Käytännössä pieni varasto, joka työntää sisältönsä itse hihnalle.</PRF_ItemSlide.description></LanguageData>

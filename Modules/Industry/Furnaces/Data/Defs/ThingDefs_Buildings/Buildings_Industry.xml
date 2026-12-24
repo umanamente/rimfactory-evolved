@@ -125,7 +125,7 @@
     <label>industrial furnace</label>
     <!-- Translators: Description explains advanced furnace requiring fuel and electricity, more efficient than
          the blast furnace; appears on the info card. -->
-    <description>This second, more advanced, furnace is an advanced industrial device capable of burning items and smelting raw resources into useful materials.\nRequires both fuel and electricity, though it's more efficient than the earlier furnace.</description>
+    <description>A more advanced furnace, this industrial device is capable of burning items and smelting raw resources into useful materials.\nRequires both fuel and electricity, though it's more efficient than the earlier furnace.</description>
     <thingClass>ProjectRimFactory.SAL3.Things.Assemblers.Building_SimpleAssembler</thingClass>
     <designatorDropdown>PRF_FurnaceGroup</designatorDropdown>
     <graphicData>

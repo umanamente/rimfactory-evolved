@@ -8,7 +8,8 @@ namespace ProjectRimFactory.Common
     public class CompPRFHelp : ThingComp
     {
         private static readonly Texture2D LaunchReportTex = ContentFinder<Texture2D>.Get("UI/Commands/LaunchReport", true);
-        public string HelpText => $"{parent.def.defName}_HelpText".TryTranslate(out var text) ? text : null;
+        public string HelpText => $"{parent.def.defName}_HelpText".TryTranslate(out var text)
+            ? DefDescriptionFields.Fill(text, parent.def) : null;
 
         public string OrdoText => $"{parent.def.defName}_OrdoText".TryTranslate(out var text) ? text : null;
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MiniHelperAtomic.label>小型 RimAtomics 无人机站</PRF_MiniHelperAtomic.label>
-  <PRF_MiniHelperAtomic.description>RimAtomics 反应堆的小型助手。它能操作开关、搬运物品、维护反应堆并补充燃料，还能灭火。</PRF_MiniHelperAtomic.description>
+  <PRF_MiniHelperAtomic.label>RimAtomics 无人机站</PRF_MiniHelperAtomic.label>
+  <PRF_MiniHelperAtomic.description>用于 RimAtomics 模组的小型无人机站。无人机可以维护反应堆、补充燃料、操作开关、搬运物品、执行核能工作并灭火。</PRF_MiniHelperAtomic.description>
 </LanguageData>

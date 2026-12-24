@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeTwoAssembler_I_HelpText>Сборщик повышает скорость и качество при работе с рецептом. При простое бонус скорости уменьшается. Добавьте задания, укажите клетку выдачи, подайте сырьё и питание. Для изучения и передачи рецептов используйте переносную базу данных.\n\nУровень навыка: 20. Искусство: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <PRF_TypeOneAssembler_I_HelpText>Добавьте задания по порядку, укажите клетку выдачи, подайте сырьё и питание. Изучите рецепты соседних верстаков с помощью переносной базы данных, а затем установите её в зоне подключения сборщика.\n\nУровень навыка: 10. Искусство: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <SAL3_BillReport>Текущий счет: {0} (Работы осталось: {1})</SAL3_BillReport>
+  <PRF_TypeTwoAssembler_I_HelpText>Сборщик работает быстрее и лучше с опытом. При простое бонус скорости уменьшается. Добавьте задания, укажите клетку выдачи, подайте сырьё и питание. Для изучения и передачи рецептов используйте переносную базу данных.\n\nУровень навыка: {baseSkill}. Искусство: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <PRF_TypeOneAssembler_I_HelpText>Добавьте задания по порядку, укажите клетку выдачи, подайте сырьё и питание. Изучите рецепты соседних верстаков с помощью переносной базы данных, а затем установите её в зоне подключения сборщика.\n\nУровень навыка: {baseSkill}. Искусство: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <SAL3_BillReport>Текущее задание: {0} (осталось работы: {1})</SAL3_BillReport>
   <SAL3_Products>Продукция, ожидающая размещения: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Рецепты не найдены.</SALMessage_NoRecipes>
   <SAL_Name>машина</SAL_Name>
   <SALInspect_RecipeReport>Текущий рецепт: {0}\nРаботы осталось: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>Некоторые задания были удалены, так как интеллектуальный ассемблер больше не может их создавать.</SAL3Alert_SomeBillsRemoved>
+  <SAL3Alert_SomeBillsRemoved>Часть заданий удалена: сборщик больше не может их выполнять.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>Задания</SAL3_BillsTabLabel>
-  <SALToggleForbidden>Переключить разрешение на запрещенное</SALToggleForbidden>
-  <SALToggleForbidden_Desc>Разрешить/запретить авто-ассемблеру принимать запрещенные предметы. Тик означает разрешить.</SALToggleForbidden_Desc>
+  <SALToggleForbidden>Брать запрещённые предметы</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Разрешить сборщику брать запрещённые предметы. Галочка означает «да».</SALToggleForbidden_Desc>
   <SALCurrentProductionSpeed>Скорость производства для текущего рецепта ({0}): {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>Сводка</RFE.Quantum.Command>
   <RFE.Quantum.Description>Показать выпуск легендарных изделий и шедевров всеми улучшенными квантовыми сборщиками на этой карте. В сводке можно отключить уведомления.</RFE.Quantum.Description>

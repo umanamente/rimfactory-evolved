@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <AtomicReconstructorProgress>Progression de reconstruction : {0}</AtomicReconstructorProgress>
-  <PRFAtomicReconstructionTab>Configuration</PRFAtomicReconstructionTab>
+  <PRFAtomicReconstructionTab>Réglages</PRFAtomicReconstructionTab>
   <AtomicReconstructionTab_NowProducing>En production :</AtomicReconstructionTab_NowProducing>
   <AtomicReconstructionTab_PaperclipCost>Coût EMC :</AtomicReconstructionTab_PaperclipCost>
   <AtomicReconstructionTab_ConsumptionPerSecond>Consommation par seconde :</AtomicReconstructionTab_ConsumptionPerSecond>

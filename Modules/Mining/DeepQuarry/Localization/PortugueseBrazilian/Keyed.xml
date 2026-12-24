@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkIII_HelpText>Extrai aleatoriamente minerais raros. Não produz pedaços de rocha comuns nem atrai infestações. Inclui minérios de mods; se produzir rochas adicionadas por mods, pode ser necessário um patch de compatibilidade.</PRF_DeepQuarry_mkIII_HelpText>
-  <PRF_DeepQuarry_mkI_HelpText>Produz um recurso aleatório a cada 8 horas, em média. Recursos comuns são mais prováveis. Pode atrair infestações.</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkII_HelpText>Produz um recurso aleatório a cada 3 horas, em média. Recursos comuns são mais prováveis. Pode atrair infestações.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>A broca de pulso Mk.II de nível 3 extrai regularmente recursos aleatórios, mas não pedaços de rocha, e não causa infestações. Por isso rende muito mais material valioso.\n\nOs materiais de outros mods são incluídos automaticamente. Mas não dá para saber se um mod adiciona outros pedaços de rocha. Se a broca os extrair, esse mod precisa de um patch.</PRF_DeepQuarry_mkIII_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>Extrai um recurso aleatório aproximadamente a cada {period}. Recursos comuns são mais prováveis. Pode causar uma infestação.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Extrai um recurso aleatório aproximadamente a cada {period}. Recursos comuns são mais prováveis. Pode causar uma infestação.</PRF_DeepQuarry_mkII_HelpText>
 
-  <DeepQuarry_TotalSoFar>Número total de rochas mineradas até agora: {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <DeepQuarry_TotalSoFar>Total extraído: {0}</DeepQuarry_TotalSoFar></LanguageData>

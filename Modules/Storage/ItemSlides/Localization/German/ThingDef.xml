@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>Gegenstandsschacht</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Dieser Förderbandschacht/Hopper dient dazu, dass Pawns oder Drohnen einen nach vorne gerichteten Förderband ohne Lagerzonen und Entnehmer füllen. Im Grunde ist es ein kleiner Lagerbereich, der automatisch auf ein Förderband schiebt.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>Förderbandrutsche</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Über diese Rutsche füllen Kolonisten oder Drohnen das Förderband davor, ganz ohne Lagerzone und Transferarm. Im Grunde ist sie ein kleines Lager, das seinen Inhalt automatisch auf das Band schiebt.</PRF_ItemSlide.description></LanguageData>

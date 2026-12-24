@@ -2,13 +2,13 @@
 <LanguageData>
 
   <PRF_TypeTwoAssembler_I.label>機械學習工作站</PRF_TypeTwoAssembler_I.label>
-  <PRF_TypeTwoAssembler_I.description>由初級人工智慧控制的自動組裝機。神經網路使機器通過執行配方提高速度和品質，并逐漸覆蓋不再使用的配方算法。連接附近配方資料庫。白色格為輸入范圍，藍色格為資料庫范圍，黃色格為輸出。</PRF_TypeTwoAssembler_I.description>
+  <PRF_TypeTwoAssembler_I.description>由初級 AI 控制的自動組裝機。\n\n簡單的人工神經網路讓它能夠學習，執行各個配方時更精確、更高效。由於處理能力和記憶體有限，它會慢慢覆蓋當前不用的配方演算法。\n\n從相鄰的配方資料庫下載配方。\n\n白色格子為輸入範圍，藍色格子為資料庫範圍，黃色格子為輸出位置。</PRF_TypeTwoAssembler_I.description>
 
   <PRF_TypeOneAssembler_I.label>通用工作站</PRF_TypeOneAssembler_I.label>
-  <PRF_TypeOneAssembler_I.description>一個由電腦控制的工作站。從配方資料庫中讀取配方指令。</PRF_TypeOneAssembler_I.description>
+  <PRF_TypeOneAssembler_I.description>由電腦控制的自動組裝機。雖然叫組裝機，它也能完成切割石磚、精煉等較簡單的工作。\n\n從相鄰的配方資料庫下載配方。\n\n白色格子為輸入範圍，藍色格子為資料庫範圍，黃色格子為輸出位置。</PRF_TypeOneAssembler_I.description>
 
   <PRF_TypeTwoAssembler_II.label>量子組裝機（高品質型）</PRF_TypeTwoAssembler_II.label>
-  <PRF_TypeTwoAssembler_II.description>升級版組裝機。工作起初很慢，但起始品質為普通而非極差，因此能更快提升性能。能讀取遠處配方資料庫的配方。\n\n白色格是輸入範圍，藍色格是資料庫範圍，黃色格是輸出。</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_II.description>升級版組裝機，工作非常慢，但起始品質為普通而不是糟糕，因此提升也更快。它的資料庫範圍也非常大。\n\n白色格子為輸入範圍，藍色格子為資料庫範圍，黃色格子為輸出位置。</PRF_TypeTwoAssembler_II.description>
   <PRF_TypeTwoAssembler_III.label>量子組裝機（超頻型）</PRF_TypeTwoAssembler_III.label>
-  <PRF_TypeTwoAssembler_III.description>高階組裝機，初始速度更快，最終可達到的速度也高於其他組裝機，但產物品質較低。能讀取遠處配方資料庫的配方。\n\n白色格是輸入範圍，藍色格是資料庫範圍，黃色格是輸出。</PRF_TypeTwoAssembler_III.description>
+  <PRF_TypeTwoAssembler_III.description>高階組裝機，工作速度快，起步更快，最高速度也超過其他組裝機。但成品品質不太好。資料庫範圍非常大。\n\n白色格子為輸入範圍，藍色格子為資料庫範圍，黃色格子為輸出位置。</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

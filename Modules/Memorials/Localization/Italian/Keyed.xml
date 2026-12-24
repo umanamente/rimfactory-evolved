@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.ThornyMemorialTitle>Il Pegaso di Thornsworth</PRF.ThornyMemorialTitle>
-  <PRF.ThornyMemorialDesc>Questo Pegaso sembra fare la cacca di cupcake. È l’ultima opera del grande artista e programmatore Thornsworth, realizzata mentre perdeva la vista. Il Pegaso è circondato da una comunità di amici felici.\n\nRiposa in pace, Thornsworth, 19 settembre 2020.\n\nCi mancherai.</PRF.ThornyMemorialDesc>
+  <PRF.ThornyMemorialDesc>Questo Pegaso sembra fare la cacca di cupcake. È l'ultima opera del grande artista e programmatore Thornsworth, realizzata mentre perdeva la vista. Il Pegaso è circondato da una comunità di amici felici.\n\nRiposa in pace, Thornsworth, 19 settembre 2020.\n\nCi mancherai.</PRF.ThornyMemorialDesc>
   <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
 
   <RFE.Collection.Tab>Collezione</RFE.Collection.Tab>
@@ -10,32 +10,32 @@
   <RFE.Collection.Created>{0} ha creato una scultura unica, «{1}». È l'unica del suo genere al mondo.</RFE.Collection.Created>
   <RFE.Collection.Collect>Leggi la sua storia e completa la collezione. Ordina altre sculture grandi alla macchina. Ogni capolavoro può diventare un nuovo pezzo della serie.</RFE.Collection.Collect>
   <RFE.Collection.Collected>Hai completato la collezione! Leggi la storia dell'ultima scultura. Puoi rivedere ogni storia nella scheda {0} della macchina.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0} ha creato questa scultura. Non ne produrrà più una simile.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>Creati {0} su {1}   ·   {2} restanti</RFE.Collection.Progress>
-  <RFE.Collection.Complete>Creati {0} su {1}   ·   Collezione completa</RFE.Collection.Complete>
-  <RFE.Collection.Locked>Non ancora realizzato</RFE.Collection.Locked>
-  <RFE.Collection.Empty>Le sculture commemorative appariranno qui. Ordina una scultura grande alla macchina artistica di Thornsworth. Ogni capolavoro può diventare una scultura leggendaria unica.</RFE.Collection.Empty>
+  <RFE.Collection.Credit>{0} ha creato questa scultura. La macchina non ne farà un secondo esemplare.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Create {0} su {1}   ·   {2} rimanenti</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Create {0} su {1}   ·   Collezione completa</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Non ancora creata</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Le sculture commemorative appariranno qui. Ordina una scultura grande alla macchina d'arte di Thornsworth. Ogni capolavoro può diventare una scultura leggendaria unica.</RFE.Collection.Empty>
   <RFE.Collection.Jump>Vai alla scultura</RFE.Collection.Jump>
-  <RFE.Collection.Series>{0} collezione</RFE.Collection.Series>
+  <RFE.Collection.Series>Collezione {0}</RFE.Collection.Series>
   <RFE.Collection.Total>Totale {0} su {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Pagina {0} di {1}</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>Le sculture uniche appariranno qui. Ordina una scultura grande alla macchina artistica di Thornsworth. Ogni capolavoro può diventare una scultura leggendaria unica.</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>Le sculture uniche appariranno qui. Ordina una scultura grande alla macchina d'arte di Thornsworth. Ogni capolavoro può diventare una scultura leggendaria unica.</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>Stampa 3D</RFE.Memorial.Printer.Title>
   <!-- Translators: The grey dust alludes to the grey goo scenario. Preserve the overnight doubling and the understated clue. See the detailed English source comment. -->
-  <RFE.Memorial.Printer.Description>La macchina artistica di Thornsworth ha stampato una copia in miniatura di sé stessa. Verso sera, un po’ di polvere grigia si era depositata sul piano di stampa della copia. Al mattino ce n’era il doppio.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+  <RFE.Memorial.Printer.Description>La macchina artistica di Thornsworth ha stampato una copia in miniatura di sé stessa. Verso sera, un po' di polvere grigia si era depositata sul piano di stampa della copia. Al mattino ce n'era il doppio.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Printer.Description>
   <RFE.Memorial.InfinityBelt.Title>Un altro giro</RFE.Memorial.InfinityBelt.Title>
-  <RFE.Memorial.InfinityBelt.Description>Un nastro trasportatore disegna il simbolo dell’infinito. Un cubetto è appoggiato sulla curva più vicina. Per tornare in quel punto attraverserà due volte il centro dell’otto, una sopra il nastro e una sotto.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+  <RFE.Memorial.InfinityBelt.Description>Un nastro trasportatore disegna il simbolo dell'infinito. Un cubetto è appoggiato sulla curva più vicina. Per tornare in quel punto attraverserà due volte il centro dell'otto, una sopra il nastro e una sotto.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
   <RFE.Memorial.Handover.Title>Di mano in mano</RFE.Memorial.Handover.Title>
-  <RFE.Memorial.Handover.Description>Due bracci meccanici reggono per gli angoli una lastra con il progetto di un nastro trasportatore. Uno ne ha già preso il peso, l’altro non l’ha ancora lasciata.\n\nDopo la morte di Thornsworth, i suoi compagni hanno continuato a lavorare a Project RimFactory Revived. Nel dicembre 2020 hanno pubblicato un aggiornamento con i nastri trasportatori e i deviatori da lui disegnati.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.Handover.Description>Due bracci robotici tengono per gli angoli una lastra con il progetto di un nastro trasportatore. Uno ne regge già il peso, l'altro non ha ancora lasciato la presa.\n\nDopo la morte di Thornsworth, i suoi compagni di squadra hanno continuato a lavorare a Project RimFactory Revived. Nel dicembre 2020 hanno pubblicato un aggiornamento con i nastri e i deviatori progettati da lui.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Handover.Description>
   <RFE.Memorial.SharedPlan.Title>Un disegno condiviso</RFE.Memorial.SharedPlan.Title>
-  <RFE.Memorial.SharedPlan.Description>Tre coloni si chinano su un disegno di un nastro trasportatore. Nelle note a margine si distinguono facilmente tre grafie diverse. Lungo la curva fluida del nastro, però, è impossibile capire dove una mano abbia lasciato la linea e un’altra l’abbia ripresa.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+  <RFE.Memorial.SharedPlan.Description>Tre coloni si chinano su un disegno di un nastro trasportatore. Nelle note a margine si distinguono facilmente tre grafie diverse. Lungo la curva fluida del nastro, però, è impossibile capire dove una mano abbia lasciato la linea e un'altra l'abbia ripresa.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
   <RFE.Memorial.Pegasus.Title>Pegaso</RFE.Memorial.Pegasus.Title>
   <RFE.Memorial.Pegasus.Description>Un piccolo Pegaso si impenna, con la testa alta. La statua sembra uscita da una stampante 3D. Sottili linee regolari lungo il collo e i fianchi permettono di contare gli strati.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
   <RFE.Memorial.AncientConveyor.Title>Antico nastro trasportatore</RFE.Memorial.AncientConveyor.Title>
   <RFE.Memorial.AncientConveyor.Description>Un antico nastro trasportatore è scolpito nella stele. Alla base il nastro curva e le sue piastre si aprono a ventaglio. Il progetto è caduto in disuso da tempo, ma ha gettato le basi dei moderni selezionatori e alimentatori di componenti.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
-  <RFE.Memorial.PegasusWing.Title>L’ala di Pegaso</RFE.Memorial.PegasusWing.Title>
-  <RFE.Memorial.PegasusWing.Description>La testa, il petto e le zampe anteriori di un Pegaso che spicca il volo emergono dalla lastra di pietra. Alla base, le ciocche della coda si intrecciano con il motivo scolpito. Le lunghe penne di un’ala spiegata formano il bordo superiore della stele.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+  <RFE.Memorial.PegasusWing.Title>L'ala di Pegaso</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>La testa, il petto e le zampe anteriori di un Pegaso che spicca il volo emergono dalla lastra di pietra. Alla base, le ciocche della coda si intrecciano con il motivo scolpito. Le lunghe penne di un'ala spiegata formano il bordo superiore della stele.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
   <RFE.Memorial.Splitter.Title>Deviatore</RFE.Memorial.Splitter.Title>
-  <RFE.Memorial.Splitter.Description>Un nastro trasportatore sale dal piede della stele fino all’alloggiamento di un deviatore. Ne emergono due nastri che si allontanano formando una lieve curva. Entrambi ripetono il motivo a gradini delle maglie del primo nastro.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+  <RFE.Memorial.Splitter.Description>Un nastro trasportatore sale dal piede della stele fino all'alloggiamento di un deviatore. Ne emergono due nastri che si allontanano formando una lieve curva. Entrambi ripetono il motivo a gradini delle maglie del primo nastro.\n\nIn memoria di Thornsworth, artista e sviluppatore di Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
 </LanguageData>

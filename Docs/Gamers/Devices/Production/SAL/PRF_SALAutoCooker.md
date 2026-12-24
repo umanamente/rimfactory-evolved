@@ -8,15 +8,15 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L automated cooker
+# S.A.L. automated cooker
 
 ## What it does
 
-Cooks at a stove in place of a colonist. Its cooking skill is 12, higher than that of the general models. It works as fast as the S.A.L assembler Mk.I and half as fast as the Mk.II.
+Cooks at a stove in place of a colonist. Its cooking skill is 12, higher than that of the general models. It works as fast as the S.A.L. assembler Mk.I and half as fast as the Mk.II.
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L autonomous cooking** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. autonomous cooking** research.
 
 Place it on the stove's interaction cell, where a colonist would stand, with the arrow facing the stove.
 
@@ -51,7 +51,7 @@ Put ingredients around the machine and add a simple meal bill to the stove. Send
 
 ## Related devices
 
-- [S.A.L assembler Mk.II](PRF_AutoCrafter.md)
+- [S.A.L. assembler Mk.II](PRF_AutoCrafter.md)
 - [Modern auto-cooker](../../Food/PRF_SelfCookerII.md)
 - [How production machines work](../README.md)
 

@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_IOPort_I_HelpText>Verbinde den Port mit einer Lagereinheit, wähle "Nach Lager" oder "Aus Lager", dann setze bei Bedarf einen Filter und Ausgabelimits fest.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Dies verhält sich wie ein I/O‑Port.\nDas Verhalten mit RimFridge kann seltsam sein. Wenn der Port nicht funktioniert, prüfe die Einstellungen und schalte zwischen Eingabe- und Ausgabe-Modus um. Es kann etwas knifflig sein.</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>Ausgabe-Einstellungen...</PRFIOOutputSettings>
+  <PRF_IOPort_I_HelpText>Verbinde den Port mit einer Lagereinheit, wähle „Ins Lager“ oder „Aus dem Lager“ und lege bei Bedarf Filter und Ausgabegrenzen fest.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funktioniert wie ein E/A-Port.\nDas Zusammenspiel mit RimFridge ist manchmal eigenwillig. Wenn der Port nicht arbeitet, prüfe die Einstellungen und schalte einmal zwischen Eingabe und Ausgabe um.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Ausgabeeinstellungen…</PRFIOOutputSettings>
   <PRFIOMode>E/A-Modus</PRFIOMode>
-  <PRFIOInput>Eintrag</PRFIOInput>
-  <PRFIOOutput>Ausgang</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>Wenn aktiviert, gibt der E/A-Port den ausgegebenen Gegenstand in die Ladeplattform zurück, falls seine Stapelgröße kleiner als X ist. Er entnimmt auch nur Gegenstände, wenn im Lager genügend vorhanden sind, um das Minimum zu überschreiten.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>Wenn aktiviert, hört der E/A-Port auf, Gegenstände aufzunehmen, wenn entweder der Stapel voll ist oder die Stapelgröße größer gleich X beträgt.</IOPort_Maximum_UseTooltip>
+  <PRFIOInput>Eingabe</PRFIOInput>
+  <PRFIOOutput>Ausgabe</PRFIOOutput>
+  <IOPort_Minimum_UseTooltip>Wenn aktiviert, gibt der E/A-Port seinen Gegenstand ins Lager zurück, sobald der Stapel kleiner als X ist. Er entnimmt außerdem nur Gegenstände, wenn im Lager mehr als das Minimum vorhanden ist.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Wenn aktiviert, nimmt der E/A-Port nichts mehr auf, sobald der Stapel voll ist oder mindestens X Stück enthält.</IOPort_Maximum_UseTooltip>
   <IOPort_Minimum>Aktuelles Minimum: {0}</IOPort_Minimum>
   <IOPort_Maximum>Aktuelles Maximum: {0}</IOPort_Maximum>
   <RFE_PortPawnIntake>Lieferungen annehmen</RFE_PortPawnIntake>
   <RFE_PortPawnIntakeDesc>Kolonisten können hier Gegenstände ablegen, wenn dieser Port näher ist als ihr gewähltes Lager. Das Lager bestimmt Priorität, Filter und Zugriff. Abholungen können während der Lieferungen weiterlaufen.</RFE_PortPawnIntakeDesc>
   <RFE_PortMachineAccess>Maschinen versorgen</RFE_PortMachineAccess>
-  <RFE_PortMachineAccessDesc>Erlaube Maschinen, die diesen Port im Eingangsbereich haben, reservierte Gegenstände direkt aus dem verknüpften Lager zu entnehmen. Kolonisten können den Port gleichzeitig nutzen.</RFE_PortMachineAccessDesc>
+  <RFE_PortMachineAccessDesc>Erlaubt Maschinen, in deren Eingabebereich dieser Port liegt, nicht reservierte Gegenstände direkt aus dem verbundenen Lager zu nehmen. Kolonisten können den Port gleichzeitig nutzen.</RFE_PortMachineAccessDesc>
 
   <RFE_Ports_Access>Kolonistenzugriff</RFE_Ports_Access>
   <RFE_Ports_Back>Zurück</RFE_Ports_Back>
   <RFE_Ports_Choose>Ports bearbeiten</RFE_Ports_Choose>
   <RFE_Ports_Close>Schließen</RFE_Ports_Close>
-  <RFE_Ports_Compatible>Berechtigt</RFE_Ports_Compatible>
+  <RFE_Ports_Compatible>Geeignet</RFE_Ports_Compatible>
   <RFE_Ports_Connected>Verbundene Ports</RFE_Ports_Connected>
   <RFE_Ports_Count>Ports</RFE_Ports_Count>
   <RFE_Ports_Current>Verbunden</RFE_Ports_Current>
@@ -28,20 +28,20 @@
   <RFE_Ports_EditAll>Für alle</RFE_Ports_EditAll>
   <RFE_Ports_Editable>Kann geändert werden</RFE_Ports_Editable>
   <RFE_Ports_Empty>Keine Ports verbunden</RFE_Ports_Empty>
-  <RFE_Ports_Filter>Artikelfilter</RFE_Ports_Filter>
+  <RFE_Ports_Filter>Gegenstandsfilter</RFE_Ports_Filter>
   <RFE_Ports_Fixed>Nur Ausgabe</RFE_Ports_Fixed>
   <RFE_Ports_Flow>Richtung</RFE_Ports_Flow>
   <RFE_Ports_Forbid>Ausgelieferte Gegenstände verbieten</RFE_Ports_Forbid>
   <RFE_Ports_From>Aus dem Lager</RFE_Ports_From>
   <RFE_Ports_High>Max</RFE_Ports_High>
   <RFE_Ports_Hint>Nur bearbeitete Einstellungen ändern sich</RFE_Ports_Hint>
-  <RFE_Ports_InvalidLimit>Geben Sie eine gültige Zahl ein. Das Minimum darf das Maximum nicht überschreiten.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_InvalidLimit>Gib eine gültige Zahl ein. Das Minimum darf nicht größer als das Maximum sein.</RFE_Ports_InvalidLimit>
   <RFE_Ports_Limit>Ausgabeeinstellungen</RFE_Ports_Limit>
-  <RFE_Ports_LinkEdit>Lager wechseln</RFE_Ports_LinkEdit>
+  <RFE_Ports_LinkEdit>Wechseln das Lager</RFE_Ports_LinkEdit>
   <RFE_Ports_Low>Min</RFE_Ports_Low>
   <RFE_Ports_Map>Hier oder auf der Karte auswählen</RFE_Ports_Map>
   <RFE_Ports_MapOver>Zum Auswählen klicken</RFE_Ports_MapOver>
-  <RFE_Ports_NoLink>Kein Link</RFE_Ports_NoLink>
+  <RFE_Ports_NoLink>Keine Verbindung</RFE_Ports_NoLink>
   <RFE_Ports_NoneAvailable>Kein kompatibles Lager gefunden</RFE_Ports_NoneAvailable>
   <RFE_Ports_Now>Verbunden</RFE_Ports_Now>
   <RFE_Ports_OutOf>von</RFE_Ports_OutOf>
@@ -52,21 +52,21 @@
   <RFE_Ports_Preview>Vorschau</RFE_Ports_Preview>
   <RFE_Ports_Search>Lager suchen</RFE_Ports_Search>
   <RFE_Ports_Shared>Unterschiedliche Lager</RFE_Ports_Shared>
-  <RFE_Ports_Sort>Neu anordnen</RFE_Ports_Sort>
+  <RFE_Ports_Sort>Neu ordnen</RFE_Ports_Sort>
   <RFE_Ports_Store>Lager</RFE_Ports_Store>
   <RFE_Ports_StoreTip>Lager und seine verbundenen Ports verwalten.</RFE_Ports_StoreTip>
-  <RFE_Ports_Switch>Neues Lager</RFE_Ports_Switch>
+  <RFE_Ports_Switch>Wechseln das Lager</RFE_Ports_Switch>
   <RFE_Ports_To>Ins Lager</RFE_Ports_To>
   <RFE_Ports_Unchanged>Keine Änderung</RFE_Ports_Unchanged>
   <RFE_Ports_Unlink>Trennen</RFE_Ports_Unlink>
   <RFE_Ports_Varies>Gemischt</RFE_Ports_Varies>
-  <RFE_Ports_Planned>Entwurf</RFE_Ports_Planned>
-  <RFE_Ports_Building>Bau</RFE_Ports_Building>
+  <RFE_Ports_Planned>Geplant</RFE_Ports_Planned>
+  <RFE_Ports_Building>Im Bau</RFE_Ports_Building>
   <RFE_Ports_SmartPort>Fortgeschrittener Port</RFE_Ports_SmartPort>
   <RFE_Ports_Pusher>Schieber</RFE_Ports_Pusher>
-  <RFE_Ports_CooledPort>Kaltport</RFE_Ports_CooledPort>
-  <RFE_Ports_Waiting>Warten auf Lagerbau</RFE_Ports_Waiting>
-  <RFE_Ports_PendingLinks>Ports verbinden sich nach Bau</RFE_Ports_PendingLinks>
+  <RFE_Ports_CooledPort>Gekühlter Port</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>Wartet auf den Bau des Lagers</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Ports werden nach dem Bau verbunden</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Auf Abruf</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Kolonistenannahme und Maschinenzugriff</RFE_Ports_Smart>
 </LanguageData>

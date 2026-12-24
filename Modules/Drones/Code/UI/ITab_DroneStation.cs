@@ -81,8 +81,7 @@ namespace ProjectRimFactory.Drones
             Widgets.CheckboxLabeled(rect, def.labelShort, ref lstatus);
             var rect2 = rect;
 
-            string labelText = "ITab_DroneStation_averageskill".Translate();
-            rect2.x = 400 - (10 * labelText.Length);
+            string text = "-";
             if (def.relevantSkills.Count > 0)
             {
                 var medSkill = 0;
@@ -99,16 +98,17 @@ namespace ProjectRimFactory.Drones
                         medSkill += skill.levelInt;
                     }
                 }
-                rect2.y += 5;
-
                 medSkill /= def.relevantSkills.Count;
 
-                Widgets.Label(rect2, labelText + medSkill);
+                text = "ITab_DroneStation_averageskill".Translate() + medSkill.ToString();
             }
-            else
-            {
-                Widgets.Label(rect2, "-");
-            }
+
+            // Align to the checkbox by measured width, the label length differs between languages.
+            float width = Text.CalcSize(text).x;
+            rect2.x = rect.xMax - 34f - width;
+            rect2.width = width;
+            rect2.y += 5;
+            Widgets.Label(rect2, text);
 
             return lstatus;
         }

@@ -14,18 +14,18 @@
          marking foundational drone stats. -->
     <label>basic drone knowledge</label>
     <baseCost>600</baseCost>
-    <!-- Translators: Inspection description explaining early history of drones and that this research sets their
-         base level to 10. -->
-    <description>The first pilotless vehicles were built during the First World War. These early models were launched by catapult or flown using radio control. Much has changed since then and drones are now used for more common tasks.\nThis sets the base stats of drones to level 10.</description>
+    <!-- Translators: Research description. The game replaces {basicDroneSkill} with the skill level. Keep the
+         name unchanged. -->
+    <description>The first pilotless vehicles were built during the First World War. These early models were launched by catapult or flown using radio control. Much has changed since then and drones are now used for more common tasks.\nThis sets the base stats of drones to level {basicDroneSkill}.</description>
     <prerequisites>
       <li>PRF_CoreTierI</li>
     </prerequisites>
     <researchViewX>3</researchViewX>
     <!-- Translators: Discovery letter title indicating that drones now have a base skill level of 10. -->
     <discoveredLetterTitle>About: Drones are now level 10</discoveredLetterTitle>
-    <!-- Translators: Letter body informing players that all drones will start at level 10 unless overridden by
-         station settings. -->
-    <discoveredLetterText>You now have basic knowledge about drones and can now start to utilize them for different tasks.\nThis will set any drone's base level to 10.\nUnless other settings for a specific drone station are specified.</discoveredLetterText>
+    <!-- Translators: Letter shown when the research completes. A station can have its own skill settings. The
+         game replaces {basicDroneSkill} with the skill level. Keep the name unchanged. -->
+    <discoveredLetterText>You now have basic knowledge about drones and can now start to utilize them for different tasks.\nThis will set any drone's base level to {basicDroneSkill}, unless its station has skill settings of its own.</discoveredLetterText>
   </ResearchProjectDef>
   <!-- this should set all drone base stats to 10 unless manually overwritten -->
 
@@ -36,9 +36,9 @@
          signaling better performance. -->
     <label>improved drone engines</label>
     <baseCost>2000</baseCost>
-    <!-- Translators: Inspection description noting that this research raises drone base stats to level 15 for
-         more efficient operation. -->
-    <description>Further improvements for drones have now enabled the use of more drones and with greater control over tasks they can perform.\nThis sets the base stats of drones to level 15.</description>
+    <!-- Translators: Research description. The game replaces {improvedDroneSkill} with the skill level. Keep
+         the name unchanged. -->
+    <description>Further improvements for drones have now enabled the use of more drones and with greater control over tasks they can perform.\nThis sets the base stats of drones to level {improvedDroneSkill}.</description>
     <prerequisites>
       <li>PRF_CoreTierII</li>
       <li>PRF_BasicDrones</li>
@@ -46,9 +46,9 @@
     <researchViewX>6</researchViewX>
     <!-- Translators: Discovery letter title announcing drones now have a base skill level of 15. -->
     <discoveredLetterTitle>About: Drones are now level 15</discoveredLetterTitle>
-    <!-- Translators: Letter body explaining that upgraded drones will operate at level 15 unless specific
-         station settings differ. -->
-    <discoveredLetterText>You have upgraded your drones with better engines and batteries and as such they now do jobs even more efficiently.\nThis will set any drone's base level to 15.\nUnless other settings for a specific drone station are specified.</discoveredLetterText>
+    <!-- Translators: Letter shown when the research completes. A station can have its own skill settings. The
+         game replaces {improvedDroneSkill} with the skill level. Keep the name unchanged. -->
+    <discoveredLetterText>You have upgraded your drones with better engines and batteries and as such they now do jobs even more efficiently.\nThis will set any drone's base level to {improvedDroneSkill}, unless its station has skill settings of its own.</discoveredLetterText>
   </ResearchProjectDef>
   <!-- this should set all drone base stats to 15 unless manually overwritten -->
 
@@ -61,9 +61,9 @@
     <label>advanced drone AI</label>
     <techLevel>Spacer</techLevel>
     <baseCost>6000</baseCost>
-    <!-- Translators: Description explaining that the upgrade raises all drone base levels to 20; appears under
-         the research entry and in the discovery letter. -->
-    <description>Perfectly aerodynamics higher power engines and AI have created a perfectly balanced super drone that will perform tasks better than most pawns ever will.\nThis sets the base stats of your drones to level 20.</description>
+    <!-- Translators: Research description. The game replaces {advancedDroneSkill} with the skill level. Keep
+         the name unchanged. -->
+    <description>Perfect aerodynamics, higher power engines and AI have created a perfectly balanced super drone that will perform tasks better than most pawns ever will.\nThis sets the base stats of your drones to level {advancedDroneSkill}.</description>
     <prerequisites>
       <li>PRF_CoreTierIII</li>
       <li>PRF_ImprovedDrones</li>
@@ -76,9 +76,9 @@
     <!-- Translators: Title of the notification sent when the drone level is raised to 20; displayed in the
          letter inbox. -->
     <discoveredLetterTitle>About: Drones are now level 20</discoveredLetterTitle>
-    <!-- Translators: Letter body detailing the effect of the upgrade on drones, shown when the research
-         completes. -->
-    <discoveredLetterText>You have upgraded your drones with advanced AI cores, this will let them do their tasks better than most humans will do.\nThis will set any drone's base level to 20.\nUnless other settings for a specific drone station are specified.</discoveredLetterText>
+    <!-- Translators: Letter shown when the research completes. A station can have its own skill settings. The
+         game replaces {advancedDroneSkill} with the skill level. Keep the name unchanged. -->
+    <discoveredLetterText>You have upgraded your drones with advanced AI cores. This will let them do their tasks better than most humans.\nThis will set any drone's base level to {advancedDroneSkill}, unless its station has skill settings of its own.</discoveredLetterText>
   </ResearchProjectDef>
   <!-- this should set all drone base stats to 20 unless manually overwritten -->
 

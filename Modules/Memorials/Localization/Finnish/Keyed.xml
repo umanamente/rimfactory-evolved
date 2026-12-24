@@ -6,17 +6,17 @@
 
   <RFE.Collection.Tab>Kokoelma</RFE.Collection.Tab>
   <RFE.Collection.Title>Thornsworthin kokoelma</RFE.Collection.Title>
-  <RFE.Collection.Legendary>Legendarinen veistos</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0} on luonut ainutlaatuisen veistoksen, "{1}". Se on ainoa samanlainen maailmassa.</RFE.Collection.Created>
+  <RFE.Collection.Legendary>Legendaarinen veistos</RFE.Collection.Legendary>
+  <RFE.Collection.Created>{0} on luonut ainutlaatuisen veistoksen "{1}". Se on ainoa laatuaan koko maailmassa.</RFE.Collection.Created>
   <RFE.Collection.Collect>Lue teoksen tarina ja täydennä kokoelma. Tilaa koneelta lisää suuria veistoksia. Jokaisesta mestariteoksesta voi tulla sarjan uusi teos.</RFE.Collection.Collect>
-  <RFE.Collection.Collected>Olet täyttänyt kokoelman! Lue viimeisen veistoksen tarina. Voit palata jokaisen tarinan lukemiseen koneen {0}-välilehdellä.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0} on luonut tämän veistoksen. Se ei koskaan tee enää samanlaista.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>Luotuja {0} / {1}   ·   jäljellä {2}</RFE.Collection.Progress>
-  <RFE.Collection.Complete>Luotuja {0} / {1}   ·   Kokoelma valmis</RFE.Collection.Complete>
-  <RFE.Collection.Locked>Ei vielä tehty</RFE.Collection.Locked>
+  <RFE.Collection.Collected>Kokoelma on valmis! Lue viimeisen veistoksen tarina. Kaikki tarinat löytyvät koneen välilehdeltä "{0}".</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} on luonut tämän veistoksen. Kone ei tee toista samanlaista.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Luotu {0} / {1}   ·   {2} jäljellä</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Luotu {0} / {1}   ·   Kokoelma valmis</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Ei vielä luotu</RFE.Collection.Locked>
   <RFE.Collection.Empty>Muistoveistokset ilmestyvät tänne. Tilaa suuri veistos Thornsworthin taidekoneelta. Jokaisesta mestariteoksesta voi tulla ainutlaatuinen legendaarinen veistos.</RFE.Collection.Empty>
-  <RFE.Collection.Jump>Hyppää veistöön</RFE.Collection.Jump>
-  <RFE.Collection.Series>{0}-kokoelma</RFE.Collection.Series>
+  <RFE.Collection.Jump>Siirry veistoksen luo</RFE.Collection.Jump>
+  <RFE.Collection.Series>Kokoelma: {0}</RFE.Collection.Series>
   <RFE.Collection.Total>Yhteensä {0} / {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Sivu {0} / {1}</RFE.Collection.Page>
   <RFE.Collection.EmptySeries>Ainutlaatuiset veistokset ilmestyvät tänne. Tilaa suuri veistos Thornsworthin taidekoneelta. Jokaisesta mestariteoksesta voi tulla ainutlaatuinen legendaarinen veistos.</RFE.Collection.EmptySeries>
@@ -27,9 +27,9 @@
   <RFE.Memorial.InfinityBelt.Title>Vielä yksi kierros</RFE.Memorial.InfinityBelt.Title>
   <RFE.Memorial.InfinityBelt.Description>Kuljetinhihna muodostaa äärettömyyden merkin. Pieni kuutio lepää lähimmässä mutkassa. Palatakseen samaan kohtaan se kulkee kahdesti kahdeksikon keskeltä, kerran hihnan yli ja kerran sen ali.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.InfinityBelt.Description>
   <RFE.Memorial.Handover.Title>Kädestä käteen</RFE.Memorial.Handover.Title>
-  <RFE.Memorial.Handover.Description>Kaksi mekaanista kättä pitelee kuljettimen piirustukset sisältävää levyä sen kulmista. Toinen on ottanut painon vastaan, toinen ei ole vielä päästänyt irti.\n\nThornsworthin kuoleman jälkeen hänen työtoverinsa jatkoivat Project RimFactory Revivedin kehittämistä. Joulukuussa 2020 he julkaisivat päivityksen, jossa olivat mukana hänen suunnittelemansa kuljetinhihnat ja jakajat.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.Handover.Description>Kaksi robottivartta pitelee kulmistaan laattaa, johon on piirretty kuljetinhihnan suunnitelma. Toinen kannattelee jo sen painoa, toinen ei ole vielä irrottanut otettaan.\n\nThornsworthin kuoleman jälkeen hänen tiimitoverinsa jatkoivat työtä Project RimFactory Revivedin parissa. Joulukuussa 2020 he julkaisivat päivityksen, jossa oli hänen suunnittelemansa hihnat ja jakajat.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.Handover.Description>
   <RFE.Memorial.SharedPlan.Title>Yhteinen piirustus</RFE.Memorial.SharedPlan.Title>
-  <RFE.Memorial.SharedPlan.Description>Kolme siirtolaista kumartuu kuljettimen piirustuksen ääreen. Marginaaliin tehdyissä muistiinpanoissa erottuu helposti kolme erilaista käsialaa. Hihnan tasaisessa kaaressa ei kuitenkaan voi erottaa, mihin yhden käden viiva päättyi ja mistä toinen sitä jatkoi.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.SharedPlan.Description>
+  <RFE.Memorial.SharedPlan.Description>Kolme yhdyskuntalaista kumartuu kuljettimen piirustuksen ääreen. Marginaaliin tehdyissä muistiinpanoissa erottuu helposti kolme erilaista käsialaa. Hihnan tasaisesta kaaresta ei kuitenkaan näe, mihin yhden käden viiva päättyi ja mistä toinen sitä jatkoi.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.SharedPlan.Description>
   <RFE.Memorial.Pegasus.Title>Pegasos</RFE.Memorial.Pegasus.Title>
   <RFE.Memorial.Pegasus.Description>Pieni Pegasos nousee takajaloilleen pää korkealla. Patsas näyttää 3D-tulostimesta tulleelta. Kaulassa ja kyljissä kulkevista hienoista ja tasaisista viivoista voi laskea kerrokset.\n\nProject RimFactory Revivedin taiteilijan ja kehittäjän Thornsworthin muistolle.</RFE.Memorial.Pegasus.Description>
   <RFE.Memorial.AncientConveyor.Title>Vanha kuljetin</RFE.Memorial.AncientConveyor.Title>

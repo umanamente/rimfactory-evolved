@@ -8,7 +8,7 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L automated miner
+# S.A.L. automated miner
 
 ## What it does
 
@@ -16,7 +16,7 @@ Operates a deep drill in place of a colonist.
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L specialization** and **automatic quarries** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. specialization** and **automatic quarries** research.
 
 Place it on the deep drill's interaction cell, where a colonist would stand, with the arrow facing the deep drill.
 
@@ -51,7 +51,7 @@ Place a deep drill on a deposit and this machine at its interaction cell. Ore ap
 
 ## Related devices
 
-- [S.A.L assembler Mk.II](PRF_AutoCrafter.md)
+- [S.A.L. assembler Mk.II](PRF_AutoCrafter.md)
 - [Plasma drill](../../Mining/PRF_BillTypeMiner_I.md)
 - [How production machines work](../README.md)
 

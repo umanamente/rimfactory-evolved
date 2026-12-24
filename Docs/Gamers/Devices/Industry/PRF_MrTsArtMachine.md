@@ -53,7 +53,7 @@ Supply stone blocks and add a bill for large sculptures. Open **Collection** to 
 
 ## Related devices
 
-- [S.A.L art machine Mk.II](../Production/SAL/PRF_TheArtMaster.md)
+- [S.A.L. art machine Mk.II](../Production/SAL/PRF_TheArtMaster.md)
 - [Industrial automatic mason](PRF_StoneWorks.md)
 - [Advanced I/O port](../Storage/Ports/PRF_IOPort_II.md)
 

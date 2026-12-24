@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_RoboticArm.label>로봇 팔</PRF_RoboticArm.label>
-    <PRF_RoboticArm.description>전기 모터로 움직이는 로봇 팔. 몇몇 자동화 설비를 짓는데 사용됩니다.</PRF_RoboticArm.description>
+    <PRF_RoboticArm.description>자동화 건물을 짓는 데 필요한 전동 로봇 팔입니다. 로봇 기계 작업대에서 제작할 수 있습니다.</PRF_RoboticArm.description>
 
     <PRF_ElectronicChip_I.label>기초 인공지능 칩</PRF_ElectronicChip_I.label>
-    <PRF_ElectronicChip_I.description>초기 인공지능이 탑재된 텐서 연산 유닛. 기초적인 기계와 로봇을 만드는데 사용됩니다.</PRF_ElectronicChip_I.description>
+    <PRF_ElectronicChip_I.description>가장 초보적인 인공지능이 담긴 텐서 처리 장치입니다. 초기 기계와 로봇에 쓰입니다.</PRF_ElectronicChip_I.description>
  
     <PRF_ElectronicChip_II.label>고급 인공지능 코어</PRF_ElectronicChip_II.label>
-    <PRF_ElectronicChip_II.description>첨단 인공지능이 탑재된 연산 유닛. 발달된 기계와 로봇을 만드는데 사용됩니다.</PRF_ElectronicChip_II.description>
+    <PRF_ElectronicChip_II.description>첨단 인공지능이 담긴 고급 처리 장치로, 발전된 기계와 로봇에 쓰입니다.</PRF_ElectronicChip_II.description>
 
-    <PRF_ElectronicChip_III.label>양자 프로세서</PRF_ElectronicChip_III.label>
-    <PRF_ElectronicChip_III.description>양자 컴퓨팅에서 정보의 기본 단위는 큐비트, 혹은 양자 비트라고 불립니다—양자화 장치로 구현되는 고전적인 이진 비트의 양자역학 판. 큐비트는 양자 역학계로 정의되는 어떠한 상태이며, 양자역학의 특성을 보여주는 가장 기본적인 요소입니다.</PRF_ElectronicChip_III.description>
+    <PRF_ElectronicChip_III.label>큐비트 프로세서</PRF_ElectronicChip_III.label>
+    <PRF_ElectronicChip_III.description>양자 컴퓨팅에서 큐비트는 양자 정보의 기본 단위입니다. 고전적인 이진 비트의 양자 버전으로, 두 가지 상태를 갖는 소자로 구현합니다. 큐비트는 두 상태의 양자역학계이며, 양자역학의 독특함을 보여 주는 가장 단순한 양자계 가운데 하나입니다.</PRF_ElectronicChip_III.description>
 
-    <PRF_DroneModule.label>드론 모듈</PRF_DroneModule.label>
-    <PRF_DroneModule.description>저고도 비행을 위한 쿼드콥터 프레임입니다.</PRF_DroneModule.description>
+    <PRF_DroneModule.label>드론 (포장됨)</PRF_DroneModule.label>
+    <PRF_DroneModule.description>단순한 작업을 할 수 있는 무인 비행체입니다. 알맞은 프로그램을 설치하려면 드론 스테이션에 넣어야 합니다.</PRF_DroneModule.description>
 
-    <PRF_DataDisk.label>계획서 데이터 디스크</PRF_DataDisk.label>
-    <PRF_DataDisk.description>카트리지에 담긴 자기 테이프. 64MB를 저장할 수 있다고 합니다. 이딴게 아직도 쓰이네요... 계획서 데이터 베이스를 생성하는데 쓰입니다.</PRF_DataDisk.description>
+    <PRF_DataDisk.label>오디오 테이프 릴</PRF_DataDisk.label>
+    <PRF_DataDisk.description>자기 테이프 한 롤입니다. 64메가바이트를 담을 수 있다고 합니다. 얼마나 원시적인지… PRF 기계용 제작법 데이터베이스를 만드는 데 쓰입니다.</PRF_DataDisk.description>
 
     <PRF_MachineFrame_I.label>소형 기계 골조</PRF_MachineFrame_I.label>
-    <PRF_MachineFrame_I.description>작은 크기의 자동화 설비를 위한 비어있는 복합 구조체입니다.</PRF_MachineFrame_I.description>
+    <PRF_MachineFrame_I.description>자동화 건물을 짓는 데 쓰이는 작고 단순한 기계 골조입니다.</PRF_MachineFrame_I.description>
     
-    <PRF_MachineFrame_II.label>표준 기계 골조</PRF_MachineFrame_II.label>
-    <PRF_MachineFrame_II.description>표준적인 크기의 자동화 설비를 위한 비어있는 복합 구조체입니다.</PRF_MachineFrame_II.description>
+    <PRF_MachineFrame_II.label>중형 기계 골조</PRF_MachineFrame_II.label>
+    <PRF_MachineFrame_II.description>더 복잡하고 큰 기계를 짓는 데 쓰이는 중간 크기의 기계 골조입니다.</PRF_MachineFrame_II.description>
     
     <PRF_MachineFrame_III.label>고급 기계 골조</PRF_MachineFrame_III.label>
-    <PRF_MachineFrame_III.description>발전된 자동화 설비를 위한 비어있는 복합 구조체입니다.</PRF_MachineFrame_III.description>
+    <PRF_MachineFrame_III.description>고급 자동화 건물의 빈 껍데기입니다.</PRF_MachineFrame_III.description>
 </LanguageData>

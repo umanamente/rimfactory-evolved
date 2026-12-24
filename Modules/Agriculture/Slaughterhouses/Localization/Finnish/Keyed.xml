@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Asetukset</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Määritä tämän koneen tappopohja.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Tuleeko tämä kone tappamaan eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Tuleeko tämä kone tappamaan sidottuja eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Tuleeko tämä kone tappamaan raskaaita eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Tuleeko tämä kone tappamaan koulutettuja eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Määritä säilytettävien {0} {1} lukumäärä ilman tappamista.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
-  <PRF_Slaughterhouse_HelpText>Teurastaa eläimet automaattisesti, jos ne täyttävät asetetut ehdot, kuten iän, sukupuolen tai eläinten kokonaismäärän. Täysin automatisoituun eläintilaan kannattaa tutustua myös lihamyllyyn ja eläinten keruulaitteisiin.</PRF_Slaughterhouse_HelpText>
-  <PRFSlaughterhouseTab>Lihansyötys</PRFSlaughterhouseTab>
-  <RFE.Slaughter.Effect>Kuolemalla</RFE.Slaughter.Effect>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Määritä, mitkä eläimet tämä kone saa teurastaa.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Teurastaako tämä kone eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Teurastetaanko eläimet, joilla on side yhdyskuntalaiseen?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Teurastetaanko tiineet eläimet?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Teurastetaanko koulutetut eläimet?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Montako eläintä ({0} {1}) säilytetään teurastamatta.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>Teurastaa eläimet automaattisesti, kun ne täyttävät asettamasi ehdot, kuten iän, sukupuolen tai kokonaismäärän. Täysin automaattiseen eläintilaan sopivat myös lihamylly ja eläinasemat.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Teurastus</PRFSlaughterhouseTab>
+  <RFE.Slaughter.Effect>Kuollessaan</RFE.Slaughter.Effect>
   <RFE.Slaughter.Blast>Räjähdys</RFE.Slaughter.Blast>
   <RFE.Slaughter.ChanceBlast>Mahdollinen räjähdys</RFE.Slaughter.ChanceBlast>
-  <RFE.Slaughter.Gas>Myrkyllinen pilvi</RFE.Slaughter.Gas>
-  <RFE.Slaughter.Drops>Esineiden putoaminen</RFE.Slaughter.Drops>
-  <RFE.Slaughter.Splits>Pilkkuu</RFE.Slaughter.Splits>
-  <RFE.Slaughter.NoBody>Ei ruumiista</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Gas>Myrkkypilvi</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Esineitä</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Jakautuminen</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Ei ruhoa</RFE.Slaughter.NoBody>
   <RFE.Slaughter.Unknown>? Tuntematon</RFE.Slaughter.Unknown>
-  <RFE.Slaughter.UnknownTip>Malli lisää tuntematonta kuoleman vaikutusta. Kaappi voi olla siitä poissa. Tarkista eläin ennen lihanpoistoa.</RFE.Slaughter.UnknownTip>
-  <RFE.Slaughter.UnknownAlert>{0} — tuntematon kuoleman vaikutus. Lihanpoisto voi olla vaarallista myös panssaroidussa kaapissa.</RFE.Slaughter.UnknownAlert>
-  <RFE.Slaughter.Contained>Panssaroitu kaappi sisältää räjähdyksen ja estää räjähtävän vahingon sekä palon.</RFE.Slaughter.Contained>
-  <RFE.Slaughter.Exposed>Räjähdys tapahtuu lihanpoistokammissa, rikkoo sen ja uhkaa lähellä olevia esineitä ja eläimiä.</RFE.Slaughter.Exposed>
-  <RFE.Slaughter.GasInside>Kaappi vangitsee myrkyllisen kaasun.</RFE.Slaughter.GasInside>
-  <RFE.Slaughter.GasOutside>Myrkkyinen kaasu leviää lihanpoistokammista.</RFE.Slaughter.GasOutside>
-  <RFE.Slaughter.DropsTip>Eläin voi pudottaa lisätavaroita. Mallin putoamismahdollisuus säilyy.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.UnknownTip>Jokin modi lisää tuntemattoman kuolinvaikutuksen. Kammio ei ehkä pidättele sitä. Tarkista eläin ennen kuin sallit teurastuksen.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — tuntematon kuolinvaikutus. Teurastus voi olla vaarallista myös panssaroidussa kammiossa.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>Panssaroitu kammio pidättelee räjähdyksen ja estää vauriot ja tulipalot.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>Räjähdys tapahtuu teurastamossa. Se on sen jälkeen korjattava, ja lähellä olevat esineet ja eläimet voivat vaurioitua.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>Kammio pidättelee myrkkykaasun.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Myrkkykaasu leviää teurastamon ympärille.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>Eläimestä voi jäädä muitakin esineitä. Modin määräämä todennäköisyys pätee silti.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Uusia olentoja voi syntyä, kun tämä eläin kuolee.</RFE.Slaughter.SplitsTip>
-  <RFE.Slaughter.NoBodyTip>Tämä vaikutus voi tuhota ruumiin. Lihanpoistokammissa ei välttämättä jää ruumista.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.NoBodyTip>Tämä vaikutus voi tuhota ruumiin. Silloin teurastamo ei ehkä anna ruhoa lainkaan.</RFE.Slaughter.NoBodyTip>
 </LanguageData>

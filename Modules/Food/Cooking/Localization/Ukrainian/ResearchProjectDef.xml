@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCooking.label>само-готування</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>Перший рівень дослідження автоматизованого приготування дозволяє створювати будівлі, що самостійно готують страви. Це схоже на вашого особистого кухаря, але ці пристрої не роблять психічних перерв через дурні причини.\nЦе відкриє прості продукти харчування та спеціалізовані машини – хороший вступ до автоматизації.</PRF_SelfCooking.description>
-  <PRF_SelfCookingII.label>поліпшене самокулінарне</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>Другий рівень автоматизованого приготування дозволяє виробляти ще кращу якість їжі з наших кухонних пристроїв.</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCooking.label>автоматичне готування</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>Перший рівень автоматичного готування дозволяє споруди, які самі готують їжу. Це як мати кухаря, тільки без нервових зривів через дрібниці.\nВідкриває прості страви й особливі машини — добрий початок автоматизації.</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>покращене автоматичне готування</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>Другий рівень автоматичного готування дозволяє ще кращі страви.</PRF_SelfCookingII.description></LanguageData>

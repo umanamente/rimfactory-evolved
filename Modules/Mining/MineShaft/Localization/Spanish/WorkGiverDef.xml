@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsPRF_MineShaft.label>realizar órdenes de producción en la mina</DoBillsPRF_MineShaft.label>
-  <DoBillsPRF_MineShaft.verb>minar</DoBillsPRF_MineShaft.verb>
-  <DoBillsPRF_MineShaft.gerund>minando en</DoBillsPRF_MineShaft.gerund></LanguageData>
+  <DoBillsPRF_MineShaft.label>trabajar en el pozo minero</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>extraer</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>extrayendo en</DoBillsPRF_MineShaft.gerund></LanguageData>

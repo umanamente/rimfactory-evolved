@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ResearchTerminal.label>terminale di ricerca industriale</PRF_ResearchTerminal.label>
-  <PRF_ResearchTerminal.description>Simile a un multi-analizzatore, questo dispositivo si collega a banche di ricerca ad alta tecnologia, ma con alcune capacità aggiuntive.\n Funziona come una semplice tavola di ricerca e può condurre qualsiasi ricerca che non richieda una banca di ricerca ad alta tecnologia stessa.\n Oltre ad aumentare la velocità di ricerca, questo terminale è necessario per certe ricerche avanzate delle fabbriche.</PRF_ResearchTerminal.description>
+  <PRF_ResearchTerminal.label>terminale di ricerca della fabbrica</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>Si collega a un banco da ricerca hi-tech come un multianalizzatore, ma fa di più.\nServe anche da banco da ricerca semplice per tutti i progetti che non richiedono quello hi-tech.\nAccelera la ricerca ed è necessario per alcune tecnologie avanzate.</PRF_ResearchTerminal.description>
 </LanguageData>

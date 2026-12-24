@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALGodlyCrafting.label>Fabrication S.A.L primée</PRF_SALGodlyCrafting.label>
-  <PRF_SALGodlyCrafting.description>Après plusieurs heures de recherche rigoureuse, on peut enfin acquérir la pièce d'équipement la plus fine. La fabrication primée introduit des niveaux de production inconnus du grand nombre d'hommes. Seules les sociétés les plus avancées ont atteint ce miracle de l'ingénierie, mais à quel prix ?</PRF_SALGodlyCrafting.description>
-  <PRF_SALResearchI.label>Fabrication autonome S.A.L I</PRF_SALResearchI.label>
-  <PRF_SALResearchI.description>Apprenez à programmer des machines pour qu'elles puissent effectuer un travail qualifié.</PRF_SALResearchI.description>
-  <PRF_SALResearchI.discoveredLetterTitle>À propos : Robots d'automatisation S.A.L</PRF_SALResearchI.discoveredLetterTitle>
-  <PRF_SALResearchI.discoveredLetterText>Avec cette recherche vous avez débloqué les robots d'automatisation S.A.L.\nCe sont des robots que l'on place et qu'on attache à un établi où un humain se tiendrait, puis ils commenceront à travailler sur cet établi.\n\nLe nom « S.A.L » rend hommage au mod SAL original, d'où découle Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
-  <PRF_SALResearchII.label>Fabrication autonome S.A.L II</PRF_SALResearchII.label>
-  <PRF_SALResearchII.description>Approfondissez votre compréhension de la programmation des machines autonomes, vous permettant de les faire fabriquer plus rapidement, mieux et avec plus de précision.</PRF_SALResearchII.description>
-  <PRF_SALResearchIII.label>Spécialisation S.A.L</PRF_SALResearchIII.label>
-  <PRF_SALResearchIII.description>Des avancées supplémentaires en programmation des machines vous permettront de spécialiser vos machines S.A.L pour qu'elles accomplissent des rôles spécifiques plus efficacement.</PRF_SALResearchIII.description>
-  <PRF_SALResearchIV.label>Art S.A.L I</PRF_SALResearchIV.label>
-  <PRF_SALResearchIV.description>Apprenez les techniques d'hypercalcul et de réseaux neuronaux, permettant aux machines de créer une véritable œuvre d'art semi-décente.</PRF_SALResearchIV.description>
-  <PRF_SALResearchV.label>Art S.A.L II</PRF_SALResearchV.label>
-  <PRF_SALResearchV.description>En combinaison avec le surcadencement, faites réagir vos réseaux neuronaux beaucoup plus rapidement, améliorant drastiquement la qualité de l'art produit par vos machines.</PRF_SALResearchV.description>
-  <PRF_SALResearchVI.label>Surcadencement autonome S.A.L I</PRF_SALResearchVI.label>
-  <PRF_SALResearchVI.description>Les machines générales S.A.L fonctionnent souvent trop lentement, ce qui entraîne une production lente. Les mettre à niveau avec la capacité de surcadencer leurs systèmes d'exploitation donnera des vitesses de production plus rapides au prix d'une certaine qualité d'articles.</PRF_SALResearchVI.description>
-  <PRF_SALResearchVII.label>Cuisson autonome S.A.L</PRF_SALResearchVII.label>
-  <PRF_SALResearchVII.description>Apprenez à donner aux assembleurs automatiques suffisamment de dextérité et de précision pour qu'ils remplacent efficacement vos chefs.</PRF_SALResearchVII.description>
-  <PRF_SALResearchVIII.label>Surcadencement autonome S.A.L II</PRF_SALResearchVIII.label>
-  <PRF_SALResearchVIII.description>L'augmentation de la vitesse des servomoteurs et des ordinateurs de visualisation internes permet à ce fabricant S.A.L de travailler encore plus vite qu'auparavant. Henry Ford serait fier.</PRF_SALResearchVIII.description>
+  <PRF_SALGodlyCrafting.label>fabrication suprême S.A.L.</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Après de longues recherches intenses, la meilleure machine est enfin à portée de main. Seules les sociétés les plus avancées connaissent ce niveau de fabrication. Mais à quel prix ?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>fabrication autonome S.A.L. I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Apprenez à programmer des machines pour des travaux exigeants.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Info : robots S.A.L.</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Vous avez débloqué les robots S.A.L.\nPlacez-les devant un établi, là où se tiendrait un humain, et ils exécuteront ses tâches.\n\nLe nom « S.A.L. » rend hommage au mod original SAL, dont est issu Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>fabrication autonome S.A.L. II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Une meilleure compréhension des machines autonomes rend leur travail plus rapide, meilleur et plus précis.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>spécialisation S.A.L.</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>De nouveaux progrès permettent de spécialiser les machines S.A.L. dans certaines tâches, qu'elles exécutent alors plus efficacement.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>art S.A.L. I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Le calcul haute performance et les réseaux de neurones permettent aux machines de créer un art à peu près présentable.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>art S.A.L. II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Surcadencés, vos réseaux de neurones réagissent bien plus vite. L'art des machines y gagne énormément en qualité.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>surcadençage S.A.L. I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Les machines S.A.L. généralistes sont souvent trop lentes. Des systèmes surcadencés accélèrent la production au détriment de la qualité.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>cuisine S.A.L.</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Donne aux assembleurs assez d'adresse et de précision pour remplacer vos cuisiniers.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>surcadençage S.A.L. II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Des servomoteurs plus rapides et une meilleure reconnaissance d'images accélèrent encore ce S.A.L. Henry Ford serait fier.</PRF_SALResearchVIII.description>
 </LanguageData>

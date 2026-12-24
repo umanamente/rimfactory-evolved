@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFDrone_ReturnToStation.reportString>повертається до станції.</PRFDrone_ReturnToStation.reportString>
-  <PRFDrone_SelfTerminate.reportString>самоуспільний.</PRFDrone_SelfTerminate.reportString></LanguageData>
+  <PRFDrone_ReturnToStation.reportString>повертається на станцію.</PRFDrone_ReturnToStation.reportString>
+  <PRFDrone_SelfTerminate.reportString>самознищується.</PRFDrone_SelfTerminate.reportString></LanguageData>

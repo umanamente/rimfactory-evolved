@@ -8,7 +8,7 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L assembler Mk.I
+# S.A.L. assembler Mk.I
 
 ## What it does
 
@@ -16,7 +16,7 @@ Works at an ordinary workbench in place of a colonist. This first model can make
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L autonomous crafting I** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. autonomous crafting I** research.
 
 Place it on the workbench's interaction cell, where a colonist would stand, with the arrow facing the workbench.
 
@@ -51,8 +51,8 @@ Place it at a tailoring bench, add a clothing bill to the bench and supply cloth
 
 ## Related devices
 
-- [S.A.L assembler Mk.II](PRF_AutoCrafter.md)
-- [S.A.L automated cooker](PRF_SALAutoCooker.md)
+- [S.A.L. assembler Mk.II](PRF_AutoCrafter.md)
+- [S.A.L. automated cooker](PRF_SALAutoCooker.md)
 - [Robotic machining table](../TableRoboticMachining.md)
 - [How production machines work](../README.md)
 

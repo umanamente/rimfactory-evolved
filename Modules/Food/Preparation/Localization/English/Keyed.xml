@@ -9,4 +9,4 @@
   <PRF_SelfPrepper_HelpText>An automatic food preparation table. Supply ingredients and it will produce recipes at the selected output cell.</PRF_SelfPrepper_HelpText>
   <!-- Translators: Help text for a meat grinder: processes dead creatures into meat, hide, etc.; warns about
        single-product output and need to clear quickly. -->
-  <PRF_MeatGrinder_HelpText>This dangerous-looking machine works processing dead creatures, outputting meat, hide, and other byproducts as appropriate. Be sure to quickly clear the output cell so that it doesn't get backed up, as only one product can be placed at a time and most animals will have at least two.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_MeatGrinder_HelpText>This dangerous-looking machine processes dead creatures, outputting meat, hide, and other byproducts as appropriate. Be sure to quickly clear the output cell so that it doesn't get backed up, as only one product can be placed at a time and most animals will have at least two.</PRF_MeatGrinder_HelpText></LanguageData>

@@ -1,41 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.ThornyMemorialTitle>Le Pégase de Thornsworth</PRF.ThornyMemorialTitle>
-  <PRF.ThornyMemorialDesc>Ce Pégase semble faire des crottes en forme de cupcakes. Cette œuvre est la dernière du grand artiste et programmeur Thornsworth, réalisée alors qu’il perdait la vue. Le Pégase est entouré d’une communauté d’amis heureux.\n\nRepose en paix, Thornsworth, 19 septembre 2020.\n\nTu vas nous manquer.</PRF.ThornyMemorialDesc>
+  <PRF.ThornyMemorialDesc>Ce Pégase semble faire des crottes en forme de cupcakes. Cette œuvre est la dernière du grand artiste et programmeur Thornsworth, réalisée alors qu'il perdait la vue. Le Pégase est entouré d'une communauté d'amis heureux.\n\nRepose en paix, Thornsworth, 19 septembre 2020.\n\nTu vas nous manquer.</PRF.ThornyMemorialDesc>
   <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
 
-  <RFE.Collection.Tab>Sculptures</RFE.Collection.Tab>
+  <RFE.Collection.Tab>Collection</RFE.Collection.Tab>
   <RFE.Collection.Title>Collection Thornsworth</RFE.Collection.Title>
   <RFE.Collection.Legendary>Sculpture légendaire</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0} a créé une sculpture unique, « {1} ». C’est la seule de son genre dans ce monde.</RFE.Collection.Created>
-  <RFE.Collection.Collect>Lisez son histoire et complétez la collection. Commandez d’autres grandes sculptures à la machine. Chaque merveille peut devenir une nouvelle pièce de la série.</RFE.Collection.Collect>
-  <RFE.Collection.Collected>Vous avez terminé la collection ! Lisez l’histoire de la dernière sculpture. Vous pouvez revoir chaque histoire dans l’onglet {0} de la machine.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0} a créé cette sculpture. Elle ne produira jamais une autre pareille.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>Créé {0} sur {1} · {2} restants</RFE.Collection.Progress>
-  <RFE.Collection.Complete>Créé {0} sur {1} · Collection terminée</RFE.Collection.Complete>
-  <RFE.Collection.Locked>Pas encore créé</RFE.Collection.Locked>
-  <RFE.Collection.Empty>Les sculptures commémoratives apparaîtront ici. Commandez une grande sculpture à la machine artistique de Thornsworth. Chaque merveille peut devenir une sculpture légendaire unique.</RFE.Collection.Empty>
+  <RFE.Collection.Created>{0} a créé une sculpture unique, « {1} ». C'est la seule de son genre dans ce monde.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Lisez son histoire et complétez la collection. Commandez d'autres grandes sculptures à la machine. Chaque chef-d'œuvre peut devenir une nouvelle pièce de la série.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>Vous avez terminé la collection ! Lisez l'histoire de la dernière sculpture. Vous pouvez revoir chaque histoire dans l'onglet {0} de la machine.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} a créé cette sculpture. La machine n'en fera pas de second exemplaire.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Créées {0} sur {1}   ·   {2} restantes</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Créées {0} sur {1}   ·   Collection terminée</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Pas encore créée</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Les sculptures commémoratives apparaîtront ici. Commandez une grande sculpture à la machine d'art de Thornsworth. Chaque chef-d'œuvre peut devenir une sculpture légendaire unique.</RFE.Collection.Empty>
   <RFE.Collection.Jump>Aller à la sculpture</RFE.Collection.Jump>
   <RFE.Collection.Series>Collection {0}</RFE.Collection.Series>
   <RFE.Collection.Total>Total {0} sur {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Page {0} sur {1}</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>Les sculptures uniques apparaîtront ici. Commandez une grande sculpture à la machine artistique de Thornsworth. Chaque merveille peut devenir une sculpture légendaire unique.</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>Les sculptures uniques apparaîtront ici. Commandez une grande sculpture à la machine d'art de Thornsworth. Chaque chef-d'œuvre peut devenir une sculpture légendaire unique.</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>Impression 3D</RFE.Memorial.Printer.Title>
   <!-- Translators: The grey dust alludes to the grey goo scenario. Preserve the overnight doubling and the understated clue. See the detailed English source comment. -->
-  <RFE.Memorial.Printer.Description>La machine artistique de Thornsworth a imprimé une copie miniature d’elle-même. Le soir, un peu de poussière grise s’était déposée sur le plateau d’impression de la copie. Au matin, il y en avait deux fois plus.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Printer.Description>
+  <RFE.Memorial.Printer.Description>La machine artistique de Thornsworth a imprimé une copie miniature d'elle-même. Le soir, un peu de poussière grise s'était déposée sur le plateau d'impression de la copie. Au matin, il y en avait deux fois plus.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Printer.Description>
   <RFE.Memorial.InfinityBelt.Title>Encore un tour</RFE.Memorial.InfinityBelt.Title>
-  <RFE.Memorial.InfinityBelt.Description>Un convoyeur dessine le signe de l’infini. Un petit cube repose sur la courbe la plus proche. Pour revenir à cet endroit, il passera deux fois au milieu du huit, une fois au-dessus du convoyeur et une fois en dessous.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
+  <RFE.Memorial.InfinityBelt.Description>Un convoyeur dessine le signe de l'infini. Un petit cube repose sur la courbe la plus proche. Pour revenir à cet endroit, il passera deux fois au milieu du huit, une fois au-dessus du convoyeur et une fois en dessous.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
   <RFE.Memorial.Handover.Title>De main en main</RFE.Memorial.Handover.Title>
-  <RFE.Memorial.Handover.Description>Deux bras mécaniques tiennent par les coins une plaque portant les plans d’un convoyeur. L’un en a déjà pris le poids. L’autre ne l’a pas encore lâchée.\n\nAprès la mort de Thornsworth, ses coéquipiers ont poursuivi le développement de Project RimFactory Revived. En décembre 2020, ils ont publié une mise à jour contenant les convoyeurs et les répartiteurs qu’il avait dessinés.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.Handover.Description>Deux bras robotiques tiennent par les coins une plaque portant les plans d'un convoyeur. L'un en porte déjà le poids, l'autre n'a pas encore lâché prise.\n\nAprès la mort de Thornsworth, ses coéquipiers ont continué à travailler sur Project RimFactory Revived. En décembre 2020, ils ont publié une mise à jour avec les convoyeurs et les répartiteurs qu'il avait conçus.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
   <RFE.Memorial.SharedPlan.Title>Un dessin en commun</RFE.Memorial.SharedPlan.Title>
-  <RFE.Memorial.SharedPlan.Description>Trois colons se penchent sur le dessin d’un convoyeur. Dans les notes en marge, on distingue aisément trois écritures différentes. Mais le long de la courbe régulière du convoyeur, impossible de dire où une main s’est arrêtée et où une autre a repris le trait.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
+  <RFE.Memorial.SharedPlan.Description>Trois colons se penchent sur le dessin d'un convoyeur. Dans les notes en marge, on distingue aisément trois écritures différentes. Mais le long de la courbe régulière du convoyeur, impossible de dire où une main s'est arrêtée et où une autre a repris le trait.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
   <RFE.Memorial.Pegasus.Title>Pégase</RFE.Memorial.Pegasus.Title>
-  <RFE.Memorial.Pegasus.Description>Un petit Pégase se cabre, la tête haute. La statue semble tout droit sortie d’une imprimante 3D. De fines lignes régulières le long de l’encolure et des flancs permettent de compter les couches.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
-  <RFE.Memorial.AncientConveyor.Title>Convoyeur ancien</RFE.Memorial.AncientConveyor.Title>
-  <RFE.Memorial.AncientConveyor.Description>Un convoyeur ancien est gravé dans la stèle. À la base, la bande tourne et ses plaques s’écartent en éventail. Cette conception est tombée en désuétude depuis longtemps, mais elle a jeté les bases des trieurs et des systèmes d’alimentation en pièces modernes.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
-  <RFE.Memorial.PegasusWing.Title>L’aile de Pégase</RFE.Memorial.PegasusWing.Title>
-  <RFE.Memorial.PegasusWing.Description>La tête, le poitrail et les antérieurs d’un Pégase qui prend son envol émergent de la dalle de pierre. À la base, les mèches de sa queue s’entrelacent avec le motif gravé. Les longues plumes d’une aile déployée forment le bord supérieur de la stèle.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
+  <RFE.Memorial.Pegasus.Description>Un petit Pégase se cabre, la tête haute. La statue semble tout droit sortie d'une imprimante 3D. De fines lignes régulières le long de l'encolure et des flancs permettent de compter les couches.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
+  <RFE.Memorial.AncientConveyor.Title>Un convoyeur ancien</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Description>Un convoyeur ancien est gravé dans la stèle. À la base, la bande tourne et ses plaques s'écartent en éventail. Cette conception est tombée en désuétude depuis longtemps, mais elle a jeté les bases des trieurs et des systèmes d'alimentation en pièces modernes.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
+  <RFE.Memorial.PegasusWing.Title>L'aile de Pégase</RFE.Memorial.PegasusWing.Title>
+  <RFE.Memorial.PegasusWing.Description>La tête, le poitrail et les antérieurs d'un Pégase qui prend son envol émergent de la dalle de pierre. À la base, les mèches de sa queue s'entrelacent avec le motif gravé. Les longues plumes d'une aile déployée forment le bord supérieur de la stèle.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.PegasusWing.Description>
   <RFE.Memorial.Splitter.Title>Répartiteur</RFE.Memorial.Splitter.Title>
-  <RFE.Memorial.Splitter.Description>Un convoyeur monte du pied de la stèle jusqu’au boîtier d’un répartiteur. Deux convoyeurs en ressortent et s’écartent doucement en courbe. Tous deux reprennent le motif en gradins des maillons du premier.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
+  <RFE.Memorial.Splitter.Description>Un convoyeur monte du pied de la stèle jusqu'au boîtier d'un répartiteur. Deux convoyeurs en ressortent et s'écartent doucement en courbe. Tous deux reprennent le motif en gradins des maillons du premier.\n\nÀ la mémoire de Thornsworth, artiste et développeur de Project RimFactory Revived.</RFE.Memorial.Splitter.Description>
 </LanguageData>

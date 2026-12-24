@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FermentingBarrel_HelpText>在工作清單分頁依序新增工作，設定黃色輸出格，備齊原料並接通電力。若使用智慧料斗，請允許機器取用被禁用的物品。\n\n發酵完成後，成品會出現在指定的黃色輸出格。</PRF_FermentingBarrel_HelpText></LanguageData>
+  <PRF_FermentingBarrel_HelpText>設定此建築時，打開「選單」分頁，按順序新增需要的清單。然後設定輸出，讓黃色格子位於發酵後放置成品的地方。最後把原料放在周圍（如果使用智慧進料口，請記得啟用「允許使用禁用物品」），並接通電力。</PRF_FermentingBarrel_HelpText></LanguageData>

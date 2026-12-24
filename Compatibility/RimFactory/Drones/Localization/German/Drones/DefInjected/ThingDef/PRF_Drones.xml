@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>Pflege‑Drohnenstation</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>Eine Station für bis zu 20 Drohnen, die Gegenstände tragen, reinigen, Schalter betätigen und Brände bekämpfen können. Verbraucht viel Strom. In der Regel braucht deine Kolonie nur 1 solche Station.</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>Bau‑Drohnenstation</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>Eine Station für bis zu 20 Drohnen, die abbauen und bauen können. Verbraucht viel Strom. In der Regel braucht deine Kolonie nur 1 solche Station.</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>Wilder Pflanzensammler</GrowingDroneStation.label>
-  <GrowingDroneStation.description>Eine Station für bis zu 20 Drohnen, die Bäume fällen und Pflanzen schneiden können. Verbraucht viel Strom. In der Regel braucht deine Kolonie nur 1 solche Station.</GrowingDroneStation.description>
-  <WarDroneStation.label>Kriegshilfe‑Drohnenstation</WarDroneStation.label>
-  <WarDroneStation.description>Eine Station voller Drohnen, die bereit sind, Ihren Bewohnern bei Panikereignissen zu helfen. Sie können Feuer löschen, Mörser nachfüllen und – mit Modifikationen – abgestürzte Bewohnende retten oder festhalten. Sie kämpfen jedoch nicht.</WarDroneStation.description>
+  <CaretakerDroneStation.label>Hausmeisterdrohnen-Station</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Eine Station für bis zu 20 Drohnen, die Gegenstände tragen, reinigen, Schalter betätigen und Brände löschen. Verbraucht viel Strom. Meist reicht deiner Kolonie eine solche Station.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>Baudrohnen-Station</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Eine Station für bis zu 20 Drohnen, die bauen und Bergbau betreiben. Verbraucht viel Strom. Meist reicht deiner Kolonie eine solche Station.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>Wildpflanzensammler</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Eine Station für bis zu 20 Drohnen, die Bäume fällen und Pflanzen schneiden. Verbraucht viel Strom. Meist reicht deiner Kolonie eine solche Station.</GrowingDroneStation.description>
+  <WarDroneStation.label>Drohnenstation für Notfälle</WarDroneStation.label>
+  <WarDroneStation.description>Eine Station voller Drohnen, die deinen Kolonisten im Notfall helfen. Sie löschen Brände, laden Mörser nach und können mit passenden Patches gestürzte Personen retten oder gefangen nehmen. Sie kämpfen nicht.</WarDroneStation.description>
 </LanguageData>

@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>Додайте замовлення в потрібному порядку, виберіть клітинку виводу, подайте інгредієнти та підключіть живлення. Навчіть переносну базу рецептів за допомогою сусідніх верстаків, а потім установіть її в радіусі підключення складального автомата.\n\nРівень навичок: 10. Мистецтво: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>Цей складальний автомат з практикою підвищує швидкість роботи та якість виробів. Бонус швидкості поступово зменшується під час простою. Додайте замовлення в потрібному порядку, виберіть клітинку виводу, подайте інгредієнти та підключіть живлення. Використовуйте переносну базу рецептів, щоб вивчати рецепти та передавати їх автомату.\n\nРівень навичок: 20. Мистецтво: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>Поточне замовлення: {0} (залишилося роботи: {1})</SAL3_BillReport>
-  <SAL3_Products>Товарів, що чекають на розміщення: {0}/{1}</SAL3_Products>
-  <SALMessage_NoRecipes>Рецепти не знайдено.</SALMessage_NoRecipes>
+  <PRF_TypeOneAssembler_I_HelpText>Додайте замовлення в потрібному порядку, виберіть клітинку виходу, забезпечте інгредієнти й під'єднайте енергію. Вивчіть рецепти сусідніх верстаків за допомогою переносної бази даних рецептів, а потім поставте її в область даних складальника.\n\nРівень навички: {baseSkill}. Мистецтво: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Цей складальник із практикою стає швидшим і кращим. Коли він простоює, бонус швидкості зменшується. Додайте замовлення, виберіть клітинку виходу, забезпечте інгредієнти й під'єднайте енергію. Переносна база даних дозволяє вивчати рецепти й передавати їх складальнику.\n\nРівень навички: {baseSkill}. Мистецтво: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Поточне замовлення: {0} (лишилося роботи: {1})</SAL3_BillReport>
+  <SAL3_Products>Вироби, що чекають на вихід: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>Рецептів не знайдено.</SALMessage_NoRecipes>
   <SAL_Name>машина</SAL_Name>
-  <SALInspect_RecipeReport>Поточний рецепт: {0}\n Робота залишилась: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>Деякі замовлення видалено, оскільки розумний асемблер більше не може їх виготовляти.</SAL3Alert_SomeBillsRemoved>
+  <SALInspect_RecipeReport>Поточний рецепт: {0}\nЛишилося роботи: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Деякі замовлення видалено, бо складальник більше не може їх виконувати.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>Замовлення</SAL3_BillsTabLabel>
-  <SALToggleForbidden>Дозволити використання заборонених</SALToggleForbidden>
-  <SALToggleForbidden_Desc>Дозволити/заборонити автоасемблеру брати заборонені предмети. Поставте галочку, щоб дозволити.</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>Швидкість виробництва поточного рецепту ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden>Дозволити заборонені предмети</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Дозволяє складальнику брати заборонені предмети. Позначено — дозволено.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Швидкість поточного рецепта ({0}): {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>Підсумок</RFE.Quantum.Command>
-  <RFE.Quantum.Description>Перегляньте легендарні та шедевральні предмети, виготовлені усіма головними квантовими збирачами на цій карті, і керуйте сповіщеннями.</RFE.Quantum.Description>
-  <RFE.Quantum.Title>Квантові збирачі</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>Легендарний ×{0}</RFE.Quantum.LegendaryCount>
-  <RFE.Quantum.MasterworkCount>Шедевральний ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>Квантові збирачі на цій карті\n\nВід останнього перегляду\nЛегендарний ×{0}\nШедевральний ×{1}\n\nНатисніть, щоб відкрити підсумок.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Description>Показує легендарні предмети й шедеври всіх квантових складальників (Prime) на цій карті. Тут налаштовуються також сповіщення.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Квантові складальники</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Легендарні ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Шедеври ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Квантові складальники на цій карті\n\nВід останнього перегляду\nЛегендарні ×{0}\nШедеври ×{1}\n\nКлацніть, щоб відкрити підсумок.</RFE.Quantum.Tooltip>
   <RFE.Quantum.Recent>Від останнього перегляду</RFE.Quantum.Recent>
   <RFE.Quantum.Lifetime>За весь час</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>Предмет</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>легендарно</RFE.Quantum.Legendary>
-  <RFE.Quantum.Masterwork>шедеврально</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Legendary>Легендарні</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Шедеври</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>Загалом</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>Збирачі ще не виготовили жодного легендарного чи шедеврального предмета.</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>Немає нових предметів з вашого останнього візиту.</RFE.Quantum.NoNew>
-  <RFE.Quantum.Show>Показувати підсумок справа</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>Закриття підсумку приховує сповіщення на 5 секунд реального часу. Воно повертається лише, якщо є нові предмети. Цей параметр застосовується до всіх карт у цьому збереженні. Загальні суми виробництва завжди доступні у збирачі.</RFE.Quantum.ShowTip>
+  <RFE.Quantum.Empty>Складальники ще не виготовили жодного легендарного предмета чи шедевра.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Від останнього перегляду нових предметів немає.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Показувати підсумок праворуч</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Коли закрити підсумок, рядок зникає на 5 секунд реального часу. Він з'являється знову, лише коли додаються нові предмети. Налаштування діє для всіх карт цієї гри. Загальні числа завжди видно в складальнику.</RFE.Quantum.ShowTip>
 </LanguageData>

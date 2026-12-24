@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Wastepack.label>tuhoa jätteopaketti</PRF_Destroy_Wastepack.label>
-  <PRF_Destroy_Wastepack.description>Tuhoa jätteopaketti.</PRF_Destroy_Wastepack.description>
-  <PRF_Destroy_Wastepack.jobString>Hajotetaan jätteopakettia.</PRF_Destroy_Wastepack.jobString>
+  <PRF_Destroy_Wastepack.label>tuhoa myrkkyjätepaketti</PRF_Destroy_Wastepack.label>
+  <PRF_Destroy_Wastepack.description>Tuhoa myrkkyjätepaketti.</PRF_Destroy_Wastepack.description>
+  <PRF_Destroy_Wastepack.jobString>Jauhaa myrkkyjätepakettia.</PRF_Destroy_Wastepack.jobString>
 </LanguageData>

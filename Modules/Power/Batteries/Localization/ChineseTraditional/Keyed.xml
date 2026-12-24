@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery_HelpText>容量 4 千瓦日，充電效率 50%。請裝在屋頂下。</PRF_4k_Battery_HelpText>
-  <PRF_16k_Battery_HelpText>容量 16 千瓦日，充電效率 50%。兩格都要遮雨。</PRF_16k_Battery_HelpText>
-  <PRF_64k_Battery_HelpText>容量 64 千瓦日，充電效率 90%。可露天安裝，仍需維修。</PRF_64k_Battery_HelpText>
-  <PRF_256k_Battery_HelpText>容量 256 千瓦日，充電效率 100%。可防雨且不會隨機故障。</PRF_256k_Battery_HelpText></LanguageData>
+  <PRF_4k_Battery_HelpText>單格可儲存 {storedEnergy} 千瓦日。充電效率為 {efficiency}。請放在屋頂下。</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>兩格可儲存 {storedEnergy} 千瓦日。充電效率為 {efficiency}。兩格都要防雨。</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>儲存 {storedEnergy} 千瓦日，充電效率為 {efficiency}。不怕雨，但可能發生故障。</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>儲存 {storedEnergy} 千瓦日，充電效率為 {efficiency}。雨水和故障都不會使其停止工作。</PRF_256k_Battery_HelpText></LanguageData>

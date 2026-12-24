@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MineShaft.label>tranchée minière</PRF_MineShaft.label>
-  <PRF_MineShaft.description>Une entrée de mine précoce, qui vous permet de définir une opération minière cible où un pionnier entrera dans la montagne et extraira ce que vous désirez. Elle a également une faible chance de trouver des objets rares/bas de gamme pendant son fonctionnement.\nDoit être placée dans un mur de montagne pour fonctionner.</PRF_MineShaft.description>
+  <PRF_MineShaft.label>puits de mine</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Un puits de mine primitif. Choisissez une ressource et un colon l'extrait dans la montagne. Il y trouve parfois des raretés ou des débris.\nDoit être construit dans une paroi rocheuse.</PRF_MineShaft.description>
 </LanguageData>

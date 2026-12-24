@@ -5,7 +5,7 @@ Let a machine operate the stonecutter's table and keep a set amount of blocks in
 ## You need
 
 - A stonecutter's table
-- A [S.A.L assembler Mk.I](../Devices/Production/SAL/PRF_AutoCrafterSimple.md)
+- A [S.A.L. assembler Mk.I](../Devices/Production/SAL/PRF_AutoCrafterSimple.md)
 - A [transfer arm Mk.I](../Devices/Logistics/TransferArms/PRF_SimplePuller_I.md) and a few belts
 
 ## Build it

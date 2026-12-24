@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalFromSlagBulk.label>Sulata metalli ruostetta massassa</PRF_MetalFromSlagBulk.label>
-  <PRF_MetalFromSlagBulk.description>Käytä lämpöä ja voimakkaita sähkömagneetteja hyödyllisen metallin erottamiseen ruostetta massassa.</PRF_MetalFromSlagBulk.description>
-  <PRF_MetalFromSlagBulk.jobString>Sulataan metalli ruostetta.</PRF_MetalFromSlagBulk.jobString></LanguageData>
+  <PRF_MetalFromSlagBulk.label>sulata metallia kuonasta (suuri erä)</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>Erota metallikuonasta suuria määriä käyttökelpoista metallia lämmön ja vahvojen sähkömagneettien avulla.</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>Sulattaa metallia kuonasta.</PRF_MetalFromSlagBulk.jobString></LanguageData>

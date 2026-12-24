@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Crates.label>cajas de almacén de madera</PRF_Crates.label>
-  <PRF_Crates.description>Las cajas de almacenamiento rudimentarias permiten que muchas pilas de objetos permanezcan organizadas y ocupen menos espacio.</PRF_Crates.description>
-  <PRF_SteelCrates.label>cajas de almacén de acero</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Los materiales más resistentes mejoran el espacio de almacenamiento.</PRF_SteelCrates.description></LanguageData>
+  <PRF_Crates.label>cajas de madera</PRF_Crates.label>
+  <PRF_Crates.description>Unas cajas sencillas guardan muchas pilas en orden y en poco espacio.</PRF_Crates.description>
+  <PRF_SteelCrates.label>cajas de acero</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Un material más resistente aumenta la capacidad.</PRF_SteelCrates.description></LanguageData>

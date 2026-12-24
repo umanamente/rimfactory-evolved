@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_AutoCrafterSimple.label>auto-montador Mk-1</PRF_AutoCrafterSimple.label>
-    <PRF_AutoCrafterSimple.description>Montadora S.A.L de primeira geração. Habilidade de fabricação: {craftingSkill}; as demais variam de acordo com a tarefa. Aponte a seta para o ponto de interação da bancada.</PRF_AutoCrafterSimple.description>
+    <PRF_AutoCrafterSimple.label>montador S.A.L. Mk.I</PRF_AutoCrafterSimple.label>
+    <PRF_AutoCrafterSimple.description>Montador S.A.L. de primeira geração. Habilidade de fabricação: {craftingSkill}. As outras habilidades dependem da tarefa. Aponte a seta para a célula de trabalho de uma bancada.</PRF_AutoCrafterSimple.description>
 
-    <PRF_AutoCrafter.label>auto-montador Mk-2</PRF_AutoCrafter.label>
-    <PRF_AutoCrafter.description>O automontador é a espinha dorsal do Projeto S.A.L., um prédio pequeno, mas poderoso, capaz de elaborar receitas de forma autônoma. É equivalente a um artesão de nível {craftingSkill}.</PRF_AutoCrafter.description>
+    <PRF_AutoCrafter.label>montador S.A.L. Mk.II</PRF_AutoCrafter.label>
+    <PRF_AutoCrafter.description>O montador Mk.II é a espinha dorsal do S.A.L., um edifício pequeno mas capaz que faz receitas por conta própria. Com habilidade de fabricação {craftingSkill}, ele supera o modelo básico, mas sua arte continua muito simples.</PRF_AutoCrafter.description>
 
-    <PRF_TheArtMachine.label>a maquina de arte</PRF_TheArtMachine.label>
-    <PRF_TheArtMachine.description>Expele arte como uma mangueira bombeia água.</PRF_TheArtMachine.description>
+    <PRF_TheArtMachine.label>máquina de arte S.A.L. Mk.I</PRF_TheArtMachine.label>
+    <PRF_TheArtMachine.description>Um autômato especial que cria arte de qualidade média com algoritmos heurísticos. Trabalha no ritmo de um artista humano, mas nunca para: jorra arte como um hidrante jorra água.</PRF_TheArtMachine.description>
 
-    <PRF_TheArtMaster.label>O mestre da arte</PRF_TheArtMaster.label>
-    <PRF_TheArtMaster.description>Expele arte como uma violenta erupção vulcânica expele lava.</PRF_TheArtMaster.description>
+    <PRF_TheArtMaster.label>máquina de arte S.A.L. Mk.II</PRF_TheArtMaster.label>
+    <PRF_TheArtMaster.description>Um autômato de ponta que recorre a um banco de dados com milênios de arte e cria obras magistrais. Trabalha no ritmo de um artista humano, mas sem uma única pausa: uma lenta erupção vulcânica de arte!</PRF_TheArtMaster.description>
 
-    <PRF_OverclockedAutoAssembler.label>auto-assembler com overclock</PRF_OverclockedAutoAssembler.label>
-    <PRF_OverclockedAutoAssembler.description>Produz trabalho no padrão de um burro de nível 1, mas funciona extremamente rápido.</PRF_OverclockedAutoAssembler.description>
+    <PRF_OverclockedAutoAssembler.label>montador S.A.L. com overclock</PRF_OverclockedAutoAssembler.label>
+    <PRF_OverclockedAutoAssembler.description>Um montador modificado para dar prioridade à velocidade em vez da qualidade. Qualquer idiota da sua colônia faria melhor, mas esta máquina trabalha em um ritmo absurdo e nunca descansa.</PRF_OverclockedAutoAssembler.description>
 
-    <PRF_OverclockedAutoAssemblerII.label>auto-assembler com overclock mkII</PRF_OverclockedAutoAssemblerII.label>
-    <PRF_OverclockedAutoAssemblerII.description>Produz itens de péssima qualidade, embora faça isso tão rapidamente que pode não importar</PRF_OverclockedAutoAssemblerII.description>
+    <PRF_OverclockedAutoAssemblerII.label>montador S.A.L. com overclock Mk.II</PRF_OverclockedAutoAssemblerII.label>
+    <PRF_OverclockedAutoAssemblerII.description>Um montador avançado com overclock que faz as linhas de montagem de Henry Ford passarem vergonha. A qualidade é lamentável, mas ele faz o trabalho de uma equipe inteira de idiotas.\n"Então ele deixa você mais esperto?" "Não, burro mais rápido."</PRF_OverclockedAutoAssemblerII.description>
 
-    <PRF_SALAutoCooker.label>AutoCooker S.A.L</PRF_SALAutoCooker.label>
-    <PRF_SALAutoCooker.description>Um auto-montador S.A.L especializado em culinária. Sua habilidade de culinária {cookingSkill} é maior que a dos auto-montadores S.A.L gerais Mk-1 e Mk-2. Trabalha na mesma velocidade do Mk-1 e mais devagar que o Mk-2.</PRF_SALAutoCooker.description>
+    <PRF_SALAutoCooker.label>cozinheiro S.A.L.</PRF_SALAutoCooker.label>
+    <PRF_SALAutoCooker.description>Um montador S.A.L. especializado em cozinha. Sua habilidade de cozinha {cookingSkill} supera a dos modelos S.A.L. genéricos Mk.I e Mk.II. Trabalha na velocidade do Mk.I e mais devagar que o Mk.II.</PRF_SALAutoCooker.description>
 
-    <PRF_GodlyCrafter.label>Godly S.A.L Crafter</PRF_GodlyCrafter.label>
-    <PRF_GodlyCrafter.description>Funciona tão rapidamente que desafia todas as expectativas. Perfeito para a produção em massa de itens de alta qualidade. Pode ou não incinerar o universo\nEste pode ser o primeiro passo para a insanidade?! # ..</PRF_GodlyCrafter.description>
-  <PRF_SALAutoMinerI.label>mineradora automática S.A.L</PRF_SALAutoMinerI.label>
-  <PRF_SALAutoMinerI.description>S.A.L adaptada para operações de mineração avançada. Funciona melhor em frente a uma mineradora profunda.</PRF_SALAutoMinerI.description>
+    <PRF_GodlyCrafter.label>artífice supremo S.A.L.</PRF_GodlyCrafter.label>
+    <PRF_GodlyCrafter.description>Um dispositivo que espantaria até os arcotecs. Trabalha tão rápido que desafia a razão. Perfeito para produzir em massa itens de alta qualidade, e provavelmente vale tanto quanto o resto da colônia. Poderia incinerar o universo. Ou talvez não.\nSerá este o primeiro passo rumo à loucura!?#…</PRF_GodlyCrafter.description>
+  <PRF_SALAutoMinerI.label>minerador S.A.L.</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Um montador modificado para mineração exigente. Útil principalmente diante de uma broca profunda.</PRF_SALAutoMinerI.description>
 </LanguageData>

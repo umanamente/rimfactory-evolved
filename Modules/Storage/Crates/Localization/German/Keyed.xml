@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_WoodCrate_I_HelpText>Eine kleine Holzlagertasche.</PRF_WoodCrate_I_HelpText>
-  <PRF_WoodCrate_II_HelpText>Eine größere Holzlagertasche.</PRF_WoodCrate_II_HelpText>
-  <PRF_SteelCrate_I_HelpText>Eine kleine Stahllagertasche.</PRF_SteelCrate_I_HelpText>
-  <PRF_SteelCrate_II_HelpText>Eine größere Stahllagertasche.</PRF_SteelCrate_II_HelpText></LanguageData>
+  <PRF_WoodCrate_I_HelpText>Eine kleine Lagerkiste aus Holz.</PRF_WoodCrate_I_HelpText>
+  <PRF_WoodCrate_II_HelpText>Eine größere Lagerkiste aus Holz.</PRF_WoodCrate_II_HelpText>
+  <PRF_SteelCrate_I_HelpText>Eine kleine Lagerkiste aus Stahl.</PRF_SteelCrate_I_HelpText>
+  <PRF_SteelCrate_II_HelpText>Eine größere Lagerkiste aus Stahl.</PRF_SteelCrate_II_HelpText></LanguageData>

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFQuantumComputer.label>Quanten-Gerät</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>Erforderliche Wahnsinnstechnologie – erhöht die Forschungsgeschwindigkeit um 75 %. Muss in der Nähe eines Hi‑Tech-Forschungstisches platziert werden. Verbraucht beträchtlichen Strom. Ein Forschungstisch kann nur mit einem Quanten-Gerät verbunden sein.</PRFQuantumComputer.description>
-  <PaperclipFactory.label>Energie-Kondensator</PaperclipFactory.label>
-  <PaperclipFactory.description>Eine Maschine, die EMC aus jeglichem Rohmaterial im Inneren kondensiert – Metall, Pflanze oder Leiche.</PaperclipFactory.description>
-  <AtomicReconstructor.label>Atomarer Rekonstruktor</AtomicReconstructor.label>
-  <AtomicReconstructor.description>Transformiere deine Energiewürfel (EMC) zurück in Rohmaterial.\nFunktioniert als Blaupause-Datenbank, um dein EMC wieder in Rohstoffe zu verwandeln.</AtomicReconstructor.description>
-  <PRFMegaCapacitor.label>Mega‑Kondensator</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>Eine Batterie, die 1000000 Wd Energie speichern kann. Sie hat einen Wirkungsgrad von 100% und ist wasserdicht.</PRFMegaCapacitor.description>
-  <PRFHexCapacitor.label>Hex‑Kondensator</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>Eine Batterie, die Hex‑Zellen nutzt und 16 Millionen Watt‑Tage Strom speichert. Hat 100 % Effizienz. Außerdem ist sie wasserdicht.</PRFHexCapacitor.description>
+  <PRFQuantumComputer.label>Quantengerät</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Wird für Wahnsinnstechnologie benötigt und erhöht die Forschungsgeschwindigkeit um 75%. Muss in der Nähe eines Hightech-Forschertischs stehen. Verbraucht viel Strom. Ein Forschertisch kann nur mit einem Quantengerät verbunden sein.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>Energiekondensator</PaperclipFactory.label>
+  <PaperclipFactory.description>Eine Maschine, die aus jedem Rohmaterial EMC gewinnt, ob Metall, Pflanze oder Leiche.</PaperclipFactory.description>
+  <AtomicReconstructor.label>atomarer Rekonstruktor</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Verwandelt Energiewürfel (EMC) wieder in Rohmaterial.\nDient als Datenbank von Bauplänen, nach denen EMC wieder zu Materialien wird.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>Megakondensator</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Eine Batterie, die 1000000 Wd Energie speichert. Hat einen Wirkungsgrad von 100% und ist wasserdicht.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>Hexkondensator</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Eine Batterie mit sechseckigen Zellen, die 16 Millionen Wd Energie speichert. Hat einen Wirkungsgrad von 100% und ist wasserdicht.</PRFHexCapacitor.description>
   <PRFPaperclipDuplicator.label>EMC-Duplikator</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>Ein Banach‑Tarski‑Duplikator, der EMC dupliziert. Jeden Tag wächst die Menge an gespeicherten EMC um 5 %. Jegliche Versuche, den EMC‑Duplikator zu manipulieren, vernichten alle gespeicherte EMC.</PRFPaperclipDuplicator.description>
+  <PRFPaperclipDuplicator.description>Ein Banach-Tarski-Duplikator, der EMC vervielfältigt. Jeden Tag wächst der EMC-Bestand um 5%. Jeder Versuch, den Duplikator zu manipulieren, vernichtet alle gespeicherten EMC.</PRFPaperclipDuplicator.description>
   <Paperclip.label>EMC</Paperclip.label>
-  <Paperclip.description>EMC (Energy Matter Covalence, Energie-Materie-Kovalenz) wird als „Währung“ verwendet, wenn Gegenstände in EMC umgewandelt werden.\nSie wird durch kleine Energiewürfel dargestellt, von denen jeder exakt 1 g wiegt.\nSie können wieder in Rohstoffe umgewandelt oder stattdessen als Brennstoff für verschiedene Geräte verwendet werden. Denk an einen gleichwertigen Austausch.\n\n -EMC hat möglicherweise sogar mit Einsteins berühmter Gleichung E=mc² zu tun, die die Äquivalenz von Masse und Energie ausdrückt.</Paperclip.description>
+  <Paperclip.description>EMC (Energy Matter Covalence, Energie-Materie-Kovalenz) wird als „Währung“ verwendet, wenn Gegenstände in EMC umgewandelt werden.\nSie wird durch kleine Energiewürfel dargestellt, von denen jeder exakt 1 g wiegt.\nSie können wieder in Rohstoffe umgewandelt oder stattdessen als Brennstoff für verschiedene Geräte verwendet werden. Denk an einen gleichwertigen Austausch.\n\nEMC hat möglicherweise sogar mit Einsteins berühmter Gleichung E=mc² zu tun, die die Äquivalenz von Masse und Energie ausdrückt.</Paperclip.description>
   <PRFComputronium.label>Computronium</PRFComputronium.label>
   <PRFComputronium.description>Ein Verbund elektronischer Bauteile, der mehr als 10^63 parallele Gleitkommaoperationen pro Sekunde ausführen kann. Er enthält selbst keine KI und wurde wahrscheinlich gefertigt, um eine künstliche Superintelligenz zu beherbergen.</PRFComputronium.description>
-  <PRFXComposite.label>X‑Composite</PRFXComposite.label>
-  <PRFXComposite.description>Ein sehr schönes und weiches Material. Seine einzigartige molekulare Struktur ermöglicht es, sowohl als Gewebe als auch als Metall zu fungieren.</PRFXComposite.description>
+  <PRFXComposite.label>X-Komposit</PRFXComposite.label>
+  <PRFXComposite.description>Ein sehr schönes und weiches Material. Dank seiner einzigartigen Molekularstruktur dient es sowohl als Stoff als auch als Metall.</PRFXComposite.description>
   <PRFYComposite.label>Y-Komposit</PRFYComposite.label>
-  <PRFYComposite.description>Ein sehr hartes und robustes Material. Hat viermal so viele Trefferpunkte wie Plastahl. Waffen aus Y‑Composite haben drastisch reduzierte Abklingzeiten.</PRFYComposite.description>
+  <PRFYComposite.description>Ein sehr hartes und robustes Material mit viermal so vielen Trefferpunkten wie Plastahl. Waffen aus Y-Komposit haben deutlich kürzere Abklingzeiten.</PRFYComposite.description>
   <PRFZComposite.label>Z-Komposit</PRFZComposite.label>
-  <PRFZComposite.description>Ein exotisches Material, das unter den richtigen Bedingungen praktisch jede aufkommende Eigenschaft besitzen kann. Funktioniert als Holz, Metall, Stein oder Gewebe. Es ist hart, lässt sich aber leicht biegen, scharf, lässt sich aber leicht formen.</PRFZComposite.description>
-  <PRFVolatiteChunk.label>Volatite‑Chunk</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>Dieses Item kann nicht als Material verwendet werden. Es wird in der Produktion von Vanometrics eingesetzt. Es ist so volatil, dass es sich innerhalb von 24 Stunden zersetzt.</PRFVolatiteChunk.description>
+  <PRFZComposite.description>Ein exotisches Material, das unter den richtigen Bedingungen fast jede Eigenschaft annehmen kann. Dient als Holz, Metall, Stein oder Stoff. Hart, aber leicht zu biegen. Scharf, aber leicht zu formen.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>Volatitbrocken</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Kann nicht als Material verwendet werden, wird aber für vanometrische Geräte gebraucht. So flüchtig, dass er innerhalb von 24 Stunden zerfällt.</PRFVolatiteChunk.description>
   <PRF_EmcPowerGenerator.label>EMC-Stromgenerator</PRF_EmcPowerGenerator.label>
   <PRF_EmcPowerGenerator.description>Erzeugt Strom durch Verbrauch von EMC. Muss manuell betankt werden.</PRF_EmcPowerGenerator.description>
 </LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RefinePlasteel.label>Raffiner le plastacier</PRF_RefinePlasteel.label>
-  <PRF_RefinePlasteel.description>Raffiner le plastacier à partir de chemfuel et d’acier.</PRF_RefinePlasteel.description>
-  <PRF_RefinePlasteel.jobString>En cours de raffinage du plastacier.</PRF_RefinePlasteel.jobString>
+  <PRF_RefinePlasteel.label>fabriquer du plastacier</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Fabriquer du plastacier avec du chemfuel et de l'acier.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Fabrique du plastacier.</PRF_RefinePlasteel.jobString>
 </LanguageData>

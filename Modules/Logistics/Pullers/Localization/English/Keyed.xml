@@ -2,11 +2,11 @@
 <LanguageData>
 
   <!-- ItemPuller -->
-  <!-- Translators: "Toggle pulling" – button label to enable or disable the item puller’s operation. -->
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Toggle pulling</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <!-- Translators: Message shown when a puller is inactive until the player toggles it on. Reference:
+  <!-- Translators: Button label to turn a transfer arm on or off. -->
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Toggle transfer arm</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <!-- Translators: Message shown when a transfer arm is inactive until the player turns it on. Reference:
        Building_ItemPuller.cs. -->
-  <PRF.NeedToTurnOnPuller>Puller is inactive until toggled on.</PRF.NeedToTurnOnPuller>
+  <PRF.NeedToTurnOnPuller>The transfer arm is inactive until you turn it on.</PRF.NeedToTurnOnPuller>
   <!-- Translators: Description for the puller toggle button, indicating it switches the machine between active
        and inactive states. -->
   <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Switch the operating status on/off.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
@@ -18,39 +18,38 @@
   <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Switch output side.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
   <!-- Translators: "Pull forbidden" – option allowing the puller to retrieve items marked as forbidden. -->
   <PRF.Puller.TakeForbiddenItems>Pull forbidden</PRF.Puller.TakeForbiddenItems>
-  <!-- Translators: Button setting: allows puller to collect forbidden items and automatically unforbid them;
-       per-puller toggle. -->
-  <PRF.Puller.TakeForbiddenItemsDesc>If set, this puller will also take forbidden items. This will automatically unforbid all items taken by the puller. This is a per-puller setting.</PRF.Puller.TakeForbiddenItemsDesc>
+  <!-- Translators: Button setting: allows the transfer arm to take forbidden items, which then become
+       unforbidden. Every arm has its own setting. -->
+  <PRF.Puller.TakeForbiddenItemsDesc>If set, this arm will also take forbidden items and automatically unforbid them. This setting applies to each arm separately.</PRF.Puller.TakeForbiddenItemsDesc>
   <!-- Translators: Checkbox: limits puller to one item at a time instead of whole stacks; per-puller option. -->
   <PRF.Puller.takeSingleItemsHmm>Take single item at a time</PRF.Puller.takeSingleItemsHmm>
-  <!-- Translators: Describes the single‑item behavior of the puller, noting it pulls entire stacks otherwise;
-       per‑puller setting. -->
-  <PRF.Puller.takeSingleItemsDesc>If set, this puller will only take a single item at a time. Otherwise, it pulls entire stacks of items at once! This is a per-puller setting.</PRF.Puller.takeSingleItemsDesc>
+  <!-- Translators: Describes the single‑item mode of the transfer arm. Without it, the arm takes an entire
+       stack. Every arm has its own setting. -->
+  <PRF.Puller.takeSingleItemsDesc>If set, this arm will only take a single item at a time. Otherwise, it takes an entire stack at once! This setting applies to each arm separately.</PRF.Puller.takeSingleItemsDesc>
   <!-- FilterTab(puller) -->
   <!-- Translators: Tab label in puller output filter dialog – shows storage options for items to be pulled out. -->
   <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Storage</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
   <!-- Translators: Tooltip explaining that the filter determines which items the puller will extract from its
        source. -->
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Set filter for what item to be pulled out.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Choose which items this device may take.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
   <!-- Translators: Label on a button used to copy filter settings from another puller instance. -->
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Copy filter from…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
 
-  <!-- Translators: Description of a simple puller: slower than newer models, pulls from various sources,
-       requires activation, can be filtered for advanced logic, and will not output if destination blocks it or
-       walls are present. White cells indicate input range; yellow cell indicates output. -->
-  <PRF_SimplePuller_I_HelpText>A simple item puller, slower than later versions.\nIt can pull from belts, crates, DSU, stockpile zones, shelves, and smart hoppers. Is toggled off by default and requires being activated in order to function. Not required to terminate a belt into storage, but can help with more advanced logic. To get better control, set filters and settings. By default, pullers will not output if the item is not allowed in at the target destination or if the output is blocked by a wall or another item.\n\nThe white cells represent the input range, and the yellow cell represents the output.</PRF_SimplePuller_I_HelpText>
-  <!-- Translators: Explanation that a growzone puller behaves like a standard puller but collects items from
-       adjacent growzones, enabling pickup of harvested plants before hauling. -->
-  <PRF_GrowzonePuller_I_HelpText>A growzone puller works like any other puller, but instead of drawing from a stockpile zone, it will collect any items on the floor in an adjacent growzone. This allows it to pick up harvested plants that haven't been hauled yet.</PRF_GrowzonePuller_I_HelpText>
+  <!-- Translators: Help text of the transfer arm Mk.I: slower than newer models, takes items from various
+       sources, has to be turned on, can be filtered and does not output into a blocked or unsuitable cell.
+       -->
+  <PRF_SimplePuller_I_HelpText>A simple transfer arm, slower than later versions.\nIt can take items from belts, crates, storage units, stockpile zones, shelves, and smart hoppers. It is turned off by default and has to be turned on in order to function. Not required to terminate a belt into storage, but can help with more advanced logic. To get better control, set filters and settings. By default, transfer arms will not output if the item is not allowed at the target destination or if the output is blocked by a wall or another item.\n\nThe white cell represents the input, and the yellow cell represents the output.</PRF_SimplePuller_I_HelpText>
+  <!-- Translators: A growzone puller works like a transfer arm but collects items from an adjacent growing
+       zone, so it picks up harvested plants before hauling. -->
+  <PRF_GrowzonePuller_I_HelpText>A growzone puller works like a transfer arm, but instead of drawing from a single cell, it will collect any items on the floor in an adjacent growing zone. This allows it to pick up harvested plants that haven't been hauled yet.</PRF_GrowzonePuller_I_HelpText>
 
-  <!-- Translators: Brief note that Mk.II pullers offer advanced options compared to earlier models. -->
-  <PRF_SimplePuller_II_HelpText>The latest-generation Mk.II pullers with advanced options.</PRF_SimplePuller_II_HelpText>
-  <!-- Translators: Indicates this is the walled variant of the Mk.II puller, implying it can be placed against
-       walls without affecting operation. -->
-  <PRF_SimplePuller_II_Wall_HelpText>This is the walled version of the Mk.II puller.</PRF_SimplePuller_II_Wall_HelpText>
-  <!-- Translators: Describes an angled (90‑degree) puller with white input cells and yellow output cell;
-       direction can be changed post-placement and may suit specific layout needs. -->
-  <PRF_SimplePuller_II_Side_HelpText>An angled puller that works at 90-degree angles. Has similar features to the standard puller, with white cells as input and yellow cells as output. The direction can be changed after placing. Might be useful in some cases.</PRF_SimplePuller_II_Side_HelpText>
+  <!-- Translators: Brief note that the transfer arm Mk.II is faster than the Mk.I. -->
+  <PRF_SimplePuller_II_HelpText>A Mk.II transfer arm. It works faster than the Mk.I.</PRF_SimplePuller_II_HelpText>
+  <!-- Translators: Brief note that this transfer arm Mk.II is also a wall. -->
+  <PRF_SimplePuller_II_Wall_HelpText>This is the wall version of the Mk.II transfer arm.</PRF_SimplePuller_II_Wall_HelpText>
+  <!-- Translators: Describes the angled (90‑degree) transfer arm with a white input cell and a yellow output
+       cell; the direction can be changed after placement. -->
+  <PRF_SimplePuller_II_Side_HelpText>A transfer arm that works at a 90-degree angle. It has the same features as the standard arm: the white cell is the input and the yellow cell is the output. The direction can be changed after placing.</PRF_SimplePuller_II_Side_HelpText>
   <!-- Translators: Shows that an input cell for a machine must touch a growing zone; used during construction
        placement checks. Reference: PlaceWorker_GrowZonePuller.cs. -->
   <PRF_PlaceWorker_GrowZonePuller>Input cell must touch a growing zone.</PRF_PlaceWorker_GrowZonePuller>
@@ -61,7 +60,7 @@
   <RFE_Extraction_Title>Extraction</RFE_Extraction_Title>
   <!-- Translators: Tooltip explaining that the extraction panel lets you choose quantity, forbidden items and
        applies changes immediately. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Tip>Open extraction controls. Choose whether to extract, how much to take at once and whether to take forbidden items. Changes apply to the selected pullers immediately.</RFE_Extraction_Tip>
+  <RFE_Extraction_Tip>Open extraction controls. Choose whether to extract, how much to take at once and whether to take forbidden items. Changes apply to the selected arms immediately.</RFE_Extraction_Tip>
   <!-- Translators: Label for the operation row in the extraction UI, indicating whether the machine is active.
        Reference: ExtractionCommand.cs. -->
   <RFE_Extraction_Work>Operation</RFE_Extraction_Work>

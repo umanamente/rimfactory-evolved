@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Conveyor_Simple_II.label>cinta transportadora rápida</PRF_Conveyor_Simple_II.label>
-  <PRF_Conveyor_Simple_II.description>Una versión mejorada de la cinta que se mueve a {beltSpeed} veces la velocidad estándar. Funciona igual que la estándar, descargando en almacenes, zonas de stockpiles o espacio vacío.\nSe puede crear una esquina guiando la cinta hacia el lateral de otra y continuará sin problemas.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_II.description>Una cinta mejorada, {beltSpeed} veces más rápida que la normal. Descarga igual en almacenes, zonas de almacenamiento o celdas libres.\nPara hacer una curva, lleva el final de una cinta contra el lateral de otra.</PRF_Conveyor_Simple_II.description>
   <PRF_Conveyor_Simple_III.label>cinta transportadora exprés</PRF_Conveyor_Simple_III.label>
-  <PRF_Conveyor_Simple_III.description>Una cinta avanzada para logística óptima, moviéndose a {beltSpeed} veces la velocidad estándar (o {fastBeltSpeed}x su predecesor). Funciona igual que la estándar, descargando en almacenes, zonas de stockpiles o espacio vacío.\nSe puede crear una esquina guiando la cinta hacia el lateral de otra y continuará sin problemas.</PRF_Conveyor_Simple_III.description>
-  <PRF_Conveyor_Connector_To_Floor.label>salida de cinta subterránea</PRF_Conveyor_Connector_To_Floor.label>
-  <PRF_Conveyor_Connector_To_Floor.description>Conecta la cinta subterránea con la superficie. Proporciona una salida al nivel superior y dejará caer los objetos en el suelo si no hay cinta.</PRF_Conveyor_Connector_To_Floor.description>
-  <PRF_Conveyor_Connector_To_UG.label>entrada de cinta subterránea</PRF_Conveyor_Connector_To_UG.label>
-  <PRF_Conveyor_Connector_To_UG.description>Conecta cintas de superficie con las subterráneas. Es la entrada a los pasajes subterraneos.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_III.description>Una cinta de vanguardia, {beltSpeed} veces más rápida que la normal y {fastBeltSpeed} veces más rápida que la rápida. Descarga igual en almacenes, zonas de almacenamiento o celdas libres.\nPara hacer una curva, lleva el final de una cinta contra el lateral de otra.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>salida subterránea</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Conecta las cintas subterráneas con las de superficie. Si no hay una cinta encima, los objetos quedan en el piso.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>entrada subterránea</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Conecta las cintas de superficie con las subterráneas. Aquí empieza el túnel.</PRF_Conveyor_Connector_To_UG.description>
   <PRF_Conveyor_Simple_I.label>cinta transportadora</PRF_Conveyor_Simple_I.label>
-  <PRF_Conveyor_Simple_I.description>Una cinta industrial usada para transportar artículos en una dirección específica hacia un lugar determinado. Útil para mover productos automáticamente sin que tus colonos lo hagan. Descargará en almacenes o zonas de stockpiles, o dejará cosas en el suelo cuando termine la cinta. Al ser poco sofisticada, descargará cualquier cosa al final si hay espacio.\nSe puede crear una esquina guiando la cinta hacia el lateral de otra y continuará sin problemas.</PRF_Conveyor_Simple_I.description>
-  <PRF_Conveyor_Splitter_I.label>mesa giratoria de cintas</PRF_Conveyor_Splitter_I.label>
-  <PRF_Conveyor_Splitter_I.description>Une las cintas entrantes y dirige la carga a los salidas habilitadas. Configura filtros y prioridades para cada salida o alterna entre destinos con igual rango.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Simple_I.description>Una cinta industrial que lleva los objetos en una dirección sin que los colonos tengan que cargarlos. Al final los descarga en un almacén, en una zona de almacenamiento o en el piso, si hay espacio.\nPara hacer una curva, lleva el final de una cinta contra el lateral de otra.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>mesa giratoria</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Reúne las cintas que llegan y reparte los objetos entre las salidas abiertas. Cada salida puede tener un filtro y una prioridad. A igual prioridad, alterna entre las salidas.</PRF_Conveyor_Splitter_I.description>
   <PRF_Conveyor_Splitter_UG.label>mesa giratoria subterránea</PRF_Conveyor_Splitter_UG.label>
-  <PRF_Conveyor_Splitter_UG.description>Un divisor subterráneo de cinta. Funciona igual que uno en superficie, pero sin desorden.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_UG.description>Una mesa giratoria subterránea. Funciona como la de superficie, pero sin estorbar.</PRF_Conveyor_Splitter_UG.description>
   <PRF_Conveyor_Splitter_Wall.label>mesa giratoria de pared</PRF_Conveyor_Splitter_Wall.label>
-  <PRF_Conveyor_Splitter_Wall.description>Divisor de cinta integrado en la pared. Funciona igual que los divisores estándar, conectándose a cintas de superficie.</PRF_Conveyor_Splitter_Wall.description>
-  <PRF_Conveyor_UG_I.label>cinta subterránea</PRF_Conveyor_UG_I.label>
-  <PRF_Conveyor_UG_I.description>Las cintas subterráneas transportan artículos en túneles bajo el suelo, protegidas por paredes, máquinas y otras cintas sin conexión.\nNo necesita entrada o salida salvo que se quiera unir con una cinta de superficie estándar.</PRF_Conveyor_UG_I.description>
-  <PRF_Conveyor_Wall_I.label>cinta de pared</PRF_Conveyor_Wall_I.label>
-  <PRF_Conveyor_Wall_I.description>Mueve artículos a través o a lo largo de las paredes. Cuando llegan al final, saldrán sobre el suelo si hay espacio.</PRF_Conveyor_Wall_I.description></LanguageData>
+  <PRF_Conveyor_Splitter_Wall.description>Una mesa giratoria empotrada en la pared. Funciona como la normal y se conecta a las cintas de superficie.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>cinta transportadora subterránea</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Lleva objetos por túneles bajo paredes, máquinas y otras cintas, sin conectarse a ellas.\nLa entrada y la salida solo hacen falta para unirla a las cintas de superficie.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>cinta transportadora de pared</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Lleva objetos a través de las paredes o a lo largo de ellas. Al final los deja en el piso, si hay espacio.</PRF_Conveyor_Wall_I.description></LanguageData>

@@ -3,22 +3,22 @@
   <RFE.Conflict.Title>RimFactoryn kaksi versiota on käytössä</RFE.Conflict.Title>
   <RFE.Conflict.TitleThree>RimFactoryn kolme versiota on käytössä</RFE.Conflict.TitleThree>
   <RFE.Conflict.TitleRestart>Käynnistä RimWorld uudelleen</RFE.Conflict.TitleRestart>
-  <RFE.Conflict.Revived>RimFactory Evolved ja Project RimFactory Revived ovat molemmat käytössä. Välttääksesi ristiriidat, peli ohitti Evolvedin rakennukset ja ominaisuudet.\n\nPoista Project RimFactory Revived käytöstä ja pidä vain RimFactory Evolved päällä.</RFE.Conflict.Revived>
-  <RFE.Conflict.Lite>RimFactory Evolved ja Project RimFactory Lite ovat molemmat käytössä. Välttääksesi ristiriidat, peli ohitti Evolvedin rakennukset ja ominaisuudet.\n\nAvaa mod-lista, poista Lite ja pidä vain RimFactory Evolved päällä. Käynnistä RimWorld uudelleen.</RFE.Conflict.Lite>
-  <RFE.Conflict.Both>Evolved, Revived ja Lite ovat kaikki käytössä. Välttääksesi ristiriidat, peli ohitti Evolvedin rakennukset ja ominaisuudet.\n\nAvaa mod-lista, poista Revived ja Lite ja pidä vain RimFactory Evolved päällä. Käynnistä RimWorld uudelleen.</RFE.Conflict.Both>
-  <RFE.Conflict.QuickSwitch>Alla oleva painike poistaa Reviven käytöstä ja käynnistää RimWorldin uudelleen. Kaikki muut modit pysyvät samassa järjestyksessä.</RFE.Conflict.QuickSwitch>
-  <RFE.Conflict.BackupSave>Jos sinulla on jo olemassa oleva kolonii, säilytä alkuperäinen tallennus ja testaa vaihtoa kopialle.</RFE.Conflict.BackupSave>
+  <RFE.Conflict.Revived>RimFactory Evolved ja Project RimFactory Revived ovat molemmat käytössä. Ristiriitojen välttämiseksi Evolvedin rakennuksia ja toimintoja ei ladattu.\n\nPoista Project RimFactory Revived käytöstä ja jätä vain RimFactory Evolved käyttöön.</RFE.Conflict.Revived>
+  <RFE.Conflict.Lite>RimFactory Evolved ja Project RimFactory Lite ovat molemmat käytössä. Ristiriitojen välttämiseksi Evolvedin rakennuksia ja toimintoja ei ladattu.\n\nAvaa modilista, poista Lite käytöstä ja jätä vain RimFactory Evolved käyttöön. Käynnistä RimWorld uudelleen.</RFE.Conflict.Lite>
+  <RFE.Conflict.Both>Evolved, Revived ja Lite ovat kaikki käytössä. Ristiriitojen välttämiseksi Evolvedin rakennuksia ja toimintoja ei ladattu.\n\nAvaa modilista, poista Revived ja Lite käytöstä ja jätä vain RimFactory Evolved käyttöön. Käynnistä RimWorld uudelleen.</RFE.Conflict.Both>
+  <RFE.Conflict.QuickSwitch>Alla oleva painike poistaa Revivedin käytöstä ja käynnistää RimWorldin uudelleen. Kaikki muut modit pysyvät samassa järjestyksessä.</RFE.Conflict.QuickSwitch>
+  <RFE.Conflict.BackupSave>Jos jatkat vanhaa yhdyskuntaa, säilytä alkuperäinen tallennus ja kokeile vaihtoa kopiolla.</RFE.Conflict.BackupSave>
   <RFE.Conflict.Disable>Poista Revived käytöstä ja käynnistä uudelleen</RFE.Conflict.Disable>
-  <RFE.Conflict.Mods>Avaa mod-lista</RFE.Conflict.Mods>
+  <RFE.Conflict.Mods>Avaa modilista</RFE.Conflict.Mods>
   <RFE.Conflict.Exit>Lopeta peli</RFE.Conflict.Exit>
-  <RFE.Conflict.CommandLine>Laukaisuvalitsin -mod määrittää aktiivisen listan. Poista muut RimFactory-versiot siitä valitsimesta ja käynnistä RimWorld uudelleen.</RFE.Conflict.CommandLine>
-  <RFE.Conflict.Mismatch>Aktiiviset modit eivät vastaa tallennettua profiilia tai paketti on lueteltu kahdesti. Tarkista mod-lista manuaalisesti.</RFE.Conflict.Mismatch>
-  <RFE.Conflict.Order>Tarkista {0}-modin latausjärjestys. Käytä lajittelutoimintoa mod-listassa ennen uudelleenkäynnistystä.</RFE.Conflict.Order>
-  <RFE.Conflict.Unverified>Turvallista vaihtoa ei ole vahvistettu modille {0}. Tarkista yhteensopivuus mod-listassa ennen Reviven poistamista käytöstä.</RFE.Conflict.Unverified>
-  <RFE.Conflict.ReadFailed>Profiilia ei voitu tarkistaa. Tarkista ModsConfig.xml ja mod-lista manuaalisesti.</RFE.Conflict.ReadFailed>
-  <RFE.Conflict.BackupFailed>ModsConfig.xml:n varmuuskopiota ei voitu vahvistaa. Peli pysyy avoinna. Tarkista tiedoston ja hakemiston oikeudet.</RFE.Conflict.BackupFailed>
-  <RFE.Conflict.WriteFailed>Uutta mod-listaa ei voitu vahvistaa. Tarkista ModsConfig.xml ennen uudelleenkäynnistystä. Alkuperäinen varmuuskopioitiin osoitteeseen \n{0}</RFE.Conflict.WriteFailed>
-  <RFE.Conflict.Restarting>Revived on poistettu käytöstä. Käynnistetään RimWorld uudelleen… Jos peli pysyy avoinna, lopeta ja käynnistä se uudestaan.</RFE.Conflict.Restarting>
-  <RFE.Conflict.ManualRestart>Muutokset tulevat voimaan uudelleenkäynnistyksen jälkeen. Jos peli pysyy avoinna, lopeta ja käynnistä se uudelleen.</RFE.Conflict.ManualRestart>
-  <RFE.Conflict.OutsideMenu>Evolvedin rakennukset ja ominaisuudet eivät ole käytettävissä. Lopeta tallentamatta. Poista automaattinen lataus pois päältä, pidä vain RimFactory Evolved päällä ja käynnistä RimWorld uudelleen.</RFE.Conflict.OutsideMenu>
+  <RFE.Conflict.CommandLine>Käynnistysvalinta -mod määrää käytössä olevat modit. Poista muut RimFactory-versiot siitä ja käynnistä RimWorld uudelleen.</RFE.Conflict.CommandLine>
+  <RFE.Conflict.Mismatch>Käytössä olevat modit eivät vastaa tallennettua profiilia, tai jokin paketti on listalla kahdesti. Tarkista modilista itse.</RFE.Conflict.Mismatch>
+  <RFE.Conflict.Order>Tarkista modin {0} latausjärjestys. Käytä modilistan automaattista järjestämistä ennen uudelleenkäynnistystä.</RFE.Conflict.Order>
+  <RFE.Conflict.Unverified>Turvallista vaihtoa ei voitu varmistaa modille {0}. Tarkista yhteensopivuus modilistasta ennen kuin poistat Revivedin käytöstä.</RFE.Conflict.Unverified>
+  <RFE.Conflict.ReadFailed>Profiilia ei voitu tarkistaa. Tarkista ModsConfig.xml ja modilista itse.</RFE.Conflict.ReadFailed>
+  <RFE.Conflict.BackupFailed>Tiedoston ModsConfig.xml varmuuskopiota ei voitu vahvistaa. Peli jää auki. Tarkista tiedoston ja kansion käyttöoikeudet.</RFE.Conflict.BackupFailed>
+  <RFE.Conflict.WriteFailed>Uutta modilistaa ei voitu vahvistaa. Tarkista ModsConfig.xml ennen uudelleenkäynnistystä. Alkuperäinen on tallennettu tänne:\n{0}</RFE.Conflict.WriteFailed>
+  <RFE.Conflict.Restarting>Revived on poistettu käytöstä. RimWorld käynnistyy uudelleen… Jos peli jää auki, sulje se ja käynnistä se uudelleen.</RFE.Conflict.Restarting>
+  <RFE.Conflict.ManualRestart>Muutokset tulevat voimaan uudelleenkäynnistyksen jälkeen. Jos peli jää auki, sulje se ja käynnistä se uudelleen.</RFE.Conflict.ManualRestart>
+  <RFE.Conflict.OutsideMenu>Evolvedin rakennukset ja toiminnot eivät ole käytettävissä. Poistu tallentamatta. Poista automaattinen lataus käytöstä, jätä vain RimFactory Evolved käyttöön ja käynnistä RimWorld uudelleen.</RFE.Conflict.OutsideMenu>
 </LanguageData>

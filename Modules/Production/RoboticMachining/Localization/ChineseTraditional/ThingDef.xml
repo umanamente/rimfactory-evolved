@@ -5,8 +5,8 @@
 
 
   <!-- TableRoboticMachining -->
-  <TableRoboticMachining.label>機器人工作站</TableRoboticMachining.label>
-  <TableRoboticMachining.description>用於製造自動化相關建築零件的機器。</TableRoboticMachining.description>
+  <TableRoboticMachining.label>機器人加工桌</TableRoboticMachining.label>
+  <TableRoboticMachining.description>為自動化建築製作零件、框架等物品的工作台。</TableRoboticMachining.description>
   <!--PaperclipFactory-->
   
   <!--PRFPaperclipPowerGenerator-->

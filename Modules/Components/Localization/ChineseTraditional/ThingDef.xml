@@ -2,22 +2,22 @@
 <LanguageData>
 
   <PRF_RoboticArm.label>機械手臂</PRF_RoboticArm.label>
-  <PRF_RoboticArm.description>機械臂由電動機驅動。用於一些自動化建築的建設中。</PRF_RoboticArm.description>
+  <PRF_RoboticArm.description>建造自動化建築所需的電動機械手臂。可以在機器人加工桌製作。</PRF_RoboticArm.description>
 
-  <PRF_ElectronicChip_I.label>低階AI芯片</PRF_ElectronicChip_I.label>
-  <PRF_ElectronicChip_I.description>包含最基本的AI處理單元。</PRF_ElectronicChip_I.description>
+  <PRF_ElectronicChip_I.label>簡易 AI 晶片</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>含有最初級 AI 的張量處理單元。用於早期的機器和機器人。</PRF_ElectronicChip_I.description>
 
-  <PRF_MachineFrame_II.label>機架</PRF_MachineFrame_II.label>
-  <PRF_MachineFrame_II.description>機架</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_II.label>中型機器框架</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>中等大小的機器框架，用於建造更複雜、更大的機器。</PRF_MachineFrame_II.description>
 
-  <PRF_MachineFrame_I.label>小型機架</PRF_MachineFrame_I.label>
-  <PRF_MachineFrame_I.description>小型機架</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_I.label>小型機器框架</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>小巧而簡單的機器框架，用於建造自動化建築。</PRF_MachineFrame_I.description>
 
-  <PRF_MachineFrame_III.label>大型機架</PRF_MachineFrame_III.label>
-  <PRF_MachineFrame_III.description>大型機架</PRF_MachineFrame_III.description>
+  <PRF_MachineFrame_III.label>進階機器框架</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>先進自動化建築的空殼。</PRF_MachineFrame_III.description>
 
-  <PRF_DroneModule.label>無人機模塊</PRF_DroneModule.label>
-  <PRF_DroneModule.description>能夠在低空飛行的四槳無人機框架。</PRF_DroneModule.description>
+  <PRF_DroneModule.label>無人機（已打包）</PRF_DroneModule.label>
+  <PRF_DroneModule.description>能完成簡單任務的無人飛行器。需要裝入無人機站，才能安裝合適的程式。</PRF_DroneModule.description>
 
   
   
@@ -25,12 +25,12 @@
   
   
   <PRF_ElectronicChip_II.label>進階 AI 核心</PRF_ElectronicChip_II.label>
-  <PRF_ElectronicChip_II.description>內含高階 AI 的先進處理單元，用於製造高階機器及機器人。</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_II.description>含有高科技 AI 的先進處理單元，用於先進的機器和機器人。</PRF_ElectronicChip_II.description>
   <PRF_ElectronicChip_III.label>量子位元處理器</PRF_ElectronicChip_III.label>
-  <PRF_ElectronicChip_III.description>量子位元是量子資訊的基本單位，對應傳統二進位的位元。它可由雙態量子系統實現，是展現量子力學特性的最簡單系統之一。</PRF_ElectronicChip_III.description>
+  <PRF_ElectronicChip_III.description>在量子運算中，量子位元是量子資訊的基本單位，是經典二進位位的量子版本，由具有兩種狀態的器件實現。量子位元是一個雙態量子力學系統，也是展現量子力學奇特性質的最簡單的量子系統之一。</PRF_ElectronicChip_III.description>
 
 
-  <PRF_DataDisk.label>配方資料磁帶</PRF_DataDisk.label>
-  <PRF_DataDisk.description>一卷資料磁帶。顯然，它可以儲存64百萬位元組（MB）資料。多麼原始…</PRF_DataDisk.description>
+  <PRF_DataDisk.label>磁帶卷</PRF_DataDisk.label>
+  <PRF_DataDisk.description>一卷磁帶。據說能存 64 MB。真原始……用於為 PRF 機器製作配方資料庫。</PRF_DataDisk.description>
 
 </LanguageData>

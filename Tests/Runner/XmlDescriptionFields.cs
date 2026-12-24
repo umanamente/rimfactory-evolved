@@ -30,7 +30,7 @@ internal sealed class XmlDescriptionFields(XElement def, IReadOnlyDictionary<str
     {
         var settings = Part(def, "ModExtension_Skills");
         if (settings?.Element("SkillUsage")?.Value.Trim() != "ThisOverrides") return null;
-        var record = settings.Element("skills")?.Elements("li").FirstOrDefault(e => e.Element("def")?.Value.Trim() == skill);
+        var record = skill == null ? null : settings.Element("skills")?.Elements("li").FirstOrDefault(e => e.Element("def")?.Value.Trim() == skill);
         return Number((record?.Element("levelInt") ?? settings.Element("BaseSkill"))?.Value);
     }
 

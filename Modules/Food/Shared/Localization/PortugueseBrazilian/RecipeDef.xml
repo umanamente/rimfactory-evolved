@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <MakeNutrientPaste.label>cozinhar farinha de pasta de nutrientes</MakeNutrientPaste.label>
-    <MakeNutrientPaste.description>Faça uma refeição em pasta de nutrientes, extraindo nutrientes dos alimentos crus.</MakeNutrientPaste.description>
-    <MakeNutrientPaste.jobString>Cozinhar farinha de pasta de nutrientes.</MakeNutrientPaste.jobString>
+    <MakeNutrientPaste.label>fazer refeição de pasta de nutrientes</MakeNutrientPaste.label>
+    <MakeNutrientPaste.description>Faça uma refeição de pasta de nutrientes com alimentos crus.</MakeNutrientPaste.description>
+    <MakeNutrientPaste.jobString>Fazendo refeição de pasta de nutrientes.</MakeNutrientPaste.jobString>
 
-    <MakeNutrientPasteBulk.label>cozinhar refeição de pasta de nutrientes x10</MakeNutrientPasteBulk.label>
-    <MakeNutrientPasteBulk.description>Faça um lote de 10 refeições de pasta de nutrientes, extraindo nutrientes de alimentos crus.</MakeNutrientPasteBulk.description>
-    <MakeNutrientPasteBulk.jobString>Cozinhar refeições em pasta de nutrientes a granel.</MakeNutrientPasteBulk.jobString>
+    <MakeNutrientPasteBulk.label>fazer refeições de pasta de nutrientes ×10</MakeNutrientPasteBulk.label>
+    <MakeNutrientPasteBulk.description>Faça 10 refeições de pasta de nutrientes com alimentos crus.</MakeNutrientPasteBulk.description>
+    <MakeNutrientPasteBulk.jobString>Fazendo refeições de pasta de nutrientes.</MakeNutrientPasteBulk.jobString>
 </LanguageData>

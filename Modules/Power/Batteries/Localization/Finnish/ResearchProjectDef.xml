@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_EnhancedBatteries.label>tiivis virranvarasto</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>Sijoita 4 kW·p varaus yhteen soluun. Akun johdotus vaatii kattoa sateelta suojaamaan.</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>parilliset virransolut</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>Yhdistä kaksi solua yhteen koteloon ja rakenna 16 kW·p-akkukuppi. Pidä asennus kuivana.</PRF_LargeBatteries.description>
-  <PRF_VeryLargeBatteries.label>tiivistetyt akkupankit</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>Rakenna sääkestäviä akkuja, joiden kapasiteetit ovat 64 ja 256 kW·p. Parannetut latauspiirit vähentävät energiahukkaa latauksen aikana.</PRF_VeryLargeBatteries.description>
+  <PRF_EnhancedBatteries.label>tiivis energiavarasto</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Tiivistää 4 kWd yhteen ruutuun. Akku tarvitsee katon, jotta johdot pysyvät kuivina.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>yhdistetyt akkukennot</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Yhdistä kaksi kennoa samaan koteloon, niin saat 16 kWd:n akun. Pidä se kuivana.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>suljetut akkupankit</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Rakenna säänkestäviä 64 ja 256 kWd:n akkuja. Paremmat latauspiirit vähentävät hävikkiä.</PRF_VeryLargeBatteries.description>
 </LanguageData>

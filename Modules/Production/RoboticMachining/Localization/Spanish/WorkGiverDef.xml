@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsRoboticMachiningTable.label>realizar órdenes en la mesa de mecanizado robótico</DoBillsRoboticMachiningTable.label>
-  <DoBillsRoboticMachiningTable.verb>trabajar</DoBillsRoboticMachiningTable.verb>
-  <DoBillsRoboticMachiningTable.gerund>trabajando en</DoBillsRoboticMachiningTable.gerund>
+  <DoBillsRoboticMachiningTable.label>trabajar en la mesa de mecanizado robótico</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.verb>mecanizar</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>mecanizando en</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

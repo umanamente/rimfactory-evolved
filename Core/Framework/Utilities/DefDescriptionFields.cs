@@ -24,8 +24,19 @@ namespace ProjectRimFactory.Common
         {
             // Blueprints and frames copy the description of the building.
             var source = def.entityDefToBuild as ThingDef ?? def;
-            def.description = DescriptionValues.Fill(def.description, new DefDescriptionFields(source), Format);
+            def.description = Fill(def.description, source);
         }
+
+        /// <summary>Puts the values into the entry and the discovery letter of a research project.</summary>
+        internal static void Apply(ResearchProjectDef project)
+        {
+            project.description = Fill(project.description, null);
+            project.discoveredLetterText = Fill(project.discoveredLetterText, null);
+        }
+
+        /// <summary>Puts the values of a building into any text about it. Without a building only shared numbers are known.</summary>
+        internal static string Fill(string text, ThingDef def) =>
+            DescriptionValues.Fill(text, new DefDescriptionFields(def), Format);
 
         public double? Field(string otherDef, string owner, string field)
         {
@@ -43,10 +54,11 @@ namespace ProjectRimFactory.Common
 
         public double? Skill(string skill)
         {
-            var settings = def.GetModExtension<ModExtension_Skills>();
+            var settings = def?.GetModExtension<ModExtension_Skills>();
             // With other modes the level follows research, so there is no fixed number to show.
             if (settings is not { SkillUsage: ModExtension_Skills.enum_ModExtension_SkillsskillUsage.ThisOverrides }) return null;
-            return settings.skills?.FirstOrDefault(record => record.def?.defName == skill)?.levelInt ?? settings.BaseSkill;
+            var level = skill == null ? null : settings.skills?.FirstOrDefault(record => record.def?.defName == skill);
+            return level?.levelInt ?? settings.BaseSkill;
         }
 
         private static IEnumerable<object> Parts(ThingDef def)

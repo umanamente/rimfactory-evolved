@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeNutrientPaste.label>Valmista ravintopastaa</MakeNutrientPaste.label>
-  <MakeNutrientPaste.description>Tee ravintopasta erottamalla ravinteet raaka-ruoasta.</MakeNutrientPaste.description>
-  <MakeNutrientPaste.jobString>Ravintopastan valmistus</MakeNutrientPaste.jobString>
+  <MakeNutrientPaste.label>valmista ravintotahna-ateria</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Valmista ravintotahna-ateria raa'an ruoan ravinteista.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Valmistaa ravintotahna-ateriaa.</MakeNutrientPaste.jobString>
   <MakeNutrientPasteBulk.label>valmista ravintotahna-aterioita ×10</MakeNutrientPasteBulk.label>
-  <MakeNutrientPasteBulk.description>Tee erä, jossa on 10 ravintopastan ateriaa raaka-aineesta.</MakeNutrientPasteBulk.description>
-  <MakeNutrientPasteBulk.jobString>Ravintopastojen massavalmistus</MakeNutrientPasteBulk.jobString>
+  <MakeNutrientPasteBulk.description>Valmista 10 ravintotahna-ateriaa raa'an ruoan ravinteista.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Valmistaa ravintotahna-aterioita.</MakeNutrientPasteBulk.jobString>
 </LanguageData>

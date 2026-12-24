@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>智能料斗将附近的物品拉入自身。 如果将其放置在汇编器附近，请记住启用汇编器的“切换允许禁用”选项。</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>设定目标数量</SmartHopper_SetTargetAmount>
-  <SmartHopper_Minimum_Label>【使用最小值】</SmartHopper_Minimum_Label>
-  <SmartHopper_Maximum_Label>【使用最大值】</SmartHopper_Maximum_Label>
+  <PRF_SmartHopper_HelpText>智能进料口会把附近地面或储存区格子中的物品吸到自己身上并保留，供组装机使用。\n\n如果要与组装机搭配使用，请记得启用组装机的“允许使用禁用物品”，让它能从进料口取用物品。</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>设置最小/最大数量</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>使用下限？</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>使用上限？</SmartHopper_Maximum_Label>
   <SmartHopper_MaximumKeyword>【最大值】</SmartHopper_MaximumKeyword>
   <SmartHopper_MinimumKeyword>【最小值】</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>当前物品最小限制： {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>当前物品最大限制： {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>【使用最小值】被勾选时，如果智能进料口上堆叠的物品少于设定数量，它会禁用物品。</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>【使用最大值】被勾选时，如果智能进料口上堆叠的物品已满或者超过设定数量，它会停止拿取物品。</SmartHopper_Maximum_UseTooltip>
+  <SmartHopper_Minimum>当前物品数量下限：{0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>当前物品数量上限：{0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>启用后，如果存放的物品数量少于 X，智能进料口会将其解除禁用。它也只会在周围的物品足以超过下限时取货。</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>启用后，当一堆已满，或数量达到或超过 X 时，智能进料口会停止取货。</SmartHopper_Maximum_UseTooltip>
   <SmartHopper_PickupFromGround>从地面拾取</SmartHopper_PickupFromGround>
-  <PRF.SmartHopper.ITab.AllowBelt>传送带</PRF.SmartHopper.ITab.AllowBelt>
-  <PRF.SmartHopper.ITab.AllowForbidden>允许拾取被禁用的物品</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>允许传送带</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowForbidden>允许被禁用的物品</PRF.SmartHopper.ITab.AllowForbidden>
   <PRF.SmartHopper.ITab.AllowGround>地面</PRF.SmartHopper.ITab.AllowGround>
   <PRF.SmartHopper.ITab.AllowStockpile>储存区</PRF.SmartHopper.ITab.AllowStockpile>
-  <PRF.SmartHopper.ITab.AllowStorage>储存设施</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowStorage>存储建筑</PRF.SmartHopper.ITab.AllowStorage>
   <PRF.SmartHopper.ITab.Description>拾取设置：</PRF.SmartHopper.ITab.Description>
   <PRF.SmartHopper.ITab.Name>拾取</PRF.SmartHopper.ITab.Name></LanguageData>

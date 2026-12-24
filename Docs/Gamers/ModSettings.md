@@ -1,6 +1,6 @@
 # Mod settings
 
-Open **Options**, then **Mod options**, and choose RimFactory. Changes to the options in the second table need a restart.
+Open **Options**, then **Mod options**, and choose RimFactory Evolved. Changes to the options in the second table need a restart.
 
 ## General
 
@@ -23,14 +23,14 @@ More wealth makes raids stronger. Keep that in mind before you exclude or includ
 | Disable texture swap effect | Keeps the idle picture while a machine works |
 | Disable working status label | Hides the text above working machines |
 | Disable audiovisual effects for recipes | Turns off sounds and small effects of recipes |
-| Override range for recipe database | Changes how far a [portable recipe database](Devices/Production/PRF_RecipeDatabase.md) can reach |
+| Override recipe range | Changes the recipe range of the [portable recipe database](Devices/Production/PRF_RecipeDatabase.md) and the assemblers |
 | Disable default storage settings | Lets new storage accept every item by default |
-| Keep items when deconstructing the DSU | Drops the contents of a [digital storage unit](Devices/Storage/PRF_DigitalStorageUnit_I.md) instead of destroying them |
+| Keep items when deconstructing storage units | Drops the contents of a [digital](Devices/Storage/PRF_DigitalStorageUnit_I.md), [archival](Devices/Storage/PRF_ColdStorageUnit_I.md) or [refrigerated](Devices/Storage/PRFCoolDSU.md) storage unit instead of destroying them |
 | Override DSU storage limit | Changes the number of stacks in a digital storage unit |
 | Disable infestation for T1/T2 miners | Stops the first two drills from attracting insects |
 | Miners can mine all ore types | Removes the ore limits of all drills |
 | Disable some of the menu grouping/dropdown | Shows some grouped devices as separate buttons |
-| Disable fuel use on T1 furnace | Lets the [blast furnace](Devices/Industry/PRF_FurnaceI.md) work without wood |
+| Disable fuel use on the industrial furnace | Lets the [industrial furnace](Devices/Industry/PRF_FurnaceII.md) work on electricity alone |
 | Disable natural coal generation | Stops coal from appearing on new maps |
 
 A very high storage limit makes the game track more items on one cell. Increase it only when you need the space.

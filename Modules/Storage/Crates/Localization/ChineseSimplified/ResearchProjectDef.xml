@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_Crates.label>PRF：储存箱</PRF_Crates.label>
-  <PRF_Crates.description>允许殖民者建造储存箱以获得更紧凑的存储空间。</PRF_Crates.description>
+  <PRF_Crates.label>木制储存箱</PRF_Crates.label>
+  <PRF_Crates.description>简单的储存箱能让许多堆物品井井有条，又节省空间。</PRF_Crates.description>
 
-  <PRF_SteelCrates.label>PRF：储存箱II</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>允许殖民者建造强化储存箱。</PRF_SteelCrates.description></LanguageData>
+  <PRF_SteelCrates.label>钢制储存箱</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>更坚固的材料可以提供更大的储存空间。</PRF_SteelCrates.description></LanguageData>

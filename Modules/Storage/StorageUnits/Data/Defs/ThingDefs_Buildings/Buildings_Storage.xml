@@ -279,9 +279,9 @@
     <drawGUIOverlay>true</drawGUIOverlay>
     <!-- Translators: Label for an I/O pusher; appears on the building’s name and in the build menu. -->
     <label>I/O pusher</label>
-    <!-- Translators: Inspection note describing its function as a direct output port that pushes items into
-         adjacent cells or belts. -->
-    <description>This modified I/O port allows you to push items directly into the next cell, onto a belt, or anywhere else, saving space instead of using a puller.\nMore of an output port than input/output.</description>
+    <!-- Translators: Description of an I/O port that pushes items from storage into the next cell or onto a
+         belt. It cannot take items into storage. -->
+    <description>This modified I/O port allows you to push items directly into the next cell, onto a belt, or anywhere else, saving space instead of using a transfer arm.\nIt only outputs items.</description>
     <thingClass>ProjectRimFactory.Storage.Building_IOPusher</thingClass>
     <drawerType>RealtimeOnly</drawerType>
     <uiIconPath>Storage/IO_PusherIcon</uiIconPath>

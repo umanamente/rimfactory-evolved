@@ -3,8 +3,8 @@
  
   <AtomicReconstructorProgress>重建进度：{0}</AtomicReconstructorProgress>
   <PRFAtomicReconstructionTab>设置</PRFAtomicReconstructionTab>
-  <AtomicReconstructionTab_NowProducing>生产：</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_NowProducing>正在生产：</AtomicReconstructionTab_NowProducing>
   <AtomicReconstructionTab_PaperclipCost>EMC 成本：</AtomicReconstructionTab_PaperclipCost>
-  <AtomicReconstructionTab_ConsumptionPerSecond>每秒消耗回形针：</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_ConsumptionPerSecond>每秒消耗 EMC：</AtomicReconstructionTab_ConsumptionPerSecond>
   <AtomicReconstructionTab_Progress>进度：</AtomicReconstructionTab_Progress>
-  <AtomicReconstructionTab_Speed>速度倍数：{0}（EMC 消耗：{1} 倍）</AtomicReconstructionTab_Speed></LanguageData>
+  <AtomicReconstructionTab_Speed>速度倍率：{0}（EMC 消耗系数：×{1}）</AtomicReconstructionTab_Speed></LanguageData>

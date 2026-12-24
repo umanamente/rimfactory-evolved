@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_SelfCookerI.label>산업용 조리기</PRF_SelfCookerI.label>
-    <PRF_SelfCookerI.description>간단한 음식을 자동으로 조리하는 산업용 조리기입니다. 재료와 전력이 필요합니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}. 흰색 칸은 입력 범위, 노란색 칸은 출력입니다.</PRF_SelfCookerI.description>
+    <PRF_SelfCookerI.description>간단한 음식을 자동으로 만드는 산업용 조리기입니다. 식재료와 전력이 필요합니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}. 흰색 칸은 입력 범위, 노란색 칸은 출력 위치입니다.</PRF_SelfCookerI.description>
   
     <PRF_SelfCookerII.label>현대식 자동 조리기</PRF_SelfCookerII.label>
-    <PRF_SelfCookerII.description>전기 스토브 제작법을 사용하는 자동 조리기입니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}.</PRF_SelfCookerII.description>
+    <PRF_SelfCookerII.description>전기 스토브의 제작법을 사용하는 자동 조리기입니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}.</PRF_SelfCookerII.description>
   
     <PRF_SelfCookerIII.label>우주형 조리기</PRF_SelfCookerIII.label>
-    <PRF_SelfCookerIII.description>전기 스토브 제작법을 사용하는 고급 자동 조리기입니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}. 생산 중 식중독을 일으키지 않습니다.</PRF_SelfCookerIII.description></LanguageData>
+    <PRF_SelfCookerIII.description>전기 스토브의 제작법을 사용하는 고급 자동 조리기입니다. 조리 기술: {cookingSkill}. 작업 속도: ×{workSpeed}. 만드는 과정에서 식중독이 생기지 않습니다.</PRF_SelfCookerIII.description></LanguageData>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Shearer.label>Schurautomat</PRF_Shearer.label>
-  <PRF_Shearer.description>Eine Station mit bewegungsgesteuerten industriellen Schermaschinen. Gewinnt schnell und automatisch Wolle von den Tieren deiner Kolonie.\n\nFülle sie mit Futter, um die Tiere anzulocken. Legt die Produkte auf dem Feld ab, auf dem das geschorene Tier steht.</PRF_Shearer.description>
+  <PRF_Shearer.description>Eine Station mit Bewegungssensoren und industriellen Schermaschinen. Gewinnt schnell und automatisch Wolle von den Tieren deiner Kolonie.\n\nFülle sie mit Futter, um die Tiere anzulocken. Die Wolle landet auf der gewählten Ausgabezelle.</PRF_Shearer.description>
   <PRF_Milker.label>Melkautomat</PRF_Milker.label>
-  <PRF_Milker.description>Eine Station mit servomotorisch gesteuerten Melkschläuchen, die die Milchdrüsen aufsuchen, um deine Nutztiere zu melken.\n\nFülle sie mit Futter, um die Tiere anzulocken. Legt die Produkte auf dem Feld ab, auf dem das gemolkene Tier steht.</PRF_Milker.description>
+  <PRF_Milker.description>Eine Station mit servogesteuerten Melkschläuchen, die von selbst die Euter finden und deine Nutztiere melken.\n\nFülle sie mit Futter, um die Tiere anzulocken. Die Milch landet auf der gewählten Ausgabezelle.</PRF_Milker.description>
   <PRF_GenericAnimalHarvester.label>Tierprodukt-Sammler T2</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>Eine ausgefeilte Anlage mit verschiedenen Werkzeugen, um tierische Produkte aller Art schonend zu gewinnen, selbst bei exotischeren Arten.\n\nFülle sie mit Futter, um die Tiere anzulocken. Legt die Produkte auf dem Feld ab, auf dem das Tier steht.</PRF_GenericAnimalHarvester.description>
-  <PRF_GenericAnimalHarvester_II.label>Tierische Erntestation T3</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>Dies ist ein fortgeschrittener Tier‑Sammler, der eine breite Palette von Produkten aus Tieren erntet, verfügt über eine frontale Zugzone, die mit einem Leistungsbooster vergrößert werden kann. Wenn RimFridge installiert ist, kühlt es Lebensmittel, um zu verhindern, dass sie im Laufe der Zeit verderben.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+  <PRF_GenericAnimalHarvester.description>Eine ausgefeilte Anlage mit verschiedenen Werkzeugen, um tierische Produkte aller Art schonend zu gewinnen, selbst bei exotischeren Arten.\n\nFülle sie mit Futter, um die Tiere anzulocken. Die Produkte landen auf der gewählten Ausgabezelle.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>Tierprodukt-Sammler T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Ein fortgeschrittener Sammler, der viele verschiedene Produkte von Tieren gewinnt. Übertaktung vergrößert seinen Sammelbereich. Wenn RimFridge installiert ist, kühlt er sein Futter, damit es nicht verdirbt.</PRF_GenericAnimalHarvester_II.description></LanguageData>

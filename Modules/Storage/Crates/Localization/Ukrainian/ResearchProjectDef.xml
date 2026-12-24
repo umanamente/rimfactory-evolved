@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Crates.label>дерев'яні контейнери для запасів</PRF_Crates.label>
-  <PRF_Crates.description>Прості сховища дозволяють зберігати багато стопок предметів компактно та ефективно.</PRF_Crates.description>
-  <PRF_SteelCrates.label>стальові контейнери для запасів</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Сильніші матеріали підвищують обсяг зберігання.</PRF_SteelCrates.description></LanguageData>
+  <PRF_Crates.label>дерев'яні ящики</PRF_Crates.label>
+  <PRF_Crates.description>Прості ящики зберігають багато стосів у порядку й на малій площі.</PRF_Crates.description>
+  <PRF_SteelCrates.label>сталеві ящики</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Міцніший матеріал збільшує місткість.</PRF_SteelCrates.description></LanguageData>

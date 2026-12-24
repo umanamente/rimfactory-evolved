@@ -3,7 +3,7 @@
 
   <!-- Tier 1 -->
 
-  <PRF_SelfCooking.label>PRF：自动化烹饪</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>可以建造自动烹机，它就像是你的私人厨师，并且不会因为各种奇葩理由而精神崩溃。</PRF_SelfCooking.description>
+  <PRF_SelfCooking.label>自动烹饪</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>自动烹饪的第一级研究，让你能建造自己做饭的建筑。它们就像你的专职厨师，只是不会为一点小事精神崩溃。\n解锁简单食物和专用机器，是进入自动化的好起点。</PRF_SelfCooking.description>
   <PRF_SelfCookingII.label>改进型自动烹饪</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>第二级自动烹饪技术，能让自动烹饪机制作出品质更高的食物。</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCookingII.description>自动烹饪的第二级研究，让烹饪机能做出品质更好的食物。</PRF_SelfCookingII.description></LanguageData>

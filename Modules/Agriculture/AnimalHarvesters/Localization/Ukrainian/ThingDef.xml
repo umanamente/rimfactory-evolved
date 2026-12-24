@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Shearer.label>автомат для стрижки</PRF_Shearer.label>
-  <PRF_Shearer.description>Станція з промисловими машинками для стрижки, оснащеними датчиками руху. Швидко й автоматично стриже вовну з тварин колонії.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть пострижена тварина.</PRF_Shearer.description>
+  <PRF_Shearer.description>Станція з датчиками руху й промисловими машинками для стрижки. Швидко й автоматично збирає вовну тварин колонії.\n\nНаповніть її їжею, щоб приваблювати тварин. Вовна виходить у вибраній клітинці.</PRF_Shearer.description>
   <PRF_Milker.label>доїльний автомат</PRF_Milker.label>
-  <PRF_Milker.description>Станція з трубками, керованими сервоприводами, які знаходять молочні залози для доїння сільськогосподарських тварин.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть видоєна тварина.</PRF_Milker.description>
-  <PRF_GenericAnimalHarvester.label>станція збору продукції Т2</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>Удосконалена станція з різноманітними інструментами для дбайливого збору всіх видів продукції навіть від екзотичних тварин.\n\nПоповнюйте запаси корму, щоб приваблювати тварин. Залишає продукцію на клітинці, де стоїть тварина.</PRF_GenericAnimalHarvester.description>
-  <PRF_GenericAnimalHarvester_II.label>Животинний збирач Т3</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>Це розширений животинний збирач, який може збирати широкий спектр продуктів від тварин. Він має передню зону витягування, яку можна збільшити за допомогою підсилювача енергії. Якщо встановлено RimFridge, він охолоджує їжу, щоб уникнути її псування з часом.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+  <PRF_Milker.description>Станція з доїльними трубками на сервоприводах, які самі знаходять вим'я й доять тварин.\n\nНаповніть її їжею, щоб приваблювати тварин. Молоко виходить у вибраній клітинці.</PRF_Milker.description>
+  <PRF_GenericAnimalHarvester.label>збирач тваринної продукції T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Складна установка з різними інструментами, яка обережно збирає будь-яку тваринну продукцію навіть із найекзотичніших видів.\n\nНаповніть її їжею, щоб приваблювати тварин. Продукція виходить у вибраній клітинці.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>збирач тваринної продукції T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Передовий збирач, який здобуває з тварин багато різної продукції. Розгін збільшує область збору. Якщо встановлено RimFridge, він охолоджує власну їжу, щоб вона не псувалася.</PRF_GenericAnimalHarvester_II.description></LanguageData>

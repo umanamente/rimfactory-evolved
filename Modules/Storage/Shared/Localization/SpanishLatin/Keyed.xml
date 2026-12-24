@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Contar pilas</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Contar pilas de artículos en lugar del total del artículo dado</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Cuenta las pilas en lugar de la cantidad total de este objeto.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
   <PRF_TotalStacksNum>Número total de pilas: {0}</PRF_TotalStacksNum>
-  <PRFItemsTab>Equipo</PRFItemsTab>
-  <PRF.Common.ObeysStorageFilters>Respetar filtros de almacenamiento</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>Solo salida de artículos aceptados por el filtro de destino. Mantiene los productos hasta que haya un destino válido.</PRF.Common.ObeysStorageFiltersDesc>
-  <PRFStorageBuildingGainsName>Esta unidad de almacenamiento ahora se llama {0}.</PRFStorageBuildingGainsName>
+  <PRFItemsTab>Objetos</PRFItemsTab>
+  <PRF.Common.ObeysStorageFilters>Respetar los filtros del almacén</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Solo saca los objetos que admite el filtro del destino. Los demás productos se quedan en la máquina hasta que haya un destino adecuado.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFStorageBuildingGainsName>Este edificio de almacenamiento se llama ahora {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Pilas: {0} · Resultados: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Pilas: {0}/{1} · Resultados: {2}</PRFItemsTabLabel_Crate>
-  <PRFItemsTabLabel_Empty>Actualmente no hay artículos almacenados.</PRFItemsTabLabel_Empty>
+  <PRFItemsTabLabel_Empty>Ahora mismo no hay objetos en el almacén.</PRFItemsTabLabel_Empty>
   <PRFRenameMassStorageUnitLabel>Renombrar</PRFRenameMassStorageUnitLabel>
   <PRFRenameMassStorageUnitDesc>Renombrar esta unidad de almacenamiento.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0} pilas</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1} pilas</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Seleccionar colono…</PRFMassStorageRightClickSelectPawn>
-  <PRFReorganize>Reorganizar</PRFReorganize>
-  <PRFReorganize_Desc>Re‑registrar puertos E/S, reorganizar y re‑apilar artículos.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Reorganización completa.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>Fuente de artículos</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>EMC en la unidad de almacenamiento: {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>Sin unidad de almacenamiento vinculada.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>La unidad de almacenamiento vinculada no está disponible para la transferencia de artículos.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>Arrastra el borde derecho para cambiar de tamaño. Haz doble clic para restaurar el ancho por defecto.</RFE_Stock_Resize>
+  <PRFMassStorageRightClickSelectPawn>Elige un colono…</PRFMassStorageRightClickSelectPawn>
+  <PRFReorganize>Reordenar</PRFReorganize>
+  <PRFReorganize_Desc>Vuelve a vincular los puertos E/S, ordena los objetos y rehace las pilas.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Reordenado.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Origen de los objetos</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC en el almacén: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>No hay ninguna unidad de almacenamiento vinculada.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>La unidad de almacenamiento vinculada no está disponible para la transferencia.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Arrastra el borde derecho para cambiar el ancho. Haz doble clic para volver al predeterminado.</RFE_Stock_Resize>
   <RFE_Stock_All>Todos</RFE_Stock_All>
   <RFE_Stock_Materials>Materiales</RFE_Stock_Materials>
   <RFE_Stock_Food>Alimentos</RFE_Stock_Food>
   <RFE_Stock_Products>Productos</RFE_Stock_Products>
-  <RFE_Stock_Medical>Médico</RFE_Stock_Medical>
+  <RFE_Stock_Medical>Medicina</RFE_Stock_Medical>
   <RFE_Stock_Gear>Equipo</RFE_Stock_Gear>
   <RFE_Stock_Other>Otros</RFE_Stock_Other>
   <RFE_Stock_Stacks>Pilas</RFE_Stock_Stacks>
@@ -35,14 +35,14 @@
   <RFE_Stock_Units>{0} unidades</RFE_Stock_Units>
   <RFE_Stock_Available>Disponibles {0}</RFE_Stock_Available>
   <RFE_Stock_Locked>Prohibidos {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>Buscar todos los artículos</RFE_Stock_Search>
+  <RFE_Stock_Search>Buscar</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>Limpiar búsqueda</RFE_Stock_ClearSearch>
   <RFE_Stock_Families>Todas las subcategorías</RFE_Stock_Families>
-  <RFE_Stock_Most>Más artículos primero</RFE_Stock_Most>
-  <RFE_Stock_Least>Menos artículos primero</RFE_Stock_Least>
+  <RFE_Stock_Most>Mayor cantidad</RFE_Stock_Most>
+  <RFE_Stock_Least>Menor cantidad</RFE_Stock_Least>
   <RFE_Stock_Name>Por nombre</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>Más pilas primero</RFE_Stock_StackOrder>
-  <RFE_Stock_Favorites>Solo elementos fijados</RFE_Stock_Favorites>
+  <RFE_Stock_StackOrder>Primero los que tienen más pilas</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>Solo objetos fijados</RFE_Stock_Favorites>
   <RFE_Stock_Compact>Cuadrícula compacta</RFE_Stock_Compact>
   <RFE_Stock_Normal>Mostrar nombres</RFE_Stock_Normal>
   <RFE_Stock_First>Primera página</RFE_Stock_First>
@@ -51,33 +51,33 @@
   <RFE_Stock_Next>Siguiente página</RFE_Stock_Next>
   <RFE_Stock_Range>{0}–{1} de {2}</RFE_Stock_Range>
   <RFE_Stock_Pin>Fijar este tipo</RFE_Stock_Pin>
-  <RFE_Stock_Unpin>Desfijar este tipo</RFE_Stock_Unpin>
+  <RFE_Stock_Unpin>Soltar este tipo</RFE_Stock_Unpin>
   <RFE_Stock_Reset>Limpiar filtros</RFE_Stock_Reset>
-  <RFE_Stock_Empty>No hay artículos coincidentes</RFE_Stock_Empty>
+  <RFE_Stock_Empty>No hay objetos que coincidan</RFE_Stock_Empty>
   <RFE_Stock_Material>Material</RFE_Stock_Material>
   <RFE_Stock_Quality>Calidad</RFE_Stock_Quality>
   <RFE_Stock_AnyMaterial>Todos los materiales</RFE_Stock_AnyMaterial>
   <RFE_Stock_AnyQuality>Todas las calidades</RFE_Stock_AnyQuality>
   <RFE_Stock_AnySize>Todos los tamaños</RFE_Stock_AnySize>
-  <RFE_Stock_Allowed>Permitido</RFE_Stock_Allowed>
-  <RFE_Stock_Forbidden>Prohibido</RFE_Stock_Forbidden>
+  <RFE_Stock_Allowed>Permitidos</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>Prohibidos</RFE_Stock_Forbidden>
   <RFE_Stock_Allow>Permitir</RFE_Stock_Allow>
   <RFE_Stock_Forbid>Prohibir</RFE_Stock_Forbid>
   <RFE_Stock_Total>Total</RFE_Stock_Total>
-  <RFE_Stock_Full>Montones completos</RFE_Stock_Full>
-  <RFE_Stock_Partial>Montones parciales</RFE_Stock_Partial>
+  <RFE_Stock_Full>Pilas completas</RFE_Stock_Full>
+  <RFE_Stock_Partial>Pilas incompletas</RFE_Stock_Partial>
   <RFE_Stock_Single>Objetos individuales</RFE_Stock_Single>
-  <RFE_Stock_Instances>Unidades individuales</RFE_Stock_Instances>
-  <RFE_Stock_AllStacks>Todos los montones</RFE_Stock_AllStacks>
+  <RFE_Stock_Instances>Ejemplares sueltos</RFE_Stock_Instances>
+  <RFE_Stock_AllStacks>Todas las pilas</RFE_Stock_AllStacks>
   <RFE_Stock_Close>Contraer detalles</RFE_Stock_Close>
   <RFE_Stock_Back>Volver al almacén</RFE_Stock_Back>
-  <RFE_Stock_Actions>Órdenes de colonos</RFE_Stock_Actions>
-  <RFE_Stock_NoOrders>Sin órdenes disponibles</RFE_Stock_NoOrders>
-  <RFE_Stock_Drop>Eyectar</RFE_Stock_Drop>
-  <RFE_Stock_Failed>No se puede eyectar el montón seleccionado.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>No se puede devolver el montón. Comprueba reservas, filtros de almacén y espacio disponible.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Actions>Órdenes a los colonos</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>No hay órdenes disponibles</RFE_Stock_NoOrders>
+  <RFE_Stock_Drop>Expulsar</RFE_Stock_Drop>
+  <RFE_Stock_Failed>No se pudo expulsar la pila seleccionada.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>No se pudo devolver la pila. Revisa las reservas, el filtro del almacén y el espacio libre.</RFE_Stock_ReturnFailed>
   <RFE_Stock_Undo>Deshacer</RFE_Stock_Undo>
-  <RFE_Stock_Ejected>Eyectado {0}</RFE_Stock_Ejected>
+  <RFE_Stock_Ejected>Expulsado {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Mostrar objetos coincidentes</RFE_Stock_Details>
-  <RFE_Stock_Durability>Puntos de vida</RFE_Stock_Durability>
+  <RFE_Stock_Durability>Durabilidad</RFE_Stock_Durability>
 </LanguageData>

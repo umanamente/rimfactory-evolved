@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>Дроны смотрители</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Позволяет вашей колонии строить станцию дронов смотрителей. Дроны смотрителии могут вытаскивать, выполнять основную работу, чистить и бороться с пожарами. Создайте модули дронов на столе роботизированной обработки.</PRFCaretakerDrones.description>
-  <PRFConstructionDrones.label>Дроны строители</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Позволяет вашей колонии строить станцию дронов стротелей. Строительные дроны могут строить и добывать.</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>Дроны сборщики</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Позволяет вашей колонии строить станцию дронов сборщиков. Дроны сборщики могут посеять, собрать урожай и сократить растения. В отличие от культиватора, дроны сборщики не имеют диапазона.</PRFGrowingDrones.description>
+  <PRFCaretakerDrones.label>дроны-смотрители</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Позволяет построить станцию дронов-смотрителей. Они переносят предметы, выполняют простую работу, убирают и тушат пожары. Модули дронов делают на роботизированном столе обработки.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>дроны-строители</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Позволяет построить станцию дронов-строителей. Они строят и добывают руду.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>дроны-фермеры</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Позволяет построить станцию дронов-фермеров. Они сеют, собирают урожай и срезают растения. В отличие от культиватора, их радиус не ограничен.</PRFGrowingDrones.description>
 </LanguageData>

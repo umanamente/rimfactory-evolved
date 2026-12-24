@@ -2,10 +2,10 @@
 <LanguageData>
 
   <PRF_FurnaceI.label>高炉</PRF_FurnaceI.label>
-  <PRF_FurnaceI.description>早期的熔炉。 用于燃烧不需要的东西并将原始资源冶炼成有用的材料，也可以将石头燃烧成有用的砖头</PRF_FurnaceI.description>
+  <PRF_FurnaceI.description>自动化程度很低的简单早期熔炉。它可以焚烧不需要的衣物，并把原材料熔炼成有用的材料。\n\n自动取用熔炉周围白色格子里的材料（或垃圾），输入范围为一格，并把成品金属放到你指定的格子（黄色格子）。\n（请记得及时取走，以免堵塞。）\n使用木材作为燃料。</PRF_FurnaceI.description>
 
-  <PRF_FurnaceII.label>钢炉</PRF_FurnaceII.label>
-  <PRF_FurnaceII.description>先进的钢炉、填充和冶炼原材料的炉子</PRF_FurnaceII.description>
+  <PRF_FurnaceII.label>工业熔炉</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>更先进的工业熔炉，可以焚烧物品，并把原材料熔炼成有用的材料。\n同时需要燃料和电力，但比早期熔炉更高效。</PRF_FurnaceII.description>
 
-  <PRF_FurnaceIII.label>电熔矿炉</PRF_FurnaceIII.label>
-  <PRF_FurnaceIII.description>先进的钢炉、填充和冶炼原材料的炉子</PRF_FurnaceIII.description></LanguageData>
+  <PRF_FurnaceIII.label>先进熔炉</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>先进的熔炉，焚烧物品和把原材料熔炼成有用材料的速度明显快于之前的型号。\n\n（这是 Project RimFactory 中最好、最快的熔炉。）\n\n可使用熔炼器（电力）和火化炉（电力）的全部配方。</PRF_FurnaceIII.description></LanguageData>

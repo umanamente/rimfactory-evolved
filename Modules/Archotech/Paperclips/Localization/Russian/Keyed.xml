@@ -9,7 +9,7 @@
   <SetPaperclipProductionPerSecond>Настроить производство EMC</SetPaperclipProductionPerSecond>
   <SetPaperclipConsumptionPerSecond_Desc>Изменить количество EMC, потребляемое в секунду.</SetPaperclipConsumptionPerSecond_Desc>
   <SetPaperclipProductionPerSecond_Desc>Изменить количество EMC, производимое в секунду.</SetPaperclipProductionPerSecond_Desc>
-  <PRFPaperclipDuplicatorTab>Дубликатор</PRFPaperclipDuplicatorTab>
+  <PRFPaperclipDuplicatorTab>Копии</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC в дубликаторе: {0}</PaperclipsInDuplicator>
   <PRFNotEnoughPaperclips>Недостаточно EMC.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>Внесено EMC: {0}</SuccessfullyDepositedPaperclips>

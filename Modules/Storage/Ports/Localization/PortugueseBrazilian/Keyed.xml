@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFStorageUnitIOPortFridge_HelpText>Isso funciona como porta de E / S \nTI tem um comportamento estranho com RimFridge comp que eu preciso olhar, se não estiver funcionando, tente definir a plataforma de carga novamente e alternar dentro / fora e certifique-se de que as configurações estão ok, ele deve funcionar com alguma manipulação. (procurando uma solução)</PRFStorageUnitIOPortFridge_HelpText>
-  <PRF_IOPort_I_HelpText>Vincule a porta ao depósito, escolha entrada ou saída e ajuste o filtro e os limites de saída conforme necessário.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta de E/S comum. Se não funcionar com RimFridge, confira as configurações e alterne entre os modos de entrada e saída.</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>Configurações de saída...</PRFIOOutputSettings>
+  <PRF_IOPort_I_HelpText>Vincule a porta a uma unidade de armazenamento, escolha "Para o depósito" ou "Do depósito" e, se precisar, configure os filtros e os limites de saída.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta E/S.\nA compatibilidade com o RimFridge às vezes é caprichosa. Se a porta não trabalhar, confira os ajustes e troque uma vez de entrada para saída e de volta.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Ajustes de saída…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>
   <PRFIOOutput>Saída</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>Quando ativado, a porta de E/S retornará o item enviado para a plataforma de carga se o item tiver menos que X tamanho de pilha. Também só levará itens se houver itens suficientes no armazenamento para exceder o mínimo.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>Quando ativado, a porta de E/S irá parar de receber itens se a pilha estiver cheia ou se o tamanho da pilha for maior ou igual a X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum_UseTooltip>Se ativado, a porta E/S devolve seu item ao depósito assim que a pilha fica abaixo de X. Além disso, só retira itens se houver no depósito mais que o mínimo.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Se ativado, a porta E/S para de pegar itens assim que a pilha está cheia ou contém pelo menos X unidades.</IOPort_Maximum_UseTooltip>
   <IOPort_Maximum>Máximo atual: {0}</IOPort_Maximum>
   <IOPort_Minimum>Mínimo atual: {0}</IOPort_Minimum>
   <RFE_PortPawnIntake>Aceitar entregas</RFE_PortPawnIntake>
-  <RFE_PortPawnIntakeDesc>Colonos podem entregar itens aqui quando a porta estiver mais próxima que o depósito escolhido. Este controla prioridade, filtros e acesso. As retiradas continuam durante as entregas.</RFE_PortPawnIntakeDesc>
-  <RFE_PortMachineAccess>Abastecer máquinas</RFE_PortMachineAccess>
-  <RFE_PortMachineAccessDesc>Permita que máquinas com esta porta na área de entrada retirem itens não reservados diretamente do depósito vinculado. Colonos podem usar a porta ao mesmo tempo.</RFE_PortMachineAccessDesc>
+  <RFE_PortPawnIntakeDesc>Os colonos podem deixar itens aqui quando esta porta está mais perto que o depósito escolhido. O depósito determina a prioridade, os filtros e o acesso. As retiradas podem continuar durante as entregas.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Abastecer as máquinas</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Permite que as máquinas com esta porta em sua área de entrada peguem itens não reservados direto do depósito vinculado. Os colonos podem usar a porta ao mesmo tempo.</RFE_PortMachineAccessDesc>
 
   <RFE_Ports_Close>Fechar</RFE_Ports_Close>
   <RFE_Ports_Port>Porta</RFE_Ports_Port>
@@ -22,52 +21,52 @@
   <RFE_Ports_Access>Acesso dos colonos</RFE_Ports_Access>
   <RFE_Ports_Back>Voltar</RFE_Ports_Back>
   <RFE_Ports_Choose>Editar portas vinculadas</RFE_Ports_Choose>
-  <RFE_Ports_Compatible>Compatível</RFE_Ports_Compatible>
+  <RFE_Ports_Compatible>Adequado</RFE_Ports_Compatible>
   <RFE_Ports_Connected>Portas vinculadas</RFE_Ports_Connected>
   <RFE_Ports_Count>Portas</RFE_Ports_Count>
   <RFE_Ports_Current>Vinculado</RFE_Ports_Current>
   <RFE_Ports_Direct>Escolha o depósito no mapa ou na lista</RFE_Ports_Direct>
   <RFE_Ports_Edit>Renomear</RFE_Ports_Edit>
-  <RFE_Ports_EditAll>Para todos</RFE_Ports_EditAll>
+  <RFE_Ports_EditAll>Para todas</RFE_Ports_EditAll>
   <RFE_Ports_Editable>Alterável</RFE_Ports_Editable>
-  <RFE_Ports_Empty>Nenhuma porta vinculada</RFE_Ports_Empty>
+  <RFE_Ports_Empty>Não há portas vinculadas</RFE_Ports_Empty>
   <RFE_Ports_Filter>Filtro de itens</RFE_Ports_Filter>
   <RFE_Ports_Fixed>Só saída</RFE_Ports_Fixed>
   <RFE_Ports_Flow>Direção</RFE_Ports_Flow>
-  <RFE_Ports_Forbid>Proibir itens dispensados</RFE_Ports_Forbid>
+  <RFE_Ports_Forbid>Proibir os itens que saem</RFE_Ports_Forbid>
   <RFE_Ports_From>Do depósito</RFE_Ports_From>
   <RFE_Ports_High>Máx.</RFE_Ports_High>
   <RFE_Ports_Hint>Apenas os ajustes editados serão alterados</RFE_Ports_Hint>
-  <RFE_Ports_InvalidLimit>Digite um número válido. O mínimo não pode superar o máximo.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_InvalidLimit>Digite um número válido. O mínimo não pode ser maior que o máximo.</RFE_Ports_InvalidLimit>
   <RFE_Ports_Limit>Ajustes de saída</RFE_Ports_Limit>
-  <RFE_Ports_LinkEdit>Trocar depósito</RFE_Ports_LinkEdit>
+  <RFE_Ports_LinkEdit>Trocam de depósito</RFE_Ports_LinkEdit>
   <RFE_Ports_Low>Mín.</RFE_Ports_Low>
   <RFE_Ports_Map>Escolha aqui ou no mapa</RFE_Ports_Map>
   <RFE_Ports_MapOver>Clique para selecionar</RFE_Ports_MapOver>
   <RFE_Ports_NoLink>Sem vínculo</RFE_Ports_NoLink>
-  <RFE_Ports_NoneAvailable>Nenhum depósito compatível</RFE_Ports_NoneAvailable>
-  <RFE_Ports_Now>Vinculado</RFE_Ports_Now>
+  <RFE_Ports_NoneAvailable>Nenhum depósito compatível encontrado</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Vinculadas</RFE_Ports_Now>
   <RFE_Ports_OutOf>de</RFE_Ports_OutOf>
-  <RFE_Ports_Picker>Escolher depósito</RFE_Ports_Picker>
+  <RFE_Ports_Picker>Escolha um depósito</RFE_Ports_Picker>
   <RFE_Ports_PortTip>Defina o depósito e a direção das portas selecionadas. Escolha o depósito no mapa ou na lista.</RFE_Ports_PortTip>
   <RFE_Ports_Ports>Portas</RFE_Ports_Ports>
   <RFE_Ports_Preview>Prévia</RFE_Ports_Preview>
   <RFE_Ports_Search>Buscar depósito</RFE_Ports_Search>
-  <RFE_Ports_Shared>Depósitos diferentes</RFE_Ports_Shared>
+  <RFE_Ports_Shared>Vários depósitos</RFE_Ports_Shared>
   <RFE_Ports_Sort>Reorganizar</RFE_Ports_Sort>
-  <RFE_Ports_StoreTip>Gerencie o depósito e suas portas vinculadas.</RFE_Ports_StoreTip>
-  <RFE_Ports_Switch>Novo depósito</RFE_Ports_Switch>
+  <RFE_Ports_StoreTip>Gerencie o depósito e as portas vinculadas.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Trocam de depósito</RFE_Ports_Switch>
   <RFE_Ports_To>Para o depósito</RFE_Ports_To>
   <RFE_Ports_Unchanged>Sem alteração</RFE_Ports_Unchanged>
   <RFE_Ports_Unlink>Desvincular</RFE_Ports_Unlink>
   <RFE_Ports_Varies>Variado</RFE_Ports_Varies>
-  <RFE_Ports_Planned>Projeto</RFE_Ports_Planned>
+  <RFE_Ports_Planned>Planejado</RFE_Ports_Planned>
   <RFE_Ports_Building>Em construção</RFE_Ports_Building>
   <RFE_Ports_SmartPort>Porta avançada</RFE_Ports_SmartPort>
-  <RFE_Ports_Pusher>Expulsor</RFE_Ports_Pusher>
+  <RFE_Ports_Pusher>Empurrador</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Porta refrigerada</RFE_Ports_CooledPort>
-  <RFE_Ports_Waiting>Aguardando construção do depósito</RFE_Ports_Waiting>
-  <RFE_Ports_PendingLinks>As portas se vincularão após a construção</RFE_Ports_PendingLinks>
+  <RFE_Ports_Waiting>Aguardando a construção do depósito</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>As portas serão vinculadas depois da construção</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Sob demanda</RFE_Ports_OnDemand>
-  <RFE_Ports_Smart>Entregas e acesso de máquinas</RFE_Ports_Smart>
+  <RFE_Ports_Smart>Entregas dos colonos e acesso das máquinas</RFE_Ports_Smart>
 </LanguageData>

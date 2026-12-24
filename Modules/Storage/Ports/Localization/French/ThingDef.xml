@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I.label>port E/S</PRF_IOPort_I.label>
-  <PRF_IOPort_I.description>Transfère des objets vers ou depuis une unité de stockage liée n’importe où sur la carte.</PRF_IOPort_I.description>
+  <PRF_IOPort_I.description>Transfère des objets vers le stockage relié ou depuis celui-ci, où qu'il soit sur la carte.</PRF_IOPort_I.description>
 
   <PRF_IOPort_II.label>port E/S avancé</PRF_IOPort_II.label>
-  <PRF_IOPort_II.description>Les colons peuvent récupérer des articles depuis l'unité de stockage liée et livrer des marchandises par le même port, ce qui réduit leurs déplacements. L'unité de stockage contrôle les éléments qu’elle accepte. Les machines à portée de capture peuvent extraire des matériaux pendant que les colons utilisent le port.</PRF_IOPort_II.description></LanguageData>
+  <PRF_IOPort_II.description>Les colons peuvent prendre et déposer ici les objets du stockage relié quand cela raccourcit le trajet. Le filtre du stockage décide de ce qui est accepté. Les machines dont la zone d'entrée contient le port peuvent prélever des matériaux en même temps.</PRF_IOPort_II.description></LanguageData>

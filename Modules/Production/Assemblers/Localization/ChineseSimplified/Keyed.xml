@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>按所需顺序添加工作清单，选择输出格，提供原料并接通电力。通过便携式配方数据库从附近工作台学习配方，再将其放在组装机的数据库范围内。\n\n技能等级：10。艺术：9。</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>组装机通过练习提高速度和品质，空闲时速度加成逐渐消失。添加工作清单，选择输出格，提供原料和电力。使用便携式配方数据库学习并共享配方。\n\n技能等级：20。艺术：12。</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>当前清单： {0} ({1} 剩余工作量)</SAL3_BillReport>
-  <SAL3_Products>等待放置的产物：{0}/{1}</SAL3_Products>
-  <SALMessage_NoRecipes>没有找到配方</SALMessage_NoRecipes>
+  <PRF_TypeOneAssembler_I_HelpText>按需要的顺序添加清单，选择输出格，提供原料并接通电力。用便携式配方数据库从附近的工作台学习配方，然后把它安装在组装机的数据库范围内。\n\n技能等级：{baseSkill}。艺术：{artisticSkill}。</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>此组装机会在工作中不断提高速度和品质。闲置时速度加成会逐渐降低。添加清单，选择输出格，提供原料并接通电力。用便携式配方数据库学习配方并共享给组装机。\n\n技能等级：{baseSkill}。艺术：{artisticSkill}。</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>当前清单：{0}（剩余工作量：{1}）</SAL3_BillReport>
+  <SAL3_Products>等待放置的成品：{0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>没有找到配方。</SALMessage_NoRecipes>
   <SAL_Name>一个机械</SAL_Name>
-  <SALInspect_RecipeReport>当前清单: {0}\n剩余工作量: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>有些清单/配方已经被删除，因此自动工作站无法使用。</SAL3Alert_SomeBillsRemoved>
+  <SALInspect_RecipeReport>当前配方：{0}\n剩余工作量：{1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>部分清单已删除，因为智能组装机无法再制作它们。</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>清单</SAL3_BillsTabLabel>
   <SALToggleForbidden>允许使用禁用物品</SALToggleForbidden>
-  <SALToggleForbidden_Desc>允许/禁止自动工作站拿取被禁用的物品。打勾表示允许。</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>当前配方的生产效率 ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden_Desc>允许或不允许自动组装机取用被禁用的物品。勾选表示允许。</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>当前配方（{0}）的生产速度：{1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>汇总</RFE.Quantum.Command>
-  <RFE.Quantum.Description>查看本地图所有原型量子组装机产出的传奇和大师级物品，并管理通知。</RFE.Quantum.Description>
+  <RFE.Quantum.Description>查看本地图上所有高品质型量子组装机产出的传奇级和大师级物品，并管理通知。</RFE.Quantum.Description>
   <RFE.Quantum.Title>量子组装机</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>传奇 ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.LegendaryCount>传奇级 ×{0}</RFE.Quantum.LegendaryCount>
   <RFE.Quantum.MasterworkCount>大师级 ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>本地图的量子组装机\n\n自上次查看后\n传奇 ×{0}\n大师级 ×{1}\n\n点击打开汇总。</RFE.Quantum.Tooltip>
-  <RFE.Quantum.Recent>自上次查看后</RFE.Quantum.Recent>
+  <RFE.Quantum.Tooltip>本地图上的量子组装机\n\n自上次查看以来\n传奇级 ×{0}\n大师级 ×{1}\n\n点击打开汇总。</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>自上次查看以来</RFE.Quantum.Recent>
   <RFE.Quantum.Lifetime>全部时间</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>物品</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>传奇</RFE.Quantum.Legendary>
+  <RFE.Quantum.Legendary>传奇级</RFE.Quantum.Legendary>
   <RFE.Quantum.Masterwork>大师级</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>总计</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>组装机尚未生产传奇或大师级物品。</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>自上次查看后没有新物品。</RFE.Quantum.NoNew>
+  <RFE.Quantum.Empty>组装机还没有产出传奇级或大师级物品。</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>自上次查看以来没有新物品。</RFE.Quantum.NoNew>
   <RFE.Quantum.Show>在右侧显示汇总</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>关闭汇总后通知隐藏 5 秒（现实时间），仅在有新物品时再次出现。此设置适用于此存档的所有地图。可随时在组装机查看生产总计。</RFE.Quantum.ShowTip>
+  <RFE.Quantum.ShowTip>关闭汇总后，提示会隐藏 5 秒（现实时间），只有出现新物品时才会再次显示。此设置适用于本存档的所有地图。总产量随时可以在组装机上查看。</RFE.Quantum.ShowTip>
 </LanguageData>

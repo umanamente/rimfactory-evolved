@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_PartAssembler.label>основний асемблер</PRF_PartAssembler.label>
-  <PRF_PartAssembler.description>Це попередньо налаштований асемблер, що створює частини для подальшого виробництва, такі як компоненти, PRF-частини та інше.</PRF_PartAssembler.description></LanguageData>
+  <PRF_PartAssembler.label>базовий складальник</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>Складальник із незмінними рецептами. Виготовляє компоненти, деталі PRF та інші деталі для виробництва.</PRF_PartAssembler.description></LanguageData>

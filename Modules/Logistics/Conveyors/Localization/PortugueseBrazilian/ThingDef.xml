@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_Conveyor_Simple_I.label>Correia transportadora</PRF_Conveyor_Simple_I.label>
-    <PRF_Conveyor_Simple_I.description>Uma esteira transportadora que pode mover itens de A para B. Aponte as setas na direção em que deseja que ela carregue as coisas e coloque os itens em cima!\n\n As correias transportadoras podem controlar automaticamente o giro e os divisores podem ramificar se você quiser, e irá despejar no armazenamento ou pilhas - ou apenas deixar o material no chão quando as correias terminarem. Mas porque eles são pouco sofisticados, eles ficarão felizes em se desfazer do que quer que tenham, se houver espaço.</PRF_Conveyor_Simple_I.description>
+    <PRF_Conveyor_Simple_I.label>esteira transportadora</PRF_Conveyor_Simple_I.label>
+    <PRF_Conveyor_Simple_I.description>Uma esteira industrial que leva os itens em uma direção sem que os colonos precisem carregá-los. No fim, ela os descarrega em um depósito, em uma zona de estoque ou no chão, se houver espaço.\nPara fazer uma curva, leve o fim de uma esteira até a lateral de outra.</PRF_Conveyor_Simple_I.description>
 
-    <PRF_Conveyor_Wall_I.label>Correia transportadora de parede</PRF_Conveyor_Wall_I.label>
-    <PRF_Conveyor_Wall_I.description>Move itens - através das paredes! Você pode usá-los para atravessar paredes ou mover itens dentro delas. Quando os itens chegarem ao fim, eles se moverão para o chão, desde que haja espaço.</PRF_Conveyor_Wall_I.description>
+    <PRF_Conveyor_Wall_I.label>esteira transportadora de parede</PRF_Conveyor_Wall_I.label>
+    <PRF_Conveyor_Wall_I.description>Leva itens através das paredes ou ao longo delas. No fim, deixa-os no chão, se houver espaço.</PRF_Conveyor_Wall_I.description>
 
-    <PRF_Conveyor_UG_I.label>esteira subterrânea</PRF_Conveyor_UG_I.label>
-    <PRF_Conveyor_UG_I.description>Correias transportadoras subterrâneas transportam itens em túneis sob o solo. Para mover itens para as passagens subterrâneas, você precisa usar a entrada e saída do transporte subterrâneo.</PRF_Conveyor_UG_I.description>
+    <PRF_Conveyor_UG_I.label>esteira transportadora subterrânea</PRF_Conveyor_UG_I.label>
+    <PRF_Conveyor_UG_I.description>Leva itens por túneis sob paredes, máquinas e outras esteiras, sem se conectar a elas.\nA entrada e a saída só são necessárias para ligá-la às esteiras de superfície.</PRF_Conveyor_UG_I.description>
 
-    <PRF_Conveyor_Connector_To_UG.label>Entrada da esteira subterrânea</PRF_Conveyor_Connector_To_UG.label>
-    <PRF_Conveyor_Connector_To_UG.description>Conconecta correias transportadoras terrestres a transportadoras subterrâneas. Esta é a entrada para as passagens subterrâneas.</PRF_Conveyor_Connector_To_UG.description>
+    <PRF_Conveyor_Connector_To_UG.label>entrada subterrânea</PRF_Conveyor_Connector_To_UG.label>
+    <PRF_Conveyor_Connector_To_UG.description>Liga as esteiras de superfície às subterrâneas. Aqui começa o túnel.</PRF_Conveyor_Connector_To_UG.description>
 
-    <PRF_Conveyor_Connector_To_Floor.label>Saída da esteira subterrânea</PRF_Conveyor_Connector_To_Floor.label>
-    <PRF_Conveyor_Connector_To_Floor.description>Conecta a correia transportadora subterrânea ao transportador acima do solo. Esta é uma saída de volta à superfície e deixará os itens cair no chão se não houver um transportador.</PRF_Conveyor_Connector_To_Floor.description>
+    <PRF_Conveyor_Connector_To_Floor.label>saída subterrânea</PRF_Conveyor_Connector_To_Floor.label>
+    <PRF_Conveyor_Connector_To_Floor.description>Liga as esteiras subterrâneas às de superfície. Se não houver esteira em cima, os itens ficam no chão.</PRF_Conveyor_Connector_To_Floor.description>
 
-    <PRF_Conveyor_Splitter_I.label>divisor de esteira</PRF_Conveyor_Splitter_I.label>
-    <PRF_Conveyor_Splitter_I.description>Uma unidade automatizada que direciona itens em uma correia transportadora em diferentes direções dependendo dos filtros, manipulada por uma IA muito básica. Se nenhum filtro for definido, ele simplesmente dividirá o local onde os itens que estiverem passando.</PRF_Conveyor_Splitter_I.description>
+    <PRF_Conveyor_Splitter_I.label>mesa giratória</PRF_Conveyor_Splitter_I.label>
+    <PRF_Conveyor_Splitter_I.description>Reúne as esteiras que chegam e distribui os itens entre as saídas abertas. Cada saída pode ter um filtro e uma prioridade. Com a mesma prioridade, alterna entre as saídas.</PRF_Conveyor_Splitter_I.description>
 
-    <PRF_Conveyor_Splitter_UG.label>divisor subterrâneo</PRF_Conveyor_Splitter_UG.label>
-    <PRF_Conveyor_Splitter_UG.description>Uma unidade divisora ​​de transporte embutida no solo. Este vai entregar itens para outras correias transportadoras subterrâneas.</PRF_Conveyor_Splitter_UG.description>
+    <PRF_Conveyor_Splitter_UG.label>mesa giratória subterrânea</PRF_Conveyor_Splitter_UG.label>
+    <PRF_Conveyor_Splitter_UG.description>Uma mesa giratória subterrânea. Funciona como a de superfície, mas sem atrapalhar a passagem.</PRF_Conveyor_Splitter_UG.description>
 
-    <PRF_Conveyor_Splitter_Wall.label>divisor de parede</PRF_Conveyor_Splitter_Wall.label>
-    <PRF_Conveyor_Splitter_Wall.description>Uma unidade divisora ​​de transporte embutida nas paredes. Este vai entregar itens para cintos de parede e outros de superfície.</PRF_Conveyor_Splitter_Wall.description>
+    <PRF_Conveyor_Splitter_Wall.label>mesa giratória de parede</PRF_Conveyor_Splitter_Wall.label>
+    <PRF_Conveyor_Splitter_Wall.description>Uma mesa giratória embutida na parede. Funciona como a normal e se conecta às esteiras de superfície.</PRF_Conveyor_Splitter_Wall.description>
 
   <PRF_Conveyor_Simple_II.label>esteira transportadora rápida</PRF_Conveyor_Simple_II.label>
-  <PRF_Conveyor_Simple_II.description>Esteira aprimorada que transporta itens a {beltSpeed} vezes a velocidade padrão. Descarrega em um depósito, em uma área de estoque ou em um espaço vazio.\nPara fazer uma curva, ligue a saída de uma esteira à lateral de outra.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_II.description>Uma esteira melhorada, {beltSpeed} vezes mais rápida que a normal. Descarrega do mesmo jeito em depósitos, zonas de estoque ou células livres.\nPara fazer uma curva, leve o fim de uma esteira até a lateral de outra.</PRF_Conveyor_Simple_II.description>
   <PRF_Conveyor_Simple_III.label>esteira transportadora expressa</PRF_Conveyor_Simple_III.label>
-  <PRF_Conveyor_Simple_III.description>Esteira avançada que transporta itens a {beltSpeed} vezes a velocidade padrão, ou {fastBeltSpeed} vezes a velocidade da versão rápida. Descarrega em um depósito, em uma área de estoque ou em um espaço vazio.\nPara fazer uma curva, ligue a saída de uma esteira à lateral de outra.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Simple_III.description>Uma esteira de ponta, {beltSpeed} vezes mais rápida que a normal e {fastBeltSpeed} vezes mais rápida que a rápida. Descarrega do mesmo jeito em depósitos, zonas de estoque ou células livres.\nPara fazer uma curva, leve o fim de uma esteira até a lateral de outra.</PRF_Conveyor_Simple_III.description>
 </LanguageData>

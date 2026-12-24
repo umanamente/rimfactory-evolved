@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>El hopper inteligente extrae artículos cercanos del suelo o de las celdas de stockpile sobre él y los retiene para que un ensamblador pueda usarlos.\n\nSi quieres usarlo en un ensamblador, recuerda habilitar la opción "alternar prohibir" del ensamblador para permitir que extraiga del hopper.</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>Establecer cantidades mín/máx</SmartHopper_SetTargetAmount>
-  <SmartHopper_Minimum_Label>¿Usar mínimo?</SmartHopper_Minimum_Label>
-  <SmartHopper_Maximum_Label>¿Usar máximo?</SmartHopper_Maximum_Label>
+  <PRF_SmartHopper_HelpText>La tolva inteligente recoge objetos del piso y de las zonas de almacenamiento cercanas y los tiene listos para un ensamblador.\n\nActiva «Permitir objetos prohibidos» en el ensamblador para que pueda tomarlos de la tolva.</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Fijar mínimo y máximo</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>¿Usar un mínimo?</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>¿Usar un máximo?</SmartHopper_Maximum_Label>
   <SmartHopper_MaximumKeyword>Máximo</SmartHopper_MaximumKeyword>
   <SmartHopper_MinimumKeyword>Mínimo</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>Límite mínimo actual del artículo: {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>Límite máximo actual del artículo: {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>Cuando esté activado, el cargador inteligente desprohibirá sus artículos si la pila almacenada tiene menos de X unidades. También solo recogerá artículos si hay suficientes alrededor para superar el mínimo.</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>Cuando esté activado, el cargador inteligente dejará de recoger artículos si la pila está llena o su tamaño supera o es igual a X.</SmartHopper_Maximum_UseTooltip>
+  <SmartHopper_Minimum>Mínimo actual: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Máximo actual: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Si está activado, la tolva inteligente permite sus objetos en cuanto la pila baja de X. Además, solo recoge objetos si cerca hay más que el mínimo.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Si está activado, la tolva inteligente deja de recoger en cuanto la pila está llena o contiene al menos X unidades.</SmartHopper_Maximum_UseTooltip>
   <PRF.SmartHopper.ITab.Name>Recoger</PRF.SmartHopper.ITab.Name>
   <PRF.SmartHopper.ITab.Description>Configuración de recogida:</PRF.SmartHopper.ITab.Description>
   <PRF.SmartHopper.ITab.AllowGround>Suelo</PRF.SmartHopper.ITab.AllowGround>
-  <PRF.SmartHopper.ITab.AllowStockpile>Almacén</PRF.SmartHopper.ITab.AllowStockpile>
-  <PRF.SmartHopper.ITab.AllowStorage>Edificio de almacenamiento</PRF.SmartHopper.ITab.AllowStorage>
-  <PRF.SmartHopper.ITab.AllowForbidden>Permitir prohibidos</PRF.SmartHopper.ITab.AllowForbidden>
-  <PRF.SmartHopper.ITab.AllowBelt>Permitir cinta</PRF.SmartHopper.ITab.AllowBelt>
-  <SmartHopper_PickupFromGround>Recoger del suelo</SmartHopper_PickupFromGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Zona de almacenamiento</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Edificios de almacenamiento</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.AllowForbidden>Permitir objetos prohibidos</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowBelt>Cintas transportadoras</PRF.SmartHopper.ITab.AllowBelt>
+  <SmartHopper_PickupFromGround>Recoger del piso</SmartHopper_PickupFromGround>
 </LanguageData>

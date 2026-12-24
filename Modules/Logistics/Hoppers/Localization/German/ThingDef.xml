@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper.label>intelligenter Hopper</PRF_SmartHopper.label>
-  <PRF_SmartHopper.description>Ein intelligenter Hopper sammelt Objekte innerhalb seines Eingangsbereichs (weiße Zellen). Er kann so eingestellt werden, dass er nur Gegenstände in Lagerzonen sammelt. Er schiebt keine Objekte weiter, sondern sammelt sie lediglich und greift auch von benachbarten Förderbändern ab. Dieses Gerät ist nicht mit einem Nährstoffspender-Hopper verbunden und interagiert nicht mit einem Nährstoffspender.</PRF_SmartHopper.description>
+  <PRF_SmartHopper.label>smarter Trichter</PRF_SmartHopper.label>
+  <PRF_SmartHopper.description>Ein smarter Trichter, der Gegenstände in seinem Eingabebereich (weiße Zellen) sammelt. Er lässt sich auf Lagerzonen beschränken. Er nimmt auch Gegenstände von benachbarten Förderbändern, gibt sie aber nicht weiter. Mit dem Trichter des Nährpastenspenders hat er nichts zu tun und funktioniert nicht mit ihm.</PRF_SmartHopper.description>
 </LanguageData>

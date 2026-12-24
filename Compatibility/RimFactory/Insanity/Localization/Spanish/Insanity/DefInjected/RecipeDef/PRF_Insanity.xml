@@ -27,19 +27,19 @@
   <ArchoMakeInfiniteChemreactor.label>fabricar un quimiorreactor infinito</ArchoMakeInfiniteChemreactor.label>
   <ArchoMakeInfiniteChemreactor.description>Fabricar un quimiorreactor infinito.</ArchoMakeInfiniteChemreactor.description>
   <ArchoMakeInfiniteChemreactor.jobString>Fabricando un quimiorreactor infinito.</ArchoMakeInfiniteChemreactor.jobString>
-  <PRFFuseXAndYCOmposite.label>Fusionar X‑ y Y‑Compositos</PRFFuseXAndYCOmposite.label>
-  <PRFFuseXAndYCOmposite.description>Fabricar 40 Z‑Composite fusionando 10 X‑Composite y 10 Y‑Composite junto con volatita.</PRFFuseXAndYCOmposite.description>
-  <PRFFuseXAndYCOmposite.jobString>Fabricando Z‑Composite.</PRFFuseXAndYCOmposite.jobString>
-  <MakePaperclips.label>Convertir a EMC (1 ítem)</MakePaperclips.label>
-  <MakePaperclips.description>Convertir a EMC, procesando 1 artículo (10 para volumen pequeño) de una vez.</MakePaperclips.description>
-  <MakePaperclips.jobString>Convirtiendo a EMC.</MakePaperclips.jobString>
-  <MakePaperclipsTake10Items.label>Convertir a EMC (10 ítems)</MakePaperclipsTake10Items.label>
-  <MakePaperclipsTake10Items.description>Convertir a EMC, procesando 10 artículos (100 para volumen pequeño) de una vez.</MakePaperclipsTake10Items.description>
-  <MakePaperclipsTake10Items.jobString>Convirtiendo a EMC.</MakePaperclipsTake10Items.jobString>
-  <MakePaperclipsTake75Items.label>Convertir a EMC (75 ítems)</MakePaperclipsTake75Items.label>
-  <MakePaperclipsTake75Items.description>Convertir a EMC, procesando 75 artículos (750 para volumen pequeño) de una vez.</MakePaperclipsTake75Items.description>
-  <MakePaperclipsTake75Items.jobString>Convirtiendo a EMC.</MakePaperclipsTake75Items.jobString>
-  <MakeAIPersonaCoreFromWeakAIChips.label>Crear núcleo de personalidad IA con chips IA débiles</MakeAIPersonaCoreFromWeakAIChips.label>
-  <MakeAIPersonaCoreFromWeakAIChips.description>Crear un núcleo de personalidad IA fusionando 10 chips IA débiles.</MakeAIPersonaCoreFromWeakAIChips.description>
-  <MakeAIPersonaCoreFromWeakAIChips.jobString>Creando núcleo de personalidad IA.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+  <PRFFuseXAndYCOmposite.label>fusionar compuesto X y compuesto Y</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Fabrica 40 unidades de compuesto Z fusionando 10 de compuesto X y 10 de compuesto Y con volatita.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Fabricando compuesto Z.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>producir EMC (1 objeto)</MakePaperclips.label>
+  <MakePaperclips.description>Produce EMC procesando 1 objeto cada vez (10 si son pequeños).</MakePaperclips.description>
+  <MakePaperclips.jobString>Produciendo EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>producir EMC (10 objetos)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Produce EMC procesando 10 objetos cada vez (100 si son pequeños).</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Produciendo EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>producir EMC (75 objetos)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Produce EMC procesando 75 objetos cada vez (750 si son pequeños).</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Produciendo EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>fabricar un núcleo de IA con chips de IA simples</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Fabrica un núcleo de IA fusionando 10 chips de IA simples.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Fabricando un núcleo de IA.</MakeAIPersonaCoreFromWeakAIChips.jobString>
 </LanguageData>

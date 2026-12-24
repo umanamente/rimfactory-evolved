@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_SteleAncientConveyor.label>Esteira antiga</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>Estela de pedra em forma de esteira antiga com uma curva na base.</RFE_SteleAncientConveyor.description>
+  <RFE_SteleAncientConveyor.label>Esteira transportadora antiga</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Uma estela de pedra em forma de esteira transportadora antiga, com uma curva na base.</RFE_SteleAncientConveyor.description>
 
-  <RFE_StelePegasusWing.label>Asa de Pégaso</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.label>A asa de Pégaso</RFE_StelePegasusWing.label>
   <RFE_StelePegasusWing.description>Estela imponente com um Pégaso alçando voo em relevo. O topo acompanha o contorno da asa.</RFE_StelePegasusWing.description>
 
   <RFE_SteleSplitter.label>Divisor</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>Estela de pedra em forma de bifurcação de uma esteira. Os dois ramos se afastam acima da carcaça do divisor.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>Uma estela de pedra em forma de bifurcação de esteira. Duas esteiras se separam sobre a carcaça do divisor.</RFE_SteleSplitter.description>
 </LanguageData>

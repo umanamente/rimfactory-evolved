@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>Estação de drone zelador</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>Uma estação que acomoda até 50 drones, capaz de arrastar e limpar, atirar e lutar. Consome energia significativa. Normalmente, sua colônia só precisa de 1 deles.</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>Estação de drones construtor</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>Uma estação que pode abrigar até 50 drones capazes de cavar e construir. Consome energia significativa. Normalmente, sua colônia só precisa de 1 deles.</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>Estação de drone fazendeiro</GrowingDroneStation.label>
-  <GrowingDroneStation.description>Estação acomodando até 50 drones com capacidade de pouso e coleta. Consome energia significativa. Normalmente, sua colônia só precisa de 1 deles.</GrowingDroneStation.description>
-  <WarDroneStation.label>estação de drones de apoio militar</WarDroneStation.label>
-  <WarDroneStation.description>Estação de drones que auxiliam os colonos em emergências. Não combatem, mas apagam incêndios, abastecem morteiros e, com patches de compatibilidade, podem resgatar e capturar pessoas caídas.</WarDroneStation.description>
+  <CaretakerDroneStation.label>estação de drones cuidadores</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Uma estação para até 20 drones que transportam itens, limpam, acionam interruptores e apagam incêndios. Consome muita energia. Em geral, uma estação deste tipo basta para a colônia.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>estação de drones de construção</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Uma estação para até 20 drones que constroem e mineram. Consome muita energia. Em geral, uma estação deste tipo basta para a colônia.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>coletor de plantas silvestres</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Uma estação para até 20 drones que derrubam árvores e cortam plantas. Consome muita energia. Em geral, uma estação deste tipo basta para a colônia.</GrowingDroneStation.description>
+  <WarDroneStation.label>estação de drones de emergência</WarDroneStation.label>
+  <WarDroneStation.description>Uma estação cheia de drones prontos para ajudar os colonos em emergências. Eles apagam incêndios, abastecem morteiros e, com os patches adequados, resgatam ou capturam os caídos. Eles não lutam.</WarDroneStation.description>
 </LanguageData>

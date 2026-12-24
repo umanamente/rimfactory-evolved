@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCooking.label>cucinazione autonoma</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>Il primo livello della ricerca sulla cucinazione automatica ti consente di costruire edifici che possono cuocere i pasti da soli. È come il tuo cuoco dedicato, ma questi dispositivi non avranno pause mentali per motivi stupidi.\nQuesto sbloccherà alimenti semplici e macchine dedicate, un buon punto d'ingresso nell'automazione.</PRF_SelfCooking.description>
-  <PRF_SelfCookingII.label>cucinazione autonoma migliorata</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>Il secondo livello della cucina automatizzata ci permette di produrre cibi di qualità ancora migliore dai nostri cuochi.</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCooking.label>cucina automatica</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>Il primo livello della cucina automatica permette edifici che preparano da soli i pasti. Come avere un cuoco, ma senza crolli nervosi per motivi sciocchi.\nSblocca cibi semplici e macchine speciali, un buon inizio per l'automazione.</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>cucina automatica migliorata</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>Il secondo livello della cucina automatica permette pasti ancora migliori.</PRF_SelfCookingII.description></LanguageData>

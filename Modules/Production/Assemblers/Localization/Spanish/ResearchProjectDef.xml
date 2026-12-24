@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_UniversalAutocrafting.label>auto‑fabricación universal</PRF_UniversalAutocrafting.label>
-  <PRF_UniversalAutocrafting.description>Construye edificios que puedan fabricar recetas proporcionadas mediante una base de datos de recetas. Como tus artesanos dedicados, pero no duermen ni mueren por sobredosis de escamas.</PRF_UniversalAutocrafting.description>
-  <PRF_SelfCorrectingAssemblers.label>ensambladores inteligentes</PRF_SelfCorrectingAssemblers.label>
-  <PRF_SelfCorrectingAssemblers.description>Aprende a crear un nuevo tipo de ensamblador que mejora lentamente su velocidad de fabricación con el tiempo.</PRF_SelfCorrectingAssemblers.description>
+  <PRF_UniversalAutocrafting.label>ensambladores universales</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Construye edificios que hacen las recetas de una base de datos. Como tus mejores artesanos, solo que no duermen ni mueren de sobredosis.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>ensambladores adaptativos</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Desbloquea un nuevo ensamblador que con el tiempo trabaja cada vez más rápido.</PRF_SelfCorrectingAssemblers.description>
 
-  <PRF_MachineLearning.label>aplicaciones complejas de máquinas</PRF_MachineLearning.label>
-  <PRF_MachineLearning.description>Enseña a las máquinas cómo mejorar sus habilidades por sí mismas. Esto es necesario para ensambladores inteligentes que pueden aprender cualquier receta.</PRF_MachineLearning.description>
-  <PRF_SelfCorrectingAssemblersII.label>ensambladores cuánticos inteligentes</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>Aprende a fabricar dos nuevos tipos de ensambladores adaptativos. Uno es súper rápido pero produce productos de muy baja calidad, el otro es lento pero comienza con buena calidad.</PRF_SelfCorrectingAssemblersII.description>
-  <PRF_UniversalAutocrafting.discoveredLetterTitle>Acerca de: Introducción a los ensambladores</PRF_UniversalAutocrafting.discoveredLetterTitle>
-  <PRF_UniversalAutocrafting.discoveredLetterText>Has desbloqueado tu primer ensamblador propiamente dicho: una máquina universal capaz de fabricar cualquier cosa que puedan producir tus bancos de trabajo. Copia las órdenes de producción con una base de datos de recetas y colócala cerca del ensamblador para mostrar las recetas.\nTen en cuenta que NO PUEDE devolver el mismo objeto que recibe, así que mods como Mend and Recycle no funcionarán con los ensambladores, ya que destruyen los productos que reciben.\n\nEste ensamblador tiene sus atributos fijados en 10, por lo que SOLO puede acceder a las recetas de la base de datos que requieren un nivel de 10 o menos. Al mejorarlo al siguiente nivel será más inteligente y tendrá un nivel de habilidad mayor.\nSu velocidad es fija y no aumentará con el tiempo como la del siguiente nivel.</PRF_UniversalAutocrafting.discoveredLetterText>
+  <PRF_MachineLearning.label>máquinas complejas</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Enseña a las máquinas a mejorarse a sí mismas. Es necesario para los ensambladores inteligentes que pueden aprender cualquier receta.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>ensambladores cuánticos adaptativos</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Desbloquea dos nuevos ensambladores adaptativos. Uno es rapidísimo, pero de mala calidad. El otro es lento, pero empieza con mejor calidad.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Información: introducción a los ensambladores</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Has desbloqueado tu primer ensamblador de verdad. Esta máquina universal hace todo lo que saben hacer tus mesas de trabajo. Aprende las recetas con una base de datos de recetas y luego colócala cerca del ensamblador para transferírselas.\nAtención: los ensambladores NO pueden devolver el objeto original. Por eso mods como Mend and Recycle no funcionan con ellos. Los objetos introducidos se consumen.\n\nEste ensamblador tiene habilidad 10, así que SOLO puede hacer recetas que exijan como máximo nivel 10. La siguiente generación es más inteligente y más hábil.\nEste ensamblador trabaja a velocidad fija y, a diferencia de la siguiente generación, no mejora con el tiempo.</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

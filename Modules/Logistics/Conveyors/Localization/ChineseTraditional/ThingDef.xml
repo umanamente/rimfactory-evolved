@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Conveyor_Simple_II.label>快速輸送帶</PRF_Conveyor_Simple_II.label>
-  <PRF_Conveyor_Simple_II.description>改良型輸送帶，速度是標準輸送帶的 {beltSpeed} 倍。可將物品卸入儲存設施、儲存區或空地。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_II.description>輸送帶的升級版，運送速度為普通輸送帶的 {beltSpeed} 倍。作用與普通輸送帶相同，可把物品放到儲存建築、儲存區或空地。\n把輸送帶引到另一條輸送帶的側面即可轉彎，物品會順暢地繼續前進。</PRF_Conveyor_Simple_II.description>
   <PRF_Conveyor_Simple_III.label>高速輸送帶</PRF_Conveyor_Simple_III.label>
-  <PRF_Conveyor_Simple_III.description>先進輸送帶，速度是標準輸送帶的 {beltSpeed} 倍、快速輸送帶的 {fastBeltSpeed} 倍。可將物品卸入儲存設施、儲存區或空地。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Simple_III.description>實現最佳物流的先進輸送帶，速度為普通輸送帶的 {beltSpeed} 倍（上一級的 {fastBeltSpeed} 倍）。作用與普通輸送帶相同，可把物品放到儲存建築、儲存區或空地。\n把輸送帶引到另一條輸送帶的側面即可轉彎，物品會順暢地繼續前進。</PRF_Conveyor_Simple_III.description>
   <PRF_Conveyor_Connector_To_Floor.label>地下輸送帶出口</PRF_Conveyor_Connector_To_Floor.label>
-  <PRF_Conveyor_Connector_To_Floor.description>連接地下和地面輸送帶，讓物品回到地面。若出口沒有接輸送帶，物品會卸到地上。</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_Floor.description>把地下輸送帶連接到地上輸送帶。提供返回地面的出口，如果沒有輸送帶，物品會放到地上。</PRF_Conveyor_Connector_To_Floor.description>
   <PRF_Conveyor_Connector_To_UG.label>地下輸送帶入口</PRF_Conveyor_Connector_To_UG.label>
-  <PRF_Conveyor_Connector_To_UG.description>連接地面輸送帶和地下輸送帶，讓物品進入地下通道。</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Connector_To_UG.description>把地上輸送帶連接到地下輸送帶。這是地下通道的入口。</PRF_Conveyor_Connector_To_UG.description>
   <PRF_Conveyor_Simple_I.label>輸送帶</PRF_Conveyor_Simple_I.label>
-  <PRF_Conveyor_Simple_I.description>工業輸送帶會沿指定方向運送物品，可替代殖民者的搬運工作。末端可把物品卸到儲存設施、儲存區或有空位的地面。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Simple_I.description>工業級輸送帶，沿固定方向把物品運到指定地點。可以自動搬運成品，不必讓殖民者親自動手。它會把物品放到儲存建築或儲存區，到了末端則直接放在地上。它並不聰明，只要有空位，就會把運來的東西從末端推下去。\n把輸送帶引到另一條輸送帶的側面即可轉彎，物品會順暢地繼續前進。</PRF_Conveyor_Simple_I.description>
   <PRF_Conveyor_Splitter_I.label>輸送帶分流器</PRF_Conveyor_Splitter_I.label>
-  <PRF_Conveyor_Splitter_I.description>以簡易 AI 依篩選條件將輸送帶上的物品導向不同方向。未設定篩選時直接分流。設定中的方向代表輸出端，必須啟用才能使用。</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_I.description>匯合駛入的輸送帶，並把貨物送往啟用的輸出。可以為每個輸出設定篩選和優先順序，或在優先順序相同的目的地之間輪流分配。</PRF_Conveyor_Splitter_I.description>
   <PRF_Conveyor_Splitter_UG.label>地下分流器</PRF_Conveyor_Splitter_UG.label>
-  <PRF_Conveyor_Splitter_UG.description>安裝在地下的輸送帶分流器，運作方式與地面分流器相同，但不占地面空間。</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_UG.description>地下的輸送帶分流器。作用與地上分流器相同，只是沒那麼雜亂。</PRF_Conveyor_Splitter_UG.description>
   <PRF_Conveyor_Splitter_Wall.label>牆內分流器</PRF_Conveyor_Splitter_Wall.label>
-  <PRF_Conveyor_Splitter_Wall.description>裝在牆內的輸送帶分流器，可連接地面輸送帶，運作方式與標準分流器相同。</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_Splitter_Wall.description>裝在牆裡的輸送帶分流器。作用與普通分流器相同，與地上輸送帶連接。</PRF_Conveyor_Splitter_Wall.description>
   <PRF_Conveyor_UG_I.label>地下輸送帶</PRF_Conveyor_UG_I.label>
-  <PRF_Conveyor_UG_I.description>在地下通道裡搬運物品。可穿過牆壁、機器和其他輸送帶下方，且不會跟它們連接。\n只有在連接地面輸送帶時才需要入口和出口。</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_UG_I.description>地下輸送帶在地下通道中運送物品，從牆壁、機器和其他輸送帶下方穿過，不與它們連接。\n除非要與普通地上輸送帶相連，否則不需要入口或出口。</PRF_Conveyor_UG_I.description>
   <PRF_Conveyor_Wall_I.label>牆內輸送帶</PRF_Conveyor_Wall_I.label>
-  <PRF_Conveyor_Wall_I.description>物品可以穿牆而過！可橫穿牆壁，也可沿牆內運輸。物品到達末端時，若地面有空位便會卸到地上。</PRF_Conveyor_Wall_I.description></LanguageData>
+  <PRF_Conveyor_Wall_I.description>運送物品，還能穿牆！可以用它穿過牆壁，或讓物品沿牆內移動。物品到達末端後，只要有空位就會放到地上。</PRF_Conveyor_Wall_I.description></LanguageData>

@@ -8,7 +8,7 @@
   <PRF.AutoMachineTool.Male>самцов</PRF.AutoMachineTool.Male>
   <PRF.AutoMachineTool.MustInWall>Устанавливается в стену.</PRF.AutoMachineTool.MustInWall>
   <PRF.AutoMachineTool.None>любого пола</PRF.AutoMachineTool.None>
-  <PRF.AutoMachineTool.PlaceNotAllowed>Автомат нужно ставить на рабочую клетку лицом к верстаку.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlaceNotAllowed>Автомат нужно поставить на рабочую клетку верстака, лицом к нему.</PRF.AutoMachineTool.PlaceNotAllowed>
   <PRF.AutoMachineTool.PlacingSingle>Размещение: {0}.</PRF.AutoMachineTool.PlacingSingle>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Включить ограничение</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
   <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Выберите зону подсчёта. Без выбранной зоны учитываются предметы по всей карте.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
@@ -57,11 +57,9 @@
   <PRF.AutoMachineTool.OutputDirectionSW>Юго-запад</PRF.AutoMachineTool.OutputDirectionSW>
   <PRF.AutoMachineTool.OutputDirectionW>Запад</PRF.AutoMachineTool.OutputDirectionW>
   <PRF.AutoMachineTool.SelectOutputDirectionDesc>Укажите место выдачи продукции. Готовые предметы будут помещены в зону выдачи или в подходящую складскую зону, если она пересекается с зоной выдачи.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
-  <PRFHelp>Информация</PRFHelp>
-  <PRFHelpDesc>Просмотр информации о данном объекте.</PRFHelpDesc>
+  <PRFHelp>Справка</PRFHelp>
+  <PRFHelpDesc>Показать справку об этом устройстве.</PRFHelpDesc>
   <PRFViewOrdo>История Ордо: {0}</PRFViewOrdo>
-  <CultivatorTools_Cultivator_HelpText>Культиватор работает автоматически, если ему дана энергия. Он будет сеять и собирать урожай в растущих зонах и выводить их в соседнюю камеру. Если у вас также установлен мод SeedsPlease, то культиватор требует, чтобы семена были помещены рядом с ним для посева.</CultivatorTools_Cultivator_HelpText>
-  <CargoPlatform_HelpText>Грузовая платформа функционирует, как и любое другое хранилище, но все элементы, помещенные внутрь, перемещаются в среднюю ячейку, что обеспечивает практически неограниченную емкость.\n\nЧтобы предотвратить значительное отставание в сильно загруженных грузовых платформах, показание элемента на вкладке «Предметы» отображает только первые 500 позиций. Однако вы можете искать нужный предмет с помощью панели поиска.\n\nПРИМЕЧАНИЕ: Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</CargoPlatform_HelpText>
   <PRF_UTD_CompProperties_PowerWorkSetting_Range>Радиус: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
   <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Форма области: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
   <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>Форму области можно изменить вручную.</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
@@ -87,18 +85,18 @@
 
   <PRFNoDesc>Нет описания.</PRFNoDesc>
   
-  <PRF_TimeLeftToDisintegrate>Время, оставшееся до дезинтеграции: {0}</PRF_TimeLeftToDisintegrate>
-  <PRF_DisintegrationMessage>{0} распалась.</PRF_DisintegrationMessage>
+  <PRF_TimeLeftToDisintegrate>До распада осталось: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_DisintegrationMessage>Предмет распался: {0}.</PRF_DisintegrationMessage>
   <PRFDepositWithdraw>Сдать/Забрать</PRFDepositWithdraw>
   <PRFDepositWithdrawMode>Режим:</PRFDepositWithdrawMode>
   <PRFDeposit>Сдать</PRFDeposit>
   <PRFWithdraw>Забрать</PRFWithdraw>
   <PRFAmount>Количество</PRFAmount>
-  <PRFInputInvalid>Неправильный ввод.</PRFInputInvalid>
+  <PRFInputInvalid>Неверное значение.</PRFInputInvalid>
   <PRF.Common.OutputToStockpile>Выдача во всю складскую зону</PRF.Common.OutputToStockpile>
   <PRF.Common.OutputToStockpileDesc>Позволяет машине размещать продукцию в любой свободной клетке выбранной складской зоны.</PRF.Common.OutputToStockpileDesc>
   <PRFBlockedBy>Перекрыто: {0}</PRFBlockedBy>
-  <PRFPawnAccessDesc>Доступ для поселенцев</PRFPawnAccessDesc>
+  <PRFPawnAccessDesc>Если включено, поселенцы могут брать предметы из этого хранилища и складывать их в него напрямую. Если выключено, им нужны порты ввода-вывода.</PRFPawnAccessDesc>
   <PRFPawnAccessLabel>Доступ для поселенцев</PRFPawnAccessLabel>
   <PRFSettingsTab>Настройки</PRFSettingsTab>
   <PRF_ChangeColorGizmo>Цвет ({0})</PRF_ChangeColorGizmo>
@@ -117,7 +115,7 @@
   <PRF_SettingsTab_RangeType_CircleRange>Круг</PRF_SettingsTab_RangeType_CircleRange>
   <PRF_SettingsTab_RangeType_FacingRectRange>Прямоугольник перед машиной</PRF_SettingsTab_RangeType_FacingRectRange>
   <PRF_SettingsTab_RangeType_Label>Изменить форму области</PRF_SettingsTab_RangeType_Label>
-  <PRF_SettingsTab_RangeType_RectRange>Квадрат с центром на машине</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_SettingsTab_RangeType_RectRange>Квадрат вокруг машины</PRF_SettingsTab_RangeType_RectRange>
   <PRF_Toggle_ForbidOnPlacement>Запрещать продукцию</PRF_Toggle_ForbidOnPlacement>
   <PRF_Toggle_ForbidOnPlacementDesc>Автоматически запрещает предметы при выдаче.</PRF_Toggle_ForbidOnPlacementDesc>
   <PRF_Warm_White>тёплый белый</PRF_Warm_White>
@@ -131,12 +129,12 @@
   <PRFOutputItems>Выдаваемый предмет</PRFOutputItems>
   <PRF_Default_Tag>{0} (по умолчанию)</PRF_Default_Tag>
 
-  <SearchingForIngredients>Поиск ингридиентов...</SearchingForIngredients>
-  <AdjustDirection_Output>Регулировка направления выхода</AdjustDirection_Output>
+  <SearchingForIngredients>Поиск ингредиентов…</SearchingForIngredients>
+  <AdjustDirection_Output>Направление выдачи</AdjustDirection_Output>
   <AssemblerIdle>Простой</AssemblerIdle>
   
   <!--Mod settings-->
-  <ProjectRimFactoryModName>Проект RimFactory</ProjectRimFactoryModName>
+  <ProjectRimFactoryModName>RimFactory Evolved</ProjectRimFactoryModName>
   <AssemblerNoBills>Ожидает указаний</AssemblerNoBills>
   <PRF_CantCreateStockpile>Нельзя создать зону хранения. Нет свободных клеток.</PRF_CantCreateStockpile>
   <PRF_OutputBufferWarning>Буфер выгрузки заполнен</PRF_OutputBufferWarning>
@@ -165,13 +163,13 @@
   <PRF.Settings.TurnOffDrawStatus.Desc>Скрывает надписи о состоянии над машинами.</PRF.Settings.TurnOffDrawStatus.Desc>
   <PRF.Settings.TurnOffDoEffect.Label>Отключить звуки и анимацию при работе</PRF.Settings.TurnOffDoEffect.Label>
   <PRF.Settings.TurnOffDoEffect.Desc>Отключает рабочие звуки и визуальные эффекты машин, например частицы над ними во время приготовления пищи.</PRF.Settings.TurnOffDoEffect.Desc>
-  <PRF.Settings.recipeDB.Label>Задать радиус базы рецептов</PRF.Settings.recipeDB.Label>
-  <PRF.Settings.recipeDB.Desc>Включите, чтобы задать радиус ползунком справа.</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.recipeDB.Label>Задать радиус передачи рецептов</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>Включите, чтобы задать ползунком справа радиус передачи рецептов для баз данных и сборщиков.</PRF.Settings.recipeDB.Desc>
   <PRF.Settings.StorageMessage>Настройки хранения</PRF.Settings.StorageMessage>
   <PRF.Settings.TurnOffStorageDefault.Label>Отключить стандартные ограничения хранения</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Если включить, ящики и другие хранилища по умолчанию будут принимать любые предметы.</PRF.Settings.TurnOffStorageDefault.Desc>
   <PRF.Settings.TurnOffDsuDestroy.Label>Сохранять предметы при разборке хранилища</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Если включить, при ручной разборке цифрового хранилища предметы из него выпадут на землю.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Если включить, при разборке цифрового, архивного или охлаждаемого хранилища предметы из него выпадут на землю. По умолчанию они уничтожаются.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Задать вместимость цифрового хранилища</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Включите, чтобы задать вместимость ползунком справа.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.OtherMessage>Прочие настройки</PRF.Settings.OtherMessage>
@@ -179,8 +177,8 @@
   <PRF.Settings.TurnOffHelpButton.Desc>Если включить, в нижней панели выбранной машины PRF скрывается кнопка справки.</PRF.Settings.TurnOffHelpButton.Desc>
   <PRF.Settings.TurnOffGrouping.Label>Отключить часть групп в меню строительства</PRF.Settings.TurnOffGrouping.Label>
   <PRF.Settings.TurnOffGrouping.Desc>Некоторые сгруппированные постройки будут показаны отдельными пунктами меню строительства.</PRF.Settings.TurnOffGrouping.Desc>
-  <PRF.Settings.TurnOffFurnacefuel.Label>Отключить расход топлива в печи I уровня</PRF.Settings.TurnOffFurnacefuel.Label>
-  <PRF.Settings.TurnOffFurnacefuel.Desc>Печь I уровня может работать без топлива.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>Отключить расход топлива в промышленной печи</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Промышленная печь работает только на электричестве.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffInfestation.Label>Отключить заражения от добытчиков I и II уровня</PRF.Settings.TurnOffInfestation.Label>
   <PRF.Settings.TurnOffInfestation.Desc>Автоматические добытчики I и II уровня перестают привлекать насекомых.\n\nЭто может повлиять на баланс при использовании большого числа добытчиков.</PRF.Settings.TurnOffInfestation.Desc>
   <PRF.Settings.TurnOffMinerNerf.Label>Разрешить добытчикам добывать любую руду</PRF.Settings.TurnOffMinerNerf.Label>
@@ -380,7 +378,7 @@
 
   <RFE.Signal.Callout>Дополнительный значок над устройством</RFE.Signal.Callout>
   <RFE.Signal.CalloutDesc>Показывать значок вместе со встроенной подсветкой устройства.</RFE.Signal.CalloutDesc>
-  <RFE.Signal.Settings>Предупреждения</RFE.Signal.Settings>
+  <RFE.Signal.Settings>Сигналы</RFE.Signal.Settings>
   <RFE.Signal.SettingsDesc>Настроить индикацию каждой проблемы для этого устройства.</RFE.Signal.SettingsDesc>
   <RFE.Signal.Show>Показывать предупреждения</RFE.Signal.Show>
   <RFE.Signal.Inherited>По умолчанию ({0})</RFE.Signal.Inherited>
@@ -393,10 +391,10 @@
   <RFE.Signal.Mode.Steady>Постоянный</RFE.Signal.Mode.Steady>
   <RFE.Signal.Mode.Pulse>Пульсация</RFE.Signal.Mode.Pulse>
   <RFE.Signal.Name.Ingredients>Нет сырья</RFE.Signal.Name.Ingredients>
-  <RFE.Signal.Name.Output>Заблокирован выход</RFE.Signal.Name.Output>
+  <RFE.Signal.Name.Output>Выход заблокирован</RFE.Signal.Name.Output>
   <RFE.Signal.Name.Full>Полный буфер</RFE.Signal.Name.Full>
   <RFE.Signal.Name.Fuel>Нет топлива</RFE.Signal.Name.Fuel>
-  <RFE.Signal.Name.Supply>Нет топлива / боеприпасов</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Supply>Нет топлива или боеприпасов</RFE.Signal.Name.Supply>
   <RFE.Signal.Name.Seeds>Нет семян</RFE.Signal.Name.Seeds>
   <RFE.Signal.Name.Modules>Нет модулей дронов</RFE.Signal.Name.Modules>
   <RFE.Signal.Name.Bench>Недоступен станок</RFE.Signal.Name.Bench>
@@ -413,21 +411,21 @@
   <RFE.Signal.Group.Furnaces>Печи всех уровней</RFE.Signal.Group.Furnaces>
   <RFE.Signal.Group.Fish>Рыбные фермы</RFE.Signal.Group.Fish>
   <RFE.Signal.Group.SalAssemblers>Сборщики S.A.L.</RFE.Signal.Group.SalAssemblers>
-  <RFE.Signal.Group.SalKitchen>Кухонная приставка S.A.L.</RFE.Signal.Group.SalKitchen>
+  <RFE.Signal.Group.SalKitchen>Автоматическая кухня S.A.L.</RFE.Signal.Group.SalKitchen>
   <RFE.Signal.Group.SalOther>Художественные и добывающие S.A.L.</RFE.Signal.Group.SalOther>
   <RFE.Signal.Group.Manual>Роботизированный стол обработки и шахта</RFE.Signal.Group.Manual>
   <RFE.Signal.Group.Quarry>Шнековые и импульсные буры</RFE.Signal.Group.Quarry>
   <RFE.Signal.Group.Plasma>Плазменный бур</RFE.Signal.Group.Plasma>
-  <RFE.Signal.Group.Animal>Бойни, доилки и стригальные станции</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.Animal>Бойни, станции стрижки и дойки</RFE.Signal.Group.Animal>
   <RFE.Signal.Group.Nano>Нанокультиваторы</RFE.Signal.Group.Nano>
   <RFE.Signal.Group.DroneCultivators>Дроновые культиваторы</RFE.Signal.Group.DroneCultivators>
   <RFE.Signal.Group.Drones>Станции дронов и колонны</RFE.Signal.Group.Drones>
-  <RFE.Signal.Group.Pullers>Манипуляторы всех видов</RFE.Signal.Group.Pullers>
-  <RFE.Signal.Group.Conveyors>Конвейеры и разделители</RFE.Signal.Group.Conveyors>
-  <RFE.Signal.Group.Growzone>Извлекатели зоны выращивания</RFE.Signal.Group.Growzone>
-  <RFE.Signal.Group.HopperSlide>Умные воронки и загрузочные лотки</RFE.Signal.Group.HopperSlide>
-  <RFE.Signal.Group.Ports>Порты ввода-вывода и выталкиватели</RFE.Signal.Group.Ports>
-  <RFE.Signal.Group.Fueler>Заправочная машина</RFE.Signal.Group.Fueler>
+  <RFE.Signal.Group.Pullers>Поворотные руки</RFE.Signal.Group.Pullers>
+  <RFE.Signal.Group.Conveyors>Конвейеры и поворотные столы</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>Извлекатели для зон выращивания</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>Умные бункеры и загрузочные лотки</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>Порты и толкатели ввода-вывода</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Fueler>Заправочный автомат</RFE.Signal.Group.Fueler>
   <RFE.Signal.Shortage>Не хватает сырья</RFE.Signal.Shortage>
   <RFE.Signal.Ingredients>Не хватает сырья. Проверьте зону забора, фильтры и резервы.</RFE.Signal.Ingredients>
   <RFE.Signal.Fuel>Нет подходящего топлива.</RFE.Signal.Fuel>

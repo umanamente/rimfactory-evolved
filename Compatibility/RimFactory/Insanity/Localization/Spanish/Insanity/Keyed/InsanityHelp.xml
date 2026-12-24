@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PaperclipFactory_OrdoText>&lt;b&gt;Archivo de normalización Ordo Historia - OHS 15616 - Un clip utilizado como materia prima para un dispositivo estándar de impresión atómica 3D (OHS 6011)&lt;/b&gt;
-Sección 1.1 - Propiedades físicas
-- Un solo clip debe pesar 1.0 ± 1*10^-8 gramos.
-- Puede fabricarse con cualquier forma de materia, incluida la materia exótica (OHS 11279), como el dalekanium, el unobtainium o el vibranium; no obstante, el producto final debe presentar las propiedades de un metal: flexibilidad, ductilidad y maleabilidad.
-- Los clips deben tener una masa real positiva.
-- Para obtener instrucciones sobre cómo fabricar clips a partir de materia, véase el método Lantz-Foddy (OHS 58281)
-- Los clips deb&lt;color=red&gt;&lt;b&gt;[TRANSMISIÓN INTERRUMPIDA - DETECTADA UNA POSIBLE BRECHA DE SEGURIDAD]&lt;/b&gt;&lt;/color&gt;
-</PaperclipFactory_OrdoText>
-  <PaperclipFactory_HelpText>Produce EMC a partir de la masa combinada de los materiales de entrada. Cada kilogramo genera 250 EMC, redondeado a una unidad entera.</PaperclipFactory_HelpText>
-  <AtomicReconstructor_HelpText>Suministra EMC y energía, luego selecciona el objeto a producir. El coste en EMC por objeto escala con el cuadrado del multiplicador de velocidad. A ×2 velocidad, un objeto cuesta ×4 EMC. Los objetos caros suelen tardar más, y los objetos pesados cuestan más EMC. No se pueden reconstruir objetos que requieran un material específico.</AtomicReconstructor_HelpText>
-  <PRF_EmcPowerGenerator_HelpText>Produce energía a partir de EMC. Ajusta el consumo de combustible por segundo para cambiar la salida de potencia. Tras investigar auto‑mejoramiento, la eficiencia aumenta mientras el generador funciona. Apagarlo o quedarse sin combustible restablece la eficiencia al 100%.</PRF_EmcPowerGenerator_HelpText>
-  <PRFPaperclipDuplicator_HelpText>Almacena y duplica EMC, aumentando el saldo en 5 % por día. Conecta una unidad de almacenamiento para depositar o retirar EMC.\n\nSaldo actual = saldo inicial × 1.05^días transcurridos.</PRFPaperclipDuplicator_HelpText>
+  <PaperclipFactory_OrdoText>&lt;b&gt;Archivos de normalización de la Ordo Historia - OHS 15616 - Clip como materia de entrada para un dispositivo estándar de impresión atómica 3D (OHS 6011)&lt;/b&gt;\nSección 1.1 - Propiedades físicas\n- Un solo clip debe pesar 1,0 ± 1*10^-8 gramos.\n- Puede fabricarse con cualquier forma de materia, incluidas las materias exóticas (OHS 11279) como dalekanio, unobtanio o vibranio. No obstante, el producto final debe tener las propiedades de un metal: flexibilidad, ductilidad y maleabilidad.\n- Los clips deben tener masa real positiva.\n- Para fabricar clips a partir de materia, consulta el método Lantz-Foddy (OHS 58281)\n- Los clips deb&lt;color=red&gt;&lt;b&gt;[TRANSMISIÓN INTERRUMPIDA - DETECTADA POSIBLE VIOLACIÓN DE SEGURIDAD]&lt;/b&gt;&lt;/color&gt;\n</PaperclipFactory_OrdoText>
+  <PaperclipFactory_HelpText>Produce EMC a partir de la masa total de los materiales de entrada. Cada kilogramo da 250 EMC, redondeados a una unidad entera.</PaperclipFactory_HelpText>
+  <AtomicReconstructor_HelpText>Suministra EMC y energía y luego elige el objeto que quieres producir. El coste en EMC de cada objeto crece con el cuadrado del multiplicador de velocidad. A velocidad ×2, un objeto cuesta ×4 EMC. Los objetos caros suelen requerir más tiempo y los pesados, más EMC. No se pueden producir objetos para los que haya que elegir un material.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>Produce energía a partir de EMC. Ajusta el consumo por segundo para cambiar la potencia. Tras investigar la «automejora», la eficiencia crece mientras funciona. Si el generador se apaga o se queda sin combustible, vuelve al 100%.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>Guarda y multiplica el EMC: el saldo crece un 5% al día. Conecta una unidad de almacenamiento para depositar o retirar EMC.\n\nSaldo actual = saldo inicial × 1,05^días transcurridos.</PRFPaperclipDuplicator_HelpText>
 </LanguageData>

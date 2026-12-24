@@ -40,7 +40,7 @@
   <!-- Translators: Placement warning shown when the machine is not oriented toward a workbench or placed in an
        invalid spot; indicates it must face the bench and be positioned correctly. Reference:
        PlaceWorker_AutoMachineTool.cs. -->
-  <PRF.AutoMachineTool.PlaceNotAllowed>AutoMachineTool must face the work table and be placed in the working position.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlaceNotAllowed>The machine must face a workbench and stand on its interaction spot.</PRF.AutoMachineTool.PlaceNotAllowed>
 
   <!-- Translators: Inspect line for an active work cycle. {0} is work already completed, {1} is total required
        work, {2} is progress percentage. Keep the compact progress format. Reference: Building_Base.cs. -->
@@ -354,7 +354,7 @@
   <!-- Translators: Inspection string showing remaining time before an unstable item disintegrates, displayed on
        the item's info panel. Format arguments: {0} = time remaining until disintegration. Reference:
        CompUnstable.cs. -->
-  <PRF_TimeLeftToDisintegrate>Time left until disintegrate: {0}</PRF_TimeLeftToDisintegrate>
+  <PRF_TimeLeftToDisintegrate>Time left until disintegration: {0}</PRF_TimeLeftToDisintegrate>
   <!-- Translators: Message broadcast when an unstable item has fully disintegrated; includes the item's name.
        Format arguments: {0} = entity that has disintegrated. Reference: CompUnstable.cs. -->
   <PRF_DisintegrationMessage>{0} has disintegrated.</PRF_DisintegrationMessage>
@@ -382,9 +382,9 @@
   <!-- Translators: Button label that toggles whether pawns can access a storage area. Reference:
        PawnAccessCommand.cs. -->
   <PRFPawnAccessLabel>Pawn access</PRFPawnAccessLabel>
-  <!-- Translators: Tooltip describing the pawn‑access toggle; identical to 292 but for clarity. Reference:
-       PawnAccessCommand.cs. -->
-  <PRFPawnAccessDesc>Pawn access</PRFPawnAccessDesc>
+  <!-- Translators: Tooltip of the Pawn access toggle on storage units. It explains what the on and off states
+       do. Reference: PawnAccessCommand.cs. -->
+  <PRFPawnAccessDesc>When on, colonists can pick up and drop off items directly at this unit. When off, they have to use I/O ports.</PRFPawnAccessDesc>
   <!--Lamp colors-->
   <!-- Translators: Gizmo label showing the current color of a light or glow, with {0} replaced by the color
        name. Format arguments: {0} = color name. Reference: CompGlower_ColorPick_Etc.cs. -->
@@ -392,8 +392,9 @@
   <!-- Translators: Localized name for the warm white light color used in color pickers. Reference:
        CompGlower_ColorPick_Etc.cs, Buildings_Cultivators.xml. -->
   <PRF_Warm_White>warm white</PRF_Warm_White>
-  <!-- Translators: Localized name for cold white light color (unused in provided refs). -->
-  <PRF_Cool_White>cold white</PRF_Cool_White>
+  <!-- Translators: Name of the cool white light color, the opposite of warm white (unused in provided refs).
+       -->
+  <PRF_Cool_White>cool white</PRF_Cool_White>
   <!-- Translators: Localized name for red light color. -->
   <PRF_Red>red</PRF_Red>
   <!-- Translators: Localized name for blue light color. -->
@@ -424,18 +425,18 @@
   <AssemblerIdle>Idle</AssemblerIdle>
   <!-- Translators: Status text shown when the assembler has no active bills to process, indicating it is waiting
        for new instructions. Reference: Building_ProgrammableAssembler.cs. -->
-  <AssemblerNoBills>Awaiting Instructions</AssemblerNoBills>
+  <AssemblerNoBills>Awaiting instructions</AssemblerNoBills>
   <!-- Translators: Label indicating the assembler is turned off; appears when power is disabled or flicker
        switch is off. Reference: Building_ProgrammableAssembler.cs. -->
-  <SwitchedOff>Turned Off</SwitchedOff>
+  <SwitchedOff>Turned off</SwitchedOff>
   <!-- Translators: Message shown when a programmable assembler cannot create a stockpile due to lack of free
        cells. Reference: Building_ProgrammableAssembler.cs. -->
-  <PRF_CantCreateStockpile>Can't create Stockpile (No free Cells).</PRF_CantCreateStockpile>
+  <PRF_CantCreateStockpile>Can't create stockpile (no free cells).</PRF_CantCreateStockpile>
 
   <!--Mod settings-->
-  <!-- Translators: Mod name displayed in settings and other UI elements, translated as "Project RimFactory".
-       Reference: ProjectRimFactory_ModComponent.cs. -->
-  <ProjectRimFactoryModName>Project RimFactory</ProjectRimFactoryModName>
+  <!-- Translators: Name of this mod in the list of mod settings. Keep it unchanged. Reference:
+       ProjectRimFactory_ModComponent.cs. -->
+  <ProjectRimFactoryModName>RimFactory Evolved</ProjectRimFactoryModName>
 
   <!-- Translators: Global RimFactory mod options window. Headings, checkboxes, explanatory hover tips. Lite
        refers to limited-feature mode/edition. Avoid lengthy checkbox labels. -->
@@ -482,7 +483,7 @@
   <PRF.Common.ForbidOnPlacingDefault>Forbid items on placement</PRF.Common.ForbidOnPlacingDefault>
   <!-- Translators: Description of the ForbidOnPlacingDefault setting: when true, machine outputs are
        automatically forbidden as soon as they are placed. Reference: ITab_ProductionSettings.cs. -->
-  <PRF.Common.ForbidOnPlacingDefaultDesc>When enabled machine products will be automatically forbidden on placement.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>When enabled, machine products will be automatically forbidden on placement.</PRF.Common.ForbidOnPlacingDefaultDesc>
 
   <!-- Translators: Prompt asking if the player wants to restart RimWorld to apply changed settings; appears in
        the mod component dialog. Reference: ProjectRimFactory_ModComponent.cs. -->
@@ -537,22 +538,23 @@
        manually set. -->
   <PRF.Settings.TurnOffStorageDefault.Desc>Enable this to let crates and other storage buildings accept any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <!-- Translators: Checkbox keeping stored items when a digital storage unit (DSU) is manually deconstructed. -->
-  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing the DSU</PRF.Settings.TurnOffDsuDestroy.Label>
-  <!-- Translators: Tooltip indicating that deconstructing the DSU will drop its contents instead of discarding
-       them. -->
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you manually deconstruct the digital storage unit.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <!-- Translators: Checkbox keeping stored items when a digital, archival or refrigerated storage unit is
+       deconstructed. -->
+  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing storage units</PRF.Settings.TurnOffDsuDestroy.Label>
+  <!-- Translators: Tooltip of the checkbox above. Without this option, deconstructing the storage unit
+       destroys its contents. -->
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you deconstruct a digital, archival or refrigerated storage unit. By default, they are destroyed.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <!-- Translators: Checkbox enabling an override slider for DSU storage limits on the right side of the UI. -->
   <PRF.Settings.DsuLimit.Label>Override DSU storage limit</PRF.Settings.DsuLimit.Label>
   <!-- Translators: Tooltip noting that checking this reveals the DSU limit adjustment slider. -->
   <PRF.Settings.DsuLimit.Desc>Check this to enable the override slider on the right.</PRF.Settings.DsuLimit.Desc>
 
-  <!-- Translators: Checkbox enabling an override slider for the recipe database range on the right side of the
-       UI. -->
-  <PRF.Settings.recipeDB.Label>Override range for recipe database</PRF.Settings.recipeDB.Label>
-  <!-- Translators: Tooltip stating that activating this shows the recipe database range slider. -->
-  <PRF.Settings.recipeDB.Desc>Check this to enable the override slider on the right.</PRF.Settings.recipeDB.Desc>
+  <!-- Translators: Checkbox enabling an override slider for the recipe range of the recipe database and all
+       assemblers. -->
+  <PRF.Settings.recipeDB.Label>Override recipe range</PRF.Settings.recipeDB.Label>
+  <!-- Translators: Tooltip of the checkbox above. The slider is on the right side of the same row. -->
+  <PRF.Settings.recipeDB.Desc>Check this to set the recipe range of databases and assemblers with the slider on the right.</PRF.Settings.recipeDB.Desc>
 
   <!-- Translators: Checkbox disabling infestation visuals for tier 1 and 2 automated miners. -->
   <PRF.Settings.TurnOffInfestation.Label>Disable infestation for T1/T2 miners</PRF.Settings.TurnOffInfestation.Label>
@@ -571,10 +573,11 @@
        enabled. -->
   <PRF.Settings.TurnOffGrouping.Desc>Limited effects right now, but it makes a few of the grouped-up architect menu items unstack into separate entries.</PRF.Settings.TurnOffGrouping.Desc>
 
-  <!-- Translators: Checkbox removing fuel consumption for tier 1 furnaces, making them free to use. -->
-  <PRF.Settings.TurnOffFurnacefuel.Label>Disable fuel use on T1 furnace</PRF.Settings.TurnOffFurnacefuel.Label>
-  <!-- Translators: Tooltip confirming that tier 1 furnaces no longer require fuel after this setting is applied. -->
-  <PRF.Settings.TurnOffFurnacefuel.Desc>Makes the tier 1 furnace free to use.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <!-- Translators: Checkbox removing the fuel consumption of the industrial furnace. Use the building name
+       from ThingDef PRF_FurnaceII. -->
+  <PRF.Settings.TurnOffFurnacefuel.Label>Disable fuel use on the industrial furnace</PRF.Settings.TurnOffFurnacefuel.Label>
+  <!-- Translators: Tooltip of the checkbox above. The furnace still needs electricity. -->
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Lets the industrial furnace run on electricity alone.</PRF.Settings.TurnOffFurnacefuel.Desc>
 
   <!-- Translators: Checkbox disabling the natural generation of coal in the game world. -->
   <PRF.Settings.TurnOffCoalGen.Label>Disable natural coal generation</PRF.Settings.TurnOffCoalGen.Label>
@@ -1226,16 +1229,16 @@
   <RFE.Signal.Group.Plasma>Plasma drill</RFE.Signal.Group.Plasma>
   <!-- Translators: Overlay label representing slaughterhouses and animal harvesters. -->
   <RFE.Signal.Group.Animal>Slaughterhouses and animal harvesters</RFE.Signal.Group.Animal>
-  <!-- Translators: Signal group name shown on the overlay for nanocultivators. -->
-  <RFE.Signal.Group.Nano>Nanocultivators</RFE.Signal.Group.Nano>
+  <!-- Translators: Signal group name shown in the status matrix for nano cultivators. -->
+  <RFE.Signal.Group.Nano>Nano cultivators</RFE.Signal.Group.Nano>
   <!-- Translators: Status overlay signal group indicating drone cultivator structures. -->
   <RFE.Signal.Group.DroneCultivators>Drone cultivators</RFE.Signal.Group.DroneCultivators>
   <!-- Translators: Group name displayed on the overlay for drone stations and columns. -->
   <RFE.Signal.Group.Drones>Drone stations and columns</RFE.Signal.Group.Drones>
   <!-- Translators: Overlay signal group used to represent transfer arms of all types. -->
   <RFE.Signal.Group.Pullers>Transfer arms, all types</RFE.Signal.Group.Pullers>
-  <!-- Translators: Signal group label shown in the status matrix for conveyors and splitters. -->
-  <RFE.Signal.Group.Conveyors>Conveyors and splitters</RFE.Signal.Group.Conveyors>
+  <!-- Translators: Signal group label shown in the status matrix for conveyors and conveyor turntables. -->
+  <RFE.Signal.Group.Conveyors>Conveyors and turntables</RFE.Signal.Group.Conveyors>
   <!-- Translators: Status overlay signal group identifying growzone puller units. -->
   <RFE.Signal.Group.Growzone>Growzone puller</RFE.Signal.Group.Growzone>
   <!-- Translators: Overlay signal group representing smart hoppers and chutes. -->
@@ -1243,9 +1246,8 @@
   <!-- Translators: I/O ports and pushers – used in the machine status overlay to indicate input/output
        connectivity. -->
   <RFE.Signal.Group.Ports>I/O ports and pushers</RFE.Signal.Group.Ports>
-  <!-- Translators: Fueling machine – indicates a machine that requires fuel; appears in status tooltip when fuel
-       is missing. -->
-  <RFE.Signal.Group.Fueler>Fueling machine</RFE.Signal.Group.Fueler>
+  <!-- Translators: Signal group label for the fueling dispenser, a machine that refuels other buildings. -->
+  <RFE.Signal.Group.Fueler>Fueling dispenser</RFE.Signal.Group.Fueler>
   <!-- Translators: Not enough ingredients – shown when a programmable assembler cannot find required items;
        referenced in code that builds the failure message. Reference: Building_ProgrammableAssembler.cs. -->
   <RFE.Signal.Shortage>Not enough ingredients</RFE.Signal.Shortage>

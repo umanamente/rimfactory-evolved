@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DeepQuarry_mkI_HelpText>Tuottaa satunnaisen raaka-aineen noin 8 tunnin välein. Tavalliset raaka-aineet ovat todennäköisimpiä. Saattaa houkutella hyönteisparvia.</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkII_HelpText>Tuottaa satunnaisen raaka-aineen noin 3 tunnin välein. Tavalliset raaka-aineet ovat todennäköisimpiä. Saattaa houkutella hyönteisparvia.</PRF_DeepQuarry_mkII_HelpText>
-  <PRF_DeepQuarry_mkIII_HelpText>Tason 3 pulssipora Mk.II tuottaa automaattisesti satunnaisia raaka-aineita säännöllisin väliajoin. Se ei kuitenkaan tuota kivilohkareita eikä aiheuta hyönteisparvien hyökkäyksiä, joten arvokkaiden materiaalien saanto on huomattavasti suurempi.\n\nLisämateriaaleja lisäävät modit huomioidaan automaattisesti, mutta modin lisäämiä kivilohkareita ei voida tunnistaa varmasti. Jos tämä pora tuottaa kivilohkareita, kyseinen modi tarvitsee yhteensopivuuskorjauksen.</PRF_DeepQuarry_mkIII_HelpText>
-  <DeepQuarry_TotalSoFar>Kaikkiaan kaivettu kiviä: {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <PRF_DeepQuarry_mkI_HelpText>Louhii satunnaisia resursseja. Tuotantoväli: noin {period}. Tavalliset resurssit ovat todennäköisempiä. Voi aiheuttaa loishyökkäyksen.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Louhii satunnaisia resursseja. Tuotantoväli: noin {period}. Tavalliset resurssit ovat todennäköisempiä. Voi aiheuttaa loishyökkäyksen.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>Tason 3 pulssipora Mk.II louhii säännöllisesti satunnaisia resursseja mutta ei kivilohkareita, eikä aiheuta loishyökkäyksiä. Siksi se tuottaa paljon enemmän arvokasta materiaalia.\n\nMuiden modien materiaalit ovat mukana automaattisesti. Emme kuitenkaan voi tietää, lisääkö jokin modi uusia kivilohkareita. Jos pora louhii niitä, kyseinen modi tarvitsee lisäkorjauksen.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Louhittu yhteensä: {0}</DeepQuarry_TotalSoFar></LanguageData>

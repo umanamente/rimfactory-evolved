@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MineShaft.label>túnel minero</PRF_MineShaft.label>
-  <PRF_MineShaft.description>Una entrada temprana a un túnel minero que te permite asignar trabajos de minería a un personaje; el personaje irá a la montaña y extraerá lo que desees. También tiene una pequeña probabilidad de encontrar objetos raros/ruido durante su operación.\nDebe colocarse en una pared montañosa para operar.</PRF_MineShaft.description>
+  <PRF_MineShaft.label>pozo minero</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Un pozo minero primitivo. Elige un recurso y un colono lo extraerá de la montaña. A veces encuentra rarezas o chatarra.\nDebe construirse en una pared de roca.</PRF_MineShaft.description>
 </LanguageData>

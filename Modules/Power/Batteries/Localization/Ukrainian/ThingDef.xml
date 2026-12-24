@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery.label>акумулятор 4 кВт·д</PRF_4k_Battery.label>
-  <PRF_4k_Battery.description>Внутрішній акумулятор, що займає одну клітинку. Зберігає {efficiency} енергії, що надходить під час зарядки.</PRF_4k_Battery.description>
-  <PRF_16k_Battery.label>акумулятор 16 кВт·д</PRF_16k_Battery.label>
-  <PRF_16k_Battery.description>Двоклітинний резерв для коротких відключень живлення. Під час зарядки зберігає {efficiency} енергії, що надходить. Встановіть його під дахом.</PRF_16k_Battery.description>
-  <PRF_64k_Battery.label>акумулятор 64 кВт·д</PRF_64k_Battery.label>
-  <PRF_64k_Battery.description>Затиснутий чотириклітинний акумулятор для зовнішніх мереж. Під час зарядки зберігає {efficiency} енергії, що надходить, і все одно може розпастися.</PRF_64k_Battery.description>
-  <PRF_256k_Battery.label>акумулятор 256 кВт·д</PRF_256k_Battery.label>
-  <PRF_256k_Battery.description>Влагостійкий резерв для великих фабрик. Заряджається без втрат конверсії і не містить частин, що піддаються поломці.</PRF_256k_Battery.description>
+  <PRF_4k_Battery.label>акумулятор на 4 кВт·доби</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Акумулятор для приміщень, який займає одну клітинку. Зберігає {efficiency} отриманої енергії.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>акумулятор на 16 кВт·діб</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Резерв на дві клітинки для коротких вимкнень. Зберігає {efficiency} отриманої енергії. Будується під дахом.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>акумулятор на 64 кВт·доби</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Герметичний акумулятор на чотири клітинки для мереж просто неба. Зберігає {efficiency} отриманої енергії, але може зламатися.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>акумулятор на 256 кВт·діб</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Стійкий до негоди резерв для великих фабрик. Заряджається без втрат і не має деталей, які ламаються.</PRF_256k_Battery.description>
 </LanguageData>

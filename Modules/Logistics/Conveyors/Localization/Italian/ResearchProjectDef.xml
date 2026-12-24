@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BeltsI.label>reti di nastro trasportatore base</PRF_BeltsI.label>
-  <PRF_BeltsI.description>Il movimento continuo delle risorse grezze e dei prodotti finiti all'interno di una fabbrica è noioso ma fondamentale. Comprendere le basi delle reti di nastro trasportatore è molto importante per soddisfare le esigenze produttive e determinare i tassi di produzione.</PRF_BeltsI.description>
-  <PRF_BeltsII.label>sistemi di separazione base</PRF_BeltsII.label>
-  <PRF_BeltsII.description>Direzionare gli oggetti verso l'area corretta della fabbrica semplificherà e diversificherà il layout. \nSblocca: estrattore semplice, estrattore zona crescita e deviatore di nastro per nastri normali.</PRF_BeltsII.description>
-  <PRF_BeltsIII.label>sistemi di separazione avanzati</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>Implementazioni logistiche sofisticate consentono una separazione avanzata degli oggetti. \nSblocca: nastri a parete e sotterranei, deviatore, hopper intelligenti, oltre a estrattori Mk.II, angolari e a parete.</PRF_BeltsIII.description>
+  <PRF_BeltsI.label>sistemi di nastri di base</PRF_BeltsI.label>
+  <PRF_BeltsI.description>Portare di continuo materie prime e prodotti in giro per la fabbrica è faticoso, ma necessario. Le reti di nastri se ne occupano e danno il ritmo alla produzione.</PRF_BeltsI.description>
+  <PRF_BeltsII.label>sistemi di smistamento di base</PRF_BeltsII.label>
+  <PRF_BeltsII.description>Portare ogni oggetto al posto giusto rende la fabbrica più ordinata e varia.\nSblocca: piattaforma girevole, braccio di trasferimento Mk.I, raccoglitore di zona agricola e nastro rapido.</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>sistemi di smistamento avanzati</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>Una logistica raffinata permette uno smistamento impegnativo.\nSblocca: nastro express, piattaforme girevoli sotterranea e a parete, tramoggia intelligente e bracci di trasferimento Mk.II normale, angolato e a parete.</PRF_BeltsIII.description>
 </LanguageData>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ConcreteYellow.label>Keltainen betoni</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.label>keltainen betoni</PRF_ConcreteYellow.label>
   <PRF_ConcreteYellow.description>Jatkuva, värjätyn betonin lattia. Käytä eri värejä työalueiden ja kulkureittien merkitsemiseen.</PRF_ConcreteYellow.description>
-  <PRF_ConcreteBlack.label>Musta betoni</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.label>musta betoni</PRF_ConcreteBlack.label>
   <PRF_ConcreteBlack.description>Jatkuva, värjätyn betonin lattia. Käytä eri värejä työalueiden ja kulkureittien merkitsemiseen.</PRF_ConcreteBlack.description>
-  <PRF_ConcreteDarkGrey.label>Tummanharma betoni</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.label>tummanharmaa betoni</PRF_ConcreteDarkGrey.label>
   <PRF_ConcreteDarkGrey.description>Jatkuva, värjätyn betonin lattia. Käytä eri värejä työalueiden ja kulkureittien merkitsemiseen.</PRF_ConcreteDarkGrey.description>
-  <PRF_ConcreteWhite.label>Valkoinen betoni</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.label>valkoinen betoni</PRF_ConcreteWhite.label>
   <PRF_ConcreteWhite.description>Jatkuva, värjätyn betonin lattia. Käytä eri värejä työalueiden ja kulkureittien merkitsemiseen.</PRF_ConcreteWhite.description>
-  <PRF_StripedTileRight.label>Viivattu laatta (oikea)</PRF_StripedTileRight.label>
-  <PRF_StripedTileRight.description>Teräslattia, jossa keltaiset viivat nousevat oikealle. Yhdistä vastakkaiseen kallioon kulman merkitsemiseksi.</PRF_StripedTileRight.description>
-  <PRF_StripedTileLeft.label>Viivattu laatta (vasen)</PRF_StripedTileLeft.label>
-  <PRF_StripedTileLeft.description>Teräslattia, jossa keltaiset viivat nousevat vasemmalle. Yhdistä vastakkaiseen kallioon kulman merkitsemiseksi.</PRF_StripedTileLeft.description>
+  <PRF_StripedTileRight.label>raidallinen laatta (oikea)</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Teräslattia, jonka keltaiset raidat nousevat oikealle. Yhdistä vastakkaiseen suuntaan kulkeviin raitoihin, niin voit merkitä kulman.</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>raidallinen laatta (vasen)</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Teräslattia, jonka keltaiset raidat nousevat vasemmalle. Yhdistä vastakkaiseen suuntaan kulkeviin raitoihin, niin voit merkitä kulman.</PRF_StripedTileLeft.description>
 </LanguageData>

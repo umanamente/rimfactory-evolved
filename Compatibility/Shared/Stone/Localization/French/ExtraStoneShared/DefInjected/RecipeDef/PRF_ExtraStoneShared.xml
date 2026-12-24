@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Excavate_Anorthosite.label>extraire de l’anorthosite</PRF_Excavate_Anorthosite.label>
-  <PRF_Excavate_Anorthosite.description>Extraction de l’anorthosite.</PRF_Excavate_Anorthosite.description>
-  <PRF_Excavate_Anorthosite.jobString>Extraction de l’anorthosite.</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Anorthosite.label>extraire de l'anorthosite</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>Extraction de l'anorthosite.</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>Extraction de l'anorthosite.</PRF_Excavate_Anorthosite.jobString>
   <PRF_Excavate_Basalt.label>extraire du basalte</PRF_Excavate_Basalt.label>
   <PRF_Excavate_Basalt.description>Extraction du basalte.</PRF_Excavate_Basalt.description>
   <PRF_Excavate_Basalt.jobString>Extraction du basalte.</PRF_Excavate_Basalt.jobString>
@@ -33,9 +33,9 @@
   <PRF_Excavate_Monzonite.label>extraire de la monzonite</PRF_Excavate_Monzonite.label>
   <PRF_Excavate_Monzonite.description>Extraction de la monzonite.</PRF_Excavate_Monzonite.description>
   <PRF_Excavate_Monzonite.jobString>Extraction de la monzonite.</PRF_Excavate_Monzonite.jobString>
-  <PRF_Excavate_Obsidian.label>extraire de l’obsidienne</PRF_Excavate_Obsidian.label>
-  <PRF_Excavate_Obsidian.description>Extraction de l’obsidienne.</PRF_Excavate_Obsidian.description>
-  <PRF_Excavate_Obsidian.jobString>Extraction de l’obsidienne.</PRF_Excavate_Obsidian.jobString>
+  <PRF_Excavate_Obsidian.label>extraire de l'obsidienne</PRF_Excavate_Obsidian.label>
+  <PRF_Excavate_Obsidian.description>Extraction de l'obsidienne.</PRF_Excavate_Obsidian.description>
+  <PRF_Excavate_Obsidian.jobString>Extraction de l'obsidienne.</PRF_Excavate_Obsidian.jobString>
   <PRF_Excavate_Rhyolite.label>extraire de la rhyolite</PRF_Excavate_Rhyolite.label>
   <PRF_Excavate_Rhyolite.description>Extraction de la rhyolite.</PRF_Excavate_Rhyolite.description>
   <PRF_Excavate_Rhyolite.jobString>Extraction de la rhyolite.</PRF_Excavate_Rhyolite.jobString>

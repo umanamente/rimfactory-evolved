@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfPrepper_HelpText>Bancada automática de preparo de alimentos. Forneça ingredientes para produzir na célula de saída selecionada.</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>Processa cadáveres em carne, couro e outros subprodutos. A máquina coloca um produto por vez. Libere a célula de saída para evitar bloqueios.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>Uma mesa automática para processar alimentos. Forneça os ingredientes e ela deixará os produtos na célula de saída escolhida.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>Esta máquina de aparência perigosa transforma animais mortos em carne, couro e outros subprodutos. Esvazie rápido a célula de saída para evitar entupimentos: ela só pode deixar um produto por vez, e quase todos os animais rendem pelo menos dois.</PRF_MeatGrinder_HelpText></LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Crates.label>Holzlagersäcke</PRF_Crates.label>
-  <PRF_Crates.description>Rudimentäre Aufbewahrungsboxen ermöglichen es, viele Stapel von Gegenständen organisiert und platzsparend zu lagern.</PRF_Crates.description>
-  <PRF_SteelCrates.label>Stahl-Lagersäcke</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Stärkere Materialien erhöhen die Lagerkapazität.</PRF_SteelCrates.description></LanguageData>
+  <PRF_Crates.label>Holzkisten</PRF_Crates.label>
+  <PRF_Crates.description>Einfache Kisten halten viele Stapel ordentlich und platzsparend zusammen.</PRF_Crates.description>
+  <PRF_SteelCrates.label>Stahlkisten</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Festeres Material erhöht die Lagerkapazität.</PRF_SteelCrates.description></LanguageData>

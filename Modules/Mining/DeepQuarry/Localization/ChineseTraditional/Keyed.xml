@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkII_HelpText>平均每 3 小時產出一種隨機資源。常見資源更容易出現，可能引來蟲族。</PRF_DeepQuarry_mkII_HelpText>
-  <PRF_DeepQuarry_mkI_HelpText>平均每 8 小時產出一種隨機資源。常見資源更容易出現，可能引來蟲族。</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkIII_HelpText>定期產出隨機稀有礦物，不會產出普通巖塊或引來蟲族。新增礦物也可產出，如出現模群組添加的巖塊，可能需要相容補丁。</PRF_DeepQuarry_mkIII_HelpText>
-  <DeepQuarry_TotalSoFar>迄今為止開採的岩石總數： {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <PRF_DeepQuarry_mkII_HelpText>大約每 {period} 產出一種隨機資源。常見資源的機率更高。可能引發蟲災。</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>大約每 {period} 產出一種隨機資源。常見資源的機率更高。可能引發蟲災。</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>3 級脈衝鑽機 Mk.II 會定期自動產出隨機資源，但不會產出石塊，也不會引發蟲災，因此貴重材料的收益高得多。\n\n會自動加入模組新增的材料，但無法識別模組是否也新增了石塊。如果這台鑽機產出了石塊，就需要為該模組製作補丁。</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>已開採物品總數：{0}</DeepQuarry_TotalSoFar></LanguageData>

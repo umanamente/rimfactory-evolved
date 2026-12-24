@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_T1_Aquaculture.label>cría de peces de agua dulce</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Máquina automática que pesca en agua dulce. Para usarla, simplemente inserta una orden y la máquina realizará su tarea.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>cría de peces de agua salada</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Máquina automática que pesca en agua salada. Para usarla, simplemente inserta una orden y la máquina realizará su tarea.</PRF_T2_Aquaculture.description>
+  <PRF_T1_Aquaculture.label>piscifactoría de agua dulce</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Una instalación automática para criar peces de agua dulce. Basta con agregar un proyecto para ponerla en marcha.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>piscifactoría marina</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Una instalación automática para criar peces de mar. Basta con agregar un proyecto para ponerla en marcha.</PRF_T2_Aquaculture.description>
   <PRF_FishFood.label>alimento para peces</PRF_FishFood.label>
-  <PRF_FishFood.description>Alimentación animal hecha con carne y plantas, usada para alimentar peces en tanques. Los humanoides no deben comerla.</PRF_FishFood.description>
+  <PRF_FishFood.description>Una mezcla de carne y plantas para los peces de los tanques. Mejor que los humanos no la coman.</PRF_FishFood.description>
 </LanguageData>

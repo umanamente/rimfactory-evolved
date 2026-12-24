@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_BeltsI.label>Correias transportadoras</PRF_BeltsI.label>
-    <PRF_BeltsI.description>Primeiro conjunto de correias transportadoras, para fazer as primeiras automatizações</PRF_BeltsI.description>
+    <PRF_BeltsI.label>sistemas de esteiras básicos</PRF_BeltsI.label>
+    <PRF_BeltsI.description>Levar matérias-primas e produtos pela fábrica sem parar é cansativo, mas necessário. As redes de esteiras cuidam disso e ditam o ritmo da produção.</PRF_BeltsI.description>
 
-    <PRF_BeltsII.label>Divisores e extratores básicos</PRF_BeltsII.label>
-    <PRF_BeltsII.description>Extratores e divisores básicos para melhorar ainda mais sua automação</PRF_BeltsII.description>
+    <PRF_BeltsII.label>sistemas de triagem básicos</PRF_BeltsII.label>
+    <PRF_BeltsII.description>Levar cada item ao seu lugar deixa a fábrica mais organizada e variada.\nDesbloqueia: mesa giratória, braço de transferência Mk.I, coletor de zona de cultivo e esteira transportadora rápida.</PRF_BeltsII.description>
 
-    <PRF_BeltsIII.label>sistemas avançados de triagem</PRF_BeltsIII.label>
-    <PRF_BeltsIII.description>A logística avançada permite uma triagem mais sofisticada.\nDesbloqueia esteiras de parede e subterrâneas, divisores, funis inteligentes e extratores Mk.II, angulares e de parede.</PRF_BeltsIII.description>
+    <PRF_BeltsIII.label>sistemas de triagem avançados</PRF_BeltsIII.label>
+    <PRF_BeltsIII.description>Uma logística refinada permite uma triagem exigente.\nDesbloqueia: esteira transportadora expressa, mesas giratórias subterrânea e de parede, funil inteligente e braços de transferência Mk.II normal, angular e de parede.</PRF_BeltsIII.description>
 </LanguageData>

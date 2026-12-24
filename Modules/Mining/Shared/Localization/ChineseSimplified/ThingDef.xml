@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_BillTypeMiner_I.label>深矿机（大）</PRF_BillTypeMiner_I.label>
-  <PRF_BillTypeMiner_I.description>利用最新的间隔技术，自动采矿比以往任何时候都更精确，现在可以调整要开采的矿石，甚至可以平衡速度的功率</PRF_BillTypeMiner_I.description></LanguageData>
+  <PRF_BillTypeMiner_I.label>等离子钻机</PRF_BillTypeMiner_I.label>
+  <PRF_BillTypeMiner_I.description>极其先进的太空科技让自动采矿空前精准：现在可以设定开采哪种矿石，还能用更多电力换取速度。钻机会开采选定的主要矿石，偶尔还能额外获得稀有矿石和废料。</PRF_BillTypeMiner_I.description></LanguageData>

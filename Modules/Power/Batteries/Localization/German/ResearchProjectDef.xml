@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_EnhancedBatteries.label>Kompakte Stromspeicher</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>Ein 4 kW·t Reserve in eine einzelne Zelle einbauen. Die Batterie benötigt einen Dach, um die Verdrahtung vor Regen zu schützen.</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>Verbundene Stromzellen</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>Verbinde zwei Zellen in einem Gehäuse, um eine 16 kW·t Batterie zu bauen. Halte die Installation trocken.</PRF_LargeBatteries.description>
+  <PRF_EnhancedBatteries.description>Bringe 4 kWd in einer einzigen Zelle unter. Die Batterie braucht ein Dach, damit die Kabel nicht nass werden.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>Verbundene Batteriezellen</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Verbinde zwei Zellen in einem Gehäuse zu einer Batterie mit 16 kWd. Halte sie trocken.</PRF_LargeBatteries.description>
   <PRF_VeryLargeBatteries.label>Versiegelte Batteriebänke</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>Baue wetterfeste Batterien mit Kapazitäten von 64 und 256 kW·t. Verbesserte Ladeschaltungen reduzieren den Energieverlust beim Laden.</PRF_VeryLargeBatteries.description>
+  <PRF_VeryLargeBatteries.description>Baue wetterfeste Batterien mit 64 und 256 kWd. Bessere Ladeschaltungen verringern den Energieverlust.</PRF_VeryLargeBatteries.description>
 </LanguageData>

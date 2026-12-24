@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RefinePlasteel.label>Випрацювати пласталь</PRF_RefinePlasteel.label>
-  <PRF_RefinePlasteel.description>Випрацюйте пласталь з хімпаливу та сталі.</PRF_RefinePlasteel.description>
-  <PRF_RefinePlasteel.jobString>Випрацькування пласталі.</PRF_RefinePlasteel.jobString>
+  <PRF_RefinePlasteel.label>виготовити пласталь</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Виготовити пласталь із хімпалива й сталі.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Виготовляє пласталь.</PRF_RefinePlasteel.jobString>
 </LanguageData>

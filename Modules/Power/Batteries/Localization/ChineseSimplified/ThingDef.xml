@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- <PaperclipFactory.label>回形针工厂</PaperclipFactory.label>
-  <PaperclipFactory.description>能够将金属、植物、尸体等任何原材料转换为回形针的机器。</PaperclipFactory.description>
+  <!-- <PaperclipFactory.label>能量凝聚器</PaperclipFactory.label>
+  <PaperclipFactory.description>能从任何原材料中提取 EMC 的机器，无论是金属、植物还是尸体。</PaperclipFactory.description>
   <PaperclipFactory_Blueprint.label>回形针工厂（蓝图）</PaperclipFactory_Blueprint.label>
   <PaperclipFactory_Blueprint_Install.label>回形针工厂（蓝图）</PaperclipFactory_Blueprint_Install.label>
   <PaperclipFactory_Frame.label>回形针工厂（建造中）</PaperclipFactory_Frame.label>
   <PaperclipFactory_Frame.description>能够将金属、植物、尸体等任何原材料转换为回形针的机器。</PaperclipFactory_Frame.description>
 
   <PRF_FuelingMachine.label>自动装填机</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>小型机械框架上附带一个机械臂，可以自动为它正前方的建筑添加消耗品。</PRF_FuelingMachine.description>
+  <PRF_FuelingMachine.description>简单的装填机，可为发电机、火盆、迫击炮等所有普通的可装填建筑补充燃料。它会用输入区域（白色格子）的物品装填输出位置（黄色格子）的建筑。\n\n（适用于带有“refuelable comp”的建筑和一些其他模组的建筑，例如 SoS、CE。）</PRF_FuelingMachine.description>
   <PRF_FuelingMachine_Blueprint.label>自动装填机（蓝图）</PRF_FuelingMachine_Blueprint.label>
   <PRF_FuelingMachine_Blueprint_Install.label>自动装填机（蓝图）</PRF_FuelingMachine_Blueprint_Install.label>
   <PRF_FuelingMachine_Frame.label>自动装填机（建造中）</PRF_FuelingMachine_Frame.label>
@@ -22,22 +22,22 @@
   <PRFPaperclipPowerGenerator_Frame.description>通过回形针产生电力，需要手动添加燃料。</PRFPaperclipPowerGenerator_Frame.description>
 
   <AtomicReconstructor.label>原子重建机</AtomicReconstructor.label>
-  <AtomicReconstructor.description>将回形针转换为更有用的东西。</AtomicReconstructor.description>
+  <AtomicReconstructor.description>把能量方块（EMC）变回原材料。\n它保存着将 EMC 转换为材料所需的图样。</AtomicReconstructor.description>
   <AtomicReconstructor_Blueprint.label>原子重建机（蓝图）</AtomicReconstructor_Blueprint.label>
   <AtomicReconstructor_Blueprint_Install.label>原子重建机（蓝图）</AtomicReconstructor_Blueprint_Install.label>
   <AtomicReconstructor_Frame.label>原子重建机（建造中）</AtomicReconstructor_Frame.label>
   <AtomicReconstructor_Frame.description>将回形针转换为更有用的东西。</AtomicReconstructor_Frame.description> -->
 
-  <PRF_4k_Battery.label>4 千瓦日电池</PRF_4k_Battery.label>
-  <PRF_4k_Battery.description>占地一格的小型备用电源。充电效率为 {efficiency}，淋雨可能引发短路。</PRF_4k_Battery.description>
+  <PRF_4k_Battery.label>4 千瓦日蓄电池</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>占地一格的室内蓄电池。可储存充电时所供电力的 {efficiency}。</PRF_4k_Battery.description>
 
 
-  <PRF_16k_Battery.label>16 千瓦日电池</PRF_16k_Battery.label>
-  <PRF_16k_Battery.description>双联电池占地两格，容量是小型电池的四倍。可储存输入能量的 {efficiency}，需要屋顶遮雨。</PRF_16k_Battery.description>
+  <PRF_16k_Battery.label>16 千瓦日蓄电池</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>占地两格，用于应对短时停电。可保留充电时所供能量的 {efficiency}。请安装在屋顶下。</PRF_16k_Battery.description>
 
-  <PRF_64k_Battery.label>64 千瓦日电池</PRF_64k_Battery.label>
-  <PRF_64k_Battery.description>占地 2 × 2 格的密封电池。充电效率为 {efficiency}，可露天使用，但仍有可能发生故障。</PRF_64k_Battery.description>
+  <PRF_64k_Battery.label>64 千瓦日蓄电池</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>占地四格的密封蓄电池，适合室外电网。可保留充电时所供能量的 {efficiency}，但仍可能发生故障。</PRF_64k_Battery.description>
 
 
-  <PRF_256k_Battery.label>256 千瓦日电池</PRF_256k_Battery.label>
-  <PRF_256k_Battery.description>占地 4 × 2 格的工业备用电源。充电无转换损耗，防雨且不会随机故障。</PRF_256k_Battery.description></LanguageData>
+  <PRF_256k_Battery.label>256 千瓦日蓄电池</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>适合大型工厂的防水储备。充电没有转换损失，也没有容易故障的部件。</PRF_256k_Battery.description></LanguageData>

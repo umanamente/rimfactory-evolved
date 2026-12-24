@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Lighting_FloorLampArrow_HelpText>Показники, що вказують напрямок або просто прикрашають фабрику. Вони базуються на тому ж біолюмінесцентному матеріалі, який використовують інсектоїди для створення світлових ламп.</Lighting_FloorLampArrow_HelpText>
-  <Lighting_RedFloorLampArrow_HelpText>Панелі для позначення напрямку або просто декорування вашої фабрики. Вони виготовлені з того ж біолюмінесцентного матеріалу, що використовується інсектоїдами для створення світлових ламп.</Lighting_RedFloorLampArrow_HelpText>
-  <Lighting_GreenFloorLampArrow_HelpText>Панелі для позначення напрямку або просто декорування вашої фабрики. Вони виготовлені з того ж біолюмінесцентного матеріалу, що використовується інсектоїдами для створення світлових ламп.</Lighting_GreenFloorLampArrow_HelpText>
-  <Lighting_FloorLampX_HelpText>Панелі для позначення напрямку або просто декорування вашої фабрики. Вони виготовлені з того ж біолюмінесцентного матеріалу, що використовується інсектоїдами для створення світлових ламп.</Lighting_FloorLampX_HelpText></LanguageData>
+  <Lighting_FloorLampArrow_HelpText>Знаки, які показують напрямок або просто прикрашають фабрику. У них той самий біолюмінесцентний матеріал, що й у світних коконах інсектоїдів.</Lighting_FloorLampArrow_HelpText>
+  <Lighting_RedFloorLampArrow_HelpText>Знаки, які показують напрямок або просто прикрашають фабрику. У них той самий біолюмінесцентний матеріал, що й у світних коконах інсектоїдів.</Lighting_RedFloorLampArrow_HelpText>
+  <Lighting_GreenFloorLampArrow_HelpText>Знаки, які показують напрямок або просто прикрашають фабрику. У них той самий біолюмінесцентний матеріал, що й у світних коконах інсектоїдів.</Lighting_GreenFloorLampArrow_HelpText>
+  <Lighting_FloorLampX_HelpText>Знаки, які показують напрямок або просто прикрашають фабрику. У них той самий біолюмінесцентний матеріал, що й у світних коконах інсектоїдів.</Lighting_FloorLampX_HelpText></LanguageData>

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>智能掩體將附近的物體吸引到自身上。如果將其放置在彙編器旁邊，請確保啟用彙編器的“允許禁止”選項。</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>設定目標數量</SmartHopper_SetTargetAmount>
-  <SmartHopper_Minimum_Label>使用最小值?</SmartHopper_Minimum_Label>
-  <SmartHopper_Maximum_Label>使用最大值?</SmartHopper_Maximum_Label>
-  <SmartHopper_MaximumKeyword>最小值</SmartHopper_MaximumKeyword>
-  <SmartHopper_MinimumKeyword>最大值</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>當前物品最小限制: {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>當前物品最大限制: {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>【使用最小值】被勾選時，如果智慧進料口上堆疊的物品少於設定數量，它會禁用物品。</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>【使用最大值】被勾選時，如果智慧進料口上堆疊的物品已滿或者超過設定數量，它會停止拿取物品。</SmartHopper_Maximum_UseTooltip>
-  <PRF.SmartHopper.ITab.AllowBelt>輸送帶</PRF.SmartHopper.ITab.AllowBelt>
-  <PRF.SmartHopper.ITab.AllowForbidden>允許撿取被禁用的物品</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF_SmartHopper_HelpText>智慧進料口會把附近地面或儲存區格子中的物品吸到自己身上並保留，供組裝機使用。\n\n如果要與組裝機搭配使用，請記得啟用組裝機的「允許使用禁用物品」，讓它能從進料口取用物品。</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>設定最小/最大數量</SmartHopper_SetTargetAmount>
+  <SmartHopper_Minimum_Label>使用下限？</SmartHopper_Minimum_Label>
+  <SmartHopper_Maximum_Label>使用上限？</SmartHopper_Maximum_Label>
+  <SmartHopper_MaximumKeyword>【最大值】</SmartHopper_MaximumKeyword>
+  <SmartHopper_MinimumKeyword>【最小值】</SmartHopper_MinimumKeyword>
+  <SmartHopper_Minimum>當前物品數量下限：{0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>當前物品數量上限：{0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>啟用後，如果存放的物品數量少於 X，智慧進料口會將其解除禁用。它也只會在周圍的物品足以超過下限時取貨。</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>啟用後，當一堆已滿，或數量達到或超過 X 時，智慧進料口會停止取貨。</SmartHopper_Maximum_UseTooltip>
+  <PRF.SmartHopper.ITab.AllowBelt>允許輸送帶</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowForbidden>允許被禁用的物品</PRF.SmartHopper.ITab.AllowForbidden>
   <PRF.SmartHopper.ITab.AllowGround>地面</PRF.SmartHopper.ITab.AllowGround>
   <PRF.SmartHopper.ITab.AllowStockpile>儲存區</PRF.SmartHopper.ITab.AllowStockpile>
-  <PRF.SmartHopper.ITab.AllowStorage>儲存設施</PRF.SmartHopper.ITab.AllowStorage>
-  <PRF.SmartHopper.ITab.Description>撿取設定：</PRF.SmartHopper.ITab.Description>
-  <PRF.SmartHopper.ITab.Name>撿取</PRF.SmartHopper.ITab.Name>
-  <SmartHopper_PickupFromGround>從地面撿取</SmartHopper_PickupFromGround>
+  <PRF.SmartHopper.ITab.AllowStorage>儲存建築</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.Description>拾取設定：</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.Name>拾取</PRF.SmartHopper.ITab.Name>
+  <SmartHopper_PickupFromGround>從地面拾取</SmartHopper_PickupFromGround>
 </LanguageData>

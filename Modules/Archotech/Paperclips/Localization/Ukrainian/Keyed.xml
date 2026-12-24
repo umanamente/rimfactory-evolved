@@ -3,13 +3,13 @@
   <PaperclipFuelConsumption>Споживання палива: {0} EMC/с</PaperclipFuelConsumption>
   <PaperclipProductionPerSecond>Виробництво EMC: {0} EMC/с</PaperclipProductionPerSecond>
   <PaperclipGeneratorEfficiency>Поточна ефективність: {0}%/{1}%</PaperclipGeneratorEfficiency>
-  <PaperclipsRunOutIn>Закінчиться EMC через: {0}</PaperclipsRunOutIn>
+  <PaperclipsRunOutIn>EMC скінчаться через: {0}</PaperclipsRunOutIn>
   <SetPaperclipConsumptionPerSecond>Налаштувати споживання EMC</SetPaperclipConsumptionPerSecond>
   <SetPaperclipProductionPerSecond>Налаштувати виробництво EMC</SetPaperclipProductionPerSecond>
-  <SetPaperclipConsumptionPerSecond_Desc>Змінити кількість EMC, що споживається за секунду.</SetPaperclipConsumptionPerSecond_Desc>
-  <SetPaperclipProductionPerSecond_Desc>Змінити кількість EMC, що виробляється за секунду.</SetPaperclipProductionPerSecond_Desc>
+  <SetPaperclipConsumptionPerSecond_Desc>Змінює кількість EMC, яка споживається за секунду.</SetPaperclipConsumptionPerSecond_Desc>
+  <SetPaperclipProductionPerSecond_Desc>Змінює кількість EMC, яка виробляється за секунду.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>Дублікатор</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>EMC у дублікаторі: {0}</PaperclipsInDuplicator>
   <PRFNotEnoughPaperclips>Недостатньо EMC.</PRFNotEnoughPaperclips>
-  <SuccessfullyDepositedPaperclips>Успішно внесено {0} EMC.</SuccessfullyDepositedPaperclips>
-  <SuccessfullyWithdrawnPaperclips>Успішно знято {0} EMC.</SuccessfullyWithdrawnPaperclips></LanguageData>
+  <SuccessfullyDepositedPaperclips>Покладено EMC: {0}.</SuccessfullyDepositedPaperclips>
+  <SuccessfullyWithdrawnPaperclips>Забрано EMC: {0}.</SuccessfullyWithdrawnPaperclips></LanguageData>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_AutomaticFarmingI.label>자동화 재배 기술 I</PRF_AutomaticFarmingI.label>
-    <PRF_AutomaticFarmingI.description>산출량을 증대하기 위해서 작물의 성장을 모니터링하고 재배 과정을 최적화 하는데 농업용 드론을 사용합니다.\n농부는 센서와 이미지 처리 기술을 통해 경작지의 관리 상황에 대한 큰 그림을 얻을 수 있습니다.</PRF_AutomaticFarmingI.description>
+    <PRF_AutomaticFarmingI.label>자동 농업</PRF_AutomaticFarmingI.label>
+    <PRF_AutomaticFarmingI.description>농업용 드론은 농사를 최적화하고, 작물 생산을 늘리고, 성장을 살피는 데 쓰는 무인 비행체입니다. 센서와 디지털 영상으로 농부는 밭의 상태를 더 자세히 알 수 있습니다.</PRF_AutomaticFarmingI.description>
  
     <PRF_AutomaticFarmingII.label>개량 자동 농업</PRF_AutomaticFarmingII.label>
-    <PRF_AutomaticFarmingII.description>자동 농업 기술을 개선합니다. 개량된 작업용 드론이 농경지를 더 세심하게 돌보아 작물 생산량이 크게 늘어납니다.</PRF_AutomaticFarmingII.description>
+    <PRF_AutomaticFarmingII.description>자동 농업을 더욱 개량해 작물 생산량이 크게 늘었고, 개량된 드론이 농장을 더 세심하게 돌봅니다.</PRF_AutomaticFarmingII.description>
     
-    <PRF_AutomaticFarmingIII.label>자동화 재배 기술 III</PRF_AutomaticFarmingIII.label>
-    <PRF_AutomaticFarmingIII.description>발전된 메카나이트 응용법과 개선된 인공지능으로 드론 같은 것 없이도 농경지를 관리할 수 있습니다.\n스프링클러도 더욱 빨라지게 만듭니다.</PRF_AutomaticFarmingIII.description>
+    <PRF_AutomaticFarmingIII.label>고급 자동 농업</PRF_AutomaticFarmingIII.label>
+    <PRF_AutomaticFarmingIII.description>발전된 기계입자와 개선된 인공지능 제어 덕분에 재배기는 이제 드론 없이도, 또는 강화된 드론과 함께 일할 수 있습니다. 스프링클러도 더 빨라졌습니다.</PRF_AutomaticFarmingIII.description>
 </LanguageData>

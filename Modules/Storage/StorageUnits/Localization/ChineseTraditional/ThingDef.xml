@@ -3,9 +3,9 @@
 
 
 <PRF_DigitalStorageUnit_I.label>數位儲存單元</PRF_DigitalStorageUnit_I.label>
-  <PRF_DigitalStorageUnit_I.description>可容納 {capacity} 堆物品，每堆耗電 {powerPerStack} 瓦。容量可在模群組設定中調整。斷電時已存物品不會丟失。</PRF_DigitalStorageUnit_I.description>
+  <PRF_DigitalStorageUnit_I.description>可存放 {capacity} 堆，每堆耗電 {powerPerStack} 瓦。容量可以在模組設定中更改。斷電時已存物品是安全的。</PRF_DigitalStorageUnit_I.description>
 
   <PRF_ColdStorageUnit_I.label>封存儲存單元</PRF_ColdStorageUnit_I.label>
-  <PRF_ColdStorageUnit_I.description>最多容納 {capacity} 堆物品，每堆耗電 {powerPerStack} 瓦。斷電時已存物品不會丟失。殖民者通過 I/O 連接埠訪問歸檔物品。</PRF_ColdStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.description>最多可存放 {capacity} 堆，每堆耗電 {powerPerStack} 瓦。斷電時已存物品是安全的。殖民者透過 I/O 連接埠存取封存單元中的物品。</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>I/O 推送器</PRF_IOPPusher_I.label>
-  <PRF_IOPPusher_I.description>改裝的 I/O 連接埠，可將物品直接推到相鄰一格，例如輸送帶或地面。不必另外安裝提取器，可節省空間。它主要用於輸出。</PRF_IOPPusher_I.description></LanguageData>
+  <PRF_IOPPusher_I.description>改裝的 I/O 連接埠，可以把物品直接推到下一格、輸送帶或其他地方，省去物品提取器，節省空間。\n只能輸出物品。</PRF_IOPPusher_I.description></LanguageData>

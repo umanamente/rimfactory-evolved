@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFQuantumComputer.label>量子裝置</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>研究 Insanity 技術所需的裝置，使研究速度提高 75%。需安裝在高科技研究臺附近，耗電量較大。每個研究臺只能連接一臺量子裝置。</PRFQuantumComputer.description>
-  <PaperclipFactory.label>能量凝縮器</PaperclipFactory.label>
-  <PaperclipFactory.description>將輸入的任意原材料（包括金屬、植物或尸體）凝縮成 EMC 的機器。</PaperclipFactory.description>
-  <AtomicReconstructor.label>原子重構器</AtomicReconstructor.label>
-  <AtomicReconstructor.description>將能量立方體（EMC）轉換回原材料。以藍圖資料庫的方式將 EMC 重群組為原始資源。</AtomicReconstructor.description>
-  <PRFMegaCapacitor.label>巨型電容器</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>可儲存 100 萬瓦日能量的電池。效率 100%，且防水。</PRFMegaCapacitor.description>
+  <PRFQuantumComputer.label>量子設備</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>研究瘋狂科技時必需，研究速度提高 75%。必須放在高科技研究桌附近。耗電很大。每張研究桌只能連接一台量子設備。</PRFQuantumComputer.description>
+  <PaperclipFactory.label>能量凝聚器</PaperclipFactory.label>
+  <PaperclipFactory.description>能從任何原材料中提取 EMC 的機器，無論是金屬、植物還是屍體。</PaperclipFactory.description>
+  <AtomicReconstructor.label>原子重建機</AtomicReconstructor.label>
+  <AtomicReconstructor.description>把能量方塊（EMC）變回原材料。\n它儲存著將 EMC 轉換為材料所需的圖樣。</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>超大電容器</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>可儲存 1000000 瓦日電力的電池。效率 100%，而且防水。</PRFMegaCapacitor.description>
   <PRFHexCapacitor.label>六角電容器</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>采用六角電芯、可儲存 1600 萬瓦日能量的電池。效率 100%，且防水。</PRFHexCapacitor.description>
-  <PRFPaperclipDuplicator.label>迴紋針列印機</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>專門複製迴紋針用的機器。 每天存儲的迴紋針數量會原儲存量的5％成長。 任何更動迴紋針列印機的操作都會破壞所有存儲的迴紋針.</PRFPaperclipDuplicator.description>
-  <Paperclip.label>迴紋針</Paperclip.label>
-  <Paperclip.description>重量僅為1克的小金屬物體。迴紋針是原子和分子重組的理想中間資源。</Paperclip.description>
-  <PRFComputronium.label>超級計算機</PRFComputronium.label>
-  <PRFComputronium.description>一種電子集群，能夠每秒執行並行浮點運算的多個運算。它本身不包含AI，可能是為了容納超級人工智能而設計的。</PRFComputronium.description>
-  <PRFXComposite.label>X-複合塊</PRFXComposite.label>
-  <PRFXComposite.description>非常漂亮和柔軟的材料.</PRFXComposite.description>
-  <PRFYComposite.label>Y-複合塊</PRFYComposite.label>
-  <PRFYComposite.description>非常堅固的材料。它的生命力是彈藥的四倍。由Y-複合塊製成的武器可大大減少裝彈時間.</PRFYComposite.description>
-  <PRFZComposite.label>Z-複合塊</PRFZComposite.label>
-  <PRFZComposite.description>在適當的條件下幾乎可以具有任何新興屬性的奇特材料。功能如木材，金屬，石材或織物。它很堅韌，但容易彎曲，鋒利，但易於塑造.</PRFZComposite.description>
-  <PRFVolatiteChunk.label>揮發性物質</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>此項不能用作材料。它用於製造計量學。它非常易揮發，以至於24小時後會崩解.</PRFVolatiteChunk.description>
+  <PRFHexCapacitor.description>由六角形單元組成的電池，可儲存 1600 萬瓦日電力。效率 100%，而且防水。</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>EMC 複製器</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>經過調校、用來增殖 EMC 的巴拿赫-塔斯基複製器。EMC 儲量每天增長 5%。任何改動複製器的企圖都會銷毀其中儲存的全部 EMC。</PRFPaperclipDuplicator.description>
+  <Paperclip.label>EMC</Paperclip.label>
+  <Paperclip.description>EMC（Energy Matter Covalence，能量物質共價）是把物品轉換為 EMC 時使用的「貨幣」。\n它們是小小的能量方塊，每個正好重 1 公克。\n它們可以變回原材料，也可以用作多種設備的燃料。你可以把它理解為等價交換。\n\nEMC 或許還與愛因斯坦著名的方程 E=mc² 有關，該方程描述了質量與能量的等價關係。</Paperclip.description>
+  <PRFComputronium.label>計算質</PRFComputronium.label>
+  <PRFComputronium.description>一套每秒可執行超過 10^63 次並行浮點運算的電子設備。它本身不含 AI，很可能是為了承載超級人工智慧而製造的。</PRFComputronium.description>
+  <PRFXComposite.label>X 型複合材料</PRFXComposite.label>
+  <PRFXComposite.description>非常美麗而柔軟的材料。獨特的分子結構讓它既能當布料，也能當金屬使用。</PRFXComposite.description>
+  <PRFYComposite.label>Y 型複合材料</PRFYComposite.label>
+  <PRFYComposite.description>非常堅硬結實的材料，耐久值是塑鋼的四倍。用 Y 型複合材料製成的武器冷卻時間明顯縮短。</PRFYComposite.description>
+  <PRFZComposite.label>Z 型複合材料</PRFZComposite.label>
+  <PRFZComposite.description>一種奇異材料，在合適的條件下幾乎可以具有任何特性。可以當作木材、金屬、石材或布料使用。堅硬卻易彎，鋒利卻易塑形。</PRFZComposite.description>
+  <PRFVolatiteChunk.label>揮發石塊</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>不能當作材料，但製作虛量裝置時需要。它極不穩定，24 小時內就會分解。</PRFVolatiteChunk.description>
   <PRF_EmcPowerGenerator.label>EMC 發電機</PRF_EmcPowerGenerator.label>
-  <PRF_EmcPowerGenerator.description>消耗 EMC 發電。必須手動補充燃料。</PRF_EmcPowerGenerator.description>
+  <PRF_EmcPowerGenerator.description>消耗 EMC 發電。需要人工添加燃料。</PRF_EmcPowerGenerator.description>
 </LanguageData>

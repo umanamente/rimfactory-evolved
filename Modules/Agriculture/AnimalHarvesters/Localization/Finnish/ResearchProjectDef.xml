@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_AnimalStations.label>Eläinstationit I</PRF_AnimalStations.label>
-  <PRF_AnimalStations.description>Ensimmäinen taso eläinstationiteknologiasta mahdollistaa keräämisen automaattisesti niiltä, joilla on kerätävissä olevia resursseja.</PRF_AnimalStations.description>
+  <PRF_AnimalStations.label>eläinasemat I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>Eläinasemien ensimmäisellä tasolla eläintuotteet kerätään automaattisesti.</PRF_AnimalStations.description>
 
-  <PRF_AnimalStationsII.label>Eläintilat II</PRF_AnimalStationsII.label>
-  <PRF_AnimalStationsII.description>Toisen tason eläintilateknologia mahdollistaa enemmän eläinten keräämistä sekä automaattisen eläinten tappamisen ja lisääntymiskontrollin.</PRF_AnimalStationsII.description>
-  <PRF_AnimalStationsIII.label>Eläintilat III</PRF_AnimalStationsIII.label>
-  <PRF_AnimalStationsIII.description>Kolmannen tason eläintilateknologia mahdollistaa enemmän ja paremman automaattisen eläinten keräämisen sekä hallinnan.</PRF_AnimalStationsIII.description></LanguageData>
+  <PRF_AnimalStationsII.label>eläinasemat II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>Eläinasemien toisella tasolla yksi asema kerää kaikki eläintuotteet.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>eläinasemat III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>Eläinasemien kolmas taso teurastaa automaattisesti ja pitää laumat asetetun kokoisina.</PRF_AnimalStationsIII.description></LanguageData>

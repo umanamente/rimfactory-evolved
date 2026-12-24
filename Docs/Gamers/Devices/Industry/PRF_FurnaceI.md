@@ -60,6 +60,6 @@ Put steel slag in the input area and add the smelting bill. Haulers keep the fur
 
 ## Technical details
 
-By default it burns wood. A mod setting can remove the fuel requirement.
+It burns wood.
 
 The definition is in [Buildings_Industry.xml](../../../../Modules/Industry/Furnaces/Data/Defs/ThingDefs_Buildings/Buildings_Industry.xml). Developers can read about [machine systems](../../../maintainers/GameSystems/Machines.md).

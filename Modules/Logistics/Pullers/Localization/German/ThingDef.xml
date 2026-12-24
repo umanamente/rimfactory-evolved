@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_GrowzonePuller_I.label>Zuchtzonen-Entnehmer</PRF_GrowzonePuller_I.label>
-  <PRF_GrowzonePuller_I.description>Ein spezieller Entnehmer, der aus angrenzenden Zuchtzonen zieht. Er muss mit der Zuchtzone verbunden sein, um ordnungsgemäß zu funktionieren.</PRF_GrowzonePuller_I.description>
+  <PRF_GrowzonePuller_I.label>Anbauzonen-Sammler</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Nimmt Gegenstände aus einer angrenzenden Anbauzone. Er muss die Anbauzone berühren, um zu funktionieren.</PRF_GrowzonePuller_I.description>
   <PRF_SimplePuller_I.label>Transferarm Mk.I</PRF_SimplePuller_I.label>
-  <PRF_SimplePuller_I.description>Ein Gerät, das Gegenstände von der Eingangs‑ (weiße) Zelle in die Ausgangs‑ (gelbe) Zelle zieht und schiebt. Schalte es ein, nachdem du die Filter eingestellt hast.\nDieses Gerät ist sehr flexibel in seinen Verbindungen und funktioniert mit Lagerzonen, Lagern, Balken (alle Versionen), E/A-Ports und anderen.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_I.description>Bewegt Gegenstände von der Eingabezelle (weiß) zur Ausgabezelle (gelb). Stelle die Filter ein und schalte ihn dann ein.\nSehr flexibel: arbeitet mit Lagerzonen, Lagern, allen Förderbändern, E/A-Ports und mehr.</PRF_SimplePuller_I.description>
   <PRF_SimplePuller_II.label>Transferarm Mk.II</PRF_SimplePuller_II.label>
-  <PRF_SimplePuller_II.description>Ein optimierter Entnehmer, der bei höheren Geschwindigkeiten läuft. Er zieht von der Eingangs‑ (weiße) Zelle zur Ausgangs‑ (gelbe) Zelle. Sehr flexibel in seinen Verbindungen.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II.description>Ein verbesserter, schnellerer Transferarm. Bewegt Gegenstände von der Eingabezelle (weiß) zur Ausgabezelle (gelb). Sehr flexibel in seinen Verbindungen.</PRF_SimplePuller_II.description>
   <PRF_SimplePuller_II_Side.label>Winkel-Transferarm Mk.II</PRF_SimplePuller_II_Side.label>
-  <PRF_SimplePuller_II_Side.description>Ein Transferarm mit einer Standard‑Rechteck‑Anordnung. Wähle nach dem Platzieren benachbarte Eingangs‑ und Ausgangszellen.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Side.description>Ein Transferarm, der standardmäßig im rechten Winkel ausgibt. Nach dem Platzieren kannst du benachbarte Eingabe- und Ausgabezellen wählen.</PRF_SimplePuller_II_Side.description>
   <PRF_SimplePuller_II_Wall.label>Wand-Transferarm Mk.II</PRF_SimplePuller_II_Wall.label>
-  <PRF_SimplePuller_II_Wall.description>Ein spezialisierter Gegenstandsentnehmer, der als Wand fungiert und Gegenstände von der Eingangs‑ (weiße) Zelle zur Ausgangs‑ (gelbe) Zelle schiebt. Der Wandentnehmer ist ausreichend isoliert für Gefrierkeller und sicher genug für Gefängnisse.</PRF_SimplePuller_II_Wall.description>
+  <PRF_SimplePuller_II_Wall.description>Ein Transferarm, der als Wand dient und Gegenstände von der Eingabezelle (weiß) zur Ausgabezelle (gelb) bewegt. Isoliert gut genug für Kühlräume und ist sicher genug für Gefängnisse.</PRF_SimplePuller_II_Wall.description>
 </LanguageData>

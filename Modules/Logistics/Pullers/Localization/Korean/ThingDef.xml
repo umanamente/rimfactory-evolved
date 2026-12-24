@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-    <PRF_GrowzonePuller_I.label>재배구역 흡입기</PRF_GrowzonePuller_I.label>
-    <PRF_GrowzonePuller_I.description>한 재배구역의 테두리에 설치되어 해당 구역에 있는 모든 물건을 끌어옵니다. 설치된 재배구역과 경계를 접하는 다른 재배구역의 물건을 끌어오진 않습니다.</PRF_GrowzonePuller_I.description>
+    <PRF_GrowzonePuller_I.label>재배구역 이송기</PRF_GrowzonePuller_I.label>
+    <PRF_GrowzonePuller_I.description>맞닿은 재배구역에서 물품을 가져오는 전용 이송기입니다. 제대로 작동하려면 재배구역과 맞닿아야 합니다.</PRF_GrowzonePuller_I.description>
     
-    <PRF_SimplePuller_I.label>물품 이송기 Mk I</PRF_SimplePuller_I.label>
-    <PRF_SimplePuller_I.description>물건을 타일에서 타일로 건너뛰어 옮길 수 있는 장치.\n사용하기에 따라서 무궁무진한 활용성을 지니고 있습니다!\n\n필터를 설정하고 토글 버튼을 눌러주는걸 잊지 마세요!</PRF_SimplePuller_I.description>    <!--todo: maybe make a message on spawn if not turned on-->
+    <PRF_SimplePuller_I.label>물품 이송기 Mk.I</PRF_SimplePuller_I.label>
+    <PRF_SimplePuller_I.description>입력 위치(흰색 칸)에서 물품을 가져와 출력 위치(노란색 칸)에 놓는 장치입니다. 필터를 정한 뒤 켜세요.\n연결 방식이 매우 유연해 저장구역, 저장 건물, 모든 종류의 벨트, 입출력 포트 등과 함께 작동합니다.</PRF_SimplePuller_I.description>    <!--todo: maybe make a message on spawn if not turned on-->
     
-    <PRF_SimplePuller_II.label>물품 이송기 Mk II</PRF_SimplePuller_II.label>
-    <PRF_SimplePuller_II.description>이전 세대 이송기보다 더 빠르게 작동합니다.\n사용하기에 따라서 무궁무진한 활용성을 지니고 있습니다!</PRF_SimplePuller_II.description>    <!--todo: maybe make a message on spawn if not turned on-->
+    <PRF_SimplePuller_II.label>물품 이송기 Mk.II</PRF_SimplePuller_II.label>
+    <PRF_SimplePuller_II.description>더 빠르게 작동하는 최적화된 물품 이송기입니다. 물품을 입력 위치(흰색 칸)에서 출력 위치(노란색 칸)로 옮깁니다. 연결 방식이 매우 유연합니다.</PRF_SimplePuller_II.description>    <!--todo: maybe make a message on spawn if not turned on-->
 
-    <PRF_SimplePuller_II_Side.label>물품 방향 전환 이송기</PRF_SimplePuller_II_Side.label>
-    <PRF_SimplePuller_II_Side.description>물건을 좌우에 위치한 타일로 옮길 수 있는 장치.\n일반적인 이송기와 동일하지만, 아주 잘 꺾어줍니다!\n설치한 뒤 이송 방향을 전환할 수 있습니다.</PRF_SimplePuller_II_Side.description>
+    <PRF_SimplePuller_II_Side.label>직각 물품 이송기 Mk.II</PRF_SimplePuller_II_Side.label>
+    <PRF_SimplePuller_II_Side.description>기본적으로 직각으로 배치된 물품 이송기입니다. 놓은 뒤에 맞닿은 입력 칸과 출력 칸을 고를 수 있습니다.</PRF_SimplePuller_II_Side.description>
    
-    <PRF_SimplePuller_II_Wall.label>내벽형 물품 이송기</PRF_SimplePuller_II_Wall.label>
-    <PRF_SimplePuller_II_Wall.description>벽에 매립하여 설치할 수 있는 물품 이송기.\n열이 빠져나가지 못하도록 단열이 잘 되어있으며, 죄수들이 구멍을 통해 빠져나갈 일도 없습니다.\n\n전원 켜주는 것 잊지 마세요!</PRF_SimplePuller_II_Wall.description></LanguageData>
+    <PRF_SimplePuller_II_Wall.label>벽 물품 이송기 Mk.II</PRF_SimplePuller_II_Wall.label>
+    <PRF_SimplePuller_II_Wall.description>벽 역할도 하는 물품 이송기로, 물품을 입력 위치(흰색 칸)에서 출력 위치(노란색 칸)로 옮깁니다. 냉동고에 써도 될 만큼 단열이 잘되고 감옥에 써도 될 만큼 튼튼합니다.</PRF_SimplePuller_II_Wall.description></LanguageData>

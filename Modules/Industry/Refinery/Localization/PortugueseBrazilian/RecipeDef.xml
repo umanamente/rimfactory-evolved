@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_RefinePlasteel.label>Refinar plasteel</PRF_RefinePlasteel.label>
-    <PRF_RefinePlasteel.description>Refine o plasteel de chemfuel e aço.</PRF_RefinePlasteel.description>
-    <PRF_RefinePlasteel.jobString>Refinando Plasteel</PRF_RefinePlasteel.jobString>
+    <PRF_RefinePlasteel.label>fabricar plastiaço</PRF_RefinePlasteel.label>
+    <PRF_RefinePlasteel.description>Fabrique plastiaço com combustível químico e aço.</PRF_RefinePlasteel.description>
+    <PRF_RefinePlasteel.jobString>Fabricando plastiaço.</PRF_RefinePlasteel.jobString>
 </LanguageData>

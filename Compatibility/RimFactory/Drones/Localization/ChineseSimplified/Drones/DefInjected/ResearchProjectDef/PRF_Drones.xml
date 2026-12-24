@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>PRF：基础型无人机</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>允许你的殖民地建造基础型无人机站，基础型无人机可以搬运、做简单工作、清洁和灭火。你可以在机器人加工台上制作无人机模块。</PRFCaretakerDrones.description>
-  <PRFConstructionDrones.label>PRF：工程型无人机</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>允许你的殖民地建造工程型无人机站，工程型无人机可以建造和采矿。</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>PRF：种植型无人机</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>允许你的殖民地建造种植型无人机站，种植型无人机可以播种、收获和割除植物。与自动耕作机不同，种植型无人机没有范围限制。</PRFGrowingDrones.description>
+  <PRFCaretakerDrones.label>看护无人机</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>可以建造看护无人机站。这些无人机负责搬运、基础工作、清洁和灭火。无人机模块在机械加工工作台制作。</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>建造无人机</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>可以建造建造无人机站。这些无人机负责建造和采矿。</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>种植无人机</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>可以建造种植无人机站。这些无人机负责播种、收获和割除植物。与栽培机不同，它们的工作范围没有限制。</PRFGrowingDrones.description>
 </LanguageData>

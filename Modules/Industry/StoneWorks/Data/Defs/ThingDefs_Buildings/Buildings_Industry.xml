@@ -25,9 +25,9 @@
       <MarketValue>2184</MarketValue>
       <Flammability>1.0</Flammability>
     </statBases>
-    <!-- Translators: Shown as the device’s description when inspected; describes its CNC‑style operation
-         producing bricks or simple art. -->
-    <description>An automated device akin to an automatic CNC router which is capable of processing stone into bricks, or even some reasonable looking art.</description>
+    <!-- Translators: Description of the device: a CNC‑style cutter that turns stone chunks into stone blocks.
+         -->
+    <description>An automated device akin to an automatic CNC router which cuts stone chunks into blocks.</description>
     <costList>
       <Steel>400</Steel>
       <ComponentIndustrial>5</ComponentIndustrial>

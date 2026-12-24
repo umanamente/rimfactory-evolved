@@ -13,9 +13,9 @@
   <PRF_Conveyor_Splitter_I.label>поворотный стол конвейера</PRF_Conveyor_Splitter_I.label>
   <PRF_Conveyor_Splitter_I.description>Объединяет входящие ленты и распределяет груз по включённым выходам. Для каждого выхода можно задать фильтр и приоритет. При равных приоритетах подходящие выходы чередуются.</PRF_Conveyor_Splitter_I.description>
   <PRF_Conveyor_Splitter_UG.label>подземный поворотный стол</PRF_Conveyor_Splitter_UG.label>
-  <PRF_Conveyor_Splitter_UG.description>Подземный разветвитель работает как наземный, освобождая место на поверхности.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_UG.description>Подземный поворотный стол работает как наземный, но не занимает место на поверхности.</PRF_Conveyor_Splitter_UG.description>
   <PRF_Conveyor_Splitter_Wall.label>настенный поворотный стол</PRF_Conveyor_Splitter_Wall.label>
-  <PRF_Conveyor_Splitter_Wall.description>Разветвитель, встроенный в стену. Соединяется с наземными лентами и работает как обычный разветвитель.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_Splitter_Wall.description>Поворотный стол, встроенный в стену. Соединяется с наземными лентами и работает как обычный.</PRF_Conveyor_Splitter_Wall.description>
   <PRF_Conveyor_UG_I.label>подземная лента</PRF_Conveyor_UG_I.label>
   <PRF_Conveyor_UG_I.description>Перевозит предметы по тоннелю под стенами, машинами и другими лентами без соединения с ними.\nВход и выход нужны только для подключения к наземной ленте.</PRF_Conveyor_UG_I.description>
   <PRF_Conveyor_Wall_I.label>настенная лента</PRF_Conveyor_Wall_I.label>

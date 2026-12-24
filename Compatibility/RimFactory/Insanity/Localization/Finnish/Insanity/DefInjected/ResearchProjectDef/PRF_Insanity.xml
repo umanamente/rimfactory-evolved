@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFQuantumComputing.label>Kvanttilaskenta</PRFQuantumComputing.label>
-  <PRFQuantumComputing.description>Opi valmistamaan kvanttitietokoneita tutkimushankkeiden avuksi. Tämä erikoislaite on yhdistettävä edistyneeseen tutkimuspöytään, jotta näiden mielettömien teknologioiden tutkimista voi jatkaa.</PRFQuantumComputing.description>
+  <PRFQuantumComputing.description>Opi rakentamaan kvanttilaitteita, jotka tukevat tutkimusta. Laite on yhdistettävä edistyneeseen tutkimuspöytään, jotta näitä hulluja teknologioita voi tutkia pidemmälle.</PRFQuantumComputing.description>
   <PRFAtomicReconstruction.label>Atomitason rekonstruktio</PRFAtomicReconstruction.label>
-  <PRFAtomicReconstruction.description>Mahdollistaa EMC:n muuttamisen raaka-aineiksi.</PRFAtomicReconstruction.description>
+  <PRFAtomicReconstruction.description>Mahdollistaa EMC:n muuttamisen takaisin raaka-aineiksi.</PRFAtomicReconstruction.description>
   <PRFNanoMaterials.label>Nanomateriaalit</PRFNanoMaterials.label>
-  <PRFNanoMaterials.description>Mahdollistaa X-komposiitin ja Y-komposiitin valmistuksen atomitason rekonstruktorilla.</PRFNanoMaterials.description>
+  <PRFNanoMaterials.description>Atominen rekonstruoija voi valmistaa X- ja Y-komposiittia.</PRFNanoMaterials.description>
   <PRFEdiblesSynthesis.label>Ruoan synteesi</PRFEdiblesSynthesis.label>
-  <PRFEdiblesSynthesis.description>Valmista elintarvikkeita muokkaamalla EMC:n molekyylirakennetta.</PRFEdiblesSynthesis.description>
+  <PRFEdiblesSynthesis.description>Valmista ruokaa muokkaamalla EMC:n molekyylirakennetta.</PRFEdiblesSynthesis.description>
   <PRFManufacturablesProduction.label>Teollisuustuotteiden valmistus</PRFManufacturablesProduction.label>
-  <PRFManufacturablesProduction.description>Mahdollistaa myös EMC:n muuttamisen "valmistetut tuotteet" -luokan esineiksi.</PRFManufacturablesProduction.description>
-  <PRFAIPersonaProduction.label>Tekoälypersoonien valmistus</PRFAIPersonaProduction.label>
-  <PRFAIPersonaProduction.description>Mahdollistaa heikkojen tekoäly-ydinten yhdistämisen tekoälyn persoonaytimeksi.</PRFAIPersonaProduction.description>
-  <PRFOrdoDataRummaging.label>Ordon arkiston penkominen</PRFOrdoDataRummaging.label>
-  <PRFOrdoDataRummaging.description>Kvanttilaite on havainnut sekoitetun radiosignaalin, joka on peräisin syvältä planeetan sisältä ja välittää Ordo Historian arkistotietoja. Pura signaali ja tutki arkistoa siinä toivossa, että löydät uusia teknologioita.</PRFOrdoDataRummaging.description>
+  <PRFManufacturablesProduction.description>Yhdyskuntalaiset voivat muuttaa EMC:n myös valmiiksi tuotteiksi.</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>Persoonaydinten valmistus</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>Yhdyskuntalaiset voivat yhdistää yksinkertaisia tekoälysiruja tekoälyn persoonaytimeksi.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Ordon arkistojen penkominen</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>Kvanttilaite on siepannut syvältä planeetan uumenista salatun radiosignaalin, joka lähettää Ordo Historian arkistoja. Pura salaus ja pengo arkistoja uusien teknologioiden toivossa.</PRFOrdoDataRummaging.description>
   <PRFRiemannHypothesis.label>Riemannin hypoteesi</PRFRiemannHypothesis.label>
   <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, missä g on Grahamin luku ja π alkulukujen lukumääräfunktio.\n\nOrdo Historia, tietue {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, viimeksi synkronoitu galaktisen ytimen kanssa 1208YYtp sitten</PRFRiemannHypothesis.description>
   <PRFPVersusNP.label>P vastaan NP</PRFPVersusNP.label>
@@ -21,20 +21,20 @@
   <PRFFermiParadox.label>Fermin paradoksi</PRFFermiParadox.label>
   <PRFFermiParadox.description>Avaruusolentoja? Mitä avaruusolentoja?\n— Täysin viaton mekanoidi\n\nOrdo Historia, tietue {43039413-a9ad-436d-99e1-63ec2cd944e5}, julkaistu ensi kerran lehdessä &lt;i&gt;Euterpe Musings&lt;/i&gt; (4256CE).\n\nViimeksi synkronoitu galaktisen ytimen kanssa 1208YYtp sitten</PRFFermiParadox.description>
   <PRFVanometrics.label>Vanometria</PRFVanometrics.label>
-  <PRFVanometrics.description>Valmista vanometrisiä energiakennoja, loputtomia biopolttoainereaktoreita ja muita arkoteknisen tason rakennelmia. Avaa myös Z-komposiitin valmistuksen atomitason rekonstruktorilla.</PRFVanometrics.description>
+  <PRFVanometrics.description>Valmista vanometrisia energiakennoja, loputtomia biopolttoainereaktoreita ja muita arkoteknologian rakennuksia. Mahdollistaa myös Z-komposiitin valmistuksen atomisessa rekonstruoijassa.</PRFVanometrics.description>
   <PRFSimulationHypothesis.label>Arkoteknologia</PRFSimulationHypothesis.label>
-  <PRFSimulationHypothesis.description>Opi valmistamaan computroniumia olemassa olevan tekoälyn persoonaytimen älykkyyden lisäämiseksi.</PRFSimulationHypothesis.description>
+  <PRFSimulationHypothesis.description>Opi valmistamaan computroniumia, joka lisää olemassa olevan persoonaytimen älykkyyttä.</PRFSimulationHypothesis.description>
   <PRFPsychics.label>Psyykkinen teknologia</PRFPsychics.label>
-  <PRFPsychics.description>Mahdollistaa psyykkisten esineiden valmistamisen.</PRFPsychics.description>
+  <PRFPsychics.description>Mahdollistaa psyykkisten esineiden valmistuksen.</PRFPsychics.description>
   <PRFTheoryOfEverything.label>Kaiken teoria</PRFTheoryOfEverything.label>
-  <PRFTheoryOfEverything.description>Selvitä, miten tämä simulaatio todella toimii, hakkeroimalla se.</PRFTheoryOfEverything.description>
-  <PRFTheoryOfEverything.researchMods.0.text>Outo tunne pyyhkäisee siirtokuntalaistesi yli. He arvelevat, että psyykkiset signaalit saattavat olla peräisin omasta kvanttilaitteestanne. Ehkä se yrittää kertoa teille jotain...</PRFTheoryOfEverything.researchMods.0.text>
+  <PRFTheoryOfEverything.description>Selvitä hakkeroimalla, miten tämä simulaatio todella toimii.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>Yhdyskuntalaisesi valtaa outo tunne. He epäilevät, että psyykkiset signaalit tulevat omasta kvanttilaitteestanne. Ehkä se yrittää kertoa teille jotain…</PRFTheoryOfEverything.researchMods.0.text>
   <PaperclipProduction.label>Yhtälö E=mc²</PaperclipProduction.label>
-  <PaperclipProduction.description>Opi hyödyntämään Einsteinin yhtälön E=mc² koko potentiaalia. Siirtokuntalaiset voivat rakentaa energiakondensaattorin, joka muuttaa raaka-aineet pieniksi energiakuutioiksi (EMC).</PaperclipProduction.description>
+  <PaperclipProduction.description>Ota irti Einsteinin yhtälön E=mc² koko voima. Yhdyskuntalaiset voivat rakentaa energiatiivistimen, joka muuttaa raaka-aineet pieniksi energiakuutioiksi (EMC).</PaperclipProduction.description>
   <PaperclipGeneratorSelfImprovement.label>EMC-generaattori: itsensä kehittäminen</PaperclipGeneratorSelfImprovement.label>
-  <PaperclipGeneratorSelfImprovement.description>EMC-generaattori tuottaa vähitellen yhä enemmän sähköä EMC-yksikköä kohti (jopa 500 %), ellei sitä kytketä pois tai sen polttoaine lopu.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorSelfImprovement.description>EMC-generaattori tuottaa vähitellen enemmän energiaa EMC-yksikköä kohti (enintään 500 %) niin kauan kuin se on käynnissä eikä polttoaine lopu.</PaperclipGeneratorSelfImprovement.description>
   <PaperclipGeneratorKugelblitz.label>EMC-generaattori: kugelblitz</PaperclipGeneratorKugelblitz.label>
-  <PaperclipGeneratorKugelblitz.description>EMC-generaattorin enimmäishyötysuhde kasvaa 1000 prosenttiin.</PaperclipGeneratorKugelblitz.description>
-  <PaperclipGeneratorQuantumFoamManipulation.label>EMC-generaattori: kvanttivaahdon manipulointi</PaperclipGeneratorQuantumFoamManipulation.label>
-  <PaperclipGeneratorQuantumFoamManipulation.description>EMC-generaattorin enimmäishyötysuhde kasvaa 2500 prosenttiin.</PaperclipGeneratorQuantumFoamManipulation.description>
+  <PaperclipGeneratorKugelblitz.description>EMC-generaattorin suurin hyötysuhde nousee 1000 prosenttiin.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>EMC-generaattori: kvanttivaahdon muokkaus</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>EMC-generaattorin suurin hyötysuhde nousee 2500 prosenttiin.</PaperclipGeneratorQuantumFoamManipulation.description>
 </LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCooking.label>Selbstkochen</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>Die erste Stufe der automatisierten Kochforschung erlaubt es dir, Gebäude zu bauen, die Mahlzeiten selbst zubereiten. Es funktioniert wie dein persönlicher Koch, aber diese Geräte haben keine mentalen Pausen aus dummen Gründen.\nDamit werden einfache Lebensmittel und dedizierte Maschinen freigeschaltet – ein guter Einstieg in die Automatisierung.</PRF_SelfCooking.description>
-  <PRF_SelfCookingII.label>Verbessertes Selbstkochen</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>Die zweite Stufe automatischer Kochanlagen ermöglicht es uns, noch hochwertigeres Essen aus unseren Kochern herzustellen.</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCooking.label>Automatisches Kochen</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>Die erste Stufe des automatischen Kochens ermöglicht Gebäude, die Mahlzeiten selbst zubereiten. Wie dein eigener Koch, nur ohne Nervenzusammenbrüche aus albernen Gründen.\nSchaltet einfache Lebensmittel und spezielle Maschinen frei, ein guter Einstieg in die Automatisierung.</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>Verbessertes automatisches Kochen</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>Die zweite Stufe des automatischen Kochens ermöglicht noch bessere Mahlzeiten.</PRF_SelfCookingII.description></LanguageData>

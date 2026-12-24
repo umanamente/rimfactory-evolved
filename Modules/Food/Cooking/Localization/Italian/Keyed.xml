@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCookerI_HelpText>Aggiungi gli ordini nell’ordine desiderato, seleziona la casella di uscita, fornisci gli ingredienti e collega l’alimentazione. Questo cuocitore ha una selezione limitata di ricette. Abilità in cucina: 8.</PRF_SelfCookerI_HelpText>
-  <PRF_SelfCookerII_HelpText>Aggiungi gli ordini nell’ordine desiderato, seleziona la casella di uscita, fornisci gli ingredienti e collega l’alimentazione. Usa le ricette della cucina elettrica che richiedono un’abilità in cucina di 12 o inferiore.</PRF_SelfCookerII_HelpText>
-  <PRF_SelfCookerIII_HelpText>Aggiungi gli ordini nell’ordine desiderato, seleziona la casella di uscita, fornisci gli ingredienti e collega l’alimentazione. Usa le ricette della cucina elettrica. Abilità in cucina: 20. Non causa intossicazione alimentare durante la produzione.</PRF_SelfCookerIII_HelpText></LanguageData>
+  <PRF_SelfCookerI_HelpText>Aggiungi gli ordini nella sequenza voluta, scegli la cella di uscita, fornisci gli ingredienti e collega la corrente. Questa cucina conosce solo poche ricette. Abilità in cucina: {cookingSkill}.</PRF_SelfCookerI_HelpText>
+  <PRF_SelfCookerII_HelpText>Aggiungi gli ordini nella sequenza voluta, scegli la cella di uscita, fornisci gli ingredienti e collega la corrente. Usa le ricette del fornello elettrico che richiedono al massimo {cookingSkill} in cucina.</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>Aggiungi gli ordini nella sequenza voluta, scegli la cella di uscita, fornisci gli ingredienti e collega la corrente. Usa le ricette del fornello elettrico. Abilità in cucina: {cookingSkill}. Non causa intossicazioni alimentari.</PRF_SelfCookerIII_HelpText></LanguageData>

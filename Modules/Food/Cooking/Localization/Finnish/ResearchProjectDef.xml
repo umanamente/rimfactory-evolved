@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCooking.label>Automaattikokkaus</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>Ensimmäinen taso automatisoidun ruoanlaiton tutkimuksesta mahdollistaa rakennusten rakentamisen, jotka voivat itse valmistaa aterioita. Se on kuin oma kokki, mutta nämä laitteet eivät tee henkisiä taukoja turhista syistä.\nTämä avaa yksinkertaiset ruokamuodot ja omistellut koneet, hyvän sisäänpääsyn automaatioon.</PRF_SelfCooking.description>
-  <PRF_SelfCookingII.label>Parannettu itse-ruoanlaitto</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>Toisen tason automaattinen ruoanlaitto mahdollistaa entistä paremman laadun ruokien tuottamisen keittimistä.</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCooking.label>automaattikeittiö</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>Automaattikeittiön ensimmäisellä tasolla rakennukset valmistavat ruoan itse. Kuin oma kokki, mutta ilman hermoromahduksia hölmöistä syistä.\nAvaa yksinkertaiset ruoat ja erikoiskoneet, hyvän alun automaatiolle.</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>parannettu automaattikeittiö</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>Automaattikeittiön toisella tasolla ateriat ovat vielä parempia.</PRF_SelfCookingII.description></LanguageData>

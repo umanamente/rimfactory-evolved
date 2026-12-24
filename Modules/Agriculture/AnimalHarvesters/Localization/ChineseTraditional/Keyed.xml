@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>動物接近建築物時會自動收集動物的毛皮。在這些站點存放食物，使動物可以進入該站點，以便自動收集動物毛皮。</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>動物接近建築物時會自動收集動物的奶。在這些站點存放食物，使動物可以進入該站點，以便自動收集動物奶。</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>動物接近建築物時會自動收集動物的毛皮與奶。在這些站點上存儲食物，使動物可以進入該站點。 </PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>自動為走近的動物剪毛。在站內存放食物即可吸引動物。</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>自動為走近的動物擠奶。在站內存放食物即可吸引動物。</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>自動採集走近的動物的產品。在站內存放食物即可吸引動物。</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>兩者</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>剪毛</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>擠奶</RFE_HarvesterModeMilking>
@@ -11,5 +11,5 @@
   <RFE_HarvesterModeOnlyMilking>僅擠奶</RFE_HarvesterModeOnlyMilking>
   <RFE_HarvesterModeShearingAndMilking>剪毛和擠奶</RFE_HarvesterModeShearingAndMilking>
   <RFE_HarvesterModeTip>選擇是否剪毛、擠奶或兩者兼顧。其他動物資源仍會收集。</RFE_HarvesterModeTip>
-  <RFE_HarvesterModeInspect>采集模式：{0}</RFE_HarvesterModeInspect>
+  <RFE_HarvesterModeInspect>採集模式：{0}</RFE_HarvesterModeInspect>
 </LanguageData>

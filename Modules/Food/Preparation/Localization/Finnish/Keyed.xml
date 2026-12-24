@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfPrepper_HelpText>Automaattinen ruoan esivalmistuspöytä. Toimita raaka-aineet, niin laite valmistaa reseptien tuotteet valittuun lähtöruutuun.</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>Tämä vaarallisen näköinen kone käsittelee kuolleita olentoja ja tuottaa niistä lihaa, nahkaa sekä muita sopivia sivutuotteita. Tyhjennä lähtöruutu nopeasti, jotta kone ei tukkeudu: vain yksi tuote voidaan sijoittaa kerrallaan, ja useimmista eläimistä saadaan vähintään kaksi tuotetta.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>Automaattinen elintarvikkeiden käsittelypöytä. Tuo raaka-aineet, niin tuotteet asetetaan valittuun lähtöruutuun.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>Tämä vaarallisen näköinen kone tekee kuolleista eläimistä lihaa, nahkaa ja muita sivutuotteita. Tyhjennä lähtöruutu nopeasti, ettei kone jää jumiin: se voi asettaa vain yhden tuotteen kerrallaan, ja lähes jokaisesta eläimestä saa vähintään kaksi.</PRF_MeatGrinder_HelpText></LanguageData>

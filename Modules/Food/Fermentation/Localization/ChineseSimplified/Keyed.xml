@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FermentingBarrel_HelpText>要设置此建筑物，请转到“清单”标签，然后按顺序排列所需的帐单。 然后配置输出，以使黄色单元格成为发酵后要放置啤酒的位置。 最后，在麦芽汁周围放上麦芽汁（如果您使用的是智能漏斗，请记住检查“允许禁食”开关），并为其通电。</PRF_FermentingBarrel_HelpText></LanguageData>
+  <PRF_FermentingBarrel_HelpText>设置此建筑时，打开“清单”页面，按顺序添加需要的清单。然后设置输出，让黄色格子位于发酵后放置成品的地方。最后把原料放在周围（如果使用智能进料口，请记得启用“允许使用禁用物品”），并接通电力。</PRF_FermentingBarrel_HelpText></LanguageData>

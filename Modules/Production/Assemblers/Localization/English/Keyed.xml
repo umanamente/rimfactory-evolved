@@ -2,12 +2,12 @@
 <LanguageData>
   <!-- Translators: Instructional help for a basic assembler: bill ordering, output selection, ingredient supply,
        power connection, and recipe learning via a portable database; includes skill and artistic level notes. -->
-  <!-- Translators: Bills are RimWorld production work orders (the vanilla Bills tab), not invoices or money. Learn recipes means teach the portable database the worktable recipe; the colonist does not personally acquire a skill. -->
-  <PRF_TypeOneAssembler_I_HelpText>Add bills in the desired order, select the output cell, supply ingredients and connect power. Learn recipes from nearby worktables with a portable recipe database, then install it within the assembler’s database range.\n\nSkill level: 10. Artistic: 9.</PRF_TypeOneAssembler_I_HelpText>
+  <!-- Translators: Bills are RimWorld production work orders (the vanilla Bills tab), not invoices or money. Learn recipes means teach the portable database the worktable recipe; the colonist does not personally acquire a skill. The game replaces the names in braces with the numbers of this machine. Keep the names unchanged. -->
+  <PRF_TypeOneAssembler_I_HelpText>Add bills in the desired order, select the output cell, supply ingredients and connect power. Learn recipes from nearby worktables with a portable recipe database, then install it within the assembler’s database range.\n\nSkill level: {baseSkill}. Artistic: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
   <!-- Translators: Help for an advanced assembler that gains speed/quality with use; explains similar setup
        steps and recipe sharing; lists higher skill/artistic requirements. -->
-  <!-- Translators: Keep both improvements: speed AND product quality increase with use, whereas only the speed bonus decays during inactivity. Bills are production orders, and skill and artistic are different attributes. -->
-  <PRF_TypeTwoAssembler_I_HelpText>This assembler improves its speed and quality with practice. Its speed bonus decays during inactivity. Add bills, select the output cell, supply ingredients and connect power. Use a portable recipe database to learn recipes and share them with the assembler.\n\nSkill level: 20. Artistic: 12.</PRF_TypeTwoAssembler_I_HelpText>
+  <!-- Translators: Keep both improvements: speed AND product quality increase with use, whereas only the speed bonus decays during inactivity. Bills are production orders, and skill and artistic are different attributes. The game replaces the names in braces with the numbers of this machine. Keep the names unchanged. -->
+  <PRF_TypeTwoAssembler_I_HelpText>This assembler improves its speed and quality with practice. Its speed bonus decays during inactivity. Add bills, select the output cell, supply ingredients and connect power. Use a portable recipe database to learn recipes and share them with the assembler.\n\nSkill level: {baseSkill}. Artistic: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
   <!-- Translators: Tooltip or status line indicating the current bill being processed, showing its name and
        remaining work amount. Format arguments: {0} = bill description, {1} = work remaining amount. Reference:
        Building_ProgrammableAssembler.cs. -->

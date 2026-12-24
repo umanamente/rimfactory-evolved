@@ -2,16 +2,16 @@
 <LanguageData>
 
   <PRF_Shearer.label>自动剪毛站</PRF_Shearer.label>
-  <PRF_Shearer.description>自动剪毛站看上去是一个2x2的饲料箱，在箱子下方是一套机器臂和剪刀，它将以最轻柔的方式进行剪毛工作，并将毛料放在动物站立的地方。 适用于任何已被驯服的动物。</PRF_Shearer.description>
+  <PRF_Shearer.description>装有动作传感器和工业剪毛机的工作站，可快速自动采集殖民地动物的毛。\n\n放入食物即可吸引动物。羊毛等产品会放在所选格子。</PRF_Shearer.description>
 
   <PRF_Milker.label>自动挤奶站</PRF_Milker.label>
-  <PRF_Milker.description>自动挤奶站是一个2x2的饲养箱，在箱子下面是一组复杂的机器臂和收集器，用于采集动物的奶。 适用于任何已被驯服的动物。</PRF_Milker.description>
+  <PRF_Milker.description>装有伺服控制奶管的工作站，能自动找到乳房并为动物挤奶。\n\n放入食物即可吸引动物。奶会放在所选格子。</PRF_Milker.description>
 
-  <PRF_GenericAnimalHarvester.label>通用动物饲养站</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>可以从动物身上挤奶/剪毛的高级版本自动饲养站。</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester.label>牲畜采集机 T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>配有多种工具的精密设施，能温和地采集各类畜产品，连最奇特的物种也不例外。\n\n放入食物即可吸引动物。产品会放在所选格子。</PRF_GenericAnimalHarvester.description>
 
 
 
-  <PRF_GenericAnimalHarvester_II.label>太空级牲畜采集机</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>先进的牲畜采集机，可从动物身上收集多种产物。正面设有提取区，增加功率可扩大范围。安装 RimFridge 后，设备可冷藏食物，防止腐坏。</PRF_GenericAnimalHarvester_II.description>
+  <PRF_GenericAnimalHarvester_II.label>牲畜采集机 T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>先进的采集机，能从动物身上获得多种产品。超频可扩大采集区域。如果装有 RimFridge，它会冷藏自己的食物，防止变质。</PRF_GenericAnimalHarvester_II.description>
 </LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FermentingBarrel.label>ферментаційний резервуар</PRF_FermentingBarrel.label>
-  <PRF_FermentingBarrel.description>Повністю автоматизований резервуар для ферментації алкогольних напоїв. Автономно регулює температуру, щоб зберегти найкращу якість.</PRF_FermentingBarrel.description></LanguageData>
+  <PRF_FermentingBarrel.label>бродильний чан</PRF_FermentingBarrel.label>
+  <PRF_FermentingBarrel.description>Повністю автоматичний бродильний чан. Сам підтримує температуру, щоб зберегти найкращу якість.</PRF_FermentingBarrel.description></LanguageData>

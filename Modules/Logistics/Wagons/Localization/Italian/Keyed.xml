@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonSupply>Rifornimenti</RFE_WagonSupply>
-  <RFE_WagonNetwork>Collegamenti</RFE_WagonNetwork>
+  <RFE_WagonSupply>Carico</RFE_WagonSupply>
+  <RFE_WagonNetwork>Rete</RFE_WagonNetwork>
   <RFE_WagonUpgrades>Moduli</RFE_WagonUpgrades>
   <RFE_WagonLoad>Carico: {0}/{1}</RFE_WagonLoad>
   <RFE_WagonMove>Sposta carro</RFE_WagonMove>
-  <RFE_WagonMoveDesc>Scegli una cella di parcheggio. Il carro attende che i trasportatori e le prenotazioni del carico siano liberi prima di partire.</RFE_WagonMoveDesc>
-  <RFE_WagonStop>Annulla meta</RFE_WagonStop>
-  <RFE_WagonDrive>Invio automatico</RFE_WagonDrive>
-  <RFE_WagonDriveDesc>Invia automaticamente il carro ai cantieri in base alla domanda di materiali, al tempo di percorrenza e al trasporto salvato. I movimenti manuali disattivano l'invio automatico.</RFE_WagonDriveDesc>
-  <RFE_WagonManual>Conduzione manuale</RFE_WagonManual>
+  <RFE_WagonMoveDesc>Scegli una cella di parcheggio. Prima di partire il carro aspetta che i trasportatori finiscano e le prenotazioni si liberino.</RFE_WagonMoveDesc>
+  <RFE_WagonStop>Annulla destinazione</RFE_WagonStop>
+  <RFE_WagonDrive>Guida automatica</RFE_WagonDrive>
+  <RFE_WagonDriveDesc>Manda il carro ai cantieri in base al fabbisogno di materiali, al tempo di viaggio e ai tragitti risparmiati. La guida manuale disattiva quella automatica.</RFE_WagonDriveDesc>
+  <RFE_WagonManual>Guida manuale</RFE_WagonManual>
   <RFE_WagonTravelling>In viaggio verso {0} · {1}/{2}</RFE_WagonTravelling>
-  <RFE_WagonFuel>Non c'è abbastanza chemfuel per il percorso</RFE_WagonFuel>
+  <RFE_WagonFuel>Chemfuel insufficiente per il viaggio</RFE_WagonFuel>
   <RFE_WagonRouting>Calcolo percorso</RFE_WagonRouting>
   <RFE_WagonWaiting>In attesa di accesso al carico</RFE_WagonWaiting>
-  <RFE_WagonNoRoad>Nessun percorso o spazio di parcheggio disponibile</RFE_WagonNoRoad>
+  <RFE_WagonNoRoad>Nessuna strada libera o parcheggio</RFE_WagonNoRoad>
   <RFE_WagonFitting>Installazione modulo</RFE_WagonFitting>
-  <RFE_WagonServiceSpace>Libera una cella adiacente per l'installazione</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>Rifornimento</RFE_WagonEnabled>
-  <RFE_WagonAutomatic>Riempimento automatico slot liberi</RFE_WagonAutomatic>
+  <RFE_WagonServiceSpace>Libera una cella vicina per l'installazione</RFE_WagonServiceSpace>
+  <RFE_WagonEnabled>Rifornisci</RFE_WagonEnabled>
+  <RFE_WagonAutomatic>Scelta automatica</RFE_WagonAutomatic>
   <RFE_WagonAdvanced>Avanzate</RFE_WagonAdvanced>
-  <RFE_WagonPlans>Piante</RFE_WagonPlans>
-  <RFE_WagonFrames>Cornici</RFE_WagonFrames>
+  <RFE_WagonPlans>Progetti</RFE_WagonPlans>
+  <RFE_WagonFrames>Strutture</RFE_WagonFrames>
   <RFE_WagonRadius>Raggio</RFE_WagonRadius>
   <RFE_WagonSearch>Cerca</RFE_WagonSearch>
   <RFE_WagonMaterial>Materiale</RFE_WagonMaterial>
@@ -29,40 +29,40 @@
   <RFE_WagonMin>Min</RFE_WagonMin>
   <RFE_WagonMax>Max</RFE_WagonMax>
   <RFE_WagonOrder>Priorità</RFE_WagonOrder>
-  <RFE_WagonUnpin>Scollega</RFE_WagonUnpin>
-  <RFE_WagonPin>Collega</RFE_WagonPin>
+  <RFE_WagonUnpin>Sblocca</RFE_WagonUnpin>
+  <RFE_WagonPin>Fissa</RFE_WagonPin>
   <RFE_WagonExclude>Escludi</RFE_WagonExclude>
-  <RFE_WagonAllow>Autorizza</RFE_WagonAllow>
-  <RFE_WagonPolicy0>Trasporto salvato</RFE_WagonPolicy0>
-  <RFE_WagonPolicy1>Prima il più vicino</RFE_WagonPolicy1>
-  <RFE_WagonPolicy2>Piccoli lavori</RFE_WagonPolicy2>
-  <RFE_WagonWireless>Consegna wireless</RFE_WagonWireless>
-  <RFE_WagonNetworkHelp>Le fonti vengono provate nell'ordine indicato. La prenotazione mantiene questo numero di unità di ogni materiale in deposito.</RFE_WagonNetworkHelp>
+  <RFE_WagonAllow>Permetti</RFE_WagonAllow>
+  <RFE_WagonPolicy0>Meno tragitti</RFE_WagonPolicy0>
+  <RFE_WagonPolicy1>Prima i più vicini</RFE_WagonPolicy1>
+  <RFE_WagonPolicy2>Cantieri piccoli</RFE_WagonPolicy2>
+  <RFE_WagonWireless>Consegna senza fili</RFE_WagonWireless>
+  <RFE_WagonNetworkHelp>I depositi vengono consultati in ordine. La riserva di ogni materiale resta nel deposito.</RFE_WagonNetworkHelp>
   <RFE_WagonSource>Deposito</RFE_WagonSource>
   <RFE_WagonReserve>Riserva</RFE_WagonReserve>
   <RFE_WagonNoSources>Nessun deposito compatibile su questa mappa.</RFE_WagonNoSources>
   <RFE_WagonLink>Connetti</RFE_WagonLink>
   <RFE_WagonOnline>Collegato</RFE_WagonOnline>
   <RFE_WagonOffline>Scollegato</RFE_WagonOffline>
-  <RFE_WagonOff>Disattivo</RFE_WagonOff>
+  <RFE_WagonOff>Spento</RFE_WagonOff>
   <RFE_WagonSlots>Installati {0} · In coda {1}</RFE_WagonSlots>
-  <RFE_WagonResearch>Richiede ricerca di modernizzazione del carro.</RFE_WagonResearch>
-  <RFE_WagonInstall>Coda</RFE_WagonInstall>
-  <RFE_WagonCancel>Annulla coda</RFE_WagonCancel>
-  <RFE_WagonModuleHold>Piatto di carico</RFE_WagonModuleHold>
+  <RFE_WagonResearch>Richiede la ricerca «Modernizzazione dei carri».</RFE_WagonResearch>
+  <RFE_WagonInstall>Metti in coda</RFE_WagonInstall>
+  <RFE_WagonCancel>Togli dalla coda</RFE_WagonCancel>
+  <RFE_WagonModuleHold>Vano di carico</RFE_WagonModuleHold>
   <RFE_WagonModuleEngine>Motore</RFE_WagonModuleEngine>
-  <RFE_WagonModuleJacks>Bracci idraulici</RFE_WagonModuleJacks>
-  <RFE_WagonModuleTank>Sistema di carburante</RFE_WagonModuleTank>
-  <RFE_WagonModuleTyres>Ruote da terreno</RFE_WagonModuleTyres>
+  <RFE_WagonModuleJacks>Martinetti idraulici</RFE_WagonModuleJacks>
+  <RFE_WagonModuleTank>Sistema di serbatoi</RFE_WagonModuleTank>
+  <RFE_WagonModuleTyres>Pneumatici fuoristrada</RFE_WagonModuleTyres>
   <RFE_WagonModuleReceiver>Ricevitore</RFE_WagonModuleReceiver>
-  <RFE_WagonModuleController>Controllo</RFE_WagonModuleController>
+  <RFE_WagonModuleController>Controller</RFE_WagonModuleController>
   <RFE_WagonModuleSteering>Sterzo</RFE_WagonModuleSteering>
-  <RFE_WagonEffectHold>Slot di carico extra</RFE_WagonEffectHold>
-  <RFE_WagonEffectEngine>Velocità di guida più alta</RFE_WagonEffectEngine>
-  <RFE_WagonEffectJacks>Impiego più rapido</RFE_WagonEffectJacks>
-  <RFE_WagonEffectTank>Più celle per unità di carburante</RFE_WagonEffectTank>
-  <RFE_WagonEffectTyres>Penalità del terreno ridotta</RFE_WagonEffectTyres>
-  <RFE_WagonEffectReceiver>Intervallo di trasferimento più breve</RFE_WagonEffectReceiver>
+  <RFE_WagonEffectHold>Più posti di carico</RFE_WagonEffectHold>
+  <RFE_WagonEffectEngine>Guida più veloce</RFE_WagonEffectEngine>
+  <RFE_WagonEffectJacks>Più veloce sui martinetti</RFE_WagonEffectJacks>
+  <RFE_WagonEffectTank>Più celle per unità di chemfuel</RFE_WagonEffectTank>
+  <RFE_WagonEffectTyres>Meno rallentamenti fuori strada</RFE_WagonEffectTyres>
+  <RFE_WagonEffectReceiver>Consegna più veloce</RFE_WagonEffectReceiver>
   <RFE_WagonEffectController>Una connessione in più</RFE_WagonEffectController>
   <RFE_WagonTurn1>Angolo di sterzata 45°</RFE_WagonTurn1>
   <RFE_WagonTurn2>Assi controsterzanti</RFE_WagonTurn2>
@@ -75,30 +75,30 @@
   <RFE_WagonGrade4>Snodo</RFE_WagonGrade4>
   <RFE_WagonTransitOnly>Solo transito</RFE_WagonTransitOnly>
   <RFE_WagonHalt>Ferma in sicurezza</RFE_WagonHalt>
-  <RFE_WagonHaltHelp>Ferma alla prossima posizione di parcheggio libera e disattiva la spedizione automatica.</RFE_WagonHaltHelp>
-  <RFE_WagonHalting>Ricerca di una fermata sicura</RFE_WagonHalting>
-  <RFE_WagonStoppedInTransit>Fermo durante il tragitto. Scegli una nuova destinazione o annulla il percorso.</RFE_WagonStoppedInTransit>
-  <RFE_WagonNoLink>Nessuna fonte attiva. Collega un deposito o disattiva la consegna wireless.</RFE_WagonNoLink>
-  <RFE_WagonFullPins>I materiali di priorità più alta occupano tutti i slot rimanenti.</RFE_WagonFullPins>
-  <RFE_WagonRetarget>Cambia meta</RFE_WagonRetarget>
-  <RFE_WagonRetargetDesc>Scegli una nuova cella di parcheggio. Il carro pianifica un nuovo percorso durante il viaggio e cambia direzione al primo momento sicuro.</RFE_WagonRetargetDesc>
-  <RFE_WagonRetargeting>Riprogrammazione del percorso verso {0}</RFE_WagonRetargeting>
-  <RFE_WagonModuleClearing>Modulo disboscamento</RFE_WagonModuleClearing>
+  <RFE_WagonHaltHelp>Si ferma al prossimo parcheggio libero e disattiva la guida automatica.</RFE_WagonHaltHelp>
+  <RFE_WagonHalting>Cerca un punto sicuro per fermarsi</RFE_WagonHalting>
+  <RFE_WagonStoppedInTransit>Fermo lungo la strada. Scegli una nuova destinazione o libera il percorso.</RFE_WagonStoppedInTransit>
+  <RFE_WagonNoLink>Nessuna fonte attiva. Collega un deposito o disattiva la consegna senza fili.</RFE_WagonNoLink>
+  <RFE_WagonFullPins>I materiali con priorità più alta occupano tutti i posti.</RFE_WagonFullPins>
+  <RFE_WagonRetarget>Cambia destinazione</RFE_WagonRetarget>
+  <RFE_WagonRetargetDesc>Scegli una nuova cella di parcheggio. Il carro ricalcola il percorso in viaggio e svolta appena è sicuro.</RFE_WagonRetargetDesc>
+  <RFE_WagonRetargeting>Nuovo percorso verso {0}</RFE_WagonRetargeting>
+  <RFE_WagonModuleClearing>Sega</RFE_WagonModuleClearing>
   <RFE_WagonEffectClearing>Rimuove dal percorso gli alberi consentiti</RFE_WagonEffectClearing>
-  <RFE_WagonModuleGateway>Porta bidirezionale</RFE_WagonModuleGateway>
-  <RFE_WagonEffectGateway>Trasferisce il carico in eccesso ai depositi collegati</RFE_WagonEffectGateway>
+  <RFE_WagonModuleGateway>Gateway bidirezionale</RFE_WagonModuleGateway>
+  <RFE_WagonEffectGateway>Manda le eccedenze ai depositi collegati</RFE_WagonEffectGateway>
   <RFE_WagonClearRoad>Libera il percorso</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>Durante il tragitto abbatte gli alberi spontanei consentiti se liberare il percorso fa risparmiare tempo. Gli alberi protetti, piantati e riservati restano ostacoli.</RFE_WagonClearRoadHelp>
-  <RFE_WagonCutting>Rimozione albero a {0}</RFE_WagonCutting>
+  <RFE_WagonCutting>Abbatte un albero a {0}</RFE_WagonCutting>
   <RFE_WagonSendEnabled>Invia risorse</RFE_WagonSendEnabled>
   <RFE_WagonSendFilter>Filtro di uscita</RFE_WagonSendFilter>
-  <RFE_WagonSendQueue>Coda in entrata: {0}/{1} pile</RFE_WagonSendQueue>
-  <RFE_WagonInputSlots>Posti coda entrata</RFE_WagonInputSlots>
-  <RFE_WagonReleaseSurplus>Sblocca il surplus presente</RFE_WagonReleaseSurplus>
+  <RFE_WagonSendQueue>Coda di ingresso: {0}/{1} pile</RFE_WagonSendQueue>
+  <RFE_WagonInputSlots>Posti della coda di ingresso</RFE_WagonInputSlots>
+  <RFE_WagonReleaseSurplus>Libera le eccedenze</RFE_WagonReleaseSurplus>
   <RFE_WagonDirectionReceive>Ricevi</RFE_WagonDirectionReceive>
   <RFE_WagonDirectionSend>Invia</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Entrambi</RFE_WagonDirectionBoth>
-  <RFE_WagonLimitSend>Limita invio</RFE_WagonLimitSend>
+  <RFE_WagonLimitSend>Limita l'invio</RFE_WagonLimitSend>
   <RFE_WagonModuleDroneBay>Vano droni da costruzione</RFE_WagonModuleDroneBay>
   <RFE_WagonDroneLevel>Droni: {0} · raggio {1}</RFE_WagonDroneLevel>
   <RFE_WagonDrones>Droni</RFE_WagonDrones>

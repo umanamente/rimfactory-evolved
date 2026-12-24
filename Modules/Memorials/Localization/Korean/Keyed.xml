@@ -8,19 +8,19 @@
   <RFE.Collection.Tab>수집품</RFE.Collection.Tab>
   <RFE.Collection.Title>Thornsworth 기념 조각상</RFE.Collection.Title>
   <RFE.Collection.Legendary>전설적인 조각상</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0}에서 세상에 단 하나뿐인 조각상을 완성했습니다. 작품명은 ‘{1}’입니다.</RFE.Collection.Created>
-  <RFE.Collection.Collect>작품에 얽힌 이야기를 읽고 모든 조각상을 모아 보세요. 예술 기계에 대형 조각상을 더 주문하세요. 걸작이 나올 때마다 이 시리즈의 새 작품이 탄생할 수 있습니다.</RFE.Collection.Collect>
-  <RFE.Collection.Collected>모든 조각상을 모았습니다! 마지막 작품에 얽힌 이야기를 읽어 보세요. 예술 기계의 ‘{0}’ 탭에서 모든 작품의 이야기를 다시 볼 수 있습니다.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0}에서 만든 조각상입니다. 세상에 단 하나뿐입니다.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>제작 {0}/{1}   ·   남은 작품 {2}개</RFE.Collection.Progress>
-  <RFE.Collection.Complete>제작 {0}/{1}   ·   수집 완료</RFE.Collection.Complete>
-  <RFE.Collection.Locked>미제작</RFE.Collection.Locked>
-  <RFE.Collection.Empty>이곳에 기념 조각상이 표시됩니다. Thornsworth 예술 기계에 대형 조각상 제작을 지시하세요. 걸작이 완성될 때마다 일정 확률로 세상에 하나뿐인 전설적인 조각상이 탄생합니다.</RFE.Collection.Empty>
+  <RFE.Collection.Created>세상에 단 하나뿐인 조각상 ‘{1}’ 완성. 제작: {0}.</RFE.Collection.Created>
+  <RFE.Collection.Collect>작품에 얽힌 이야기를 읽고 모든 조각상을 모아 보세요. 기계에 대형 조각상을 더 주문하세요. 걸작이 나올 때마다 이 시리즈의 새 작품이 탄생할 수 있습니다.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>모든 조각상을 모았습니다! 마지막 작품에 얽힌 이야기를 읽어 보세요. 기계의 ‘{0}’ 탭에서 모든 작품의 이야기를 다시 볼 수 있습니다.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>제작: {0}. 같은 조각상은 두 번 다시 만들지 않습니다.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>{1} 중 {0} 제작   ·   {2} 남음</RFE.Collection.Progress>
+  <RFE.Collection.Complete>{1} 중 {0} 제작   ·   컬렉션 완성</RFE.Collection.Complete>
+  <RFE.Collection.Locked>아직 제작되지 않음</RFE.Collection.Locked>
+  <RFE.Collection.Empty>기념 조각상이 여기에 표시됩니다. Thornsworth의 예술품 가공기에 대형 조각상을 주문하세요. 걸작이 나올 때마다 세상에 하나뿐인 전설적 조각상이 될 수 있습니다.</RFE.Collection.Empty>
   <RFE.Collection.Jump>조각상으로 이동</RFE.Collection.Jump>
-  <RFE.Collection.Series>{0} 수집품</RFE.Collection.Series>
+  <RFE.Collection.Series>{0} 컬렉션</RFE.Collection.Series>
   <RFE.Collection.Total>전체 {1}개 중 {0}개</RFE.Collection.Total>
   <RFE.Collection.Page>{1}쪽 중 {0}쪽</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>독특한 조각상이 여기에 표시됩니다. Thornsworth 예술 기계에서 대형 조각상을 제작하세요. 걸작이 완성될 때마다 독특한 전설 등급 조각상으로 바뀔 수 있습니다.</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>세상에 하나뿐인 조각상이 여기에 표시됩니다. Thornsworth의 예술품 가공기에 대형 조각상을 주문하세요. 걸작이 나올 때마다 세상에 하나뿐인 전설적 조각상이 될 수 있습니다.</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>3D 프린팅</RFE.Memorial.Printer.Title>
   <!-- 번역자 참고: ‘회색 먼지’는 미세한 기계가 걷잡을 수 없이 자기 복제를 거듭하는 공상 과학 속 ‘그레이 구’(grey goo / gray goo)를 암시합니다. 평범해 보이는 회색 먼지가 하룻밤 사이에 정확히 두 배로 늘어난다는 점을 살려 주세요. 게임 본문에서는 이 농담을 설명하지 마세요. -->

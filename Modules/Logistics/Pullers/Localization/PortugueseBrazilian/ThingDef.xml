@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_GrowzonePuller_I.label>puchador de Zona de plantio</PRF_GrowzonePuller_I.label>
-    <PRF_GrowzonePuller_I.description>(PRF) Um extrator que puxa alimentos de zonas de cultivo e os coloca em armazenamento ou em uma correia.</PRF_GrowzonePuller_I.description>
+    <PRF_GrowzonePuller_I.label>coletor de zona de cultivo</PRF_GrowzonePuller_I.label>
+    <PRF_GrowzonePuller_I.description>Pega itens de uma zona de cultivo vizinha. Para funcionar, precisa tocá-la.</PRF_GrowzonePuller_I.description>
 
-    <PRF_SimplePuller_I.label>Puchador de itens mkI</PRF_SimplePuller_I.label>
-    <PRF_SimplePuller_I.description>Um extrator que puxa itens de A para B. Coloque-o no chão e ligue-o para começar a puxar dos estoques, E / S, correias, caixas para E / S, correias, armazenamento ... Muito flexível em sua conexão!\n\nLEMBRAR para ligá-lo após a colocação!</PRF_SimplePuller_I.description>
+    <PRF_SimplePuller_I.label>braço de transferência Mk.I</PRF_SimplePuller_I.label>
+    <PRF_SimplePuller_I.description>Move itens da célula de entrada (branca) para a de saída (amarela). Configure os filtros e depois ligue-o.\nMuito flexível: funciona com zonas de estoque, depósitos, todas as esteiras, portas E/S e mais.</PRF_SimplePuller_I.description>
 
-    <PRF_SimplePuller_II.label>puchador de itens mkII</PRF_SimplePuller_II.label>
-    <PRF_SimplePuller_II.description>Um extrator atualizado que funciona a uma velocidade mais alta do que o extrator mkI. puxando dos estoques, E / S, correias, caixas Em E / S, correias, armazenamento ... Muito flexível em sua conexão!\n\nLEMBRAR-SE para ligá-lo após a colocação!</PRF_SimplePuller_II.description>
+    <PRF_SimplePuller_II.label>braço de transferência Mk.II</PRF_SimplePuller_II.label>
+    <PRF_SimplePuller_II.description>Um braço de transferência melhorado e mais rápido. Move itens da célula de entrada (branca) para a de saída (amarela). Muito flexível em suas conexões.</PRF_SimplePuller_II.description>
 
-    <PRF_SimplePuller_II_Side.label>Extrator de ângulo de item</PRF_SimplePuller_II_Side.label>
-    <PRF_SimplePuller_II_Side.description>(PRF) Um extrator com ângulo de 90 graus que move itens de A para B. Semelhante ao extrator básico, mas permitindo voltas! Você pode trocar a direção (esquerda / direita) após a colocação.\n\nLEMBRAR para ligá-la após a colocação!</PRF_SimplePuller_II_Side.description>
+    <PRF_SimplePuller_II_Side.label>braço de transferência angular Mk.II</PRF_SimplePuller_II_Side.label>
+    <PRF_SimplePuller_II_Side.description>Um braço de transferência que normalmente deixa os itens em ângulo reto. Depois de colocá-lo, você pode escolher células de entrada e saída vizinhas.</PRF_SimplePuller_II_Side.description>
 
-    <PRF_SimplePuller_II_Wall.label>Extrator de item de parede</PRF_SimplePuller_II_Wall.label>
-    <PRF_SimplePuller_II_Wall.description>(PRF) Um Extrator de itens embutido na parede que empurra itens de A para B.\n\nEste é colocado através de uma parede e é bem isolado para uso em freezers e seguro o suficiente para prisões onde você não quer ninguém rastejando.\n\nLembre-se de que você ainda precisa ligá-lo!</PRF_SimplePuller_II_Wall.description></LanguageData>
+    <PRF_SimplePuller_II_Wall.label>braço de transferência de parede Mk.II</PRF_SimplePuller_II_Wall.label>
+    <PRF_SimplePuller_II_Wall.description>Um braço de transferência que serve de parede e move itens da célula de entrada (branca) para a de saída (amarela). Isola o suficiente para câmaras frias e é seguro o bastante para prisões.</PRF_SimplePuller_II_Wall.description></LanguageData>

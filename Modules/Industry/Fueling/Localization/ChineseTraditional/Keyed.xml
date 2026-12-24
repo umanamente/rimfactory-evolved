@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_FuelingMachine_HelpText>加油機非常易於使用。將機械臂指向要加油的建築物，在其旁邊放置燃料並為其提供能量。</PRF_FuelingMachine_HelpText></LanguageData>
+  <PRF_FuelingMachine_HelpText>自動裝填機的用法很簡單。讓黃色格子標出的機械手臂對準需要裝填的建築，把燃料放在旁邊的白色格子裡，並接通電力。\n\n可為大多數普通的耗燃料建築補充燃料。\n還可以為迫擊砲以及一些模組的迫擊砲和砲塔裝填彈藥。\n（支援 CE 砲塔和 SoS 魚雷。）</PRF_FuelingMachine_HelpText></LanguageData>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_SteleAncientConveyor.label>고대의 컨베이어</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>받침대 부근에서 방향을 트는 고대 컨베이어 모양의 석비.</RFE_SteleAncientConveyor.description>
+  <RFE_SteleAncientConveyor.description>밑동에서 굽어지는 고대 컨베이어 모양의 석비.</RFE_SteleAncientConveyor.description>
 
   <RFE_StelePegasusWing.label>페가수스의 날개</RFE_StelePegasusWing.label>
-  <RFE_StelePegasusWing.description>날아오르는 페가수스를 돋을새김한 웅장한 석비. 윗부분은 날개의 윤곽을 따라 다듬었다.</RFE_StelePegasusWing.description>
+  <RFE_StelePegasusWing.description>날아오르는 페가수스를 새긴 웅장한 석비. 윗부분이 날개의 윤곽을 따라간다.</RFE_StelePegasusWing.description>
 
   <RFE_SteleSplitter.label>분배기</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>컨베이어 분기점 모양의 석비. 분배기 본체 위로 벨트 두 줄이 양옆으로 갈라진다.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>컨베이어 갈림목 모양의 석비. 분배기 본체 위로 벨트 두 줄이 갈라진다.</RFE_SteleSplitter.description>
 </LanguageData>

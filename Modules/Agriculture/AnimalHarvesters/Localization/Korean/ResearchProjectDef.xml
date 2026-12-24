@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_AnimalStations.label>동물 농장 I</PRF_AnimalStations.label>
-    <PRF_AnimalStations.description>가축 자원 관리를 자동화하기 위한 연구의 첫 번째 단계입니다.</PRF_AnimalStations.description>
+    <PRF_AnimalStations.label>축산 스테이션 I</PRF_AnimalStations.label>
+    <PRF_AnimalStations.description>1단계 축산 스테이션은 동물의 산물을 자동으로 수확합니다.</PRF_AnimalStations.description>
 
-    <PRF_AnimalStationsII.label>동물 농장 II</PRF_AnimalStationsII.label>
-    <PRF_AnimalStationsII.description>가축 자원 관리를 자동화하기 위한 연구의 두 번째 단계입니다.</PRF_AnimalStationsII.description>
+    <PRF_AnimalStationsII.label>축산 스테이션 II</PRF_AnimalStationsII.label>
+    <PRF_AnimalStationsII.description>2단계 축산 스테이션은 동물의 모든 산물을 한곳에서 수확합니다.</PRF_AnimalStationsII.description>
 
-    <PRF_AnimalStationsIII.label>동물 농장 III</PRF_AnimalStationsIII.label>
-    <PRF_AnimalStationsIII.description>가축 자원 관리를 자동화하기 위한 연구의 세 번째 단계입니다.</PRF_AnimalStationsIII.description>
+    <PRF_AnimalStationsIII.label>축산 스테이션 III</PRF_AnimalStationsIII.label>
+    <PRF_AnimalStationsIII.description>3단계 축산 스테이션은 자동으로 도축하고 가축 수를 정해진 규모로 유지합니다.</PRF_AnimalStationsIII.description>
 </LanguageData>

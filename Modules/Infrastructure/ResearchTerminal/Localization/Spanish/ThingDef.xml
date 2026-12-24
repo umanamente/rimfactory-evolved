@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ResearchTerminal.label>terminal de investigación de fábrica</PRF_ResearchTerminal.label>
-  <PRF_ResearchTerminal.description>Similar a un multianalizador, este dispositivo se conecta a bancadas de investigación de alta tecnología, pero con algunas capacidades adicionales.\nFunciona como una mesa de investigación simple y puede investigar cualquier tema que no requiera una bancada de investigación de alta tecnología en sí.\nAdemás de aumentar la velocidad de investigación, este terminal es necesario para ciertas investigaciones avanzadas de fábrica.</PRF_ResearchTerminal.description>
+  <PRF_ResearchTerminal.label>terminal de investigación de la fábrica</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>Se conecta a una mesa de investigación avanzada como un multi-analizador, pero hace más.\nSirve también de mesa de investigación sencilla para todos los proyectos que no exigen la avanzada.\nAcelera la investigación y es necesario para algunas tecnologías avanzadas.</PRF_ResearchTerminal.description>
 </LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_PartAssembler.label>Basisassembler</PRF_PartAssembler.label>
-  <PRF_PartAssembler.description>Dies ist ein voreingestellter Assembler, der Teile für weitere Produktion wie Komponenten, PRF-Teile und mehr herstellt.</PRF_PartAssembler.description></LanguageData>
+  <PRF_PartAssembler.label>Basis-Montageautomat</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>Ein Montageautomat mit festen Rezepten. Stellt Bauteile, PRF-Teile und weitere Teile für die Produktion her.</PRF_PartAssembler.description></LanguageData>

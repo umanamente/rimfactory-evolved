@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonPlatform.label>Будівельний візок</RFE_WagonPlatform.label>
-  <RFE_WagonPlatform.description>Ручно керований мобільний склад. Встановіть цілі запасу або дозвольте візку самостійно вибирати поблизу матеріали для будівництва.</RFE_WagonPlatform.description>
-  <RFE_WagonCourier.label>Кур’єрський візок</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Компактний будівельний вантажний візок, що може отримувати постачання з підключених цифрових сховищ. Може самостійно рухатися до проектів.</RFE_WagonCourier.description>
-  <RFE_WagonCaravan.label>Будівельний караван</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Розширений будівельний вантажний візок з довшим шасі та другим зв’язком після оновлення. Підтримує автоматичне направлення і бездротове постачання.</RFE_WagonCaravan.description>
-  <RFE_WagonService.label>Оновлення візка</RFE_WagonService.label>
-  <RFE_WagonService.description>Доставте компоненти сюди, щоб встановити вибраний модуль на припаркований будівельний вантажний візок.</RFE_WagonService.description>
-  <RFE_WagonTransit.label>Візок у русі</RFE_WagonTransit.label>
-  <RFE_WagonTransit.description>Мобільне сховище під час руху. Нагальний доступ до вантажу знову після припарковання.</RFE_WagonTransit.description>
+  <RFE_WagonPlatform.label>будівельний візок</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Пересувне сховище. Самі виберіть стоянку й матеріали або дозвольте візку добирати їх для сусідніх будов. Завантажують його колоністи.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>кур'єрський візок</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Компактний візок у мережі, який приймає доставку з кількох цифрових сховищ. Може сам їздити на будови.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>будівельний караван</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Довгий візок у мережі, який може отримати другий шарнір. Підтримує автоматичний рух і бездротову доставку.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>встановлення модуля візка</RFE_WagonService.label>
+  <RFE_WagonService.description>Доставте сюди деталі, щоб установити вибраний модуль на візок, який стоїть.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>візок у русі</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Сховище в русі. Вантаж знову стане доступним, щойно візок зупиниться.</RFE_WagonTransit.description>
 </LanguageData>

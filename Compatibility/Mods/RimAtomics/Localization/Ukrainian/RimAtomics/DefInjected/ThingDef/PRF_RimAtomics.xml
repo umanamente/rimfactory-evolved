@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MiniHelperAtomic.label>міністанція RimAtomics</PRF_MiniHelperAtomic.label>
-  <PRF_MiniHelperAtomic.description>Невеликий помічник майстерні RimAtomics для обслуговування й заправки реакторів. Він може перемикати вимикачі, переносити предмети, виконувати ядерні роботи й гасити пожежі.</PRF_MiniHelperAtomic.description>
+  <PRF_MiniHelperAtomic.label>станція дронів RimAtomics</PRF_MiniHelperAtomic.label>
+  <PRF_MiniHelperAtomic.description>Невелика станція дронів для мода RimAtomics. Дрони обслуговують і заправляють реактори, перемикають вимикачі, носять предмети, виконують ядерні роботи й гасять пожежі.</PRF_MiniHelperAtomic.description>
 </LanguageData>

@@ -2,8 +2,8 @@
 <LanguageData>
 
   <PRF_FurnaceI.label>高爐</PRF_FurnaceI.label>
-  <PRF_FurnaceI.description>簡單的早期熔爐，可焚燒多餘衣物，並把原料熔煉成可用材料。\n\n自動從周圍一格的白色區域取得物品，並將成品送到指定的黃色輸出格。請及時清空輸出格，以免堵住。\n以木材為燃料。</PRF_FurnaceI.description>
+  <PRF_FurnaceI.description>自動化程度很低的簡單早期熔爐。它可以焚燒不需要的衣物，並把原材料熔煉成有用的材料。\n\n自動取用熔爐周圍白色格子裡的材料（或垃圾），輸入範圍為一格，並把成品金屬放到你指定的格子（黃色格子）。\n（請記得及時取走，以免堵塞。）\n使用木材作為燃料。</PRF_FurnaceI.description>
   <PRF_FurnaceII.label>工業熔爐</PRF_FurnaceII.label>
-  <PRF_FurnaceII.description>第二代工業熔爐，可焚燒物品及熔煉原料。需要燃料和電力，效率比上一代高。</PRF_FurnaceII.description>
-  <PRF_FurnaceIII.label>進階熔爐</PRF_FurnaceIII.label>
-  <PRF_FurnaceIII.description>先進的熔爐，可比前兩代更快焚燒物品和熔煉原料。\n\n是 Project RimFactory 中最快的熔爐，可匯入電力熔爐及焚化爐的所有配方。</PRF_FurnaceIII.description></LanguageData>
+  <PRF_FurnaceII.description>更先進的工業熔爐，可以焚燒物品，並把原材料熔煉成有用的材料。\n同時需要燃料和電力，但比早期熔爐更高效。</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>先進熔爐</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>先進的熔爐，焚燒物品和把原材料熔煉成有用材料的速度明顯快於之前的型號。\n\n（這是 Project RimFactory 中最好、最快的熔爐。）\n\n可使用金屬提煉器和焚化爐的全部配方。</PRF_FurnaceIII.description></LanguageData>

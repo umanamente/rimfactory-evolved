@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_DigitalStorageUnit_I.label>unidade de armazenamento digital</PRF_DigitalStorageUnit_I.label>
-    <PRF_DigitalStorageUnit_I.description>Armazena {capacity} pilhas e consome {powerPerStack} W por pilha. A capacidade pode ser alterada nos ajustes do mod. Os itens armazenados ficam seguros durante uma queda de energia.</PRF_DigitalStorageUnit_I.description>
+    <PRF_DigitalStorageUnit_I.label>armazenamento digital</PRF_DigitalStorageUnit_I.label>
+    <PRF_DigitalStorageUnit_I.description>Armazena {capacity} pilhas e consome {powerPerStack} W por pilha guardada. A capacidade pode ser mudada nos ajustes do mod. Os itens guardados também ficam seguros durante uma queda de energia.</PRF_DigitalStorageUnit_I.description>
 
 
   
   
 
-  <PRF_ColdStorageUnit_I.label>unidade de armazenamento de arquivo</PRF_ColdStorageUnit_I.label>
-  <PRF_ColdStorageUnit_I.description>Armazena até {capacity} pilhas e consome {powerPerStack} W por pilha. Os itens ficam seguros durante uma queda de energia. Colonos acessam o arquivo pelas portas de E/S.</PRF_ColdStorageUnit_I.description>
-  <PRF_IOPPusher_I.label>empurrador de E/S</PRF_IOPPusher_I.label>
-  <PRF_IOPPusher_I.description>Porta de E/S modificada. Empurra itens diretamente para a célula seguinte, para uma esteira ou para o chão. Economiza o espaço de um extrator e funciona principalmente como saída.</PRF_IOPPusher_I.description></LanguageData>
+  <PRF_ColdStorageUnit_I.label>depósito de arquivo</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Armazena até {capacity} pilhas e consome {powerPerStack} W por pilha guardada. Os itens guardados ficam seguros durante uma queda de energia. Os colonos acessam os itens do arquivo pelas portas E/S.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>empurrador E/S</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Esta porta E/S modificada empurra os itens direto para a célula vizinha, para uma esteira ou para o chão, e poupa o espaço de um braço de transferência.\nSó faz sair itens.</PRF_IOPPusher_I.description></LanguageData>

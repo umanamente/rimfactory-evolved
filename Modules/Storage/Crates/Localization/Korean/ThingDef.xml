@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_WoodCrate_I.label>작은 나무 상자</PRF_WoodCrate_I.label>
-    <PRF_WoodCrate_I.description>물품 {capacity}더미를 보관하는 작은 나무 상자입니다. 보관된 물품은 내구도가 저하되지 않습니다.</PRF_WoodCrate_I.description>
+    <PRF_WoodCrate_I.description>{capacity}더미를 보관하는 작고 단순한 상자입니다. 상자 안의 물품은 손상되지 않습니다.</PRF_WoodCrate_I.description>
     
     <PRF_WoodCrate_II.label>나무 상자</PRF_WoodCrate_II.label>
-    <PRF_WoodCrate_II.description>물품 {capacity}더미를 보관하는 큰 나무 상자입니다. 보관된 물품은 내구도가 저하되지 않습니다.</PRF_WoodCrate_II.description>
+    <PRF_WoodCrate_II.description>{capacity}더미를 보관하는 큰 상자입니다. 상자 안의 물품은 손상되지 않습니다.</PRF_WoodCrate_II.description>
 
     <PRF_SteelCrate_I.label>작은 강철 상자</PRF_SteelCrate_I.label>
-    <PRF_SteelCrate_I.description>물품 {capacity}더미를 보관하는 작은 강철 상자입니다. 보관된 물품은 내구도가 저하되지 않습니다.</PRF_SteelCrate_I.description>
+    <PRF_SteelCrate_I.description>{capacity}더미를 보관하는 작은 강철 상자입니다. 상자 안의 물품은 손상되지 않습니다.</PRF_SteelCrate_I.description>
 
     <PRF_SteelCrate_II.label>강철 상자</PRF_SteelCrate_II.label>
-    <PRF_SteelCrate_II.description>물품 {capacity}더미를 보관하는 큰 강철 상자입니다. 보관된 물품은 내구도가 저하되지 않습니다.</PRF_SteelCrate_II.description></LanguageData>
+    <PRF_SteelCrate_II.description>{capacity}더미를 보관하는 큰 강철 상자입니다. 상자 안의 물품은 손상되지 않습니다.</PRF_SteelCrate_II.description></LanguageData>

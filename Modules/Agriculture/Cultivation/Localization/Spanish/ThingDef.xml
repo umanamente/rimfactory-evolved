@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DroneCultivator_I.label>cultivador de drones</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>El primer cultivador automatizado, este dispositivo utiliza drones simples para sembrar, regar y cosechar tus cultivos. Es lento pero representa un buen primer paso hacia la agricultura automática.</PRF_DroneCultivator_I.description>
-  <PRF_DroneCultivator_II_sun.label>cultivador de drones Mk.II (lámpara solar)</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>El cultivador automático Mark II. Al emplear drones mejorados para realizar tus tareas agrícolas, la funcionalidad de las operaciones de cultivo automatizado mejora considerablemente. Los drones transportarán a un almacén, I/O o caja si están dentro del alcance. Esta versión incluye una lámpara solar integrada y, con investigación especializada, puede actualizar los drones incluidos al nivel {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_I.label>cultivador con drones</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>El primer cultivador automático siembra y cosecha con un dron sencillo. Es lento, pero es un buen primer paso hacia la agricultura automatizada.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_II_sun.label>cultivador con drones Mk.II (lámpara solar)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>El cultivador automático Mk.II. Sus drones mejorados hacen el trabajo del campo de forma mucho más eficiente. Llevan la cosecha a una zona de almacenamiento, un puerto E/S o una caja a su alcance. Esta versión lleva una lámpara solar integrada, y una investigación especial sube la habilidad de los drones a {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
   <PRF_Sprinkler_I.label>aspersor</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>Un pequeño aspersor que riega tus plantas y aumenta su crecimiento en {growth} por ronda. ¡Los efectos también son acumulables!</PRF_Sprinkler_I.description>
-  <PRF_DroneCultivator_II.label>cultivador de drones Mk.II</PRF_DroneCultivator_II.label>
-  <PRF_DroneCultivator_II.description>El cultivador automático Mark II. Al emplear drones mejorados para realizar tus tareas agrícolas, la funcionalidad de las operaciones de cultivo automatizado mejora considerablemente. Los drones transportarán a un almacén, I/O o caja si están dentro del alcance.</PRF_DroneCultivator_II.description>
-  <PRF_DroneCultivator_III.label>cultivador de drones Mk.III</PRF_DroneCultivator_III.label>
-  <PRF_DroneCultivator_III.description>El cultivador automático Mark III. Con el uso de drones extremadamente avanzados, este dispositivo puede llevar tus operaciones agrícolas al siguiente nivel. Los drones incluidos transportarán a un almacén, I/O o caja si está dentro del alcance.</PRF_DroneCultivator_III.description>
-  <PRF_OldTypeCultivator_I.label>cultivador nano</PRF_OldTypeCultivator_I.label>
-  <PRF_OldTypeCultivator_I.description>Una forma alternativa de cultivador de alta tecnología que alberga mecanitas en lugar de drones. Las mecanitas pueden sembrar, cosechar y mantener una zona de cultivo o hidropónicos. También enviará el producto a una celda para su posterior procesamiento.</PRF_OldTypeCultivator_I.description>
-  <PRF_OldTypeCultivator_Sun.label>cultivador nano (lámpara solar)</PRF_OldTypeCultivator_Sun.label>
-  <PRF_OldTypeCultivator_Sun.description>Una forma alternativa del cultivador de alta tecnología que alberga mecanitas en lugar de drones. Las mecanitas pueden sembrar, cosechar y mantener una zona de cultivo o hidropónicos. También enviará el producto a una celda para su posterior procesamiento. Este modelo incluye una lámpara solar integrada.</PRF_OldTypeCultivator_Sun.description>
-  <PRF_OldTypeCultivator_Xl.label>cultivador nano Mk.II</PRF_OldTypeCultivator_Xl.label>
-  <PRF_OldTypeCultivator_Xl.description>Un cultivador XL altamente avanzado que alberga mecanitas en lugar de drones. Los mecanitas incluidos sembrarán, cosecharán y mantendrán una zona de cultivo o hidropónicos. También enviará el producto a una celda para su posterior procesamiento.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_I.description>Un pequeño aspersor que riega las plantas y adelanta su crecimiento en {growth} en cada pasada. ¡Los efectos de varios aspersores se suman!</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_II.label>cultivador con drones Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>El cultivador automático Mk.II. Sus drones mejorados hacen el trabajo del campo de forma mucho más eficiente. Llevan la cosecha a una zona de almacenamiento, un puerto E/S o una caja a su alcance.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>cultivador con drones Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>El cultivador automático Mk.III. Unos drones extremadamente avanzados llevan tu agricultura al siguiente nivel. Llevan la cosecha a una zona de almacenamiento, un puerto E/S o una caja a su alcance.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>nanocultivador</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Otro tipo de cultivador de alta tecnología, que usa mecanitas en lugar de drones. Los mecanitas siembran, cosechan y cuidan áreas de cultivo o contenedores hidropónicos. La cosecha sale a una celda desde la que se puede procesar.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>nanocultivador (lámpara solar)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Otro tipo de cultivador de alta tecnología, que usa mecanitas en lugar de drones. Los mecanitas siembran, cosechan y cuidan áreas de cultivo o contenedores hidropónicos. La cosecha sale a una celda desde la que se puede procesar. Este modelo lleva una lámpara solar integrada.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>nanocultivador Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Un cultivador XL muy avanzado, que usa mecanitas en lugar de drones. Los mecanitas siembran, cosechan y cuidan áreas de cultivo o contenedores hidropónicos. La cosecha sale a una celda desde la que se puede procesar.</PRF_OldTypeCultivator_Xl.description>
   <PRF_Sprinkler_II.label>aspersor Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>Un aspersor mejorado que utiliza IA avanzada para calcular y distribuir las necesidades de fertilizante de cada planta en cada pulverización, optimizando la tasa de crecimiento de cada planta. Las plantas afectadas aumentan su crecimiento en {growth} por ronda. Los efectos son acumulables.</PRF_Sprinkler_II.description>
+  <PRF_Sprinkler_II.description>Un aspersor mejorado cuya IA avanzada calcula y reparte el fertilizante que necesita cada planta. Las plantas adelantan su crecimiento en {growth} en cada pasada. Los efectos de varios aspersores se suman.</PRF_Sprinkler_II.description>
 </LanguageData>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <ButcherCorpseDrone.label>спасти труп дрона</ButcherCorpseDrone.label>
-  <ButcherCorpseDrone.description>Спасение материалов из сломанного дрона.</ButcherCorpseDrone.description>
-  <ButcherCorpseDrone.jobString>Спасение трупа дрона.</ButcherCorpseDrone.jobString>
+  <ButcherCorpseDrone.label>разобрать сломанного дрона</ButcherCorpseDrone.label>
+  <ButcherCorpseDrone.description>Извлечь материалы из сломанного дрона.</ButcherCorpseDrone.description>
+  <ButcherCorpseDrone.jobString>Разбирает сломанного дрона.</ButcherCorpseDrone.jobString>
 
 </LanguageData>

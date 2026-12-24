@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_RoboticArm.label>brazo robótico</PRF_RoboticArm.label>
-  <PRF_RoboticArm.description>Brazo robótico eléctrico necesario para la construcción de edificios automatizados. Se puede fabricar en la mesa de mecanizado robótico.</PRF_RoboticArm.description>
-  <PRF_ElectronicChip_I.label>chip IA básico</PRF_ElectronicChip_I.label>
-  <PRF_ElectronicChip_I.description>Unidad tensorial que contiene la IA más rudimentaria. Se utiliza en máquinas y robots tempranos.</PRF_ElectronicChip_I.description>
-  <PRF_MachineFrame_II.label>marco de máquina medio</PRF_MachineFrame_II.label>
-  <PRF_MachineFrame_II.description>Marco de máquina de tamaño medio usado para construir máquinas más complejas y grandes.</PRF_MachineFrame_II.description>
-  <PRF_MachineFrame_I.label>marco de máquina pequeño</PRF_MachineFrame_I.label>
-  <PRF_MachineFrame_I.description>Marco de máquina pequeño pero sencillo utilizado en la construcción de edificios automatizados.</PRF_MachineFrame_I.description>
-  <PRF_MachineFrame_III.label>marco de máquina avanzado</PRF_MachineFrame_III.label>
-  <PRF_MachineFrame_III.description>Carcasa vacía de un edificio de automatización avanzada.</PRF_MachineFrame_III.description>
-  <PRF_DroneModule.label>DVR (empaquetado)</PRF_DroneModule.label>
-  <PRF_DroneModule.description>Vehículo aéreo no tripulado capaz de realizar tareas simples. Debe instalarse en una estación de drones para recibir la programación adecuada.</PRF_DroneModule.description>
-  <PRF_ElectronicChip_II.label>núcleo IA avanzado</PRF_ElectronicChip_II.label>
+  <PRF_RoboticArm.description>Un brazo robótico eléctrico necesario para construir edificios automáticos. Se fabrica en la mesa de mecanizado robótico.</PRF_RoboticArm.description>
+  <PRF_ElectronicChip_I.label>chip de IA simple</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>Una unidad de cálculo tensorial con una IA muy simple. Para las primeras máquinas y robots.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>armazón de máquina mediano</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Un armazón mediano para máquinas más grandes y complejas.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>armazón de máquina pequeño</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Un armazón pequeño y sencillo para construir edificios automáticos.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>armazón de máquina avanzado</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>La carcasa vacía de un edificio automático avanzado.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>módulo de dron</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Una aeronave no tripulada para tareas sencillas. Debe instalarse en una estación de drones para recibir el programa adecuado.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>núcleo de IA mejorado</PRF_ElectronicChip_II.label>
   <PRF_ElectronicChip_II.description>Unidad de procesamiento avanzado que contiene IA de alta tecnología, utilizada en máquinas y robots avanzados.</PRF_ElectronicChip_II.description>
-  <PRF_ElectronicChip_III.label>procesador cuántico</PRF_ElectronicChip_III.label>
-  <PRF_ElectronicChip_III.description>En computación cuántica, un qubit o bit cuántico es la unidad básica de información cuántica: la versión cuántica del bit binario clásico, físicamente realizada con un dispositivo de dos estados. Un qubit es un sistema cuántico de dos estados, uno de los sistemas cuánticos más simples que muestra la peculiaridad de la mecánica cuántica.</PRF_ElectronicChip_III.description>
+  <PRF_ElectronicChip_III.label>procesador de cúbits</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>En la computación cuántica, un cúbit o bit cuántico es la unidad básica de información cuántica, el equivalente del bit clásico, realizado físicamente mediante un sistema de dos estados. Es uno de los sistemas cuánticos más simples en los que se manifiesta la rareza de la mecánica cuántica.</PRF_ElectronicChip_III.description>
 
-  <PRF_DataDisk.label>bobina de cinta magnética</PRF_DataDisk.label>
-  <PRF_DataDisk.description>Una bobina de cinta magnética. Aparentemente, puede almacenar 64 megabytes. Qué primitiva... Se utiliza para crear bases de datos de recetas para máquinas PRF.</PRF_DataDisk.description>
+  <PRF_DataDisk.label>carrete de cinta magnética</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Un carrete de cinta magnética. Al parecer contiene 64 megabytes. Qué primitivo… Sirve para construir las bases de datos de recetas de las máquinas PRF.</PRF_DataDisk.description>
 </LanguageData>

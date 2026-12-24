@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MeatGrinder.label>moulin à viande</PRF_MeatGrinder.label>
-  <PRF_MeatGrinder.description>Moulin précis qui transforme les cadavres en tas de matériaux utilisables : viande, cuir, etc.</PRF_MeatGrinder.description>
-  <PRF_SelfPrepper.label>processeur alimentaire industriel</PRF_SelfPrepper.label>
-  <PRF_SelfPrepper.description>Machine conçue pour bouillir, moudre ou broyer des aliments bruts en ingrédients plus adaptés à la cuisine et à la brassage.</PRF_SelfPrepper.description>
+  <PRF_MeatGrinder.label>hachoir à viande industriel</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Une machine de précision qui découpe les carcasses en matériaux utiles comme la viande et le cuir.</PRF_MeatGrinder.description>
+  <PRF_SelfPrepper.label>transformateur alimentaire</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Cuit, hache ou moud les aliments crus en ingrédients mieux adaptés à la cuisine et au brassage.</PRF_SelfPrepper.description>
 </LanguageData>

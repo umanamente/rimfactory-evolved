@@ -5,14 +5,14 @@
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>правий сенсор зору</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>лівий сенсор слуху</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>правий сенсор слуху</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
-  <PRFDrone.corePart.parts.left_arm_joint.customLabel>ліва суглоб руки</PRFDrone.corePart.parts.left_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.customLabel>суглоб лівої руки</PRFDrone.corePart.parts.left_arm_joint.customLabel>
   <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>ліва рука</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
-  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>лівий вісок</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
-  <PRFDrone.corePart.parts.right_arm_joint.customLabel>правий суглоб руки</PRFDrone.corePart.parts.right_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>лівий захват</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.customLabel>суглоб правої руки</PRFDrone.corePart.parts.right_arm_joint.customLabel>
   <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>права рука</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
-  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>правий вісок</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>правий захват</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
   <PRFDrone.corePart.parts.left_propeller.customLabel>лівий пропелер</PRFDrone.corePart.parts.left_propeller.customLabel>
-  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>ліва лопата пропелера</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>лопать лівого пропелера</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
   <PRFDrone.corePart.parts.right_propeller.customLabel>правий пропелер</PRFDrone.corePart.parts.right_propeller.customLabel>
-  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>права лопата пропелера</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>лопать правого пропелера</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
 </LanguageData>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_FurnaceI.label>masuuni</PRF_FurnaceI.label>
-  <PRF_FurnaceI.description>Yksinkertainen alkupään uuni, jossa on vain vähän automaatiota. Polttaa tarpeettomat vaatteet ja sulattaa raaka-aineita käyttökelpoisiksi materiaaleiksi.\n\nOttaa syöttömateriaalit (tai roskat) automaattisesti uunia ympäröivistä valkoisista ruuduista. Syöttöalue ulottuu yhden ruudun päähän. Valmiit metallit siirretään valitsemaasi lähtöruutuun (keltainen).\n(Muista poistaa ne nopeasti, ettei uuni tukkeudu.)\nKäyttää sulattamiseen puupolttoainetta.</PRF_FurnaceI.description>
+  <PRF_FurnaceI.description>Yksinkertainen, alkeellinen uuni, jossa on hieman automaatiota. Polttaa tarpeettomat vaatteet ja sulattaa raaka-aineet käyttökelpoisiksi materiaaleiksi.\n\nOttaa materiaalit (tai jätteet) automaattisesti ympäröivistä valkoisista ruuduista ja asettaa valmiin metallin keltaiseen ruutuun, jonka voit valita.\n(Tyhjennä se nopeasti, ettei uuni jää jumiin.)\nPolttaa puuta.</PRF_FurnaceI.description>
   <PRF_FurnaceII.label>teollisuusuuni</PRF_FurnaceII.label>
-  <PRF_FurnaceII.description>Tämä toisen sukupolven, edistyneempi teollisuusuuni polttaa esineitä ja sulattaa raaka-aineita käyttökelpoisiksi materiaaleiksi.\nTarvitsee sekä polttoainetta että sähköä, mutta on edellistä uunia tehokkaampi.</PRF_FurnaceII.description>
-  <PRF_FurnaceIII.label>kehittynyt uuni</PRF_FurnaceIII.label>
-  <PRF_FurnaceIII.description>Kehittynyt uuni polttaa esineitä ja sulattaa raaka-aineita käyttökelpoisiksi materiaaleiksi huomattavasti edeltäjiään nopeammin.\n\n(Tämä on Project RimFactoryn paras ja nopein uuni.)\n\nTuo kaikki sähköisen sulattamon ja krematorion reseptit.</PRF_FurnaceIII.description></LanguageData>
+  <PRF_FurnaceII.description>Kehittyneempi teollisuusuuni, joka polttaa esineitä ja sulattaa raaka-aineet käyttökelpoisiksi materiaaleiksi.\nTarvitsee polttoainetta ja virtaa, mutta on tehokkaampi kuin alkeellinen uuni.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>edistynyt uuni</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Edistynyt uuni, joka polttaa esineitä ja sulattaa raaka-aineita edeltäjiään nopeammin.\n\n(Project RimFactoryn paras ja nopein uuni.)\n\nOsaa kaikki sähköisen sulatusuunin ja krematorion reseptit.</PRF_FurnaceIII.description></LanguageData>

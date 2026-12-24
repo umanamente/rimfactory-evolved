@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_SteleAncientConveyor.label>Conveyor antico</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>Una stele di pietra a forma di conveyor antico con una curvatura alla base.</RFE_SteleAncientConveyor.description>
-  <RFE_StelePegasusWing.label>Ala del Pegaso</RFE_StelePegasusWing.label>
-  <RFE_StelePegasusWing.description>Una grande stele che raffigura un Pegaso in volo. La parte superiore della lastra segue il contorno dell’ala.</RFE_StelePegasusWing.description>
+  <RFE_SteleAncientConveyor.label>Antico nastro trasportatore</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Una stele di pietra a forma di antico nastro trasportatore, con una curva alla base.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>L'ala di Pegaso</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Una grande stele che raffigura un Pegaso in volo. La parte superiore della lastra segue il contorno dell'ala.</RFE_StelePegasusWing.description>
   <RFE_SteleSplitter.label>Deviatore</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>Una stele di pietra a forma di giunzione conveyor. Due nastri si diramano sopra l’abitacolo dello splitter.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>Una stele di pietra a forma di biforcazione di un nastro. Due nastri si separano sopra l'alloggiamento del deviatore.</RFE_SteleSplitter.description>
 </LanguageData>

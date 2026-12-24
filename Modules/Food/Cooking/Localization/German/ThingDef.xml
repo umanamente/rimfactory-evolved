@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCookerI.label>Industrieller Kochautomat</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>Ein industrieller Kochautomat, der automatisch einfache Speisen zubereitet. Benötigt Rohstoffe und Strom. Kochfertigkeit: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}. Weiße Zellen zeigen den Eingangsbereich; die gelbe Zelle zeigt die Ausgabe.</PRF_SelfCookerI.description>
-  <PRF_SelfCookerII.label>moderner Auto­koch</PRF_SelfCookerII.label>
-  <PRF_SelfCookerII.description>Ein automatisierter Koch, der elektrische Herdrezepte nutzt. Koch‑Skill: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}.</PRF_SelfCookerII.description>
-  <PRF_SelfCookerIII.label>Spacer‑Koch</PRF_SelfCookerIII.label>
-  <PRF_SelfCookerIII.description>Ein fortschrittlicher automatischer Koch, der elektrische Herdrezepte verwendet. Koch‑Skill: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}. Verursacht keine Lebensmittelvergiftung während der Produktion.</PRF_SelfCookerIII.description></LanguageData>
+  <PRF_SelfCookerI.label>industrieller Kochautomat</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Ein industrieller Kochautomat, der einfache Speisen zubereitet. Benötigt Rohkost und Strom. Kochfertigkeit: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}. Weiße Zellen zeigen den Eingabebereich, die gelbe Zelle zeigt die Ausgabe.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>moderner Kochautomat</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Ein Kochautomat, der die Rezepte des elektrischen Herds nutzt. Kochfertigkeit: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>Hightech-Kochautomat</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Ein fortschrittlicher Kochautomat, der die Rezepte des elektrischen Herds nutzt. Kochfertigkeit: {cookingSkill}. Arbeitsgeschwindigkeit: ×{workSpeed}. Verursacht keine Lebensmittelvergiftungen.</PRF_SelfCookerIII.description></LanguageData>

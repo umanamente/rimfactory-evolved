@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_AutonomousMining.label>自動採石場</PRF_AutonomousMining.label>
-  <PRF_AutonomousMining.description>可建造從地下深處開採隨機礦物和岩石的設備。多數自動採礦設備可能引來蟲族。</PRF_AutonomousMining.description>
+  <PRF_AutonomousMining.label>自動採礦</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>可以建造從地下深處開採隨機礦物和石頭的建築。大多數自動採礦方式都可能引起蟲族注意，請多加留意。</PRF_AutonomousMining.description>
 
 
 
 
 
 
-  <PRF_AutonomousMining.discoveredLetterTitle>自動採礦入門</PRF_AutonomousMining.discoveredLetterTitle>
-  <PRF_AutonomousMiningII.label>改良型自動採石場</PRF_AutonomousMiningII.label>
-  <PRF_AutonomousMiningII.description>可建造開採速度更快的自動採礦機，引發蟲災的機率維持不變。</PRF_AutonomousMiningII.description>
-  <PRF_AutonomousMiningIII.label>深層採石場</PRF_AutonomousMiningIII.label>
-  <PRF_AutonomousMiningIII.description>可建造兩類先進採礦機。一種只產出資源，不產出岩塊。另一種可以指定要開採的資源。兩類三級採礦機都能抑制振動，不會引來蟲族。</PRF_AutonomousMiningIII.description>
-  <PRF_AutonomousMining.discoveredLetterText>螺旋鑽機研究已完成，解鎖一級自動採礦機。\n它會逐步開採隨機資源，也可能像原版鑽機一樣引發蟲災。\n\n二級採礦機採用相同原理，但速度更快，產出鋼鐵而非礦渣。\n\n三級採礦機有兩種。一種會隨機採出稀有礦石，不產出岩塊。另一種可指定目標礦石，主要產出該礦石，偶爾也會挖到雜物或稀有礦石。\n\n可在模組設定中解除礦種限制，包括其他模組加入的礦石。</PRF_AutonomousMining.discoveredLetterText>
+  <PRF_AutonomousMining.discoveredLetterTitle>提示：自動採礦入門</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>改進型自動採礦</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>建造速度更快、更先進的自動鑽機，但引發蟲災的頻率不變。</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>地核採礦</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>建造兩種更先進的鑽機。一種只產出資源而不產出石頭，另一種可以定向開採指定資源。3 級鑽機採用先進的減振技術，都不會引發蟲災。</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>你研究了螺旋鑽機，解鎖了 1 級自動鑽機。\n這台鑽機會隨時間開採隨機物品。和原版深鑽機一樣，它可能引發蟲災。\n\n2 級鑽機是同類設備，只是更快，而且開採鋼鐵而不是金屬碎片。\n\n3 級有兩種鑽機。\n第一種和前幾代一樣隨機開採，產出隨機的稀有礦石，不含石塊。\n第二種是新型鑽機，可以準確設定需要哪種礦石。它主要開採該礦石，但也有機會挖到廢料和稀有礦石。\n\n如果想為鑽機啟用不平衡的模式並解鎖模組新增的所有礦石，可以在模組設定中更改。</PRF_AutonomousMining.discoveredLetterText>
 </LanguageData>

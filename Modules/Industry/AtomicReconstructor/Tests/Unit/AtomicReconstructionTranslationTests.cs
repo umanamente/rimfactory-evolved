@@ -10,9 +10,9 @@ namespace ProjectRimFactory.Tests;
 public class AtomicReconstructionTranslationTests
 {
     [Theory]
-    [InlineData(1, 1, "速度倍数：1（EMC 消耗：1 倍）")]
-    [InlineData(2, 4, "速度倍数：2（EMC 消耗：4 倍）")]
-    [InlineData(20, 400, "速度倍数：20（EMC 消耗：400 倍）")]
+    [InlineData(1, 1, "速度倍率：1（EMC 消耗系数：×1）")]
+    [InlineData(2, 4, "速度倍率：2（EMC 消耗系数：×4）")]
+    [InlineData(20, 400, "速度倍率：20（EMC 消耗系数：×400）")]
     public void SimplifiedChineseDisplaysTheAlreadyCalculatedConsumptionFactor(
         int speedFactor, int consumptionFactor, string expected)
     {

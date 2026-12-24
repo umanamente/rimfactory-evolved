@@ -86,7 +86,7 @@
          recipe label. -->
     <description>Crush unwanted stone chunks to dust in order to completely destroy them.</description>
     <!-- Translators: Job string displayed while a pawn is crushing stone chunks during this recipe. -->
-    <jobString>Chrushing.</jobString>
+    <jobString>Crushing stone chunks.</jobString>
     <workAmount>600</workAmount>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <requiredGiverWorkType>Hauling</requiredGiverWorkType>

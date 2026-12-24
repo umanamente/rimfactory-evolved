@@ -5,7 +5,7 @@
   <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
 
   <RFE.Collection.Tab>Sammlung</RFE.Collection.Tab>
-  <RFE.Collection.Title>Thornsworth‑Sammlung</RFE.Collection.Title>
+  <RFE.Collection.Title>Thornsworth-Sammlung</RFE.Collection.Title>
   <RFE.Collection.Legendary>Legendäre Skulptur</RFE.Collection.Legendary>
   <RFE.Collection.Created>{0} hat eine einzigartige Skulptur „{1}“ erschaffen. Sie ist die einzige ihrer Art in dieser Welt.</RFE.Collection.Created>
   <RFE.Collection.Collect>Lies ihre Geschichte und vervollständige die Sammlung. Gib weitere große Skulpturen an der Maschine in Auftrag. Jedes meisterliche Werk kann ein neues Stück der Serie werden.</RFE.Collection.Collect>
@@ -16,7 +16,7 @@
   <RFE.Collection.Locked>Noch nicht hergestellt</RFE.Collection.Locked>
   <RFE.Collection.Empty>Gedenkskulpturen erscheinen hier. Gib an Thornsworths Kunstmaschine eine große Skulptur in Auftrag. Aus jedem meisterlichen Werk kann eine einzigartige legendäre Skulptur werden.</RFE.Collection.Empty>
   <RFE.Collection.Jump>Zur Skulptur springen</RFE.Collection.Jump>
-  <RFE.Collection.Series>{0}‑Sammlung</RFE.Collection.Series>
+  <RFE.Collection.Series>{0}-Sammlung</RFE.Collection.Series>
   <RFE.Collection.Total>Gesamt {0} von {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Seite {0} von {1}</RFE.Collection.Page>
   <RFE.Collection.EmptySeries>Einzigartige Skulpturen erscheinen hier. Gib an Thornsworths Kunstmaschine eine große Skulptur in Auftrag. Aus jedem meisterlichen Werk kann eine einzigartige legendäre Skulptur werden.</RFE.Collection.EmptySeries>

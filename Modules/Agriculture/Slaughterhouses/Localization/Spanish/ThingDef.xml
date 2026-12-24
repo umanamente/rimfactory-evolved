@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Slaughterhouse.label>matadero avanzado</PRF_Slaughterhouse.label>
-  <PRF_Slaughterhouse.description>Asegura la matanza automática de los animales excedentes según tus límites de manada y entrega las carcasas completas al destino seleccionado. Los animales explosivos como boomalopes y boomrats detonarán dentro de la máquina, dañándola y requiriendo reparación. Revisa los efectos de muerte en la configuración del matadero.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse.label>matadero</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Sacrifica automáticamente los animales sobrantes según los límites del rebaño y deja los cadáveres enteros en la celda de salida elegida. Los animales explosivos, como los bumalopes y las bumratas, explotan dentro de la máquina, que después hay que reparar. Los efectos de muerte se encuentran en los ajustes de sacrificio.</PRF_Slaughterhouse.description>
   <PRF_Slaughterhouse_II.label>matadero blindado T2</PRF_Slaughterhouse_II.label>
-  <PRF_Slaughterhouse_II.description>Asegura la matanza automática de los animales excedentes según tus límites de manada y entrega las carcasas completas al destino seleccionado. La cámara blindada atrapa explosiones y nubes tóxicas durante el sacrificio. Revisa la configuración del matadero para efectos desconocidos que puedan evadir la protección.</PRF_Slaughterhouse_II.description>
+  <PRF_Slaughterhouse_II.description>Sacrifica automáticamente los animales sobrantes según los límites del rebaño y deja los cadáveres enteros en la celda de salida elegida. La cámara blindada retiene las explosiones y las nubes tóxicas. Comprueba en los ajustes de sacrificio los efectos desconocidos que pueden eludir la protección.</PRF_Slaughterhouse_II.description>
 </LanguageData>

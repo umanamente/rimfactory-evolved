@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StoneWorks.label>工業自動石材加工機</PRF_StoneWorks.label>
-  <PRF_StoneWorks.description>類似數控雕刻機的自動設備，可把岩塊加工成石磚，也能製作像樣的藝術品。</PRF_StoneWorks.description>
+  <PRF_StoneWorks.label>自動石材切割機</PRF_StoneWorks.label>
+  <PRF_StoneWorks.description>類似自動CNC 銑床的設備，把石塊切割成石磚。</PRF_StoneWorks.description>
 </LanguageData>

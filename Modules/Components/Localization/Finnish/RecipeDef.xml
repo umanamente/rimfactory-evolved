@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeDataDisk.label>valmista magneettinen tietoväylä</MakeDataDisk.label>
-  <MakeDataDisk.description>Valmistele magneettinen tietoväylä.</MakeDataDisk.description>
-  <MakeDataDisk.jobString>Tiedon tallennus</MakeDataDisk.jobString>
-  <MakePRF_DroneModule.label>valmista UAV (pakattu)</MakePRF_DroneModule.label>
+  <MakeDataDisk.label>valmista magneettinauhakela</MakeDataDisk.label>
+  <MakeDataDisk.description>Valmista magneettinauhakela.</MakeDataDisk.description>
+  <MakeDataDisk.jobString>Valmistaa magneettinauhakelaa.</MakeDataDisk.jobString>
+  <MakePRF_DroneModule.label>valmista lennokkimoduuli</MakePRF_DroneModule.label>
   <MakePRF_DroneModule.description>Valmista lennokkimoduuli.</MakePRF_DroneModule.description>
-  <MakePRF_DroneModule.jobString>Lennokkimoduulin valmistus</MakePRF_DroneModule.jobString>
-  <MakePRF_ElectronicChip_I.label>valmista perus AI -piiri</MakePRF_ElectronicChip_I.label>
-  <MakePRF_ElectronicChip_I.description>Valmista perus AI -piiri.</MakePRF_ElectronicChip_I.description>
-  <MakePRF_ElectronicChip_I.jobString>Perus AI -piirin valmistus</MakePRF_ElectronicChip_I.jobString>
-  <MakePRF_ElectronicChip_II.label>valmista edistynyt AI-ydin</MakePRF_ElectronicChip_II.label>
-  <MakePRF_ElectronicChip_II.description>Valmista edistynyt AI-ydin.</MakePRF_ElectronicChip_II.description>
-  <MakePRF_ElectronicChip_II.jobString>Edistyneen AI-ydin valmistus</MakePRF_ElectronicChip_II.jobString>
-  <MakePRF_ElectronicChip_III.label>valmista kvanttijärjestelmä</MakePRF_ElectronicChip_III.label>
-  <MakePRF_ElectronicChip_III.description>Valmista kvanttijärjestelmä.</MakePRF_ElectronicChip_III.description>
-  <MakePRF_ElectronicChip_III.jobString>Kvanttijärjestelmän valmistus</MakePRF_ElectronicChip_III.jobString>
-  <MakePRF_RoboticArm.label>valmista robotiikkaolki</MakePRF_RoboticArm.label>
-  <MakePRF_RoboticArm.description>Valmista robotiikkaolki.</MakePRF_RoboticArm.description>
-  <MakePRF_RoboticArm.jobString>Robotiikkaolkin valmistus</MakePRF_RoboticArm.jobString>
-  <MakeSmallFrame.label>valmista pieni konekehys</MakeSmallFrame.label>
-  <MakeSmallFrame.description>Valmista pieni konekehys, jota käytetään tehtaissa.</MakeSmallFrame.description>
-  <MakeSmallFrame.jobString>Kehyksen valmistus</MakeSmallFrame.jobString>
-  <MakeMediumFrame.label>valmista keskikokoinen konekehys</MakeMediumFrame.label>
-  <MakeMediumFrame.description>Valmista keskikokoinen konekehys tehtaalle.</MakeMediumFrame.description>
-  <MakeMediumFrame.jobString>Kehyksen valmistus</MakeMediumFrame.jobString>
-  <MakeLargeFrame.label>valmista edistynyt konekehys</MakeLargeFrame.label>
-  <MakeLargeFrame.description>Valmista edistynyt konekehys tehtaalle.</MakeLargeFrame.description>
-  <MakeLargeFrame.jobString>Kehyksen valmistus</MakeLargeFrame.jobString>
+  <MakePRF_DroneModule.jobString>Valmistaa lennokkimoduulia.</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>valmista yksinkertainen tekoälysiru</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Valmista yksinkertainen tekoälysiru.</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Valmistaa yksinkertaista tekoälysirua.</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>valmista edistynyt tekoälyydin</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Valmista edistynyt tekoälyydin.</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Valmistaa edistynyttä tekoälyydintä.</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>valmista kubittiprosessori</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Valmista kubittiprosessori.</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Valmistaa kubittiprosessoria.</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>valmista robottivarsi</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Valmista robottivarsi.</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Valmistaa robottivartta.</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>valmista pieni konerunko</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Valmista pieni runko tehtaan rakennuksille.</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Valmistaa runkoa.</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>valmista keskikokoinen konerunko</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Valmista keskikokoinen runko tehtaan rakennuksille.</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Valmistaa runkoa.</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>valmista edistynyt konerunko</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Valmista edistynyt runko tehtaan rakennuksille.</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Valmistaa runkoa.</MakeLargeFrame.jobString>
 </LanguageData>

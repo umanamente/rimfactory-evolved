@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>canale per oggetti</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Questo canale/nastro hopper è usato da colonie o droni per riempire un nastro di fronte senza bisogno di una cassa e di un estrattore. Fondamentalmente, è una piccola cassa che spinge automaticamente gli oggetti su un nastro.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>scivolo per nastri</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Con questo scivolo coloni o droni riempiono il nastro davanti, senza zona deposito né braccio di trasferimento. In pratica è un piccolo deposito che spinge da solo il contenuto sul nastro.</PRF_ItemSlide.description></LanguageData>

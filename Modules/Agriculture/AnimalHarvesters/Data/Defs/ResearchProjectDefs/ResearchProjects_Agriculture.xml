@@ -30,9 +30,9 @@
          discovery letter. -->
     <label>animal stations II</label>
     <baseCost>1500</baseCost>
-    <!-- Translators: Description explaining that tier II expands animal gathering, slaughtering, and breeding
-         control; appears under the research project info card. -->
-    <description>The second tier of animal station technology allows for more animal gathering and automated animal slaughtering and breeding control.</description>
+    <!-- Translators: Research description. This tier unlocks the animal harvesters T2 and T3, which gather
+         every kind of animal product. -->
+    <description>The second tier of animal station technology allows for gathering any animal product at a single station.</description>
     <prerequisites>
       <li>PRF_AnimalStations</li>
       <li>PRF_CoreTierII</li>
@@ -47,9 +47,9 @@
     <label>animal stations III</label>
     <baseCost>2000</baseCost>
     <techLevel>Spacer</techLevel>
-    <!-- Translators: Description noting that tier III further improves automated animal collection and
-         population management; shown on the research page. -->
-    <description>The third tier of animal station technology allows for more and better automated animal gathering and control.</description>
+    <!-- Translators: Research description. This tier unlocks the slaughterhouses, which slaughter animals above
+         the herd limits set by the player. -->
+    <description>The third tier of animal station technology allows for automated slaughtering, which keeps your herds at the size you set.</description>
     <prerequisites>
       <li>PRF_AnimalStationsII</li>
     </prerequisites>

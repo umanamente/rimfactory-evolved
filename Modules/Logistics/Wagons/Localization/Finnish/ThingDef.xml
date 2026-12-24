@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonPlatform.label>Rakennusvaunu</RFE_WagonPlatform.label>
-  <RFE_WagonPlatform.description>Manuaalisesti ohjattu liikkuva varasto. Aseta varastotavoitteet tai anna vaunun valita lähialueen rakennusmateriaali kuljetuksille.</RFE_WagonPlatform.description>
-  <RFE_WagonCourier.label>Rakennuskuriiri</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Kompakti rakennusvaunu, joka voi vastaanottaa tarvikkeita useista linkitetystä digivarastosta. Se voi matkustaa automaattisesti projekteihin.</RFE_WagonCourier.description>
-  <RFE_WagonCaravan.label>Rakennuskaraani</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Laajennettu rakennusvaunu, jossa pidempi runko ja toinen liitos päivityksen yhteydessä. Tukee automaattista lähetystä ja langatonta toimitusta.</RFE_WagonCaravan.description>
-  <RFE_WagonService.label>Vaunun parannus</RFE_WagonService.label>
-  <RFE_WagonService.description>Toimita komponentit tänne asentaaksesi valitun moduulin pysäytetyssä rakennusvaunussa.</RFE_WagonService.description>
-  <RFE_WagonTransit.label>Matkalla oleva vaunu</RFE_WagonTransit.label>
-  <RFE_WagonTransit.description>Liikkuva varasto matkalla. Kuorma on jälleen käytettävissä pysäytettyään.</RFE_WagonTransit.description>
+  <RFE_WagonPlatform.label>rakennusvaunu</RFE_WagonPlatform.label>
+  <RFE_WagonPlatform.description>Liikkuva varasto. Valitse pysäköintipaikka ja materiaalit itse tai anna vaunun valita ne lähistön työmaille. Yhdyskuntalaiset lastaavat sen.</RFE_WagonPlatform.description>
+  <RFE_WagonCourier.label>rakennuskuriiri</RFE_WagonCourier.label>
+  <RFE_WagonCourier.description>Pienikokoinen verkotettu vaunu, joka saa toimituksia useasta digitaalisesta varastosta. Voi ajaa työmaille automaattisesti.</RFE_WagonCourier.description>
+  <RFE_WagonCaravan.label>rakennuskaravaani</RFE_WagonCaravan.label>
+  <RFE_WagonCaravan.description>Pitkä verkotettu vaunu, johon voi lisätä toisen nivelen. Tukee automaattiajoa ja langatonta toimitusta.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>vaunun modernisointi</RFE_WagonService.label>
+  <RFE_WagonService.description>Tuo osat tänne, niin valittu moduuli asennetaan pysäköityyn vaunuun.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>liikkuva vaunu</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Liikkeellä oleva varasto. Kuorma on taas käytettävissä, kun vaunu pysäköi.</RFE_WagonTransit.description>
 </LanguageData>

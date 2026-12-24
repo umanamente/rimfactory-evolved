@@ -3,25 +3,24 @@
 
   <!--======================================= Growzone Puller ===============================================-->
 
-    <PRF_GrowzonePuller_I.label>延长捡货机</PRF_GrowzonePuller_I.label>
-    <PRF_GrowzonePuller_I.description>一种能把生长区的东西拉到仓库或皮带上的拉具。</PRF_GrowzonePuller_I.description>
+    <PRF_GrowzonePuller_I.label>种植区提取器</PRF_GrowzonePuller_I.label>
+    <PRF_GrowzonePuller_I.description>从相邻种植区取走物品的专用提取器。必须与种植区相邻才能正常工作。</PRF_GrowzonePuller_I.description>
 
 
   <!--======================================= Item Pusher ===============================================-->
 
-    <PRF_SimplePuller_II.label>自动捡货机</PRF_SimplePuller_II.label>
-    <PRF_SimplePuller_II.description>在某些情况下，可以使用从A到B的推料器，该推料器在输入/输出方面比IR推料器/拉料器更灵活</PRF_SimplePuller_II.description>
+    <PRF_SimplePuller_II.label>物品提取器 Mk.II</PRF_SimplePuller_II.label>
+    <PRF_SimplePuller_II.description>经过优化、速度更快的物品提取器。把物品从输入位置（白色格子）移到输出位置（黄色格子）。连接方式非常灵活。</PRF_SimplePuller_II.description>
 
   <!--======================================= Wall Item Pusher ===============================================-->
-    <PRF_SimplePuller_II_Wall.label>过墙自动捡货机</PRF_SimplePuller_II_Wall.label>
-    <PRF_SimplePuller_II_Wall.description>在某些情况下，可以使用从A到B的推料器，该推料器在输入/输出方面比IR推料器/拉料器更灵活</PRF_SimplePuller_II_Wall.description>
+    <PRF_SimplePuller_II_Wall.label>墙内物品提取器 Mk.II</PRF_SimplePuller_II_Wall.label>
+    <PRF_SimplePuller_II_Wall.description>同时也是墙壁的物品提取器，把物品从输入位置（白色格子）移到输出位置（黄色格子）。隔热性能足以用于冷库，坚固程度足以用于监狱。</PRF_SimplePuller_II_Wall.description>
 
   <!--======================================= Item Angle Puller===============================================-->
-    <PRF_SimplePuller_II_Side.label>自动捡货机(直角)</PRF_SimplePuller_II_Side.label>
-    <PRF_SimplePuller_II_Side.description>连接地面皮带输送机和地下输送机.
-它是地下输送机的出口.</PRF_SimplePuller_II_Side.description>
+    <PRF_SimplePuller_II_Side.label>转角物品提取器 Mk.II</PRF_SimplePuller_II_Side.label>
+    <PRF_SimplePuller_II_Side.description>默认呈直角布局的物品提取器。放置后可以选择相邻的输入格和输出格。</PRF_SimplePuller_II_Side.description>
 
 
   <PRF_SimplePuller_I.label>物品提取器 Mk.I</PRF_SimplePuller_I.label>
-  <PRF_SimplePuller_I.description>从白色输入格取出物品并推到黄色输出格。先设置筛选条件，再启动设备。\n支持储存区、储存设施、各型传送带、I/O 端口等。</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_I.description>从输入位置（白色格子）取走物品并放到输出位置（黄色格子）的设备。设置筛选后请将其开启。\n它的连接方式非常灵活，可搭配储存区、存储建筑、各种传送带、I/O 端口等使用。</PRF_SimplePuller_I.description>
 </LanguageData>

@@ -6,26 +6,26 @@
   <RFE_RefineryButton>Raffinerie</RFE_RefineryButton>
   <RFE_PartsButton>Teile</RFE_PartsButton>
   <RFE_PartArm>Roboterarm</RFE_PartArm>
-  <RFE_PartFrameSmall>Kleines Gehäuse</RFE_PartFrameSmall>
-  <RFE_PartFrameMedium>Mittleres Gehäuse</RFE_PartFrameMedium>
-  <RFE_PartFrameLarge>Großes Gehäuse</RFE_PartFrameLarge>
-  <RFE_RotorLights>Zerkleinerer-Lichter</RFE_RotorLights>
-  <RFE_RotorLightsDesc>Wählen Sie eine Lichtfarbe für jeden Zustand dieses Zerkleinerers.</RFE_RotorLightsDesc>
+  <RFE_PartFrameSmall>Kleiner Rahmen</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Mittlerer Rahmen</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Großer Rahmen</RFE_PartFrameLarge>
+  <RFE_RotorLights>Beleuchtung</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Wähle eine Lichtfarbe für jeden Zustand dieses Zerkleinerers.</RFE_RotorLightsDesc>
   <RFE_LightWorking>Läuft</RFE_LightWorking>
   <RFE_LightWaiting>Leerlauf</RFE_LightWaiting>
-  <RFE_LightFault>Ausfall</RFE_LightFault>
+  <RFE_LightFault>Defekt</RFE_LightFault>
   <RFE_RotorAmber>Bernstein</RFE_RotorAmber>
   <RFE_RotorIce>Türkis</RFE_RotorIce>
   <RFE_RotorRed>Rot</RFE_RotorRed>
   <RFE_RotorOff>Aus</RFE_RotorOff>
-  <RFE_RecycleApparel>Bekleidung</RFE_RecycleApparel>
+  <RFE_RecycleApparel>Kleidung</RFE_RecycleApparel>
   <RFE_RecycleWeapon>Waffen</RFE_RecycleWeapon>
   <RFE_RecycleWaste>Schrott</RFE_RecycleWaste>
   <RFE_RecycleMech>Mechanoiden</RFE_RecycleMech>
-  <RFE_RecycleChunks>Stücke</RFE_RecycleChunks>
+  <RFE_RecycleChunks>Brocken</RFE_RecycleChunks>
   <RFE_PrintSmall>Klein</RFE_PrintSmall>
   <RFE_PrintLarge>Groß</RFE_PrintLarge>
   <RFE_PrintGrand>Gewaltig</RFE_PrintGrand>
   <RFE_MachineIdle>Bereit</RFE_MachineIdle>
-  <RFE_MachineFault>Ausfall</RFE_MachineFault>
+  <RFE_MachineFault>Störung</RFE_MachineFault>
 </LanguageData>

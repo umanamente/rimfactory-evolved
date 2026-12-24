@@ -2,11 +2,11 @@
 <LanguageData>
 
   <PRF_IOPort_I.label>I/O 端口</PRF_IOPort_I.label>
-  <PRF_IOPort_I.description>在地图上任意位置与连接的仓储双向传输物品。</PRF_IOPort_I.description>
+  <PRF_IOPort_I.description>与地图上任意位置的已连接存储单元之间存取物品。</PRF_IOPort_I.description>
 
   
 
 
 
   <PRF_IOPort_II.label>高级 I/O 端口</PRF_IOPort_II.label>
-  <PRF_IOPort_II.description>当此端口可缩短路程时，殖民者可以从连接的仓储取货，也可通过端口交付物品。仓储决定接收哪些物品。取货范围内的机器可在殖民者使用端口的同时提取原料。</PRF_IOPort_II.description></LanguageData>
+  <PRF_IOPort_II.description>殖民者可以从连接的存储单元取走物品；如果能少走路，也可以通过同一端口存放货物。接受哪些物品由存储单元决定。殖民者使用端口时，取货范围内的机器也可以取用材料。</PRF_IOPort_II.description></LanguageData>

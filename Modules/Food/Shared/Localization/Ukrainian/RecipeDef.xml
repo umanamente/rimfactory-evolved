@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeNutrientPaste.label>Готувати пасту з поживних речовин</MakeNutrientPaste.label>
-  <MakeNutrientPaste.description>Приготувати пасту з поживних речовин, видобуваючи нутрієнти зі сировини.</MakeNutrientPaste.description>
-  <MakeNutrientPaste.jobString>Готування пасти з поживних речовин.</MakeNutrientPaste.jobString>
+  <MakeNutrientPaste.label>приготувати поживну пасту</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Приготувати порцію поживної пасти з сирої їжі.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Готує поживну пасту.</MakeNutrientPaste.jobString>
   <MakeNutrientPasteBulk.label>приготувати поживну пасту ×10</MakeNutrientPasteBulk.label>
-  <MakeNutrientPasteBulk.description>Приготувати партію з 10 пастів з поживних речовин, видобуваючи нутрієнти зі сировини.</MakeNutrientPasteBulk.description>
-  <MakeNutrientPasteBulk.jobString>Готування пасти з поживних речовин у великому обсязі.</MakeNutrientPasteBulk.jobString>
+  <MakeNutrientPasteBulk.description>Приготувати 10 порцій поживної пасти з сирої їжі.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Готує поживну пасту.</MakeNutrientPasteBulk.jobString>
 </LanguageData>

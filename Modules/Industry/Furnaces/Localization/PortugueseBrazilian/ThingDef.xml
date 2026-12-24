@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_FurnaceI.label>Forno alto</PRF_FurnaceI.label>
-    <PRF_FurnaceI.description>Um forno de estágio inicial simples com automação mínima. Queima roupas indesejadas e transforma resgates brutos em materiais úteis.\n\nAutomaticamente leva os materiais de entrada (ou lixo) dentro das células brancas ao redor do forno - tem uma faixa de entrada de uma célula - e produz (célula amarela) quaisquer metais acabados em um célula que você pode especificar.\n (lembre-se de remover rapidamente para não entupir)\n Use madeira para fundir</PRF_FurnaceI.description>
+    <PRF_FurnaceI.label>alto-forno</PRF_FurnaceI.label>
+    <PRF_FurnaceI.description>Um forno primitivo e simples com um pouco de automação. Queima as roupas indesejadas e funde matérias-primas em materiais úteis.\n\nPega automaticamente os materiais (ou os resíduos) das células brancas em volta e deixa o metal pronto na célula amarela, que você pode escolher.\n(Esvazie-a rápido para evitar entupimentos.)\nQueima madeira.</PRF_FurnaceI.description>
     
     <PRF_FurnaceII.label>forno industrial</PRF_FurnaceII.label>
-    <PRF_FurnaceII.description>Este segundo forno é um forno industrial avançado capaz de queimar itens e fundir recursos brutos em materiais úteis\nUsar eletricidade para reduzir a quantidade de madeira para queimar</PRF_FurnaceII.description>
+    <PRF_FurnaceII.description>Um forno industrial mais avançado que queima itens e funde matérias-primas em materiais úteis.\nPrecisa de combustível e energia, mas é mais eficiente que o forno primitivo.</PRF_FurnaceII.description>
 
-    <PRF_FurnaceIII.label>Forno elétrico</PRF_FurnaceIII.label>
-    <PRF_FurnaceIII.description>Fornalha avançada capaz de queimar coisas e fundir recursos brutos em materiais úteis, mais rápido do que as iterações anteriores.\n\n (Esta fornalha é a melhor e mais rápida no Projeto RimFactory.)\n\nImporta qualquer receita da Fundição Elétrica e do Crematório.</PRF_FurnaceIII.description>
+    <PRF_FurnaceIII.label>forno avançado</PRF_FurnaceIII.label>
+    <PRF_FurnaceIII.description>Um forno avançado que queima itens e funde matérias-primas mais rápido que os anteriores.\n\n(O melhor e mais rápido forno do Project RimFactory.)\n\nConhece todas as receitas do forno de fundição elétrico e do crematório.</PRF_FurnaceIII.description>
 </LanguageData>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>Keritsee eläimet automaattisesti, kun ne kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet kerittäviksi.</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>Lypsää eläimet automaattisesti, kun ne kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet lypsettäviksi.</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>Kerää eläimistä saatavat tuotteet automaattisesti, kun eläimet kulkevat rakennuksen lähellä. Säilytä laitteessa ruokaa syöttinä, joka houkuttelee eläimet tuotteiden keruuseen.</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>Keritsee automaattisesti rakennuksen läheltä kulkevat eläimet. Täytä laite ruoalla, niin se houkuttelee eläimiä luokseen.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Lypsää automaattisesti rakennuksen läheltä kulkevat eläimet. Täytä laite ruoalla, niin se houkuttelee eläimiä luokseen.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Kerää automaattisesti tuotteet rakennuksen läheltä kulkevilta eläimiltä. Täytä laite ruoalla, niin se houkuttelee eläimiä luokseen.</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>Molemmat</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>Kerintä</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>Lypsy</RFE_HarvesterModeMilking>

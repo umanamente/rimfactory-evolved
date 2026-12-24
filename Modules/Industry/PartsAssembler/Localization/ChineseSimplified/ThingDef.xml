@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_PartAssembler.label>基础组装机</PRF_PartAssembler.label>
-  <PRF_PartAssembler.description>按预设配方制作零部件，供后续加工使用，包括元件和 PRF 专用部件等。</PRF_PartAssembler.description>
+  <PRF_PartAssembler.label>基础零件组装机</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>预设好的组装机，生产后续制造所需的零件，例如零部件、PRF 零件等。</PRF_PartAssembler.description>
 </LanguageData>

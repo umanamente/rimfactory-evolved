@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>станція дронів-охоронців</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>Станція, яка вміщує до 20 дронів, здатних переносити предмети, прибирати, перемикати вимикачі й гасити пожежі. Споживає багато енергії. Зазвичай колонії потрібна лише 1 така станція.</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>станція дронів-будівельників</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>Станція, яка вміщує до 20 дронів, здатних видобувати ресурси й будувати. Споживає багато енергії. Зазвичай колонії потрібна лише 1 така станція.</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>Колекціонер дикої рослини</GrowingDroneStation.label>
-  <GrowingDroneStation.description>Станція, яка вміщує до 20 дронів, здатних зрубувати дерева й зрізати рослини. Споживає багато енергії. Зазвичай колонії потрібна лише 1 така станція.</GrowingDroneStation.description>
-  <WarDroneStation.label>станція боєпомічних дронів</WarDroneStation.label>
-  <WarDroneStation.description>Станція, що заповнена дронами, готовими допомогти вашому персонажу під час паніки. Вони не можуть битися, але допомагають гасити пожежі, заправляти артилерію та (за допомогою патчів) рятувати або захоплювати падших персонажів.</WarDroneStation.description>
+  <CaretakerDroneStation.label>станція дронів-доглядачів</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Станція для 20 дронів, які носять предмети, прибирають, перемикають вимикачі й гасять пожежі. Споживає багато енергії. Зазвичай колонії вистачає однієї такої станції.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>станція будівельних дронів</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Станція для 20 дронів, які будують і копають. Споживає багато енергії. Зазвичай колонії вистачає однієї такої станції.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>збирач диких рослин</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Станція для 20 дронів, які рубають дерева й зрізають рослини. Споживає багато енергії. Зазвичай колонії вистачає однієї такої станції.</GrowingDroneStation.description>
+  <WarDroneStation.label>станція аварійних дронів</WarDroneStation.label>
+  <WarDroneStation.description>Станція з дронами, готовими допомогти колоністам у надзвичайній ситуації. Вони гасять пожежі, заряджають міномети, а з відповідними патчами рятують або беруть у полон поранених. Вони не воюють.</WarDroneStation.description>
 </LanguageData>

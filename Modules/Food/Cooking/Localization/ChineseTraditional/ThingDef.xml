@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_SelfCookerI.label>自動烹飪機</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>自動制作簡單食物的工業烹飪機，需要原料和電力。烹飪技能：{cookingSkill}。工作速度：×{workSpeed}。白色格為輸入范圍，黃色格為輸出。</PRF_SelfCookerI.description>
+  <PRF_SelfCookerI.label>工業自動烹飪機</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>自動製作簡單食物的工業烹飪機。需要食材和電力。料理技能：{cookingSkill}。工作速度：×{workSpeed}。白色格子為輸入範圍，黃色格子為輸出位置。</PRF_SelfCookerI.description>
   <PRF_SelfCookerII.label>現代自動烹飪機</PRF_SelfCookerII.label>
-  <PRF_SelfCookerII.description>執行電爐配方的自動烹飪機。烹飪技能：{cookingSkill}。工作速度：×{workSpeed}。</PRF_SelfCookerII.description>
+  <PRF_SelfCookerII.description>使用電力料理桌配方的自動烹飪機。料理技能：{cookingSkill}。工作速度：×{workSpeed}。</PRF_SelfCookerII.description>
   <PRF_SelfCookerIII.label>太空級自動廚具</PRF_SelfCookerIII.label>
-  <PRF_SelfCookerIII.description>執行電爐配方的高級自動烹飪機。烹飪技能：{cookingSkill}。工作速度：×{workSpeed}。生產時不會引起食物中毒。</PRF_SelfCookerIII.description></LanguageData>
+  <PRF_SelfCookerIII.description>使用電力料理桌配方的太空級自動廚具。料理技能：{cookingSkill}。工作速度：×{workSpeed}。製作時不會造成食物中毒。</PRF_SelfCookerIII.description></LanguageData>

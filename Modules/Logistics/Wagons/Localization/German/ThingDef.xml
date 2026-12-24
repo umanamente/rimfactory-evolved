@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonPlatform.label>Bauwagen</RFE_WagonPlatform.label>
-  <RFE_WagonPlatform.description>Ein manuell betriebenes mobiles Lager. Setze Lagertargets oder lasse den Wagen nahegelegene Baumaterialien für Transporter auswählen.</RFE_WagonPlatform.description>
+  <RFE_WagonPlatform.description>Ein fahrbares Lager. Wähle Parkplatz und Material selbst oder lasse den Wagen Material für nahe Baustellen auswählen. Kolonisten beladen ihn.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>Baukurier</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Ein kompakter Bauwagen, der Lieferungen von mehreren verknüpften digitalen Lagern empfangen kann. Kann Projekte automatisch ansteuern.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Ein kompakter vernetzter Bauwagen, der Lieferungen aus mehreren Digitallagern empfängt. Kann Baustellen automatisch anfahren.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>Baukarawane</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Eine erweiterte Bauwagen mit längerer Karosserie und einem zweiten Gelenk bei Aufrüstung. Unterstützt automatische Entsendung und kabellose Versorgung.</RFE_WagonCaravan.description>
-  <RFE_WagonService.label>Wagenaufwertung</RFE_WagonService.label>
-  <RFE_WagonService.description>Liefer hier Komponenten, um das ausgewählte Modul auf einen geparkten Bauwagen zu installieren.</RFE_WagonService.description>
-  <RFE_WagonTransit.label>Wagen in Transit</RFE_WagonTransit.label>
-  <RFE_WagonTransit.description>Mobiles Lager im Transport. Der Laderaum wird wieder verfügbar, sobald der Wagen parkt.</RFE_WagonTransit.description>
+  <RFE_WagonCaravan.description>Ein langer vernetzter Bauwagen, der mit einem zweiten Gelenk aufgerüstet werden kann. Unterstützt automatische Fahrten und drahtlose Lieferungen.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>Wagenmodernisierung</RFE_WagonService.label>
+  <RFE_WagonService.description>Liefere hier die Teile ab, um das gewählte Modul in einen geparkten Wagen einzubauen.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>Wagen unterwegs</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Ein fahrendes Lager. Die Ladung ist wieder verfügbar, sobald der Wagen parkt.</RFE_WagonTransit.description>
 </LanguageData>

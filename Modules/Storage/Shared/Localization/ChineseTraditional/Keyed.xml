@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacks>按堆疊計數</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>按物品堆疊數計算，不按物品總數計算。</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
-  <PRF_TotalStacksNum>總堆疊數: {0}</PRF_TotalStacksNum>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>按堆計數</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>統計物品的堆數，而不是該物品的總數量</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>總堆數：{0}</PRF_TotalStacksNum>
   <PRFItemsTab>物品</PRFItemsTab>
-  <PRFStorageBuildingGainsName>這個存儲建築現在叫做{0}.</PRFStorageBuildingGainsName>
+  <PRFStorageBuildingGainsName>此儲存建築現在叫作「{0}」。</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>堆數：{0} · 結果：{1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>堆數：{0}/{1} · 結果：{2}</PRFItemsTabLabel_Crate>
   <PRFRenameMassStorageUnitLabel>重新命名</PRFRenameMassStorageUnitLabel>
-  <PRFRenameMassStorageUnitDesc>重新命名此建築物.</PRFRenameMassStorageUnitDesc>
-  <PRFMassStorageUIThingLabel>{0}堆疊</PRFMassStorageUIThingLabel>
-  <PRFCrateUIThingLabel>{0}/{1}堆疊</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>選擇殖民者...</PRFMassStorageRightClickSelectPawn>
+  <PRFRenameMassStorageUnitDesc>重新命名此建築。</PRFRenameMassStorageUnitDesc>
+  <PRFMassStorageUIThingLabel>{0} 堆</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>{0}/{1} 堆</PRFCrateUIThingLabel>
+  <PRFMassStorageRightClickSelectPawn>選擇殖民者……</PRFMassStorageRightClickSelectPawn>
   
-  <PRFReorganize>重組</PRFReorganize>
-  <PRFReorganize_Desc>重新註冊I/O端口，重新組織和重新包裝項目.</PRFReorganize_Desc>
-  <PRFReorganize_Message>重組已完成.</PRFReorganize_Message>
+  <PRFReorganize>重新整理</PRFReorganize>
+  <PRFReorganize_Desc>重新登記 I/O 連接埠，並重新整理和堆疊物品。</PRFReorganize_Desc>
+  <PRFReorganize_Message>整理完成。</PRFReorganize_Message>
   <PRFBoundStorageBuilding>物品來源</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>倉儲內 EMC：{0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>沒有連結的存儲器.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>連結的存儲器不可用於項目傳輸.</PRFBoundStorageUnitNotAvailableForIO>
-  <PRF.Common.ObeysStorageFilters>遵守倉儲篩選器</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>僅輸出目標篩選器允許的物品。沒有可用目的地時保留產物。</PRF.Common.ObeysStorageFiltersDesc>
-  <PRFItemsTabLabel_Empty>目前沒有儲存物品。</PRFItemsTabLabel_Empty>
-  <RFE_Stock_Resize>拖動右邊緣調整大小。雙擊恢復預設寬度。</RFE_Stock_Resize>
+  <PaperclipsInStorageUnit>儲存單元中的 EMC：{0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>沒有連接儲存單元。</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>連接的儲存單元目前無法收發物品。</PRFBoundStorageUnitNotAvailableForIO>
+  <PRF.Common.ObeysStorageFilters>遵守倉庫篩選</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>只輸出目的地篩選所接受的物品。沒有合適的目的地時，成品會留在機器內。</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFItemsTabLabel_Empty>目前沒有存放任何物品。</PRFItemsTabLabel_Empty>
+  <RFE_Stock_Resize>拖動右側邊緣可調整寬度。雙擊恢復預設寬度。</RFE_Stock_Resize>
   <RFE_Stock_All>全部</RFE_Stock_All>
   <RFE_Stock_Materials>材料</RFE_Stock_Materials>
   <RFE_Stock_Food>食物</RFE_Stock_Food>
-  <RFE_Stock_Products>制品</RFE_Stock_Products>
+  <RFE_Stock_Products>成品</RFE_Stock_Products>
   <RFE_Stock_Medical>醫療</RFE_Stock_Medical>
   <RFE_Stock_Gear>裝備</RFE_Stock_Gear>
   <RFE_Stock_Other>其他</RFE_Stock_Other>
@@ -35,50 +35,50 @@
   <RFE_Stock_Kinds>種類</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0} 個</RFE_Stock_Units>
   <RFE_Stock_Available>可用 {0}</RFE_Stock_Available>
-  <RFE_Stock_Locked>禁用 {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>搜索所有物品</RFE_Stock_Search>
-  <RFE_Stock_ClearSearch>清空搜索</RFE_Stock_ClearSearch>
+  <RFE_Stock_Locked>已禁用 {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>搜尋所有物品</RFE_Stock_Search>
+  <RFE_Stock_ClearSearch>清空搜尋</RFE_Stock_ClearSearch>
   <RFE_Stock_Families>所有子類別</RFE_Stock_Families>
   <RFE_Stock_Most>數量從多到少</RFE_Stock_Most>
   <RFE_Stock_Least>數量從少到多</RFE_Stock_Least>
   <RFE_Stock_Name>按名稱</RFE_Stock_Name>
   <RFE_Stock_StackOrder>堆數從多到少</RFE_Stock_StackOrder>
-  <RFE_Stock_Favorites>僅固定物品</RFE_Stock_Favorites>
+  <RFE_Stock_Favorites>僅顯示固定的物品</RFE_Stock_Favorites>
   <RFE_Stock_Compact>緊湊網格</RFE_Stock_Compact>
   <RFE_Stock_Normal>顯示名稱</RFE_Stock_Normal>
   <RFE_Stock_First>首頁</RFE_Stock_First>
   <RFE_Stock_Last>末頁</RFE_Stock_Last>
   <RFE_Stock_Previous>上一頁</RFE_Stock_Previous>
   <RFE_Stock_Next>下一頁</RFE_Stock_Next>
-  <RFE_Stock_Range>{0}–{1}/{2}</RFE_Stock_Range>
+  <RFE_Stock_Range>{0}–{1} / {2}</RFE_Stock_Range>
   <RFE_Stock_Pin>固定此種類</RFE_Stock_Pin>
   <RFE_Stock_Unpin>取消固定此種類</RFE_Stock_Unpin>
   <RFE_Stock_Reset>清除篩選</RFE_Stock_Reset>
-  <RFE_Stock_Empty>沒有匹配物品</RFE_Stock_Empty>
+  <RFE_Stock_Empty>沒有匹配的物品</RFE_Stock_Empty>
   <RFE_Stock_Material>材料</RFE_Stock_Material>
   <RFE_Stock_Quality>品質</RFE_Stock_Quality>
   <RFE_Stock_AnyMaterial>所有材料</RFE_Stock_AnyMaterial>
   <RFE_Stock_AnyQuality>所有品質</RFE_Stock_AnyQuality>
   <RFE_Stock_AnySize>所有大小</RFE_Stock_AnySize>
-  <RFE_Stock_Allowed>允許</RFE_Stock_Allowed>
-  <RFE_Stock_Forbidden>禁用</RFE_Stock_Forbidden>
+  <RFE_Stock_Allowed>已允許</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>已禁用</RFE_Stock_Forbidden>
   <RFE_Stock_Allow>允許</RFE_Stock_Allow>
-  <RFE_Stock_Forbid>禁止</RFE_Stock_Forbid>
+  <RFE_Stock_Forbid>禁用</RFE_Stock_Forbid>
   <RFE_Stock_Total>合計</RFE_Stock_Total>
-  <RFE_Stock_Full>整堆</RFE_Stock_Full>
-  <RFE_Stock_Partial>未滿堆</RFE_Stock_Partial>
+  <RFE_Stock_Full>滿堆</RFE_Stock_Full>
+  <RFE_Stock_Partial>不滿的堆</RFE_Stock_Partial>
   <RFE_Stock_Single>單個物品</RFE_Stock_Single>
   <RFE_Stock_Instances>單個物品</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>所有堆</RFE_Stock_AllStacks>
   <RFE_Stock_Close>收起詳情</RFE_Stock_Close>
-  <RFE_Stock_Back>返回倉儲</RFE_Stock_Back>
+  <RFE_Stock_Back>返回倉庫</RFE_Stock_Back>
   <RFE_Stock_Actions>殖民者命令</RFE_Stock_Actions>
-  <RFE_Stock_NoOrders>沒有可用命令</RFE_Stock_NoOrders>
-  <RFE_Stock_Drop>彈出</RFE_Stock_Drop>
-  <RFE_Stock_Failed>無法彈出選定堆。</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>無法將物品堆退回。請檢查預約、倉儲篩選器和可用空間。</RFE_Stock_ReturnFailed>
-  <RFE_Stock_Undo>撤銷</RFE_Stock_Undo>
-  <RFE_Stock_Ejected>已彈出 {0}</RFE_Stock_Ejected>
+  <RFE_Stock_NoOrders>沒有可用的命令</RFE_Stock_NoOrders>
+  <RFE_Stock_Drop>取出</RFE_Stock_Drop>
+  <RFE_Stock_Failed>無法取出所選的堆。</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>無法放回這一堆。請檢查預留情況、倉庫篩選和空位。</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Undo>復原</RFE_Stock_Undo>
+  <RFE_Stock_Ejected>已取出 {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>顯示匹配物品</RFE_Stock_Details>
-  <RFE_Stock_Durability>耐久度</RFE_Stock_Durability>
+  <RFE_Stock_Durability>耐久值</RFE_Stock_Durability>
 </LanguageData>

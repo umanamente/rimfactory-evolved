@@ -58,9 +58,9 @@
          building name in menus and on its info card. -->
     <!-- Translators: This building is an automated wool-shearing machine; use the term for a tool that clips wool from live animals without killing them. -->
     <label>shearer</label>
-    <!-- Translators: Description for the Shearer, detailing its motion‑detecting clippers, automatic wool
-         extraction, food lure requirement, and drop location. -->
-    <description>A station with motion-detecting industrial-size shearing clippers. Swiftly and automatically extracts wool from your colony's animals.\n\nKeep it stocked with food to lure the animals in for processing. Drops the produce where the sheared creature is standing.</description>    <!-- use \n for next line -->
+    <!-- Translators: Description for the shearer: motion‑detecting clippers, automatic wool extraction, food as
+         a lure and the output cell chosen by the player. -->
+    <description>A station with motion-detecting industrial-size shearing clippers. Swiftly and automatically extracts wool from your colony's animals.\n\nKeep it stocked with food to lure the animals in for processing. The wool goes to the selected output cell.</description>    <!-- use \n for next line -->
     <thingClass>ProjectRimFactory.AnimalStation.Building_Shearer</thingClass>
     <graphicData>
       <texPath>Farm/Shearer</texPath>      <!-- path to texture -->
@@ -133,9 +133,9 @@
          build menu and on its info card. -->
     <!-- Translators: This building is an automatic milking machine, not a dairy worker or milk-producing animal. -->
     <label>milker</label>
-    <!-- Translators: Description for the Milker, explaining servo‑motorized tubes, automatic milk extraction,
-         food lure, and drop location. -->
-    <description>A station equipped with servo-motorized tubes, which seek out mammary glands to milk your farm animals.\n\nKeep it stocked with food to lure animals in for processing. Drops the produce where the milked creature is standing.</description>
+    <!-- Translators: Description for the milker: servo‑motorized tubes, automatic milking, food as a lure and
+         the output cell chosen by the player. -->
+    <description>A station equipped with servo-motorized tubes, which seek out mammary glands to milk your farm animals.\n\nKeep it stocked with food to lure animals in for processing. The milk goes to the selected output cell.</description>
     <thingClass>ProjectRimFactory.AnimalStation.Building_Milker</thingClass>
     <graphicData>
       <texPath>Farm/Milker</texPath>
@@ -208,10 +208,10 @@
     <!-- Translators: Name of an advanced animal harvesting facility (Tier 2) that can extract various products;
          shown as building name in menus and on its info card. -->
     <!-- Translators: This building gathers renewable products from living animals, including milking and shearing; it is distinct from a slaughterhouse. T2 means technology tier 2. -->
-    <label>Animal Harvester T2</label>
-    <!-- Translators: Description for the Animal Harvester T2, noting its versatile tools for extracting products
-         from exotic species, food lure requirement, and drop location. -->
-    <description>A sophisticated facility boasting a variety of tools to gently extract any kind of animal products, even from the more exotic species.\n\nKeep it stocked with food to lure animals in for processing. Drops the produce where the animal is standing.</description>
+    <label>animal harvester T2</label>
+    <!-- Translators: Description for the animal harvester T2: tools for products of any species, food as a lure
+         and the output cell chosen by the player. -->
+    <description>A sophisticated facility boasting a variety of tools to gently extract any kind of animal products, even from the more exotic species.\n\nKeep it stocked with food to lure animals in for processing. The products go to the selected output cell.</description>
     <thingClass>ProjectRimFactory.AnimalStation.Building_GenericBodyResourceGatherer</thingClass>
     <graphicData>
       <texPath>Farm/Harvester</texPath>
@@ -281,11 +281,10 @@
     <defName>PRF_GenericAnimalHarvester_II</defName>
     <uiIconPath>Farm/HarvesterT3Icon</uiIconPath>
     <!-- Translators: Label shown in the build menu and inspection panel for a Tier 3 animal harvester building. -->
-    <label>Animal Harvester T3</label>
-    <!-- Translators: Description displayed on the info card of the advanced animal harvester, explaining its
-         multi‑product harvesting, adjustable pull zone, power booster range, and optional RimFridge cooling
-         feature. -->
-    <description>This is an advanced animal harvester that can harvest a wide range of products from animals, it has a front-facing pull zone that can be made larger with a power booster. If RimFridge is installed it will cool food to keep it from spoiling over time.</description>
+    <label>animal harvester T3</label>
+    <!-- Translators: Description of the advanced animal harvester. Overclock is the name of the tab with the
+         power settings. RimFridge is another mod. -->
+    <description>An advanced animal harvester that can gather a wide range of products from animals. Overclock enlarges its collection area. If RimFridge is installed, the harvester cools its food to keep it from spoiling.</description>
     <thingClass>ProjectRimFactory.AnimalStation.Building_GenericBodyResourceGatherer</thingClass>
     <graphicData>
       <texPath>Farm/HarvesterT3</texPath>

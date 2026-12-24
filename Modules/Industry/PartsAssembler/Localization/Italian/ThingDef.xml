@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_PartAssembler.label>assemblatore base</PRF_PartAssembler.label>
-  <PRF_PartAssembler.description>Questo è un assemblatore preimpostato che crea parti per la produzione successiva come componenti, parti PRF e altro.</PRF_PartAssembler.description></LanguageData>
+  <PRF_PartAssembler.description>Un assemblatore con ricette fisse. Fabbrica componenti, parti PRF e altre parti per la produzione.</PRF_PartAssembler.description></LanguageData>

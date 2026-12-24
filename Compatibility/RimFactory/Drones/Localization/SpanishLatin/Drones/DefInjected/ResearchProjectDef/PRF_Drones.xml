@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>drones de mantenimiento</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Permite a tu colonia construir la estación de drones de mantenimiento. Los drones de mantenimiento pueden transportar, realizar trabajos básicos, limpiar y apagar incendios. Crea módulos de dron en la mesa de mecanizado robótico.</PRFCaretakerDrones.description>
+  <PRFCaretakerDrones.label>drones cuidadores</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Permite construir la estación de drones cuidadores. Estos drones transportan, hacen tareas básicas, limpian y apagan incendios. Los módulos de dron se fabrican en la mesa de mecanizado robótico.</PRFCaretakerDrones.description>
   <PRFConstructionDrones.label>drones de construcción</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Permite a tu colonia construir la estación de drones de construcción. Los drones de construcción pueden construir y extraer recursos.</PRFConstructionDrones.description>
+  <PRFConstructionDrones.description>Permite construir la estación de drones de construcción. Estos drones construyen y extraen.</PRFConstructionDrones.description>
   <PRFGrowingDrones.label>drones de cultivo</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Permite a tu colonia construir la estación de drones de cultivo. Los drones de cultivo pueden sembrar, cosechar y cortar plantas. A diferencia del cultivador, los drones de cultivo no tienen alcance.</PRFGrowingDrones.description>
+  <PRFGrowingDrones.description>Permite construir la estación de drones de cultivo. Estos drones siembran, cosechan y cortan plantas. A diferencia del cultivador, su alcance no está limitado.</PRFGrowingDrones.description>
 </LanguageData>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_GrowzonePuller_I.label>extracteur de zone de culture</PRF_GrowzonePuller_I.label>
-  <PRF_GrowzonePuller_I.description>Extracteur spécialisé qui tire depuis les zones de culture adjacentes. Il doit être relié à la zone de culture pour fonctionner correctement.</PRF_GrowzonePuller_I.description>
+  <PRF_GrowzonePuller_I.label>collecteur de zone agricole</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Prend les objets d'une zone agricole voisine. Il doit toucher la zone agricole pour fonctionner.</PRF_GrowzonePuller_I.description>
   <PRF_SimplePuller_I.label>bras de transfert Mk.I</PRF_SimplePuller_I.label>
-  <PRF_SimplePuller_I.description>Dispositif qui tire des objets du compartiment d’entrée (blanc) et les pousse vers le compartiment de sortie (jaune). Activez-le après avoir défini les filtres. \nCe dispositif est très flexible dans ses connexions et fonctionne avec les zones de stockage, stockages, convoyeurs (toutes versions), ports E/S et autres.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_I.description>Déplace les objets de la case d'entrée (blanche) vers la case de sortie (jaune). Réglez les filtres, puis allumez-le.\nTrès polyvalent : fonctionne avec les zones de stockage, les stockages, tous les convoyeurs, les ports E/S et plus encore.</PRF_SimplePuller_I.description>
   <PRF_SimplePuller_II.label>bras de transfert Mk.II</PRF_SimplePuller_II.label>
-  <PRF_SimplePuller_II.description>Extracteur optimisé qui fonctionne à des vitesses plus élevées. Tire du compartiment d’entrée (blanc) vers le compartiment de sortie (jaune). Très flexible dans ses connexions.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II.description>Un bras de transfert amélioré et plus rapide. Déplace les objets de la case d'entrée (blanche) vers la case de sortie (jaune). Très souple dans ses liaisons.</PRF_SimplePuller_II.description>
   <PRF_SimplePuller_II_Side.label>bras de transfert en angle Mk.II</PRF_SimplePuller_II_Side.label>
-  <PRF_SimplePuller_II_Side.description>Bras de transfert disposé par défaut à un angle droit. Choisissez les cellules d’entrée et de sortie adjacentes après l’installation.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Side.description>Un bras de transfert qui dépose par défaut à angle droit. Après la pose, vous pouvez choisir des cases d'entrée et de sortie voisines.</PRF_SimplePuller_II_Side.description>
   <PRF_SimplePuller_II_Wall.label>bras de transfert mural Mk.II</PRF_SimplePuller_II_Wall.label>
-  <PRF_SimplePuller_II_Wall.description>Extracteur spécialisé fonctionnant comme un mur, poussant des objets du compartiment d’entrée (blanc) vers le compartiment de sortie (jaune). Le bras mural est suffisamment isolé pour les congélateurs et assez sécurisé pour les prisons.</PRF_SimplePuller_II_Wall.description>
+  <PRF_SimplePuller_II_Wall.description>Un bras de transfert qui sert de mur et déplace les objets de la case d'entrée (blanche) vers la case de sortie (jaune). Assez isolant pour une chambre froide et assez sûr pour une prison.</PRF_SimplePuller_II_Wall.description>
 </LanguageData>

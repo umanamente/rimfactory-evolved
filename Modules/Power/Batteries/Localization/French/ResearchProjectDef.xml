@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_EnhancedBatteries.label>stockage d’énergie compact</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>Intégrez une réserve de 4 kW·j dans une seule cellule. La batterie nécessite un toit pour protéger ses câbles de la pluie.</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>cellules d’énergie jumelées</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>Reliez deux cellules dans un même boîtier pour créer une batterie de 16 kW·j. Gardez l’installation au sec.</PRF_LargeBatteries.description>
+  <PRF_EnhancedBatteries.label>stockage d'énergie compact</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Stockez 4 kWj dans une seule case. La batterie a besoin d'un toit pour garder ses câbles au sec.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>cellules de batterie jumelées</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Réunissez deux cellules dans un même boîtier pour obtenir une batterie de 16 kWj. Gardez-la au sec.</PRF_LargeBatteries.description>
   <PRF_VeryLargeBatteries.label>bancs de batteries scellés</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>Construisez des batteries étanches avec des capacités de 64 et 256 kW·j. Les circuits de charge améliorés réduisent les pertes d’énergie pendant la recharge.</PRF_VeryLargeBatteries.description>
+  <PRF_VeryLargeBatteries.description>Construisez des batteries résistantes aux intempéries de 64 et 256 kWj. De meilleurs circuits de charge réduisent les pertes.</PRF_VeryLargeBatteries.description>
 </LanguageData>

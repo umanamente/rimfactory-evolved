@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_RoboticArm.label>robottivarsi</PRF_RoboticArm.label>
-  <PRF_RoboticArm.description>Sähkökäyttöinen robottivarsi, jota tarvitaan automaatiorakennusten rakentamisessa. Voidaan valmistaa robottikoneistuspöydällä.</PRF_RoboticArm.description>
-  <PRF_ElectronicChip_I.label>perustason tekoälysiru</PRF_ElectronicChip_I.label>
-  <PRF_ElectronicChip_I.description>Tensoriprosessori, jossa on hyvin alkeellinen tekoäly. Käytetään ensimmäisen sukupolven koneissa ja roboteissa.</PRF_ElectronicChip_I.description>
-  <PRF_MachineFrame_II.label>keskikokoinen koneen runko</PRF_MachineFrame_II.label>
-  <PRF_MachineFrame_II.description>Keskikokoinen koneen runko monimutkaisempien ja suurempien koneiden rakentamiseen.</PRF_MachineFrame_II.description>
-  <PRF_MachineFrame_I.label>pieni koneen runko</PRF_MachineFrame_I.label>
-  <PRF_MachineFrame_I.description>Pieni ja yksinkertainen koneen runko automaatiorakennusten rakentamiseen.</PRF_MachineFrame_I.description>
-  <PRF_MachineFrame_III.label>kehittynyt koneen runko</PRF_MachineFrame_III.label>
-  <PRF_MachineFrame_III.description>Kehittyneen automaatiorakennuksen tyhjä kuori.</PRF_MachineFrame_III.description>
-  <PRF_DroneModule.label>lennokki (pakattuna)</PRF_DroneModule.label>
-  <PRF_DroneModule.description>Miehittämätön ilma-alus, joka pystyy yksinkertaisiin tehtäviin. Se on asennettava lennokkiasemaan, jotta siihen voidaan asentaa oikea ohjelmointi.</PRF_DroneModule.description>
-  <PRF_ElectronicChip_II.label>kehittynyt tekoäly-ydin</PRF_ElectronicChip_II.label>
+  <PRF_RoboticArm.description>Sähkökäyttöinen robottivarsi, jota tarvitaan automaattisten rakennusten rakentamiseen. Valmistetaan robottityöstöpöydällä.</PRF_RoboticArm.description>
+  <PRF_ElectronicChip_I.label>yksinkertainen tekoälysiru</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>Tensorilaskentayksikkö, jossa on hyvin yksinkertainen tekoäly. Ensimmäisiin koneisiin ja robotteihin.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>keskikokoinen konerunko</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Keskikokoinen runko suuremmille ja monimutkaisemmille koneille.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>pieni konerunko</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Pieni ja yksinkertainen runko automaattisten rakennusten rakentamiseen.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>edistynyt konerunko</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>Edistyneen automaattisen rakennuksen tyhjä kuori.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>lennokkimoduuli</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Miehittämätön ilma-alus yksinkertaisiin tehtäviin. Asennettava lennokkiasemaan, jotta se saa oikean ohjelman.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>edistynyt tekoälyydin</PRF_ElectronicChip_II.label>
   <PRF_ElectronicChip_II.description>Huipputeknistä tekoälyä sisältävä kehittynyt prosessori, jota käytetään edistyneissä koneissa ja roboteissa.</PRF_ElectronicChip_II.description>
   <PRF_ElectronicChip_III.label>kubittiprosessori</PRF_ElectronicChip_III.label>
-  <PRF_ElectronicChip_III.description>Kvanttilaskennassa kubitti eli kvanttibitti on kvantti-informaation perusyksikkö – klassisen binääribitin kvanttivastine, joka toteutetaan fysikaalisesti kaksitilaisella laitteella. Kubitti on kaksitilainen kvanttimekaaninen järjestelmä, yksi yksinkertaisimmista kvanttimekaniikan erityispiirteitä ilmentävistä järjestelmistä.</PRF_ElectronicChip_III.description>
+  <PRF_ElectronicChip_III.description>Kvanttilaskennassa kubitti eli kvanttibitti on kvantti-informaation perusyksikkö. Se vastaa tavallista bittiä, joka on toteutettu fysikaalisena kaksitilaisena järjestelmänä. Se on yksi yksinkertaisimmista järjestelmistä, joissa kvanttimekaniikan outous näkyy.</PRF_ElectronicChip_III.description>
 
-  <PRF_DataDisk.label>ääninauhakela</PRF_DataDisk.label>
-  <PRF_DataDisk.description>Kela magneettinauhaa. Siihen mahtuu kuulemma 64 megatavua. Miten alkeellista... Sitä käytetään reseptitietokantojen luomiseen PRF-koneille.</PRF_DataDisk.description>
+  <PRF_DataDisk.label>magneettinauhakela</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Kela magneettinauhaa. Siihen mahtuu kuulemma 64 megatavua. Miten alkeellista… Tarvitaan PRF-koneiden reseptitietokantojen rakentamiseen.</PRF_DataDisk.description>
 </LanguageData>

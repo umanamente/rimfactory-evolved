@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>tubo de artículos</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Este tubo/cubo se usa para que personajes o drones llenen una cinta orientada sin necesidad de un almacén y un extractor. Básicamente, es un pequeño almacén que empuja automáticamente a la cinta.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>rampa de cinta</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Con esta rampa, colonos o drones llenan la cinta que tiene delante, sin zona de almacenamiento ni brazo de transferencia. En la práctica es un pequeño almacén que empuja solo su contenido a la cinta.</PRF_ItemSlide.description></LanguageData>

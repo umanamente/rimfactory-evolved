@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery.label>batteria 4 kW·g</PRF_4k_Battery.label>
-  <PRF_4k_Battery.description>Una batteria interna che occupa una cella. Memorizza il {efficiency} dell’energia fornita durante la ricarica.</PRF_4k_Battery.description>
-  <PRF_16k_Battery.label>batteria 16 kW·g</PRF_16k_Battery.label>
-  <PRF_16k_Battery.description>Una batteria di due celle per brevi interruzioni di corrente. Conserva il {efficiency} dell’energia fornita durante la ricarica. Installala sotto un tetto.</PRF_16k_Battery.description>
-  <PRF_64k_Battery.label>batteria 64 kW·g</PRF_64k_Battery.label>
-  <PRF_64k_Battery.description>Una batteria a quattro celle sigillata per reti esterne. Conserva il {efficiency} dell’energia fornita durante la ricarica e può comunque rompersi.</PRF_64k_Battery.description>
-  <PRF_256k_Battery.label>batteria 256 kW·g</PRF_256k_Battery.label>
-  <PRF_256k_Battery.description>Una riserva impermeabile per grandi fabbriche. Si carica senza perdite di conversione e non presenta parti soggette a rottura.</PRF_256k_Battery.description>
+  <PRF_4k_Battery.label>batteria da 4 kWd</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Una batteria da interno che occupa una cella. Conserva {efficiency} dell'energia ricevuta.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>batteria da 16 kWd</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Una riserva su due celle per brevi blackout. Conserva {efficiency} dell'energia ricevuta. Va costruita sotto un tetto.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>batteria da 64 kWd</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Una batteria sigillata di quattro celle per reti all'aperto. Conserva {efficiency} dell'energia ricevuta, ma può guastarsi.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>batteria da 256 kWd</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Una riserva resistente alle intemperie per grandi fabbriche. Si carica senza perdite e non ha parti soggette a guasti.</PRF_256k_Battery.description>
 </LanguageData>

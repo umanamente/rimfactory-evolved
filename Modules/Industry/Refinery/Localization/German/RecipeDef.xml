@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RefinePlasteel.label>Plastahl veredeln</PRF_RefinePlasteel.label>
-  <PRF_RefinePlasteel.description>Veredle Plastahl aus Chemkraftstoff und Stahl.</PRF_RefinePlasteel.description>
-  <PRF_RefinePlasteel.jobString>Plastahl veredeln.</PRF_RefinePlasteel.jobString>
+  <PRF_RefinePlasteel.label>Plastahl herstellen</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Plastahl aus Sprit und Stahl herstellen.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Stellt Plastahl her.</PRF_RefinePlasteel.jobString>
 </LanguageData>

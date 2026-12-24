@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_GrowzonePuller_I.label>пуллер зростової зони</PRF_GrowzonePuller_I.label>
-  <PRF_GrowzonePuller_I.description>Спеціальний пуллер, що витягує предмети із сусідніх зон вирощування. Потрібно підключити його до зони вирощування для правильного функціонування.</PRF_GrowzonePuller_I.description>
-  <PRF_SimplePuller_I.label>рукоятка передачі Mk.I</PRF_SimplePuller_I.label>
-  <PRF_SimplePuller_I.description>Пристрій, який витягує предмети з вхідної (білої) клітини і відкидає їх у вихідну (жовту). Увімкніть його після налаштування фільтрів.\nЦей пристрій дуже гнучкий у підключеннях і працює з зонами складу, сховищами, стрічками (усі версії), портами вводу-виводу та іншими.</PRF_SimplePuller_I.description>
-  <PRF_SimplePuller_II.label>рукоятка передачі Mk.II</PRF_SimplePuller_II.label>
-  <PRF_SimplePuller_II.description>Оптимізований пуллер, що працює на вищих швидкостях. Витягує з входу (білої) до виходу (жовтої). Дуже гнучкий у підключеннях.</PRF_SimplePuller_II.description>
-  <PRF_SimplePuller_II_Side.label>кутова рукоятка передачі Mk.II</PRF_SimplePuller_II_Side.label>
-  <PRF_SimplePuller_II_Side.description>Плече перенесення з типово прямокутним розташуванням. Після розміщення виберіть сусідні клітинки вводу та виводу.</PRF_SimplePuller_II_Side.description>
-  <PRF_SimplePuller_II_Wall.label>стінна рукоятка передачі Mk.II</PRF_SimplePuller_II_Wall.label>
-  <PRF_SimplePuller_II_Wall.description>Спеціальний пуллер, що функціонує як стіна, відкидаючи предмети з входу (білої) до виходу (жовтої). Стінний пуллер достатньо ізольований для використання в морозильниках і безпечний для ув'язнення.</PRF_SimplePuller_II_Wall.description>
+  <PRF_GrowzonePuller_I.label>збирач із зони вирощування</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Бере предмети із сусідньої зони вирощування. Щоб працювати, має торкатися її.</PRF_GrowzonePuller_I.description>
+  <PRF_SimplePuller_I.label>маніпулятор Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>Переносить предмети з клітинки входу (білої) у клітинку виходу (жовту). Налаштуйте фільтри, а потім увімкніть.\nДуже гнучкий: працює із зонами складу, сховищами, усіма стрічками, портами введення-виведення тощо.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_II.label>маніпулятор Mk.II</PRF_SimplePuller_II.label>
+  <PRF_SimplePuller_II.description>Покращений і швидший маніпулятор. Переносить предмети з клітинки входу (білої) у клітинку виходу (жовту). Має дуже гнучкі з'єднання.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II_Side.label>кутовий маніпулятор Mk.II</PRF_SimplePuller_II_Side.label>
+  <PRF_SimplePuller_II_Side.description>Маніпулятор, який зазвичай кладе предмети під прямим кутом. Після встановлення можна вибрати сусідні клітинки входу й виходу.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>настінний маніпулятор Mk.II</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>Маніпулятор, який слугує стіною й переносить предмети з клітинки входу (білої) у клітинку виходу (жовту). Його ізоляції досить для морозильних камер, а міцності — для в'язниць.</PRF_SimplePuller_II_Wall.description>
 </LanguageData>

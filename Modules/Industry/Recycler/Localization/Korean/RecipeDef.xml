@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_Recycle_Apparel.label>의류 재활용</PRF_Recycle_Apparel.label>
-    <PRF_Recycle_Apparel.description>의류를 분해하여 원재료로 환원합니다.</PRF_Recycle_Apparel.description>
+    <PRF_Recycle_Apparel.description>의류를 원재료로 되돌립니다.</PRF_Recycle_Apparel.description>
     <PRF_Recycle_Apparel.jobString>의류 재활용 중.</PRF_Recycle_Apparel.jobString>
     
     <PRF_Recycle_Weapon.label>무기 재활용</PRF_Recycle_Weapon.label>
-    <PRF_Recycle_Weapon.description>무기를 분해하여 원재료로 환원합니다.</PRF_Recycle_Weapon.description>
-    <PRF_Recycle_Weapon.jobString>무기 재활용 중.</PRF_Recycle_Weapon.jobString>
+    <PRF_Recycle_Weapon.description>무기를 원재료로 되돌립니다.</PRF_Recycle_Weapon.description>
+    <PRF_Recycle_Weapon.jobString>무기를 녹이는 중.</PRF_Recycle_Weapon.jobString>
    
-    <PRF_Destroy_Chunks.label>바위 덩어리 분쇄</PRF_Destroy_Chunks.label>
-    <PRF_Destroy_Chunks.description>쓸모없는 바위덩어리를 완전히 갈아버려 없애버립니다.</PRF_Destroy_Chunks.description>
-    <PRF_Destroy_Chunks.jobString>바위 덩어리 분쇄 중.</PRF_Destroy_Chunks.jobString>
+    <PRF_Destroy_Chunks.label>석재 덩어리 파괴</PRF_Destroy_Chunks.label>
+    <PRF_Destroy_Chunks.description>필요 없는 석재 덩어리를 가루로 부수어 완전히 없앱니다.</PRF_Destroy_Chunks.description>
+    <PRF_Destroy_Chunks.jobString>석재 덩어리 분쇄 중.</PRF_Destroy_Chunks.jobString>
    
    
-    <PRF_Destroy_Anything.label>물건 분쇄</PRF_Destroy_Anything.label>
-    <PRF_Destroy_Anything.description>불필요한 물건을 완전히 없애버립니다.\n 중요한 물건이 원치않게 사라지는 일이 없도록 필터를 반드시 설정해주세요.</PRF_Destroy_Anything.description>
-    <PRF_Destroy_Anything.jobString>물건 분쇄 중.</PRF_Destroy_Anything.jobString>
+    <PRF_Destroy_Anything.label>아무 물품이나 파괴</PRF_Destroy_Anything.label>
+    <PRF_Destroy_Anything.description>무엇이든 파괴합니다. 필요 없는 물건을 빠르게 없앱니다.\n이 계획서를 실행하기 전에 필터를 설정하세요. 그러지 않으면 정착민이 비싼 물건까지 모두 녹여 버립니다.</PRF_Destroy_Anything.description>
+    <PRF_Destroy_Anything.jobString>물품 분쇄 중.</PRF_Destroy_Anything.jobString>
 </LanguageData>

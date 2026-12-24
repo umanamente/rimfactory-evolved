@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_MagneticTape.label>PRF：磁帶</PRF_MagneticTape.label>
-  <PRF_MagneticTape.description>學習如何製作和使用舊式磁帶來存儲指令。 你可以在加工臺上製作資料磁片。</PRF_MagneticTape.description>
-  <PRF_MagneticTape.discoveredLetterTitle>配方資料庫入門</PRF_MagneticTape.discoveredLetterTitle>
-  <PRF_MagneticTape.discoveredLetterText>你已學會製作和使用磁帶來儲存指令。\n在加工台製作資料碟，用它將工作台上的配方匯入配方資料庫。\n將資料庫放到工作台旁，在想儲存的配方上點選匯入。之後可以將資料庫搬到另一張工作台旁繼續複製配方，或移到要連接的組裝機旁。\n移動資料庫不會遺失已儲存的配方。若將它移出組裝機的連接範圍，組裝機會遺失已設定的工作清單。</PRF_MagneticTape.discoveredLetterText></LanguageData>
+  <PRF_MagneticTape.label>磁帶</PRF_MagneticTape.label>
+  <PRF_MagneticTape.description>用於錄音的專用工業磁帶，適合歸檔重要的說明和一般資訊。</PRF_MagneticTape.description>
+  <PRF_MagneticTape.discoveredLetterTitle>提示：配方資料庫入門</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>你學會了製作和使用老式磁帶來儲存指令。\n在機械加工桌製作磁帶卷，建造可攜式配方資料庫時需要它們。\n把資料庫放在工作台附近，打開它的「配方」分頁，對每個想儲存的配方點擊「學習」。之後可以把它移到另一張工作台學習更多配方，或移到你想連接的組裝機旁邊。\n配方會永久儲存在資料庫中，可以放心移動。請注意，如果把它從組裝機旁移走，組裝機會失去已設定的清單。</PRF_MagneticTape.discoveredLetterText></LanguageData>

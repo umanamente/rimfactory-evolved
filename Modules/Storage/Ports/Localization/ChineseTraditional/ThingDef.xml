@@ -2,8 +2,8 @@
 <LanguageData>
 
   <PRF_IOPort_I.label>I/O 連接埠</PRF_IOPort_I.label>
-  <PRF_IOPort_I.description>在地圖上任意位置與連接的倉儲雙向傳輸物品。</PRF_IOPort_I.description>
+  <PRF_IOPort_I.description>與地圖上任意位置的已連接儲存單元之間存取物品。</PRF_IOPort_I.description>
 
 
   <PRF_IOPort_II.label>進階 I/O 連接埠</PRF_IOPort_II.label>
-  <PRF_IOPort_II.description>當此連接埠可縮短路程時，殖民者可以從連接的倉儲取貨，也可通過連接埠交付物品。倉儲決定接收哪些物品。取貨范圍內的機器可在殖民者使用連接埠的同時提取原料。</PRF_IOPort_II.description></LanguageData>
+  <PRF_IOPort_II.description>殖民者可以從連接的儲存單元取走物品；如果能少走路，也可以透過同一連接埠存放貨物。接受哪些物品由儲存單元決定。殖民者使用連接埠時，取貨範圍內的機器也可以取用材料。</PRF_IOPort_II.description></LanguageData>

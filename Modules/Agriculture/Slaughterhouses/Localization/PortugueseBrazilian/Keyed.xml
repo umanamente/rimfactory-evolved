@@ -3,29 +3,29 @@
   
   <!-- Slaughterhouse SettingTab -->
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Ajustes</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Configuração para meta de abate</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Abate animais se verificado.</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Abate animais vinculados se verificado.</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Abater animais gestantes se verificado.</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Abate animais treinados se verificado.</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Especifique o número de {0} {1} manter sem abater.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Defina quais animais esta máquina pode abater.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Esta máquina deve abater animais?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Abater animais com vínculo com um colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Abater fêmeas prenhes?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Abater animais treinados?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Quantos {0} {1} manter sem abater.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
   <PRF_Slaughterhouse_HelpText>Abate automaticamente animais de acordo com critérios como idade, sexo ou tamanho do rebanho. Combine com o moedor de carne e as estações de animais para automatizar a criação.</PRF_Slaughterhouse_HelpText>
   <PRFSlaughterhouseTab>Abate</PRFSlaughterhouseTab>
   <RFE.Slaughter.Effect>Ao morrer</RFE.Slaughter.Effect>
   <RFE.Slaughter.Blast>Explosão</RFE.Slaughter.Blast>
   <RFE.Slaughter.ChanceBlast>Possível explosão</RFE.Slaughter.ChanceBlast>
   <RFE.Slaughter.Gas>Nuvem tóxica</RFE.Slaughter.Gas>
-  <RFE.Slaughter.Drops>Itens derrubados</RFE.Slaughter.Drops>
-  <RFE.Slaughter.Splits>Divide-se</RFE.Slaughter.Splits>
-  <RFE.Slaughter.NoBody>Sem carcaça</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Drops>Itens</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Divisão</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Sem cadáver</RFE.Slaughter.NoBody>
   <RFE.Slaughter.Unknown>? Desconhecido</RFE.Slaughter.Unknown>
-  <RFE.Slaughter.UnknownTip>Um mod adiciona um efeito de morte desconhecido. A câmara talvez não o contenha. Verifique o animal antes de permitir o abate.</RFE.Slaughter.UnknownTip>
-  <RFE.Slaughter.UnknownAlert>{0} — efeito de morte desconhecido. O abate pode ser perigoso mesmo numa câmara blindada.</RFE.Slaughter.UnknownAlert>
-  <RFE.Slaughter.Contained>A câmara blindada contém a explosão e evita danos e incêndio.</RFE.Slaughter.Contained>
-  <RFE.Slaughter.Exposed>A explosão ocorrerá no matadouro, avariando-o e colocando objetos e animais próximos em perigo.</RFE.Slaughter.Exposed>
-  <RFE.Slaughter.GasInside>A câmara contém o gás tóxico.</RFE.Slaughter.GasInside>
-  <RFE.Slaughter.GasOutside>O gás tóxico se espalhará a partir do matadouro.</RFE.Slaughter.GasOutside>
-  <RFE.Slaughter.DropsTip>O animal pode soltar itens extras. A chance de queda do mod continua válida.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.UnknownTip>Um mod adiciona um efeito de morte desconhecido. A câmara pode não contê-lo. Confira o animal antes de permitir o abate.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — efeito de morte desconhecido. O abate pode ser perigoso mesmo em uma câmara blindada.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>A câmara blindada contém a explosão e evita danos e incêndios.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>A explosão acontecerá no matadouro. Depois será preciso repará-lo, e itens e animais próximos podem ser atingidos.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>A câmara retém o gás tóxico.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>O gás tóxico se espalhará em volta do matadouro.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>O animal pode largar outros itens. Continua valendo a probabilidade definida pelo mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Novas criaturas podem surgir quando o animal morre.</RFE.Slaughter.SplitsTip>
-  <RFE.Slaughter.NoBodyTip>Este efeito pode destruir o corpo. O matadouro pode não entregar uma carcaça.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.NoBodyTip>Este efeito pode destruir o corpo. Nesse caso, o matadouro talvez não entregue nenhum cadáver.</RFE.Slaughter.NoBodyTip>
 </LanguageData>

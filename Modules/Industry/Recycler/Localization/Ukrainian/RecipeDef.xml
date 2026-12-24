@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Anything.label>знищити все</PRF_Destroy_Anything.label>
-  <PRF_Destroy_Anything.description>Знищити все. Це швидко видалить будь‑які небажані предмети.\nВстановіть фільтри перед запуском цього замовлення, інакше ваші колонисти розплавлять всі дорогі речі.</PRF_Destroy_Anything.description>
-  <PRF_Destroy_Anything.jobString>Порошення речей.</PRF_Destroy_Anything.jobString>
-  <PRF_Destroy_Chunks.label>знищити кам’яні шматки</PRF_Destroy_Chunks.label>
-  <PRF_Destroy_Chunks.description>Зруйнуйте небажані кам’яні шматки в пил, щоб повністю їх знищити.</PRF_Destroy_Chunks.description>
-  <PRF_Destroy_Chunks.jobString>Розбиття.</PRF_Destroy_Chunks.jobString>
+  <PRF_Destroy_Anything.label>знищити предмети</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Знищує предмети. Так ви швидко позбудетеся непотребу.\nСпершу налаштуйте фільтри, інакше ваші коштовності розплавляться.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Знищує предмети.</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>знищити уламки каменю</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Перетворити непотрібні уламки каменю на пил.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Подрібнює уламки каменю.</PRF_Destroy_Chunks.jobString>
   <PRF_Recycle_Apparel.label>переробити одяг</PRF_Recycle_Apparel.label>
-  <PRF_Recycle_Apparel.description>Переробіть одяг у сировину.</PRF_Recycle_Apparel.description>
-  <PRF_Recycle_Apparel.jobString>Переробка одягу.</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Apparel.description>Розібрати одяг на сировину.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Переробляє одяг.</PRF_Recycle_Apparel.jobString>
   <PRF_Recycle_Weapon.label>переробити зброю</PRF_Recycle_Weapon.label>
-  <PRF_Recycle_Weapon.description>Переробіть зброю у сировину.</PRF_Recycle_Weapon.description>
-  <PRF_Recycle_Weapon.jobString>Плавлення зброї.</PRF_Recycle_Weapon.jobString>
+  <PRF_Recycle_Weapon.description>Розібрати зброю на сировину.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Переробляє зброю.</PRF_Recycle_Weapon.jobString>
 </LanguageData>

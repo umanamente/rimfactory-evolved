@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Crates.label>puutavarastokorit</PRF_Crates.label>
-  <PRF_Crates.description>Perusvarastolaatikot mahdollistavat monien esinepinojen järjestyksen ja tilan tehokkuuden.</PRF_Crates.description>
-  <PRF_SteelCrates.label>teräsvarastokorit</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Kestävämpi materiaali parantaa varastotilaa.</PRF_SteelCrates.description></LanguageData>
+  <PRF_Crates.label>puulaatikot</PRF_Crates.label>
+  <PRF_Crates.description>Yksinkertaiset laatikot pitävät monta pinoa järjestyksessä pienessä tilassa.</PRF_Crates.description>
+  <PRF_SteelCrates.label>teräslaatikot</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Kestävämpi materiaali lisää kapasiteettia.</PRF_SteelCrates.description></LanguageData>

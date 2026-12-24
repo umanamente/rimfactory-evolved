@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DeepQuarry_mkI_HelpText>Produce una risorsa casuale ogni 8 ore circa. Le risorse comuni sono più probabili. Può attirare infestazioni di insettoidi.</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkII_HelpText>Produce una risorsa casuale ogni 3 ore circa. Le risorse comuni sono più probabili. Può attirare infestazioni di insettoidi.</PRF_DeepQuarry_mkII_HelpText>
-  <PRF_DeepQuarry_mkIII_HelpText>Il trapano pulsante Mk.II di livello 3 produrrà automaticamente risorse casuali per te regolarmente, ma non produrrà blocchi di roccia né causerà infestazioni, il che significa che il ritorno in materiali preziosi è molto più alto.\n\nI mod che aggiungono materiali extra sono inclusi automaticamente, ma non c'è modo di sapere se un mod sta aggiungendo più blocchi di roccia. Se questo trapano produce blocchi di roccia, il mod in questione richiederà una patch.</PRF_DeepQuarry_mkIII_HelpText>
-  <DeepQuarry_TotalSoFar>Numero totale di rocce estratte finora: {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <PRF_DeepQuarry_mkI_HelpText>Estrae una risorsa casuale circa ogni {period}. Le risorse comuni sono più probabili. Può causare un'infestazione.</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkII_HelpText>Estrae una risorsa casuale circa ogni {period}. Le risorse comuni sono più probabili. Può causare un'infestazione.</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>La trivella a impulsi Mk.II di livello 3 estrae regolarmente risorse casuali, ma non blocchi di roccia, e non causa infestazioni. Dà quindi molto più materiale di valore.\n\nI materiali di altri mod sono inclusi automaticamente. Non si può però sapere se un mod aggiunge altri blocchi di roccia. Se la trivella ne estrae, quel mod ha bisogno di una patch.</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>Totale estratto: {0}</DeepQuarry_TotalSoFar></LanguageData>

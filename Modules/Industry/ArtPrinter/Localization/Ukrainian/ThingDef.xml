@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MrTsArtMachine.label>Машина мистецтва Thornsworth'а</PRF_MrTsArtMachine.label>
-  <PRF_MrTsArtMachine.description>Машина мистецтва Thornsworth'а, здатна виробляти мистецтво з рівнем {artisticSkill}.\nТорні мав великий захоплення 3D-принтерами та створенням мистецтва зі своєю великою армією асемблерів. Він зробив цю машину до того, як помер, і тепер вона нарешті тут, щоб виробляти армію скульптур далеко у майбутньому.\nRIP Thornsworth 2020.</PRF_MrTsArtMachine.description></LanguageData>
+  <PRF_MrTsArtMachine.label>мистецький автомат Thornsworth</PRF_MrTsArtMachine.label>
+  <PRF_MrTsArtMachine.description>Мистецький автомат Thornsworth створює роботи з навичкою мистецтва {artisticSkill}.\nThorny обожнював 3D-принтери й творив мистецтво з великим легіоном складальників. Він збудував цю машину перед смертю, і тепер вона ще довго вироблятиме цілу армію скульптур.\nСпочивай з миром, Thornsworth, 2020.</PRF_MrTsArtMachine.description></LanguageData>

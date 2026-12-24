@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalRefinery.label>raffinerie métallique</PRF_MetalRefinery.label>
-  <PRF_MetalRefinery.description>Une raffinerie métallique capable de produire des métaux rares via lamination polymère.</PRF_MetalRefinery.description></LanguageData>
+  <PRF_MetalRefinery.label>raffinerie de métaux</PRF_MetalRefinery.label>
+  <PRF_MetalRefinery.description>Une raffinerie qui transforme l'acier et le chemfuel en plastacier par stratification de polymères.</PRF_MetalRefinery.description></LanguageData>

@@ -15,31 +15,31 @@
   <ArchoMakePsychicEmanator.label>制作心灵放射器</ArchoMakePsychicEmanator.label>
   <ArchoMakePsychicEmanator.description>制作心灵放射器。</ArchoMakePsychicEmanator.description>
   <ArchoMakePsychicEmanator.jobString>正在制作心灵放射器。</ArchoMakePsychicEmanator.jobString>
-  <ArchoMakeMechSerumHealer.label>制作治愈者机械液</ArchoMakeMechSerumHealer.label>
-  <ArchoMakeMechSerumHealer.description>制作治愈者机械液。</ArchoMakeMechSerumHealer.description>
-  <ArchoMakeMechSerumHealer.jobString>正在制作治愈者机械液。</ArchoMakeMechSerumHealer.jobString>
-  <ArchoMakeMechSerumResurrector.label>制作再生者机械液</ArchoMakeMechSerumResurrector.label>
-  <ArchoMakeMechSerumResurrector.description>制作再生者机械液。</ArchoMakeMechSerumResurrector.description>
-  <ArchoMakeMechSerumResurrector.jobString>正在制作再生者机械液。</ArchoMakeMechSerumResurrector.jobString>
+  <ArchoMakeMechSerumHealer.label>制作治愈机械液</ArchoMakeMechSerumHealer.label>
+  <ArchoMakeMechSerumHealer.description>制作治愈机械液。</ArchoMakeMechSerumHealer.description>
+  <ArchoMakeMechSerumHealer.jobString>正在制作治愈机械液。</ArchoMakeMechSerumHealer.jobString>
+  <ArchoMakeMechSerumResurrector.label>制作复活机械液</ArchoMakeMechSerumResurrector.label>
+  <ArchoMakeMechSerumResurrector.description>制作复活机械液。</ArchoMakeMechSerumResurrector.description>
+  <ArchoMakeMechSerumResurrector.jobString>正在制作复活机械液。</ArchoMakeMechSerumResurrector.jobString>
   <ArchoMakeVanometricPowerCell.label>制作虚空电池</ArchoMakeVanometricPowerCell.label>
   <ArchoMakeVanometricPowerCell.description>制作虚空电池。</ArchoMakeVanometricPowerCell.description>
   <ArchoMakeVanometricPowerCell.jobString>正在制作虚空电池。</ArchoMakeVanometricPowerCell.jobString>
-  <ArchoMakeInfiniteChemreactor.label>制作无限化学反应器</ArchoMakeInfiniteChemreactor.label>
-  <ArchoMakeInfiniteChemreactor.description>制作无限化学反应器。</ArchoMakeInfiniteChemreactor.description>
-  <ArchoMakeInfiniteChemreactor.jobString>正在制作无限化学反应器。</ArchoMakeInfiniteChemreactor.jobString>
-  <PRFFuseXAndYCOmposite.label>制作Z型复合材料</PRFFuseXAndYCOmposite.label>
-  <PRFFuseXAndYCOmposite.description>将40个X型与10个Y型复合材料与V型物质熔合，制成40个Z型符合材料。</PRFFuseXAndYCOmposite.description>
-  <PRFFuseXAndYCOmposite.jobString>正在制作Z型复合材料。</PRFFuseXAndYCOmposite.jobString>
-  <MakeAIPersonaCoreFromWeakAIChips.label>从弱人工智能芯片制造人格核心</MakeAIPersonaCoreFromWeakAIChips.label>
-  <MakeAIPersonaCoreFromWeakAIChips.description>将 10 个弱人工智能芯片融合成一个人工智能人格核心。</MakeAIPersonaCoreFromWeakAIChips.description>
-  <MakeAIPersonaCoreFromWeakAIChips.jobString>正在制造人工智能人格核心。</MakeAIPersonaCoreFromWeakAIChips.jobString>
-  <MakePaperclips.label>制造 EMC（处理 1 个物品）</MakePaperclips.label>
-  <MakePaperclips.description>制造 EMC，每次处理 1 个物品（小体积物品 10 个）。</MakePaperclips.description>
-  <MakePaperclips.jobString>正在制造 EMC。</MakePaperclips.jobString>
-  <MakePaperclipsTake10Items.label>制造 EMC（处理 10 个物品）</MakePaperclipsTake10Items.label>
-  <MakePaperclipsTake10Items.description>制造 EMC，每次处理 10 个物品（小体积物品 100 个）。</MakePaperclipsTake10Items.description>
-  <MakePaperclipsTake10Items.jobString>正在制造 EMC。</MakePaperclipsTake10Items.jobString>
-  <MakePaperclipsTake75Items.label>制造 EMC（处理 75 个物品）</MakePaperclipsTake75Items.label>
-  <MakePaperclipsTake75Items.description>制造 EMC，每次处理 75 个物品（小体积物品 750 个）。</MakePaperclipsTake75Items.description>
-  <MakePaperclipsTake75Items.jobString>正在制造 EMC。</MakePaperclipsTake75Items.jobString>
+  <ArchoMakeInfiniteChemreactor.label>制作无限反应釜</ArchoMakeInfiniteChemreactor.label>
+  <ArchoMakeInfiniteChemreactor.description>制作无限反应釜。</ArchoMakeInfiniteChemreactor.description>
+  <ArchoMakeInfiniteChemreactor.jobString>正在制作无限反应釜。</ArchoMakeInfiniteChemreactor.jobString>
+  <PRFFuseXAndYCOmposite.label>熔合 X 型与 Y 型复合材料</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>用挥发石熔合 10 个 X 型复合材料和 10 个 Y 型复合材料，制成 40 个 Z 型复合材料。</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>正在制作 Z 型复合材料。</PRFFuseXAndYCOmposite.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>用简易 AI 芯片制作人格核心</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>熔合 10 个简易 AI 芯片，制成一个人格核心。</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>正在制作人格核心。</MakeAIPersonaCoreFromWeakAIChips.jobString>
+  <MakePaperclips.label>生产 EMC（1 个物品）</MakePaperclips.label>
+  <MakePaperclips.description>每次处理 1 个物品来生产 EMC（小型物品为 10 个）。</MakePaperclips.description>
+  <MakePaperclips.jobString>正在生产 EMC。</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>生产 EMC（10 个物品）</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>每次处理 10 个物品来生产 EMC（小型物品为 100 个）。</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>正在生产 EMC。</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>生产 EMC（75 个物品）</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>每次处理 75 个物品来生产 EMC（小型物品为 750 个）。</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>正在生产 EMC。</MakePaperclipsTake75Items.jobString>
 </LanguageData>

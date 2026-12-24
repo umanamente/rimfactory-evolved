@@ -10,7 +10,8 @@ namespace ProjectRimFactory.SAL3.Things
     public class ITab_SmartHopper : ITab
     {
         
-        private static readonly Vector2 WinSize = new(200f, 200f);
+        // Wide enough for the longest translated option on one line.
+        private static readonly Vector2 WinSize = new(290f, 200f);
 
         private IPickupSettings Hopper => SelThing as IPickupSettings;
 

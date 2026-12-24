@@ -4,8 +4,10 @@
   <!-- Translators: Explanation of the Digital Storage Unit (DSU) function: central cell collection, default
        768-stack capacity adjustable via mod settings, item search in Items tab, right-click actions, and pawn
        access control for direct handling versus I/O ports. -->
-  <!-- Translators: DSU is the Digital Storage Unit, a physical-item warehouse. Capacity is 768 stacks, not 768 individual items. Use the actual localized Items tab and pawn-access command names. -->
-  <PRF_DigitalStorageUnit_I_HelpText>The digital storage unit (DSU) collects stored items on its central cell. The default capacity is 768 stacks and can be changed in the mod settings.\n\nUse the search box in the Items tab to find stored items. Right-click an item for the available actions. The Pawn access button controls whether colonists can handle items directly or have to use I/O ports.</PRF_DigitalStorageUnit_I_HelpText>
+  <!-- Translators: DSU is the digital storage unit, a physical-item warehouse. Its capacity is counted in
+       stacks, not in individual items. Use the actual localized Items tab and Pawn access command names.
+       The game replaces the names in braces with the numbers of this machine. Keep the names unchanged. -->
+  <PRF_DigitalStorageUnit_I_HelpText>The digital storage unit (DSU) collects stored items on its central cell. It holds {capacity} stacks. The capacity can be changed in the mod settings.\n\nUse the search box in the Items tab to find stored items. Right-click an item for the available actions. The Pawn access button controls whether colonists can handle items directly or have to use I/O ports.</PRF_DigitalStorageUnit_I_HelpText>
   <!-- Translators: Color/light appearance of storage modules, frost on refrigerated storage and display pixels.
        A cassette/brick is a visible module section, not a media cassette or building material. -->
   <!-- Translators: Checkbox in mod settings toggling the advanced storage color editor; when enabled users can

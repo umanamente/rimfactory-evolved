@@ -95,6 +95,7 @@ public sealed class LocalizationCompletenessTests
             ];
             string[] portuguese =
             [
+                "PRF.AutoMachineTool.SupplyPower.TabName", "PRF_Settings_C_Patches_Header",
                 "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRFDroneName", "PRF_Magenta",
                 "PRF_ModifyProduct_Percent", "RFE.Quantum.Item", "RFE.Quantum.Total", "RFE_DisplayCoral",
                 "RFE_DisplayPixels", "RFE_DroneControl_Title", "RFE_OutputNormal", "RFE_Stock_Material",
@@ -105,7 +106,9 @@ public sealed class LocalizationCompletenessTests
                 "PortugueseBrazilian" => portuguese,
                 "Italian" =>
                 [
-                    "PRFDroneName", "PRF_Magenta", "RFE_Group_No", "RFE_WagonMax", "RFE_WagonMin"
+                    "PRFDroneName", "PRF_Magenta", "RFE_Group_No", "RFE_WagonMax", "RFE_WagonMin",
+                    "PRF.AutoMachineTool.SupplyPower.TabName", "RFE_Ports_High", "RFE_Ports_Low",
+                    "RFE_WagonModuleController"
                 ],
                 "Finnish" =>
                 [
@@ -113,7 +116,7 @@ public sealed class LocalizationCompletenessTests
                 ],
                 "French" =>
                 [
-                    "PRFDroneName", "PRF_Cyan", "PRF_DescriptionPeriodMinutes", "PRF_Magenta", "RFE.Quantum.Total", "RFE.Slaughter.Blast",
+                    "PRFDroneName", "PRF_Cyan", "PRF_DescriptionPeriodMinutes", "PRF_Magenta", "RFE.Collection.Tab", "RFE.Quantum.Total", "RFE.Slaughter.Blast",
                     "RFE_DisplayCassette", "RFE_DisplayPixels", "RFE_DroneControl_Title",
                     "RFE_Extraction_Title", "RFE_Group_Style", "RFE_Output_Machine", "RFE_Output_Where",
                     "RFE_Ports_Count", "RFE_Ports_High", "RFE_Ports_Low", "RFE_Ports_Port",
@@ -129,14 +132,16 @@ public sealed class LocalizationCompletenessTests
                     "RFE_DisplayPink", "RFE_Group_Name", "RFE_Ports_Count", "RFE_Ports_High",
                     "RFE_Ports_Low", "RFE_Ports_Port", "RFE_Ports_Ports", "RFE_SplitterRoute_Title",
                     "RFE_Stock_Material", "RFE_WagonMaterial", "RFE_WagonMax", "RFE_WagonMin",
-                    "RFE_WagonRadius", "RFE_WagonReserve", "SmartHopper_MaximumKeyword",
+                    "RFE_WagonRadius", "RFE_WagonReserve", "RFE_Route_Title", "RFE_OutputNormal",
+                    "PRF_Settings_C_Patches_Header", "SmartHopper_MaximumKeyword",
                     "SmartHopper_MinimumKeyword"
                 ],
                 "Spanish" or "SpanishLatin" =>
                 [
                     "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRF_ChangeColorGizmo",
                     "PRF_Magenta", "RFE.Quantum.Total", "RFE_DisplayCoral", "RFE_DroneControl_Title",
-                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial"
+                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial",
+                    "PRF.AutoMachineTool.SupplyPower.TabName", "RFE_OutputNormal"
                 ],
                 _ => []
             };

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_SteleAncientConveyor.label>Старовинний конвеєр</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>Кам'яна стела у вигляді стародавнього конвеєра з вигином внизу.</RFE_SteleAncientConveyor.description>
-  <RFE_StelePegasusWing.label>Крила Пегаса</RFE_StelePegasusWing.label>
-  <RFE_StelePegasusWing.description>Велична стела, зображуюча Пегаса у польоті. Верхня частина плити слідує за контуром його крила.</RFE_StelePegasusWing.description>
+  <RFE_SteleAncientConveyor.description>Кам'яна стела у формі старовинної конвеєрної стрічки з вигином біля основи.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>Крило Пегаса</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Велична стела з рельєфом Пегаса, що злітає. Верх плити повторює обрис його крила.</RFE_StelePegasusWing.description>
   <RFE_SteleSplitter.label>Розподільник</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>Кам'яна стела у вигляді розгалуження конвеєра. Два смуги відходять над корпусом розподільника.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>Кам'яна стела у формі розгалуження стрічки. Дві стрічки розходяться над корпусом розподільника.</RFE_SteleSplitter.description>
 </LanguageData>

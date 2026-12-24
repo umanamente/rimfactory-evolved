@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_SmartHopper.label>Funil a vácuo</PRF_SmartHopper.label>
-    <PRF_SmartHopper.description>Um Vacuum Hopper que suga qualquer item em estoque dentro do alcance. Contanto que os itens estejam ao alcance, eles podem ser puxados, mesmo de diferentes estoques. Pode ser configurado com uma quantidade e tipo de item específicos e mantém o item até que seja retirado.</PRF_SmartHopper.description></LanguageData>
+    <PRF_SmartHopper.label>funil inteligente</PRF_SmartHopper.label>
+    <PRF_SmartHopper.description>Um funil inteligente que recolhe os itens da sua área de entrada (células brancas). Pode ser limitado às zonas de estoque. Também pega itens das esteiras próximas, mas não os devolve. Não tem nada a ver com o funil do dispensador de pasta de nutrientes nem funciona com ele.</PRF_SmartHopper.description></LanguageData>

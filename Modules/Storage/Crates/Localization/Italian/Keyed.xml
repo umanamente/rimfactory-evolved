@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_WoodCrate_I_HelpText>Una piccola cassa di legno per lo stoccaggio.</PRF_WoodCrate_I_HelpText>
-  <PRF_WoodCrate_II_HelpText>Una cassa di legno più grande per lo stoccaggio.</PRF_WoodCrate_II_HelpText>
-  <PRF_SteelCrate_I_HelpText>Una piccola cassa d’acciaio per lo stoccaggio.</PRF_SteelCrate_I_HelpText>
-  <PRF_SteelCrate_II_HelpText>Una cassa d’acciaio più grande per lo stoccaggio.</PRF_SteelCrate_II_HelpText></LanguageData>
+  <PRF_WoodCrate_I_HelpText>Una piccola cassa di legno.</PRF_WoodCrate_I_HelpText>
+  <PRF_WoodCrate_II_HelpText>Una cassa di legno più grande.</PRF_WoodCrate_II_HelpText>
+  <PRF_SteelCrate_I_HelpText>Una piccola cassa d'acciaio.</PRF_SteelCrate_I_HelpText>
+  <PRF_SteelCrate_II_HelpText>Una cassa d'acciaio più grande.</PRF_SteelCrate_II_HelpText></LanguageData>

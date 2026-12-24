@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>基础型无人机站</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>一个无人机站最多可容纳50架无人机，能够搬运和清洁，开关设备和灭火。消耗较多电力，通常来说你的殖民地只需要一个无人机站。</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>工程型无人机站</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>一个无人机站最多可容纳50架无人机，能够采矿和建造。消耗较多电力，通常来说你的殖民地只需要一个无人机站。</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>种植型无人机站</GrowingDroneStation.label>
-  <GrowingDroneStation.description>一个无人机站最多可容纳50架无人机，能够种植和割除植物。消耗较多电力，通常来说你的殖民地只需要一个无人机站。</GrowingDroneStation.description>
-  <WarDroneStation.label>战地支援无人机站</WarDroneStation.label>
-  <WarDroneStation.description>配备无人机的站点，可在殖民地遭遇紧急情况时协助殖民者。无人机无法战斗，但能灭火、为迫击炮补给，并在兼容补丁支持时救援和俘获倒地的人。</WarDroneStation.description>
+  <CaretakerDroneStation.label>看护无人机站</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>最多容纳 20 架无人机的站点。无人机负责搬运物品、清洁、操作开关和灭火。耗电很大。一个殖民地通常有一座就够了。</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>建造无人机站</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>最多容纳 20 架无人机的站点。无人机负责建造和采矿。耗电很大。一个殖民地通常有一座就够了。</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>野生植物采集站</GrowingDroneStation.label>
+  <GrowingDroneStation.description>最多容纳 20 架无人机的站点。无人机负责砍伐树木和割除植物。耗电很大。一个殖民地通常有一座就够了。</GrowingDroneStation.description>
+  <WarDroneStation.label>应急无人机站</WarDroneStation.label>
+  <WarDroneStation.description>站内的无人机随时准备在紧急情况下帮助殖民者。它们负责灭火、为迫击炮装填弹药，装有相应补丁时还能救援或俘虏倒地者。它们不参加战斗。</WarDroneStation.description>
 </LanguageData>

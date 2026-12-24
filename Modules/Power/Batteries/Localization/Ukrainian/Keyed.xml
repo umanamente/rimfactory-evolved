@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery_HelpText>4 кВт·д у одній клітинці. Ефективність зарядки 50%. Зберігайте під дахом.</PRF_4k_Battery_HelpText>
-  <PRF_16k_Battery_HelpText>16 кВт·д у двох клітинках. Ефективність зарядки 50%. Захистіть обидві клітини від дощу.</PRF_16k_Battery_HelpText>
-  <PRF_64k_Battery_HelpText>64 кВт·д при 90% ефективності зарядки. Безпечна в дощ, але може розпадатися.</PRF_64k_Battery_HelpText>
-  <PRF_256k_Battery_HelpText>256 кВт·д при 100% ефективності зарядки. Дощ і розпади не переривають роботу.</PRF_256k_Battery_HelpText></LanguageData>
+  <PRF_4k_Battery_HelpText>{storedEnergy} кВт·діб в одній клітинці. Ефективність заряджання: {efficiency}. Потребує даху.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>{storedEnergy} кВт·діб у двох клітинках. Ефективність заряджання: {efficiency}. Захистіть обидві клітинки від дощу.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>{storedEnergy} кВт·діб з ефективністю заряджання {efficiency}. Витримує дощ, але може зламатися.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>{storedEnergy} кВт·діб з ефективністю заряджання {efficiency}. Витримує дощ і не ламається.</PRF_256k_Battery_HelpText></LanguageData>

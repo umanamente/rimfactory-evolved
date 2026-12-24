@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_UniversalAutocrafting.label>Universelle Autokonstruktion</PRF_UniversalAutocrafting.label>
-  <PRF_UniversalAutocrafting.description>Baue Gebäude, die Rezepte aus einer Rezeptdatenbank herstellen können. Wie deine dedizierten Handwerker, aber sie schlafen nicht oder sterben nicht an Flake-Überdosierung.</PRF_UniversalAutocrafting.description>
-  <PRF_SelfCorrectingAssemblers.label>Intelligente Montageautomaten</PRF_SelfCorrectingAssemblers.label>
-  <PRF_SelfCorrectingAssemblers.description>Lerne, wie man einen neuen Typ von Montageautomat herstellt, der seine Fertigungsgeschwindigkeit im Laufe der Zeit langsam verbessert.</PRF_SelfCorrectingAssemblers.description>
+  <PRF_UniversalAutocrafting.label>Universelle Montageautomaten</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>Baue Gebäude, die Rezepte aus einer Rezeptdatenbank herstellen. Wie deine besten Handwerker, nur dass sie nicht schlafen und nicht an einer Überdosis sterben.</PRF_UniversalAutocrafting.description>
+  <PRF_SelfCorrectingAssemblers.label>Adaptive Montageautomaten</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>Schaltet einen neuen Montageautomaten frei, der mit der Zeit immer schneller arbeitet.</PRF_SelfCorrectingAssemblers.description>
 
-  <PRF_MachineLearning.label>Komplexe Maschinenanwendungen</PRF_MachineLearning.label>
-  <PRF_MachineLearning.description>Lerne, wie Maschinen ihre Fähigkeiten eigenständig verbessern. Dies ist erforderlich für intelligente Montageautomaten, die jedes Rezept lernen können.</PRF_MachineLearning.description>
-  <PRF_SelfCorrectingAssemblersII.label>Quantenintelligente Montageautomaten</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>Lerne, zwei neue Arten adaptiver Montageautomaten herzustellen. Einer ist super schnell, produziert aber sehr schlechte Qualität; der andere ist langsam, beginnt jedoch mit guter Qualität.</PRF_SelfCorrectingAssemblersII.description>
-  <PRF_UniversalAutocrafting.discoveredLetterTitle>Über: Einführung in Montageautomaten</PRF_UniversalAutocrafting.discoveredLetterTitle>
-  <PRF_UniversalAutocrafting.discoveredLetterText>Du hast deinen ersten echten Montageautomaten freigeschaltet – im Grunde ein universelles Gerät, das alles herstellen kann, was deine Werkbänke können. Du kopierst einfach Aufträge über die Rezeptdatenbank und platzierst sie neben deinem Montageautomaten, um Rezepte anzuzeigen.\nBeachte, dass er NICHT dieselbe Ware erneut zurückgeben kann, sodass Mods wie Mend und Recycle nicht funktionieren, da sie Produkte zerstören, die sie aufnehmen.\n\nDieser Montageautomat hat einen Wert von 10, was bedeutet, dass er NUR Rezepte mit einer erforderlichen Stufe von 10 oder weniger in der Datenbank sehen kann. Wenn du auf die nächste Stufe aufrüstest, wird er intelligenter und hat ein höheres Fertigkeitsniveau.\nDieser Montageautomat hat eine feste Geschwindigkeit und verbessert sich im Laufe der Zeit nicht, wie es bei der nächsten Stufe der Fall wäre.</PRF_UniversalAutocrafting.discoveredLetterText>
+  <PRF_MachineLearning.label>Komplexe Maschinen</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>Bringe Maschinen bei, sich selbst zu verbessern. Wird für smarte Montageautomaten benötigt, die jedes Rezept lernen können.</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>Adaptive Quanten-Montageautomaten</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Schaltet zwei neue adaptive Montageautomaten frei. Einer ist extrem schnell, liefert aber schlechte Qualität. Der andere ist langsam, beginnt aber mit besserer Qualität.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Info: Einführung in Montageautomaten</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Du hast deinen ersten echten Montageautomaten freigeschaltet. Diese universelle Maschine stellt alles her, was deine Werkbänke können. Lerne Rezepte mit einer Rezeptdatenbank und stelle sie dann in die Nähe des Montageautomaten, um sie zu übertragen.\nBeachte, dass Montageautomaten den ursprünglichen Gegenstand NICHT zurückgeben können. Mods wie Mend and Recycle funktionieren deshalb nicht mit ihnen. Eingelegte Gegenstände werden verbraucht.\n\nDieser Montageautomat hat Fertigkeitsstufe 10 und kann daher NUR Rezepte ausführen, die höchstens Stufe 10 erfordern. Die nächste Generation ist klüger und hat eine höhere Fertigkeit.\nDieser Montageautomat arbeitet mit fester Geschwindigkeit und wird, anders als die nächste Generation, mit der Zeit nicht besser.</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

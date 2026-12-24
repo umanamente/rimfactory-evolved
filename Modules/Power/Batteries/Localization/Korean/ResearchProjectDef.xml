@@ -3,14 +3,14 @@
 
   <!-- Battery research -->
 
-  <PRF_EnhancedBatteries.label>소형 전력 저장 기술</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>한 칸에 4 kW·일의 전력을 저장하는 소형 축전지를 개발합니다.</PRF_EnhancedBatteries.description>
+  <PRF_EnhancedBatteries.label>소형 전력 저장</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>4 kW·일의 예비 전력을 한 칸에 담습니다. 배선이 비에 젖지 않도록 지붕이 필요합니다.</PRF_EnhancedBatteries.description>
 
-  <PRF_LargeBatteries.label>이중 전지 저장 기술</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>두 전지 모듈을 하나의 케이스에 넣어 16 kW·일 축전지를 제작합니다.</PRF_LargeBatteries.description>
+  <PRF_LargeBatteries.label>이중 전지</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>전지 두 개를 한 케이스에 연결해 16 kW·일 축전지를 만듭니다. 물기가 닿지 않게 하세요.</PRF_LargeBatteries.description>
 
-  <PRF_VeryLargeBatteries.label>밀폐형 축전지 연구</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>충전 회로를 개선하고 외부를 밀봉해 실외용 64 kW·일 및 256 kW·일 축전지를 제작합니다.</PRF_VeryLargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>밀폐형 전지 묶음</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>용량이 64와 256 kW·일인 방수 축전지를 만듭니다. 개량된 충전 회로가 충전 중의 에너지 손실을 줄입니다.</PRF_VeryLargeBatteries.description>
 
 
 </LanguageData>

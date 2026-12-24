@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DigitalStorageUnit_I_HelpText>El almacén digital (DSU) reúne los objetos almacenados en su casilla central. La capacidad predeterminada es de 768 pilas y se puede cambiar en la configuración del mod.\n\nUtiliza el cuadro de búsqueda de la pestaña Objetos para encontrar los objetos almacenados. Haz clic con el botón derecho sobre un objeto para ver las acciones disponibles. El botón de acceso de colonos determina si pueden manipular los objetos directamente o deben usar los puertos E/S.</PRF_DigitalStorageUnit_I_HelpText>
-  <RFE_AdvancedStorageColors>Colores de almacenamiento avanzado</RFE_AdvancedStorageColors>
-  <RFE_AdvancedStorageColorsTip>Abre el editor completo para ajustar valores RGB, colorear cassettes y bloques individualmente, personalizar efectos de enfriamiento y copiar la apariencia. Cuando está desactivado, se elige un solo color para todo el contenido. Cambiar de modo conserva los colores existentes.</RFE_AdvancedStorageColorsTip>
-  <RFE_DisplayColor>Color del almacenamiento</RFE_DisplayColor>
-  <RFE_DisplayColorTip>Elige un color para todo el contenido de la unidad de almacenamiento. Activa el editor avanzado en los ajustes del mod para más opciones.</RFE_DisplayColorTip>
+  <PRF_DigitalStorageUnit_I_HelpText>El almacén digital (DSU) recoge los objetos en su celda central. Contiene {capacity} pilas. La capacidad se puede cambiar en los ajustes del mod.\n\nEl campo de búsqueda de la pestaña «Objetos» encuentra los objetos almacenados. Un clic derecho en un objeto muestra las acciones disponibles. El botón «Acceso de los colonos» decide si los colonos pueden tomar los objetos directamente o deben usar los puertos E/S.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Colores avanzados del almacén</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Abre el editor completo con valores RGB, casetes y bloques individuales, efectos de escarcha y copia del aspecto. Si está desactivado, eliges un solo color para todo el contenido. Al cambiar de modo, los colores se conservan.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Color del almacén</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Elige un color para todo el contenido del almacén. El editor avanzado se activa en los ajustes del mod.</RFE_DisplayColorTip>
   <RFE_DisplayBlue>Azul</RFE_DisplayBlue>
   <RFE_DisplaySky>Azul cielo</RFE_DisplaySky>
   <RFE_DisplayMint>Menta</RFE_DisplayMint>
@@ -14,19 +14,19 @@
   <RFE_DisplayPink>Rosa</RFE_DisplayPink>
   <RFE_DisplayLilac>Lila</RFE_DisplayLilac>
   <RFE_DisplayWhite>Blanco</RFE_DisplayWhite>
-  <RFE_DisplayTitle>Apariencia del almacenamiento</RFE_DisplayTitle>
-  <RFE_DisplayDescription>Ajusta colores y efectos visuales. Copia o pega la apariencia de una unidad de almacenamiento del mismo tipo.</RFE_DisplayDescription>
-  <RFE_DisplayAll>Todas las ranuras</RFE_DisplayAll>
+  <RFE_DisplayTitle>Aspecto del almacén</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Ajusta los colores y efectos. Puedes copiar el aspecto y pegarlo en un almacén del mismo tipo.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Todos los espacios</RFE_DisplayAll>
   <RFE_DisplayPixels>Píxeles</RFE_DisplayPixels>
   <RFE_DisplayBrick>Bloque {0}</RFE_DisplayBrick>
-  <RFE_DisplayCassette>Cápsula {0}</RFE_DisplayCassette>
-  <RFE_DisplayMixed>Colores múltiples</RFE_DisplayMixed>
-  <RFE_DisplayFrost>Escarcha de ventana</RFE_DisplayFrost>
-  <RFE_DisplayIcicles>Hielos</RFE_DisplayIcicles>
-  <RFE_DisplayLight>Iluminación trasera</RFE_DisplayLight>
+  <RFE_DisplayCassette>Casete {0}</RFE_DisplayCassette>
+  <RFE_DisplayMixed>Varios colores</RFE_DisplayMixed>
+  <RFE_DisplayFrost>Escarcha en el cristal</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Carámbanos</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Retroiluminación</RFE_DisplayLight>
   <RFE_DisplayCopy>Copiar</RFE_DisplayCopy>
   <RFE_DisplayPaste>Pegar</RFE_DisplayPaste>
-  <RFE_DisplayReset>Valores por defecto</RFE_DisplayReset>
-  <RFE_DisplayCopied>Apariencia del almacenamiento copiada.</RFE_DisplayCopied>
-  <RFE_DisplayPasteTip>Pega colores y efectos de una unidad de almacenamiento del mismo tipo. Los filtros y contenidos permanecen sin cambios.</RFE_DisplayPasteTip>
+  <RFE_DisplayReset>Restablecer</RFE_DisplayReset>
+  <RFE_DisplayCopied>Aspecto del almacén copiado.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Pega los colores y efectos de un almacén del mismo tipo. Los filtros y el contenido no cambian.</RFE_DisplayPasteTip>
 </LanguageData>

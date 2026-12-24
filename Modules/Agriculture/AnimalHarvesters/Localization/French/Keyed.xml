@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>Tond automatiquement les animaux lorsqu’ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et les tondre.</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>Trait automatiquement les animaux lorsqu’ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et les traire.</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>Récolte automatiquement les produits des animaux lorsqu’ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et récolter leurs produits.</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>Tond automatiquement les animaux lorsqu'ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et les tondre.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Trait automatiquement les animaux lorsqu'ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et les traire.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Récolte automatiquement les produits des animaux lorsqu'ils passent près du bâtiment. Stockez de la nourriture comme appât pour les attirer et récolter leurs produits.</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>Les deux</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>Tonte</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>Traite</RFE_HarvesterModeMilking>

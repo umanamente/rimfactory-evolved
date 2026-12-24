@@ -8,7 +8,7 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L prime crafter
+# S.A.L. prime crafter
 
 ## What it does
 
@@ -16,7 +16,7 @@ Works at a bench with top skill and great speed. It is the last machine of the S
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L prime crafting** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. prime crafting** research.
 
 Place it on the workbench's interaction cell, where a colonist would stand, with the arrow facing the workbench.
 
@@ -51,7 +51,7 @@ Place it at a tailoring bench, add a clothing bill to the bench and supply cloth
 
 ## Related devices
 
-- [S.A.L overclocked assembler Mk.II](PRF_OverclockedAutoAssemblerII.md)
+- [S.A.L. overclocked assembler Mk.II](PRF_OverclockedAutoAssemblerII.md)
 - [Quantum assembler (prime)](../Assemblers/PRF_TypeTwoAssembler_II.md)
 - [Robotic machining table](../TableRoboticMachining.md)
 - [How production machines work](../README.md)

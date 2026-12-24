@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-  <PRFDroneStation_NumberOfDrones>存储的无人机：{0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneStation_NumberOfDrones>站内无人机：{0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>无人机</PRFDroneName>
-  <PRFDroneStationLockdown>关闭</PRFDroneStationLockdown>
-  <PRFDroneStationLockdownDesc>召回所有活动在无人机并且禁止使用无人机站。</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdown>封锁</PRFDroneStationLockdown>
+  <PRFDroneStationLockdownDesc>召回所有出动的无人机，并停用无人机站。</PRFDroneStationLockdownDesc>
   <ITab_DroneStation_HeaderLabel>无人机站设置</ITab_DroneStation_HeaderLabel>
-  <ITab_DroneStation_InfoLabel>为此无人机站启用或禁用工作</ITab_DroneStation_InfoLabel>
-  <ITab_DroneStation_SetTargetFuel>无人机站燃料量</ITab_DroneStation_SetTargetFuel>
-  <ITab_DroneStation_Sleeptimes>无人机站休眠时段（红色）</ITab_DroneStation_Sleeptimes>
-  <ITab_DroneStation_averageskill>相关技能平均值：</ITab_DroneStation_averageskill>
-  <PRFDroneStationLiftLockdownAll>重新启用所有站点</PRFDroneStationLiftLockdownAll>
+  <ITab_DroneStation_InfoLabel>开启或关闭此无人机站的工作</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_SetTargetFuel>无人机站的燃料量</ITab_DroneStation_SetTargetFuel>
+  <ITab_DroneStation_Sleeptimes>无人机站的休息时间（红色标记）</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_averageskill>平均相关技能：</ITab_DroneStation_averageskill>
+  <PRFDroneStationLiftLockdownAll>重新启用全部</PRFDroneStationLiftLockdownAll>
   <PRFDroneStationLiftLockdownAllDesc>重新启用地图上的所有无人机站。</PRFDroneStationLiftLockdownAllDesc>
-  <PRFDroneStationLockdownAll>封锁所有站点</PRFDroneStationLockdownAll>
-  <PRFDroneStationLockdownAllDesc>召回无人机，并封锁地图上的所有无人机站。</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLockdownAll>封锁全部</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>封锁地图上的所有无人机站。</PRFDroneStationLockdownAllDesc>
   <PRFDroneStationSelectArea>{0}\n选择区域</PRFDroneStationSelectArea>
   <PRFDroneStationUnrestricted>不受限制</PRFDroneStationUnrestricted>
   <ITab_DroneStation_labelKey>设置</ITab_DroneStation_labelKey>
   <RFE_DroneControl_Title>无人机</RFE_DroneControl_Title>
-  <RFE_DroneControl_Tip>管理本地图中选定站点、分组或所有站点的无人机召回与出动许可。</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Tip>管理所选站点、其所在的组或本地图上所有己方站点的无人机召回与出动许可。</RFE_DroneControl_Tip>
   <RFE_DroneControl_Groups>组</RFE_DroneControl_Groups>
   <RFE_DroneControl_Map>全地图</RFE_DroneControl_Map>
   <RFE_DroneControl_ThisStation>此站点</RFE_DroneControl_ThisStation>
-  <RFE_DroneControl_Selected>已选择</RFE_DroneControl_Selected>
+  <RFE_DroneControl_Selected>已选中</RFE_DroneControl_Selected>
   <RFE_DroneControl_GroupName>组：{0}</RFE_DroneControl_GroupName>
-  <RFE_DroneControl_Assign>分配组…</RFE_DroneControl_Assign>
+  <RFE_DroneControl_Assign>分配组……</RFE_DroneControl_Assign>
   <RFE_DroneControl_Ungrouped>未分组</RFE_DroneControl_Ungrouped>
   <RFE_DroneControl_MixedGroups>不同组</RFE_DroneControl_MixedGroups>
   <RFE_DroneControl_NewGroup>新建组</RFE_DroneControl_NewGroup>
   <RFE_DroneControl_Create>创建</RFE_DroneControl_Create>
-  <RFE_DroneControl_InvalidName>请输入唯一组名。</RFE_DroneControl_InvalidName>
-  <RFE_DroneControl_NoGroups>尚无组。分配组即可创建。</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_InvalidName>请输入不重复的组名。</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>还没有组。分配一个组即可创建。</RFE_DroneControl_NoGroups>
   <RFE_DroneControl_Empty>没有站点</RFE_DroneControl_Empty>
-  <RFE_DroneControl_Count>{0}/{1} 已禁飞</RFE_DroneControl_Count>
+  <RFE_DroneControl_Count>已禁止 {0} / {1}</RFE_DroneControl_Count>
   <RFE_DroneControl_Allowed>允许出动</RFE_DroneControl_Allowed>
   <RFE_DroneControl_Blocked>禁止出动</RFE_DroneControl_Blocked>
   <RFE_DroneControl_Recall>召回</RFE_DroneControl_Recall>
   <RFE_DroneControl_Permit>允许出动</RFE_DroneControl_Permit>
-  <RFE_DroneControl_RecallTip>中断正在工作的无人机并令其返回站点。解除禁飞前禁止再次出动。</RFE_DroneControl_RecallTip>
-  <RFE_DroneControl_PermitTip>解除禁飞。站点在有电力、可用无人机和工作时可出动。正在返回的无人机将完成返航。</RFE_DroneControl_PermitTip>
+  <RFE_DroneControl_RecallTip>中断出动中的无人机，让它们返回站点。解除封锁前不会再次出动。</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>解除封锁。站点有电力、可用无人机和工作时即可派出无人机。正在返回的无人机会先完成返回。</RFE_DroneControl_PermitTip>
 </LanguageData>

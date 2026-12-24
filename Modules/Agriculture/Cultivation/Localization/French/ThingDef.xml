@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_DroneCultivator_I.label>cultivateur à drones</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>Le premier cultivateur automatisé, cet appareil utilise des drones simples pour semer, arroser et récolter vos cultures. Il est lent mais constitue une bonne première étape vers l’agriculture automatisée.</PRF_DroneCultivator_I.description>
-  <PRF_DroneCultivator_II_sun.label>cultivateur à drones Mk.II (lampe solaire)</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>Le cultivateur automatisé de niveau II. En utilisant des drones améliorés pour effectuer vos tâches agricoles, la fonctionnalité des opérations d’agriculture automatisée est grandement améliorée. Les drones transporteront vers un stockpile, un port E/S ou une caisse s’ils sont à portée. Cette version inclut une lampe solaire intégrée et peut être mise à niveau jusqu’au niveau {advancedDroneSkill} grâce à des recherches spécialisées.</PRF_DroneCultivator_II_sun.description>
-  <PRF_Sprinkler_I.label>gouttière</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>Une petite gouttière qui arrose vos plantes et augmente leur croissance de {growth} par tour. Les effets sont également empilables !</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_I.description>Le premier cultivateur automatique sème et récolte avec un drone simple. Il est lent, mais c'est un bon premier pas vers l'agriculture automatisée.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_II_sun.label>cultivateur à drones Mk.II (lampe horticole)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>Le cultivateur automatique Mk.II. Des drones améliorés font le travail des champs bien plus efficacement. Ils transportent la récolte vers une zone de stockage, un port E/S ou une caisse à portée. Cette version possède une lampe horticole intégrée, et des recherches spéciales portent la compétence des drones à {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+  <PRF_Sprinkler_I.label>arroseur</PRF_Sprinkler_I.label>
+  <PRF_Sprinkler_I.description>Un petit arroseur qui fait avancer la croissance de vos plantes de {growth} par passage. Les effets de plusieurs arroseurs s'additionnent !</PRF_Sprinkler_I.description>
   <PRF_DroneCultivator_II.label>cultivateur à drones Mk.II</PRF_DroneCultivator_II.label>
-  <PRF_DroneCultivator_II.description>Le cultivateur automatisé de niveau II. En utilisant des drones améliorés pour effectuer vos tâches agricoles, la fonctionnalité des opérations d’agriculture automatisée est grandement améliorée. Les drones transporteront vers un stockpile, un port E/S ou une caisse s’ils sont à portée.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_II.description>Le cultivateur automatique Mk.II. Des drones améliorés font le travail des champs bien plus efficacement. Ils transportent la récolte vers une zone de stockage, un port E/S ou une caisse à portée.</PRF_DroneCultivator_II.description>
   <PRF_DroneCultivator_III.label>cultivateur à drones Mk.III</PRF_DroneCultivator_III.label>
-  <PRF_DroneCultivator_III.description>Le cultivateur automatisé de niveau III. Avec l’utilisation de drones extrêmement avancés, cet appareil peut porter vos opérations agricoles au niveau supérieur. Les drones inclus transporteront vers un stockpile, un port E/S ou une caisse s’ils sont à portée.</PRF_DroneCultivator_III.description>
-  <PRF_OldTypeCultivator_I.label>cultivateur nano</PRF_OldTypeCultivator_I.label>
-  <PRF_OldTypeCultivator_I.description>Une forme alternative de cultivateur haute‑tech qui abrite des mécanites travailleurs plutôt que des drones. Les mécanites peuvent semer, récolter et maintenir une zone de culture ou un hydroponique. Il produira également sur une cellule pour un traitement ultérieur.</PRF_OldTypeCultivator_I.description>
-  <PRF_OldTypeCultivator_Sun.label>cultivateur nano (lampe solaire)</PRF_OldTypeCultivator_Sun.label>
-  <PRF_OldTypeCultivator_Sun.description>Une forme alternative du cultivateur haute‑tech qui abrite des mécanites travailleurs plutôt que des drones. Les mécanites peuvent semer, récolter et maintenir une zone de culture ou un hydroponique. Il produira également sur une cellule pour un traitement ultérieur. Ce modèle possède une lampe solaire intégrée.</PRF_OldTypeCultivator_Sun.description>
-  <PRF_OldTypeCultivator_Xl.label>cultivateur nano Mk.II</PRF_OldTypeCultivator_Xl.label>
-  <PRF_OldTypeCultivator_Xl.description>Un cultivateur XL très avancé qui abrite des mécanites travailleurs plutôt que des drones. Les mécanites inclus semeront, récolteront et maintiendront une zone de culture ou un hydroponique. Il produira également sur une cellule pour un traitement ultérieur.</PRF_OldTypeCultivator_Xl.description>
-  <PRF_Sprinkler_II.label>gouttière Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>Une gouttière améliorée utilisant l’IA avancée pour calculer et distribuer les besoins en engrais de chaque plante à chaque pulvérisation, optimisant le taux de croissance de chaque plante. Les plantes affectées voient leur croissance augmenter de {growth} par tour. Les effets sont empilables.</PRF_Sprinkler_II.description>
+  <PRF_DroneCultivator_III.description>Le cultivateur automatique Mk.III. Des drones extrêmement avancés font passer votre agriculture au niveau supérieur. Ils transportent la récolte vers une zone de stockage, un port E/S ou une caisse à portée.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>nanocultivateur</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Un autre type de cultivateur hi-tech, qui emploie des mécanites au lieu de drones. Les mécanites sèment, récoltent et entretiennent les zones agricoles ou l'hydroponie. La récolte est déposée sur une case, d'où elle peut être traitée.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>nanocultivateur (lampe horticole)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Un autre type de cultivateur hi-tech, qui emploie des mécanites au lieu de drones. Les mécanites sèment, récoltent et entretiennent les zones agricoles ou l'hydroponie. La récolte est déposée sur une case, d'où elle peut être traitée. Ce modèle possède une lampe horticole intégrée.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>nanocultivateur Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Un cultivateur XL très avancé, qui emploie des mécanites au lieu de drones. Les mécanites sèment, récoltent et entretiennent les zones agricoles ou l'hydroponie. La récolte est déposée sur une case, d'où elle peut être traitée.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>arroseur Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>Un arroseur amélioré dont l'IA calcule et distribue l'engrais nécessaire à chaque plante. Les plantes avancent de {growth} par passage. Les effets de plusieurs arroseurs s'additionnent.</PRF_Sprinkler_II.description>
 </LanguageData>

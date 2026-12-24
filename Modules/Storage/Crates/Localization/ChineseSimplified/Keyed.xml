@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_WoodCrate_II_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_WoodCrate_II_HelpText>
-  <PRF_SteelCrate_I_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_SteelCrate_I_HelpText>
-  <PRF_SteelCrate_II_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_SteelCrate_II_HelpText>
-  <PRF_WoodCrate_I_HelpText>小型木制储物箱。</PRF_WoodCrate_I_HelpText></LanguageData>
+  <PRF_WoodCrate_II_HelpText>较大的木制储存箱。</PRF_WoodCrate_II_HelpText>
+  <PRF_SteelCrate_I_HelpText>小型钢制储存箱。</PRF_SteelCrate_I_HelpText>
+  <PRF_SteelCrate_II_HelpText>较大的钢制储存箱。</PRF_SteelCrate_II_HelpText>
+  <PRF_WoodCrate_I_HelpText>小型木制储存箱。</PRF_WoodCrate_I_HelpText></LanguageData>

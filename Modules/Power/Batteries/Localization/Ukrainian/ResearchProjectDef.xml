@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_EnhancedBatteries.label>компактне зберігання енергії</PRF_EnhancedBatteries.label>
-  <PRF_EnhancedBatteries.description>Вбудуйте резерв 4 кВт·д у одну клітинку. Батарея потребує покриття, щоб захистити проводку від дощу.</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>з’єднані енергетичні ячейки</PRF_LargeBatteries.label>
-  <PRF_LargeBatteries.description>З’єднайте дві клітини в одному корпусі, щоб створити батарею потужністю 16 кВт·д. Зберігайте встановлення сухим.</PRF_LargeBatteries.description>
-  <PRF_VeryLargeBatteries.label>запечатані банки батарей</PRF_VeryLargeBatteries.label>
-  <PRF_VeryLargeBatteries.description>Створіть водонепроникні батареї з ємністю 64 та 256 кВт·д. Покращені схеми заряджання зменшують втрати енергії під час зарядки.</PRF_VeryLargeBatteries.description>
+  <PRF_EnhancedBatteries.label>компактне накопичення енергії</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Уміщує 4 кВт·доби в одній клітинці. Акумулятор потребує даху, щоб кабелі лишалися сухими.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>здвоєні акумуляторні блоки</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Об'єднує два блоки в одному корпусі, щоб отримати акумулятор на 16 кВт·діб. Тримайте його в сухому місці.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>герметичні акумуляторні батареї</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Будуйте стійкі до негоди акумулятори на 64 і 256 кВт·діб. Кращі зарядні схеми зменшують втрати.</PRF_VeryLargeBatteries.description>
 </LanguageData>

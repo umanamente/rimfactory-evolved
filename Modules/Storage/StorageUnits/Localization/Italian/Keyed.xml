@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DigitalStorageUnit_I_HelpText>Il deposito digitale (DSU) raccoglie gli oggetti immagazzinati nella sua casella centrale. La capacità predefinita è di 768 pile e può essere modificata nelle impostazioni della mod.\n\nUsa la casella di ricerca nella scheda Oggetti per trovare gli oggetti conservati. Fai clic con il pulsante destro su un oggetto per visualizzare le azioni disponibili. Il comando di accesso dei coloni determina se possono maneggiare gli oggetti direttamente o devono usare le porte I/O.</PRF_DigitalStorageUnit_I_HelpText>
-  <RFE_AdvancedStorageColors>Colori avanzati di stoccaggio</RFE_AdvancedStorageColors>
-  <RFE_AdvancedStorageColorsTip>Apri l’editor completo per regolare i valori RGB, colorare singole cassette e blocchi, personalizzare effetti di raffreddamento e copiare l’aspetto. Quando disattivato, scegli un colore unico per tutti i contenuti. Cambiare modalità preserva i colori esistenti.</RFE_AdvancedStorageColorsTip>
-  <RFE_DisplayColor>Colore dello stoccaggio</RFE_DisplayColor>
-  <RFE_DisplayColorTip>Scegli un colore per tutti i contenuti dell’unità di stoccaggio. Abilita l’editor avanzato nelle impostazioni del mod per più opzioni.</RFE_DisplayColorTip>
+  <PRF_DigitalStorageUnit_I_HelpText>Il deposito digitale (DSU) raccoglie gli oggetti sulla sua cella centrale. Contiene {capacity} pile. La capacità si può cambiare nelle impostazioni del mod.\n\nIl campo di ricerca nella scheda «Oggetti» trova gli oggetti conservati. Un clic destro su un oggetto mostra le azioni disponibili. Il pulsante «Accesso dei coloni» decide se i coloni possono prendere gli oggetti direttamente o devono usare le porte I/O.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Colori avanzati del deposito</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Apre l'editor completo con valori RGB, cassette e blocchi singoli, effetti di gelo e copia dell'aspetto. Se disattivato, scegli un solo colore per tutto il contenuto. Cambiando modalità i colori restano.</RFE_AdvancedStorageColorsTip>
+  <RFE_DisplayColor>Colore del deposito</RFE_DisplayColor>
+  <RFE_DisplayColorTip>Scegli un colore per tutto il contenuto del deposito. L'editor avanzato si attiva nelle impostazioni del mod.</RFE_DisplayColorTip>
   <RFE_DisplayBlue>Blu</RFE_DisplayBlue>
-  <RFE_DisplaySky>Blu cielo</RFE_DisplaySky>
+  <RFE_DisplaySky>Azzurro cielo</RFE_DisplaySky>
   <RFE_DisplayMint>Menta</RFE_DisplayMint>
   <RFE_DisplayGreen>Verde</RFE_DisplayGreen>
   <RFE_DisplayAmber>Ambra</RFE_DisplayAmber>
@@ -14,19 +14,19 @@
   <RFE_DisplayPink>Rosa</RFE_DisplayPink>
   <RFE_DisplayLilac>Lilla</RFE_DisplayLilac>
   <RFE_DisplayWhite>Bianco</RFE_DisplayWhite>
-  <RFE_DisplayTitle>Aspetto dello stoccaggio</RFE_DisplayTitle>
-  <RFE_DisplayDescription>Regola colori ed effetti visivi. Copia o incolla l’aspetto di un’unità di stoccaggio dello stesso tipo.</RFE_DisplayDescription>
-  <RFE_DisplayAll>Tutte le posizioni</RFE_DisplayAll>
+  <RFE_DisplayTitle>Aspetto del deposito</RFE_DisplayTitle>
+  <RFE_DisplayDescription>Regola colori ed effetti. Puoi copiare l'aspetto e incollarlo su un deposito dello stesso tipo.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Tutti i posti</RFE_DisplayAll>
   <RFE_DisplayPixels>Pixel</RFE_DisplayPixels>
   <RFE_DisplayBrick>Blocco {0}</RFE_DisplayBrick>
   <RFE_DisplayCassette>Cassetta {0}</RFE_DisplayCassette>
   <RFE_DisplayMixed>Colori multipli</RFE_DisplayMixed>
-  <RFE_DisplayFrost>Ghiaccio sulla finestra</RFE_DisplayFrost>
-  <RFE_DisplayIcicles>Ighiacci</RFE_DisplayIcicles>
+  <RFE_DisplayFrost>Brina sul vetro</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Ghiaccioli</RFE_DisplayIcicles>
   <RFE_DisplayLight>Retroilluminazione</RFE_DisplayLight>
   <RFE_DisplayCopy>Copia</RFE_DisplayCopy>
   <RFE_DisplayPaste>Incolla</RFE_DisplayPaste>
-  <RFE_DisplayReset>Predefiniti</RFE_DisplayReset>
-  <RFE_DisplayCopied>Aspetto dello stoccaggio copiato.</RFE_DisplayCopied>
-  <RFE_DisplayPasteTip>Incolla colori ed effetti da un’unità di stoccaggio dello stesso tipo. Filtri e contenuti rimangono invariati.</RFE_DisplayPasteTip>
+  <RFE_DisplayReset>Ripristina</RFE_DisplayReset>
+  <RFE_DisplayCopied>Aspetto del deposito copiato.</RFE_DisplayCopied>
+  <RFE_DisplayPasteTip>Incolla colori ed effetti da un deposito dello stesso tipo. Filtri e contenuto non cambiano.</RFE_DisplayPasteTip>
 </LanguageData>

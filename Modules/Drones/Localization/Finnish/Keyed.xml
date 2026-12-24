@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFDroneStation_NumberOfDrones>Varastossa olevat lennokit: {0}</PRFDroneStation_NumberOfDrones>
-  <PRFDroneName>Lennoki</PRFDroneName>
+  <PRFDroneStation_NumberOfDrones>Lennokkeja asemassa: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneName>Lennokki</PRFDroneName>
   <PRFDroneStationLockdown>Lukitse</PRFDroneStationLockdown>
-  <PRFDroneStationLockdownDesc>Kutsutaan kaikki aktiiviset lennokit ja otetaan lennokistation käyttö pois.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownDesc>Kutsu kaikki liikkeellä olevat lennokit takaisin ja sulje lennokkiasema.</PRFDroneStationLockdownDesc>
   <PRFDroneStationLockdownAll>Lukitse kaikki</PRFDroneStationLockdownAll>
-  <PRFDroneStationLockdownAllDesc>Aktivoi lukitus kaikille lennokistatioille kartalla.</PRFDroneStationLockdownAllDesc>
-  <PRFDroneStationLiftLockdownAll>Ota uudelleen käyttöön kaikki</PRFDroneStationLiftLockdownAll>
-  <PRFDroneStationLiftLockdownAllDesc>Ota uudelleen käyttöön kaikki lennokistit kartalla.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationLockdownAllDesc>Lukitse kaikki kartan lennokkiasemat.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLiftLockdownAll>Avaa kaikki</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>Ota kaikki kartan lennokkiasemat taas käyttöön.</PRFDroneStationLiftLockdownAllDesc>
   <PRFDroneStationSelectArea>{0}\nValitse alue</PRFDroneStationSelectArea>
-  <PRFDroneStationUnrestricted>Rajoittamaton</PRFDroneStationUnrestricted>
+  <PRFDroneStationUnrestricted>Ei rajoitusta</PRFDroneStationUnrestricted>
   <ITab_DroneStation_labelKey>Asetukset</ITab_DroneStation_labelKey>
-  <ITab_DroneStation_InfoLabel>Vaihda tehtävät tälle lennokistatiolle</ITab_DroneStation_InfoLabel>
-  <ITab_DroneStation_HeaderLabel>Lennokistion asetukset</ITab_DroneStation_HeaderLabel>
-  <ITab_DroneStation_averageskill>Keskiarvoinen asiaankuuluva taito: </ITab_DroneStation_averageskill>
-  <ITab_DroneStation_Sleeptimes>Lennokistion nukkumistiedot (merkitty punaisella)</ITab_DroneStation_Sleeptimes>
-  <ITab_DroneStation_SetTargetFuel>Lennokistion polttoaineen taso</ITab_DroneStation_SetTargetFuel>
-  <RFE_DroneControl_Title>Lennokkeet</RFE_DroneControl_Title>
-  <RFE_DroneControl_Tip>Hallinnoi lennokkien palauttamista ja laukaisuvaltuuksia valituille asemille, niiden ryhmille tai kaikille asemillesi tällä kartalla.</RFE_DroneControl_Tip>
+  <ITab_DroneStation_InfoLabel>Valitse tämän lennokkiaseman tehtävät</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_HeaderLabel>Lennokkiaseman asetukset</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_averageskill>Tarvittavien taitojen keskiarvo: </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_Sleeptimes>Lennokkien lepotunnit (punaisella)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_SetTargetFuel>Lennokkiaseman polttoainetaso</ITab_DroneStation_SetTargetFuel>
+  <RFE_DroneControl_Title>Lennokit</RFE_DroneControl_Title>
+  <RFE_DroneControl_Tip>Hallitse valittujen asemien, niiden ryhmien tai kaikkien tämän kartan omien asemien paluukutsua ja lähtölupaa.</RFE_DroneControl_Tip>
   <RFE_DroneControl_Groups>Ryhmät</RFE_DroneControl_Groups>
   <RFE_DroneControl_Map>Koko kartta</RFE_DroneControl_Map>
   <RFE_DroneControl_ThisStation>Tämä asema</RFE_DroneControl_ThisStation>
@@ -28,14 +28,14 @@
   <RFE_DroneControl_MixedGroups>Eri ryhmät</RFE_DroneControl_MixedGroups>
   <RFE_DroneControl_NewGroup>Uusi ryhmä</RFE_DroneControl_NewGroup>
   <RFE_DroneControl_Create>Luo</RFE_DroneControl_Create>
-  <RFE_DroneControl_InvalidName>Anna ainutkertainen ryhmänimi.</RFE_DroneControl_InvalidName>
-  <RFE_DroneControl_NoGroups>Ryhmöitä ei vielä ole. Määritä ryhmä luodaksesi yhden.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_InvalidName>Anna ryhmälle oma nimi.</RFE_DroneControl_InvalidName>
+  <RFE_DroneControl_NoGroups>Ei ryhmiä. Luo ryhmä määrittämällä se asemalle.</RFE_DroneControl_NoGroups>
   <RFE_DroneControl_Empty>Asemia ei ole</RFE_DroneControl_Empty>
   <RFE_DroneControl_Count>{0} / {1} estetty</RFE_DroneControl_Count>
-  <RFE_DroneControl_Allowed>Laukaisu sallittu</RFE_DroneControl_Allowed>
-  <RFE_DroneControl_Blocked>Laukaisu estetty</RFE_DroneControl_Blocked>
-  <RFE_DroneControl_Recall>Palauta</RFE_DroneControl_Recall>
-  <RFE_DroneControl_Permit>Salli laukaisu</RFE_DroneControl_Permit>
-  <RFE_DroneControl_RecallTip>Keskeytä aktiiviset lennokkeet ja palauta ne asemilleen. Estä uusia laukauksia, kunnes lukko poistetaan.</RFE_DroneControl_RecallTip>
-  <RFE_DroneControl_PermitTip>Poista lukko. Asemat voivat laukaista lennokkien, jos niillä on virta, käytettävissä olevat lennokit ja tehtävät. Palautuvat lennokkeet päättyvät paluuseen.</RFE_DroneControl_PermitTip>
+  <RFE_DroneControl_Allowed>Lähtö sallittu</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>Lähtö estetty</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Recall>Kutsu takaisin</RFE_DroneControl_Recall>
+  <RFE_DroneControl_Permit>Salli lähtö</RFE_DroneControl_Permit>
+  <RFE_DroneControl_RecallTip>Keskeyttää liikkeellä olevat lennokit ja lähettää ne asemilleen. Uusia lennokkeja ei lähde, ennen kuin esto poistetaan.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>Poistaa eston. Asemat lähettävät lennokkeja, kun niillä on virtaa, vapaita lennokkeja ja tehtäviä. Paluumatkalla olevat lennokit lentävät ensin perille.</RFE_DroneControl_PermitTip>
 </LanguageData>

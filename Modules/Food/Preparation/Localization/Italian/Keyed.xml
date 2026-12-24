@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfPrepper_HelpText>Una tavola di preparazione alimentare automatica. Fornisci ingredienti e produrrà ricette nella cella di uscita selezionata.</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>Questa macchina dall'aspetto pericoloso elabora creature morte, producendo carne, pelle e altri sottoprodotti secondo necessità. Assicurati di svuotare rapidamente la cella di uscita in modo che non si blocchi, poiché può contenere solo un prodotto alla volta e la maggior parte degli animali avrà almeno due.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>Un tavolo automatico per la lavorazione degli alimenti. Fornisci gli ingredienti e deporrà i prodotti sulla cella di uscita scelta.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>Questa macchina dall'aria pericolosa trasforma gli animali morti in carne, pelle e altri sottoprodotti. Libera in fretta la cella di uscita per evitare blocchi: può deporre un solo prodotto alla volta e quasi tutti gli animali ne danno almeno due.</PRF_MeatGrinder_HelpText></LanguageData>

@@ -10,11 +10,11 @@
 
 
 
-  <PRF_BeltsI.label>PRF: 工业传送带</PRF_BeltsI.label>
-  <PRF_BeltsI.description>基本工业传送带，直线和转弯。</PRF_BeltsI.description>
+  <PRF_BeltsI.label>基础传送带网络</PRF_BeltsI.label>
+  <PRF_BeltsI.description>在工厂里不断搬运原材料和成品很枯燥，却至关重要。要满足生产需求并确定生产速度，就必须理解传送带网络的基本原理。</PRF_BeltsI.description>
 
-  <PRF_BeltsII.label>PRF: 先进传送带</PRF_BeltsII.label>
-  <PRF_BeltsII.description>分离器，入墙式，地下传送带。</PRF_BeltsII.description>
+  <PRF_BeltsII.label>基础分拣系统</PRF_BeltsII.label>
+  <PRF_BeltsII.description>把物品送到工厂的正确区域，能让布局更流畅、更多样。\n解锁：传送带分流器、物品提取器 Mk.I、种植区提取器和快速传送带。</PRF_BeltsII.description>
   <PRF_BeltsIII.label>高级分拣系统</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>先进的物流技术能实现复杂的物品分拣。\n解锁壁内传送带、地下传送带、分流器、智能料斗，以及二型、转角和壁内提取器。</PRF_BeltsIII.description>
+  <PRF_BeltsIII.description>精密的物流可以实现高级物品分拣。\n解锁：高速传送带、地下分流器和壁内分流器、智能进料口，以及普通、转角和墙内物品提取器 Mk.II。</PRF_BeltsIII.description>
 </LanguageData>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ResearchTerminal.label>Forschungs­terminal der Fabrik</PRF_ResearchTerminal.label>
-  <PRF_ResearchTerminal.description>Ähnlich wie ein Mehrfachanalysator verbindet sich dieses Gerät mit High‑Tech-Forschungsschreibtischen, bietet jedoch zusätzliche Funktionen.\nEs fungiert als einfacher Forschungstisch und kann jede Forschung durchführen, die keinen eigenen High‑Tech-Forschungsschreibtisch erfordert.\nZusätzlich zur Beschleunigung der Forschung ist dieses Terminal für bestimmte hochmoderne Fabrikforschungen erforderlich.</PRF_ResearchTerminal.description>
+  <PRF_ResearchTerminal.label>Fabrik-Forschungsterminal</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>Wird wie ein Multianalysator mit einem Hightech-Forschertisch verbunden, kann aber mehr.\nDient selbst als einfacher Forschungstisch für alle Projekte, die keinen Hightech-Forschertisch erfordern.\nBeschleunigt die Forschung und wird für einige fortgeschrittene Fabriktechnologien benötigt.</PRF_ResearchTerminal.description>
 </LanguageData>

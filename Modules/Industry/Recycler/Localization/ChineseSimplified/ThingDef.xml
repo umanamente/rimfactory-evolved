@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_Recycler.label>自动电熔炼器</PRF_Recycler.label>
-  <PRF_Recycler.description>一个像数控雕刻机一样的自动机器，能够把石头变成砖块，甚至是一些中等技能的艺术品。</PRF_Recycler.description></LanguageData>
+  <PRF_Recycler.label>智能回收机</PRF_Recycler.label>
+  <PRF_Recycler.description>把几乎任何衣物或武器变成可用资源的回收机，但加工中会损失一部分材料。</PRF_Recycler.description></LanguageData>

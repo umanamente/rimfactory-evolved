@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_AnimalStations.label>Cтанция животных</PRF_AnimalStations.label>
-  <PRF_AnimalStations.description>Технология станций животных позволяет собирать животных с собираемыми ресурсами автоматически.</PRF_AnimalStations.description>
+  <PRF_AnimalStations.label>станции животноводства I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>Первый уровень позволяет автоматически собирать продукцию с животных.</PRF_AnimalStations.description>
 
 
   <PRF_AnimalStationsII.label>станции животноводства II</PRF_AnimalStationsII.label>
-  <PRF_AnimalStationsII.description>Второй уровень позволяет собирать больше продукции животноводства, а также автоматизировать забой и контроль размножения.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsII.description>Второй уровень позволяет собирать любую продукцию животноводства на одной станции.</PRF_AnimalStationsII.description>
   <PRF_AnimalStationsIII.label>станции животноводства III</PRF_AnimalStationsIII.label>
-  <PRF_AnimalStationsIII.description>Третий уровень расширяет возможности автоматического сбора продукции и управления поголовьем.</PRF_AnimalStationsIII.description></LanguageData>
+  <PRF_AnimalStationsIII.description>Третий уровень позволяет автоматизировать забой и поддерживать заданную численность стада.</PRF_AnimalStationsIII.description></LanguageData>

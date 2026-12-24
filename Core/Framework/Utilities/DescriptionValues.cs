@@ -16,6 +16,7 @@ namespace ProjectRimFactory.Common
         double? Field(string def, string owner, string field);
 
         /// <summary>Level of a skill in ModExtension_Skills, or its base level.</summary>
+        /// <param name="skill">Name of the skill, or null for the base level.</param>
         double? Skill(string skill);
     }
 
@@ -39,6 +40,10 @@ namespace ProjectRimFactory.Common
                 ["craftingSkill"] = Number(f => f.Skill("Crafting")),
                 ["cookingSkill"] = Number(f => f.Skill("Cooking")),
                 ["artisticSkill"] = Number(f => f.Skill("Artistic")),
+                ["miningSkill"] = Number(f => f.Skill("Mining")),
+                ["baseSkill"] = Number(f => f.Skill(null)),
+                ["basicDroneSkill"] = Number(_ => MachineNumbers.BasicDroneSkill),
+                ["improvedDroneSkill"] = Number(_ => MachineNumbers.ImprovedDroneSkill),
                 ["advancedDroneSkill"] = Number(_ => MachineNumbers.AdvancedDroneSkill),
                 ["drones"] = Number(f => f.Field(null, "CompProperties_Refuelable", "fuelCapacity")
                                          ?? f.Field(null, "DefModExtension_DroneStation", "maxNumDrones")),
@@ -46,6 +51,8 @@ namespace ProjectRimFactory.Common
                 ["beltSpeed"] = Number(f => BeltSpeed(f, "PRF_Conveyor_Simple_I")),
                 ["fastBeltSpeed"] = Number(f => BeltSpeed(f, "PRF_Conveyor_Simple_II")),
                 ["efficiency"] = (DescriptionValueKind.Percent, f => f.Field(null, "CompProperties_Battery", "efficiency")),
+                // Kilowatt-days. The field holds watt-days.
+                ["storedEnergy"] = Number(f => f.Field(null, "CompProperties_Battery", "storedEnergyMax") / 1000),
                 ["surge"] = Number(f => f.Field(null, "CompProperties_RTFuse", "surgeMitigation")),
             };
 

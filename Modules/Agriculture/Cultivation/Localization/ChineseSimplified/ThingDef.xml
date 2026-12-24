@@ -3,31 +3,31 @@
 
   <!-- Cultivator -->
 
-  <PRF_DroneCultivator_I.label>耕作机</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>耕种机可以在周围的工作范围内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_I.label>无人机栽培机</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>第一台自动栽培机，用一架简单的无人机播种和收获作物。它速度较慢，但仍是迈向自动化农业的良好开端。</PRF_DroneCultivator_I.description>
 
-  <PRF_DroneCultivator_II_sun.label>太阳灯耕作机</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>二型自动栽培机配备改良的无人机和太阳灯。无人机能把收成运往范围内的储存区、I/O 端口或储物箱。完成专门研究后，无人机的技能可提升至 {advancedDroneSkill} 级。</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_II_sun.label>无人机栽培机 Mk.II（太阳灯）</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>二型自动栽培机。改进后的无人机大大提升了自动化农业的能力。如果范围内有储存区、I/O 端口或储存箱，无人机会把收获物搬过去。此版本内置太阳灯，完成专门研究后，附带的无人机可升级到 {advancedDroneSkill} 级。</PRF_DroneCultivator_II_sun.description>
 
-  <PRF_OldTypeCultivator_I.label>高科技耕作机</PRF_OldTypeCultivator_I.label>
-  <PRF_OldTypeCultivator_I.description>这是一个高科技的耕地机，里面装有工人机械装置，可以播种，收获和维持生长区或水培设施。 它还将输出到单元中以进行进一步处理。</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_I.label>纳米栽培机</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>另一种高科技栽培机，内部容纳的是工作纳米机械，而不是无人机。纳米机械可以在种植区或水栽培植物盆中播种、收获和照料植物。收获物会放到一个格子上，便于进一步加工。</PRF_OldTypeCultivator_I.description>
 
-  <PRF_OldTypeCultivator_Sun.label>高科技耕作机（太阳灯）</PRF_OldTypeCultivator_Sun.label>
-  <PRF_OldTypeCultivator_Sun.description>这是一个高科技的耕地机，里面装有工人机械装置，可以播种，收获和维持生长区或水培设施。 它的侧面装有全光谱LED阳光。 它还将输出到单元中以进行进一步处理。</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Sun.label>纳米栽培机（太阳灯）</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>另一种高科技栽培机，内部容纳的是工作纳米机械，而不是无人机。纳米机械可以在种植区或水栽培植物盆中播种、收获和照料植物。收获物会放到一个格子上，便于进一步加工。此型号内置太阳灯。</PRF_OldTypeCultivator_Sun.description>
 
 
   <!-- Sprinkler -->
 
   <PRF_Sprinkler_I.label>洒水器</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>一个大范围的洒水器，每次洒水使植物多生长{growth}。 效果是可堆迭的，即使植物休息时也可以起作用。</PRF_Sprinkler_I.description>
+  <PRF_Sprinkler_I.description>为植物浇水的小型洒水器，每轮使植物的生长进度增加 {growth}。效果可以叠加！</PRF_Sprinkler_I.description>
 
 
   <PRF_DroneCultivator_II.label>无人机栽培机 Mk.II</PRF_DroneCultivator_II.label>
-  <PRF_DroneCultivator_II.description>二型自动栽培机。改良的农业无人机让自动耕作更高效。它们会将作物运到范围内的储存区、I/O 端口或储物箱。</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_II.description>二型自动栽培机。改进后的无人机大大提升了自动化农业的能力。如果范围内有储存区、I/O 端口或储存箱，无人机会把收获物搬过去。</PRF_DroneCultivator_II.description>
   <PRF_DroneCultivator_III.label>无人机栽培机 Mk.III</PRF_DroneCultivator_III.label>
-  <PRF_DroneCultivator_III.description>三型自动栽培机，配备先进无人机，可进一步提高耕作效率。无人机可将作物运到范围内的储存区、I/O 端口或储物箱。</PRF_DroneCultivator_III.description>
+  <PRF_DroneCultivator_III.description>三型自动栽培机。极其先进的自动无人机让你的农场更上一层楼。如果范围内有储存区、I/O 端口或储存箱，附带的无人机会把收获物搬过去。</PRF_DroneCultivator_III.description>
   <PRF_OldTypeCultivator_Xl.label>纳米栽培机 Mk.II</PRF_OldTypeCultivator_Xl.label>
-  <PRF_OldTypeCultivator_Xl.description>先进的大型栽培机，使用工作机械纳米集群代替无人机。它们可在种植区或水培设备中播种、照料和收获，并将收成送到输出格。</PRF_OldTypeCultivator_Xl.description>
+  <PRF_OldTypeCultivator_Xl.description>非常先进的大型栽培机，内部容纳的是工作纳米机械，而不是无人机。纳米机械会在种植区或水栽培植物盆中播种、收获和照料植物。收获物会放到一个格子上，便于进一步加工。</PRF_OldTypeCultivator_Xl.description>
   <PRF_Sprinkler_II.label>洒水器 Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>改进的洒水器使用 AI 计算并为每株植物分配肥料。每轮喷洒可让受影响的植物提前生长{growth}，效果可以叠加。</PRF_Sprinkler_II.description>
+  <PRF_Sprinkler_II.description>升级版洒水器，用先进的 AI 计算每株植物所需的肥料，并在每次浇水时分配，使每株植物都以最佳速度生长。每轮使受影响植物的生长进度增加 {growth}。效果可以叠加。</PRF_Sprinkler_II.description>
 </LanguageData>

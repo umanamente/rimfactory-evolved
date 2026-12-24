@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Make_PRF_FishFood.label>виробити рибне харчування</Make_PRF_FishFood.label>
-  <Make_PRF_FishFood.description>Виробіть рибне харчування, поєднавши сире м’ясо та рослини.</Make_PRF_FishFood.description>
-  <Make_PRF_FishFood.jobString>Виготовлення рибного харчування.</Make_PRF_FishFood.jobString>
-  <PRF_FreshwaterFish.label>підготовка пресової риби</PRF_FreshwaterFish.label>
-  <PRF_FreshwaterFish.description>Почати процес вирощування пресової риби.</PRF_FreshwaterFish.description>
-  <PRF_FreshwaterFish.jobString>Фермерство риби.</PRF_FreshwaterFish.jobString>
-  <PRF_OceanwaterFish.label>підготовка океанської риби</PRF_OceanwaterFish.label>
-  <PRF_OceanwaterFish.description>Почати процес вирощування океанської риби.</PRF_OceanwaterFish.description>
-  <PRF_OceanwaterFish.jobString>Фермерство риби.</PRF_OceanwaterFish.jobString>
+  <Make_PRF_FishFood.label>приготувати корм для риб</Make_PRF_FishFood.label>
+  <Make_PRF_FishFood.description>Приготувати корм для риб із сирого м'яса й рослин.</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.jobString>Готує корм для риб.</Make_PRF_FishFood.jobString>
+  <PRF_FreshwaterFish.label>розводити прісноводну рибу</PRF_FreshwaterFish.label>
+  <PRF_FreshwaterFish.description>Почати розведення прісноводної риби.</PRF_FreshwaterFish.description>
+  <PRF_FreshwaterFish.jobString>Розводить рибу.</PRF_FreshwaterFish.jobString>
+  <PRF_OceanwaterFish.label>розводити морську рибу</PRF_OceanwaterFish.label>
+  <PRF_OceanwaterFish.description>Почати розведення морської риби.</PRF_OceanwaterFish.description>
+  <PRF_OceanwaterFish.jobString>Розводить рибу.</PRF_OceanwaterFish.jobString>
 </LanguageData>

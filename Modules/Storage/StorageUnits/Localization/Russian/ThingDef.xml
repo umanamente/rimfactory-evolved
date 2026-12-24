@@ -8,4 +8,4 @@
   <PRF_ColdStorageUnit_I.label>архивное хранилище</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Вмещает до {capacity} стопок и потребляет {powerPerStack} Вт на стопку. При отключении питания предметы внутри сохраняются. Поселенцы пользуются портами ввода-вывода для доступа к архиву.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>толкатель ввода-вывода</PRF_IOPPusher_I.label>
-  <PRF_IOPPusher_I.description>Модифицированный порт выводит предметы сразу в соседнюю клетку, на конвейер или на пол, экономя место для извлекателя. Служит главным образом для выгрузки.</PRF_IOPPusher_I.description></LanguageData>
+  <PRF_IOPPusher_I.description>Модифицированный порт выдаёт предметы сразу в соседнюю клетку, на конвейер или на пол и экономит место, которое заняла бы поворотная рука.\nРаботает только на выдачу.</PRF_IOPPusher_I.description></LanguageData>

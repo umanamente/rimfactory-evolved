@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_SelfCookerI.label>自动烹饪机</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>自动制作简单食物的工业烹饪机，需要原料和电力。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。白色格为输入范围，黄色格为输出。</PRF_SelfCookerI.description>
+  <PRF_SelfCookerI.label>工业自动烹饪机</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>自动制作简单食物的工业烹饪机。需要食材和电力。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。白色格子为输入范围，黄色格子为输出位置。</PRF_SelfCookerI.description>
 
   <PRF_SelfCookerIII.label>先进自动烹饪机</PRF_SelfCookerIII.label>
-  <PRF_SelfCookerIII.description>执行电炉配方的高级自动烹饪机。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。生产时不会引起食物中毒。</PRF_SelfCookerIII.description>
+  <PRF_SelfCookerIII.description>使用炉灶（电力）配方的先进自动烹饪机。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。制作时不会造成食物中毒。</PRF_SelfCookerIII.description>
   <PRF_SelfCookerII.label>现代自动烹饪机</PRF_SelfCookerII.label>
-  <PRF_SelfCookerII.description>执行电炉配方的自动烹饪机。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。</PRF_SelfCookerII.description>
+  <PRF_SelfCookerII.description>使用炉灶（电力）配方的自动烹饪机。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。</PRF_SelfCookerII.description>
 </LanguageData>

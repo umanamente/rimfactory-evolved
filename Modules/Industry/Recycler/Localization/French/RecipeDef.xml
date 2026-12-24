@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Anything.label>Tout détruire</PRF_Destroy_Anything.label>
-  <PRF_Destroy_Anything.description>Détruire tout. Cela supprimera rapidement tout objet indésirable.\nDéfinissez des filtres avant d'exécuter cette tâche, sinon vos colons détruiront également vos objets coûteux.</PRF_Destroy_Anything.description>
-  <PRF_Destroy_Anything.jobString>Pulvérisation</PRF_Destroy_Anything.jobString>
-  <PRF_Destroy_Chunks.label>Décraser les blocs de pierre</PRF_Destroy_Chunks.label>
-  <PRF_Destroy_Chunks.description>Écrasez les blocs de pierre indésirables en poussière pour les détruire complètement.</PRF_Destroy_Chunks.description>
-  <PRF_Destroy_Chunks.jobString>Écrasement</PRF_Destroy_Chunks.jobString>
-  <PRF_Recycle_Apparel.label>Recycler vêtements</PRF_Recycle_Apparel.label>
-  <PRF_Recycle_Apparel.description>Recycler les vêtements en matières premières.</PRF_Recycle_Apparel.description>
-  <PRF_Recycle_Apparel.jobString>Récyclage des vêtements</PRF_Recycle_Apparel.jobString>
-  <PRF_Recycle_Weapon.label>Recycler arme</PRF_Recycle_Weapon.label>
-  <PRF_Recycle_Weapon.description>Recycler les armes en matières premières.</PRF_Recycle_Weapon.description>
-  <PRF_Recycle_Weapon.jobString>Fusion d'armes</PRF_Recycle_Weapon.jobString>
+  <PRF_Destroy_Anything.label>détruire des objets</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Détruit des objets. Vite débarrassé de l'indésirable.\nRéglez d'abord les filtres, sinon vos objets de valeur fondront.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Détruit des objets.</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>détruire des blocs de roche</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Réduit en poussière les blocs de roche indésirables.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Broie des blocs de roche.</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>recycler des vêtements</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>Démonter des vêtements en matières premières.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Recycle des vêtements.</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>recycler des armes</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Démonter des armes en matières premières.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Recycle des armes.</PRF_Recycle_Weapon.jobString>
 </LanguageData>

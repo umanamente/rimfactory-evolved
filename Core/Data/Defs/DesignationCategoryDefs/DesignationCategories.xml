@@ -5,7 +5,7 @@
     <!-- Translators: Designation category name shown in the designation menu for industrial structures. -->
     <label>industrial</label>
     <!-- Translators: Description of the Industrial designation category, displayed under its label. -->
-    <description>Industrial rollers structures and machines.</description>
+    <description>Conveyors, machines and other factory buildings.</description>
     <specialDesignatorClasses>
       <li>Designator_Cancel</li>
       <li>Designator_Deconstruct</li>

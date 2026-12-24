@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_BeltsI.label>peruskuljetinhihnat</PRF_BeltsI.label>
-  <PRF_BeltsI.description>Jatkuva raaka-aineiden ja valmiiden tuotteiden liike tehdasympäristössä on työlästä, mutta olennaista. Kuljetinhihnojen perusteiden ymmärtäminen on tärkeää tuotannon tarpeiden täyttämiseksi ja tuotantomäärien määrittämiseksi.</PRF_BeltsI.description>
+  <PRF_BeltsI.description>Raaka-aineiden ja tuotteiden jatkuva kuljettaminen ympäri tehdasta on raskasta mutta välttämätöntä. Hihnaverkostot hoitavat sen ja pitävät tuotannon vauhdissa.</PRF_BeltsI.description>
   <PRF_BeltsII.label>peruslajittelujärjestelmät</PRF_BeltsII.label>
-  <PRF_BeltsII.description>Ohjaamalla tavarat oikeaan tehdasalueeseen tehostat ja monipuolistat tehtaaltaasi. \nAvaimet: yksinkertainen poimija, kasvualuepoimija ja hihnasplitteri perushihnoille.</PRF_BeltsII.description>
+  <PRF_BeltsII.description>Kun jokainen esine löytää oikealle paikalleen, tehtaasta tulee siistimpi ja monipuolisempi.\nAvaa: kääntöpöytä, siirtovarsi Mk.I, kasvatusalueen kerääjä ja nopea kuljetinhihna.</PRF_BeltsII.description>
   <PRF_BeltsIII.label>edistyneet lajittelujärjestelmät</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>Kehittynyt logistinen toteutus mahdollistaa edistynyttä tavaraluokittelua. \nAvaimet: seinä- ja maanalaiset hihnat, splitterit, älyhopparit sekä Mk.II-, kulma- ja seinäpoimijat.</PRF_BeltsIII.description>
+  <PRF_BeltsIII.description>Hienostunut logistiikka mahdollistaa vaativan lajittelun.\nAvaa: pikakuljetinhihna, maanalainen ja seinään upotettu kääntöpöytä, älykäs suppilo sekä tavallinen, kulma- ja seinämallinen siirtovarsi Mk.II.</PRF_BeltsIII.description>
 </LanguageData>

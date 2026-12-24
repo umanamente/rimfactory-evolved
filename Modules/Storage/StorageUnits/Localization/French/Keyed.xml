@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DigitalStorageUnit_I_HelpText>L’unité de stockage numérique (DSU) rassemble les objets stockés sur sa case centrale. La capacité par défaut est de 768 piles et peut être modifiée dans les paramètres du mod.\n\nUtilisez la zone de recherche de l’onglet Objets pour retrouver les objets stockés. Cliquez avec le bouton droit sur un objet pour voir les actions disponibles. Le bouton d’accès des colons permet de choisir s’ils peuvent manipuler les objets directement ou doivent passer par les ports E/S.</PRF_DigitalStorageUnit_I_HelpText>
+  <PRF_DigitalStorageUnit_I_HelpText>Le stockage numérique (DSU) rassemble les objets sur sa case centrale. Il contient {capacity} piles. La capacité se règle dans les paramètres du mod.\n\nLe champ de recherche de l'onglet « Objets » retrouve les objets stockés. Un clic droit sur un objet montre les actions disponibles. Le bouton « Accès des colons » décide si les colons prennent les objets directement ou passent par les ports E/S.</PRF_DigitalStorageUnit_I_HelpText>
   <RFE_AdvancedStorageColors>Couleurs avancées du stockage</RFE_AdvancedStorageColors>
-  <RFE_AdvancedStorageColorsTip>Ouvrez l'éditeur complet pour ajuster les valeurs RGB, colorier individuellement les cassettes et blocs, personnaliser les effets de refroidissement et copier l'apparence. Désactivé, choisissez une couleur unique pour tout le contenu. Le changement de mode conserve les couleurs existantes.</RFE_AdvancedStorageColorsTip>
+  <RFE_AdvancedStorageColorsTip>Ouvre l'éditeur complet : valeurs RVB, cassettes et blocs séparés, effets de froid et copie de l'apparence. Si désactivé, une seule couleur s'applique à tout le contenu. Changer de mode conserve les couleurs.</RFE_AdvancedStorageColorsTip>
   <RFE_DisplayColor>Couleur du stockage</RFE_DisplayColor>
-  <RFE_DisplayColorTip>Choisissez une couleur pour tout le contenu de l'unité de stockage. Activez l'éditeur avancé dans les paramètres du mod pour plus d'options.</RFE_DisplayColorTip>
+  <RFE_DisplayColorTip>Choisissez une couleur pour tout le contenu du stockage. L'éditeur avancé s'active dans les paramètres du mod.</RFE_DisplayColorTip>
   <RFE_DisplayBlue>Bleu</RFE_DisplayBlue>
   <RFE_DisplaySky>Bleu ciel</RFE_DisplaySky>
   <RFE_DisplayMint>Menthe</RFE_DisplayMint>
@@ -15,18 +15,18 @@
   <RFE_DisplayLilac>Lilas</RFE_DisplayLilac>
   <RFE_DisplayWhite>Blanc</RFE_DisplayWhite>
   <RFE_DisplayTitle>Apparence du stockage</RFE_DisplayTitle>
-  <RFE_DisplayDescription>Ajustez les couleurs et effets visuels. Copiez ou collez l'apparence d'une unité de stockage du même type.</RFE_DisplayDescription>
-  <RFE_DisplayAll>Tous les emplacements</RFE_DisplayAll>
+  <RFE_DisplayDescription>Réglez les couleurs et les effets. Vous pouvez copier l'apparence et la coller sur un stockage du même type.</RFE_DisplayDescription>
+  <RFE_DisplayAll>Toutes les places</RFE_DisplayAll>
   <RFE_DisplayPixels>Pixels</RFE_DisplayPixels>
   <RFE_DisplayBrick>Bloc {0}</RFE_DisplayBrick>
   <RFE_DisplayCassette>Cassette {0}</RFE_DisplayCassette>
   <RFE_DisplayMixed>Couleurs multiples</RFE_DisplayMixed>
-  <RFE_DisplayFrost>Givre de fenêtre</RFE_DisplayFrost>
-  <RFE_DisplayIcicles>Glaces</RFE_DisplayIcicles>
-  <RFE_DisplayLight>Lumière arrière</RFE_DisplayLight>
+  <RFE_DisplayFrost>Givre sur la vitre</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Glaçons</RFE_DisplayIcicles>
+  <RFE_DisplayLight>Rétroéclairage</RFE_DisplayLight>
   <RFE_DisplayCopy>Copier</RFE_DisplayCopy>
   <RFE_DisplayPaste>Coller</RFE_DisplayPaste>
-  <RFE_DisplayReset>Valeurs par défaut</RFE_DisplayReset>
+  <RFE_DisplayReset>Réinitialiser</RFE_DisplayReset>
   <RFE_DisplayCopied>Apparence du stockage copiée.</RFE_DisplayCopied>
-  <RFE_DisplayPasteTip>Collez les couleurs et effets d'une unité de stockage du même type. Les filtres et le contenu restent inchangés.</RFE_DisplayPasteTip>
+  <RFE_DisplayPasteTip>Colle les couleurs et les effets d'un stockage du même type. Les filtres et le contenu ne changent pas.</RFE_DisplayPasteTip>
 </LanguageData>

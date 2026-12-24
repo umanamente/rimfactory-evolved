@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Shearer.label>tosatrice</PRF_Shearer.label>
-  <PRF_Shearer.description>Una stazione con tosatrici industriali dotate di sensori di movimento. Raccoglie in modo rapido e automatico la lana degli animali della colonia.\n\nTieni la stazione rifornita di cibo per attirare gli animali. Lascia il prodotto nella casella occupata dall’animale tosato.</PRF_Shearer.description>
+  <PRF_Shearer.description>Una stazione con sensori di movimento e tosatrici industriali. Raccoglie in fretta e automaticamente la lana degli animali della colonia.\n\nRiempila di cibo per attirare gli animali. La lana finisce sulla cella di uscita scelta.</PRF_Shearer.description>
   <PRF_Milker.label>mungitrice</PRF_Milker.label>
-  <PRF_Milker.description>Una stazione dotata di tubi azionati da servomotori che individuano le ghiandole mammarie per mungere gli animali da allevamento.\n\nTieni la stazione rifornita di cibo per attirare gli animali. Lascia il prodotto nella casella occupata dall’animale munto.</PRF_Milker.description>
-  <PRF_GenericAnimalHarvester.label>raccoglitore di prodotti animali T2</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>Un impianto sofisticato dotato di strumenti diversi per raccogliere delicatamente ogni tipo di prodotto animale, anche da specie più esotiche.\n\nTieni la stazione rifornita di cibo per attirare gli animali. Lascia il prodotto nella casella occupata dall’animale.</PRF_GenericAnimalHarvester.description>
-  <PRF_GenericAnimalHarvester_II.label>Cacciatore di animali T3</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>Questo è un cacciatore di animali avanzato che può raccogliere una vasta gamma di prodotti dagli animali, dispone di una zona di prelievo frontale che può essere ingrandita con un potenziatore di energia. Se è installato RimFridge, raffredda il cibo per impedirne lo scadimento nel tempo.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+  <PRF_Milker.description>Una stazione con tubi di mungitura servocomandati che trovano da soli le mammelle e mungono gli animali.\n\nRiempila di cibo per attirare gli animali. Il latte finisce sulla cella di uscita scelta.</PRF_Milker.description>
+  <PRF_GenericAnimalHarvester.label>raccoglitore animale T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Un impianto sofisticato con vari strumenti per raccogliere con delicatezza ogni tipo di prodotto animale, anche dalle specie più esotiche.\n\nRiempilo di cibo per attirare gli animali. I prodotti finiscono sulla cella di uscita scelta.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester_II.label>raccoglitore animale T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Un raccoglitore avanzato che ottiene dagli animali molti prodotti diversi. L'overclock ingrandisce la sua area di raccolta. Se RimFridge è installato, refrigera il proprio cibo perché non vada a male.</PRF_GenericAnimalHarvester_II.description></LanguageData>

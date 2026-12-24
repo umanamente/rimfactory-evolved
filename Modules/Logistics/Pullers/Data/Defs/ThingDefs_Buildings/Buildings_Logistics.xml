@@ -228,7 +228,7 @@
     <label>transfer arm Mk.II</label>
     <!-- Translators: Info card text noting it pulls from input to output cells at higher speed and is highly
          flexible. -->
-    <description>An optimized puller that runs at higher speeds. Pulls from input (white cell) to output (yellow cell). Very flexible in its connections.</description>    <!--todo: maybe make a message on spawn if not turned on-->
+    <description>An optimized transfer arm that runs at higher speeds. Moves items from input (white cell) to output (yellow cell). Very flexible in its connections.</description>    <!--todo: maybe make a message on spawn if not turned on-->
     <disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
 	<costList>
       <ComponentIndustrial>5</ComponentIndustrial>
@@ -312,7 +312,7 @@
     <label>wall transfer arm Mk.II</label>
     <!-- Translators: Info card text explaining it pushes items from input to output while being insulated enough
          for freezers and secure enough for prisons. -->
-    <description>A specialized item puller that functions as a wall, pushing items from input (white cell) to output (yellow cell). The wall puller is insulated enough for use in freezers and secure enough for prisons.</description>
+    <description>A transfer arm that functions as a wall, moving items from input (white cell) to output (yellow cell). It is insulated enough for use in freezers and secure enough for prisons.</description>
     <costList>
       <ComponentIndustrial>5</ComponentIndustrial>
       <PRF_RoboticArm>2</PRF_RoboticArm>

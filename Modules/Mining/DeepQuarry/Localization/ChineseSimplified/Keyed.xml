@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkII_HelpText>平均每 3 小时产出一种随机资源。常见资源更容易出现，可能引来虫族。</PRF_DeepQuarry_mkII_HelpText>
-  <PRF_DeepQuarry_mkI_HelpText>平均每 8 小时产出一种随机资源。常见资源更容易出现，可能引来虫族。</PRF_DeepQuarry_mkI_HelpText>
-  <PRF_DeepQuarry_mkIII_HelpText>定期产出随机稀有矿物，不会产出普通岩块或引来虫族。新增矿物也可产出，如出现模组添加的岩块，可能需要兼容补丁。</PRF_DeepQuarry_mkIII_HelpText>
-  <DeepQuarry_TotalSoFar>迄今为止开采的岩石总数： {0}</DeepQuarry_TotalSoFar></LanguageData>
+  <PRF_DeepQuarry_mkII_HelpText>大约每 {period} 产出一种随机资源。常见资源的概率更高。可能引发虫灾。</PRF_DeepQuarry_mkII_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>大约每 {period} 产出一种随机资源。常见资源的概率更高。可能引发虫灾。</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>3 级脉冲钻机 Mk.II 会定期自动产出随机资源，但不会产出石块，也不会引发虫灾，因此贵重材料的收益高得多。\n\n会自动加入模组添加的材料，但无法识别模组是否也添加了石块。如果这台钻机产出了石块，就需要为该模组制作补丁。</PRF_DeepQuarry_mkIII_HelpText>
+  <DeepQuarry_TotalSoFar>已开采物品总数：{0}</DeepQuarry_TotalSoFar></LanguageData>

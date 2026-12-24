@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>Tosa automaticamente gli animali quando si avvicinano all’edificio. Conserva del cibo come esca per attirarli e tosarli.</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>Munge automaticamente gli animali quando si avvicinano all’edificio. Conserva del cibo come esca per attirarli e mungerli.</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>Raccoglie automaticamente i prodotti degli animali quando si avvicinano all’edificio. Conserva del cibo come esca per attirarli e raccoglierne i prodotti.</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>Tosa automaticamente gli animali quando si avvicinano all'edificio. Conserva del cibo come esca per attirarli e tosarli.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Munge automaticamente gli animali quando si avvicinano all'edificio. Conserva del cibo come esca per attirarli e mungerli.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Raccoglie automaticamente i prodotti degli animali quando si avvicinano all'edificio. Conserva del cibo come esca per attirarli e raccoglierne i prodotti.</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>Entrambe</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>Tosatura</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>Mungitura</RFE_HarvesterModeMilking>

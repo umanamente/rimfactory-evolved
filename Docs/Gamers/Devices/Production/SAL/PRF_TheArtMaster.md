@@ -8,7 +8,7 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L art machine Mk.II
+# S.A.L. art machine Mk.II
 
 ## What it does
 
@@ -16,7 +16,7 @@ Creates high-skill art at a sculpting bench without a colonist.
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L art II** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. art II** research.
 
 Place it on the sculpting bench's interaction cell, where a colonist would stand, with the arrow facing the sculpting bench.
 
@@ -51,7 +51,7 @@ Place blocks in the input area and add a small sculpture bill. Send finished scu
 
 ## Related devices
 
-- [S.A.L art machine Mk.I](PRF_TheArtMachine.md)
+- [S.A.L. art machine Mk.I](PRF_TheArtMachine.md)
 - [Thornsworth's art machine](../../Industry/PRF_MrTsArtMachine.md)
 - [How production machines work](../README.md)
 

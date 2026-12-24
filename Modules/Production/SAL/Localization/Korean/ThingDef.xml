@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_AutoCrafterSimple.label>자율형 작업기 Mk I</PRF_AutoCrafterSimple.label>
-    <PRF_AutoCrafterSimple.description>1세대 S.A.L 조립기입니다. 제작 기술: {craftingSkill}. 다른 기술은 작업에 따라 다릅니다. 화살표를 작업대의 상호작용 칸에 맞춰 설치하세요.</PRF_AutoCrafterSimple.description>
+    <PRF_AutoCrafterSimple.label>S.A.L. 자율형 작업기 Mk.I</PRF_AutoCrafterSimple.label>
+    <PRF_AutoCrafterSimple.description>1세대 S.A.L. 작업기입니다. 제작 기술: {craftingSkill}. 다른 기술은 작업마다 다릅니다. 화살표가 작업대의 상호작용 칸을 향하도록 놓으세요.</PRF_AutoCrafterSimple.description>
     
-    <PRF_AutoCrafter.label>자율형 작업기 Mk II</PRF_AutoCrafter.label>
-    <PRF_AutoCrafter.description>자동 작업기는 프로젝트 S.A.L.의 핵심이라고 할 수 있습니다.\n크기는 작지만 자율적으로 계획된 작업을 수행할 수 있는 강력한 설비입니다.\n제작 레벨 {craftingSkill} 수준으로 작업을 수행합니다.</PRF_AutoCrafter.description>
+    <PRF_AutoCrafter.label>S.A.L. 자율형 작업기 Mk.II</PRF_AutoCrafter.label>
+    <PRF_AutoCrafter.description>자동 작업기 2호는 S.A.L. 프로젝트의 근간으로, 제작법을 스스로 수행하는 작지만 강력한 건물입니다. 제작 기술이 {craftingSkill}레벨로 기본 모델보다 뛰어나지만 이 장치가 만드는 예술품은 여전히 매우 초보적입니다.</PRF_AutoCrafter.description>
     
-    <PRF_TheArtMachine.label>더 아트 머신</PRF_TheArtMachine.label>
-    <PRF_TheArtMachine.description>호스에서 물이 뿜어져 나오듯이 예술품을 뽑아댑니다.</PRF_TheArtMachine.description>
+    <PRF_TheArtMachine.label>S.A.L. 예술품 가공기 Mk.I</PRF_TheArtMachine.label>
+    <PRF_TheArtMachine.description>휴리스틱 알고리즘으로 그럭저럭 괜찮은 예술품을 만들도록 특별히 설계한 자동 작업기입니다. 속도는 인간 예술가와 비슷하지만 절대 멈추지 않습니다. 소방 호스가 물을 뿜듯 예술품을 뿜어냅니다.</PRF_TheArtMachine.description>
     
-    <PRF_TheArtMaster.label>더 아트 마스터</PRF_TheArtMaster.label>
-    <PRF_TheArtMaster.description>화산에서 용암이 흘러 넘치듯이 예술품을 뽑아댑니다.</PRF_TheArtMaster.description>
+    <PRF_TheArtMaster.label>S.A.L. 예술품 가공기 Mk.II</PRF_TheArtMaster.label>
+    <PRF_TheArtMaster.description>수천 년에 걸친 예술 표현의 데이터베이스로 거장 수준의 예술품을 만드는 고도로 발전된 자동 작업기입니다. 속도는 인간 예술가와 비슷하지만 절대 쉬지 않습니다. 느릿느릿 터져 나오는 예술의 화산입니다!</PRF_TheArtMaster.description>
    
-    <PRF_OverclockedAutoAssembler.label>자율형 작업기 Mk I (오버클럭)</PRF_OverclockedAutoAssembler.label>
-    <PRF_OverclockedAutoAssembler.description>결과물의 수준은 레벨 1 머저리와 별반 다를게 없지만, 작업 속도만은 미친듯이 빠릅니다.</PRF_OverclockedAutoAssembler.description>
+    <PRF_OverclockedAutoAssembler.label>S.A.L. 오버클럭 작업기</PRF_OverclockedAutoAssembler.label>
+    <PRF_OverclockedAutoAssembler.description>품질보다 속도에 치중하도록 개조한 자동 작업기입니다. 정착지의 아무 얼간이나 이보다 잘 만들겠지만, 이 기계는 터무니없이 빠르고 절대 쉬지 않습니다.</PRF_OverclockedAutoAssembler.description>
    
-    <PRF_OverclockedAutoAssemblerII.label>자율형 작업기 Mk II (오버클럭)</PRF_OverclockedAutoAssemblerII.label>
-    <PRF_OverclockedAutoAssemblerII.description>결과물의 수준은 가히 처참한 정도지만, 그런건 문제가 되지 않을 정도로 빠르게 물건을 찍어냅니다.</PRF_OverclockedAutoAssemblerII.description>
+    <PRF_OverclockedAutoAssemblerII.label>S.A.L. 오버클럭 작업기 Mk.II</PRF_OverclockedAutoAssemblerII.label>
+    <PRF_OverclockedAutoAssemblerII.description>헨리 포드의 생산 라인을 부끄럽게 만드는 고급 오버클럭 자동 작업기입니다. 품질은 농담 수준이지만 얼간이 한 팀이 할 일을 혼자 해냅니다.\n“그러니까 더 똑똑해진다는 거야?” “아니, 더 빨리 멍청해지는 거지.”</PRF_OverclockedAutoAssemblerII.description>
    
-    <PRF_SALAutoCooker.label>자율형 조리기 S.A.L</PRF_SALAutoCooker.label>
-    <PRF_SALAutoCooker.description>요리에 특화된 S.A.L 작업기입니다. 요리 기술은 {cookingSkill}로, 범용 자율형 작업기 Mk I 및 Mk II보다 높습니다. 작업 속도는 Mk I과 같고 Mk II보다 느립니다.</PRF_SALAutoCooker.description>
+    <PRF_SALAutoCooker.label>S.A.L. 자율형 조리기</PRF_SALAutoCooker.label>
+    <PRF_SALAutoCooker.description>조리에 특화된 S.A.L. 작업기입니다. 조리 기술은 {cookingSkill}(으)로 일반 S.A.L. 작업기 Mk.I과 Mk.II보다 높습니다. 작업 속도는 Mk.I과 같고 Mk.II보다 느립니다.</PRF_SALAutoCooker.description>
  
-    <PRF_SALAutoMinerI.label>자율형 채굴기 S.A.L</PRF_SALAutoMinerI.label>
-    <PRF_SALAutoMinerI.description>Modified crafter which is capable of performing high level mining, most useful in front of a deep core miner(베타)</PRF_SALAutoMinerI.description>
+    <PRF_SALAutoMinerI.label>S.A.L. 자율형 채굴기</PRF_SALAutoMinerI.label>
+    <PRF_SALAutoMinerI.description>고난도 채굴 작업을 할 수 있도록 개조한 작업기로, 심층 굴착기 앞에 놓으면 가장 쓸모 있습니다.</PRF_SALAutoMinerI.description>
    
-    <PRF_GodlyCrafter.label>신의 S.A.L 작업기</PRF_GodlyCrafter.label>
-    <PRF_GodlyCrafter.description>매우 빠르게 작업하며, 모든 예측을 어긋나게 만듭니다.\n높은 품질의 물건을 대량으로 찍어내는데 알맞습니다.\n\n원한다면 우주를 태워버리는 일도 할 수 있다지만, 정말 그런지는 아무도 모릅니다.\n이것은 인간 시대의 끝을 여는 첫 걸음일까요?!#..</PRF_GodlyCrafter.description>
+    <PRF_GodlyCrafter.label>S.A.L. 최상급 작업기</PRF_GodlyCrafter.label>
+    <PRF_GodlyCrafter.description>초월체조차 벌떡 일어나 눈을 깜박일 만한 장치입니다. 이 신의 경지에 오른 S.A.L. 작업기는 이성으로는 설명할 수 없을 만큼 빠릅니다. 고품질 물품을 대량 생산하기에 완벽하며, 가치가 아마 정착지의 나머지를 모두 합친 것과 맞먹을 겁니다. 우주를 불태울 수도, 아닐 수도 있습니다.\n광기로 가는 첫걸음일지도 모릅니다?!#…</PRF_GodlyCrafter.description>
 </LanguageData>

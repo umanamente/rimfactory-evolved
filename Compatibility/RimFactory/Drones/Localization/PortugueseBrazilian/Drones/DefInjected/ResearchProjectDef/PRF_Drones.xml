@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>Drones zeladores</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Permite que sua colônia construa uma estação de drones ranger. Os zangões zeladores podem arrancar, fazer trabalhos básicos, limpar e combater incêndios. Crie módulos de drones na mesa de processamento robótico.</PRFCaretakerDrones.description>
-  <PRFConstructionDrones.label>Drones construtores</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Permite que sua colônia construa uma Estação Drone Shooter. Drones de construção podem construir e minerar.</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>drones fazendeiros</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Permite que sua colônia construa uma Estação Harvester Drone. Drones de colheitadeiras podem semear, colher e cortar plantas. Ao contrário de um cultivador, os drones de harvester não têm alcance.</PRFGrowingDrones.description>
+  <PRFCaretakerDrones.label>drones cuidadores</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Permite construir a estação de drones cuidadores. Esses drones transportam, fazem trabalhos básicos, limpam e apagam incêndios. Os módulos de drone são fabricados na mesa de usinagem robótica.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>drones de construção</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Permite construir a estação de drones de construção. Esses drones constroem e mineram.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>drones de cultivo</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Permite construir a estação de drones de cultivo. Esses drones semeiam, colhem e cortam plantas. Ao contrário do cultivador, o alcance deles não é limitado.</PRFGrowingDrones.description>
 </LanguageData>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_SelfCooking.label>PRF：自動化烹飪</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>可以建造自動烹飪機，它就像是你的私人廚師，但不會因為各種奇葩理由而精神失常。</PRF_SelfCooking.description>
-  <PRF_SelfCookingII.label>改良型自動烹飪</PRF_SelfCookingII.label>
-  <PRF_SelfCookingII.description>第二級自動烹飪技術，可讓自動廚具製作出品質更高的食物。</PRF_SelfCookingII.description></LanguageData>
+  <PRF_SelfCooking.label>自動烹飪</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>自動烹飪的第一級研究，讓你能建造自己做飯的建築。它們就像你的專職廚師，只是不會為一點小事精神崩潰。\n解鎖簡單食物和專用機器，是進入自動化的好起點。</PRF_SelfCooking.description>
+  <PRF_SelfCookingII.label>改進型自動烹飪</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>自動烹飪的第二級研究，讓烹飪機能做出品質更好的食物。</PRF_SelfCookingII.description></LanguageData>

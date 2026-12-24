@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MeatGrinder.label>molinillo de carne</PRF_MeatGrinder.label>
-  <PRF_MeatGrinder.description>Molinillo preciso que procesa cadáveres en pilas de materiales útiles: carne, cuero, etc.</PRF_MeatGrinder.description>
-  <PRF_SelfPrepper.label>procesador industrial de alimentos</PRF_SelfPrepper.label>
-  <PRF_SelfPrepper.description>Máquina diseñada para hervir, triturar o moler recursos alimenticios crudos en ingredientes más adecuados para cocinar y elaborar bebidas.</PRF_SelfPrepper.description>
+  <PRF_MeatGrinder.label>picadora de carne industrial</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Una máquina de precisión que separa los cadáveres en materiales útiles como carne y cuero.</PRF_MeatGrinder.description>
+  <PRF_SelfPrepper.label>procesador de alimentos</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Cuece, pica o muele alimentos crudos para obtener ingredientes más adecuados para cocinar y elaborar cerveza.</PRF_SelfPrepper.description>
 </LanguageData>

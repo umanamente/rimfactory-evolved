@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFQuantumComputing.label>Calcolo quantistico</PRFQuantumComputing.label>
-  <PRFQuantumComputing.description>Impara a creare computer quantistici per aiutare nei progetti di ricerca. Questo dispositivo speciale deve essere collegato al tuo banco di ricerca hi‑tech per approfondire le tecnologie folli.</PRFQuantumComputing.description>
+  <PRFQuantumComputing.description>Impara a costruire dispositivi quantistici che sostengono la ricerca. Un dispositivo del genere deve essere collegato al banco da ricerca hi-tech per approfondire queste folli tecnologie.</PRFQuantumComputing.description>
   <PRFAtomicReconstruction.label>Ricostruzione atomica</PRFAtomicReconstruction.label>
   <PRFAtomicReconstruction.description>Permette ai coloni di trasformare l'EMC in materie prime.</PRFAtomicReconstruction.description>
   <PRFNanoMaterials.label>Nanomateriali</PRFNanoMaterials.label>
-  <PRFNanoMaterials.description>Consente all'ricostruttore atomico di produrre X‑Composito e Y‑Composito.</PRFNanoMaterials.description>
-  <PRFEdiblesSynthesis.label>Sintesi alimentare</PRFEdiblesSynthesis.label>
+  <PRFNanoMaterials.description>Permette al ricostruttore atomico di fabbricare X-Composite e Y-Composite.</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>Sintesi del cibo</PRFEdiblesSynthesis.label>
   <PRFEdiblesSynthesis.description>Crea cibi manipolando la struttura molecolare dell'EMC.</PRFEdiblesSynthesis.description>
   <PRFManufacturablesProduction.label>Produzione di manufatti</PRFManufacturablesProduction.label>
-  <PRFManufacturablesProduction.description>Permette ai coloni di trasformare l'EMC anche in oggetti della categoria "manufatti".</PRFManufacturablesProduction.description>
-  <PRFAIPersonaProduction.label>Produzione di persone IA</PRFAIPersonaProduction.label>
-  <PRFAIPersonaProduction.description>Consente ai coloni di fondere i chip IA deboli per creare un nucleo di persona IA.</PRFAIPersonaProduction.description>
-  <PRFOrdoDataRummaging.label>Ricerca dati Ordo</PRFOrdoDataRummaging.label>
-  <PRFOrdoDataRummaging.description>Il dispositivo quantistico ha rilevato un segnale radio scomposto proveniente dalle profondità del pianeta, trasmettendo registri dell'Ordo Historia. Decifra il segnale e cerca tra i record nella speranza di scoprire più tecnologia.</PRFOrdoDataRummaging.description>
+  <PRFManufacturablesProduction.description>Permette ai coloni di convertire l'EMC anche in manufatti.</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>Produzione di nuclei IA</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>Permette ai coloni di fondere chip IA semplici in un nucleo IA.</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>Ricerca nei dati dell'Ordo</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>Il dispositivo quantistico ha captato un segnale radio cifrato dalle profondità del pianeta, che trasmette gli archivi dell'Ordo Historia. Decifra il segnale e fruga negli archivi nella speranza di scoprire altre tecnologie.</PRFOrdoDataRummaging.description>
   <PRFRiemannHypothesis.label>Ipotesi di Riemann</PRFRiemannHypothesis.label>
   <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, dove g è il numero di Graham e π è la funzione di conteggio dei numeri primi.\n\nOrdo Historia, record {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, ultimo aggiornamento dal nucleo galattico 1208YYtp fa</PRFRiemannHypothesis.description>
   <PRFPVersusNP.label>P contro NP</PRFPVersusNP.label>
   <PRFPVersusNP.description>Per violare la crittografia RSA, basta trovare una cura per il cancro.\n\nOrdo Historia, record {490c3481-b420-4cf9-aa6d-88bcfe651cb0}, ultima sincronizzazione con il nucleo galattico 1208YYtp fa</PRFPVersusNP.description>
   <PRFFermiParadox.label>Paradosso di Fermi</PRFFermiParadox.label>
   <PRFFermiParadox.description>Alieni? Quali alieni?\n— Un mecanoide del tutto innocente\n\nOrdo Historia, record {43039413-a9ad-436d-99e1-63ec2cd944e5}, pubblicato per la prima volta in &lt;i&gt;Euterpe Musings&lt;/i&gt; (4256CE).\n\nUltima sincronizzazione con il nucleo galattico 1208YYtp fa</PRFFermiParadox.description>
-  <PRFVanometrics.label>Vanometrici</PRFVanometrics.label>
-  <PRFVanometrics.description>Produci celle di potenza vanometriche, reattori chimici infiniti e altri edifici di livello archotecnologico. Sblocca anche la produzione di Z‑Composito all'ricostruttore atomico.</PRFVanometrics.description>
+  <PRFVanometrics.label>Vanometria</PRFVanometrics.label>
+  <PRFVanometrics.description>Produci pile vanometriche, reattori di chemfuel infiniti e altri edifici di archotecnologia. Sblocca anche la produzione di Z-Composite al ricostruttore atomico.</PRFVanometrics.description>
   <PRFSimulationHypothesis.label>Archotecnologia</PRFSimulationHypothesis.label>
-  <PRFSimulationHypothesis.description>Impara a produrre computronio per aumentare l'intelligenza di un nucleo di persona IA esistente.</PRFSimulationHypothesis.description>
-  <PRFPsychics.label>Psichici</PRFPsychics.label>
+  <PRFSimulationHypothesis.description>Impara a produrre computronio per aumentare l'intelligenza di un nucleo IA esistente.</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>Psichica</PRFPsychics.label>
   <PRFPsychics.description>Sblocca la produzione di oggetti psichici.</PRFPsychics.description>
-  <PRFTheoryOfEverything.label>Teoria dell'universo</PRFTheoryOfEverything.label>
-  <PRFTheoryOfEverything.description>Scopri come funziona davvero questa simulazione infiltrandoti in essa.</PRFTheoryOfEverything.description>
-  <PRFTheoryOfEverything.researchMods.0.text>Un sensazione strana avvolge i tuoi coloni. Sospettano che i segnali psichici possano provenire dal tuo stesso dispositivo quantistico. Forse sta cercando di dirti qualcosa...</PRFTheoryOfEverything.researchMods.0.text>
+  <PRFTheoryOfEverything.label>Teoria del tutto</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>Scopri come funziona davvero questa simulazione, hackerandola.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>Una strana sensazione pervade i tuoi coloni. Sospettano che i segnali psichici vengano dal vostro stesso dispositivo quantistico. Forse sta cercando di dirvi qualcosa…</PRFTheoryOfEverything.researchMods.0.text>
   <PaperclipProduction.label>Equazione E=mc²</PaperclipProduction.label>
-  <PaperclipProduction.description>Scopri il pieno potenziale dell'equazione di Einstein E=mc². Questo permetterà ai coloni di costruire un condensatore energetico che trasforma la materia grezza in piccoli cubi di energia (EMC).</PaperclipProduction.description>
-  <PaperclipGeneratorSelfImprovement.label>Generatore di potenza EMC: auto‑miglioramento</PaperclipGeneratorSelfImprovement.label>
-  <PaperclipGeneratorSelfImprovement.description>Il generatore di potenza EMC produce lentamente più energia per EMC (fino al 500%) a meno che non venga spento o finiscano i combustibili.</PaperclipGeneratorSelfImprovement.description>
-  <PaperclipGeneratorKugelblitz.label>generatore EMC: kugelblitz</PaperclipGeneratorKugelblitz.label>
-  <PaperclipGeneratorKugelblitz.description>L'efficienza massima del generatore di potenza EMC è aumentata fino al 1000%.</PaperclipGeneratorKugelblitz.description>
-  <PaperclipGeneratorQuantumFoamManipulation.label>Generatore di potenza EMC: manipolazione della colla quantistica</PaperclipGeneratorQuantumFoamManipulation.label>
-  <PaperclipGeneratorQuantumFoamManipulation.description>L'efficienza massima del generatore di potenza EMC è aumentata fino al 2500%.</PaperclipGeneratorQuantumFoamManipulation.description>
+  <PaperclipProduction.description>Scopri tutto il potenziale dell'equazione di Einstein E=mc². I coloni potranno costruire un condensatore di energia che trasforma la materia grezza in piccoli cubi di energia (EMC).</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>Generatore elettrico a EMC: auto-miglioramento</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>Il generatore elettrico a EMC produce a poco a poco più energia per EMC (fino al 500%), finché resta acceso e non finisce il combustibile.</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>Generatore elettrico a EMC: kugelblitz</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>L'efficienza massima del generatore elettrico a EMC sale al 1000%.</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>Generatore elettrico a EMC: manipolazione della schiuma quantistica</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>L'efficienza massima del generatore elettrico a EMC sale al 2500%.</PaperclipGeneratorQuantumFoamManipulation.description>
 </LanguageData>

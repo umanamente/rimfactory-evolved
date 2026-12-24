@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>Pflege‑Drohnen</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Ermöglicht Ihrer Kolonie den Bau der Pflege‑Drohnenstation. Pflege‑Drohnen können transportieren, einfache Arbeiten ausführen, reinigen und Feuer bekämpfen. Drohnenmodule können an der robotischen Fertigungstisch hergestellt werden.</PRFCaretakerDrones.description>
-  <PRFConstructionDrones.label>Bau‑Drohnen</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Ermöglicht Ihrer Kolonie den Bau der Bau‑Drohnenstation. Bau‑Drohnen können bauen und abbauen.</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>Wachstumsdrohnen</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Ermöglicht Ihrer Kolonie die Bau der Wachstumsdrohnenstation. Wachstumsdrohnen können säen, ernten und Pflanzen schneiden. Im Gegensatz zum Kultivator haben Wachstumsdrohnen keine Reichweite.</PRFGrowingDrones.description>
+  <PRFCaretakerDrones.label>Hausmeisterdrohnen</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Ermöglicht den Bau der Hausmeisterdrohnen-Station. Hausmeisterdrohnen können transportieren, einfache Arbeiten ausführen, reinigen und Brände löschen. Drohnenmodule werden am robotischen Bearbeitungstisch hergestellt.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>Baudrohnen</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Ermöglicht den Bau der Baudrohnen-Station. Baudrohnen können bauen und Bergbau betreiben.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>Anbaudrohnen</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Ermöglicht den Bau der Anbaudrohnen-Station. Anbaudrohnen können säen, ernten und Pflanzen schneiden. Anders als beim Kultivator ist ihre Reichweite nicht begrenzt.</PRFGrowingDrones.description>
 </LanguageData>

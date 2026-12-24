@@ -2,16 +2,16 @@
 <LanguageData>
   <PRF_IOPort_I_HelpText>Подключите порт к складу, выберите направление «На склад» или «Со склада», при необходимости задайте фильтр предметов и ограничения выдачи.</PRF_IOPort_I_HelpText>
   <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода. Если подключение к RimFridge не сработало, проверьте настройки и попробуйте переключить режим между приёмом и выгрузкой.</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>Настройки вывода...</PRFIOOutputSettings>
-  <PRFIOMode>I/O режим</PRFIOMode>
+  <PRFIOOutputSettings>Настройки выдачи…</PRFIOOutputSettings>
+  <PRFIOMode>Режим порта</PRFIOMode>
   <PRFIOInput>Ввод</PRFIOInput>
   <PRFIOOutput>Вывод</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>Когда включено, порт ввода-вывода вернет выведенный предмет в грузовую платформу, если предмет имеет размер меньше X. Он также будет принимать предметы только в том случае, если количество предметов на складе превышает минимальное.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>Когда включено, порт ввода-вывода прекратит принимать предметы, если стак заполнен, или размер стака больше или равен X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum_UseTooltip>Если включено, порт возвращает предметы в хранилище, когда в стопке меньше X штук. Он также берёт предметы, только если их в хранилище больше минимума.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Если включено, порт перестаёт брать предметы, когда стопка заполнена или в ней не меньше X штук.</IOPort_Maximum_UseTooltip>
   <IOPort_Maximum>Текущий максимум: {0}</IOPort_Maximum>
   <IOPort_Minimum>Текущий минимум: {0}</IOPort_Minimum>
   <RFE_PortPawnIntake>Принимать доставку</RFE_PortPawnIntake>
-  <RFE_PortPawnIntakeDesc>Пешки могут сдавать груз через этот порт, если он ближе выбранного хранилища. Приоритет, фильтр и доступ задаются в хранилище. Выдача предметов продолжается одновременно с приёмом.</RFE_PortPawnIntakeDesc>
+  <RFE_PortPawnIntakeDesc>Поселенцы могут сдавать груз через этот порт, если он ближе выбранного хранилища. Приоритет, фильтр и доступ задаются в хранилище. Выдача предметов продолжается одновременно с приёмом.</RFE_PortPawnIntakeDesc>
   <RFE_PortMachineAccess>Снабжать автоматы</RFE_PortMachineAccess>
   <RFE_PortMachineAccessDesc>Разрешить автоматам, в зону забора которых попадает этот порт, брать незарезервированные предметы прямо из подключённого хранилища. Колонисты могут пользоваться портом одновременно с автоматами.</RFE_PortMachineAccessDesc>
 
@@ -52,7 +52,7 @@
   <RFE_Ports_Preview>Предпросмотр</RFE_Ports_Preview>
   <RFE_Ports_Search>Поиск склада</RFE_Ports_Search>
   <RFE_Ports_Shared>Разные склады</RFE_Ports_Shared>
-  <RFE_Ports_Sort>Реорганизовать</RFE_Ports_Sort>
+  <RFE_Ports_Sort>Навести порядок</RFE_Ports_Sort>
   <RFE_Ports_Store>Склад</RFE_Ports_Store>
   <RFE_Ports_StoreTip>Настройте склад и подключённые к нему порты.</RFE_Ports_StoreTip>
   <RFE_Ports_Switch>Сменят склад</RFE_Ports_Switch>

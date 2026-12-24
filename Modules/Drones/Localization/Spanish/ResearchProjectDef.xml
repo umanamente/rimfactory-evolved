@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_BasicDrones.label>conocimientos básicos sobre drones</PRF_BasicDrones.label>
-  <PRF_BasicDrones.description>Los primeros vehículos sin piloto se construyeron durante la Primera Guerra Mundial. Estos modelos tempranos eran lanzados por catapulta o volaban mediante control radioeléctrico. Mucho ha cambiado desde entonces y los drones ahora se utilizan para tareas más comunes.\nEsto establece las estadísticas base de los drones al nivel 10.</PRF_BasicDrones.description>
+  <PRF_BasicDrones.description>Las primeras aeronaves no tripuladas nacieron durante la Primera Guerra Mundial. Aquellos modelos se lanzaban con catapulta o se guiaban por radio. Desde entonces han cambiado muchas cosas, y hoy los drones hacen también tareas cotidianas.\nSube la habilidad básica de los drones al nivel {basicDroneSkill}.</PRF_BasicDrones.description>
   <PRF_ImprovedDrones.label>motores mejorados para drones</PRF_ImprovedDrones.label>
-  <PRF_ImprovedDrones.description>Mejoras adicionales en los drones han permitido ahora usar más unidades y con mayor control sobre las tareas que pueden realizar.\nEsto establece las estadísticas base de los drones al nivel 15.</PRF_ImprovedDrones.description>
+  <PRF_ImprovedDrones.description>Otras mejoras permiten usar más drones y controlar mejor sus tareas.\nSube la habilidad básica de los drones al nivel {improvedDroneSkill}.</PRF_ImprovedDrones.description>
   <PRF_AdvancedDrones.label>IA avanzada para drones</PRF_AdvancedDrones.label>
-  <PRF_AdvancedDrones.description>Motores de mayor potencia aerodinámicos y una IA perfecta han creado un superdron equilibrado que realizará tareas mejor que la mayoría de los colonos lo harán jamás.\nEsto establece las estadísticas base de tus drones al nivel 20.</PRF_AdvancedDrones.description>
-  <PRF_BasicDrones.discoveredLetterTitle>Acerca de: Drones ahora son nivel 10</PRF_BasicDrones.discoveredLetterTitle>
-  <PRF_BasicDrones.discoveredLetterText>Ahora tienes conocimientos básicos sobre drones y puedes comenzar a utilizarlos para distintas tareas.\nEsto establecerá el nivel base de cualquier dron en 10.\nA menos que se especifiquen otras configuraciones para una estación de dron específica.</PRF_BasicDrones.discoveredLetterText>
-  <PRF_ImprovedDrones.discoveredLetterTitle>Acerca de: Drones ahora son nivel 15</PRF_ImprovedDrones.discoveredLetterTitle>
-  <PRF_ImprovedDrones.discoveredLetterText>Has mejorado tus drones con motores y baterías superiores, por lo que realizan trabajos aún más eficientemente.\nEsto establecerá el nivel base de cualquier dron en 15.\nA menos que se especifiquen otras configuraciones para una estación de dron específica.</PRF_ImprovedDrones.discoveredLetterText>
-  <PRF_AdvancedDrones.discoveredLetterTitle>Acerca de: Drones ahora son nivel 20</PRF_AdvancedDrones.discoveredLetterTitle>
-  <PRF_AdvancedDrones.discoveredLetterText>Has mejorado tus drones con núcleos de IA avanzados, lo que les permitirá realizar sus tareas mejor que la mayoría de los humanos.\nEsto establecerá el nivel base de cualquier dron en 20.\nA menos que se especifiquen otras configuraciones para una estación de dron específica.</PRF_AdvancedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.description>Una aerodinámica perfecta, motores más potentes e IA dan lugar a un superdrón equilibrado que trabaja mejor que casi cualquier humano.\nSube la habilidad básica de los drones al nivel {advancedDroneSkill}.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>Información: los drones ya son de nivel 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Ahora conoces los fundamentos de los drones y puedes usarlos para distintas tareas.\nLa habilidad básica de todos los drones es ahora {basicDroneSkill}, salvo que su estación tenga habilidades propias.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>Información: los drones ya son de nivel 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Has equipado los drones con mejores motores y baterías, así que trabajan de forma aún más eficiente.\nLa habilidad básica de todos los drones es ahora {improvedDroneSkill}, salvo que su estación tenga habilidades propias.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>Información: los drones ya son de nivel 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Has equipado los drones con núcleos de IA mejorados. Ahora trabajan mejor que casi cualquier humano.\nLa habilidad básica de todos los drones es ahora {advancedDroneSkill}, salvo que su estación tenga habilidades propias.</PRF_AdvancedDrones.discoveredLetterText>
 </LanguageData>

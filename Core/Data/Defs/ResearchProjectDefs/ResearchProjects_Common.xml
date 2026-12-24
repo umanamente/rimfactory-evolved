@@ -33,7 +33,7 @@
          affectionate tribute to Thornsworth and Nobo. Choose a respectful local phrase that echoes the
          conventional epitaph while substituting productivity or productive work; avoid a literal awkward command
          and do not explain the wordplay to players. Keep the dedication and credits as separate lines. -->
-    <discoveredLetterText>Welcome to Project RimFactory Beta!\n\nWe invite you on a trip through automation, starting with wood and coal-fueled smelters and advancing through AI-controlled self-improving assemblers.\n\nGeneral Usage: Store materials in the white designation input area for the machine to consume. After a bit of work, the machine will place the finished product on its yellow output tile.\n\nThe oldest known clockwork machine is the Antikythera mechanism, found in 1901 in a shipwreck dated 50 BC and Greek in origin. A series of 30 gears was used to predict eclipses and other astronomical phenomena as well as the passage of years. Advanced clockwork mechanisms reached new heights in Europe during the 1800s, and even today automation without computers is used in industry.\n\nCode by:spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\nArt by: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\nTested by Malkav, Extrien, Daemon976, AerosAtar, and the mandatory Steam volunteers.\nTranslated by: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob.\nSpecial thanks Thornsworth and Nobo, who are no longer with us.\nRest In Productivity.</discoveredLetterText>
+    <discoveredLetterText>Welcome to RimFactory Evolved!\n\nWe invite you on a trip through automation, starting with wood and coal-fueled smelters and advancing through AI-controlled self-improving assemblers.\n\nGeneral Usage: Store materials in the white input area for the machine to consume. After a bit of work, the machine will place the finished product on its yellow output tile.\n\nThe oldest known clockwork machine is the Antikythera mechanism, found in 1901 in a shipwreck dated 50 BC and Greek in origin. A series of 30 gears was used to predict eclipses and other astronomical phenomena as well as the passage of years. Advanced clockwork mechanisms reached new heights in Europe during the 1800s, and even today automation without computers is used in industry.\n\nCode by: spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\nArt by: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\nTested by Malkav, Extrien, Daemon976, AerosAtar, and the mandatory Steam volunteers.\nTranslated by: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob.\nSpecial thanks Thornsworth and Nobo, who are no longer with us.\nRest In Productivity.</discoveredLetterText>
   </ResearchProjectDef>
 
   <!-- Tier 1 -->
@@ -45,9 +45,9 @@
     <label>Euler's identity</label>
     <baseCost>750</baseCost>
     <!-- Translators: Research tree description of early mathematical automation. Use the conventional local
-         spelling of the mathematician Leonhard Euler (Leonard in the inherited English). Bills are production
-         work orders; the white outlined input area and green output cell are in-game markers. -->
-    <description>Leonard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone bricks and simple art is possible.\nPlace items within the white designation for the bills to consume, they will be output to the adjustable green tile.</description>
+         spelling of the mathematician Leonhard Euler. Bills are production work orders. The input cells are
+         white and the output cell is yellow on the map. -->
+    <description>Leonhard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone blocks is possible.\nPlace items in the white input area for the bills to consume. The products go to the adjustable yellow output cell.</description>
     <prerequisites>
       <li>Electricity</li>
       <li>Machining</li>
@@ -57,10 +57,10 @@
     <!-- Translators: Title of the notification sent upon unlocking this research; signals the start of true
          automation. -->
     <discoveredLetterTitle>True automation begins</discoveredLetterTitle>
-    <!-- Translators: Text of the research-completion letter. Use the established local name Leonhard Euler;
-         bills are production work orders, with the white input area and adjustable green output cell referring
-         to map markers. -->
-    <discoveredLetterText>Leonard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone bricks and simple art is possible.\nPlace items within the white designation for the bills to consume, they will be output to the adjustable green tile</discoveredLetterText>
+    <!-- Translators: Text of the research-completion letter. Use the established local name Leonhard Euler.
+         Bills are production work orders. The input cells are white and the output cell is yellow on the
+         map. -->
+    <discoveredLetterText>Leonhard Euler developed mathematical systems for interactions between physics, geometry and algebra.\nWith these formulas, automated production of basic materials such as stone blocks is possible.\nPlace items in the white input area for the bills to consume. The products go to the adjustable yellow output cell.</discoveredLetterText>
   </ResearchProjectDef>
 
 
@@ -105,7 +105,7 @@
     <baseCost>3500</baseCost>
     <!-- Translators: Description explaining that any information can be encoded as bits if enough are available;
          displayed under the research project's info card. -->
-    <description>Anything can be described as a series of 1s and 0s as long as there enough 1s and 0s.</description>
+    <description>Anything can be described as a series of ones and zeros as long as there are enough ones and zeros.</description>
     <prerequisites>
       <li>PRF_CoreTierII</li>
       <li>Fabrication</li>
@@ -151,7 +151,7 @@
          add-on; the punctuation corruption following the question is a playful suggestion of unstable advanced
          technology. Preserve the informal, slightly glitchy tone without translating the punctuation as ordinary
          words. Workshop and Discord are platform names. -->
-    <discoveredLetterText>Qubit technology is all about advanced computing, high-end machines and technology, this might even be on the brink of insanity? whats next?!¤%.\nDrop us suggestions on our Workshop page or Discord.\n\nThanks for playing!</discoveredLetterText>
+    <discoveredLetterText>Qubit technology is all about advanced computing, high-end machines and technology. This might even be on the brink of insanity! What's next?!¤%.\nDrop us suggestions on our Workshop page.\n\nThanks for playing!</discoveredLetterText>
   </ResearchProjectDef>
 
 </Defs>

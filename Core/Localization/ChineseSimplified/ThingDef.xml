@@ -2,19 +2,19 @@
 <LanguageData>
 
   <!--<PRF_Shearer.label>自动剪毛站</PRF_Shearer.label>-->
-  <!--<PRF_Shearer.description>自动剪毛站是一个2x2的饲养箱，但在箱子下方是一套机器臂和剪刀用于剪毛，并将毛料放在动物站立的地方。 适用于任何已被驯服的动物。</PRF_Shearer.description>-->
+  <!--<PRF_Shearer.description>装有动作传感器和工业剪毛机的工作站，可快速自动采集殖民地动物的毛。\n\n放入食物即可吸引动物。羊毛等产品会放在所选格子。</PRF_Shearer.description>-->
   <!--<PRF_Shearer_Blueprint.label>自动剪毛站（蓝图）</PRF_Shearer_Blueprint.label>-->
   <!--<PRF_Shearer_Frame.label>自动剪毛站（建造中）</PRF_Shearer_Frame.label>-->
   <!--<PRF_Shearer_Frame.description>自动剪毛站是一个2x2的饲养箱，但在箱子下方是一套机器臂和剪刀用于剪毛，并将毛料放在动物站立的地方。 适用于任何已被驯服的动物。</PRF_Shearer_Frame.description>-->
 
   <!--<PRF_Milker.label>自动挤奶站</PRF_Milker.label>-->
-  <!--<PRF_Milker.description>自动挤奶站是一个2x2的饲养箱，在箱子下面是一组复杂的机器臂和收集结构，用于采集动物的奶。 适用于任何已被驯服的动物。</PRF_Milker.description>-->
+  <!--<PRF_Milker.description>装有伺服控制奶管的工作站，能自动找到乳房并为动物挤奶。\n\n放入食物即可吸引动物。奶会放在所选格子。</PRF_Milker.description>-->
   <!--<PRF_Milker_Blueprint.label>自动挤奶站（蓝图）</PRF_Milker_Blueprint.label>-->
   <!--<PRF_Milker_Frame.label>自动挤奶站（建造中）</PRF_Milker_Frame.label>-->
   <!--<PRF_Milker_Frame.description>自动挤奶站是一个2x2的饲养箱，在箱子下面是一组复杂的机器臂和收集结构，用于获动物的奶。 适用于任何已被驯服的动物。</PRF_Milker_Frame.description>-->
 
-  <!--<PRF_GenericAnimalHarvester.label>通用动物饲养站</PRF_GenericAnimalHarvester.label>-->
-  <!--<PRF_GenericAnimalHarvester.description>可以从动物身上挤奶/剪毛的高级版本自动饲养站。</PRF_GenericAnimalHarvester.description>-->
+  <!--<PRF_GenericAnimalHarvester.label>牲畜采集机 T2</PRF_GenericAnimalHarvester.label>-->
+  <!--<PRF_GenericAnimalHarvester.description>配有多种工具的精密设施，能温和地采集各类畜产品，连最奇特的物种也不例外。\n\n放入食物即可吸引动物。产品会放在所选格子。</PRF_GenericAnimalHarvester.description>-->
   <!--<PRF_GenericAnimalHarvester_Blueprint.label>通用动物饲养站（蓝图）</PRF_GenericAnimalHarvester_Blueprint.label>-->
   <!--<PRF_GenericAnimalHarvester_Frame.label>通用动物饲养站（建造中）</PRF_GenericAnimalHarvester_Frame.label>-->
   <!--<PRF_GenericAnimalHarvester_Frame.description>可以从动物身上挤奶/剪毛的高级版本自动饲养站。</PRF_GenericAnimalHarvester_Frame.description>-->
@@ -22,22 +22,22 @@
 
 
 
-  <!--<PRF_TypeTwoAssembler_I.label>机械学习工作站</PRF_TypeTwoAssembler_I.label>-->
-  <!--<PRF_TypeTwoAssembler_I.description>一个由计算机控制的自动工作站。刚获得配方时工作效率较低，随着工作时间增长逐渐提高效率。</PRF_TypeTwoAssembler_I.description>-->
+  <!--<PRF_TypeTwoAssembler_I.label>自修正工作站</PRF_TypeTwoAssembler_I.label>-->
+  <!--<PRF_TypeTwoAssembler_I.description>由初级 AI 控制的自动组装机。\n\n简单的人工神经网络让它能够学习，执行各个配方时更精确、更高效。由于处理能力和内存有限，它会慢慢覆盖当前不用的配方算法。\n\n从相邻的配方数据库下载配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出位置。</PRF_TypeTwoAssembler_I.description>-->
   <!--<PRF_TypeTwoAssembler_I_Blueprint.label>机械学习工作站(蓝图)</PRF_TypeTwoAssembler_I_Blueprint.label>-->
   <!--<PRF_TypeTwoAssembler_I_Blueprint_Install.label>机械学习工作站(蓝图)</PRF_TypeTwoAssembler_I_Blueprint_Install.label>-->
   <!--<PRF_TypeTwoAssembler_I_Frame.label>机械学习工作站(建造中)</PRF_TypeTwoAssembler_I_Frame.label>-->
   <!--<PRF_TypeTwoAssembler_I_Frame.description>一个由计算机控制的自动工作站。刚获得配方时工作效率较低，随着工作时间增长逐渐提高效率。</PRF_TypeTwoAssembler_I_Frame.description>-->
 
   <!--<PRF_TypeOneAssembler_I.label>通用工作站</PRF_TypeOneAssembler_I.label>-->
-  <!--<PRF_TypeOneAssembler_I.description>一个由计算机控制的工作站。从配方数据库中读取配方指令。</PRF_TypeOneAssembler_I.description>-->
+  <!--<PRF_TypeOneAssembler_I.description>由计算机控制的自动组装机。虽然叫组装机，它也能完成切割石砖、精炼等较简单的工作。\n\n从相邻的配方数据库下载配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出位置。</PRF_TypeOneAssembler_I.description>-->
   <!--<PRF_TypeOneAssembler_I_Blueprint.label>通用工作站（蓝图）</PRF_TypeOneAssembler_I_Blueprint.label>-->
   <!--<PRF_TypeOneAssembler_I_Blueprint_Install.label>通用工作站（蓝图）</PRF_TypeOneAssembler_I_Blueprint_Install.label>-->
   <!--<PRF_TypeOneAssembler_I_Frame.label>通用工作站（建造中）</PRF_TypeOneAssembler_I_Frame.label>-->
   <!--<PRF_TypeOneAssembler_I_Frame.description>一个由计算机控制的工作站。从配方数据库中读取配方指令。</PRF_TypeOneAssembler_I_Frame.description>-->
 
-  <!--<PRF_SelfCookerI.label>自动烹饪机</PRF_SelfCookerI.label>-->
-  <!--<PRF_SelfCookerI.description>一个会自己做饭的自动烹饪机，你只需要看着它做饭就行了。</PRF_SelfCookerI.description>-->
+  <!--<PRF_SelfCookerI.label>工业自动烹饪机</PRF_SelfCookerI.label>-->
+  <!--<PRF_SelfCookerI.description>自动制作简单食物的工业烹饪机。需要食材和电力。烹饪技能：{cookingSkill}。工作速度：×{workSpeed}。白色格子为输入范围，黄色格子为输出位置。</PRF_SelfCookerI.description>-->
   <!--<PRF_SelfCookerI_Blueprint.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint.label>-->
   <!--<PRF_SelfCookerI_Blueprint_Install.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint_Install.label>-->
   <!--<PRF_SelfCookerI_Frame.label>自动烹饪机（建造中）</PRF_SelfCookerI_Frame.label>-->
@@ -46,8 +46,8 @@
 
   <!-- Recipe database -->
 
-  <!--<PRF_RecipeDatabase.label>配方数据库</PRF_RecipeDatabase.label>-->
-  <!--<PRF_RecipeDatabase.description>存储配方供智能工作站使用，并从相邻的工作台中导出配方。 我不知道这么多按钮干...</PRF_RecipeDatabase.description>-->
+  <!--<PRF_RecipeDatabase.label>便携式配方数据库</PRF_RecipeDatabase.label>-->
+  <!--<PRF_RecipeDatabase.description>保存从附近工作台学到的配方。重新安装到组装机的数据库范围内即可共享。移动时会保留学到的配方，但会中断正在学习的配方。白色格子为导入范围。</PRF_RecipeDatabase.description>-->
   <!--<PRF_RecipeDatabase_Blueprint.label>配方数据库（蓝图）</PRF_RecipeDatabase_Blueprint.label>-->
   <!--<PRF_RecipeDatabase_Blueprint_Install.label>配方数据库（蓝图）</PRF_RecipeDatabase_Blueprint_Install.label>-->
   <!--<PRF_RecipeDatabase_Frame.label>配方数据库（建造中）</PRF_RecipeDatabase_Frame.label>-->
@@ -64,8 +64,8 @@
   <!--<CultivatorTools_Cultivator_Frame.label>耕作机（建造中）</CultivatorTools_Cultivator_Frame.label>-->
   <!--<CultivatorTools_Cultivator_Frame.description>耕种机可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</CultivatorTools_Cultivator_Frame.description>-->
 
-  <!--<PRF_DroneCultivator_II_sun.label>太阳灯耕作机</PRF_DroneCultivator_II_sun.label>-->
-  <!--<PRF_DroneCultivator_II_sun.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun.description>-->
+  <!--<PRF_DroneCultivator_II_sun.label>无人机栽培机 Mk.II（太阳灯）</PRF_DroneCultivator_II_sun.label>-->
+  <!--<PRF_DroneCultivator_II_sun.description>二型自动栽培机。改进后的无人机大大提升了自动化农业的能力。如果范围内有储存区、I/O 端口或储存箱，无人机会把收获物搬过去。此版本内置太阳灯，完成专门研究后，附带的无人机可升级到 {advancedDroneSkill} 级。</PRF_DroneCultivator_II_sun.description>-->
   <!--<PRF_DroneCultivator_II_sun_Blueprint.label>太阳灯耕作机（蓝图）</PRF_DroneCultivator_II_sun_Blueprint.label>-->
   <!--<PRF_DroneCultivator_II_sun_Frame.label>太阳灯耕作机（建造中）</PRF_DroneCultivator_II_sun_Frame.label>-->
   <!--<PRF_DroneCultivator_II_sun_Frame.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun_Frame.description>-->
@@ -74,13 +74,13 @@
   <!-- Sprinkler -->
 
   <!--<PRF_Sprinkler_I.label>洒水器</PRF_Sprinkler_I.label>-->
-  <!--<PRF_Sprinkler_I.description>一个大范围的洒水器，每次洒水增加植物生长一小时。 效果是可堆迭的，即使植物休息也可以起作用。</PRF_Sprinkler_I.description>-->
+  <!--<PRF_Sprinkler_I.description>为植物浇水的小型洒水器，每轮使植物的生长进度增加 {growth}。效果可以叠加！</PRF_Sprinkler_I.description>-->
   <!--<PRF_Sprinkler_I_Blueprint.label>洒水器（蓝图）</PRF_Sprinkler_I_Blueprint.label>-->
   <!--<PRF_Sprinkler_I_Frame.label>洒水器（建造中）</PRF_Sprinkler_I_Frame.label>-->
   <!--<PRF_Sprinkler_I_Frame.description>一个大范围的洒水器，每次洒水增加植物生长一小时。 效果是可堆迭的，即使植物休息也可以起作用。</PRF_Sprinkler_I_Frame.description>-->
 
-  <!--<PRF_DeepQuarry_mkII.label>深矿机</PRF_DeepQuarry_mkII.label>-->
-  <!--<PRF_DeepQuarry_mkII.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料等。每6小时生产一次随机资源。</PRF_DeepQuarry_mkII.description>-->
+  <!--<PRF_DeepQuarry_mkII.label>脉冲钻机 Mk.I</PRF_DeepQuarry_mkII.label>-->
+  <!--<PRF_DeepQuarry_mkII.description>不断从地下开采资源的自动钻机，产出包括石块和原材料。大约每 {period} 产出一种随机资源。\n\n警告：自动采矿可能给你的殖民地引来虫灾！</PRF_DeepQuarry_mkII.description>-->
   <!--<PRF_DeepQuarry_Blueprint.label>深矿机（蓝图）</PRF_DeepQuarry_Blueprint.label>-->
   <!--<PRF_DeepQuarry_Frame.label>深矿机（建造中）</PRF_DeepQuarry_Frame.label>-->
   <!--<PRF_DeepQuarry_Frame.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料等。每6小时生产一次随机资源。</PRF_DeepQuarry_Frame.description>-->

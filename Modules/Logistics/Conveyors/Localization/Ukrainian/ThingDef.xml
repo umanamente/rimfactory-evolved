@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Conveyor_Simple_II.label>швидка конвеєрна стрічка</PRF_Conveyor_Simple_II.label>
-  <PRF_Conveyor_Simple_II.description>Покращена версія конвеєрної стрічки, що рухає предмети зі швидкістю ×{beltSpeed} від стандартної. Працює так само, як і звичайна стрічка: розкидає на сховище, зони складу або порожнє місце.\nКут можна створити, направивши стрічку у бік іншої; вона безшовно продовжиться.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_II.description>Покращена стрічка: її швидкість ×{beltSpeed} від звичайної. Так само вивантажує у сховища, зони складу або вільні клітинки.\nЩоб зробити поворот, підведіть кінець однієї стрічки до боку іншої.</PRF_Conveyor_Simple_II.description>
   <PRF_Conveyor_Simple_III.label>експрес-конвеєрна стрічка</PRF_Conveyor_Simple_III.label>
-  <PRF_Conveyor_Simple_III.description>Розширена конвеєрна стрічка для оптимальної логістики, що рухає предмети зі швидкістю ×{beltSpeed} від стандартної (або ×{fastBeltSpeed} від попередньої). Працює так само, як і звичайна стрічка: розкидає на сховище, зони складу або порожнє місце.\nКут можна створити, направивши стрічку у бік іншої; вона безшовно продовжиться.</PRF_Conveyor_Simple_III.description>
-  <PRF_Conveyor_Connector_To_Floor.label>вихід підземної стрічки</PRF_Conveyor_Connector_To_Floor.label>
-  <PRF_Conveyor_Connector_To_Floor.description>Підключає підземну конвеєрну стрічку до поверхневої. Повертає предмети на поверхню і викине їх на полицю, якщо немає поверхньої стрічки.</PRF_Conveyor_Connector_To_Floor.description>
-  <PRF_Conveyor_Connector_To_UG.label>вхід підземної стрічки</PRF_Conveyor_Connector_To_UG.label>
-  <PRF_Conveyor_Connector_To_UG.description>Підключає поверхневі конвеєрні стрічки до підземних. Це входження у підземні проходи.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_III.description>Найсучасніша стрічка: її швидкість ×{beltSpeed} від звичайної та ×{fastBeltSpeed} від швидкої. Так само вивантажує у сховища, зони складу або вільні клітинки.\nЩоб зробити поворот, підведіть кінець однієї стрічки до боку іншої.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>підземний вихід</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>З'єднує підземні стрічки з наземними. Якщо зверху немає стрічки, предмети лишаються на підлозі.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>підземний вхід</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>З'єднує наземні стрічки з підземними. Тут починається тунель.</PRF_Conveyor_Connector_To_UG.description>
   <PRF_Conveyor_Simple_I.label>конвеєрна стрічка</PRF_Conveyor_Simple_I.label>
-  <PRF_Conveyor_Simple_I.description>Індстріальна конвеєрна стрічка, що транспортує предмети в заданому напрямку до конкретного місця. Підходить для автоматичного перевезення продуктів без участі колоністів. Розкидає на сховище або зони складу – або просто залишає речі на землі, коли стрічка завершується. Через простоту вони вільно розкидають все, що мають, якщо є місце.\nКут можна створити, направивши стрічку у бік іншої; вона безшовно продовжиться.</PRF_Conveyor_Simple_I.description>
-  <PRF_Conveyor_Splitter_I.label>конвеєрний оберт</PRF_Conveyor_Splitter_I.label>
-  <PRF_Conveyor_Splitter_I.description>Об'єднує вхідні стрічки і розподіляє вантаж на активовані виходи. Налаштуйте фільтри та пріоритети для кожного виходу або чергуйте між однаково ранжованими пунктами призначення.</PRF_Conveyor_Splitter_I.description>
-  <PRF_Conveyor_Splitter_UG.label>підземний оберт</PRF_Conveyor_Splitter_UG.label>
-  <PRF_Conveyor_Splitter_UG.description>Підземний розподільник конвеєра. Працює так само, як і поверхневий, але без зайвого бруду.</PRF_Conveyor_Splitter_UG.description>
-  <PRF_Conveyor_Splitter_Wall.label>оберт у стіні</PRF_Conveyor_Splitter_Wall.label>
-  <PRF_Conveyor_Splitter_Wall.description>Розподільник конвеєра, вбудований у стіни. Працює так само, як стандартний розподільник, підключаючись до поверхневих стрічок.</PRF_Conveyor_Splitter_Wall.description>
-  <PRF_Conveyor_UG_I.label>підземна стрічка</PRF_Conveyor_UG_I.label>
-  <PRF_Conveyor_UG_I.description>Підземні конвеєрні стрічки перевозять предмети в тунелях під землею, безпосередньо під стінами, машинами та іншими стрічками без з'єднання.\nНе потребує входу чи виходу, якщо не потрібно об’єднатися із стандартною поверхнею.</PRF_Conveyor_UG_I.description>
-  <PRF_Conveyor_Wall_I.label>стрічка у стіні</PRF_Conveyor_Wall_I.label>
-  <PRF_Conveyor_Wall_I.description>Перевозить предмети через стіни! Ви можете використовувати їх для проходження стін або переміщення предметів всередині них. Коли предмети досягають кінця, вони вийдуть на землю, якщо є місце.</PRF_Conveyor_Wall_I.description></LanguageData>
+  <PRF_Conveyor_Simple_I.description>Промислова стрічка, яка везе предмети в одному напрямку, тож колоністам не треба їх носити. У кінці вивантажує їх у сховище, у зону складу або на підлогу, якщо є місце.\nЩоб зробити поворот, підведіть кінець однієї стрічки до боку іншої.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>поворотний стіл</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Збирає вхідні стрічки й розподіляє предмети між відкритими виходами. Кожен вихід може мати фільтр і пріоритет. За однакового пріоритету виходи чергуються.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>підземний поворотний стіл</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Поворотний стіл під землею. Працює як наземний, але не заважає проходу.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>настінний поворотний стіл</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Поворотний стіл, вбудований у стіну. Працює як звичайний і з'єднується з наземними стрічками.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>підземна конвеєрна стрічка</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Везе предмети тунелями під стінами, машинами й іншими стрічками, не з'єднуючись із ними.\nВхід і вихід потрібні лише для з'єднання з наземними стрічками.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>настінна конвеєрна стрічка</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Везе предмети крізь стіни або вздовж них. У кінці кладе їх на підлогу, якщо є місце.</PRF_Conveyor_Wall_I.description></LanguageData>

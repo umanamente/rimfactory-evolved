@@ -8,7 +8,7 @@ requires: []
 scene: scene/sal
 language: en
 ---
-# S.A.L overclocked assembler Mk.II
+# S.A.L. overclocked assembler Mk.II
 
 ## What it does
 
@@ -16,7 +16,7 @@ Works at a bench even faster than the first overclocked model. Its skill stays m
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **S.A.L autonomous overclocking II** research.
+Open the **Industrial** menu and choose the device from its group. It requires **S.A.L. autonomous overclocking II** research.
 
 Place it on the workbench's interaction cell, where a colonist would stand, with the arrow facing the workbench.
 
@@ -51,8 +51,8 @@ Place it at a tailoring bench, add a clothing bill to the bench and supply cloth
 
 ## Related devices
 
-- [S.A.L overclocked assembler](PRF_OverclockedAutoAssembler.md)
-- [S.A.L prime crafter](PRF_GodlyCrafter.md)
+- [S.A.L. overclocked assembler](PRF_OverclockedAutoAssembler.md)
+- [S.A.L. prime crafter](PRF_GodlyCrafter.md)
 - [Robotic machining table](../TableRoboticMachining.md)
 - [How production machines work](../README.md)
 

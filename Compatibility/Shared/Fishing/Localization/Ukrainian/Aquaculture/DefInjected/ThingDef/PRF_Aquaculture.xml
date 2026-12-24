@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_T1_Aquaculture.label>ферма пресної риби</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Автоматичний пристрій для ловлі пресної риби. Щоб використати його, просто додайте замовлення – машина виконуватиме завдання.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>ферма солонової риби</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Автоматичний пристрій для ловлі солонової риби. Щоб використати його, просто додайте замовлення – машина виконуватиме завдання.</PRF_T2_Aquaculture.description>
-  <PRF_FishFood.label>підсілка для риб</PRF_FishFood.label>
-  <PRF_FishFood.description>Підсілка виготовлена з м’яса та рослинних компонентів і призначена для годування риб у резервуарах. Людям її не слід їсти.</PRF_FishFood.description>
+  <PRF_T1_Aquaculture.label>прісноводна рибна ферма</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Автоматична установка для розведення прісноводної риби. Щоб запустити її, просто додайте замовлення.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>морська рибна ферма</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Автоматична установка для розведення морської риби. Щоб запустити її, просто додайте замовлення.</PRF_T2_Aquaculture.description>
+  <PRF_FishFood.label>корм для риб</PRF_FishFood.label>
+  <PRF_FishFood.description>Суміш м'яса й рослин для риб у резервуарах. Людям її краще не їсти.</PRF_FishFood.description>
 </LanguageData>

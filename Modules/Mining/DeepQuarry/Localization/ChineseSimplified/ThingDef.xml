@@ -2,9 +2,9 @@
 <LanguageData>
 
   <PRF_DeepQuarry_mkII.label>脉冲钻机 Mk.I</PRF_DeepQuarry_mkII.label>
-  <PRF_DeepQuarry_mkII.description>自动采矿设备，会持续从地下开采岩块、原料或元件。约每{period}产出一种随机资源。\n\n警告：自动采矿可能引来虫族！</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkII.description>不断从地下开采资源的自动钻机，产出包括石块和原材料。大约每 {period} 产出一种随机资源。\n\n警告：自动采矿可能给你的殖民地引来虫灾！</PRF_DeepQuarry_mkII.description>
 
-  <PRF_DeepQuarry_mkI.label>深矿机（小）</PRF_DeepQuarry_mkI.label>
-  <PRF_DeepQuarry_mkI.description>一家早期的自动化采石场，不断从地面提取资源，包括岩石块，材料和组件。 大约每{period}产生一次随机资源。（可能会引起侵扰！）</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkI.label>螺旋钻机</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>不断从地下开采资源的早期自动钻机，产出包括石块和原材料。大约每 {period} 产出一种随机资源。\n\n警告：自动采矿可能给你的殖民地引来虫灾！</PRF_DeepQuarry_mkI.description>
   <PRF_DeepQuarry_mkIII.label>脉冲钻机 Mk.II</PRF_DeepQuarry_mkIII.label>
-  <PRF_DeepQuarry_mkIII.description>先进的自动采矿设备。采用低振动技术，不会引来虫族，只开采有价值的矿物，不产出岩块。</PRF_DeepQuarry_mkIII.description></LanguageData>
+  <PRF_DeepQuarry_mkIII.description>最先进的随机采矿钻机。它采用先进技术安全开采，不会引起虫族注意。只产出有价值的矿物，绝不产出石头。</PRF_DeepQuarry_mkIII.description></LanguageData>

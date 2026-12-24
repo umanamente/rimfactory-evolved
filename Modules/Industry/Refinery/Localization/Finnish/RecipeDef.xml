@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RefinePlasteel.label>puhdistetaan muoviterästä</PRF_RefinePlasteel.label>
-  <PRF_RefinePlasteel.description>Puhdistetaan muoviterästä biopolttoaineesta ja teräksestä.</PRF_RefinePlasteel.description>
-  <PRF_RefinePlasteel.jobString>Puhdistetaan muoviterästä.</PRF_RefinePlasteel.jobString>
+  <PRF_RefinePlasteel.label>valmista muoviterästä</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Valmista muoviterästä biopolttoaineesta ja teräksestä.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Valmistaa muoviterästä.</PRF_RefinePlasteel.jobString>
 </LanguageData>

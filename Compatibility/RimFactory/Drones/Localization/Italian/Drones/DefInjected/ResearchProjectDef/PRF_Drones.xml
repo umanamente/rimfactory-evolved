@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFCaretakerDrones.label>droni custodi</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Permette alla tua colonia di costruire la stazione dei droni custodi. I droni custodi possono trasportare, svolgere lavori di base, pulire e spegnere incendi. Crea moduli per droni al banco da lavoro robotico.</PRFCaretakerDrones.description>
+  <PRFCaretakerDrones.description>Permette di costruire la stazione dei droni custodi. Questi droni trasportano, fanno lavori semplici, puliscono e spengono gli incendi. I moduli drone si fabbricano al banco di lavorazione robotizzata.</PRFCaretakerDrones.description>
   <PRFConstructionDrones.label>droni da costruzione</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Permette alla tua colonia di costruire la stazione dei droni da costruzione. I droni da costruzione possono costruire strutture e estrarre risorse.</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>droni coltivatori</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Permette alla tua colonia di costruire la stazione dei droni coltivatori. I droni coltivatori possono seminare, raccogliere e tagliare piante. A differenza del coltivatore, i droni coltivatori non hanno un raggio d’azione.</PRFGrowingDrones.description>
+  <PRFConstructionDrones.description>Permette di costruire la stazione dei droni da costruzione. Questi droni costruiscono e scavano.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>droni da coltivazione</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Permette di costruire la stazione dei droni da coltivazione. Questi droni seminano, raccolgono e tagliano le piante. A differenza del coltivatore, il loro raggio non è limitato.</PRFGrowingDrones.description>
 </LanguageData>

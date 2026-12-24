@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StoneWorks.label>mason automático industrial</PRF_StoneWorks.label>
-  <PRF_StoneWorks.description>Un dispositivo automatizado similar a una fresadora CNC automática capaz de procesar piedra en ladrillos, o incluso crear arte razonablemente atractivo.</PRF_StoneWorks.description>
+  <PRF_StoneWorks.label>cantero automático</PRF_StoneWorks.label>
+  <PRF_StoneWorks.description>Una máquina automática parecida a una fresadora CNC que corta la roca en bloques.</PRF_StoneWorks.description>
 </LanguageData>

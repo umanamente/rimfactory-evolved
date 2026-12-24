@@ -21,7 +21,7 @@
 						<li>ChunkCreoleMarble</li>
 						<li>ChunkDacite</li>
 						<li>ChunkVibrantDunite</li>
-						<li>ChunkEmperadordark</li>
+						<li>ChunkEmperador dark</li>
 						<li>ChunkEtowahMarble</li>
 						<li>ChunkGreenGabbro</li>
 						<li>ChunkGreenSchist</li>
@@ -49,7 +49,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate dark andesite. -->
 							<label>mine dark andesite</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining dark andesite. -->
-							<description>Mining dark andesite.</description>
+							<description>Mine dark andesite.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining dark andesite. -->
 							<jobString>Mining dark andesite.</jobString>
 							<products>
@@ -61,7 +61,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate anorthosite. -->
 							<label>mine anorthosite</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining anorthosite. -->
-							<description>Mining anorthosite.</description>
+							<description>Mine anorthosite.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining anorthosite. -->
 							<jobString>Mining anorthosite.</jobString>
 							<products>
@@ -73,7 +73,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate basalt. -->
 							<label>mine basalt</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining basalt. -->
-							<description>Mining basalt.</description>
+							<description>Mine basalt.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining basalt. -->
 							<jobString>Mining basalt.</jobString>
 							<products>
@@ -85,7 +85,7 @@
 							<!-- Translators: Label for a mining recipe that produces blueschist (Cupro variant). -->
 							<label>mine blueschist</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of extracting blueschist. -->
-							<description>Mining blueschist.</description>
+							<description>Mine blueschist.</description>
 							<!-- Translators: Job string displayed while a pawn is actively mining blueschist. -->
 							<jobString>Mining blueschist.</jobString>
 							<products>
@@ -97,7 +97,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate chalk. -->
 							<label>mine chalk</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining chalk. -->
-							<description>Mining chalk.</description>
+							<description>Mine chalk.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining chalk. -->
 							<jobString>Mining chalk.</jobString>
 							<products>
@@ -109,7 +109,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate charnockite. -->
 							<label>mine charnockite</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining charnockite. -->
-							<description>Mining charnockite.</description>
+							<description>Mine charnockite.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining charnockite. -->
 							<jobString>Mining charnockite.</jobString>
 							<products>
@@ -121,7 +121,7 @@
 							<!-- Translators: Label for a mining recipe that yields Creole marble (Cupro variant). -->
 							<label>mine creole marble</label>
 							<!-- Translators: Recipe description indicating extraction of Creole marble. -->
-							<description>Mining creole marble.</description>
+							<description>Mine creole marble.</description>
 							<!-- Translators: Ongoing job text for mining Creole marble. -->
 							<jobString>Mining creole marble.</jobString>
 							<products>
@@ -133,7 +133,7 @@
 							<!-- Translators: Label for a mining bill that extracts dacite from the ground. -->
 							<label>mine dacite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the dacite mining bill. -->
-							<description>Mining dacite.</description>
+							<description>Mine dacite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the dacite mining task. -->
 							<jobString>Mining dacite.</jobString>
 							<products>
@@ -145,7 +145,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate vibrant dunite. -->
 							<label>mine vibrant dunite</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining vibrant dunite. -->
-							<description>Mining vibrant dunite.</description>
+							<description>Mine vibrant dunite.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining vibrant dunite. -->
 							<jobString>Mining vibrant dunite.</jobString>
 							<products>
@@ -155,12 +155,12 @@
 						<RecipeDef ParentName="PRF_MiningWork">
 							<defName>PRF_Excavate_Emperadordark</defName>
 							<!-- Translators: Label for a mining recipe that produces Emperador Dark marble (Cupro variant). -->
-							<label>mine emperadordark</label>
+							<label>mine emperador dark</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of extracting Emperador Dark
 							     marble. -->
-							<description>Mining emperadordark.</description>
+							<description>Mine emperador dark.</description>
 							<!-- Translators: Job string displayed while a pawn is actively mining Emperador Dark marble. -->
-							<jobString>Mining emperadordark.</jobString>
+							<jobString>Mining emperador dark.</jobString>
 							<products>
 								<ChunkEmperadordark>1</ChunkEmperadordark>
 							</products>
@@ -170,7 +170,7 @@
 							<!-- Translators: Label for a mining recipe that yields Etowah marble (Cupro variant). -->
 							<label>mine etowah marble</label>
 							<!-- Translators: Recipe description indicating extraction of Etowah marble. -->
-							<description>Mining etowah marble.</description>
+							<description>Mine etowah marble.</description>
 							<!-- Translators: Ongoing job text for mining Etowah marble. -->
 							<jobString>Mining etowah marble.</jobString>
 							<products>
@@ -182,7 +182,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate green gabbro. -->
 							<label>mine green gabbro</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining green gabbro. -->
-							<description>Mining green gabbro.</description>
+							<description>Mine green gabbro.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining green gabbro. -->
 							<jobString>Mining green gabbro.</jobString>
 							<products>
@@ -194,7 +194,7 @@
 							<!-- Translators: Label for a mining bill that instructs the pawn to excavate green schist. -->
 							<label>mine green schist</label>
 							<!-- Translators: Description shown in the recipe card explaining the action of mining green schist. -->
-							<description>Mining green schist.</description>
+							<description>Mine green schist.</description>
 							<!-- Translators: Job string displayed while the pawn is actively mining green schist. -->
 							<jobString>Mining green schist.</jobString>
 							<products>
@@ -206,7 +206,7 @@
 							<!-- Translators: Label for a mining bill that extracts jaspillite from the ground. -->
 							<label>mine jaspillite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the jaspillite mining bill. -->
-							<description>Mining jaspillite.</description>
+							<description>Mine jaspillite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the jaspillite mining
 							     task. -->
 							<jobString>Mining jaspillite.</jobString>
@@ -219,7 +219,7 @@
 							<!-- Translators: Label for a mining bill that extracts lepidolite from the ground. -->
 							<label>mine lepidolite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the lepidolite mining bill. -->
-							<description>Mining lepidolite.</description>
+							<description>Mine lepidolite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the lepidolite mining
 							     task. -->
 							<jobString>Mining lepidolite.</jobString>
@@ -232,7 +232,7 @@
 							<!-- Translators: Label for a mining bill that extracts lherzolite from the ground. -->
 							<label>mine lherzolite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the lherzolite mining bill. -->
-							<description>Mining lherzolite.</description>
+							<description>Mine lherzolite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the lherzolite mining
 							     task. -->
 							<jobString>Mining lherzolite.</jobString>
@@ -245,7 +245,7 @@
 							<!-- Translators: Label for a mining bill that extracts lignite (brown coal) from the ground. -->
 							<label>mine lignite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the lignite mining bill. -->
-							<description>Mining lignite.</description>
+							<description>Mine lignite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the lignite mining task. -->
 							<jobString>Mining lignite.</jobString>
 							<products>
@@ -257,7 +257,7 @@
 							<!-- Translators: Label for a mining bill that extracts migmatite from the ground. -->
 							<label>mine migmatite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the migmatite mining bill. -->
-							<description>Mining migmatite.</description>
+							<description>Mine migmatite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the migmatite mining
 							     task. -->
 							<jobString>Mining migmatite.</jobString>
@@ -270,7 +270,7 @@
 							<!-- Translators: Label for a mining bill that extracts monzonite from the ground. -->
 							<label>mine monzonite</label>
 							<!-- Translators: Description shown in the recipe card when selecting the monzonite mining bill. -->
-							<description>Mining monzonite.</description>
+							<description>Mine monzonite.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the monzonite mining
 							     task. -->
 							<jobString>Mining monzonite.</jobString>
@@ -283,7 +283,7 @@
 							<!-- Translators: Label for a mining bill that extracts obsidian from the ground. -->
 							<label>mine obsidian</label>
 							<!-- Translators: Description shown in the recipe card when selecting the obsidian mining bill. -->
-							<description>Mining obsidian.</description>
+							<description>Mine obsidian.</description>
 							<!-- Translators: Job string displayed on the pawn’s status bar while performing the obsidian mining task. -->
 							<jobString>Mining obsidian.</jobString>
 							<products>
@@ -295,7 +295,7 @@
 							<!-- Translators: Used in the build menu for a mining bill that extracts rhyolite from the ground. -->
 							<label>mine rhyolite</label>
 							<!-- Translators: Displayed on the recipe card as the description of the rhyolite mining action. -->
-							<description>Mining rhyolite.</description>
+							<description>Mine rhyolite.</description>
 							<!-- Translators: Shown during the job animation, indicating the pawn is currently mining rhyolite. -->
 							<jobString>Mining rhyolite.</jobString>
 							<products>
@@ -307,7 +307,7 @@
 							<!-- Translators: Build‑menu label for a bill that mines scoria (volcanic slag). -->
 							<label>mine scoria</label>
 							<!-- Translators: Recipe card description explaining the scoria mining process. -->
-							<description>Mining scoria.</description>
+							<description>Mine scoria.</description>
 							<!-- Translators: Job string shown while a pawn is extracting scoria. -->
 							<jobString>Mining scoria.</jobString>
 							<products>
@@ -319,7 +319,7 @@
 							<!-- Translators: Label for a bill that mines serpentinite, a greenish metamorphic rock. -->
 							<label>mine serpentinite</label>
 							<!-- Translators: Description on the recipe card for serpentinite extraction. -->
-							<description>Mining serpentinite.</description>
+							<description>Mine serpentinite.</description>
 							<!-- Translators: Job string displayed during serpentinite mining. -->
 							<jobString>Mining serpentinite.</jobString>
 							<products>
@@ -331,7 +331,7 @@
 							<!-- Translators: Label for a bill that mines siltstone (a fine‑grained sedimentary stone). -->
 							<label>mine siltstone</label>
 							<!-- Translators: Recipe description explaining siltstone mining. -->
-							<description>Mining siltstone.</description>
+							<description>Mine siltstone.</description>
 							<!-- Translators: Job string shown while a pawn is extracting siltstone. -->
 							<jobString>Mining siltstone.</jobString>
 							<products>
@@ -343,7 +343,7 @@
 							<!-- Translators: Label for a bill that mines sovite, a fictional ore type used in the mod. -->
 							<label>mine sovite</label>
 							<!-- Translators: Description on the recipe card for sovite extraction. -->
-							<description>Mining sovite.</description>
+							<description>Mine sovite.</description>
 							<!-- Translators: Job string displayed during sovite mining. -->
 							<jobString>Mining sovite.</jobString>
 							<products>
@@ -355,7 +355,7 @@
 							<!-- Translators: Label for a bill that mines thometzekite, another exotic stone. -->
 							<label>mine thometzekite</label>
 							<!-- Translators: Recipe description explaining thometzekite mining. -->
-							<description>Mining thometzekite.</description>
+							<description>Mine thometzekite.</description>
 							<!-- Translators: Job string shown while a pawn is extracting thometzekite. -->
 							<jobString>Mining thometzekite.</jobString>
 							<products>

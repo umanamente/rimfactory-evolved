@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Floorspotlight.label>spot luminoso a pavimento</PRF_Floorspotlight.label>
-  <PRF_Floorspotlight.description>Una lampada elettrica che illumina un’area.\n Funziona sia all’interno che all’esterno.\n È disponibile in varianti colorate se hai ricerchiato luci colorate.</PRF_Floorspotlight.description>
+  <PRF_Floorspotlight.label>faretto da pavimento</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Una lampada elettrica che illumina un'area.\nFunziona all'interno e all'esterno.\nDopo la ricerca delle luci colorate puoi cambiarne il colore.</PRF_Floorspotlight.description>
   <PRF_IndustrialLamp.label>lampada industriale</PRF_IndustrialLamp.label>
-  <PRF_IndustrialLamp.description>Una potente lampada elettrica che illumina un’ampia area.\n Illumina una grande zona sia all’interno che all’esterno per illuminare il tuo corridoio di fabbrica.\n Puoi cambiare colore se hai ricerchiato luci colorate.</PRF_IndustrialLamp.description>
-  <PRF_SunWallLight.label>lampada solare avanzata a parete</PRF_SunWallLight.label>
-  <PRF_SunWallLight.description>Una lampada industriale a parete che illumina un’area abbastanza luminosa da far crescere le colture, ma consuma una grande quantità di energia. Si spegne automaticamente di notte.</PRF_SunWallLight.description>
-  <PRF_WallLight.label>lampada avanzata a parete</PRF_WallLight.label>
-  <PRF_WallLight.description>Una lampada elettrica a parete che illumina un’area. Le persone hanno bisogno di luce per muoversi e lavorare alla velocità piena.\n\n Queste lampade sono diverse dalle altre, multistrato e adattate per diverse pareti.\n Ideale per stanze piccole o spazi stretti.\n Puoi cambiare colore se hai ricerchiato luci colorate.</PRF_WallLight.description>
-  <PRF_SunWallLight.comps.4.offMessage>Spenta per il periodo di riposo delle piante</PRF_SunWallLight.comps.4.offMessage>
+  <PRF_IndustrialLamp.description>Una lampada potente per grandi superfici, all'interno e all'esterno. Così la fabbrica resta ben illuminata.\nDopo la ricerca delle luci colorate puoi cambiarne il colore.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>lampada solare a parete</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Una lampada industriale a parete, abbastanza luminosa da far crescere le piante, ma che consuma moltissima energia. Di notte si spegne da sola.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>lampada LED a parete</PRF_WallLight.label>
+  <PRF_WallLight.description>Una lampada elettrica a parete. Gli umani hanno bisogno di luce per muoversi e lavorare a piena velocità.\n\nSi monta su diversi lati della parete ed è adatta a stanze piccole e strette.\nDopo la ricerca delle luci colorate puoi cambiarne il colore.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Spenta durante il riposo delle piante</PRF_SunWallLight.comps.4.offMessage>
 </LanguageData>

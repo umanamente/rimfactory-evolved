@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeDataDisk.label>Magnetband herstellen</MakeDataDisk.label>
-  <MakeDataDisk.description>Ein Magnetbandrollen erzeugen.</MakeDataDisk.description>
-  <MakeDataDisk.jobString>Band wird hergestellt.</MakeDataDisk.jobString>
-  <MakePRF_DroneModule.label>UAV (verpackt) bauen</MakePRF_DroneModule.label>
-  <MakePRF_DroneModule.description>Eine Drohnenmodul herstellen.</MakePRF_DroneModule.description>
-  <MakePRF_DroneModule.jobString>Modul wird gebaut.</MakePRF_DroneModule.jobString>
-  <MakePRF_ElectronicChip_I.label>Basis‑KI‑Chip herstellen</MakePRF_ElectronicChip_I.label>
-  <MakePRF_ElectronicChip_I.description>Einen Basis‑KI‑Chip erzeugen.</MakePRF_ElectronicChip_I.description>
-  <MakePRF_ElectronicChip_I.jobString>Chip wird hergestellt.</MakePRF_ElectronicChip_I.jobString>
-  <MakePRF_ElectronicChip_II.label>Fortgeschrittenes KI‑Kern bauen</MakePRF_ElectronicChip_II.label>
-  <MakePRF_ElectronicChip_II.description>Ein fortgeschrittener KI‑Kern erzeugen.</MakePRF_ElectronicChip_II.description>
-  <MakePRF_ElectronicChip_II.jobString>Kern wird gebaut.</MakePRF_ElectronicChip_II.jobString>
-  <MakePRF_ElectronicChip_III.label>Qubit‑Prozessor herstellen</MakePRF_ElectronicChip_III.label>
-  <MakePRF_ElectronicChip_III.description>Einen Qubit‑Prozessor erzeugen.</MakePRF_ElectronicChip_III.description>
-  <MakePRF_ElectronicChip_III.jobString>Prozessor wird hergestellt.</MakePRF_ElectronicChip_III.jobString>
-  <MakePRF_RoboticArm.label>Roboterarm bauen</MakePRF_RoboticArm.label>
-  <MakePRF_RoboticArm.description>Ein Roboterarm für die Automatisierung herstellen.</MakePRF_RoboticArm.description>
-  <MakePRF_RoboticArm.jobString>Arm wird gebaut.</MakePRF_RoboticArm.jobString>
-  <MakeSmallFrame.label>Kleines Maschinenrahmen bauen</MakeSmallFrame.label>
-  <MakeSmallFrame.description>Ein kleines Maschinenrahmen für Fabrikgebäude erzeugen.</MakeSmallFrame.description>
-  <MakeSmallFrame.jobString>Rahmen wird gebaut.</MakeSmallFrame.jobString>
-  <MakeMediumFrame.label>Mittleres Maschinenrahmen bauen</MakeMediumFrame.label>
-  <MakeMediumFrame.description>Ein mittleres Maschinenrahmen für ein Fabrikgebäude erzeugen.</MakeMediumFrame.description>
-  <MakeMediumFrame.jobString>Rahmen wird gebaut.</MakeMediumFrame.jobString>
-  <MakeLargeFrame.label>Fortgeschrittenes (großes) Maschinenrahmen bauen</MakeLargeFrame.label>
-  <MakeLargeFrame.description>Ein fortgeschrittener Maschinenrahmen für Fabrikgebäude erzeugen.</MakeLargeFrame.description>
-  <MakeLargeFrame.jobString>Rahmen wird gebaut.</MakeLargeFrame.jobString>
+  <MakeDataDisk.label>Magnetbandrolle herstellen</MakeDataDisk.label>
+  <MakeDataDisk.description>Eine Magnetbandrolle herstellen.</MakeDataDisk.description>
+  <MakeDataDisk.jobString>Stellt eine Magnetbandrolle her.</MakeDataDisk.jobString>
+  <MakePRF_DroneModule.label>Drohnenmodul herstellen</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>Ein Drohnenmodul herstellen.</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>Stellt ein Drohnenmodul her.</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>einfachen KI-Chip herstellen</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Einen einfachen KI-Chip herstellen.</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Stellt einen einfachen KI-Chip her.</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>fortgeschrittenen KI-Kern herstellen</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Einen fortgeschrittenen KI-Kern herstellen.</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Stellt einen fortgeschrittenen KI-Kern her.</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>Qubit-Prozessor herstellen</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Einen Qubit-Prozessor herstellen.</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Stellt einen Qubit-Prozessor her.</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>Roboterarm herstellen</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Einen Roboterarm herstellen.</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Stellt einen Roboterarm her.</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>kleinen Maschinenrahmen herstellen</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Einen kleinen Maschinenrahmen für Fabrikgebäude herstellen.</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Stellt einen Rahmen her.</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>mittleren Maschinenrahmen herstellen</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Einen mittleren Maschinenrahmen für Fabrikgebäude herstellen.</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Stellt einen Rahmen her.</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>fortgeschrittenen Maschinenrahmen herstellen</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Einen fortgeschrittenen Maschinenrahmen für Fabrikgebäude herstellen.</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Stellt einen Rahmen her.</MakeLargeFrame.jobString>
 </LanguageData>

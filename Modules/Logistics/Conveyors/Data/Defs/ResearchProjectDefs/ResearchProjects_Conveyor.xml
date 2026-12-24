@@ -29,9 +29,10 @@
          initial sorting capabilities. -->
     <label>basic sorting systems</label>
     <baseCost>400</baseCost>
-    <!-- Translators: Inspection description detailing how directing items improves layout and unlocks simple
-         pullers, growzone pullers, and belt splitters. -->
-    <description>Directing things to the proper area of the factory will streamline and diversify the factory layout.\nUnlocks: Simple puller, growzone puller and belt splitter for normal belts.</description>
+    <!-- Translators: Research description with the list of unlocked buildings. Use their local names from
+         ThingDef: PRF_Conveyor_Splitter_I, PRF_SimplePuller_I, PRF_GrowzonePuller_I and
+         PRF_Conveyor_Simple_II. -->
+    <description>Directing things to the proper area of the factory will streamline and diversify the factory layout.\nUnlocks: conveyor turntable, transfer arm Mk.I, growzone puller and fast conveyor belt.</description>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
     <prerequisites>
       <li>PRF_BeltsI</li>
@@ -46,9 +47,10 @@
     <label>advanced sorting systems</label>
     <techLevel>Industrial</techLevel>
     <baseCost>500</baseCost>
-    <!-- Translators: Description seen when inspecting; outlines advanced sorting tools such as wall/underground
-         belts, smart hoppers, and Mk.II pullers. -->
-    <description>Sophisticated logistical implementation allows for advanced item sorting.\nUnlocks: Wall and underground belts, splitters, smart hoppers, as well as Mk.II, angle, and wall pullers.</description>
+    <!-- Translators: Research description with the list of unlocked buildings. Use their local names from
+         ThingDef: PRF_Conveyor_Simple_III, PRF_Conveyor_Splitter_UG, PRF_Conveyor_Splitter_Wall,
+         PRF_SmartHopper and the three transfer arms PRF_SimplePuller_II. -->
+    <description>Sophisticated logistical implementation allows for advanced item sorting.\nUnlocks: express conveyor belt, underground and wall turntables, smart hopper, as well as standard, angled and wall transfer arms Mk.II.</description>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
     <prerequisites>
       <li>PRF_BeltsII</li>

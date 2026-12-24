@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonLogistics.label>liikkuvat varastot</RFE_WagonLogistics.label>
-  <RFE_WagonLogistics.description>Rakenna pyöräillävä varasto, joka valitsee tarvikkeet lähellä oleviin rakennuksiin. Kolonistit täyttävät sen ja sinä päätät, mihin se pysähtyy.</RFE_WagonLogistics.description>
-  <RFE_WagonNetwork.label>verkottuneet rakennusvaunut</RFE_WagonNetwork.label>
-  <RFE_WagonNetwork.description>Yhdistä rakennusvaunut useisiin digitaali-varastoihin ja koordinoi tarvikkeiden kuljetuksia kartalla.</RFE_WagonNetwork.description>
+  <RFE_WagonLogistics.description>Rakenna liikkuva varasto, joka valitsee materiaaleja lähistön työmaille. Yhdyskuntalaiset täyttävät sen, ja sinä päätät, mihin se pysäköidään.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>verkotetut vaunut</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Yhdistä vaunut useaan digitaaliseen varastoon ja anna niiden palvella koko kartan työmaita.</RFE_WagonNetwork.description>
   <RFE_WagonUpgrades.label>vaunujen modernisointi</RFE_WagonUpgrades.label>
-  <RFE_WagonUpgrades.description>Sovella yksittäisiin vaunuissa parannettuja kuormapaikkoja, ohjausta, ajoneuvoja, vastaanottimia ja liitettäviä runkoja.</RFE_WagonUpgrades.description>
+  <RFE_WagonUpgrades.description>Varusta yksittäisiä vaunuja suuremmilla tavaratiloilla, ohjauksella, moottoreilla, vastaanottimilla ja nivelrungoilla.</RFE_WagonUpgrades.description>
 </LanguageData>

@@ -3,5 +3,5 @@
 
   <!-- Recipe database -->
 
-  <PRF_RecipeDatabase.label>配方数据库</PRF_RecipeDatabase.label>
-  <PRF_RecipeDatabase.description>存储从附近工作台学习的配方。重新安装到组装机的数据库范围内即可共享配方。移动时保留已学配方，但会中断正在学习的配方。白色格为导入范围。</PRF_RecipeDatabase.description></LanguageData>
+  <PRF_RecipeDatabase.label>便携式配方数据库</PRF_RecipeDatabase.label>
+  <PRF_RecipeDatabase.description>保存从附近工作台学到的配方。重新安装到组装机的数据库范围内即可共享。移动时会保留学到的配方，但会中断正在学习的配方。白色格子为导入范围。</PRF_RecipeDatabase.description></LanguageData>

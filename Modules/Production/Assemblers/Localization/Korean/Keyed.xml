@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>원하는 순서로 작업 지시를 추가하고 출력 칸을 선택한 뒤 재료와 전력을 공급하세요. 휴대용 제작법 데이터베이스로 주변 작업대의 제작법을 학습하고 조립기 데이터베이스 범위 내에 설치합니다.\n\n기술 레벨: 10. 예술: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>연습할수록 속도와 품질이 향상되며 가동하지 않으면 속도 보너스가 감소합니다. 작업 지시를 추가하고 출력 칸을 선택한 뒤 재료와 전력을 공급하세요. 휴대용 데이터베이스로 제작법을 학습하고 공유할 수 있습니다.\n\n기술 레벨: 20. 예술: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>현재 작업 지시: {0} (남은 작업량 {1})</SAL3_BillReport>
-  <SAL3_Products>배치 대기 중인 생산품: {0}/{1}</SAL3_Products>
-  <SALMessage_NoRecipes>제작법을 찾을 수 없습니다.</SALMessage_NoRecipes>
+  <PRF_TypeOneAssembler_I_HelpText>원하는 순서대로 계획서를 추가하고, 출력 칸을 고르고, 재료를 공급하고 전력을 연결하세요. 휴대용 제작법 데이터베이스로 가까운 작업대에서 제작법을 배운 뒤 조립기의 데이터베이스 범위 안에 설치하세요.\n\n기술 레벨: {baseSkill}. 예술: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>이 조립기는 일할수록 속도와 품질이 좋아집니다. 쉬는 동안에는 속도 보너스가 줄어듭니다. 계획서를 추가하고, 출력 칸을 고르고, 재료를 공급하고 전력을 연결하세요. 휴대용 제작법 데이터베이스로 제작법을 배워 조립기와 공유하세요.\n\n기술 레벨: {baseSkill}. 예술: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>현재 계획서: {0} (남은 작업량: {1})</SAL3_BillReport>
+  <SAL3_Products>놓기를 기다리는 완제품: {0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>제작법을 찾지 못했습니다.</SALMessage_NoRecipes>
   <SAL_Name>기계</SAL_Name>
   <SALInspect_RecipeReport>현재 제작법: {0}\n남은 작업량: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>스마트 조립기가 더 이상 수행할 수 없는 작업 지시를 삭제했습니다.</SAL3Alert_SomeBillsRemoved>
+  <SAL3Alert_SomeBillsRemoved>스마트 조립기가 더는 만들 수 없는 계획서 일부를 삭제했습니다.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>계획서</SAL3_BillsTabLabel>
-  <SALToggleForbidden>상호작용 설정 무시</SALToggleForbidden>
-  <SALToggleForbidden_Desc>상호작용이 금지된 물건의 사용 여부를 설정합니다.</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>현재 계획서의 작업 진행 속도 ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden>금지된 물품 사용 허용</SALToggleForbidden>
+  <SALToggleForbidden_Desc>자동 조립기가 금지된 물품을 가져가도 되는지 정합니다. 체크하면 허용합니다.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>현재 제작법({0})의 생산 속도: {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>요약</RFE.Quantum.Command>
-  <RFE.Quantum.Description>이 지도 내 모든 프라임 양자 조립기가 생산한 전설 및 걸작 물품을 확인하고 알림을 관리합니다.</RFE.Quantum.Description>
+  <RFE.Quantum.Description>이 지도에 있는 모든 고품질형 양자 조립기가 만든 전설적 물품과 걸작을 보고 알림을 관리합니다.</RFE.Quantum.Description>
   <RFE.Quantum.Title>양자 조립기</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>전설 ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.LegendaryCount>전설적 ×{0}</RFE.Quantum.LegendaryCount>
   <RFE.Quantum.MasterworkCount>걸작 ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>이 지도의 양자 조립기\n\n마지막 확인 이후\n전설 ×{0}\n걸작 ×{1}\n\n클릭하여 요약을 엽니다.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Tooltip>이 지도의 양자 조립기\n\n마지막으로 확인한 뒤\n전설적 ×{0}\n걸작 ×{1}\n\n클릭하면 요약을 엽니다.</RFE.Quantum.Tooltip>
   <RFE.Quantum.Recent>마지막 확인 이후</RFE.Quantum.Recent>
-  <RFE.Quantum.Lifetime>전체 기록</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Lifetime>전체 기간</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>물품</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>전설</RFE.Quantum.Legendary>
+  <RFE.Quantum.Legendary>전설적</RFE.Quantum.Legendary>
   <RFE.Quantum.Masterwork>걸작</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>합계</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>조립기가 아직 전설 또는 걸작 물품을 생산하지 않았습니다.</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>마지막 확인 이후 새 물품이 없습니다.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Empty>조립기가 아직 전설적 물품이나 걸작을 만들지 못했습니다.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>마지막으로 확인한 뒤 새 물품이 없습니다.</RFE.Quantum.NoNew>
   <RFE.Quantum.Show>오른쪽에 요약 표시</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>요약을 닫으면 알림이 실제 시간 5초 동안 숨겨지고 새 물품이 있을 때만 돌아옵니다. 이 설정은 저장 파일 내 모든 지도에 적용됩니다. 생산 합계는 조립기에서 항상 확인할 수 있습니다.</RFE.Quantum.ShowTip>
+  <RFE.Quantum.ShowTip>요약을 닫으면 알림이 현실 시간으로 5초 동안 숨겨지고 새 물품이 있을 때만 다시 나타납니다. 이 설정은 이 저장 파일의 모든 지도에 적용됩니다. 총생산량은 언제든 조립기에서 볼 수 있습니다.</RFE.Quantum.ShowTip>
 </LanguageData>

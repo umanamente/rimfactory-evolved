@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_WoodCrate_II.label>儲存箱</PRF_WoodCrate_II.label>
-  <PRF_WoodCrate_II.description>可存放 {capacity} 堆物品的大型木箱。箱內物品不會因露天環境而損壞。</PRF_WoodCrate_II.description>
+  <PRF_WoodCrate_II.label>木製儲存箱</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.description>可存放 {capacity} 堆物品的大箱子。箱內的物品不會衰敗。</PRF_WoodCrate_II.description>
 
-  <PRF_SteelCrate_II.label>強化儲存箱</PRF_SteelCrate_II.label>
-  <PRF_SteelCrate_II.description>可存放 {capacity} 堆物品的大型鋼箱。箱內物品不會因露天環境而損壞。</PRF_SteelCrate_II.description>
-  <PRF_SteelCrate_I.label>小型鋼製儲物箱</PRF_SteelCrate_I.label>
-  <PRF_SteelCrate_I.description>可存放 {capacity} 堆物品的小型鋼箱。箱內物品不會因露天環境而損壞。</PRF_SteelCrate_I.description>
-  <PRF_WoodCrate_I.label>小型木製儲物箱</PRF_WoodCrate_I.label>
-  <PRF_WoodCrate_I.description>可存放 {capacity} 堆物品的小型木箱。箱內物品不會因露天環境而損壞。</PRF_WoodCrate_I.description>
+  <PRF_SteelCrate_II.label>鋼製儲存箱</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.description>可存放 {capacity} 堆物品的大箱子。箱內的物品不會衰敗。</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_I.label>小型鋼製儲存箱</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>可存放 {capacity} 堆物品的小型鋼箱。箱內的物品不會衰敗。</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>小型木製儲存箱</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>簡單的小箱子，可存放 {capacity} 堆物品。箱內的物品不會衰敗。</PRF_WoodCrate_I.description>
 </LanguageData>

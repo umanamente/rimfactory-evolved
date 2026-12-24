@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Stapeln zählen</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Zähle Gegenstandsstapel statt der Gesamtmenge des jeweiligen Gegenstands</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Stapel zählen</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Zählt Stapel statt der Gesamtmenge dieses Gegenstands.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
   <PRF_TotalStacksNum>Gesamtzahl der Stapel: {0}</PRF_TotalStacksNum>
   <PRFItemsTab>Waren</PRFItemsTab>
   <PRF.Common.ObeysStorageFilters>Lagerfilter beachten</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>Nur Gegenstände ausgeben, die vom Zielfilter akzeptiert werden. Halte Produkte, bis ein gültiges Ziel verfügbar ist.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRF.Common.ObeysStorageFiltersDesc>Gibt nur Gegenstände aus, die der Filter des Ziels zulässt. Andere Produkte bleiben in der Maschine, bis ein passendes Ziel frei ist.</PRF.Common.ObeysStorageFiltersDesc>
   <PRFStorageBuildingGainsName>Dieses Lagergebäude heißt jetzt {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Stapel: {0} · Ergebnisse: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Stapel: {0}/{1} · Ergebnisse: {2}</PRFItemsTabLabel_Crate>
@@ -14,15 +14,15 @@
   <PRFRenameMassStorageUnitDesc>Dieses Gebäude umbenennen.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0} Stapel</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1} Stapel</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Kolonisten auswählen...</PRFMassStorageRightClickSelectPawn>
-  <PRFReorganize>Neu organisieren</PRFReorganize>
-  <PRFReorganize_Desc>I/O-Ports neu registrieren, umordnen und Stapel neu anlegen.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Neuanordnung abgeschlossen.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>Item-Quelle</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>EMC in der Speicherunit: {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>Keine zugewiesene Lagereinheit.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>Zugewiesene Lagereinheit ist nicht für den Warentransfer verfügbar.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>Rechtskanten ziehen, um die Breite anzupassen. Doppelklick stellt die Standardbreite wieder her.</RFE_Stock_Resize>
+  <PRFMassStorageRightClickSelectPawn>Kolonisten auswählen…</PRFMassStorageRightClickSelectPawn>
+  <PRFReorganize>Neu ordnen</PRFReorganize>
+  <PRFReorganize_Desc>Verbindet E/A-Ports neu, ordnet Gegenstände und stapelt sie neu.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Neu geordnet.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Quelle der Gegenstände</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC im Lager: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Keine Lagereinheit verbunden.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>Die verbundene Lagereinheit ist für die Übertragung nicht verfügbar.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Am rechten Rand ziehen, um die Breite zu ändern. Doppelklick stellt die Standardbreite wieder her.</RFE_Stock_Resize>
   <RFE_Stock_All>Alle</RFE_Stock_All>
   <RFE_Stock_Materials>Materialien</RFE_Stock_Materials>
   <RFE_Stock_Food>Nahrung</RFE_Stock_Food>
@@ -34,14 +34,14 @@
   <RFE_Stock_Kinds>Typen</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0} Einheiten</RFE_Stock_Units>
   <RFE_Stock_Available>Verfügbar {0}</RFE_Stock_Available>
-  <RFE_Stock_Locked>Verbietet {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>Alle Gegenstände suchen</RFE_Stock_Search>
+  <RFE_Stock_Locked>Verboten {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>Lager durchsuchen</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>Suche löschen</RFE_Stock_ClearSearch>
   <RFE_Stock_Families>Alle Unterkategorien</RFE_Stock_Families>
-  <RFE_Stock_Most>Mehrere zuerst</RFE_Stock_Most>
-  <RFE_Stock_Least>Weniger zuerst</RFE_Stock_Least>
+  <RFE_Stock_Most>Größte Menge zuerst</RFE_Stock_Most>
+  <RFE_Stock_Least>Kleinste Menge zuerst</RFE_Stock_Least>
   <RFE_Stock_Name>Nach Namen</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>Mehrere zuerst (Stapel)</RFE_Stock_StackOrder>
+  <RFE_Stock_StackOrder>Meiste Stapel zuerst</RFE_Stock_StackOrder>
   <RFE_Stock_Favorites>Nur angeheftete Gegenstände</RFE_Stock_Favorites>
   <RFE_Stock_Compact>Kompakte Ansicht</RFE_Stock_Compact>
   <RFE_Stock_Normal>Namen anzeigen</RFE_Stock_Normal>
@@ -51,7 +51,7 @@
   <RFE_Stock_Next>Nächste Seite</RFE_Stock_Next>
   <RFE_Stock_Range>{0}–{1} von {2}</RFE_Stock_Range>
   <RFE_Stock_Pin>Diesen Typ anheften</RFE_Stock_Pin>
-  <RFE_Stock_Unpin>Diesen Typ abheften</RFE_Stock_Unpin>
+  <RFE_Stock_Unpin>Diesen Typ lösen</RFE_Stock_Unpin>
   <RFE_Stock_Reset>Filter zurücksetzen</RFE_Stock_Reset>
   <RFE_Stock_Empty>Keine passenden Gegenstände</RFE_Stock_Empty>
   <RFE_Stock_Material>Material</RFE_Stock_Material>
@@ -64,20 +64,20 @@
   <RFE_Stock_Allow>Erlauben</RFE_Stock_Allow>
   <RFE_Stock_Forbid>Verbieten</RFE_Stock_Forbid>
   <RFE_Stock_Total>Gesamt</RFE_Stock_Total>
-  <RFE_Stock_Full>Vollständige Stapel</RFE_Stock_Full>
-  <RFE_Stock_Partial>Teilweise Stapel</RFE_Stock_Partial>
+  <RFE_Stock_Full>Volle Stapel</RFE_Stock_Full>
+  <RFE_Stock_Partial>Unvollständige Stapel</RFE_Stock_Partial>
   <RFE_Stock_Single>Einzelne Gegenstände</RFE_Stock_Single>
-  <RFE_Stock_Instances>Alle Instanzen anzeigen</RFE_Stock_Instances>
+  <RFE_Stock_Instances>Einzelne Exemplare</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>Alle Stapel</RFE_Stock_AllStacks>
   <RFE_Stock_Close>Details einklappen</RFE_Stock_Close>
   <RFE_Stock_Back>Zurück zum Lager</RFE_Stock_Back>
-  <RFE_Stock_Actions>Kolonistenaufträge</RFE_Stock_Actions>
-  <RFE_Stock_NoOrders>Keine Aufträge verfügbar</RFE_Stock_NoOrders>
+  <RFE_Stock_Actions>Befehle für Kolonisten</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>Keine Befehle verfügbar</RFE_Stock_NoOrders>
   <RFE_Stock_Drop>Auswerfen</RFE_Stock_Drop>
-  <RFE_Stock_Failed>Kann den ausgewählten Stapel nicht auswerfen.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>Stapel konnte nicht zurückgegeben werden. Prüfen Sie Reservierungen, Lagerfilter und freien Platz.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Failed>Der ausgewählte Stapel konnte nicht ausgeworfen werden.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Der Stapel konnte nicht zurückgelegt werden. Prüfe Reservierungen, Lagerfilter und freien Platz.</RFE_Stock_ReturnFailed>
   <RFE_Stock_Undo>Rückgängig</RFE_Stock_Undo>
   <RFE_Stock_Ejected>Ausgeworfen {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Passende Gegenstände anzeigen</RFE_Stock_Details>
-  <RFE_Stock_Durability>Trefferpunkte</RFE_Stock_Durability>
+  <RFE_Stock_Durability>Zustand</RFE_Stock_Durability>
 </LanguageData>

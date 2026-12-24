@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfCookerI.label>cocina industrial</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>Una cocina industrial que prepara automáticamente comida sencilla. Requiere ingredientes crudos y energía eléctrica. Habilidad culinaria: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}. Las celdas blancas muestran el rango de entrada; la celda amarilla muestra la salida.</PRF_SelfCookerI.description>
-  <PRF_SelfCookerII.label>autococedor moderno</PRF_SelfCookerII.label>
-  <PRF_SelfCookerII.description>Autococedor automatizado que utiliza recetas de estufa eléctrica. Habilidad de cocina: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}.</PRF_SelfCookerII.description>
-  <PRF_SelfCookerIII.label>cocedor con espaciador</PRF_SelfCookerIII.label>
-  <PRF_SelfCookerIII.description>Cocedor avanzado que usa recetas de estufa eléctrica. Habilidad de cocina: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}. No provoca intoxicación alimentaria durante la producción.</PRF_SelfCookerIII.description></LanguageData>
+  <PRF_SelfCookerI.label>cocina automática industrial</PRF_SelfCookerI.label>
+  <PRF_SelfCookerI.description>Una cocina automática industrial que prepara alimentos sencillos. Requiere comida cruda y energía. Habilidad de cocina: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}. Las celdas blancas muestran el área de entrada y la amarilla, la salida.</PRF_SelfCookerI.description>
+  <PRF_SelfCookerII.label>cocina automática moderna</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Una cocina automática que usa las recetas de la cocina eléctrica. Habilidad de cocina: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>cocina automática avanzada</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Una cocina automática avanzada que usa las recetas de la cocina eléctrica. Habilidad de cocina: {cookingSkill}. Velocidad de trabajo: ×{workSpeed}. No causa intoxicaciones alimentarias.</PRF_SelfCookerIII.description></LanguageData>

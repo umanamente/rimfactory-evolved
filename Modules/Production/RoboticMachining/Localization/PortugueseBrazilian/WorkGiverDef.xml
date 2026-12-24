@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <DoBillsRoboticMachiningTable.label>fazer tarefas na mesa de usinagem robótica</DoBillsRoboticMachiningTable.label>
-  <DoBillsRoboticMachiningTable.verb>trabalhar</DoBillsRoboticMachiningTable.verb>
-  <DoBillsRoboticMachiningTable.gerund>trabalhando em</DoBillsRoboticMachiningTable.gerund>
+    <DoBillsRoboticMachiningTable.label>trabalhar na mesa de usinagem robótica</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.verb>usinar</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>usinando em</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

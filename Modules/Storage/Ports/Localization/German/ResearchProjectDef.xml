@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StorageIO.label>Thornsworths holographische Speicherung</PRF_StorageIO.label>
-  <PRF_StorageIO.description>Der Holographam-Künstler Thornsworth schuf über Jahre Meisterwerke, obwohl er allmählich blind wurde. Als die holographische Datenspeicherung perfektioniert wurde, war er maßgeblich an der Entwicklung holographischer Gegenstandspeicher beteiligt.\nGegenstände können in einer digitalen Lagereinheit gespeichert werden, die drahtlos senden und empfangen kann, um jeden E/A-Port auf der Karte zu erreichen.\n\nDu wirst Thornsworth vermissen.</PRF_StorageIO.description>
+  <PRF_StorageIO.label>Thornsworths holografische Lagerung</PRF_StorageIO.label>
+  <PRF_StorageIO.description>Der Hologrammkünstler Thornsworth schuf viele Jahre lang Meisterwerke, obwohl er allmählich erblindete. Als die holografische Datenspeicherung ausgereift war, half er maßgeblich dabei, daraus eine holografische Lagerung von Gegenständen zu entwickeln.\nGegenstände werden in einem Digitallager aufbewahrt, das sie drahtlos mit jedem E/A-Port auf der Karte austauscht.\n\nWir werden dich vermissen, Thornsworth.</PRF_StorageIO.description>
 
-  <PRF_StorageIO_II.label>verbessertes kabelloses Lager</PRF_StorageIO_II.label>
-  <PRF_StorageIO_II.description>Fortschritte im kabellosen Lager.\nErmöglicht den Bau von E/A‑Schieben (und bald mehr).</PRF_StorageIO_II.description>
+  <PRF_StorageIO_II.label>Verbesserte drahtlose Lagerung</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Fortschritte bei der drahtlosen Lagerung.\nErmöglicht den Bau von fortgeschrittenen E/A-Ports, E/A-Schiebern und Archivlagern.</PRF_StorageIO_II.description>
 </LanguageData>

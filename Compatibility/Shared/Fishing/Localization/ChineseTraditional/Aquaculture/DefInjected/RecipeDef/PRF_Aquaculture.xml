@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Make_PRF_FishFood.label>製作魚飼料</Make_PRF_FishFood.label>
-  <Make_PRF_FishFood.description>混合生肉及植物製作魚飼料。</Make_PRF_FishFood.description>
+  <Make_PRF_FishFood.description>用生肉和植物製作魚飼料。</Make_PRF_FishFood.description>
   <Make_PRF_FishFood.jobString>正在製作魚飼料。</Make_PRF_FishFood.jobString>
   <PRF_FreshwaterFish.label>養殖淡水魚</PRF_FreshwaterFish.label>
   <PRF_FreshwaterFish.description>開始養殖淡水魚。</PRF_FreshwaterFish.description>

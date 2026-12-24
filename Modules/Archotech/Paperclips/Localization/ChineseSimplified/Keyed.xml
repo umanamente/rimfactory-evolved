@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PaperclipFuelConsumption>燃料消耗：{0} EMC/秒</PaperclipFuelConsumption>
+  <PaperclipFuelConsumption>燃料消耗：每秒 {0} EMC</PaperclipFuelConsumption>
   <PaperclipProductionPerSecond>EMC 产量：{0} EMC/秒</PaperclipProductionPerSecond>
-  <PaperclipGeneratorEfficiency>发电效率： {0}%/{1}%</PaperclipGeneratorEfficiency>
-  <PaperclipsRunOutIn>EMC 耗尽时间：{0}</PaperclipsRunOutIn>
+  <PaperclipGeneratorEfficiency>发电效率：{0}%/{1}%</PaperclipGeneratorEfficiency>
+  <PaperclipsRunOutIn>EMC 耗尽还需：{0}</PaperclipsRunOutIn>
   <SetPaperclipConsumptionPerSecond>调整 EMC 消耗</SetPaperclipConsumptionPerSecond>
   <SetPaperclipProductionPerSecond>调整 EMC 产量</SetPaperclipProductionPerSecond>
   <SetPaperclipConsumptionPerSecond_Desc>更改每秒消耗的 EMC 数量。</SetPaperclipConsumptionPerSecond_Desc>

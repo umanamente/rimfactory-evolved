@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonLogistics.label>depositi mobili</RFE_WagonLogistics.label>
-  <RFE_WagonLogistics.description>Costruisci un deposito a ruote che selezioni i materiali per la costruzione vicina. I coloni lo riempiranno e tu deciderai dove parcheggiarlo.</RFE_WagonLogistics.description>
-  <RFE_WagonNetwork.label>wagon di costruzione in rete</RFE_WagonNetwork.label>
-  <RFE_WagonNetwork.description>Collega i wagon di costruzione a più depositi digitali e coordina le consegne di materiale su tutta la mappa.</RFE_WagonNetwork.description>
-  <RFE_WagonUpgrades.label>modernizzazione dei wagon</RFE_WagonUpgrades.label>
-  <RFE_WagonUpgrades.description>Installa singoli wagon con letti cargo migliorati, sterzature, motori, ricevitori e telaio articolato.</RFE_WagonUpgrades.description>
+  <RFE_WagonLogistics.description>Costruisci un deposito mobile che sceglie i materiali per i cantieri vicini. I coloni lo riempiono e tu decidi dove parcheggiarlo.</RFE_WagonLogistics.description>
+  <RFE_WagonNetwork.label>carri in rete</RFE_WagonNetwork.label>
+  <RFE_WagonNetwork.description>Collega i carri a più depositi digitali e fagli rifornire i cantieri di tutta la mappa.</RFE_WagonNetwork.description>
+  <RFE_WagonUpgrades.label>Modernizzazione dei carri</RFE_WagonUpgrades.label>
+  <RFE_WagonUpgrades.description>Dota i singoli carri di vani più grandi, sterzo, motori, ricevitori e telai snodati.</RFE_WagonUpgrades.description>
 </LanguageData>

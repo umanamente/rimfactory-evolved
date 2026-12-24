@@ -48,7 +48,7 @@ Make a robotic arm and a small machine frame first. They appear in the cost of m
 ## Related devices
 
 - [Basic assembler](../Industry/PRF_PartAssembler.md)
-- [S.A.L assembler Mk.II](SAL/PRF_AutoCrafter.md)
+- [S.A.L. assembler Mk.II](SAL/PRF_AutoCrafter.md)
 - [Factory research terminal](../Research/PRF_ResearchTerminal.md)
 - [How production machines work](README.md)
 

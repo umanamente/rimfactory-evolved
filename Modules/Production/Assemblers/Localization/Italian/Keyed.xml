@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>Aggiungi gli ordini nell’ordine desiderato, seleziona la casella di uscita, fornisci gli ingredienti e collega l’alimentazione. Apprendi le ricette dei banchi da lavoro vicini con un database portatile, quindi installalo entro la portata dati dell’assemblatore.\n\nLivello abilità: 10. Arte: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>Questo assemblatore migliora la velocità e la qualità con la pratica. Il bonus di velocità diminuisce durante i periodi di inattività. Aggiungi gli ordini nell’ordine desiderato, seleziona la casella di uscita, fornisci gli ingredienti e collega l’alimentazione. Usa un database portatile per apprendere le ricette e condividerle con l’assemblatore.\n\nLivello abilità: 20. Arte: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>Ordine attuale: {0} ({1} lavoro rimasto)</SAL3_BillReport>
-  <SAL3_Products>Prodotti in attesa di posizionamento: {0}/{1}</SAL3_Products>
+  <PRF_TypeOneAssembler_I_HelpText>Aggiungi gli ordini nella sequenza voluta, scegli la cella di uscita, fornisci gli ingredienti e collega la corrente. Impara le ricette dei banchi vicini con un database portatile di ricette, poi mettilo nell'area dati dell'assemblatore.\n\nLivello di abilità: {baseSkill}. Arte: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Questo assemblatore diventa più veloce e migliore con la pratica. Quando è fermo il bonus di velocità cala. Aggiungi ordini, scegli la cella di uscita, fornisci gli ingredienti e collega la corrente. Con un database portatile impari le ricette e le trasferisci all'assemblatore.\n\nLivello di abilità: {baseSkill}. Arte: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Ordine attuale: {0} (lavoro rimanente: {1})</SAL3_BillReport>
+  <SAL3_Products>Prodotti in attesa di uscita: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Nessuna ricetta trovata.</SALMessage_NoRecipes>
   <SAL_Name>una macchina</SAL_Name>
-  <SALInspect_RecipeReport>Ricetta attuale: {0}\n Lavoro rimasto: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>Alcuni ordini sono stati eliminati perché l'assemblatore intelligente non può più produrli.</SAL3Alert_SomeBillsRemoved>
+  <SALInspect_RecipeReport>Ricetta attuale: {0}\nLavoro rimanente: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Alcuni ordini sono stati eliminati perché l'assemblatore non può più eseguirli.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>Ordini</SAL3_BillsTabLabel>
-  <SALToggleForbidden>Permetti uso proibito</SALToggleForbidden>
-  <SALToggleForbidden_Desc>Consenti o non consentire all'auto-assemblatore di prendere oggetti proibiti. Se spuntato, consente.</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>Velocità di produzione per la ricetta corrente ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden>Permetti oggetti vietati</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Permette all'assemblatore di prendere oggetti vietati. Spuntato significa permesso.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Velocità per la ricetta attuale ({0}): {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>Riepilogo</RFE.Quantum.Command>
-  <RFE.Quantum.Description>Visualizza gli oggetti leggendari e di capolavoro prodotti da tutti i principali assemblatori quantici su questa mappa e gestisci le notifiche.</RFE.Quantum.Description>
-  <RFE.Quantum.Title>Assemblatori quantici</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>Leggendario ×{0}</RFE.Quantum.LegendaryCount>
-  <RFE.Quantum.MasterworkCount>Capolavoro ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>Assemblatori quantici su questa mappa\n\nDa ultimo visualizzato\nLeggendario ×{0}\nCapolavoro ×{1}\n\nClicca per aprire il riepilogo.</RFE.Quantum.Tooltip>
-  <RFE.Quantum.Recent>Da ultimo visualizzato</RFE.Quantum.Recent>
-  <RFE.Quantum.Lifetime>Tutto il tempo</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Description>Mostra gli oggetti leggendari e i capolavori di tutti gli assemblatori quantistici (Prime) su questa mappa. Qui si regolano anche le notifiche.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Assemblatori quantistici</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Leggendari ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Capolavori ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Assemblatori quantistici su questa mappa\n\nDall'ultima visita\nLeggendari ×{0}\nCapolavori ×{1}\n\nClicca per aprire il riepilogo.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Dall'ultima visita</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>In totale</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>Oggetto</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>leggendario</RFE.Quantum.Legendary>
-  <RFE.Quantum.Masterwork>capolavoro</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Legendary>Leggendari</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Capolavori</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>Totale</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>Gli assemblatori non hanno ancora prodotto un oggetto leggendario o di capolavoro.</RFE.Quantum.Empty>
+  <RFE.Quantum.Empty>Gli assemblatori non hanno ancora prodotto oggetti leggendari o capolavori.</RFE.Quantum.Empty>
   <RFE.Quantum.NoNew>Nessun nuovo oggetto dall'ultima visita.</RFE.Quantum.NoNew>
-  <RFE.Quantum.Show>Mostra riepilogo a destra</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>Chiudere il riepilogo nasconde l’avviso per 5 secondi di tempo reale. Ritorna solo se ci sono nuovi oggetti. Questa impostazione si applica a tutte le mappe in questo salvataggio. I totali di produzione sono sempre disponibili all’assemblatore.</RFE.Quantum.ShowTip>
+  <RFE.Quantum.Show>Mostra il riepilogo a destra</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Dopo la chiusura del riepilogo la riga scompare per 5 secondi reali. Ricompare solo quando si aggiungono nuovi oggetti. L'impostazione vale per tutte le mappe di questo salvataggio. I totali si trovano sempre sull'assemblatore.</RFE.Quantum.ShowTip>
 </LanguageData>

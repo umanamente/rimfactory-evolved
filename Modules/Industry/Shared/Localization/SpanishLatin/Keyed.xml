@@ -6,14 +6,14 @@
   <RFE_RefineryButton>Refinería</RFE_RefineryButton>
   <RFE_PartsButton>Piezas</RFE_PartsButton>
   <RFE_PartArm>Brazo robótico</RFE_PartArm>
-  <RFE_PartFrameSmall>Marco pequeño</RFE_PartFrameSmall>
-  <RFE_PartFrameMedium>Marco medio</RFE_PartFrameMedium>
-  <RFE_PartFrameLarge>Marco grande</RFE_PartFrameLarge>
-  <RFE_RotorLights>Luces del triturador</RFE_RotorLights>
-  <RFE_RotorLightsDesc>Elige un color de luz para cada estado de este triturador.</RFE_RotorLightsDesc>
+  <RFE_PartFrameSmall>Armazón pequeño</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Armazón mediano</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Armazón grande</RFE_PartFrameLarge>
+  <RFE_RotorLights>Iluminación</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Elige un color para cada estado de este triturador.</RFE_RotorLightsDesc>
   <RFE_LightWorking>Trabajando</RFE_LightWorking>
   <RFE_LightWaiting>Inactivo</RFE_LightWaiting>
-  <RFE_LightFault>Fallo</RFE_LightFault>
+  <RFE_LightFault>Avería</RFE_LightFault>
   <RFE_RotorAmber>Ámbar</RFE_RotorAmber>
   <RFE_RotorIce>Turquesa</RFE_RotorIce>
   <RFE_RotorRed>Rojo</RFE_RotorRed>
@@ -21,11 +21,11 @@
   <RFE_RecycleApparel>Ropa</RFE_RecycleApparel>
   <RFE_RecycleWeapon>Armas</RFE_RecycleWeapon>
   <RFE_RecycleWaste>Chatarra</RFE_RecycleWaste>
-  <RFE_RecycleMech>Mechas</RFE_RecycleMech>
-  <RFE_RecycleChunks>Fragmentos</RFE_RecycleChunks>
+  <RFE_RecycleMech>Mecanoides</RFE_RecycleMech>
+  <RFE_RecycleChunks>Trozos</RFE_RecycleChunks>
   <RFE_PrintSmall>Pequeña</RFE_PrintSmall>
-  <RFE_PrintLarge>Mediana</RFE_PrintLarge>
-  <RFE_PrintGrand>Grande</RFE_PrintGrand>
+  <RFE_PrintLarge>Grande</RFE_PrintLarge>
+  <RFE_PrintGrand>Enorme</RFE_PrintGrand>
   <RFE_MachineIdle>Listo</RFE_MachineIdle>
-  <RFE_MachineFault>Fallo</RFE_MachineFault>
+  <RFE_MachineFault>Avería</RFE_MachineFault>
 </LanguageData>

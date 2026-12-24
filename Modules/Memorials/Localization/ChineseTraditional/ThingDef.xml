@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_SteleAncientConveyor.label>古代輸送帶</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>一座形似古代輸送帶的石碑，輸送帶在底部轉彎。</RFE_SteleAncientConveyor.description>
+  <RFE_SteleAncientConveyor.description>形似古代輸送帶的石碑，底部有一處彎道。</RFE_SteleAncientConveyor.description>
 
   <RFE_StelePegasusWing.label>飛馬之翼</RFE_StelePegasusWing.label>
-  <RFE_StelePegasusWing.description>一座雄偉的石碑，浮雕描繪了飛馬騰空的瞬間。石碑頂部沿著翅膀的輪廓雕成。</RFE_StelePegasusWing.description>
+  <RFE_StelePegasusWing.description>描繪飛馬騰飛的宏偉石碑。石板的上緣沿著翅膀的輪廓延伸。</RFE_StelePegasusWing.description>
 
   <RFE_SteleSplitter.label>分流器</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>一座形似輸送帶岔口的石碑。兩條支線從分流器機殼上方向兩側展開。</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>形似輸送帶岔口的石碑。兩條輸送帶在分流器外殼上方分開。</RFE_SteleSplitter.description>
 </LanguageData>

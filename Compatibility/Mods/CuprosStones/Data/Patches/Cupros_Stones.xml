@@ -31,7 +31,7 @@
 							<!-- Translators: Label for a recipe that mines claystone, shown in the build menu or bills. -->
 							<label>mine claystone</label>
 							<!-- Translators: Recipe description detailing the extraction of claystone. -->
-							<description>Mining claystone.</description>
+							<description>Mine claystone.</description>
 							<!-- Translators: Job string shown while a pawn is mining claystone. -->
 							<jobString>Mining claystone.</jobString>
 							<products>
@@ -43,7 +43,7 @@
 							<!-- Translators: Label for a recipe that lets the player mine andesite in the build menu or bill list. -->
 							<label>mine andesite</label>
 							<!-- Translators: Description shown on the recipe card explaining the action of mining andesite. -->
-							<description>Mining andesite.</description>
+							<description>Mine andesite.</description>
 							<!-- Translators: Job string displayed while a pawn is actively mining andesite. -->
 							<jobString>Mining andesite.</jobString>
 							<products>
@@ -55,7 +55,7 @@
 							<!-- Translators: Label for a recipe enabling extraction of syenite stone blocks. -->
 							<label>mine syenite</label>
 							<!-- Translators: Description clarifying that the recipe mines syenite from the environment. -->
-							<description>Mining syenite.</description>
+							<description>Mine syenite.</description>
 							<!-- Translators: Job string shown during the act of mining syenite. -->
 							<jobString>Mining syenite.</jobString>
 							<products>
@@ -67,7 +67,7 @@
 							<!-- Translators: Label for a recipe that mines gneiss, used in build menus and bill lists. -->
 							<label>mine gneiss</label>
 							<!-- Translators: Recipe description indicating how to mine gneiss. -->
-							<description>Mining gneiss.</description>
+							<description>Mine gneiss.</description>
 							<!-- Translators: Job string shown while a pawn is extracting gneiss. -->
 							<jobString>Mining gneiss.</jobString>
 							<products>
@@ -79,7 +79,7 @@
 							<!-- Translators: Label for a recipe to mine quartzite, shown in menus and bill lists. -->
 							<label>mine quartzite</label>
 							<!-- Translators: Recipe description detailing the extraction of quartzite. -->
-							<description>Mining quartzite.</description>
+							<description>Mine quartzite.</description>
 							<!-- Translators: Job string shown while a pawn is mining quartzite. -->
 							<jobString>Mining quartzite.</jobString>
 							<products>
@@ -91,7 +91,7 @@
 							<!-- Translators: Label for a mining recipe that allows players to extract schist from the ground. -->
 							<label>mine schist</label>
 							<!-- Translators: Short description shown in the recipe card explaining the action of extracting schist. -->
-							<description>Mining schist.</description>
+							<description>Mine schist.</description>
 							<!-- Translators: On‑the‑fly job string displayed while a pawn is performing the schist mining task. -->
 							<jobString>Mining schist.</jobString>
 							<products>
@@ -103,7 +103,7 @@
 							<!-- Translators: Label for a recipe that mines gabbro, used in the build menu and bill list. -->
 							<label>mine gabbro</label>
 							<!-- Translators: Description explaining how to mine gabbro on the recipe card. -->
-							<description>Mining gabbro.</description>
+							<description>Mine gabbro.</description>
 							<!-- Translators: Job string displayed during the mining of gabbro by a pawn. -->
 							<jobString>Mining gabbro.</jobString>
 							<products>
@@ -115,7 +115,7 @@
 							<!-- Translators: Label for a recipe to mine diorite, appearing in menus and bills. -->
 							<label>mine diorite</label>
 							<!-- Translators: Description on the recipe card explaining diorite mining. -->
-							<description>Mining diorite.</description>
+							<description>Mine diorite.</description>
 							<!-- Translators: Job string displayed during the mining of diorite by a pawn. -->
 							<jobString>Mining diorite.</jobString>
 							<products>
@@ -127,7 +127,7 @@
 							<!-- Translators: Label for a recipe to mine dunite, appearing in the build menu or bills. -->
 							<label>mine dunite</label>
 							<!-- Translators: Recipe description indicating the process of extracting dunite. -->
-							<description>Mining dunite.</description>
+							<description>Mine dunite.</description>
 							<!-- Translators: Ongoing job text shown when a pawn mines dunite. -->
 							<jobString>Mining dunite.</jobString>
 							<products>
@@ -139,7 +139,7 @@
 							<!-- Translators: Label for a recipe that mines pegmatite, visible in the build menu or bills. -->
 							<label>mine pegmatite</label>
 							<!-- Translators: Description on the recipe card explaining pegmatite mining. -->
-							<description>Mining pegmatite.</description>
+							<description>Mine pegmatite.</description>
 							<!-- Translators: Job string displayed during the mining of pegmatite by a pawn. -->
 							<jobString>Mining pegmatite.</jobString>
 							<products>

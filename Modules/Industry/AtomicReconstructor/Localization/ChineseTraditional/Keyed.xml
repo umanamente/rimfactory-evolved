@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-  <AtomicReconstructorProgress>轉換進度: {0}</AtomicReconstructorProgress>
-  <PRFAtomicReconstructionTab>設置</PRFAtomicReconstructionTab>
-  <AtomicReconstructionTab_NowProducing>生產:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructorProgress>重建進度：{0}</AtomicReconstructorProgress>
+  <PRFAtomicReconstructionTab>設定</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>正在生產：</AtomicReconstructionTab_NowProducing>
   <AtomicReconstructionTab_PaperclipCost>EMC 成本：</AtomicReconstructionTab_PaperclipCost>
-  <AtomicReconstructionTab_ConsumptionPerSecond>每秒消耗:</AtomicReconstructionTab_ConsumptionPerSecond>
-  <AtomicReconstructionTab_Progress>進度:</AtomicReconstructionTab_Progress>
-  <AtomicReconstructionTab_Speed>速度倍率：{0}（EMC 消耗：{1} 倍）</AtomicReconstructionTab_Speed></LanguageData>
+  <AtomicReconstructionTab_ConsumptionPerSecond>每秒消耗 EMC：</AtomicReconstructionTab_ConsumptionPerSecond>
+  <AtomicReconstructionTab_Progress>進度：</AtomicReconstructionTab_Progress>
+  <AtomicReconstructionTab_Speed>速度倍率：{0}（EMC 消耗係數：×{1}）</AtomicReconstructionTab_Speed></LanguageData>

@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>Adicione as tarefas em ordem, escolha a saída, forneça ingredientes e energia. Aprenda receitas de bancadas próximas com um banco de dados portátil e instale-o no alcance da montadora.\n\nHabilidade: 10. Arte: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>A montadora melhora a velocidade e qualidade com a prática. O bônus de velocidade decai durante a inatividade. Adicione tarefas, escolha a saída, forneça materiais e energia. Aprenda e compartilhe receitas com um banco de dados portátil.\n\nHabilidade: 20. Arte: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>Tarefa atual: {0} ({1} trabalho restante)</SAL3_BillReport>
-  <SAL3_Products>Produtos aguardando colocação: {0}/{1}</SAL3_Products>
+  <PRF_TypeOneAssembler_I_HelpText>Adicione as tarefas na ordem desejada, escolha a célula de saída, forneça os ingredientes e ligue a energia. Aprenda as receitas das bancadas próximas com um banco de dados de receitas portátil e depois coloque-o na área de dados do montador.\n\nNível de habilidade: {baseSkill}. Arte: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Este montador fica mais rápido e melhor com a prática. Quando está parado, o bônus de velocidade diminui. Adicione tarefas, escolha a célula de saída, forneça os ingredientes e ligue a energia. Com um banco de dados portátil você aprende as receitas e as transfere para o montador.\n\nNível de habilidade: {baseSkill}. Arte: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Tarefa atual: {0} (trabalho restante: {1})</SAL3_BillReport>
+  <SAL3_Products>Produtos aguardando saída: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Nenhuma receita encontrada.</SALMessage_NoRecipes>
   <SAL_Name>uma máquina</SAL_Name>
   <SALInspect_RecipeReport>Receita atual: {0}\nTrabalho restante: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>Algumas contas foram excluídas porque o montador inteligente não pode mais fazê-las.</SAL3Alert_SomeBillsRemoved>
+  <SAL3Alert_SomeBillsRemoved>Algumas tarefas foram removidas porque o montador não pode mais fazê-las.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>Tarefas</SAL3_BillsTabLabel>
-  <SALToggleForbidden>Permitir o uso proibido</SALToggleForbidden>
-  <SALToggleForbidden_Desc>Permitir/proibir que o montador automático pegue itens proibidos. Assinalar significa permitir.</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>Velocidade de produção para a receita atual ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden>Permitir itens proibidos</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Permite que o montador pegue itens proibidos. Marcado significa permitido.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Velocidade da receita atual ({0}): {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>Resumo</RFE.Quantum.Command>
-  <RFE.Quantum.Description>Veja itens lendários e obras-primas produzidos por todas as montadoras quânticas prime neste mapa e gerencie as notificações.</RFE.Quantum.Description>
-  <RFE.Quantum.Title>Montadoras quânticas</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>Lendário ×{0}</RFE.Quantum.LegendaryCount>
-  <RFE.Quantum.MasterworkCount>Obra-prima ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>Montadoras quânticas neste mapa\n\nDesde a última visualização\nLendário ×{0}\nObra-prima ×{1}\n\nClique para abrir o resumo.</RFE.Quantum.Tooltip>
-  <RFE.Quantum.Recent>Desde a última visualização</RFE.Quantum.Recent>
-  <RFE.Quantum.Lifetime>Desde o início</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Description>Mostra os itens lendários e as obras-primas de todos os montadores quânticos (Prime) deste mapa. Os avisos também são ajustados aqui.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Montadores quânticos</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Lendários ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Obras-primas ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Montadores quânticos deste mapa\n\nDesde a última visita\nLendários ×{0}\nObras-primas ×{1}\n\nClique para abrir o resumo.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Desde a última visita</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>No total</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>Item</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>Lendário</RFE.Quantum.Legendary>
-  <RFE.Quantum.Masterwork>Obra-prima</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Legendary>Lendários</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Obras-primas</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>Total</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>As montadoras ainda não produziram itens lendários nem obras-primas.</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>Nenhum item novo desde a última visita.</RFE.Quantum.NoNew>
-  <RFE.Quantum.Show>Mostrar resumo à direita</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>Fechar o resumo oculta o alerta por 5 segundos reais. Ele volta apenas se houver novos itens. O ajuste se aplica a todos os mapas deste salvamento. Os totais sempre podem ser consultados na montadora.</RFE.Quantum.ShowTip>
+  <RFE.Quantum.Empty>Os montadores ainda não produziram itens lendários nem obras-primas.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Não há itens novos desde a última visita.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>Mostrar o resumo à direita</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>Ao fechar o resumo, a linha desaparece por 5 segundos reais. Ela só volta quando surgem itens novos. O ajuste vale para todos os mapas deste jogo. Os totais sempre podem ser vistos no montador.</RFE.Quantum.ShowTip>
 </LanguageData>

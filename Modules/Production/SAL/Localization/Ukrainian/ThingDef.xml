@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALAutoMinerI.label>Автоматизований копальник S.A.L</PRF_SALAutoMinerI.label>
-  <PRF_SALAutoMinerI.description>Змінений виробник, здатний виконувати високорівневі копальні операції; найкорисніший перед глибоким ядром копальника.</PRF_SALAutoMinerI.description>
-  <PRF_AutoCrafter.label>Складальний автомат S.A.L Mk.II</PRF_AutoCrafter.label>
-  <PRF_AutoCrafter.description>Mark II авто-складальник є основою Проекту S.A.L, компактна, але потужна будівля, здатна автономно виготовляти рецепти. Хоча він більш розвинений за базову модель із рівнем майстерності {craftingSkill}, будь-яке мистецтво, створене цим пристроєм, залишається досить простим.</PRF_AutoCrafter.description>
-  <PRF_AutoCrafterSimple.label>Складальний автомат S.A.L Mk.I</PRF_AutoCrafterSimple.label>
-  <PRF_AutoCrafterSimple.description>Складальний автомат S.A.L. першого покоління. Навичка ремесла: {craftingSkill}; інші навички залежать від завдання. Розмістіть його стрілкою до точки взаємодії з верстатом.</PRF_AutoCrafterSimple.description>
-  <PRF_GodlyCrafter.label>Складальний автомат S.A.L головний</PRF_GodlyCrafter.label>
-  <PRF_GodlyCrafter.description>Пристрій, від якого навіть архотеки підвели б брови, божественний складальний автомат S.A.L працює настільки швидко, що це суперечить здоровому глузду. Ідеальний для масового виробництва якісних предметів; напевно, він коштує стільки ж, скільки вся решта вашої колонії разом. Може спопелити всесвіт. А може, й ні.\nМабуть, це перший крок до божевілля?!#...</PRF_GodlyCrafter.description>
-  <PRF_OverclockedAutoAssembler.label>Розгінений складальний автомат S.A.L</PRF_OverclockedAutoAssembler.label>
-  <PRF_OverclockedAutoAssembler.description>Складальний автомат, перероблений заради швидкості коштом якості. Будь-який дурень у колонії впорався б краще, але ця машина працює з шаленою швидкістю і ніколи не робить перерв.</PRF_OverclockedAutoAssembler.description>
-  <PRF_OverclockedAutoAssemblerII.label>Розгінений складальний автомат S.A.L Mk.II</PRF_OverclockedAutoAssemblerII.label>
-  <PRF_OverclockedAutoAssemblerII.description>Удосконалений розігнаний складальний автомат, поруч із яким виробничі лінії Генрі Форда блякнуть. Якість сміховинна, зате він виконує роботу цілої команди тупаків.\n«Тож він робить тебе розумнішим?» «Ні, дурним — але швидше».</PRF_OverclockedAutoAssemblerII.description>
-  <PRF_SALAutoCooker.label>Автоматизований кухар S.A.L</PRF_SALAutoCooker.label>
-  <PRF_SALAutoCooker.description>Складальний автомат S.A.L, призначений для приготування їжі. Його навичка кулінарії дорівнює {cookingSkill} і вища, ніж у звичайних складальних автоматів S.A.L Mk.I та Mk.II. Працює з тією ж швидкістю, що й Mk.I, і повільніше за Mk.II.</PRF_SALAutoCooker.description>
-  <PRF_TheArtMachine.label>Машина мистецтва S.A.L Mk.I</PRF_TheArtMachine.label>
-  <PRF_TheArtMachine.description>Спеціально створений складальний автомат, що використовує евристичні алгоритми для виготовлення мистецьких творів середньої якості з темпом, недосяжним для людини: мистецтво ллється з нього, наче вода з пожежного рукава.</PRF_TheArtMachine.description>
-  <PRF_TheArtMaster.label>Машина мистецтва S.A.L Mk.II</PRF_TheArtMaster.label>
-  <PRF_TheArtMaster.description>Високорозвинений авто-складальник, що використовує базу даних кількох тисяч років художнього вираження для створення майстерного мистецтва з надзвичайною швидкістю – вулканічний вибух творчості!</PRF_TheArtMaster.description>
+  <PRF_SALAutoMinerI.label>гірник S.A.L.</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Складальник, перероблений для складного видобутку. Корисний насамперед перед буровою установкою.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>складальник S.A.L. Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>Складальник Mk.II — основа S.A.L., невелика, але вправна споруда, яка сама виконує рецепти. З навичкою ремесла {craftingSkill} він перевершує базову модель, але його мистецтво лишається дуже простим.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>складальник S.A.L. Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>Складальник S.A.L. першого покоління. Навичка ремесла: {craftingSkill}. Інші навички залежать від завдання. Спрямуйте стрілку на робочу клітинку верстата.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>найвищий майстер S.A.L.</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Пристрій, який здивував би навіть архотехів. Працює так швидко, що це не вкладається в голові. Чудово підходить для масового виробництва якісних речей і коштує, мабуть, стільки, скільки решта колонії. Міг би спопелити всесвіт. А може, й ні.\nЧи це перший крок до божевілля!?#…</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>розігнаний складальник S.A.L.</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Складальник, у якому швидкість важливіша за якість. Будь-який дурень у колонії впорався б краще, але ця машина працює з шаленою швидкістю й ніколи не відпочиває.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>розігнаний складальник S.A.L. Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Передовий розігнаний складальник, поруч із яким конвеєри Генрі Форда виглядають жалюгідно. Якість нікудишня, зате він працює за цілу бригаду телепнів.\n«То він робить тебе розумнішим?» «Ні, дурним швидше».</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>кухар S.A.L.</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Складальник S.A.L., який спеціалізується на кулінарії. Його навичка кулінарії {cookingSkill} вища, ніж у звичайних моделей S.A.L. Mk.I і Mk.II. Працює зі швидкістю Mk.I і повільніше за Mk.II.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>мистецький автомат S.A.L. Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Особливий автомат, який творить мистецтво середньої якості за допомогою евристичних алгоритмів. Працює в темпі людини-художника, але ніколи не зупиняється: з нього ллється мистецтво, як вода з пожежного гідранта.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>мистецький автомат S.A.L. Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Найсучасніший автомат, який спирається на базу даних із тисячоліттями мистецтва й створює майстерні роботи. Працює в темпі людини-художника, але без жодної перерви: повільне виверження вулкана мистецтва!</PRF_TheArtMaster.description>
 </LanguageData>

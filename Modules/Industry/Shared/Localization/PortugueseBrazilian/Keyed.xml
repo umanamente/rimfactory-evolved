@@ -9,23 +9,23 @@
   <RFE_PartFrameSmall>Estrutura pequena</RFE_PartFrameSmall>
   <RFE_PartFrameMedium>Estrutura média</RFE_PartFrameMedium>
   <RFE_PartFrameLarge>Estrutura grande</RFE_PartFrameLarge>
-  <RFE_RotorLights>Luzes do triturador</RFE_RotorLights>
-  <RFE_RotorLightsDesc>Escolha a cor da luz para cada estado deste triturador.</RFE_RotorLightsDesc>
+  <RFE_RotorLights>Iluminação</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Escolha uma cor para cada estado deste triturador.</RFE_RotorLightsDesc>
   <RFE_LightWorking>Em operação</RFE_LightWorking>
   <RFE_LightWaiting>Ocioso</RFE_LightWaiting>
-  <RFE_LightFault>Avaria</RFE_LightFault>
+  <RFE_LightFault>Falha</RFE_LightFault>
   <RFE_RotorAmber>Âmbar</RFE_RotorAmber>
   <RFE_RotorIce>Turquesa</RFE_RotorIce>
   <RFE_RotorRed>Vermelho</RFE_RotorRed>
   <RFE_RotorOff>Desligado</RFE_RotorOff>
-  <RFE_RecycleApparel>Vestuário</RFE_RecycleApparel>
+  <RFE_RecycleApparel>Roupas</RFE_RecycleApparel>
   <RFE_RecycleWeapon>Armas</RFE_RecycleWeapon>
   <RFE_RecycleWaste>Sucata</RFE_RecycleWaste>
   <RFE_RecycleMech>Mecanoides</RFE_RecycleMech>
   <RFE_RecycleChunks>Pedaços</RFE_RecycleChunks>
   <RFE_PrintSmall>Pequeno</RFE_PrintSmall>
   <RFE_PrintLarge>Grande</RFE_PrintLarge>
-  <RFE_PrintGrand>Grandioso</RFE_PrintGrand>
+  <RFE_PrintGrand>Enorme</RFE_PrintGrand>
   <RFE_MachineIdle>Pronto</RFE_MachineIdle>
   <RFE_MachineFault>Falha</RFE_MachineFault>
 </LanguageData>

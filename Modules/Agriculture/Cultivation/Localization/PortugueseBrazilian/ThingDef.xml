@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_DroneCultivator_I.label>Drone Cultivador</PRF_DroneCultivator_I.label>
-    <PRF_DroneCultivator_I.description>Primeiro cultivador automatizado, utilizando drones simples para semear, regar e colher suas colheitas. É lento, mas ainda representa um bom primeiro passo para a agricultura automatizada.</PRF_DroneCultivator_I.description>
+    <PRF_DroneCultivator_I.label>cultivador com drones</PRF_DroneCultivator_I.label>
+    <PRF_DroneCultivator_I.description>O primeiro cultivador automático semeia e colhe com um drone simples. É lento, mas é um bom primeiro passo rumo à agricultura automatizada.</PRF_DroneCultivator_I.description>
 
-    <PRF_DroneCultivator_II.label>Drone Cultivador mkII</PRF_DroneCultivator_II.label>
-    <PRF_DroneCultivator_II.description>Cultivador automatizado MkII. Usando drones aprimorados para fazer seus trabalhos agrícolas, eles agora têm funções aprimoradas para oferecer. Eles transportarão para um estoque, E / S, engradado se estiver dentro do alcance.</PRF_DroneCultivator_II.description>
+    <PRF_DroneCultivator_II.label>cultivador com drones Mk.II</PRF_DroneCultivator_II.label>
+    <PRF_DroneCultivator_II.description>O cultivador automático Mk.II. Seus drones melhorados fazem o trabalho no campo de forma muito mais eficiente. Eles levam a colheita para uma zona de estoque, uma porta E/S ou um caixote ao alcance.</PRF_DroneCultivator_II.description>
 
-    <PRF_DroneCultivator_II_sun.label>Drone Cultivador mkII (lâmpada solar)</PRF_DroneCultivator_II_sun.label>
-    <PRF_DroneCultivator_II_sun.description>Cultivador automático Mk.II com drones aprimorados e lâmpada solar. Os drones levam a colheita para uma área de estoque, porta de E/S ou caixa dentro do alcance. Uma pesquisa específica aumenta a habilidade dos drones incluídos até o nível {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+    <PRF_DroneCultivator_II_sun.label>cultivador com drones Mk.II (lâmpada solar)</PRF_DroneCultivator_II_sun.label>
+    <PRF_DroneCultivator_II_sun.description>O cultivador automático Mk.II. Seus drones melhorados fazem o trabalho no campo de forma muito mais eficiente. Eles levam a colheita para uma zona de estoque, uma porta E/S ou um caixote ao alcance. Esta versão tem uma lâmpada solar embutida, e uma pesquisa especial aumenta a habilidade dos drones para {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
 
-    <PRF_DroneCultivator_III.label>Drone Cultivador mkIII</PRF_DroneCultivator_III.label>
-    <PRF_DroneCultivator_III.description>Cultivador automatizado MkIII. Usando drones aprimorados para fazer seus trabalhos agrícolas, eles agora têm funções aprimoradas para oferecer. Eles irão transportar para um estoque, E / S, engradado se estiver dentro do intervalo.</PRF_DroneCultivator_III.description>
+    <PRF_DroneCultivator_III.label>cultivador com drones Mk.III</PRF_DroneCultivator_III.label>
+    <PRF_DroneCultivator_III.description>O cultivador automático Mk.III. Drones extremamente avançados levam a sua agricultura a outro nível. Eles levam a colheita para uma zona de estoque, uma porta E/S ou um caixote ao alcance.</PRF_DroneCultivator_III.description>
 
-    <PRF_OldTypeCultivator_I.label>Cultivador de mecanitos</PRF_OldTypeCultivator_I.label>
-    <PRF_OldTypeCultivator_I.description>Este é um cultivador de alta tecnologia que abriga mecanistas trabalhadores, que semearão, colherão e manterão uma zona de cultivo ou instalação de hidroponia. Ele tem uma luz solar LED de espectro completo nas laterais. ele também será enviado para uma célula para processamento posterior.</PRF_OldTypeCultivator_I.description>
+    <PRF_OldTypeCultivator_I.label>nanocultivador</PRF_OldTypeCultivator_I.label>
+    <PRF_OldTypeCultivator_I.description>Outro tipo de cultivador de alta tecnologia, que usa mecanitas em vez de drones. Os mecanitas semeiam, colhem e cuidam de zonas de cultivo ou bacias de hidroponia. A colheita sai em uma célula de onde pode ser processada.</PRF_OldTypeCultivator_I.description>
 
-    <PRF_OldTypeCultivator_Sun.label>Cultivador de mecanitos (lâmpada solar)</PRF_OldTypeCultivator_Sun.label>
-    <PRF_OldTypeCultivator_Sun.description>Este é um cultivador de alta tecnologia que abriga mecanistas trabalhadores, que semearão, colherão e manterão uma zona de cultivo ou instalação de hidroponia. Ele tem uma luz solar LED de espectro completo nas laterais. ele também será enviado para uma célula para processamento posterior.</PRF_OldTypeCultivator_Sun.description>
+    <PRF_OldTypeCultivator_Sun.label>nanocultivador (lâmpada solar)</PRF_OldTypeCultivator_Sun.label>
+    <PRF_OldTypeCultivator_Sun.description>Outro tipo de cultivador de alta tecnologia, que usa mecanitas em vez de drones. Os mecanitas semeiam, colhem e cuidam de zonas de cultivo ou bacias de hidroponia. A colheita sai em uma célula de onde pode ser processada. Este modelo tem uma lâmpada solar embutida.</PRF_OldTypeCultivator_Sun.description>
     
-    <PRF_OldTypeCultivator_Xl.label>Cultivador Mechanites XL</PRF_OldTypeCultivator_Xl.label>
-    <PRF_OldTypeCultivator_Xl.description>Trata-se de um cultivador XL de alta tecnologia que aloja trabalhadores mecânicos, que semeiam, colhem e mantêm uma zona de cultivo ou instalação de hidroponia. Ele tem uma luz solar LED de espectro completo nas laterais. também será enviado para uma célula para processamento posterior.</PRF_OldTypeCultivator_Xl.description>
+    <PRF_OldTypeCultivator_Xl.label>nanocultivador Mk.II</PRF_OldTypeCultivator_Xl.label>
+    <PRF_OldTypeCultivator_Xl.description>Um cultivador XL muito avançado, que usa mecanitas em vez de drones. Os mecanitas semeiam, colhem e cuidam de zonas de cultivo ou bacias de hidroponia. A colheita sai em uma célula de onde pode ser processada.</PRF_OldTypeCultivator_Xl.description>
 
-    <PRF_Sprinkler_I.label>Sprinkler</PRF_Sprinkler_I.label>
-    <PRF_Sprinkler_I.description>Um edifício que rega plantas em um raio de expansão, aumentando seu crescimento em {growth} por rodada. Os efeitos são empilháveis</PRF_Sprinkler_I.description>
+    <PRF_Sprinkler_I.label>aspersor</PRF_Sprinkler_I.label>
+    <PRF_Sprinkler_I.description>Um pequeno aspersor que rega as plantas e adianta o crescimento delas em {growth} a cada passagem. Os efeitos de vários aspersores se somam!</PRF_Sprinkler_I.description>
 
-    <PRF_Sprinkler_II.label>Sprinkler mkII</PRF_Sprinkler_II.label>
-    <PRF_Sprinkler_II.description>Um aspersor atualizado usando IA avançada para estimular as necessidades de fertilizantes das plantas em cada aspersão, o que leva a uma taxa de crescimento melhorada. Aumentando seu crescimento em {growth} por rodada. Os efeitos são empilháveis</PRF_Sprinkler_II.description>
+    <PRF_Sprinkler_II.label>aspersor Mk.II</PRF_Sprinkler_II.label>
+    <PRF_Sprinkler_II.description>Um aspersor melhorado cuja IA avançada calcula e distribui o fertilizante de que cada planta precisa. As plantas adiantam o crescimento em {growth} a cada passagem. Os efeitos de vários aspersores se somam.</PRF_Sprinkler_II.description>
 </LanguageData>

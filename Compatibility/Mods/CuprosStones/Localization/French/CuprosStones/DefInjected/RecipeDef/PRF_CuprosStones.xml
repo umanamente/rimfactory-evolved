@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Excavate_Claystone.label>extraire de l’argilite</PRF_Excavate_Claystone.label>
-  <PRF_Excavate_Claystone.description>Extraction de l’argilite.</PRF_Excavate_Claystone.description>
-  <PRF_Excavate_Claystone.jobString>Extraction de l’argilite.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Claystone.label>extraire de l'argilite</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Extraction de l'argilite.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Extraction de l'argilite.</PRF_Excavate_Claystone.jobString>
   <PRF_Excavate_Diorite.label>extraire de la diorite</PRF_Excavate_Diorite.label>
   <PRF_Excavate_Diorite.description>Extraction de la diorite.</PRF_Excavate_Diorite.description>
   <PRF_Excavate_Diorite.jobString>Extraction de la diorite.</PRF_Excavate_Diorite.jobString>

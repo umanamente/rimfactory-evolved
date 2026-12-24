@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>huoltolennokkeiden asemisto</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>Asema, johon mahtuu enintään 20 lennokkia tavaroiden kuljettamiseen, siivoamiseen, kytkimien käyttämiseen ja tulipalojen sammuttamiseen. Kuluttaa runsaasti sähköä. Siirtokunta tarvitsee yleensä vain 1 tällaisen aseman.</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>rakennuslennokkeiden asemisto</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>Asema, johon mahtuu enintään 20 lennokkia louhintaan ja rakentamiseen. Kuluttaa runsaasti sähköä. Siirtokunta tarvitsee yleensä vain 1 tällaisen aseman.</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>Villikasvien kerääjä</GrowingDroneStation.label>
-  <GrowingDroneStation.description>Asema, johon mahtuu enintään 20 lennokkia puiden ja kasvien leikkaamiseen. Kuluttaa runsaasti sähköä. Siirtokunta tarvitsee yleensä vain 1 tällaisen aseman.</GrowingDroneStation.description>
-  <WarDroneStation.label>sotapomppauslennokkeiden asemisto</WarDroneStation.label>
-  <WarDroneStation.description>Asemisto, jossa on lennokkia valmiina auttamaan pelaajaa paniikkitilanteissa. Ne eivät voi taistella, mutta voivat sammuttaa tulipaloja, täyttää ampuja ja (päivitysten myötä) pelastaa tai vangita kaatuneita pelaajia.</WarDroneStation.description>
+  <CaretakerDroneStation.label>huoltolennokkien asema</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Asema enintään 20 lennokille, jotka kuljettavat tavaroita, siivoavat, käyttävät kytkimiä ja sammuttavat tulipaloja. Kuluttaa paljon virtaa. Yhdyskunnalle riittää yleensä yksi tällainen asema.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>rakennuslennokkien asema</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Asema enintään 20 lennokille, jotka rakentavat ja louhivat. Kuluttaa paljon virtaa. Yhdyskunnalle riittää yleensä yksi tällainen asema.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>luonnonkasvien kerääjä</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Asema enintään 20 lennokille, jotka kaatavat puita ja leikkaavat kasveja. Kuluttaa paljon virtaa. Yhdyskunnalle riittää yleensä yksi tällainen asema.</GrowingDroneStation.description>
+  <WarDroneStation.label>hätätilanteiden lennokkiasema</WarDroneStation.label>
+  <WarDroneStation.description>Asema täynnä lennokkeja, jotka auttavat yhdyskuntalaisia hätätilanteissa. Ne sammuttavat tulipaloja, täyttävät kranaatinheittimiä ja sopivien lisäosien kanssa pelastavat tai vangitsevat maahan kaatuneita. Ne eivät taistele.</WarDroneStation.description>
 </LanguageData>

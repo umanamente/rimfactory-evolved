@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CultivatorTools_AdjustDirection_Output>調整輸出方向</CultivatorTools_AdjustDirection_Output>
-  <CultivatorTools_AdjustDirection_Desc>點擊順時針旋轉。 目前的方向是: {0}</CultivatorTools_AdjustDirection_Desc>
-  <CultivatorTools_SeedsPleaseActiveDesc>注意：由於您正在使用SeedsPlease，耕地機將在其半徑範圍內搜索種子進行種植。</CultivatorTools_SeedsPleaseActiveDesc>
-  <CultivatorTools_SeedsPleaseInactiveDesc>因為mod SeedsPlease沒有被檢測到，所以不需要種子。</CultivatorTools_SeedsPleaseInactiveDesc>
+  <CultivatorTools_AdjustDirection_Desc>點擊可順時針旋轉。當前方向：{0}</CultivatorTools_AdjustDirection_Desc>
+  <CultivatorTools_SeedsPleaseActiveDesc>注意：你正在使用 SeedsPlease，因此栽培機會在其範圍（棕色區域）內尋找種子來播種。</CultivatorTools_SeedsPleaseActiveDesc>
+  <CultivatorTools_SeedsPleaseInactiveDesc>未檢測到 SeedsPlease 模組。此設備不需要種子。</CultivatorTools_SeedsPleaseInactiveDesc>
 
 
-  <PRF_DroneCultivator_II_sun_HelpText>如果給定能量，太陽燈耕種機將自動工作。他將在生長地區播種和收穫農作物，並將其帶入相鄰的房間。如果您還安裝了SeedsPlease mod，則耕種機需要將種子放在其旁邊進行播種。</PRF_DroneCultivator_II_sun_HelpText>
-  <PRF_Sprinkler_I_HelpText> 灑水器每輪隨機增加1小時的農作物和植物的生長。您可以通過選擇它來查看在哪個單元格中工作。</PRF_Sprinkler_I_HelpText>
-  <PRF_DroneCultivator_I_HelpText>第一代農業無人機可照料植物，但不會把收成搬離種植區。</PRF_DroneCultivator_I_HelpText>
-  <PRF_DroneCultivator_II_HelpText>第二代無人機栽培機照料作物、砍伐和搬運的速度更快。</PRF_DroneCultivator_II_HelpText>
-  <PRF_DroneCultivator_III_HelpText>第三代栽培機可容納更多無人機，農業技能更高。無人機可種植、砍伐、收割，並將收成搬到範圍內的儲存區。</PRF_DroneCultivator_III_HelpText>
-  <PRF_OldTypeCultivator_I_HelpText>奈米栽培機不需要無人機，作業速度加倍。能播種、修剪、收割和維護水耕盆，並將收成送到範圍內的儲存區。</PRF_OldTypeCultivator_I_HelpText>
-  <PRF_OldTypeCultivator_Sun_HelpText>奈米栽培機帶有太陽燈，不需要無人機，作業速度加倍。可播種、修剪、收割、維護水耕盆，並將收成送到範圍內的儲存區。</PRF_OldTypeCultivator_Sun_HelpText>
-  <PRF_OldTypeCultivator_Xl_HelpText>改良的第一代奈米栽培機，作業速度是前一代的五倍。</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>
+  <PRF_DroneCultivator_II_sun_HelpText>最初的無人機栽培機的改進版。第二代無人機栽培機照料作物更快，還能搬運和割除。此型號裝有太陽燈，作物在黑暗中也能生長。</PRF_DroneCultivator_II_sun_HelpText>
+  <PRF_Sprinkler_I_HelpText>灑水器從中心向外逐格澆水，每次使植物的生長進度增加 {growth}。選中灑水器即可看到它正在澆灌哪一格。</PRF_Sprinkler_I_HelpText>
+  <PRF_DroneCultivator_I_HelpText>第一代農業無人機，專門照料植物。它不會把收穫物搬到倉庫。</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>最初的無人機栽培機的改進版。第二代無人機栽培機照料作物更快，還能搬運和割除。</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>採用最新設計的第三代無人機栽培機。種植技能更高，無人機數量也比上一代多。它會割除、種植、收穫，如果範圍內有儲存區，還會把物品搬過去。</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_I_HelpText>採用極其複雜的奈米技術的尖端栽培機。與無人機栽培機不同，它不需要無人機，而是逐格照料自己的區域。它可以割除、種植和收穫植物，並照料水耕植物盆。收穫物會放到所選的輸出格。</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>採用極其複雜的奈米技術的尖端栽培機。與無人機栽培機不同，它不需要無人機，而是逐格照料自己的區域。它可以割除、種植和收穫植物，並照料水耕植物盆。收穫物會放到所選的輸出格。\n此型號還為植物配備了功能完整的太陽燈。</PRF_OldTypeCultivator_Sun_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>第一代奈米栽培機的先進版本。此型號覆蓋的區域大得多，工作速度約為上一代的四倍。</PRF_OldTypeCultivator_Xl_HelpText></LanguageData>

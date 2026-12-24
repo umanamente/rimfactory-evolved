@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Lighting_FloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。使用类似虫族发光灯的生物发光材料。</Lighting_FloorLampArrow_HelpText>
-  <Lighting_RedFloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。使用类似虫族发光灯的生物发光材料。</Lighting_RedFloorLampArrow_HelpText>
-  <Lighting_GreenFloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。使用类似虫族发光灯的生物发光材料。</Lighting_GreenFloorLampArrow_HelpText>
-  <Lighting_FloorLampX_HelpText>用于指示方向或装饰工厂的标志。使用类似虫族发光灯的生物发光材料。</Lighting_FloorLampX_HelpText></LanguageData>
+  <Lighting_FloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。它们所用的生物发光材料，与虫族制作发光物的材料同类。</Lighting_FloorLampArrow_HelpText>
+  <Lighting_RedFloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。它们所用的生物发光材料，与虫族制作发光物的材料同类。</Lighting_RedFloorLampArrow_HelpText>
+  <Lighting_GreenFloorLampArrow_HelpText>用于指示方向或装饰工厂的标志。它们所用的生物发光材料，与虫族制作发光物的材料同类。</Lighting_GreenFloorLampArrow_HelpText>
+  <Lighting_FloorLampX_HelpText>用于指示方向或装饰工厂的标志。它们所用的生物发光材料，与虫族制作发光物的材料同类。</Lighting_FloorLampX_HelpText></LanguageData>

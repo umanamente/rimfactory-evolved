@@ -3,26 +3,26 @@
   <RFE_MasonButton>Kivenleikkuri</RFE_MasonButton>
   <RFE_RecyclerButton>Murskain</RFE_RecyclerButton>
   <RFE_PrinterButton>3D-tulostin</RFE_PrinterButton>
-  <RFE_RefineryButton>Rafineria</RFE_RefineryButton>
+  <RFE_RefineryButton>Jalostamo</RFE_RefineryButton>
   <RFE_PartsButton>Osat</RFE_PartsButton>
-  <RFE_PartArm>Robotti-oleva</RFE_PartArm>
-  <RFE_PartFrameSmall>Pieni kehys</RFE_PartFrameSmall>
-  <RFE_PartFrameMedium>Keskikokoinen kehys</RFE_PartFrameMedium>
-  <RFE_PartFrameLarge>Suuri kehys</RFE_PartFrameLarge>
-  <RFE_RotorLights>Shredder-valot</RFE_RotorLights>
-  <RFE_RotorLightsDesc>Valitse valon väri jokaiselle shredderin tilalle.</RFE_RotorLightsDesc>
+  <RFE_PartArm>Robottivarsi</RFE_PartArm>
+  <RFE_PartFrameSmall>Pieni runko</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Keskikokoinen runko</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Suuri runko</RFE_PartFrameLarge>
+  <RFE_RotorLights>Valaistus</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Valitse tämän murskaimen jokaiselle tilalle väri.</RFE_RotorLightsDesc>
   <RFE_LightWorking>Toiminnassa</RFE_LightWorking>
   <RFE_LightWaiting>Odottaa</RFE_LightWaiting>
   <RFE_LightFault>Vika</RFE_LightFault>
-  <RFE_RotorAmber>Harmaa</RFE_RotorAmber>
+  <RFE_RotorAmber>Meripihka</RFE_RotorAmber>
   <RFE_RotorIce>Turkoosi</RFE_RotorIce>
   <RFE_RotorRed>Punainen</RFE_RotorRed>
   <RFE_RotorOff>Pois päältä</RFE_RotorOff>
-  <RFE_RecycleApparel>Vaatekappaleet</RFE_RecycleApparel>
+  <RFE_RecycleApparel>Vaatteet</RFE_RecycleApparel>
   <RFE_RecycleWeapon>Aseet</RFE_RecycleWeapon>
-  <RFE_RecycleWaste>Rasitteet</RFE_RecycleWaste>
-  <RFE_RecycleMech>Mechit</RFE_RecycleMech>
-  <RFE_RecycleChunks>Palat</RFE_RecycleChunks>
+  <RFE_RecycleWaste>Romu</RFE_RecycleWaste>
+  <RFE_RecycleMech>Mekanoidit</RFE_RecycleMech>
+  <RFE_RecycleChunks>Lohkareet</RFE_RecycleChunks>
   <RFE_PrintSmall>Pieni</RFE_PrintSmall>
   <RFE_PrintLarge>Suuri</RFE_PrintLarge>
   <RFE_PrintGrand>Valtava</RFE_PrintGrand>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Industrial.label>industriel</Industrial.label>
-  <Industrial.description>Structures et machines industrielles.</Industrial.description>
+  <Industrial.label>industrie</Industrial.label>
+  <Industrial.description>Convoyeurs, machines et autres bâtiments d'usine.</Industrial.description>
 </LanguageData>

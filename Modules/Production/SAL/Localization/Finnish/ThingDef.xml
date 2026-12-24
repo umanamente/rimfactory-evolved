@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALAutoMinerI.label>S.A.L-automaattikaivos</PRF_SALAutoMinerI.label>
-  <PRF_SALAutoMinerI.description>Muokattu valmistuskone, joka pystyy vaativaan louhintaan. Erityisen hyödyllinen syväporan edessä.</PRF_SALAutoMinerI.description>
-  <PRF_AutoCrafter.label>S.A.L-kokoonpanokone Mk.II</PRF_AutoCrafter.label>
-  <PRF_AutoCrafter.description>Toisen sukupolven automaattinen kokoonpanokone on Project S.A.L:n selkäranka: pieni mutta tehokas rakennus, joka pystyy toteuttamaan reseptejä itsenäisesti. Sen käsityötaito {craftingSkill} ylittää perusmallin taidot, mutta koneen tuottama taide on silti hyvin alkeellista.</PRF_AutoCrafter.description>
-  <PRF_AutoCrafterSimple.label>S.A.L-kokoonpanokone Mk.I</PRF_AutoCrafterSimple.label>
-  <PRF_AutoCrafterSimple.description>Ensimmäisen sukupolven S.A.L-kokoonpanokone. Käsityötaito: {craftingSkill}; muut taidot vaihtelevat tehtävän mukaan. Suuntaa sen nuoli työpöydän käyttöruutuun.</PRF_AutoCrafterSimple.description>
-  <PRF_GodlyCrafter.label>S.A.L-huippuvalmistuskone</PRF_GodlyCrafter.label>
-  <PRF_GodlyCrafter.description>Laite, joka saisi jopa arkotekit havahtumaan ja räpäyttämään silmiään: jumalallinen S.A.L-kokoonpanokone toimii niin nopeasti, että se uhmaa kaikkea järkeä. Se sopii täydellisesti laadukkaiden esineiden massatuotantoon ja on luultavasti yhtä arvokas kuin koko muu siirtokuntasi yhteensä. Saattaa polttaa maailmankaikkeuden tuhkaksi. Tai sitten ei.\nOlisiko tämä ensimmäinen askel hulluuteen?!#...</PRF_GodlyCrafter.description>
-  <PRF_OverclockedAutoAssembler.label>ylikellotettu S.A.L-kokoonpanokone</PRF_OverclockedAutoAssembler.label>
-  <PRF_OverclockedAutoAssembler.description>Kokoonpanokone, joka on muokattu painottamaan nopeutta laadun kustannuksella. Kuka tahansa tollo siirtokunnassasi osaisi tehdä parempaa jälkeä, mutta kone toimii järjettömällä nopeudella eikä pidä koskaan taukoja.</PRF_OverclockedAutoAssembler.description>
-  <PRF_OverclockedAutoAssemblerII.label>ylikellotettu S.A.L-kokoonpanokone Mk.II</PRF_OverclockedAutoAssemblerII.label>
-  <PRF_OverclockedAutoAssemblerII.description>Edistynyt ylikellotettu kokoonpanokone, joka saattaa Henry Fordin tuotantolinjat häpeään. Laatu on naurettavaa, mutta kone pystyy tekemään kokonaisen tollojoukon työn.\n“Tekeekö se siis sinusta älykkäämmän?” “Ei, se tekee sinusta tyhmän nopeammin.”</PRF_OverclockedAutoAssemblerII.description>
-  <PRF_SALAutoCooker.label>S.A.L-automaattikeitin</PRF_SALAutoCooker.label>
-  <PRF_SALAutoCooker.description>Ruoanlaittoon erikoistunut S.A.L-kokoonpanokone. Sen ruoanlaittotaito on {cookingSkill}, korkeampi kuin yleiskäyttöisillä S.A.L-malleilla Mk.I ja Mk.II. Se toimii yhtä nopeasti kuin Mk.I ja hitaammin kuin Mk.II.</PRF_SALAutoCooker.description>
-  <PRF_TheArtMachine.label>S.A.L-taidekone Mk.I</PRF_TheArtMachine.label>
-  <PRF_TheArtMachine.description>Erityisesti suunniteltu kokoonpanokone, joka tuottaa heuristisilla algoritmeilla keskinkertaista taidetta vauhdilla, johon yksikään ihminen ei pysty. Se suoltaa taidetta kuin paloletku vettä.</PRF_TheArtMachine.description>
-  <PRF_TheArtMaster.label>S.A.L-taidekone Mk.II</PRF_TheArtMaster.label>
-  <PRF_TheArtMaster.description>Erittäin kehittynyt automaattinen valmistuskone, joka käyttää useiden tuhansien vuosien taiteellisten saavutusten tietokantaa mestariteosten tuottamiseen järjettömällä tahdilla – suorastaan taiteen tulivuorenpurkaus!</PRF_TheArtMaster.description>
+  <PRF_SALAutoMinerI.label>S.A.L.-kaivaja</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Vaativaan louhintaan muunneltu kokoonpanokone. Hyödyllisin syvän poran edessä.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>S.A.L.-kokoonpanokone Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>Kokoonpanokone Mk.II on S.A.L.-sarjan selkäranka, pieni mutta kyvykäs rakennus, joka tekee reseptejä itsenäisesti. Sen käsityötaito on {craftingSkill}, enemmän kuin perusmallin, mutta sen taide on edelleen hyvin yksinkertaista.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>S.A.L.-kokoonpanokone Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>Ensimmäisen sukupolven S.A.L.-kokoonpanokone. Käsityötaito: {craftingSkill}. Muut taidot riippuvat tehtävästä. Käännä nuoli työpöydän työskentelyruutua kohti.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>S.A.L.-huippuvalmistuskone</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Laite, joka hämmästyttäisi arkotekkejakin. Työskentelee niin nopeasti, että järki ei pysy mukana. Täydellinen laadukkaiden esineiden massatuotantoon ja luultavasti yhtä arvokas kuin koko muu yhdyskunta. Voi polttaa maailmankaikkeuden tuhkaksi. Tai sitten ei.\nOnko tämä ensimmäinen askel hulluuteen?!#…</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>ylikellotettu S.A.L.-kokoonpanokone</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Kokoonpanokone, joka on viritetty nopeaksi laadun kustannuksella. Kuka tahansa yhdyskuntasi tollo tekisi parempaa jälkeä, mutta kone työskentelee järjettömän nopeasti eikä pidä koskaan taukoa.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>ylikellotettu S.A.L.-kokoonpanokone Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Edistynyt ylikellotettu kokoonpanokone, joka saa Henry Fordin liukuhihnat kalpenemaan. Laatu on naurettavaa, mutta kone tekee kokonaisen tollojoukon työt.\n"Tekeekö se siis sinusta älykkäämmän?" "Ei, vaan tyhmän nopeammin."</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>S.A.L.-keitin</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Ruuanlaittoon erikoistunut S.A.L.-kokoonpanokone. Sen ruuanlaittotaito {cookingSkill} on parempi kuin yleisten S.A.L.-mallien Mk.I ja Mk.II. Työskentelee yhtä nopeasti kuin Mk.I ja hitaammin kuin Mk.II.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>S.A.L.-taidekone Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Erikoisautomaatti, joka luo keskinkertaista taidetta heuristisilla algoritmeilla. Työskentelee ihmistaiteilijan tahtiin mutta ei pysähdy koskaan: suoltaa taidetta kuin paloposti vettä.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>S.A.L.-taidekone Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Huippumoderni automaatti, joka hyödyntää tuhansien vuosien taiteen tietokantaa ja luo mestarillisia teoksia. Työskentelee ihmistaiteilijan tahtiin, mutta ilman taukoja: hidas taiteen tulivuorenpurkaus!</PRF_TheArtMaster.description>
 </LanguageData>

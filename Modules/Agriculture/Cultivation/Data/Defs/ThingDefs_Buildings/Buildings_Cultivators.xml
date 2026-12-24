@@ -77,9 +77,9 @@
     <defName>PRF_DroneCultivator_I</defName>
     <!-- Translators: Label for a basic drone‑powered cultivator; seen when building or inspecting the structure. -->
     <label>drone cultivator</label>
-    <!-- Translators: Describes its slow but functional automated sowing, watering, and harvesting over an
-         11‑cell area; shown in description panel. -->
-    <description>The first automated cultivator, this device utilizes simple drones to sow, water, and harvest your crops. It is slow but still represents a good first step into automated farming.</description>
+    <!-- Translators: Describes the cultivator with a single drone that sows and harvests. It does not water
+         plants or haul the harvest. -->
+    <description>The first automated cultivator, this device uses a simple drone to sow and harvest your crops. It is slow but still represents a good first step into automated farming.</description>
     <thingClass>ProjectRimFactory.Drones.Building_DroneCultivator</thingClass>
     <graphicData>
       <texPath>Farm/Cultivator</texPath>

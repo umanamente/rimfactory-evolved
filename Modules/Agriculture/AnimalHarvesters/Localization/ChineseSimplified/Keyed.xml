@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>动物接近建筑物时会自动收集动物的毛皮。在这些站点存放食物，使动物可以进入该站点，以便自动收集动物毛皮。</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>动物接近建筑物时会自动收集动物的毛皮。在这些站点存放食物，使动物可以进入该站点，以便自动收集动物毛皮。</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>动物接近建筑物时会自动收集动物的毛皮。在这些站点存放食物，使动物可以进入该站点，以便自动收集动物毛皮。</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>自动为走近的动物剪毛。在站内存放食物即可吸引动物。</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>自动为走近的动物挤奶。在站内存放食物即可吸引动物。</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>自动采集走近的动物的产品。在站内存放食物即可吸引动物。</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>两者</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>剪毛</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>挤奶</RFE_HarvesterModeMilking>

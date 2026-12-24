@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonPlatform.label>施工运输车</RFE_WagonPlatform.label>
-  <RFE_WagonPlatform.description>手动驾驶的移动库存区。设定库存目标或让车辆选择附近工程所需的材料，殖民者负责装载。</RFE_WagonPlatform.description>
+  <RFE_WagonPlatform.description>手动驾驶的移动仓库。可以设置目标库存，也可以让运输车为搬运者挑选附近施工所需的材料。</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>施工运输车（信使）</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>紧凑的施工车辆，可从多个连接的数字仓储接收补给。可自动前往工地。</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>小型施工运输车，可从多个连接的数字存储单元接收物资。可以自动前往工程。</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>施工运输车（长途）</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>加长底盘的施工车辆，升级后拥有第二个铰接点。支持自动调度和无线供给。</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>加长的施工运输车，底盘更长，升级后还有第二个铰接点。支持自动调度和无线供货。</RFE_WagonCaravan.description>
   <RFE_WagonService.label>运输车升级</RFE_WagonService.label>
-  <RFE_WagonService.description>将零件送到这里，在停放的施工车辆上安装所选模块。</RFE_WagonService.description>
-  <RFE_WagonTransit.label>运输中的施工车辆</RFE_WagonTransit.label>
-  <RFE_WagonTransit.description>行驶中的移动仓储。停车后货物可再次取用。</RFE_WagonTransit.description>
+  <RFE_WagonService.description>把部件送到这里，为停放的施工运输车安装所选模块。</RFE_WagonService.description>
+  <RFE_WagonTransit.label>行驶中的运输车</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>行驶中的移动仓库。停车后即可再次取用货物。</RFE_WagonTransit.description>
 </LanguageData>

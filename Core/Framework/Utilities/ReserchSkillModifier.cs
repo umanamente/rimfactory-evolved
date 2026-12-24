@@ -6,7 +6,7 @@ namespace ProjectRimFactory.Common
 {
     class ReserchSkillModifier
     {
-        private const int ResearchSkillLevelDefault = 10; //Set if no other Reserch takes Effect
+        private const int ResearchSkillLevelDefault = MachineNumbers.BasicDroneSkill; //Set if no other Reserch takes Effect
 
 
         /// <summary>
@@ -23,12 +23,12 @@ namespace ProjectRimFactory.Common
 
             if (PRFDefOf.PRF_ImprovedDrones.IsFinished)
             {
-                return 15; //Improved Version
+                return MachineNumbers.ImprovedDroneSkill; //Improved Version
             }
 
             if (PRFDefOf.PRF_BasicDrones.IsFinished)
             {
-                return 10; //Basic
+                return MachineNumbers.BasicDroneSkill; //Basic
             }
 
             return ResearchSkillLevelDefault;
@@ -48,12 +48,12 @@ namespace ProjectRimFactory.Common
 
                 if (PRFDefOf.PRF_ImprovedDrones.IsFinished)
                 {
-                    return 15; //Improved Version
+                    return MachineNumbers.ImprovedDroneSkill; //Improved Version
                 }
 
                 if (PRFDefOf.PRF_BasicDrones.IsFinished)
                 {
-                    return 10; //Basic
+                    return MachineNumbers.BasicDroneSkill; //Basic
                 }
             }
             

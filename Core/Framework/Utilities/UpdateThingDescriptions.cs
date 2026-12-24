@@ -86,6 +86,7 @@ namespace ProjectRimFactory.Common
             updatedFor = ThingDefOf.Steel;
 
             foreach (var thing in DefDatabase<ThingDef>.AllDefs) DefDescriptionFields.Apply(thing);
+            foreach (var project in DefDatabase<ResearchProjectDef>.AllDefs) DefDescriptionFields.Apply(project);
 
             //Updates the description of Things with ModExtension_ModifyProduct & ModExtension_Miner
             UpdateMines();

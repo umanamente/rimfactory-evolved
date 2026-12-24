@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFQuantumComputer.label>Computador quântico</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>Requerido para pesquisa de automação de nível 3 - aumenta a velocidade de pesquisa em 75%. Deve ser colocado próximo à mesa de pesquisa de IA. Consome energia significativa. Uma mesa de pesquisa só pode ser associada a um computador quântico.</PRFQuantumComputer.description>
-  <PaperclipFactory.label>Fábrica de clipes de papel</PaperclipFactory.label>
-  <PaperclipFactory.description>Uma máquina que transforma clipes de papel de qualquer matéria-prima nela inserida - metal, planta ou cadáver.</PaperclipFactory.description>
-  <AtomicReconstructor.label>Reconstrutor Atômico</AtomicReconstructor.label>
-  <AtomicReconstructor.description>Converte clipes de papel em algo mais útil.</AtomicReconstructor.description>
-  <PRFMegaCapacitor.label>Mega Capacitor</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>Uma bateria que pode armazenar 1.000.000 watts de energia. Tem 100% de eficiência. Também é à prova d'água.</PRFMegaCapacitor.description>
-  <PRFHexCapacitor.label>Hex-Capacitor</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>Uma bateria que usa células hexadecimais para armazenar 16 milhões de watts de energia. Tem 100% de eficiência. Também é à prova d'água.</PRFHexCapacitor.description>
-  <PRFPaperclipDuplicator.label>Duplicador de grampos</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>O duplicador Banach-Tarski deve duplicar clipes de papel. O número de clipes de papel aumenta 5% todos os dias. Qualquer tentativa de adulterar o clipe duplicador destruirá todos os clipes armazenados.</PRFPaperclipDuplicator.description>
-  <Paperclip.label>Grampo</Paperclip.label>
-  <Paperclip.description>Pequeno objeto de metal pesando exatamente 1 grama. Os clipes de papel são ideais como um recurso intermediário para recombinação atômica e molecular.</Paperclip.description>
-  <PRFComputronium.label>Computronium</PRFComputronium.label>
-  <PRFComputronium.description>Um cluster de eletrônicos capaz de realizar várias operações paralelas de ponto flutuante por segundo. Não contendo IA por si só, provavelmente é feito para abrigar superinteligência artificial.</PRFComputronium.description>
+  <PRFQuantumComputer.label>dispositivo quântico</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Necessário para as tecnologias da loucura; aumenta a velocidade de pesquisa em 75%. Deve ficar perto de uma bancada de pesquisa de alta tecnologia. Consome muita energia. Cada bancada só pode ser ligada a um dispositivo quântico.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>condensador de energia</PaperclipFactory.label>
+  <PaperclipFactory.description>Uma máquina que extrai EMC de qualquer matéria-prima: metal, planta ou cadáver.</PaperclipFactory.description>
+  <AtomicReconstructor.label>reconstrutor atômico</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Transforma cubos de energia (EMC) de volta em matéria-prima.\nServe de arquivo de projetos para converter EMC em materiais.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>megacapacitor</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Uma bateria que armazena 1000000 Wd de energia. Tem 100% de eficiência e é à prova d'água.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>hexacapacitor</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Uma bateria de células hexagonais que armazena 16 milhões de Wd de energia. Tem 100% de eficiência e é à prova d'água.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>duplicador de EMC</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>Um duplicador de Banach-Tarski ajustado para multiplicar EMC. A reserva de EMC cresce 5% por dia. Qualquer tentativa de adulterar o duplicador destrói todo o EMC guardado nele.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>EMC</Paperclip.label>
+  <Paperclip.description>O EMC (Energy Matter Covalence, covalência de energia e matéria) serve de "moeda" quando os itens são convertidos em EMC.\nSão pequenos cubos de energia, cada um com exatamente 1 g.\nEles podem ser transformados de volta em matéria-prima ou usados como combustível em vários dispositivos. Pense em troca equivalente.\n\nTalvez o EMC tenha até algo a ver com a famosa equação de Einstein E=mc², que expressa a equivalência entre massa e energia.</Paperclip.description>
+  <PRFComputronium.label>computrônio</PRFComputronium.label>
+  <PRFComputronium.description>Um conjunto de eletrônicos capaz de realizar mais de 10^63 operações paralelas de ponto flutuante por segundo. Ele não contém nenhuma IA; provavelmente foi feito para abrigar uma superinteligência artificial.</PRFComputronium.description>
   <PRFXComposite.label>X-Composite</PRFXComposite.label>
-  <PRFXComposite.description>Material muito bom e macio. Sua estrutura molecular única permite que funcione tanto como tecido quanto como metal.</PRFXComposite.description>
+  <PRFXComposite.description>Um material muito belo e macio. Sua estrutura molecular única permite que sirva tanto de tecido quanto de metal.</PRFXComposite.description>
   <PRFYComposite.label>Y-Composite</PRFYComposite.label>
-  <PRFYComposite.description>Material muito durável e resistente. Tem quatro vezes mais pontos de vida do que Plastal. Armas feitas de Y-Composite reduziram drasticamente o tempo de recarga.</PRFYComposite.description>
+  <PRFYComposite.description>Um material muito duro e resistente, com o quádruplo dos pontos de vida do plastiaço. Armas de Y-Composite têm tempo de recarga bem mais curto.</PRFYComposite.description>
   <PRFZComposite.label>Z-Composite</PRFZComposite.label>
-  <PRFZComposite.description>Um material exótico que pode ter quase qualquer propriedade emergente nas condições certas. Funções como madeira, metal, pedra ou tecido. É resistente, mas fácil de dobrar, afiado, mas fácil de moldar.</PRFZComposite.description>
-  <PRFVolatiteChunk.label>Pedaço de volátil</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>Este item não pode ser usado como material. É utilizado na fabricação de vanometria. É tão volátil que se desintegra após 24 horas.</PRFVolatiteChunk.description>
-  <PRF_EmcPowerGenerator.label>gerador de EMC</PRF_EmcPowerGenerator.label>
-  <PRF_EmcPowerGenerator.description>Produz energia consumindo EMC. Requer abastecimento manual.</PRF_EmcPowerGenerator.description>
+  <PRFZComposite.description>Um material exótico que, nas condições certas, pode assumir quase qualquer propriedade. Serve de madeira, metal, pedra ou tecido. Duro, mas fácil de dobrar. Afiado, mas fácil de moldar.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>pedaço de volatita</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Não serve como material, mas é necessário para dispositivos vanométricos. É tão volátil que se desintegra em 24 horas.</PRFVolatiteChunk.description>
+  <PRF_EmcPowerGenerator.label>gerador elétrico de EMC</PRF_EmcPowerGenerator.label>
+  <PRF_EmcPowerGenerator.description>Gera energia consumindo EMC. Precisa ser abastecido manualmente.</PRF_EmcPowerGenerator.description>
 </LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_WoodCrate_I_HelpText>Caixa pequena de madeira para armazenamento.</PRF_WoodCrate_I_HelpText>
-  <PRF_WoodCrate_II_HelpText>Caixa grande de madeira para armazenamento.</PRF_WoodCrate_II_HelpText>
-  <PRF_SteelCrate_I_HelpText>Caixa pequena de aço para armazenamento.</PRF_SteelCrate_I_HelpText>
-  <PRF_SteelCrate_II_HelpText>Caixa grande de aço para armazenamento.</PRF_SteelCrate_II_HelpText></LanguageData>
+  <PRF_WoodCrate_I_HelpText>Um pequeno caixote de madeira.</PRF_WoodCrate_I_HelpText>
+  <PRF_WoodCrate_II_HelpText>Um caixote de madeira maior.</PRF_WoodCrate_II_HelpText>
+  <PRF_SteelCrate_I_HelpText>Um pequeno caixote de aço.</PRF_SteelCrate_I_HelpText>
+  <PRF_SteelCrate_II_HelpText>Um caixote de aço maior.</PRF_SteelCrate_II_HelpText></LanguageData>

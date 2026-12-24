@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I.label>puerto E/S</PRF_IOPort_I.label>
-  <PRF_IOPort_I.description>Transfiere artículos hacia o desde una unidad de almacenamiento vinculada en cualquier lugar del mapa.</PRF_IOPort_I.description>
+  <PRF_IOPort_I.description>Transfiere objetos desde cualquier punto del mapa al almacén vinculado o al revés.</PRF_IOPort_I.description>
 
-  <PRF_IOPort_II.label>puerto I/O avanzado</PRF_IOPort_II.label>
-  <PRF_IOPort_II.description>Los personajes pueden recoger artículos del almacén enlazado y entregar mercancías por el mismo puerto cuando acorta su recorrido. El almacén controla qué artículos acepta. Las máquinas dentro del rango de recogida pueden extraer materiales mientras los personajes usan el puerto.</PRF_IOPort_II.description></LanguageData>
+  <PRF_IOPort_II.label>puerto E/S avanzado</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Aquí los colonos pueden tomar y entregar los objetos del almacén vinculado cuando eso les acorta el camino. El filtro del almacén decide qué se acepta. Las máquinas que tienen el puerto en su área de entrada pueden tomar materiales al mismo tiempo.</PRF_IOPort_II.description></LanguageData>

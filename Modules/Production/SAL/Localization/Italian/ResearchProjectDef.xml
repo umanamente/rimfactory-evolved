@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALGodlyCrafting.label>Produzione S.A.L. di qualità superiore</PRF_SALGodlyCrafting.label>
-  <PRF_SALGodlyCrafting.description>Dopo diverse ore di ricerca rigorose, si può finalmente ottenere la più fine macchina. Il prime crafting introduce livelli di produzione sconosciuti alla maggior parte dell'umanità. Solo le società più avanzate hanno raggiunto questo miracolo dell'ingegneria, ma a che costo?</PRF_SALGodlyCrafting.description>
-  <PRF_SALResearchI.label>S.A.L automazione I</PRF_SALResearchI.label>
-  <PRF_SALResearchI.description>Impara come programmare macchine per eseguire lavori specializzati.</PRF_SALResearchI.description>
-  <PRF_SALResearchI.discoveredLetterTitle>Informazioni: robot di automazione S.A.L</PRF_SALResearchI.discoveredLetterTitle>
-  <PRF_SALResearchI.discoveredLetterText>Con questa ricerca hai sbloccato i robot di automazione S.A.L.\nQuesti sono robot posizionabili che si attaccano a un banco da lavoro dove un umano starebbe, e poi inizieranno a lavorare su quel banco.\n\nIl nome "S.A.L" è un tributo al mod originale SAL, da cui discende Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
-  <PRF_SALResearchII.label>S.A.L automazione II</PRF_SALResearchII.label>
-  <PRF_SALResearchII.description>Avanza la tua comprensione della programmazione di macchine autonome, permettendoti di farle lavorare più velocemente, meglio e con maggiore precisione.</PRF_SALResearchII.description>
-  <PRF_SALResearchIII.label>S.A.L specializzazione</PRF_SALResearchIII.label>
-  <PRF_SALResearchIII.description>Ulteriori progressi nella programmazione delle macchine ti consentiranno di iniziare a specializzare le tue macchine S.A.L per svolgere ruoli specifici in modo più efficiente.</PRF_SALResearchIII.description>
-  <PRF_SALResearchIV.label>S.A.L arte I</PRF_SALResearchIV.label>
-  <PRF_SALResearchIV.description>Impara i metodi dell'ipercomputazione e delle reti neurali, permettendo alle macchine di creare arte semi-decenti.</PRF_SALResearchIV.description>
-  <PRF_SALResearchV.label>S.A.L arte II</PRF_SALResearchV.label>
-  <PRF_SALResearchV.description>Combinato con l'overclocking, fai reagire le tue reti neurali molto più velocemente, migliorando drasticamente la qualità dell'arte prodotta dalle tue macchine.</PRF_SALResearchV.description>
-  <PRF_SALResearchVI.label>S.A.L overclocking autonomo I</PRF_SALResearchVI.label>
-  <PRF_SALResearchVI.description>Le macchine S.A.L generiche spesso lavorano troppo lentamente e possono causare una produzione lenta. Aggiornandole con la capacità di overclockare i loro sistemi operativi si otterrà una velocità di produzione più rapida a costo di qualche qualità dell'oggetto.</PRF_SALResearchVI.description>
-  <PRF_SALResearchVII.label>S.A.L cucina autonoma</PRF_SALResearchVII.label>
-  <PRF_SALResearchVII.description>Impara come dare agli assemblatori automatici abbastanza destrezza e precisione per sostituire efficacemente i tuoi cuochi.</PRF_SALResearchVII.description>
-  <PRF_SALResearchVIII.label>S.A.L overclocking autonomo II</PRF_SALResearchVIII.label>
-  <PRF_SALResearchVIII.description>Aumenta la velocità dei servo e i computer di visualizzazione interna permettono a questo S.A.L crafter di lavorare ancora più veloce del prima. Henry Ford sarebbe orgoglioso.</PRF_SALResearchVIII.description>
+  <PRF_SALGodlyCrafting.label>fabbricazione suprema S.A.L.</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Dopo una ricerca lunga e intensa la macchina migliore è finalmente a portata di mano. Solo le società più avanzate conoscono questo livello di fabbricazione. Ma a quale prezzo?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>fabbricazione autonoma S.A.L. I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Impara a programmare macchine per lavori impegnativi.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Info: robot S.A.L.</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Hai sbloccato i robot S.A.L.\nMettili davanti a un banco da lavoro, dove starebbe una persona, e cominceranno a eseguire gli ordini.\n\nIl nome «S.A.L.» è un omaggio al mod originale SAL, da cui è nato Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>fabbricazione autonoma S.A.L. II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Capire meglio le macchine autonome rende il loro lavoro più veloce, migliore e più preciso.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>specializzazione S.A.L.</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Altri progressi permettono di specializzare le macchine S.A.L. in certi compiti, che poi svolgono in modo più efficiente.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>arte S.A.L. I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Il calcolo ad alte prestazioni e le reti neurali permettono alle macchine di creare arte quasi presentabile.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>arte S.A.L. II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Con l'overclock le reti neurali reagiscono molto più in fretta. La qualità dell'arte delle macchine migliora enormemente.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>overclock S.A.L. I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Le macchine S.A.L. generiche sono spesso troppo lente. I sistemi in overclock accelerano la produzione a scapito della qualità.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>cucina S.A.L.</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Dà agli assemblatori abbastanza destrezza e precisione da sostituire i tuoi cuochi.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>overclock S.A.L. II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Servomotori più veloci e un migliore riconoscimento delle immagini rendono questo S.A.L. ancora più rapido. Henry Ford ne sarebbe fiero.</PRF_SALResearchVIII.description>
 </LanguageData>

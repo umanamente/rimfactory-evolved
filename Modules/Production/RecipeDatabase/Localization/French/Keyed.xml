@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RecipeDatabase_HelpText>Placez la base de recettes à portée d’un établi. Ouvrez son onglet Recettes, sélectionnez une recette et lancez son apprentissage. Réinstallez la base dans la zone de transfert de données d’un assembleur pour partager les recettes apprises. Elle peut stocker les recettes de plusieurs établis.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeDatabase_HelpText>Placez la base de recettes à portée d'un établi. Ouvrez son onglet « Recettes », choisissez une recette et lancez l'apprentissage. Placez ensuite la base dans la zone de données d'un assembleur pour lui transmettre les recettes apprises. Elle peut garder les recettes de plusieurs établis.</PRF_RecipeDatabase_HelpText>
   <PRF_RecipeTab_TabName>Recettes</PRF_RecipeTab_TabName>
-  <PRF_RecipeTab_FilterSaved>Afficher sauvegardées</PRF_RecipeTab_FilterSaved>
-  <PRF_RecipeTab_FilterLearnable>Afficher apprenables</PRF_RecipeTab_FilterLearnable>
-  <PRF_RecipeTab_FilterQueue>Afficher en file d'attente</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Enregistrées</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>À apprendre</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>File d'attente</PRF_RecipeTab_FilterQueue>
   <PRF_RecipeTab_Button_Learn>Apprendre</PRF_RecipeTab_Button_Learn>
   <PRF_RecipeTab_Button_Cancel>Annuler</PRF_RecipeTab_Button_Cancel>
   <PRF_RecipeTab_Button_Forget>Oublier</PRF_RecipeTab_Button_Forget>
   <PRF_RecipeTab_Button_Abort>({0}) Abandonner</PRF_RecipeTab_Button_Abort>
-  <SALMessage_NoDataDiskFound>Placez d'abord un disque de données à proximité.</SALMessage_NoDataDiskFound>
+  <SALMessage_NoDataDiskFound>Posez d'abord un support de données à proximité.</SALMessage_NoDataDiskFound>
   <SALDataStartEncoding>Importer une recette…</SALDataStartEncoding>
   <SALDataStartEncoding_Desc>Importer une nouvelle recette depuis les établis proches.</SALDataStartEncoding_Desc>
-  <SALDataCancelBills>Annuler les ordres</SALDataCancelBills>
+  <SALDataCancelBills>Annuler les tâches</SALDataCancelBills>
   <SAL3_StoredRecipes>Recettes stockées : {0}</SAL3_StoredRecipes></LanguageData>

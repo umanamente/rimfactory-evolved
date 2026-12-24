@@ -1,73 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!--<PRF_CoreTierII.label>PRF: Automação Básica</PRF_CoreTierII.label>-->
-  <!--<PRF_CoreTierII.description>Aprenda o básico sobre maquinário automatizado e siga em direção à porta de uma colônia industrializada.</PRF_CoreTierII.description>-->
+  <!--<PRF_CoreTierII.label>aprendizado de máquina</PRF_CoreTierII.label>-->
+  <!--<PRF_CoreTierII.description>Um dispositivo capaz de prever resultados resolveria muitos dos nossos problemas de projeto. Imagine um dispositivo que melhora a si mesmo…\nPara avançar, precisamos de um terminal de pesquisa da fábrica ligado a uma bancada de pesquisa de alta tecnologia.</PRF_CoreTierII.description>-->
 
-  <!--<PRF_MachineLearning.label>PRF: Aprendizagem Mecânica</PRF_MachineLearning.label>-->
-  <!--<PRF_MachineLearning.description>让工作站通过机械学习提高工作效率。</PRF_MachineLearning.description>-->
+  <!--<PRF_MachineLearning.label>máquinas complexas</PRF_MachineLearning.label>-->
+  <!--<PRF_MachineLearning.description>Ensine as máquinas a melhorarem a si mesmas. É necessário para os montadores inteligentes que podem aprender qualquer receita.</PRF_MachineLearning.description>-->
 
 
   <!-- General -->
 
-  <!--<PRF_AnimalStations.label>PRF：自动饲养站</PRF_AnimalStations.label>-->
-  <!--<PRF_AnimalStations.description>动物饲养站科技允许自动从动物身上获取资源。</PRF_AnimalStations.description>-->
+  <!--<PRF_AnimalStations.label>estações de animais I</PRF_AnimalStations.label>-->
+  <!--<PRF_AnimalStations.description>O primeiro nível das estações de animais permite coletar automaticamente os produtos animais.</PRF_AnimalStations.description>-->
 
-  <!--<PRF_AutomaticFarmingII.label>PRF：洒水器</PRF_AutomaticFarmingII.label>-->
-  <!--<PRF_AutomaticFarmingII.description>学习如何制作洒水奇，帮助植物更快（轻微的）生长。</PRF_AutomaticFarmingII.description>-->
+  <!--<PRF_AutomaticFarmingII.label>agricultura automatizada melhorada</PRF_AutomaticFarmingII.label>-->
+  <!--<PRF_AutomaticFarmingII.description>Outras melhorias na agricultura automatizada aumentam muito as colheitas. Os drones melhorados cuidam dos campos com mais atenção.</PRF_AutomaticFarmingII.description>-->
 
-  <!--<PRF_AutomaticFarmingI.label>PRF：自动化农场</PRF_AutomaticFarmingI.label>-->
-  <!--<PRF_AutomaticFarmingI.description>学习如何建造耕作机用于维护中等大小的农田。</PRF_AutomaticFarmingI.description>-->
+  <!--<PRF_AutomaticFarmingI.label>agricultura automatizada</PRF_AutomaticFarmingI.label>-->
+  <!--<PRF_AutomaticFarmingI.description>Os drones agrícolas são aeronaves não tripuladas que otimizam o trabalho no campo, aumentam as colheitas e acompanham o crescimento. Os sensores e as imagens digitais dão uma visão mais precisa dos campos.</PRF_AutomaticFarmingI.description>-->
 
-  <!--<PRF_AutonomousMining.label>PRF: 自动采矿</PRF_AutonomousMining.label>-->
-  <!--<PRF_AutonomousMining.description>可以建造从地底深处挖掘随机矿物和岩石的建筑。</PRF_AutonomousMining.description>-->
+  <!--<PRF_AutonomousMining.label>brocas automáticas</PRF_AutonomousMining.label>-->
+  <!--<PRF_AutonomousMining.description>Permite instalações que extraem das profundezas minerais e rochas aleatórios. Quase todas as brocas automáticas atraem insetos, então tome cuidado.</PRF_AutonomousMining.description>-->
 
-  <!--<PRF_SelfCooking.label>PRF：自动化烹饪</PRF_SelfCooking.label>-->
-  <!--<PRF_SelfCooking.description>可以建造自动烹机，它就像是你的私人厨师，但不会因为各种奇葩理由而精神失常。</PRF_SelfCooking.description>-->
+  <!--<PRF_SelfCooking.label>cozinha automática</PRF_SelfCooking.label>-->
+  <!--<PRF_SelfCooking.description>O primeiro nível da cozinha automática permite edifícios que preparam comida sozinhos. É como ter um cozinheiro, mas sem colapsos mentais por bobagens.\nDesbloqueia alimentos simples e máquinas especiais, um bom começo para a automação.</PRF_SelfCooking.description>-->
 
-  <!--<PRF_MagneticTape.label>PRF：磁带</PRF_MagneticTape.label>-->
-  <!--<PRF_MagneticTape.description>学习如何制作和使用旧式磁带来存储指令。 你可以在加工台上制作数据磁盘。</PRF_MagneticTape.description>-->
+  <!--<PRF_MagneticTape.label>fita magnética</PRF_MagneticTape.label>-->
+  <!--<PRF_MagneticTape.description>Uma fita industrial para gravar sons. Útil para arquivar instruções importantes e outras informações.</PRF_MagneticTape.description>-->
 
-  <!--<PRF_UniversalAutocrafting.label>PRF：通用自动化制造</PRF_UniversalAutocrafting.label>-->
-  <!--<PRF_UniversalAutocrafting.description>可以建造自动化制造设施，它就像是你的私人工匠，但不会因为各种奇葩理由而精神失常。</PRF_UniversalAutocrafting.description>-->
+  <!--<PRF_UniversalAutocrafting.label>montadores universais</PRF_UniversalAutocrafting.label>-->
+  <!--<PRF_UniversalAutocrafting.description>Construa edifícios que fazem as receitas de um banco de dados. Como seus melhores artesãos, só que não dormem nem morrem de overdose.</PRF_UniversalAutocrafting.description>-->
 
-  <!--<PRF_Crates.label>PRF: 储存箱</PRF_Crates.label>-->
-  <!--<PRF_Crates.description>允许殖民者建造大储存箱以获得更紧凑的存储空间。</PRF_Crates.description>-->
+  <!--<PRF_Crates.label>caixotes de madeira</PRF_Crates.label>-->
+  <!--<PRF_Crates.description>Caixotes simples guardam muitas pilhas em ordem e em pouco espaço.</PRF_Crates.description>-->
 
-  <!--<PRF_SteelCrates.label>Efficient storage</PRF_SteelCrates.label>-->
-  <!--<PRF_SteelCrates.description>Allows colonists to build even better powered storage solutions.</PRF_SteelCrates.description>-->
+  <!--<PRF_SteelCrates.label>caixotes de aço</PRF_SteelCrates.label>-->
+  <!--<PRF_SteelCrates.description>Um material mais resistente aumenta a capacidade.</PRF_SteelCrates.description>-->
 
-  <!--<PRF_StorageIO.label>Wireless item transfer</PRF_StorageIO.label>-->
-  <!--<PRF_StorageIO.description>Allows colonists to build machines that can transfer items to and from industrial storage units.</PRF_StorageIO.description>-->
+  <!--<PRF_StorageIO.label>armazenamento holográfico de Thornsworth</PRF_StorageIO.label>-->
+  <!--<PRF_StorageIO.description>O artista de hologramas Thornsworth criou obras-primas durante muitos anos, mesmo enquanto perdia aos poucos a visão. Quando a memória holográfica de dados amadureceu, sua contribuição foi decisiva para transformá-la em um armazenamento holográfico de itens.\nOs itens ficam em um armazenamento digital, que os troca sem fio com qualquer porta E/S do mapa.\n\nVamos sentir sua falta, Thornsworth.</PRF_StorageIO.description>-->
 
 
 
-    <PRF_CoreTierO.label>Princípio Mecânico</PRF_CoreTierO.label>
-    <PRF_CoreTierO.description>A automação começa aqui. Lixo, matéria-prima ou sucata vão de um lado e produtos úteis saem do outro.\nTampas e rampas movidas a madeira e carvão.</PRF_CoreTierO.description>
+    <PRF_CoreTierO.label>mecanismos de engrenagens</PRF_CoreTierO.label>
+    <PRF_CoreTierO.description>O alvorecer da industrialização. Formas melhores de reunir recursos e transformá-los em coisas úteis. Resíduos, matérias-primas ou sucata entram de um lado e produtos úteis saem do outro.\nEsses primeiros dispositivos são feitos de engrenagens e rampas e funcionam com madeira e carvão.</PRF_CoreTierO.description>
     <PRF_CoreTierO.discoveredLetterTitle>Automação inicial</PRF_CoreTierO.discoveredLetterTitle>
-    <PRF_CoreTierO.discoveredLetterText>Bem-vindo ao Projeto RimFactory Beta!\n\nConvidamos você em uma viagem pela automação, começando com fundições movidas a madeira e carvão e avançando por meio de montadoras de auto-aperfeiçoamento controladas por IA.\n\nUso geral: armazene os materiais na área de entrada de designação branca para a máquina consumir. Depois de um pouco de trabalho, a máquina colocará o produto acabado em seu ladrilho de saída amarelo.\n\nA máquina mecânica mais antiga conhecida é o mecanismo de Antikythera, encontrado em 1901 em um naufrágio datado de 50 aC e de origem grega. Uma série de 30 engrenagens foi usada para prever eclipses e outros fenômenos astronômicos, bem como a passagem dos anos. Mecanismos de relógio avançados alcançaram novos patamares na Europa durante os anos 1800, e ainda hoje a automação sem computadores é usada na indústria.\n\nCódigo por: spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\nArt por: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\nTestado por Malkav, Extrien, Daemon976, AerosAtar e os voluntários obrigatórios do Steam.\nTradução: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob\nAgradecimentos especiais Thornsworth e Nobo, que não estão mais conosco.\nDescanse na produtividade.</PRF_CoreTierO.discoveredLetterText>
+    <PRF_CoreTierO.discoveredLetterText>Boas-vindas ao RimFactory Evolved!\n\nConvidamos você a uma viagem pelo mundo da automação, das fundições movidas a madeira e carvão até os montadores que se aperfeiçoam sozinhos sob o controle da IA.\n\nUso geral: coloque os materiais na área de entrada marcada em branco para que a máquina possa usá-los. Depois de algum trabalho, a máquina deixará o produto pronto em sua célula de saída amarela.\n\nO mecanismo de engrenagens mais antigo que se conhece é o mecanismo de Anticítera, de origem grega, encontrado em 1901 em um naufrágio datado de 50 a.C. Um sistema de 30 engrenagens permitia prever eclipses, outros fenômenos astronômicos e a passagem dos anos. Mecanismos de engrenagens avançados chegaram a novos patamares na Europa durante os anos 1800, e ainda hoje a automação sem computadores é usada na indústria.\n\nCódigo: spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\nArte: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\nTestes: Malkav, Extrien, Daemon976, AerosAtar e os indispensáveis voluntários da Steam.\nTradução: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob.\nAgradecimentos especiais a Thornsworth e Nobo, que não estão mais conosco.\nDescansem em produtividade.</PRF_CoreTierO.discoveredLetterText>
     
-    <PRF_CoreTierI.label>Identidade de Euler</PRF_CoreTierI.label>
-    <PRF_CoreTierI.description>Leonhard Euler desenvolveu sistemas matemáticos que ligam a física, a geometria e a álgebra.\nCom essas fórmulas é possível automatizar a produção de materiais básicos, como blocos de pedra, e de obras de arte simples.\nColoque os materiais na área branca de entrada. A máquina executa as ordens e coloca os produtos na célula verde de saída, que pode ser ajustada.</PRF_CoreTierI.description>
+    <PRF_CoreTierI.label>identidade de Euler</PRF_CoreTierI.label>
+    <PRF_CoreTierI.description>Leonhard Euler desenvolveu sistemas matemáticos para as interações entre física, geometria e álgebra.\nCom essas fórmulas é possível produzir automaticamente materiais básicos, como blocos de pedra.\nColoque os materiais das tarefas na área de entrada branca. Os produtos aparecem na célula de saída amarela, que você pode ajustar.</PRF_CoreTierI.description>
     <PRF_CoreTierI.discoveredLetterTitle>A verdadeira automação começa</PRF_CoreTierI.discoveredLetterTitle>
-    <PRF_CoreTierI.discoveredLetterText>Leonard Euler desenvolveu sistemas matemáticos para interações entre física, geometria e álgebra.\nCom essas fórmulas, a produção automatizada de materiais básicos, como tijolos de pedra e arte simples, é possível.\nColoque os itens dentro da designação branca para as contas consumirem, eles serão saída para o bloco verde ajustável</PRF_CoreTierI.discoveredLetterText>
+    <PRF_CoreTierI.discoveredLetterText>Leonhard Euler desenvolveu sistemas matemáticos para as interações entre física, geometria e álgebra.\nCom essas fórmulas é possível produzir automaticamente materiais básicos, como blocos de pedra.\nColoque os materiais das tarefas na área de entrada branca. Os produtos aparecem na célula de saída amarela, que você pode ajustar.</PRF_CoreTierI.discoveredLetterText>
 
     <PRF_CoreTierII.label>aprendizado de máquina</PRF_CoreTierII.label>
-    <PRF_CoreTierII.description>Uma máquina que prevê resultados resolverá muitas falhas de projeto. Imagine uma máquina capaz de melhorar sozinha…\nPara avançar, conecte um terminal de pesquisa industrial à bancada de pesquisa de alta tecnologia.</PRF_CoreTierII.description>
+    <PRF_CoreTierII.description>Um dispositivo capaz de prever resultados resolveria muitos dos nossos problemas de projeto. Imagine um dispositivo que melhora a si mesmo…\nPara avançar, precisamos de um terminal de pesquisa da fábrica ligado a uma bancada de pesquisa de alta tecnologia.</PRF_CoreTierII.description>
     <PRF_CoreTierII.discoveredLetterTitle>Aprendizado de máquina</PRF_CoreTierII.discoveredLetterTitle>
-    <PRF_CoreTierII.discoveredLetterText>Os modelos matemáticos desenvolvidos nos anos 1700 deram início a uma revolução industrial em todo o mundo, séries de engrenagens e pressurização permitiram o processamento em massa de materiais básicos com carvão e eletricidade.
-   \nEm 1837, Thomas Davenport recebeu a primeira patente de motor elétrico nos Estados Unidos, desenvolvido com a participação de Emily Davenport. Em 1838, Moritz von Jacobi demonstrou um barco movido a eletricidade.\nO banco de dados aprende receitas de bancadas próximas e as compartilha com as montadoras.\n-A região azul em torno dos montadores e bancos de dados de receita indica a área de transferência de dados</PRF_CoreTierII.discoveredLetterText>
+    <PRF_CoreTierII.discoveredLetterText>Os modelos matemáticos desenvolvidos nos anos 1700 deram início a uma revolução industrial em todo o mundo. Engrenagens e sistemas de pressurização permitiram processar materiais básicos em massa com carvão e eletricidade.\nEm 1837, Thomas Davenport recebeu a primeira patente de motor elétrico dos Estados Unidos, desenvolvido com Emily Davenport. Em 1838, Moritz von Jacobi demonstrou um barco movido a eletricidade.\nOs bancos de dados de receitas aprendem receitas das bancadas próximas e as compartilham com os montadores.\nA região azul em torno dos montadores e dos bancos de dados indica a área de transferência de dados.</PRF_CoreTierII.discoveredLetterText>
     
     <PRF_CoreTierIII.label>sistema binário</PRF_CoreTierIII.label>
-    <PRF_CoreTierIII.description>Qualquer coisa pode ser descrita como uma série de 1s e 0s, desde que haja 1s e 0s suficientes</PRF_CoreTierIII.description>
+    <PRF_CoreTierIII.description>Tudo pode ser descrito como uma sequência de uns e zeros, desde que haja uns e zeros suficientes.</PRF_CoreTierIII.description>
     <PRF_CoreTierIII.discoveredLetterTitle>Sistema binário</PRF_CoreTierIII.discoveredLetterTitle>
-    <PRF_CoreTierIII.discoveredLetterText>Refinamentos no maquinário permitem que máquinas sofisticadas, como as que se autocorrigem (ficam mais rápidas quanto mais tempo realizam um trabalho), brocas com reconhecimento de objetos para extrair apenas o que se deseja e as primeiras tecnologias de enxame mecanizado.
-   \n-máquinas mecanizadas interagem com alguns blocos aleatórios na área a cada segundo.</PRF_CoreTierIII.discoveredLetterText>
+    <PRF_CoreTierIII.discoveredLetterText>As melhorias permitem máquinas sofisticadas: as que aceleram a cada tarefa, brocas com reconhecimento de itens que extraem só o que você quer e as primeiras tecnologias de enxames de mecanitas.\nAs máquinas de mecanitas trabalham a cada segundo algumas células aleatórias da sua área.</PRF_CoreTierIII.discoveredLetterText>
     
-    <PRF_CoreTierIV.label>Tecnologia Quantum Bit</PRF_CoreTierIV.label>
-    <PRF_CoreTierIV.description>Aproveitando a natureza quântica da própria realidade para resolver problemas computacionais exponencialmente mais exigentes.</PRF_CoreTierIV.description>
-    <PRF_CoreTierIV.discoveredLetterTitle>Computação Quantica: Tier 4 Fábricação Desbloqueada</PRF_CoreTierIV.discoveredLetterTitle>
-    <PRF_CoreTierIV.discoveredLetterText>A tecnologia Qubit tem tudo a ver com computação avançada, máquinas de ponta e tecnologia, isso pode até estar no jogo da insanidade? o que vem a seguir?! ¤%.
-    \nSolte-nos sugestões em nossa página do Workshop.
-    \n\nObrigado por jogar! </PRF_CoreTierIV.discoveredLetterText>
+    <PRF_CoreTierIV.label>tecnologia de qubits</PRF_CoreTierIV.label>
+    <PRF_CoreTierIV.description>Aproveite a natureza quântica da realidade para resolver cálculos exponencialmente mais exigentes.</PRF_CoreTierIV.description>
+    <PRF_CoreTierIV.discoveredLetterTitle>Tecnologia de qubits: nível 4 desbloqueado</PRF_CoreTierIV.discoveredLetterTitle>
+    <PRF_CoreTierIV.discoveredLetterText>Tecnologia de qubits significa computação avançada, máquinas de ponta e engenharia. Talvez já estejamos à beira da loucura! E agora?!¤%.\nEnvie suas sugestões na nossa página da Oficina.\n\nObrigado por jogar!</PRF_CoreTierIV.discoveredLetterText>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCaretakerDrones.label>huoltolennokkeet</PRFCaretakerDrones.label>
-  <PRFCaretakerDrones.description>Sallii, että koloniaasi voi rakentaa huoltolennokkeiden asemisto. Huoltolennokkeet voivat kuljettaa, tehdä perustoimintoja, puhdistaa ja sammuttaa tulipaloja. Luulet lennokkien moduuleita robottikoneistopöydällä.</PRFCaretakerDrones.description>
-  <PRFConstructionDrones.label>rakentajalennokkeet</PRFConstructionDrones.label>
-  <PRFConstructionDrones.description>Sallii, että koloniaasi voi rakentaa rakennuslennokkeiden asemisto. Rakennuslennokkeet voivat rakentaa ja kaivaa.</PRFConstructionDrones.description>
-  <PRFGrowingDrones.label>kasvulennokkeet</PRFGrowingDrones.label>
-  <PRFGrowingDrones.description>Sallii, että koloniaasi voi rakentaa kasvulennokkeiden asemisto. Kasvulennokkeet voivat istuttaa, sadonkorjuun ja leikkaa kasveja. Toisin kuin viljelijä, kasvulennokkeilla ei ole kantamaa.</PRFGrowingDrones.description>
+  <PRFCaretakerDrones.label>huoltolennokit</PRFCaretakerDrones.label>
+  <PRFCaretakerDrones.description>Mahdollistaa huoltolennokkien aseman rakentamisen. Nämä lennokit kuljettavat, tekevät perustöitä, siivoavat ja sammuttavat tulipaloja. Lennokkimoduulit valmistetaan robottityöstöpöydällä.</PRFCaretakerDrones.description>
+  <PRFConstructionDrones.label>rakennuslennokit</PRFConstructionDrones.label>
+  <PRFConstructionDrones.description>Mahdollistaa rakennuslennokkien aseman rakentamisen. Nämä lennokit rakentavat ja louhivat.</PRFConstructionDrones.description>
+  <PRFGrowingDrones.label>viljelylennokit</PRFGrowingDrones.label>
+  <PRFGrowingDrones.description>Mahdollistaa viljelylennokkien aseman rakentamisen. Nämä lennokit kylvävät, korjaavat sadon ja leikkaavat kasveja. Toisin kuin lennokkiviljelijällä, niiden kantamaa ei ole rajattu.</PRFGrowingDrones.description>
 </LanguageData>

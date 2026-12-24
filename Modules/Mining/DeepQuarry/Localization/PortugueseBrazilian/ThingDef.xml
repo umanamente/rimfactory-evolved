@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_DeepQuarry_mkI.label>Broca helicoidal (T1)</PRF_DeepQuarry_mkI.label>
-    <PRF_DeepQuarry_mkI.description>Uma das primeiras pedreiras automatizadas que continuamente extrai recursos do solo, incluindo pedaços de rocha, materiais e componentes. Produz um recurso aleatório aproximadamente a cada {period}. (Pode causar infestação!)</PRF_DeepQuarry_mkI.description>
+    <PRF_DeepQuarry_mkI.label>broca helicoidal</PRF_DeepQuarry_mkI.label>
+    <PRF_DeepQuarry_mkI.description>Uma primeira instalação automática que extrai sem parar recursos do subsolo, entre eles pedaços de rocha e matérias-primas. Rende um recurso aleatório aproximadamente a cada {period}.\n\nATENÇÃO: a mineração automática pode causar uma infestação!</PRF_DeepQuarry_mkI.description>
 
-    <PRF_DeepQuarry_mkII.label>Broca de pulso (T2)</PRF_DeepQuarry_mkII.label>
-    <PRF_DeepQuarry_mkII.description>Uma pedreira automatizada que extrai recursos continuamente do solo, incluindo pedaços de rocha, materiais e componentes. Produz um recurso aleatório aproximadamente uma vez a cada {period}. (Pode causar infestação)</PRF_DeepQuarry_mkII.description>
+    <PRF_DeepQuarry_mkII.label>broca de pulso Mk.I</PRF_DeepQuarry_mkII.label>
+    <PRF_DeepQuarry_mkII.description>Uma instalação automática que extrai sem parar recursos do subsolo, entre eles pedaços de rocha e matérias-primas. Rende um recurso aleatório aproximadamente a cada {period}.\n\nATENÇÃO: a mineração automática pode causar uma infestação!</PRF_DeepQuarry_mkII.description>
 
 
 
-    <PRF_DeepQuarry_mkIII.label>broca de pulso aleatório (T3)</PRF_DeepQuarry_mkIII.label>
-    <PRF_DeepQuarry_mkIII.description>Esta é a pedreira de mineração de minério aleatória de último nível, não criará infestação e apenas minerará minérios raros, sem pedras.</PRF_DeepQuarry_mkIII.description></LanguageData>
+    <PRF_DeepQuarry_mkIII.label>broca de pulso Mk.II</PRF_DeepQuarry_mkIII.label>
+    <PRF_DeepQuarry_mkIII.description>A instalação de mineração automática mais avançada. A tecnologia moderna permite perfurar sem atrair insetos. Rende apenas minerais valiosos, nunca pedaços de rocha.</PRF_DeepQuarry_mkIII.description></LanguageData>

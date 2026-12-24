@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_AutonomousMining.label>automatische Steinbrüche</PRF_AutonomousMining.label>
-  <PRF_AutonomousMining.description>Bau von Gebäuden, die zufällige Mineralien und Gesteine aus der Tiefe extrahieren können. Die meisten Formen automatischer Bergbauanlagen ziehen die Aufmerksamkeit von Insektoiden auf sich – behalte also ein Auge darauf.</PRF_AutonomousMining.description>
+  <PRF_AutonomousMining.label>Automatische Bohrer</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Ermöglicht Anlagen, die zufällige Mineralien und Gesteine aus der Tiefe holen. Die meisten automatischen Bohrer locken Insekten an, also pass auf.</PRF_AutonomousMining.description>
 
-  <PRF_AutonomousMining.discoveredLetterTitle>Über: Einführung in autonome Minenarbeiter</PRF_AutonomousMining.discoveredLetterTitle>
-  <PRF_AutonomousMiningII.label>verbesserte automatische Steinbrüche</PRF_AutonomousMiningII.label>
-  <PRF_AutonomousMiningII.description>Baue fortschrittlichere Auto‑Miner, die schneller arbeiten, aber immer noch Infestationen in gleicher Rate anziehen.</PRF_AutonomousMiningII.description>
-  <PRF_AutonomousMiningIII.label>Tiefe Kernsteinbrüche</PRF_AutonomousMiningIII.label>
-  <PRF_AutonomousMiningIII.description>Baue zwei noch fortschrittlichere Miner-Varianten. Einer produziert ausschließlich Ressourcen ohne Stein, der andere ermöglicht gezieltes Abbau bestimmter Rohstoffe. Keiner der Tier‑3-Miner zieht Infestationen an dank der fortgeschrittenen Technologie zur Schwingungsdämpfung.</PRF_AutonomousMiningIII.description>
-  <PRF_AutonomousMining.discoveredLetterText>Du hast nun die Bohrschaufel erforscht. Damit hast du den Tier‑1-Auto‑Miner freigeschaltet.\nDieser Miner sammelt im Laufe der Zeit zufällige Gegenstände, kann Infestationen wie normale Bohrer auslösen.\n\nDer Tier‑2-Miner ist derselbe Gerätetyp, nur schneller und baut Stahl statt Schutt ab.\n\nTier 3 verfügt über zwei Miner-Typen.\nTyp Eins ist ein zufälliger Miner wie die vorherigen Generationen, er sammelt seltene Erze ohne Steinstücke.\nTyp Zwei ist ein neuer Miner, bei dem du exakt das gewünschte Erz festlegen kannst. Er baut hauptsächlich dieses ab, hat aber auch Chance auf Schrott und seltene Erze.\n\nWenn du den unbalancierten Modus für Miner aktivieren und alle mod‑hinzugefügten Erze freischalten möchtest, kannst du dies in den Mod‑Einstellungen ändern.</PRF_AutonomousMining.discoveredLetterText>
+  <PRF_AutonomousMining.discoveredLetterTitle>Info: Einführung in den automatischen Bergbau</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>Verbesserte automatische Bohrer</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Ermöglicht schnellere automatische Bohrer, die aber genauso oft Insektenplagen auslösen.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>Tiefenbohrung</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Ermöglicht zwei noch bessere Bohrer. Einer fördert nur Ressourcen ohne Stein, beim anderen wählst du die gewünschte Ressource. Dank Schwingungsdämpfung löst keiner von beiden Insektenplagen aus.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Du hast den Schneckenbohrer erforscht und damit den automatischen Bohrer der Stufe 1 freigeschaltet.\nEr fördert nach und nach zufällige Ressourcen und kann wie der normale Tiefenbohrer Insektenplagen auslösen.\n\nDer Bohrer der Stufe 2 funktioniert genauso, ist aber schneller und liefert Stahl statt Schrott.\n\nAuf Stufe 3 gibt es zwei Bohrer.\nDer erste fördert zufällige seltene Erze ohne Steinbrocken.\nBeim zweiten legst du genau fest, welches Erz du willst. Er fördert vor allem dieses, manchmal aber auch Schrott und seltene Erze.\n\nIn den Mod-Einstellungen kannst du die Beschränkungen aufheben und alle Erze aus anderen Mods freischalten.</PRF_AutonomousMining.discoveredLetterText>
 </LanguageData>

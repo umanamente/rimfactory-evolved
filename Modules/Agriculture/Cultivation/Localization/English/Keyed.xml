@@ -28,15 +28,15 @@
        panel. -->
   <PRF_DroneCultivator_III_HelpText>A third-generation drone cultivator, and of the latest design. It will work with superior agricultural skills and hold additional drones compared to its predecessor. It will cut, grow, harvest, and haul any items to a stockpile if available within the range.</PRF_DroneCultivator_III_HelpText>
   <!-- Mechanite Cultivators-->
-  <!-- Translators: Nano‑cultivator that operates autonomously, twice the speed of earlier models; tooltip in
-       machine info window. -->
-  <PRF_OldTypeCultivator_I_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike other computerized cultivators, this variant requires no drones and will perform the same farming tasks at twice the speed. It can cut, grow, harvest, maintain hydroponics, and haul any items to a stockpile if available within the range.</PRF_OldTypeCultivator_I_HelpText>
+  <!-- Translators: Nano‑cultivator that works without drones, one cell at a time; tooltip in machine info
+       window. -->
+  <PRF_OldTypeCultivator_I_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike drone cultivators, this variant requires no drones and tends its area cell by cell. It can cut, grow and harvest plants and maintain hydroponics. The harvest goes to the selected output cell.</PRF_OldTypeCultivator_I_HelpText>
   <!-- Translators: Nano‑cultivator variant with sun lamp; tooltip includes note about built‑in lighting. -->
-  <PRF_OldTypeCultivator_Sun_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike other computerized cultivators, this variant requires no drones and will perform the same farming tasks at twice the speed. It can cut, grow, harvest, maintain hydroponics, and haul any items to a stockpile if available within the range.\nThis specific variant features a fully operational sun lamp for your plants.</PRF_OldTypeCultivator_Sun_HelpText>
-  <!-- Translators: Advanced nano‑cultivator, five times faster than first gen; tooltip for machine details
-       panel. -->
-  <PRF_OldTypeCultivator_Xl_HelpText>An advanced version of the first-generation nano cultivator. This variant has been upgraded to operate at five times the speed compared to its predecessors.</PRF_OldTypeCultivator_Xl_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>A state-of-the-art cultivator that operates using incredibly complex nanotechnology. Unlike drone cultivators, this variant requires no drones and tends its area cell by cell. It can cut, grow and harvest plants and maintain hydroponics. The harvest goes to the selected output cell.\nThis specific variant features a fully operational sun lamp for your plants.</PRF_OldTypeCultivator_Sun_HelpText>
+  <!-- Translators: Advanced nano‑cultivator with a larger area, about four times as fast as the first one;
+       tooltip for machine details panel. -->
+  <PRF_OldTypeCultivator_Xl_HelpText>An advanced version of the first-generation nano cultivator. This variant covers a much larger area and works about four times as fast as its predecessor.</PRF_OldTypeCultivator_Xl_HelpText>
   <!-- Sprinklers -->
-  <!-- Translators: Sprinkler that randomly boosts crop growth by one hour per round; tooltip shows current
-       target cell when selected. -->
-  <PRF_Sprinkler_I_HelpText>The sprinkler randomly boosts the growth of crops and plants by 1 hour each round. You can see which cell it is currently working at by selecting it.</PRF_Sprinkler_I_HelpText></LanguageData>
+  <!-- Translators: The sprinkler visits the cells of its area in order, starting at the center. {growth} is a
+       period with its unit, such as "48 minutes". Keep the name unchanged. -->
+  <PRF_Sprinkler_I_HelpText>The sprinkler waters one cell after another, from the center outward, and advances the growth of each plant by {growth}. You can see which cell it is currently working at by selecting it.</PRF_Sprinkler_I_HelpText></LanguageData>

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RecipeDatabase_HelpText>将数据库放在工作台范围内。打开配方选项卡，选择并学习配方。将数据库重新安装在组装机的数据库范围内即可共享已学配方。可存储来自多个工作台的配方。</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeDatabase_HelpText>把数据库放在工作台的范围内。打开它的“配方”页面，选择并学习配方。然后把数据库重新安装到组装机的数据库范围内，即可共享学到的配方。它可以保存多个工作台的配方。</PRF_RecipeDatabase_HelpText>
   <PRF_RecipeTab_Button_Abort>（{0}）中止</PRF_RecipeTab_Button_Abort>
   <PRF_RecipeTab_Button_Cancel>取消</PRF_RecipeTab_Button_Cancel>
   <PRF_RecipeTab_Button_Learn>学习</PRF_RecipeTab_Button_Learn>
-  <PRF_RecipeTab_FilterLearnable>显示可学习的配方</PRF_RecipeTab_FilterLearnable>
-  <PRF_RecipeTab_FilterQueue>显示排队的配方</PRF_RecipeTab_FilterQueue>
-  <PRF_RecipeTab_FilterSaved>显示已保存的配方</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>显示可学习</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>显示队列中</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>显示已保存</PRF_RecipeTab_FilterSaved>
   <PRF_RecipeTab_TabName>配方</PRF_RecipeTab_TabName>
   <PRF_RecipeTab_Button_Forget>遗忘</PRF_RecipeTab_Button_Forget>
 
-  <SALMessage_NoDataDiskFound>请先把数据磁带放在附近。</SALMessage_NoDataDiskFound>
-  <SALDataStartEncoding>导出配方...</SALDataStartEncoding>
-  <SALDataStartEncoding_Desc>从附近的工作台中导出新的配方。</SALDataStartEncoding_Desc>
+  <SALMessage_NoDataDiskFound>请先在附近放置数据盘。</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>导入配方……</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>从附近的工作台导入新配方。</SALDataStartEncoding_Desc>
   <SALDataCancelBills>取消清单</SALDataCancelBills>
-  <SAL3_StoredRecipes>储存的配方: {0}</SAL3_StoredRecipes></LanguageData>
+  <SAL3_StoredRecipes>储存的配方：{0}</SAL3_StoredRecipes></LanguageData>

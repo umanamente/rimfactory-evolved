@@ -5,10 +5,10 @@
     <defName>MakeDataDisk</defName>
     <!-- Translators: Recipe label for creating a magnetic data tape reel, shown in bills and info cards. -->
     <label>make audio tape reel</label>
-    <!-- Translators: Description indicating that the recipe makes a roll of magnetic data tape. -->
-    <description>Make a roll of magnetic data tape.</description>
-    <!-- Translators: Job string shown while a pawn is making a data disk. -->
-    <jobString>Making data disk.</jobString>
+    <!-- Translators: Description of the recipe that makes an audio tape reel. -->
+    <description>Make an audio tape reel.</description>
+    <!-- Translators: Job string shown while a pawn is making an audio tape reel. -->
+    <jobString>Making audio tape reel.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_Machining</soundWorking>

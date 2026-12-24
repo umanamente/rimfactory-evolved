@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Laske pinot</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Laske tavarpinoja kokonaismäärän sijaan</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
-  <PRF_TotalStacksNum>Yhteensä pinot: {0}</PRF_TotalStacksNum>
-  <PRFItemsTab>Esineet</PRFItemsTab>
-  <PRF.Common.ObeysStorageFilters>Tarkkaile varastosuodattimia</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>Vain suodatettujen tuotteiden tuottaminen. Pidä tuotteet odottamassa, kunnes kelvollinen kohde on saatavilla.</PRF.Common.ObeysStorageFiltersDesc>
-  <PRFStorageBuildingGainsName>Tämä varastolaitos on nyt nimetty {0}.</PRFStorageBuildingGainsName>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Laske tämän esineen pinot kokonaismäärän sijasta.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>Pinoja yhteensä: {0}</PRF_TotalStacksNum>
+  <PRFItemsTab>Tavarat</PRFItemsTab>
+  <PRF.Common.ObeysStorageFilters>Noudata varaston suodattimia</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Antaa ulos vain esineitä, jotka kohteen suodatin sallii. Muut tuotteet jäävät koneeseen, kunnes sopiva kohde vapautuu.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFStorageBuildingGainsName>Tämän varaston nimi on nyt {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Pinot: {0} · Tulokset: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Pinot: {0}/{1} · Tulokset: {2}</PRFItemsTabLabel_Crate>
-  <PRFItemsTabLabel_Empty>Varasto on tällä hetkellä tyhjä.</PRFItemsTabLabel_Empty>
+  <PRFItemsTabLabel_Empty>Varastossa ei ole nyt tavaroita.</PRFItemsTabLabel_Empty>
   <PRFRenameMassStorageUnitLabel>Nimeä uudelleen</PRFRenameMassStorageUnitLabel>
   <PRFRenameMassStorageUnitDesc>Nimeä tämä rakennus uudelleen.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0} pinoa</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1} pinoa</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Valitse asukas…</PRFMassStorageRightClickSelectPawn>
-  <PRFReorganize>Järjestä uudelleen</PRFReorganize>
-  <PRFReorganize_Desc>Rekisteröi I/O-portit uudelleen, järjestä ja taltioi tuotteet.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Järjestys valmis.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>Tuotteen lähde</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>EMC varastoyksikössä: {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>Ei sidottua varastoa.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>Sidottu varasto ei ole käytettävissä tavaroiden siirtoon.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>Vedä oikea reuna koon muuttamiseksi. Kaksoisnapsauta palauttaaksesi oletusleveyden.</RFE_Stock_Resize>
+  <PRFMassStorageRightClickSelectPawn>Valitse yhdyskuntalainen…</PRFMassStorageRightClickSelectPawn>
+  <PRFReorganize>Järjestä</PRFReorganize>
+  <PRFReorganize_Desc>Linkitä tulo-/lähtöportit uudelleen, lajittele tavarat ja kokoa pinot.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Järjestetty.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Tavaroiden lähde</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC:tä varastossa: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Varastoa ei ole linkitetty.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>Linkitetty varasto ei ole käytettävissä siirtoa varten.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Muuta leveyttä vetämällä oikeaa reunaa. Kaksoisnapsautus palauttaa oletuksen.</RFE_Stock_Resize>
   <RFE_Stock_All>Kaikki</RFE_Stock_All>
   <RFE_Stock_Materials>Materiaalit</RFE_Stock_Materials>
   <RFE_Stock_Food>Ruoka</RFE_Stock_Food>
   <RFE_Stock_Products>Tuotteet</RFE_Stock_Products>
-  <RFE_Stock_Medical>Lääkinnälliset</RFE_Stock_Medical>
+  <RFE_Stock_Medical>Lääkkeet</RFE_Stock_Medical>
   <RFE_Stock_Gear>Varusteet</RFE_Stock_Gear>
   <RFE_Stock_Other>Muut</RFE_Stock_Other>
   <RFE_Stock_Stacks>Pinoja</RFE_Stock_Stacks>
-  <RFE_Stock_Kinds>Tyypit</RFE_Stock_Kinds>
+  <RFE_Stock_Kinds>Tyyppejä</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0} yksikköä</RFE_Stock_Units>
   <RFE_Stock_Available>Saatavilla {0}</RFE_Stock_Available>
   <RFE_Stock_Locked>Kielletty {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>Etsi kaikki esineet</RFE_Stock_Search>
+  <RFE_Stock_Search>Hae varastosta</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>Tyhjennä haku</RFE_Stock_ClearSearch>
   <RFE_Stock_Families>Kaikki alaluokat</RFE_Stock_Families>
-  <RFE_Stock_Most>Eniten ensin</RFE_Stock_Most>
-  <RFE_Stock_Least>Vähiten ensin</RFE_Stock_Least>
+  <RFE_Stock_Most>Suurin määrä ensin</RFE_Stock_Most>
+  <RFE_Stock_Least>Pienin määrä ensin</RFE_Stock_Least>
   <RFE_Stock_Name>Nimen mukaan</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>Eniten pinot ensin</RFE_Stock_StackOrder>
+  <RFE_Stock_StackOrder>Eniten pinoja ensin</RFE_Stock_StackOrder>
   <RFE_Stock_Favorites>Vain kiinnitetyt esineet</RFE_Stock_Favorites>
   <RFE_Stock_Compact>Tiivis ruudukko</RFE_Stock_Compact>
   <RFE_Stock_Normal>Näytä nimet</RFE_Stock_Normal>
@@ -59,25 +59,25 @@
   <RFE_Stock_AnyMaterial>Kaikki materiaalit</RFE_Stock_AnyMaterial>
   <RFE_Stock_AnyQuality>Kaikki laadut</RFE_Stock_AnyQuality>
   <RFE_Stock_AnySize>Kaikki koot</RFE_Stock_AnySize>
-  <RFE_Stock_Allowed>Sallittu</RFE_Stock_Allowed>
-  <RFE_Stock_Forbidden>Kielletty</RFE_Stock_Forbidden>
+  <RFE_Stock_Allowed>Sallitut</RFE_Stock_Allowed>
+  <RFE_Stock_Forbidden>Kielletyt</RFE_Stock_Forbidden>
   <RFE_Stock_Allow>Salli</RFE_Stock_Allow>
   <RFE_Stock_Forbid>Kiellä</RFE_Stock_Forbid>
   <RFE_Stock_Total>Yhteensä</RFE_Stock_Total>
-  <RFE_Stock_Full>Täysi pino</RFE_Stock_Full>
-  <RFE_Stock_Partial>Osittainen pino</RFE_Stock_Partial>
+  <RFE_Stock_Full>Täydet pinot</RFE_Stock_Full>
+  <RFE_Stock_Partial>Vajaat pinot</RFE_Stock_Partial>
   <RFE_Stock_Single>Yksittäiset esineet</RFE_Stock_Single>
-  <RFE_Stock_Instances>Yksittäiset esineet</RFE_Stock_Instances>
+  <RFE_Stock_Instances>Yksittäiset kappaleet</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>Kaikki pinot</RFE_Stock_AllStacks>
-  <RFE_Stock_Close>Pienennä tiedot</RFE_Stock_Close>
+  <RFE_Stock_Close>Tiivistä tiedot</RFE_Stock_Close>
   <RFE_Stock_Back>Takaisin varastoon</RFE_Stock_Back>
-  <RFE_Stock_Actions>Asukkaiden käskyt</RFE_Stock_Actions>
-  <RFE_Stock_NoOrders>Ei käytettävissä olevia käskyjä</RFE_Stock_NoOrders>
+  <RFE_Stock_Actions>Käskyt yhdyskuntalaisille</RFE_Stock_Actions>
+  <RFE_Stock_NoOrders>Ei käskyjä saatavilla</RFE_Stock_NoOrders>
   <RFE_Stock_Drop>Poista</RFE_Stock_Drop>
-  <RFE_Stock_Failed>Valittua pinota ei voida poistaa.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>Pinon palautus epäonnistui. Tarkista varaukset, varastoon suodattimet ja vapaata tilaa.</RFE_Stock_ReturnFailed>
-  <RFE_Stock_Undo>Peru</RFE_Stock_Undo>
+  <RFE_Stock_Failed>Valittua pinoa ei voitu poistaa varastosta.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>Pinoa ei voitu palauttaa. Tarkista varaukset, varaston suodatin ja vapaa tila.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Undo>Palauta</RFE_Stock_Undo>
   <RFE_Stock_Ejected>Poistettu {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Näytä vastaavat esineet</RFE_Stock_Details>
-  <RFE_Stock_Durability>Tukevuus</RFE_Stock_Durability>
+  <RFE_Stock_Durability>Kunto</RFE_Stock_Durability>
 </LanguageData>

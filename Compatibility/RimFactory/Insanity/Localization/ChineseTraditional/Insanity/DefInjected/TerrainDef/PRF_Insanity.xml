@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFXCompositeTile.label>X-複合磚</PRFXCompositeTile.label>
-  <PRFXCompositeTile.description>X-複合磚 瓷磚上刻有復雜的圖案。它們非常漂亮。理想的炫耀為紅色銀色光澤</PRFXCompositeTile.description>
-  <PRFYCompositeTile.label>Y-複合磚</PRFYCompositeTile.label>
-  <PRFYCompositeTile.description>Y-複合磚 比X-複合磚的外觀漂亮得多，但更易於構建，並為清潔提供了極好的動力。</PRFYCompositeTile.description>
-  <PRFZCompositeTile.label>Z-複合磚</PRFZCompositeTile.label>
-  <PRFZCompositeTile.description>Z-複合磚,刻有3D全息圖的Z-複合磚。它可笑的美麗，並提供中等的清潔度。</PRFZCompositeTile.description>
-  <PRFFloorComputer.label> AI性別</PRFFloorComputer.label>
-  <PRFFloorComputer.description>地板上嵌入了可怕的閃爍燈。極其昂貴。提供適度的美麗。有趣的是，它們甚至被用於...</PRFFloorComputer.description>
+  <PRFXCompositeTile.label>X 型複合材料地磚</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>刻有精美花紋的 X 型複合材料地磚。美得難以置信。最適合閃耀世界的超級富豪用來炫耀。</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>Y 型複合材料地磚</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Y 型複合材料地磚。遠不如 X 型地磚美觀，但更容易鋪設，而且非常潔淨。</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>Z 型複合材料地磚</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>刻有 3D 全像圖的 Z 型複合材料地磚。美得離譜，也更潔淨一些。</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>AI 地板</PRFFloorComputer.label>
+  <PRFFloorComputer.description>地板裡閃爍著詭異的燈光。貴得離譜，還算美觀。天知道它有什麼用……</PRFFloorComputer.description>
 </LanguageData>

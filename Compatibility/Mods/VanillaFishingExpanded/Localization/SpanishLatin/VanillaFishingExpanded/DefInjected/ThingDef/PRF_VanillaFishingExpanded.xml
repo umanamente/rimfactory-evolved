@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MiniHelperFishing.label>miniestación de pesca</PRF_MiniHelperFishing.label>
-  <PRF_MiniHelperFishing.description>Una pequeña estación que ayuda a pescar. Hace pausas para evitar que sus circuitos se mojen demasiado.</PRF_MiniHelperFishing.description>
+  <PRF_MiniHelperFishing.label>estación de drones de pesca</PRF_MiniHelperFishing.label>
+  <PRF_MiniHelperFishing.description>Una pequeña estación de drones que pescan. Hacen pausas para que sus circuitos no se mojen demasiado.</PRF_MiniHelperFishing.description>
 </LanguageData>

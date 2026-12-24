@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!--<PRF_CoreTierII.label>PRF：基础自动化</PRF_CoreTierII.label>-->
-  <!--<PRF_CoreTierII.description>学习自动化机械的基础知识，迈向通往工业化殖民地的大门。</PRF_CoreTierII.description>-->
+  <!--<PRF_CoreTierII.label>機器學習</PRF_CoreTierII.label>-->
+  <!--<PRF_CoreTierII.description>能夠預測結果的設備可以解決我們的許多設計難題。想像一台能夠改進自身的設備……\n要繼續前進，我們需要一台連接到高科技研究桌的工廠研究終端。</PRF_CoreTierII.description>-->
 
   <!--<PRMachineLearning.label>PRF：机械学习</PRMachineLearning.label>-->
   <!--<PRMachineLearning.description>让工作站通过机械学习提高工作效率。</PRMachineLearning.description>-->
@@ -10,11 +10,11 @@
 
   <!-- General -->
 
-  <!--<PRF_AnimalStations.label>PRF：自动饲养站</PRF_AnimalStations.label>-->
-  <!--<PRF_AnimalStations.description>动物饲养站科技允许自动从动物身上获取资源。</PRF_AnimalStations.description>-->
+  <!--<PRF_AnimalStations.label>牲畜工作站 I</PRF_AnimalStations.label>-->
+  <!--<PRF_AnimalStations.description>第一級牲畜工作站可以自動採集畜產品。</PRF_AnimalStations.description>-->
 
-  <!--<PRF_AutomaticFarmingII.label>PRF：洒水器</PRF_AutomaticFarmingII.label>-->
-  <!--<PRF_AutomaticFarmingII.description>学习如何制作洒水奇，帮助植物更快（轻微的）生长。</PRF_AutomaticFarmingII.description>-->
+  <!--<PRF_AutomaticFarmingII.label>改進型自動化農業</PRF_AutomaticFarmingII.label>-->
+  <!--<PRF_AutomaticFarmingII.description>自動化農業的進一步改進大幅提高了作物產量，改進後的無人機也能更細心地照料你的農場。</PRF_AutomaticFarmingII.description>-->
 
   <!--<PRF_AutomaticFarmingI.label>PRF：自动化农场</AutomaticFarming.label>-->
   <!--<PRF_AutomaticFarmingI.description>学习如何建造耕作机用于维护中等大小的农田。</AutomaticFarming.description>-->
@@ -22,32 +22,32 @@
   <!--<PRF_AutonomousMining.label>PRF: 自动采矿</AutonomousMining.label>-->
   <!--<PRF_AutonomousMining.description>可以建造从地底深处挖掘随机矿物和岩石的建筑。</AutonomousMining.description>-->
 
-  <!--<PRF_SelfCooking.label>PRF：自动化烹饪</PRF_SelfCooking.label>-->
-  <!--<PRF_SelfCooking.description>可以建造自动烹机，它就像是你的私人厨师，但不会因为各种奇葩理由而精神失常。</PRF_SelfCooking.description>-->
+  <!--<PRF_SelfCooking.label>自動烹飪</PRF_SelfCooking.label>-->
+  <!--<PRF_SelfCooking.description>自動烹飪的第一級研究，讓你能建造自己做飯的建築。它們就像你的專職廚師，只是不會為一點小事精神崩潰。\n解鎖簡單食物和專用機器，是進入自動化的好起點。</PRF_SelfCooking.description>-->
 
-  <!--<PRF_MagneticTape.label>PRF：磁带</PRF_MagneticTape.label>-->
-  <!--<PRF_MagneticTape.description>学习如何制作和使用旧式磁带来存储指令。 你可以在加工台上制作数据磁盘。</PRF_MagneticTape.description>-->
+  <!--<PRF_MagneticTape.label>磁帶</PRF_MagneticTape.label>-->
+  <!--<PRF_MagneticTape.description>用於錄音的專用工業磁帶，適合歸檔重要的說明和一般資訊。</PRF_MagneticTape.description>-->
 
-  <!--<PRF_UniversalAutocrafting.label>PRF：通用自动化制造</PRF_UniversalAutocrafting.label>-->
-  <!--<PRF_UniversalAutocrafting.description>可以建造自动化制造设施，它就像是你的私人工匠，但不会因为各种奇葩理由而精神失常。</PRF_UniversalAutocrafting.description>-->
+  <!--<PRF_UniversalAutocrafting.label>通用自動製造</PRF_UniversalAutocrafting.label>-->
+  <!--<PRF_UniversalAutocrafting.description>可以建造透過配方資料庫獲得配方並進行製作的建築。它們就像你的專職工匠，只是不用睡覺，也不會死於薄片過量。</PRF_UniversalAutocrafting.description>-->
 
-  <!--<PRF_Crates.label>PRF: 储存箱</PRF_Crates.label>-->
-  <!--<PRF_Crates.description>允许殖民者建造大储存箱以获得更紧凑的存储空间。</PRF_Crates.description>-->
+  <!--<PRF_Crates.label>木製儲存箱</PRF_Crates.label>-->
+  <!--<PRF_Crates.description>簡單的儲存箱能讓許多堆物品井井有條，又節省空間。</PRF_Crates.description>-->
 
-  <!--<PRF_SteelCrates.label>Efficient storage</PRF_SteelCrates.label>-->
-  <!--<PRF_SteelCrates.description>Allows colonists to build even better powered storage solutions.</PRF_SteelCrates.description>-->
+  <!--<PRF_SteelCrates.label>鋼製儲存箱</PRF_SteelCrates.label>-->
+  <!--<PRF_SteelCrates.description>更堅固的材料可以提供更大的儲存空間。</PRF_SteelCrates.description>-->
 
-  <!--<PRF_StorageIO.label>Wireless item transfer</PRF_StorageIO.label>-->
-  <!--<PRF_StorageIO.description>Allows colonists to build machines that can transfer items to and from industrial storage units.</PRF_StorageIO.description>-->
+  <!--<PRF_StorageIO.label>Thornsworth 全像儲存</PRF_StorageIO.label>-->
+  <!--<PRF_StorageIO.description>全像藝術家 Thornsworth 儘管逐漸失明，多年來仍不斷創作傑作。全像資料儲存技術完善後，他為全像物品儲存的開發做出了重要貢獻。\n可以把物品存放在數位儲存單元中，並與地圖上的任意 I/O 連接埠無線收發。\n\n我們會想念你，Thornsworth。</PRF_StorageIO.description>-->
 
 
 
 
   <PRF_CoreTierII.label>機器學習</PRF_CoreTierII.label>
-  <PRF_CoreTierII.description>能夠預測結果的機器可以解決許多設計問題。想像一下能自我改良的機器……\n若要繼續研究，需將工廠研究終端連接到高科技研究台。</PRF_CoreTierII.description>
+  <PRF_CoreTierII.description>能夠預測結果的設備可以解決我們的許多設計難題。想像一台能夠改進自身的設備……\n要繼續前進，我們需要一台連接到高科技研究桌的工廠研究終端。</PRF_CoreTierII.description>
   
   <PRF_CoreTierIII.label>二進位系統</PRF_CoreTierIII.label>
-  <PRF_CoreTierIII.description>只要有足夠多的 0 和 1，就能用它們的序列表示任何事物。</PRF_CoreTierIII.description>
+  <PRF_CoreTierIII.description>只要有足夠多的一和零，萬物都可以用它們來描述。</PRF_CoreTierIII.description>
 
 
 
@@ -64,20 +64,20 @@
 
 
 
-  <PRF_CoreTierO.label>齒輪傳動原理</PRF_CoreTierO.label>
-  <PRF_CoreTierO.description>早期工業化技術，可改良資源收集，將垃圾、原料或廢金屬加工成有用的產物。\n這些早期設備使用齒輪和滑槽，靠木材和煤炭驅動。</PRF_CoreTierO.description>
+  <PRF_CoreTierO.label>齒輪機械</PRF_CoreTierO.label>
+  <PRF_CoreTierO.description>工業化的黎明。收集資源並將其變成有用之物的更好方法。廢料、原材料或廢鐵從一邊進去，有用的產品從另一邊出來。\n這些最早的設備由齒輪和滑槽組成，靠木材和煤炭運轉。</PRF_CoreTierO.description>
   <PRF_CoreTierO.discoveredLetterTitle>早期自動化</PRF_CoreTierO.discoveredLetterTitle>
   <PRF_CoreTierI.label>歐拉恆等式</PRF_CoreTierI.label>
-  <PRF_CoreTierI.description>萊昂哈德・歐拉發展了連結物理學、幾何學和代數的數學體系。\n利用這些公式，可以自動生產石磚等基礎材料和簡單的藝術品。\n把材料放在白色輸入區域。機器會依工作清單加工，並把成品放到可調整的綠色輸出格。</PRF_CoreTierI.description>
+  <PRF_CoreTierI.description>萊昂哈德·歐拉為物理、幾何和代數之間的相互作用建立了數學體系。\n有了這些公式，就能自動生產石磚等基礎材料。\n把清單所需的材料放進白色輸入區域。成品會出現在黃色輸出格，你可以調整它的位置。</PRF_CoreTierI.description>
   <PRF_CoreTierI.discoveredLetterTitle>真正的自動化開始了</PRF_CoreTierI.discoveredLetterTitle>
   <PRF_CoreTierII.discoveredLetterTitle>機器學習</PRF_CoreTierII.discoveredLetterTitle>
   <PRF_CoreTierIII.discoveredLetterTitle>二進位系統</PRF_CoreTierIII.discoveredLetterTitle>
-  <PRF_CoreTierIV.label>量子位元技術</PRF_CoreTierIV.label>
-  <PRF_CoreTierIV.description>利用現實本身的量子特性，解決運算需求呈指數成長的問題。</PRF_CoreTierIV.description>
-  <PRF_CoreTierIV.discoveredLetterTitle>量子位元技術：解鎖第四級</PRF_CoreTierIV.discoveredLetterTitle>
-  <PRF_CoreTierIV.discoveredLetterText>量子位元技術帶來了先進運算和尖端設備。這是不是已經接近瘋狂了？接下來會發生什麼？¤%。\n歡迎在工作坊頁面或 Discord 提出建議。\n\n感謝遊玩！</PRF_CoreTierIV.discoveredLetterText>
-  <PRF_CoreTierII.discoveredLetterText>18 世紀發展的數學模型推動了全球工業革命。齒輪傳動和加壓技術讓煤炭及電力可用於大量加工基礎材料。\n1837 年，托馬斯・達文波特取得美國首項電動機專利，艾蜜莉・達文波特也參與了研發。1838 年，莫里茨・馮・雅可比展示了由電動機驅動的船隻。\n配方資料庫從附近工作臺學習配方，並與組裝機共享。\n組裝機和配方資料庫周圍的藍色區域代表資料傳輸範圍。</PRF_CoreTierII.discoveredLetterText>
-  <PRF_CoreTierIII.discoveredLetterText>改良機械技術可以製造更複雜的設備，例如完成工作越多就越快的自適應機器、只開採目標資源的智慧鑽機，以及第一批機械奈米群集設備。\n群集設備每秒會在範圍內隨機挑選幾格執行工作。</PRF_CoreTierIII.discoveredLetterText>
-  <PRF_CoreTierI.discoveredLetterText>萊昂哈德・歐拉發展了連結物理學、幾何學和代數的數學體系。\n利用這些公式，可以自動生產石磚等基礎材料和簡單的藝術品。\n把材料放在白色輸入區域。機器會依工作清單加工，並把成品放到可調整的綠色輸出格。</PRF_CoreTierI.discoveredLetterText>
-  <PRF_CoreTierO.discoveredLetterText>歡迎遊玩 Project RimFactory 測試版！\n\n邀請你展開自動化之旅，從燃燒木材及煤炭的冶煉設備，逐步發展到由 AI 控制、能自我改良的組裝機。\n\n基本用法：將材料放在白色輸入區域，機器便會取用。加工完成後，產物會放在黃色輸出格。\n\n已知最古老的齒輪裝置是安提基特拉機械。人們在 1901 年從一艘約西元前 50 年沉沒的希臘船隻中發現它。約 30 個齒輪組成的系統用來預測日月食等天文現象，也能推算年曆。19 世紀，歐洲的齒輪機械更為先進。直到今天，業界仍使用不依賴電腦的自動化設備。\n\n程式：spdskatr、Nobo、Abnerchen、Little White Mouse、Madara Uchiha、Sn1p3rr3c0n。\n美術：ShotgunFrenzy、Chicken Plucker、Xen、Scythe、totoBrother、"Unknown Alien"、Argon、spdskatr、Thornsworth。\n測試：Malkav、Extrien、Daemon976 及 Steam 志願者。\n翻譯：Natsu_Zirok、十里小飞、AbnerChen、Lucas559-noob。\n特別感謝已離開我們的 Thornsworth 和 Nobo。\n願自動化延續你們的心血。</PRF_CoreTierO.discoveredLetterText>
+  <PRF_CoreTierIV.label>量子位元科技</PRF_CoreTierIV.label>
+  <PRF_CoreTierIV.description>利用現實的量子本質，解決難度呈指數增長的計算問題。</PRF_CoreTierIV.description>
+  <PRF_CoreTierIV.discoveredLetterTitle>量子位元科技：已解鎖 4 級</PRF_CoreTierIV.discoveredLetterTitle>
+  <PRF_CoreTierIV.discoveredLetterText>量子位元科技意味著先進的計算、尖端的機器和工程學。我們也許已經站在瘋狂的邊緣！接下來呢？！¤%。\n歡迎在工作坊分頁留下你的建議。\n\n感謝遊玩！</PRF_CoreTierIV.discoveredLetterText>
+  <PRF_CoreTierII.discoveredLetterText>18 世紀發展的數學模型推動了全球工業革命。齒輪傳動和加壓技術讓煤炭和電力可以用於大規模加工基礎材料。\n1837 年，托馬斯·達文波特獲得美國首項電動機專利，艾米莉·達文波特也參與了研發。1838 年，莫里茨·馮·雅可比展示了由電動機驅動的船隻。\n配方資料庫從附近工作台學習配方，並與組裝機共享。\n組裝機和配方資料庫周圍的藍色區域表示資料傳輸範圍。</PRF_CoreTierII.discoveredLetterText>
+  <PRF_CoreTierIII.discoveredLetterText>新的改進帶來了精密的機器：每完成一個清單就會加速的機器、只開採所需物品的識別型鑽機，以及最早的奈米機械叢集技術。\n使用奈米機械叢集的機器每秒會處理其區域內的幾個隨機格子。</PRF_CoreTierIII.discoveredLetterText>
+  <PRF_CoreTierI.discoveredLetterText>萊昂哈德·歐拉為物理、幾何和代數之間的相互作用建立了數學體系。\n有了這些公式，就能自動生產石磚等基礎材料。\n把清單所需的材料放進白色輸入區域。成品會出現在黃色輸出格，你可以調整它的位置。</PRF_CoreTierI.discoveredLetterText>
+  <PRF_CoreTierO.discoveredLetterText>歡迎使用 RimFactory Evolved！\n\n我們邀請你踏上自動化世界的旅程，從燒木材和煤炭的冶煉爐，一直到由 AI 控制、能夠自我改進的組裝機。\n\n基本用法：把材料放進白色標記的輸入區域，機器就能使用它們。加工一段時間後，機器會把成品放在黃色的輸出格。\n\n已知最古老的齒輪機械是源自希臘的安提基特拉機械，1901 年在一艘約西元前 50 年的沉船中被發現。它由 30 個齒輪組成，可以預測日月食、其他天文現象和年份的更替。19 世紀，先進的齒輪機械在歐洲達到新的高度。直到今天，工業中仍在使用不靠電腦的自動化。\n\n程式：spdskatr、Nobo、Abnerchen、Little White Mouse、Madara Uchiha、Sn1p3rr3c0n。\n美術：ShotgunFrenzy、Chicken Plucker、Xen、Scythe、totoBrother、"Unknown Alien"、Argon、spdskatr、Thornsworth。\n測試：Malkav、Extrien、Daemon976、AerosAtar，以及不可或缺的 Steam 志願者。\n翻譯：Natsu_Zirok、十里小飞、AbnerChen、Lucas559-noob。\n特別感謝已經離開我們的 Thornsworth 和 Nobo。\n願你們在高效生產中安息。</PRF_CoreTierO.discoveredLetterText>
 </LanguageData>

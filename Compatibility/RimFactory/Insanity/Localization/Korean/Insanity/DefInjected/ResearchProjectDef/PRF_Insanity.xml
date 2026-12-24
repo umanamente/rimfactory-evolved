@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFAIPersonaProduction.label>인공지능 인격 생산</PRFAIPersonaProduction.label>
-  <PRFAIPersonaProduction.description>약한 인공지능 코어를 융합하여 인공지능 인격 코어를 만들 수 있습니다.</PRFAIPersonaProduction.description>
+  <PRFAIPersonaProduction.label>인공자아 핵 생산</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>정착민이 기초 인공지능 칩을 융합해 인공자아 핵을 만들 수 있습니다.</PRFAIPersonaProduction.description>
   <PRFAtomicReconstruction.label>원자 재구성</PRFAtomicReconstruction.label>
-  <PRFAtomicReconstruction.description>EMC를 원재료로 변환할 수 있습니다.</PRFAtomicReconstruction.description>
-  <PRFEdiblesSynthesis.label>식용품 합성</PRFEdiblesSynthesis.label>
-  <PRFEdiblesSynthesis.description>EMC의 분자 구조를 변형해 식품을 만듭니다.</PRFEdiblesSynthesis.description>
+  <PRFAtomicReconstruction.description>정착민이 EMC를 다시 원재료로 바꿀 수 있습니다.</PRFAtomicReconstruction.description>
+  <PRFEdiblesSynthesis.label>식품 합성</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>EMC의 분자 구조를 바꾸어 식품을 만듭니다.</PRFEdiblesSynthesis.description>
   <PRFFermiParadox.label>페르미 역설</PRFFermiParadox.label>
   <PRFFermiParadox.description>외계인? 무슨 외계인 말이죠?\n- 완전히 무고한 메카노이드\n\n오르도 히스토리아, 기록 {43039413-a9ad-436d-99e1-63ec2cd944e5}, &lt;i&gt;Euterpe Musings&lt;/i&gt;에 최초 게재 (4256CE).\n\n은하 중심부와 마지막 동기화: 1208YYtp 전.</PRFFermiParadox.description>
-  <PRFManufacturablesProduction.label>공업 제품 생산</PRFManufacturablesProduction.label>
-  <PRFManufacturablesProduction.description>EMC를 생산품 범주의 물품으로도 변환할 수 있습니다.</PRFManufacturablesProduction.description>
+  <PRFManufacturablesProduction.label>공산품 생산</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>정착민이 EMC를 완제품으로도 바꿀 수 있습니다.</PRFManufacturablesProduction.description>
   <PRFNanoMaterials.label>나노 소재</PRFNanoMaterials.label>
-  <PRFNanoMaterials.description>원자 재구성기로 X 복합재와 Y 복합재를 만들 수 있습니다.</PRFNanoMaterials.description>
-  <PRFOrdoDataRummaging.label>오르도 데이터 탐색</PRFOrdoDataRummaging.label>
-  <PRFOrdoDataRummaging.description>양자 장치가 행성 깊은 곳에서 오르도 히스토리아 기록을 방송하는 뒤섞인 전파 신호를 감지했습니다. 신호를 해독하고 더 많은 기술을 발견할 수 있도록 기록을 탐색합니다.</PRFOrdoDataRummaging.description>
+  <PRFNanoMaterials.description>원자 재구성기에서 X 복합재와 Y 복합재를 만들 수 있습니다.</PRFNanoMaterials.description>
+  <PRFOrdoDataRummaging.label>오르도 데이터 뒤지기</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>양자 장치가 행성 깊은 곳에서 나오는 암호화된 무선 신호를 수신합니다. 이 신호는 오르도 히스토리아의 기록을 전송합니다. 해독해서 기록을 뒤져 보면 더 많은 기술을 찾을지도 모릅니다.</PRFOrdoDataRummaging.description>
   <PRFPVersusNP.label>P 대 NP</PRFPVersusNP.label>
   <PRFPVersusNP.description>RSA 암호화를 깨는 데 필요한 것은 암 치료법뿐입니다.\n\n오르도 히스토리아, 기록 {490c3481-b420-4cf9-aa6d-88bcfe651cb0}, 은하 중심부와 마지막 동기화: 1208YYtp 전.</PRFPVersusNP.description>
   <PRFPsychics.label>정신 감응 기술</PRFPsychics.label>
-  <PRFPsychics.description>정신 감응 물품을 생산할 수 있습니다.</PRFPsychics.description>
+  <PRFPsychics.description>정신 감응 물품을 만들 수 있습니다.</PRFPsychics.description>
   <PRFQuantumComputing.label>양자 컴퓨팅</PRFQuantumComputing.label>
-  <PRFQuantumComputing.description>연구를 돕는 양자 컴퓨터 제작법을 배웁니다. 이 특별한 장치를 하이테크 연구 작업대와 연결해야 후속 인새니티 기술을 연구할 수 있습니다.</PRFQuantumComputing.description>
+  <PRFQuantumComputing.description>연구를 돕는 양자 장치의 건설법을 배웁니다. 이 광기 어린 기술을 발전시키려면 장치를 첨단 연구 작업대에 연결해야 합니다.</PRFQuantumComputing.description>
   <PRFRiemannHypothesis.label>리만 가설</PRFRiemannHypothesis.label>
   <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0, 여기서 g는 그레이엄 수, π는 소수 계수 함수입니다.\n\n오르도 히스토리아, 기록 {fb640e1a-1021-474b-b4ba-5ffe61bd2649}, 은하 중심부와 마지막 동기화: 1208YYtp 전.</PRFRiemannHypothesis.description>
-  <PRFSimulationHypothesis.label>아르코 기술</PRFSimulationHypothesis.label>
-  <PRFSimulationHypothesis.description>컴퓨트로늄을 만들어 기존 인공지능 인격 코어의 지능을 향상시키는 방법을 배웁니다.</PRFSimulationHypothesis.description>
+  <PRFSimulationHypothesis.label>초월 기술</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>컴퓨트로늄 생산법을 배워 기존 인공자아 핵의 지능을 높입니다.</PRFSimulationHypothesis.description>
   <PRFTheoryOfEverything.label>만물 이론</PRFTheoryOfEverything.label>
-  <PRFTheoryOfEverything.description>이 시뮬레이션을 해킹해 실제 작동 원리를 알아냅니다.</PRFTheoryOfEverything.description>
-  <PRFTheoryOfEverything.researchMods.0.text>이상한 느낌이 정착민을 휩쓸고 지나갑니다. 정신 신호가 정착지의 양자 장치에서 왔을지도 모른다고 생각합니다. 장치가 무언가를 말하려는 걸까요…</PRFTheoryOfEverything.researchMods.0.text>
-  <PRFVanometrics.label>바노메트릭스</PRFVanometrics.label>
-  <PRFVanometrics.description>바노메트릭 발전기, 무한 화학반응기 및 다른 아르코 기술 시설을 생산할 수 있습니다. 원자 재구성기에서 Z 복합재 생산도 해금됩니다.</PRFVanometrics.description>
+  <PRFTheoryOfEverything.description>시뮬레이션을 해킹해 이 세계가 정말로 어떻게 돌아가는지 알아냅니다.</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>정착민들이 이상한 느낌을 받습니다. 정신 신호가 양자 장치에서 나오는 것 같다고 의심합니다. 어쩌면 무언가 말하려는 것일지도 모릅니다…</PRFTheoryOfEverything.researchMods.0.text>
+  <PRFVanometrics.label>배노메트릭스</PRFVanometrics.label>
+  <PRFVanometrics.description>배노메트릭 발전기, 무한 화학연료 생성기 등 초월 기술 건물을 만들 수 있습니다. 원자 재구성기에서 Z 복합재도 만들 수 있습니다.</PRFVanometrics.description>
   <PaperclipGeneratorKugelblitz.label>EMC 발전기: 쿠겔블리츠</PaperclipGeneratorKugelblitz.label>
   <PaperclipGeneratorKugelblitz.description>EMC 발전기의 최대 효율이 1000%로 증가합니다.</PaperclipGeneratorKugelblitz.description>
   <PaperclipGeneratorQuantumFoamManipulation.label>EMC 발전기: 양자 거품 조작</PaperclipGeneratorQuantumFoamManipulation.label>
   <PaperclipGeneratorQuantumFoamManipulation.description>EMC 발전기의 최대 효율이 2500%로 증가합니다.</PaperclipGeneratorQuantumFoamManipulation.description>
   <PaperclipGeneratorSelfImprovement.label>EMC 발전기: 자기 개선</PaperclipGeneratorSelfImprovement.label>
-  <PaperclipGeneratorSelfImprovement.description>EMC 발전기는 꺼지거나 연료가 떨어지지 않으면 단위 EMC당 발전량이 서서히 증가합니다(최대 500%).</PaperclipGeneratorSelfImprovement.description>
-  <PaperclipProduction.label>E=mc² 공식</PaperclipProduction.label>
-  <PaperclipProduction.description>아인슈타인의 E=mc² 공식의 잠재력을 실현합니다. 원재료를 작은 에너지 큐브(EMC)로 변환하는 에너지 응축기를 건설할 수 있습니다.</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.description>EMC 발전기가 켜져 있고 연료가 끊기지 않는 동안 EMC당 발전량이 서서히 늘어납니다(최대 500%).</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipProduction.label>E=mc² 방정식</PaperclipProduction.label>
+  <PaperclipProduction.description>아인슈타인의 방정식 E=mc²를 최대한 활용합니다. 정착민이 원재료를 작은 에너지 큐브(EMC)로 바꾸는 에너지 응축기를 건설할 수 있습니다.</PaperclipProduction.description>
 </LanguageData>

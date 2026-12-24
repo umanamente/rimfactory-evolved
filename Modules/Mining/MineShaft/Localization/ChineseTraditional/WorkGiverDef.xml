@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsPRF_MineShaft.label>在礦井作業</DoBillsPRF_MineShaft.label>
-  <DoBillsPRF_MineShaft.verb>採礦</DoBillsPRF_MineShaft.verb>
-  <DoBillsPRF_MineShaft.gerund>正在採礦</DoBillsPRF_MineShaft.gerund></LanguageData>
+  <DoBillsPRF_MineShaft.label>在礦井執行清單</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>開採</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>開採於</DoBillsPRF_MineShaft.gerund></LanguageData>

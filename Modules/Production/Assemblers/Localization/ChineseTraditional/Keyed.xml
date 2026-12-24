@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
- <PRF_TypeTwoAssembler_I_HelpText>組裝機通過練習提高速度和品質，空閑時速度加成逐漸消失。添加工作清單，選擇輸出格，提供原料和電力。使用便攜式配方資料庫學習并共享配方。\n\n技能等級：20。藝術：12。</PRF_TypeTwoAssembler_I_HelpText>
-  <PRF_TypeOneAssembler_I_HelpText>按所需順序添加工作清單，選擇輸出格，提供原料并接通電力。通過便攜式配方資料庫從附近工作臺學習配方，再將其放在組裝機的資料庫范圍內。\n\n技能等級：10。藝術：9。</PRF_TypeOneAssembler_I_HelpText>
-  <SAL3_BillReport>當前清單: {0} ({1} 剩餘工作量)</SAL3_BillReport>
-  <SAL3_Products>等待放置的產物：{0}/{1}</SAL3_Products>
-  <SALMessage_NoRecipes>沒有找到配方</SALMessage_NoRecipes>
+ <PRF_TypeTwoAssembler_I_HelpText>此組裝機會在工作中不斷提高速度和品質。閒置時速度加成會逐漸降低。新增清單，選擇輸出格，提供原料並接通電力。用可攜式配方資料庫學習配方並共享給組裝機。\n\n技能等級：{baseSkill}。藝術：{artisticSkill}。</PRF_TypeTwoAssembler_I_HelpText>
+  <PRF_TypeOneAssembler_I_HelpText>按需要的順序新增清單，選擇輸出格，提供原料並接通電力。用可攜式配方資料庫從附近的工作台學習配方，然後把它安裝在組裝機的資料庫範圍內。\n\n技能等級：{baseSkill}。藝術：{artisticSkill}。</PRF_TypeOneAssembler_I_HelpText>
+  <SAL3_BillReport>當前清單：{0}（剩餘工作量：{1}）</SAL3_BillReport>
+  <SAL3_Products>等待放置的成品：{0}/{1}</SAL3_Products>
+  <SALMessage_NoRecipes>沒有找到配方。</SALMessage_NoRecipes>
   <SAL_Name>一個機械</SAL_Name>
-  <SALInspect_RecipeReport>當前清單: {0}\n剩餘工作量: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>有些清單/配方已經被刪除，因此智慧工作站無法使用。</SAL3Alert_SomeBillsRemoved>
-  <SAL3_BillsTabLabel>清單</SAL3_BillsTabLabel>
+  <SALInspect_RecipeReport>當前配方：{0}\n剩餘工作量：{1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>部分清單已刪除，因為智慧組裝機無法再製作它們。</SAL3Alert_SomeBillsRemoved>
+  <SAL3_BillsTabLabel>選單</SAL3_BillsTabLabel>
   <SALToggleForbidden>允許使用禁用物品</SALToggleForbidden>
-  <SALToggleForbidden_Desc>允許/禁止自動工作站拿取禁止物品。打勾表示允許。</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>當前配方的生產效率 ({0}): {1}</SALCurrentProductionSpeed>
-  <RFE.Quantum.Command>匯總</RFE.Quantum.Command>
-  <RFE.Quantum.Description>查看本地圖所有原型量子組裝機產出的傳奇和大師級物品，并管理通知。</RFE.Quantum.Description>
+  <SALToggleForbidden_Desc>允許或不允許自動組裝機取用被禁用的物品。勾選表示允許。</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>當前配方（{0}）的生產速度：{1}</SALCurrentProductionSpeed>
+  <RFE.Quantum.Command>彙總</RFE.Quantum.Command>
+  <RFE.Quantum.Description>檢視本地圖上所有高品質型量子組裝機產出的傳奇級和大師級物品，並管理通知。</RFE.Quantum.Description>
   <RFE.Quantum.Title>量子組裝機</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>傳奇 ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.LegendaryCount>傳奇級 ×{0}</RFE.Quantum.LegendaryCount>
   <RFE.Quantum.MasterworkCount>大師級 ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>本地圖的量子組裝機\n\n自上次查看后\n傳奇 ×{0}\n大師級 ×{1}\n\n點擊打開匯總。</RFE.Quantum.Tooltip>
-  <RFE.Quantum.Recent>自上次查看后</RFE.Quantum.Recent>
+  <RFE.Quantum.Tooltip>本地圖上的量子組裝機\n\n自上次檢視以來\n傳奇級 ×{0}\n大師級 ×{1}\n\n點擊打開彙總。</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>自上次檢視以來</RFE.Quantum.Recent>
   <RFE.Quantum.Lifetime>全部時間</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>物品</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>傳奇</RFE.Quantum.Legendary>
+  <RFE.Quantum.Legendary>傳奇級</RFE.Quantum.Legendary>
   <RFE.Quantum.Masterwork>大師級</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>總計</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>組裝機尚未生產傳奇或大師級物品。</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>自上次查看后沒有新物品。</RFE.Quantum.NoNew>
-  <RFE.Quantum.Show>在右側顯示匯總</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>關閉彙總後通知隱藏 5 秒（現實時間），僅在有新物品時再次出現。此設定適用於此存檔的所有地圖。可隨時在組裝機查看生產總計。</RFE.Quantum.ShowTip>
+  <RFE.Quantum.Empty>組裝機還沒有產出傳奇級或大師級物品。</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>自上次檢視以來沒有新物品。</RFE.Quantum.NoNew>
+  <RFE.Quantum.Show>在右側顯示彙總</RFE.Quantum.Show>
+  <RFE.Quantum.ShowTip>關閉彙總後，提示會隱藏 5 秒（現實時間），只有出現新物品時才會再次顯示。此設定適用於本存檔的所有地圖。總產量隨時可以在組裝機上檢視。</RFE.Quantum.ShowTip>
 </LanguageData>

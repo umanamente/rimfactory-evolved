@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RecipeDatabase_HelpText>Coloca la base de datos de recetas al alcance de una mesa de trabajo. Abre su pestaña Recetas, selecciona una receta e inicia su aprendizaje. Reinstala la base de datos dentro del alcance de datos de un ensamblador para compartir las recetas aprendidas. Puede almacenar recetas de varias mesas de trabajo.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeDatabase_HelpText>Coloca la base de datos de recetas al alcance de una mesa de trabajo. Abre la pestaña «Recetas», elige una receta e inicia el aprendizaje. Luego coloca la base de datos en el área de datos de un ensamblador para transferirle las recetas aprendidas. Puede guardar recetas de varias mesas.</PRF_RecipeDatabase_HelpText>
   <PRF_RecipeTab_TabName>Recetas</PRF_RecipeTab_TabName>
-  <PRF_RecipeTab_FilterSaved>Mostrar guardadas</PRF_RecipeTab_FilterSaved>
-  <PRF_RecipeTab_FilterLearnable>Mostrar aprendibles</PRF_RecipeTab_FilterLearnable>
-  <PRF_RecipeTab_FilterQueue>Mostrar en cola</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Guardadas</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>Por aprender</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>En cola</PRF_RecipeTab_FilterQueue>
   <PRF_RecipeTab_Button_Learn>Aprender</PRF_RecipeTab_Button_Learn>
   <PRF_RecipeTab_Button_Cancel>Cancelar</PRF_RecipeTab_Button_Cancel>
   <PRF_RecipeTab_Button_Forget>Olvidar</PRF_RecipeTab_Button_Forget>
   <PRF_RecipeTab_Button_Abort>( {0} ) Cancelar</PRF_RecipeTab_Button_Abort>
-  <SALMessage_NoDataDiskFound>Coloca primero un disco de datos cerca.</SALMessage_NoDataDiskFound>
-  <SALDataStartEncoding>Importar receta...</SALDataStartEncoding>
-  <SALDataStartEncoding_Desc>Importa una nueva receta desde mesas de trabajo cercanas.</SALDataStartEncoding_Desc>
-  <SALDataCancelBills>Cancelar órdenes</SALDataCancelBills>
+  <SALMessage_NoDataDiskFound>Coloca antes un soporte de datos cerca.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Importar receta…</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Importa una receta nueva de las mesas de trabajo cercanas.</SALDataStartEncoding_Desc>
+  <SALDataCancelBills>Cancelar proyectos</SALDataCancelBills>
   <SAL3_StoredRecipes>Recetas almacenadas: {0}</SAL3_StoredRecipes></LanguageData>

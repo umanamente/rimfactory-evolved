@@ -120,7 +120,7 @@ public sealed partial class InterfaceProbe : GameComponent
     /// <summary>Fills in the descriptions of every language of the mod with the values of the loaded Defs.</summary>
     private void Descriptions(LoadedLanguage active)
     {
-        var apply = AccessTools.Method(AccessTools.TypeByName("ProjectRimFactory.Common.DefDescriptionFields"), "Apply");
+        var apply = AccessTools.Method(AccessTools.TypeByName("ProjectRimFactory.Common.DefDescriptionFields"), "Apply", [typeof(ThingDef)]);
         var names = (IReadOnlyCollection<string>)AccessTools.Property(
             AccessTools.TypeByName("ProjectRimFactory.Common.DescriptionValues"), "Names").GetValue(null);
         // The game adds the native name to its folders, such as "German (Deutsch)".

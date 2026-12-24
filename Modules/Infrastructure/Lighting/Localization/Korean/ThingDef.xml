@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_WallLight.label>벽 등</PRF_WallLight.label>
-    <PRF_WallLight.description>주변을 밝혀주는 전등.\n이동 속도와 작업 속도를 유지하기 위해선 빛이 필요합니다.\n\n다른 벽 등과는 다르게, 설치된 벽의 모든 면에 동시에 설치됩니다.\n작은 방에 적합하며, 컬러 조명 연구를 완료했다면 빛의 색상도 전환할 수 있습니다.</PRF_WallLight.description>
+    <PRF_WallLight.label>고급 벽등</PRF_WallLight.label>
+    <PRF_WallLight.description>주변을 밝히는 전기 벽등입니다. 사람은 빛이 있어야 제 속도로 움직이고 일합니다.\n\n다른 벽등과 달리 여러 면에서 빛나며 여러 가지 벽에 맞게 이어집니다.\n작은 방이나 비좁은 공간에 좋습니다.\n색 조명을 연구했다면 색상을 바꿀 수 있습니다.</PRF_WallLight.description>
 
-    <PRF_SunWallLight.label>벽 태양등</PRF_SunWallLight.label>
-    <PRF_SunWallLight.description>대량의 전력을 소모하지만 작물이 자랄 수 있을 정도로 주변을 밝혀주는 벽 등.\n밤이 되면 자동으로 꺼집니다.</PRF_SunWallLight.description>
+    <PRF_SunWallLight.label>고급 벽 태양등</PRF_SunWallLight.label>
+    <PRF_SunWallLight.description>작물이 자랄 만큼 밝은 산업용 벽등이지만 전력을 엄청나게 소비합니다. 밤에는 자동으로 꺼집니다.</PRF_SunWallLight.description>
 
     <PRF_IndustrialLamp.label>산업용 조명</PRF_IndustrialLamp.label>
-    <PRF_IndustrialLamp.description>주변을 밝혀주는 전등.\n야외에 설치해도 문제 없으며, 공장 부지를 밝힐 수 있도록 매우 넓은 범위까지 빛을 비춥니다.\n컬러 조명 연구를 완료했다면 빛의 색상도 전환할 수 있습니다.</PRF_IndustrialLamp.description>
+    <PRF_IndustrialLamp.description>넓은 구역을 밝히는 강력한 전등입니다.\n실내외 어디서든 아주 넓은 곳을 비추어 공장 홀에 알맞습니다.\n색 조명을 연구했다면 색상을 바꿀 수 있습니다.</PRF_IndustrialLamp.description>
  
-    <PRF_Floorspotlight.label>바닥 조명</PRF_Floorspotlight.label>
-    <PRF_Floorspotlight.description>주변을 밝혀주는 전등.\n실내뿐만 아니라 옥외 설치도 가능합니다.\n컬러 조명 연구를 완료했다면 빛의 색상도 전환할 수 있습니다.</PRF_Floorspotlight.description>
+    <PRF_Floorspotlight.label>바닥 조명등</PRF_Floorspotlight.label>
+    <PRF_Floorspotlight.description>주변을 밝히는 전등입니다.\n실내와 실외에서 모두 작동합니다.\n색 조명을 연구했다면 여러 색상을 쓸 수 있습니다.</PRF_Floorspotlight.description>
   <PRF_SunWallLight.comps.4.offMessage>식물 휴면 시간에 꺼짐</PRF_SunWallLight.comps.4.offMessage>
 </LanguageData>

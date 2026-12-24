@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_SteleAncientConveyor.label>Convoyeur antique</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>Une stèle en pierre à la forme d'un convoyeur antique, avec un virage à la base.</RFE_SteleAncientConveyor.description>
-  <RFE_StelePegasusWing.label>Aile de Pégase</RFE_StelePegasusWing.label>
+  <RFE_SteleAncientConveyor.label>Un convoyeur ancien</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Une stèle de pierre en forme de convoyeur ancien, avec un virage à la base.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>L'aile de Pégase</RFE_StelePegasusWing.label>
   <RFE_StelePegasusWing.description>Une grande stèle représentant un Pégase en plein vol. Le sommet de la dalle suit le contour de son aile.</RFE_StelePegasusWing.description>
   <RFE_SteleSplitter.label>Répartiteur</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>Une stèle en pierre à la forme d'une jonction de convoyeur. Deux bandes se ramifient au-dessus du boîtier du répartiteur.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>Une stèle de pierre en forme de bifurcation de convoyeur. Deux convoyeurs s'écartent au-dessus du boîtier du répartiteur.</RFE_SteleSplitter.description>
 </LanguageData>

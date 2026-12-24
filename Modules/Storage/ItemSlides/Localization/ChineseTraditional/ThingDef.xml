@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_ItemSlide.label>物品投料槽</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>殖民者或無人機可以透過投料槽向正對的輸送帶供料，不必另外設置儲存區和提取器。它相當於一塊會自動把物品推上輸送帶的小型儲存區。</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.description>殖民者或無人機可以把物品放進投料槽，送上它所朝向的輸送帶，不需要儲存區和物品提取器。它其實就是一個小儲存區，會自動把物品推上輸送帶。</PRF_ItemSlide.description></LanguageData>

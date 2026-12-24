@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_IOPort_I_HelpText>Yhdistä portti varastoon, valitse Varastoon tai Varastosta ja säädä sitten tarvittaessa esinesuodatinta sekä lähtörajoja.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nToiminta RimFridgen kanssa voi olla ajoittain erikoista. Jos portti ei toimi, tarkista asetukset ja vaihda sitä tulo- ja lähtötilan välillä. Säätö saattaa vaatia hieman kokeilua.</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>Tulostasot…</PRFIOOutputSettings>
-  <PRFIOMode>I/O-tila</PRFIOMode>
-  <PRFIOInput>Syöttö</PRFIOInput>
+  <PRF_IOPort_I_HelpText>Linkitä portti varastoon, valitse "Varastoon" tai "Varastosta" ja aseta tarvittaessa lähdön suodattimet ja rajat.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nYhteistyö RimFridgen kanssa oikuttelee joskus. Jos portti ei toimi, tarkista asetukset ja vaihda kerran tulosta lähtöön ja takaisin.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Lähtöasetukset…</PRFIOOutputSettings>
+  <PRFIOMode>Tulo-/lähtötila</PRFIOMode>
+  <PRFIOInput>Tulo</PRFIOInput>
   <PRFIOOutput>Lähtö</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>Kun tämä on käytössä, I/O-portti palauttaa tuotteen kuljetusalustalle, jos pinon koko on pienempi kuin X. Se ottaa myös tuotteita vain, jos varastossa on riittävästi tilaa vähintään X:n täyttämiseen.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>Kun tämä on käytössä, I/O-portti lopettaa tuotteiden ottamisen, jos joko pinon koko on täysi tai se on suurempi tai yhtä suuri kuin X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum_UseTooltip>Kun tämä on päällä, portti palauttaa esineensä varastoon heti, kun pinossa on alle X kappaletta. Lisäksi se ottaa esineitä vain, jos varastossa on niitä minimiä enemmän.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Kun tämä on päällä, portti ei ota lisää, kun pino on täynnä tai siinä on vähintään X kappaletta.</IOPort_Maximum_UseTooltip>
   <IOPort_Minimum>Nykyinen minimi: {0}</IOPort_Minimum>
-  <IOPort_Maximum>Nykyinen maksimikoko: {0}</IOPort_Maximum>
+  <IOPort_Maximum>Nykyinen maksimi: {0}</IOPort_Maximum>
   <RFE_PortPawnIntake>Hyväksy toimitukset</RFE_PortPawnIntake>
-  <RFE_PortPawnIntakeDesc>Pojat voivat jättää tavaroita tänne, kun tämä portti on lähempänä kuin valitsemaansa varasto. Varastoyksikkö määrittää prioriteetin, suodattimet ja pääsyn. Noutot voivat jatkua toimitusten aikana.</RFE_PortPawnIntakeDesc>
+  <RFE_PortPawnIntakeDesc>Yhdyskuntalaiset voivat jättää tavarat tänne, kun tämä portti on lähempänä kuin heidän valitsemansa varasto. Varasto määrää prioriteetin, suodattimet ja pääsyn. Noudot voivat jatkua toimitusten aikana.</RFE_PortPawnIntakeDesc>
   <RFE_PortMachineAccess>Tarjoa koneille</RFE_PortMachineAccess>
-  <RFE_PortMachineAccessDesc>Salli koneiden, joilla on tämä portti syöttöalueella, ottaa vapaasti varastosta tavaroita. Kolonistit voivat käyttää porttia samanaikaisesti.</RFE_PortMachineAccessDesc>
+  <RFE_PortMachineAccessDesc>Koneet, joiden syöttöalueella tämä portti on, saavat ottaa varaamattomia tavaroita suoraan linkitetystä varastosta. Yhdyskuntalaiset voivat käyttää porttia samaan aikaan.</RFE_PortMachineAccessDesc>
 
-  <RFE_Ports_Access>Kolonistien pääsy</RFE_Ports_Access>
+  <RFE_Ports_Access>Yhdyskuntalaisten pääsy</RFE_Ports_Access>
   <RFE_Ports_Back>Edellinen</RFE_Ports_Back>
   <RFE_Ports_Choose>Muokkaa portteja</RFE_Ports_Choose>
   <RFE_Ports_Close>Sulje</RFE_Ports_Close>
-  <RFE_Ports_Compatible>Kelvolliset</RFE_Ports_Compatible>
+  <RFE_Ports_Compatible>Sopiva</RFE_Ports_Compatible>
   <RFE_Ports_Connected>Linkitetyt portit</RFE_Ports_Connected>
   <RFE_Ports_Count>Portit</RFE_Ports_Count>
-  <RFE_Ports_Current>Liittynyt</RFE_Ports_Current>
+  <RFE_Ports_Current>Linkitetty</RFE_Ports_Current>
   <RFE_Ports_Direct>Valitse varasto kartalta tai luettelosta</RFE_Ports_Direct>
   <RFE_Ports_Edit>Nimeä uudelleen</RFE_Ports_Edit>
-  <RFE_Ports_EditAll>Kaikki</RFE_Ports_EditAll>
-  <RFE_Ports_Editable>Voi muuttaa</RFE_Ports_Editable>
-  <RFE_Ports_Empty>Ei linkitettyjä porteja</RFE_Ports_Empty>
-  <RFE_Ports_Filter>Esineen suodatin</RFE_Ports_Filter>
+  <RFE_Ports_EditAll>Kaikille</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>Muokattavissa</RFE_Ports_Editable>
+  <RFE_Ports_Empty>Ei linkitettyjä portteja</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Tavarasuodatin</RFE_Ports_Filter>
   <RFE_Ports_Fixed>Vain lähtö</RFE_Ports_Fixed>
   <RFE_Ports_Flow>Suunta</RFE_Ports_Flow>
-  <RFE_Ports_Forbid>Estä jakautuvat esineet</RFE_Ports_Forbid>
+  <RFE_Ports_Forbid>Kiellä lähtevät tavarat</RFE_Ports_Forbid>
   <RFE_Ports_From>Varastosta</RFE_Ports_From>
   <RFE_Ports_High>Maks</RFE_Ports_High>
-  <RFE_Ports_Hint>Vain muokatut asetukset muuttavat</RFE_Ports_Hint>
-  <RFE_Ports_InvalidLimit>Anna kelvollinen luku. Minimi ei voi ylittää maksimiä.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Hint>Vain muokatut asetukset muuttuvat</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>Anna kelvollinen luku. Minimi ei saa olla maksimia suurempi.</RFE_Ports_InvalidLimit>
   <RFE_Ports_Limit>Lähtöasetukset</RFE_Ports_Limit>
-  <RFE_Ports_LinkEdit>Vaihda varastoa</RFE_Ports_LinkEdit>
+  <RFE_Ports_LinkEdit>Vaihtaa varastoa</RFE_Ports_LinkEdit>
   <RFE_Ports_Low>Min</RFE_Ports_Low>
-  <RFE_Ports_Map>Valitse täällä tai kartalta</RFE_Ports_Map>
-  <RFE_Ports_MapOver>Napsauta valitaksesi</RFE_Ports_MapOver>
+  <RFE_Ports_Map>Valitse täältä tai kartalta</RFE_Ports_Map>
+  <RFE_Ports_MapOver>Valitse napsauttamalla</RFE_Ports_MapOver>
   <RFE_Ports_NoLink>Ei linkkiä</RFE_Ports_NoLink>
   <RFE_Ports_NoneAvailable>Yhteensopivaa varastoa ei löytynyt</RFE_Ports_NoneAvailable>
-  <RFE_Ports_Now>Liittynyt</RFE_Ports_Now>
-  <RFE_Ports_OutOf>kokoista</RFE_Ports_OutOf>
+  <RFE_Ports_Now>Linkitetty</RFE_Ports_Now>
+  <RFE_Ports_OutOf>/</RFE_Ports_OutOf>
   <RFE_Ports_Picker>Valitse varasto</RFE_Ports_Picker>
   <RFE_Ports_Port>Portti</RFE_Ports_Port>
-  <RFE_Ports_PortTip>Aseta varasto ja suunta valittuihin porteihin. Valitse varasto suoraan kartalta tai luettelosta.</RFE_Ports_PortTip>
+  <RFE_Ports_PortTip>Aseta valittujen porttien varasto ja suunta. Valitse varasto kartalta tai luettelosta.</RFE_Ports_PortTip>
   <RFE_Ports_Ports>Portit</RFE_Ports_Ports>
   <RFE_Ports_Preview>Esikatselu</RFE_Ports_Preview>
   <RFE_Ports_Search>Etsi varastoa</RFE_Ports_Search>
-  <RFE_Ports_Shared>Useita eri varastoja</RFE_Ports_Shared>
-  <RFE_Ports_Sort>Järjestä uudelleen</RFE_Ports_Sort>
+  <RFE_Ports_Shared>Eri varastoja</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Järjestä</RFE_Ports_Sort>
   <RFE_Ports_Store>Varasto</RFE_Ports_Store>
-  <RFE_Ports_StoreTip>Hallinnoi varastoa ja sen liitettyjä porteja.</RFE_Ports_StoreTip>
-  <RFE_Ports_Switch>Uusi varasto</RFE_Ports_Switch>
+  <RFE_Ports_StoreTip>Hallitse varastoa ja siihen linkitettyjä portteja.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Vaihtaa varastoa</RFE_Ports_Switch>
   <RFE_Ports_To>Varastoon</RFE_Ports_To>
   <RFE_Ports_Unchanged>Ei muutosta</RFE_Ports_Unchanged>
   <RFE_Ports_Unlink>Irrota</RFE_Ports_Unlink>
-  <RFE_Ports_Varies>Sekalainen</RFE_Ports_Varies>
+  <RFE_Ports_Varies>Eri asetuksia</RFE_Ports_Varies>
   <RFE_Ports_Planned>Suunniteltu</RFE_Ports_Planned>
-  <RFE_Ports_Building>Rakennetaan</RFE_Ports_Building>
+  <RFE_Ports_Building>Rakenteilla</RFE_Ports_Building>
   <RFE_Ports_SmartPort>Edistynyt portti</RFE_Ports_SmartPort>
-  <RFE_Ports_Pusher>Työntäjä</RFE_Ports_Pusher>
-  <RFE_Ports_CooledPort>Jääportti</RFE_Ports_CooledPort>
-  <RFE_Ports_Waiting>Odottaa varaston rakentamista</RFE_Ports_Waiting>
-  <RFE_Ports_PendingLinks>Portit yhdistetään rakennuksen jälkeen</RFE_Ports_PendingLinks>
+  <RFE_Ports_Pusher>Työntöportti</RFE_Ports_Pusher>
+  <RFE_Ports_CooledPort>Jäähdytetty portti</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>Odottaa varaston valmistumista</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Portit linkitetään rakentamisen jälkeen</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Tarpeen mukaan</RFE_Ports_OnDemand>
-  <RFE_Ports_Smart>Pojan vastaanotto ja koneen käyttö</RFE_Ports_Smart>
+  <RFE_Ports_Smart>Yhdyskuntalaisten toimitukset ja koneiden pääsy</RFE_Ports_Smart>
 </LanguageData>

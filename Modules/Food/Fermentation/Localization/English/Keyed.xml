@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Translators: Help text for setting up a Fermenting Barrel; explains bill configuration, output placement,
-       ingredient placement, smart hopper toggle, and power requirement. -->
-  <PRF_FermentingBarrel_HelpText>To set up this building, go to the “Bills” tab and add the bills you want in order. Then configure the output so that the yellow cell is where you want the products to be placed after fermentation. Finally, place the raw ingredients around it (if you are using a smart hopper, remember to check "toggle allow forbidden"), and give it power.</PRF_FermentingBarrel_HelpText></LanguageData>
+  <!-- Translators: Help text for setting up a fermenting tank. Use the exact local text of the toggle
+       SALToggleForbidden ("Allow using forbidden") in the quotation marks. -->
+  <PRF_FermentingBarrel_HelpText>To set up this building, go to the “Bills” tab and add the bills you want in order. Then configure the output so that the yellow cell is where you want the products to be placed after fermentation. Finally, place the raw ingredients around it (if you are using a smart hopper, remember to turn on “Allow using forbidden”), and give it power.</PRF_FermentingBarrel_HelpText></LanguageData>

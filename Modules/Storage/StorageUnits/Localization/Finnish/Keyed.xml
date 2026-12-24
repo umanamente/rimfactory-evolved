@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DigitalStorageUnit_I_HelpText>Digitaalinen varasto (DSU) kerää varastoidut esineet keskimmäiseen ruutuunsa. Oletuskapasiteetti on 768 pinoa, ja sitä voi muuttaa modin asetuksissa.\n\nEtsi varastoituja esineitä Esineet-välilehden hakukentällä. Napsauta esinettä hiiren oikealla painikkeella nähdäksesi käytettävissä olevat toiminnot. Asukkaiden käyttöoikeus -painike määrittää, voivatko asukkaat käsitellä esineitä suoraan vai tarvitsevatko he tulo-/lähtöportteja.</PRF_DigitalStorageUnit_I_HelpText>
-  <RFE_AdvancedStorageColors>Lisävaraston värit</RFE_AdvancedStorageColors>
-  <RFE_AdvancedStorageColorsTip>Avaa koko editorin säätääksesi RGB-arvoja, värjätä yksittäisiä kassetteja ja lohkoja, räätälöi jäähdytysvaikutuksia ja kopioi ulkonäkö. Kun pois päältä, valitse yksi väri kaikille sisällöille. Vaihtaminen säilyttää olemassa olevat värit.</RFE_AdvancedStorageColorsTip>
+  <PRF_DigitalStorageUnit_I_HelpText>Digitaalinen varasto (DSU) kerää esineet keskiruutuunsa. Siihen mahtuu {capacity} pinoa. Kapasiteettia voi muuttaa modin asetuksissa.\n\nTavarat-välilehden haku löytää varastoidut esineet. Kun napsautat esinettä hiiren oikealla painikkeella, näet mahdolliset toiminnot. Painike "Yhdyskuntalaisten pääsy" ratkaisee, saavatko yhdyskuntalaiset ottaa tavaroita suoraan vai onko heidän käytettävä tulo-/lähtöportteja.</PRF_DigitalStorageUnit_I_HelpText>
+  <RFE_AdvancedStorageColors>Varaston väreille lisäasetukset</RFE_AdvancedStorageColors>
+  <RFE_AdvancedStorageColorsTip>Avaa täyden muokkaimen: RGB-arvot, yksittäiset kasetit ja lohkot, jäätehosteet ja ulkoasun kopiointi. Kun tämä on pois päältä, valitset koko sisällölle yhden värin. Värit säilyvät, kun vaihdat tilaa.</RFE_AdvancedStorageColorsTip>
   <RFE_DisplayColor>Varaston väri</RFE_DisplayColor>
-  <RFE_DisplayColorTip>Valitse yksi väri kaikille varastoyksikön sisällöille. Ota lisäeditori käyttöön modin asetuksissa saadaksesi enemmän vaihtoehtoja.</RFE_DisplayColorTip>
+  <RFE_DisplayColorTip>Valitse väri varaston koko sisällölle. Lisäasetusten muokkain otetaan käyttöön modin asetuksissa.</RFE_DisplayColorTip>
   <RFE_DisplayBlue>Sininen</RFE_DisplayBlue>
-  <RFE_DisplaySky>Taivaan sininen</RFE_DisplaySky>
+  <RFE_DisplaySky>Taivaansininen</RFE_DisplaySky>
   <RFE_DisplayMint>Minttu</RFE_DisplayMint>
   <RFE_DisplayGreen>Vihreä</RFE_DisplayGreen>
-  <RFE_DisplayAmber>Keltainen</RFE_DisplayAmber>
+  <RFE_DisplayAmber>Meripihka</RFE_DisplayAmber>
   <RFE_DisplayCoral>Koralli</RFE_DisplayCoral>
   <RFE_DisplayPink>Vaaleanpunainen</RFE_DisplayPink>
-  <RFE_DisplayLilac>Leijona</RFE_DisplayLilac>
+  <RFE_DisplayLilac>Liila</RFE_DisplayLilac>
   <RFE_DisplayWhite>Valkoinen</RFE_DisplayWhite>
   <RFE_DisplayTitle>Varaston ulkoasu</RFE_DisplayTitle>
-  <RFE_DisplayDescription>Säädä värejä ja visuaalisia efektejä. Kopioi tai liitä saman tyyppisen varastoyksikön ulkoasu.</RFE_DisplayDescription>
+  <RFE_DisplayDescription>Säädä värejä ja tehosteita. Voit kopioida ulkoasun ja liittää sen samantyyppiseen varastoon.</RFE_DisplayDescription>
   <RFE_DisplayAll>Kaikki paikat</RFE_DisplayAll>
   <RFE_DisplayPixels>Pikselit</RFE_DisplayPixels>
   <RFE_DisplayBrick>Lohko {0}</RFE_DisplayBrick>
   <RFE_DisplayCassette>Kassetti {0}</RFE_DisplayCassette>
   <RFE_DisplayMixed>Useita värejä</RFE_DisplayMixed>
-  <RFE_DisplayFrost>Ikkunan jää</RFE_DisplayFrost>
-  <RFE_DisplayIcicles>Jäät</RFE_DisplayIcicles>
+  <RFE_DisplayFrost>Huurre lasissa</RFE_DisplayFrost>
+  <RFE_DisplayIcicles>Jääpuikot</RFE_DisplayIcicles>
   <RFE_DisplayLight>Taustavalo</RFE_DisplayLight>
   <RFE_DisplayCopy>Kopioi</RFE_DisplayCopy>
   <RFE_DisplayPaste>Liitä</RFE_DisplayPaste>
-  <RFE_DisplayReset>Oletukset</RFE_DisplayReset>
+  <RFE_DisplayReset>Palauta</RFE_DisplayReset>
   <RFE_DisplayCopied>Varaston ulkoasu kopioitu.</RFE_DisplayCopied>
-  <RFE_DisplayPasteTip>Liitä värit ja efektit saman tyyppisestä varastoyksiköstä. Suodattimet ja sisällöt pysyvät ennallaan.</RFE_DisplayPasteTip>
+  <RFE_DisplayPasteTip>Liitä värit ja tehosteet samantyyppisestä varastosta. Suodattimet ja sisältö eivät muutu.</RFE_DisplayPasteTip>
 </LanguageData>

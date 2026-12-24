@@ -25,7 +25,7 @@
     <discoveredLetterTitle>About: Intro to autominers</discoveredLetterTitle>
     <!-- Translators: Discovery letter text detailing tiers and behaviors of auto‑miners, including mod settings
          for ore types; displayed in the letter window upon completion. -->
-    <discoveredLetterText>You have now researched the auger drill. With this, you have unlocked the tier 1 auto miner.\nThis miner will mine up random items over time, it can start infestations just like vanilla drills.\n\nThe tier 2 miner is the same type of device, it's just faster and will mine steel instead of slag.\n\nTier 3 has two types of miners.\nType one is a random miner like the previous generations, it will mine random rare ores with no stone chunks.\nType two is a new type of miner where you can set exactly what type of ore you want. It will mine mainly that one, but will have a chance to mine junk and rare ores too.\n\nIf you want to enable un-balanced mode for miner and unlock all mod-added ores you can change it in mod settings.</discoveredLetterText>
+    <discoveredLetterText>You have now researched the auger drill. With this, you have unlocked the tier 1 auto miner.\nThis miner will mine up random items over time. It can start infestations just like vanilla drills.\n\nThe tier 2 miner is the same type of device. It's just faster and will mine steel instead of slag.\n\nTier 3 has two types of miners.\nType one is a random miner like the previous generations. It will mine random rare ores with no stone chunks.\nType two is a new type of miner where you can set exactly what type of ore you want. It will mine mainly that one, but will have a chance to mine junk and rare ores too.\n\nIf you want to enable unbalanced mode for miners and unlock all mod-added ores, you can change it in mod settings.</discoveredLetterText>
   </ResearchProjectDef>
 
   <!-- Tier 2 -->
@@ -69,7 +69,7 @@
     <researchViewX>9</researchViewX>
     <!-- Translators: Description outlining two new miner types and their anti‑infestation tech; displayed under
          the research entry and in the discovery letter. -->
-    <description>Build two more advanced forms of miners. One will only produce resources with no stone, and one allows you to target-mine specific resources. Neither of the tier 3 miners will draw infestations thanks to the advanced technology they use to dampen vibrations.</description>
+    <description>Build two more advanced forms of miners. One will only produce resources with no stone, and one allows you to target-mine specific resources. Neither of them will draw infestations thanks to the advanced technology they use to dampen vibrations.</description>
   </ResearchProjectDef>
 
 </Defs>

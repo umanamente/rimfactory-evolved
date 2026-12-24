@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_ItemSlide.label>物品投料槽</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>殖民者或无人机可通过投料槽向正对的传送带供料，无需另设储存区和提取器。它相当于一块会自动把物品推上传送带的小型储存区。</PRF_ItemSlide.description>
+  <PRF_ItemSlide.description>殖民者或无人机可以把物品放进投料槽，送上它所朝向的传送带，不需要储存区和物品提取器。它其实就是一个小储存区，会自动把物品推上传送带。</PRF_ItemSlide.description>
 </LanguageData>

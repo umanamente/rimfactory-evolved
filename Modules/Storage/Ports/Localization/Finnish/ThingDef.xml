@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I.label>tulo-/lähtöportti</PRF_IOPort_I.label>
-  <PRF_IOPort_I.description>Siirtää esineitä linkitettyyn varastoyksikköön tai sieltä pois missä tahansa kartalla.</PRF_IOPort_I.description>
+  <PRF_IOPort_I.description>Siirtää tavaroita mistä tahansa kartalta linkitettyyn varastoon tai päinvastoin.</PRF_IOPort_I.description>
 
   <PRF_IOPort_II.label>edistynyt tulo-/lähtöportti</PRF_IOPort_II.label>
-  <PRF_IOPort_II.description>Siirtokuntalaiset voivat noutaa tavaroita linkitetystä varastosta ja toimittaa tavaroita saman portin kautta, kun se lyhentää kulkumatkaa. Varasto määrää, mitä esineitä se hyväksyy. Noutoalueella olevat koneet voivat ottaa materiaaleja samaan aikaan, kun siirtokuntalaiset käyttävät porttia.</PRF_IOPort_II.description></LanguageData>
+  <PRF_IOPort_II.description>Täällä yhdyskuntalaiset voivat noutaa ja jättää linkitetyn varaston tavaroita, kun se lyhentää matkaa. Varaston suodatin ratkaisee, mitä otetaan vastaan. Koneet, joiden syöttöalueella portti on, voivat ottaa materiaaleja samaan aikaan.</PRF_IOPort_II.description></LanguageData>

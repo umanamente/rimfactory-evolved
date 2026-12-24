@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StorageIO.label>stoccaggio holografico Thornsworth</PRF_StorageIO.label>
-  <PRF_StorageIO.description>Il pittore holografico Thornsworth ha prodotto capolavori per molti anni nonostante lo sviluppo graduale della cecità. Quando la memorizzazione dati in forma di hologramma è stata perfezionata, ha avuto un ruolo fondamentale nello sviluppo dello stoccaggio digitale degli oggetti.\nPermette di archiviare gli oggetti in una unità di stoccaggio digitale, che può trasmettere e ricevere wireless verso qualsiasi porta I/O sulla mappa.\n\nTi mancherai, Thornsworth.</PRF_StorageIO.description>
+  <PRF_StorageIO.label>deposito olografico di Thornsworth</PRF_StorageIO.label>
+  <PRF_StorageIO.description>L'artista di ologrammi Thornsworth creò capolavori per molti anni, anche mentre perdeva a poco a poco la vista. Quando la memoria olografica dei dati fu matura, contribuì in modo decisivo a ricavarne un deposito olografico di oggetti.\nGli oggetti si conservano in un deposito digitale, che li scambia senza fili con qualsiasi porta I/O sulla mappa.\n\nCi mancherai, Thornsworth.</PRF_StorageIO.description>
 
-  <PRF_StorageIO_II.label>magazzino wireless migliorato</PRF_StorageIO_II.label>
-  <PRF_StorageIO_II.description>Avanzamenti nel magazzino wireless.\nTi permette di costruire estrattori I/O (e altro, presto).</PRF_StorageIO_II.description>
+  <PRF_StorageIO_II.label>deposito senza fili migliorato</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>Progressi nel deposito senza fili.\nPermette di costruire porte I/O avanzate, spintori I/O e depositi d'archivio.</PRF_StorageIO_II.description>
 </LanguageData>

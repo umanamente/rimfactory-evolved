@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalFromSlagBulk.label>Metall aus Schlacke in Massen schmelzen</PRF_MetalFromSlagBulk.label>
-  <PRF_MetalFromSlagBulk.description>Nutze Hitze und starke Elektromagnete, um nützliches Metall aus Schlackeschoten in Massen zu extrahieren.</PRF_MetalFromSlagBulk.description>
-  <PRF_MetalFromSlagBulk.jobString>Metall aus Schlacke schmelzen.</PRF_MetalFromSlagBulk.jobString></LanguageData>
+  <PRF_MetalFromSlagBulk.label>Metall aus Schrott schmelzen (Großmenge)</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>Gewinnt mit Hitze und starken Elektromagneten große Mengen nützlichen Metalls aus Stahlschrott.</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>Schmilzt Metall aus Schrott.</PRF_MetalFromSlagBulk.jobString></LanguageData>

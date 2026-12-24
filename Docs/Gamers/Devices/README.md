@@ -21,8 +21,8 @@ Values come from the mod's definitions with default settings. Difficulty, mod se
 
 | Device | Size | Cost | Power | Research |
 |---|---|---|---|---|
-| [Animal Harvester T2](AnimalHandling/PRF_GenericAnimalHarvester.md) | 2×2 | 50 Hay, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 4 PRF_RoboticArm, 75 Steel | 750 W | PRF_AnimalStationsII |
-| [Animal Harvester T3](AnimalHandling/PRF_GenericAnimalHarvester_II.md) | 2×2 | 50 Hay, 2 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 4 PRF_RoboticArm, 100 Steel | 850 W | PRF_AnimalStationsII, PRF_AutomaticFarmingIII |
+| [animal harvester T2](AnimalHandling/PRF_GenericAnimalHarvester.md) | 2×2 | 50 Hay, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 4 PRF_RoboticArm, 75 Steel | 750 W | PRF_AnimalStationsII |
+| [animal harvester T3](AnimalHandling/PRF_GenericAnimalHarvester_II.md) | 2×2 | 50 Hay, 2 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 4 PRF_RoboticArm, 100 Steel | 850 W | PRF_AnimalStationsII, PRF_AutomaticFarmingIII |
 | [milker](AnimalHandling/PRF_Milker.md) | 2×2 | 50 Hay, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 2 PRF_RoboticArm, 50 Steel | 750 W | PRF_AnimalStations |
 | [shearer](AnimalHandling/PRF_Shearer.md) | 2×2 | 50 Hay, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 2 PRF_RoboticArm, 50 Steel | 750 W | PRF_AnimalStations |
 | [advanced slaughterhouse](AnimalHandling/PRF_Slaughterhouse.md) | 3×3 | 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_II, 2 PRF_RoboticArm, 10 Plasteel, 120 Steel | 700 W | PRF_AnimalStationsIII |
@@ -163,15 +163,15 @@ Values come from the mod's definitions with default settings. Difficulty, mod se
 | [quantum assembler (prime)](Production/Assemblers/PRF_TypeTwoAssembler_II.md) | 3×3 | 5 ComponentIndustrial, 4 PRF_ElectronicChip_II, 2 PRF_ElectronicChip_III, 1 PRF_MachineFrame_III, 2 PRF_RoboticArm, 100 Plasteel, 200 Steel | 1000 W | PRF_SelfCorrectingAssemblersII |
 | [quantum assembler (overclocked)](Production/Assemblers/PRF_TypeTwoAssembler_III.md) | 3×3 | 5 ComponentIndustrial, 4 PRF_ElectronicChip_I, 2 PRF_ElectronicChip_III, 1 PRF_MachineFrame_III, 2 PRF_RoboticArm, 100 Plasteel, 150 Steel | 1000 W | PRF_SelfCorrectingAssemblersII |
 | [portable recipe database](Production/PRF_RecipeDatabase.md) | 1×1 | 1 ComponentIndustrial, 1 PRF_DataDisk, 1 PRF_MachineFrame_I, 20 Steel | 250 W | PRF_MagneticTape |
-| [S.A.L assembler Mk.II](Production/SAL/PRF_AutoCrafter.md) | 1×1 | 10 ComponentIndustrial, 2 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 75 Plasteel, 100 Steel | 1200 W | PRF_SALResearchII |
-| [S.A.L assembler Mk.I](Production/SAL/PRF_AutoCrafterSimple.md) | 1×1 | 8 ComponentIndustrial, 1 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 45 Plasteel, 75 Steel | 400 W | PRF_SALResearchI |
-| [S.A.L prime crafter](Production/SAL/PRF_GodlyCrafter.md) | 1×1 | 5 AIPersonaCore, 450 ComponentIndustrial, 50 ComponentSpacer, 5 PRF_ElectronicChip_III, 1 PRF_MachineFrame_I, 4 PRF_RoboticArm, 7500 Plasteel, 100000 Silver, 10000 Steel | 20000 W | PRF_SALGodlyCrafting |
-| [S.A.L overclocked assembler](Production/SAL/PRF_OverclockedAutoAssembler.md) | 1×1 | 40 ComponentIndustrial, 8 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 300 Plasteel, 1000 Silver, 500 Steel | 1700 W | PRF_SALResearchVI |
-| [S.A.L overclocked assembler Mk.II](Production/SAL/PRF_OverclockedAutoAssemblerII.md) | 1×1 | 50 ComponentIndustrial, 10 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 600 Plasteel, 2000 Silver, 1000 Steel | 1900 W | PRF_SALResearchVIII |
-| [S.A.L automated cooker](Production/SAL/PRF_SALAutoCooker.md) | 1×1 | 10 ComponentIndustrial, 2 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 175 Plasteel, 100 Silver, 50 Steel | 1200 W | PRF_SALResearchVII |
-| [S.A.L automated miner](Production/SAL/PRF_SALAutoMinerI.md) | 1×1 | 10 ComponentIndustrial, 1 PRF_ElectronicChip_I, 1 PRF_RoboticArm, 75 Plasteel, 100 Silver, 50 Steel | 1200 W | PRF_SALResearchIII, PRF_AutonomousMining |
-| [S.A.L art machine Mk.I](Production/SAL/PRF_TheArtMachine.md) | 1×1 | 20 ComponentIndustrial, 4 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 100 Plasteel, 300 Silver, 150 Steel | 1200 W | PRF_SALResearchIV |
-| [S.A.L art machine Mk.II](Production/SAL/PRF_TheArtMaster.md) | 1×1 | 30 ComponentIndustrial, 5 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 4 PRF_RoboticArm, 200 Plasteel, 800 Silver, 150 Steel | 1200 W | PRF_SALResearchV |
+| [S.A.L. assembler Mk.II](Production/SAL/PRF_AutoCrafter.md) | 1×1 | 10 ComponentIndustrial, 2 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 75 Plasteel, 100 Steel | 1200 W | PRF_SALResearchII |
+| [S.A.L. assembler Mk.I](Production/SAL/PRF_AutoCrafterSimple.md) | 1×1 | 8 ComponentIndustrial, 1 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 45 Plasteel, 75 Steel | 400 W | PRF_SALResearchI |
+| [S.A.L. prime crafter](Production/SAL/PRF_GodlyCrafter.md) | 1×1 | 5 AIPersonaCore, 450 ComponentIndustrial, 50 ComponentSpacer, 5 PRF_ElectronicChip_III, 1 PRF_MachineFrame_I, 4 PRF_RoboticArm, 7500 Plasteel, 100000 Silver, 10000 Steel | 20000 W | PRF_SALGodlyCrafting |
+| [S.A.L. overclocked assembler](Production/SAL/PRF_OverclockedAutoAssembler.md) | 1×1 | 40 ComponentIndustrial, 8 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 1 PRF_RoboticArm, 300 Plasteel, 1000 Silver, 500 Steel | 1700 W | PRF_SALResearchVI |
+| [S.A.L. overclocked assembler Mk.II](Production/SAL/PRF_OverclockedAutoAssemblerII.md) | 1×1 | 50 ComponentIndustrial, 10 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 600 Plasteel, 2000 Silver, 1000 Steel | 1900 W | PRF_SALResearchVIII |
+| [S.A.L. automated cooker](Production/SAL/PRF_SALAutoCooker.md) | 1×1 | 10 ComponentIndustrial, 2 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 175 Plasteel, 100 Silver, 50 Steel | 1200 W | PRF_SALResearchVII |
+| [S.A.L. automated miner](Production/SAL/PRF_SALAutoMinerI.md) | 1×1 | 10 ComponentIndustrial, 1 PRF_ElectronicChip_I, 1 PRF_RoboticArm, 75 Plasteel, 100 Silver, 50 Steel | 1200 W | PRF_SALResearchIII, PRF_AutonomousMining |
+| [S.A.L. art machine Mk.I](Production/SAL/PRF_TheArtMachine.md) | 1×1 | 20 ComponentIndustrial, 4 ComponentSpacer, 1 PRF_ElectronicChip_I, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 100 Plasteel, 300 Silver, 150 Steel | 1200 W | PRF_SALResearchIV |
+| [S.A.L. art machine Mk.II](Production/SAL/PRF_TheArtMaster.md) | 1×1 | 30 ComponentIndustrial, 5 ComponentSpacer, 1 PRF_ElectronicChip_II, 1 PRF_MachineFrame_I, 4 PRF_RoboticArm, 200 Plasteel, 800 Silver, 150 Steel | 1200 W | PRF_SALResearchV |
 | [robotic machining table](Production/TableRoboticMachining.md) | 3×1 | 5 ComponentIndustrial, 200 Steel | 400 W | PRF_CoreTierO, Electricity |
 
 ## Research

@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Включить или отключить извлечение предметов.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Переключить извлечение</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Включить поворотную руку</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Изменить сторону выгрузки предметов.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Сменить сторону выгрузки</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.NeedToTurnOnPuller>Извлекатель не работает, пока его не включат.</PRF.NeedToTurnOnPuller>
+  <PRF.NeedToTurnOnPuller>Поворотная рука не работает, пока её не включат.</PRF.NeedToTurnOnPuller>
   <PRF.Puller.TakeForbiddenItems>Забирать запрещённые предметы</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>Если включено, извлекатель будет забирать и запрещённые предметы. Со всех забранных предметов запрет снимается автоматически. Настройка задаётся для каждого извлекателя.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsDesc>Если включено, извлекатель берёт по одному предмету за раз. Если выключено, он забирает целые стопки. Настройка задаётся для каждого извлекателя.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.TakeForbiddenItemsDesc>Если включено, рука берёт и запрещённые предметы и снимает с них запрет. Настройка задаётся для каждой руки отдельно.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsDesc>Если включено, рука берёт по одному предмету за раз. Если выключено, она забирает целые стопки. Настройка задаётся для каждой руки отдельно.</PRF.Puller.takeSingleItemsDesc>
   <PRF.Puller.takeSingleItemsHmm>Забирать по одному предмету</PRF.Puller.takeSingleItemsHmm>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Выбрать источник фильтра</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Настройте фильтр извлекаемых предметов.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Скопировать фильтр…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Выберите, какие предметы может забирать это устройство.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
   <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Склад</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF_SimplePuller_I_HelpText>Забирает предметы с лент, из ящиков, цифровых хранилищ, зон, с полок и из умных загрузчиков. Изначально выключен. Настройте фильтр и запустите устройство. По умолчанию оно не выгружает предметы в занятое место или в хранилище, которое их не принимает.\n\nБелые клетки обозначают приём, жёлтая — выгрузку.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>Забирает предметы с земли в прилегающей зоне выращивания. Может подобрать урожай до того, как его унесут поселенцы.</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>Более быстрый извлекатель Mk.II с дополнительными настройками.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Извлекатель Mk.II, встроенный в стену.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>Поворачивает поток предметов на 90 градусов. Белая клетка — приём, жёлтая — выгрузка. После установки можно изменить направление.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_SimplePuller_I_HelpText>Простая поворотная рука, медленнее следующих моделей.\nЗабирает предметы с лент, со складов, из ящиков, цифровых хранилищ, с полок и из умных бункеров. Изначально выключена. Лента может выгружать предметы на склад и без руки, но рука позволяет точнее управлять потоком. Настройте фильтр и другие параметры. По умолчанию рука не выгружает предметы туда, где они не разрешены, и туда, где место занято стеной или другим предметом.\n\nБелая клетка обозначает приём, жёлтая — выгрузку.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Работает как поворотная рука, но берёт предметы не с одной клетки, а с пола по всей соседней зоне выращивания. Может подобрать урожай, который ещё не унесли.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Поворотная рука Mk.II. Работает быстрее Mk.I.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>Поворотная рука Mk.II, встроенная в стену.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Поворачивает поток предметов на 90 градусов. В остальном работает как обычная рука. Белая клетка — приём, жёлтая — выгрузка. После установки можно изменить направление.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>Клетка приёма должна примыкать к зоне выращивания.</PRF_PlaceWorker_GrowZonePuller>
   <RFE_Extraction_Title>Извлечение</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Открыть настройки извлечения. Выбрать, будет ли устройство извлекать предметы, сколько предметов оно забирает за раз и может ли забирать запрещённые. Изменения применяются к выделенным устройствам сразу.</RFE_Extraction_Tip>
+  <RFE_Extraction_Tip>Открыть настройки извлечения. Выберите, забирать ли предметы, сколько брать за раз и брать ли запрещённые. Изменения сразу применяются к выделенным рукам.</RFE_Extraction_Tip>
   <RFE_Extraction_Work>Работа</RFE_Extraction_Work>
   <RFE_Extraction_Portion>За один раз</RFE_Extraction_Portion>
   <RFE_Extraction_Forbidden>Запрещённые</RFE_Extraction_Forbidden>

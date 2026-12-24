@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SmartHopper_HelpText>Умный бункер притягивает соседние предметы на себя. Если вы разместите его рядом с ассемблером, не забудьте включить опцию «разрешить запрещенное» для ассемблера.</PRF_SmartHopper_HelpText>
-  <SmartHopper_SetTargetAmount>Установите мин/макс значения</SmartHopper_SetTargetAmount>
+  <PRF_SmartHopper_HelpText>Умный бункер притягивает к себе предметы с пола и складских клеток рядом и хранит их для сборщика.\n\nЧтобы сборщик мог брать предметы из бункера, включите в его настройках «Брать запрещённые предметы».</PRF_SmartHopper_HelpText>
+  <SmartHopper_SetTargetAmount>Задать минимум и максимум</SmartHopper_SetTargetAmount>
   <SmartHopper_Minimum_Label>Использовать минимальное значение?</SmartHopper_Minimum_Label>
   <SmartHopper_Maximum_Label>Использовать максимальное значение?</SmartHopper_Maximum_Label>
   <SmartHopper_MaximumKeyword>Максимум</SmartHopper_MaximumKeyword>
   <SmartHopper_MinimumKeyword>Минимум</SmartHopper_MinimumKeyword>
-  <SmartHopper_Minimum>Текущий минимальный лимит: {0}</SmartHopper_Minimum>
-  <SmartHopper_Maximum>Текущий максимальный лимит: {0}</SmartHopper_Maximum>
-  <SmartHopper_Minimum_UseTooltip>Когда включено, порт ввода-вывода вернет выведенный предмет в грузовую платформу, если предмет имеет размер меньше X. Он также будет принимать предметы только в том случае, если количество предметов на складе превышает минимальное.</SmartHopper_Minimum_UseTooltip>
-  <SmartHopper_Maximum_UseTooltip>Когда включено, порт ввода-вывода прекратит принимать предметы, если стак заполнен, или размер стака больше или равен X.</SmartHopper_Maximum_UseTooltip>
+  <SmartHopper_Minimum>Текущий минимум: {0}</SmartHopper_Minimum>
+  <SmartHopper_Maximum>Текущий максимум: {0}</SmartHopper_Maximum>
+  <SmartHopper_Minimum_UseTooltip>Если включено, бункер снимает запрет с предметов, когда в стопке меньше X штук. Он также берёт предметы, только если их вокруг больше минимума.</SmartHopper_Minimum_UseTooltip>
+  <SmartHopper_Maximum_UseTooltip>Если включено, бункер перестаёт брать предметы, когда стопка заполнена или в ней не меньше X штук.</SmartHopper_Maximum_UseTooltip>
   <PRF.SmartHopper.ITab.AllowBelt>Конвейеры</PRF.SmartHopper.ITab.AllowBelt>
   <PRF.SmartHopper.ITab.AllowForbidden>Брать запрещённые предметы</PRF.SmartHopper.ITab.AllowForbidden>
   <PRF.SmartHopper.ITab.AllowGround>Земля</PRF.SmartHopper.ITab.AllowGround>

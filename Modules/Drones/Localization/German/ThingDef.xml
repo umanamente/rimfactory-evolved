@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_MiniDroneColumn.label>Drohnensäule</PRF_MiniDroneColumn.label>
-  <PRF_MiniDroneColumn.description>Eine Säule mit {drones} praktischen Drohnen, die dein Thronzimmer oder Essbereich reinigen, Feuer löschen, deine Brennkammern betanken und deine Sachen vom Boden wegbewegen können. Sie kann auch ein Dach tragen und sieht ziemlich hübsch aus.</PRF_MiniDroneColumn.description>
+  <PRF_MiniDroneColumn.description>Eine Säule mit {drones} praktischen Drohnen, die deinen Thronsaal oder Speisesaal reinigen, Feuer löschen, Feuerschalen nachfüllen und Dinge vom Boden aufräumen. Sie trägt auch das Dach und sieht hübsch aus.</PRF_MiniDroneColumn.description>
   <PRF_MiniHelper.label>Werkstatt-Drohnenstation</PRF_MiniHelper.label>
-  <PRF_MiniHelper.description>Eine Mini-Werkstatt-Helfer, der transportieren, kippen, Feuer bekämpfen und Ihre Werkstatt innerhalb eines konfigurierbaren Bereichs reinigen kann. Größere Bereiche erfordern mehr Strom.</PRF_MiniHelper.description>
+  <PRF_MiniHelper.description>Eine kleine Drohnenstation, die in einem einstellbaren Bereich deiner Werkstatt transportiert, reinigt, Schalter betätigt und Brände löscht. Ein größerer Bereich verbraucht mehr Strom.</PRF_MiniHelper.description>
 
-  <PRFDrone.label>Drohn</PRFDrone.label>
+  <PRFDrone.label>Drohne</PRFDrone.label>
   <PRFDrone.description>Eine kleine, niedrig fliegende Drohne.</PRFDrone.description>
   <PRFDrone.tools.0.label>Kopf</PRFDrone.tools.0.label>
 </LanguageData>

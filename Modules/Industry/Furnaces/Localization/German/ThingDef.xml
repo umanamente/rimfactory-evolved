@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FurnaceI.label>Schmelzofen</PRF_FurnaceI.label>
-  <PRF_FurnaceI.description>Ein einfacher Frühstadium-Ofen mit minimaler Automatisierung. Er verbrennt unerwünschte Bekleidung und schmilzt Rohstoffe zu nützlichen Materialien.\n\nNimmt automatisch Eingabematerialien (oder Müll) innerhalb der weißen Zellen um den Ofen – er hat einen Eingabebereich von einer Zelle – und gibt (gelbe Zelle) fertige Metalle in eine Zelle aus, die Sie angeben können.\n(Denken Sie daran, schnell zu entfernen, damit es nicht verstopft.)\nVerwendet Holz als Brennstoff zum Schmelzen.</PRF_FurnaceI.description>
+  <PRF_FurnaceI.label>Hochofen</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Ein einfacher früher Ofen mit etwas Automatisierung. Er verbrennt unerwünschte Kleidung und schmilzt Rohstoffe zu nützlichen Materialien.\n\nNimmt Material (oder Müll) automatisch von den weißen Zellen rund um den Ofen und legt fertiges Metall auf die gelbe Zelle, die du wählen kannst.\n(Räume sie schnell frei, damit sie nicht verstopft.)\nVerbrennt Holz.</PRF_FurnaceI.description>
   <PRF_FurnaceII.label>Industrieofen</PRF_FurnaceII.label>
-  <PRF_FurnaceII.description>Dieser zweite, fortgeschrittenere Ofen ist ein fortschrittliches Industriegerät, das Gegenstände verbrennen und Rohstoffe in nützliche Materialien schmelzen kann.\nEr benötigt sowohl Kraftstoff als auch Strom, ist aber effizienter als der frühere Ofen.</PRF_FurnaceII.description>
-  <PRF_FurnaceIII.label>Fortgeschrittener Ofen</PRF_FurnaceIII.label>
-  <PRF_FurnaceIII.description>Ein fortgeschrittener Ofen, der Gegenstände verbrennt und Rohstoffe schneller schmilzt als die vorherigen Versionen.\n\n(Dieser Ofen ist der beste und schnellste in Project RimFactory.)\n\nImportiert jedes Rezept vom elektrischen Schmelzer und dem Crematorium.</PRF_FurnaceIII.description></LanguageData>
+  <PRF_FurnaceII.description>Ein fortschrittlicherer Industrieofen, der Gegenstände verbrennt und Rohstoffe zu nützlichen Materialien schmilzt.\nBenötigt Brennstoff und Strom, ist aber effizienter als der frühe Ofen.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>fortgeschrittener Ofen</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Ein fortgeschrittener Ofen, der Gegenstände schneller verbrennt und Rohstoffe schneller schmilzt als seine Vorgänger.\n\n(Der beste und schnellste Ofen in Project RimFactory.)\n\nBeherrscht alle Rezepte des Schmelzofens und des Krematoriums.</PRF_FurnaceIII.description></LanguageData>

@@ -3,5 +3,5 @@
 
 
   <!--================================ Cooking ==============================-->
-  <PRF_SelfPrepper_HelpText>자동 식품 준비대입니다. 재료를 공급하면 선택한 출력 칸에 제품을 배출합니다.</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>동물의 사체를 가공해 고기, 가죽 및 기타 부산물을 배출합니다. 대부분의 동물은 두 종류 이상의 자원을 제공하므로 막히지 않도록 출력 칸을 비워 두세요.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>자동 식재료 손질대입니다. 재료를 공급하면 제작법에 따라 가공해 선택한 출력 칸에 놓습니다.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>위험해 보이는 이 기계는 죽은 생물을 처리해 고기, 가죽, 그 밖의 부산물을 내놓습니다. 막히지 않도록 출력 칸을 빨리 비우세요. 한 번에 한 가지 산물만 놓을 수 있는데 대부분의 동물에게서 적어도 두 가지가 나옵니다.</PRF_MeatGrinder_HelpText></LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FuelingMachine.label>polttoainejakelija</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>Yksinkertainen tankkauslaite, joka täydentää tavallisten tankattavien laitteiden, kuten generaattorien, tulimaljojen ja kranaatinheittimien, polttoaineen. Se yrittää tankata lähtöruudussa (keltainen) olevaa laitetta syöttöruudussa (valkoinen) olevilla esineillä.\n\n(Toimii rakennuksilla, joissa on refuelable comp -komponentti, sekä joillakin muilla, esim. SoS ja CE.)</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>tankkauskone</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Yksinkertainen kone, joka täyttää generaattoreita, tulisijoja, kranaatinheittimiä ja muita rakennuksia. Täyttää keltaisessa ruudussa olevan rakennuksen valkoisen ruudun materiaalilla.\n\n(Toimii rakennuksissa, joissa on tavallinen täyttökomponentti, ja joissakin muissa, esimerkiksi SoS:n ja CE:n rakennuksissa.)</PRF_FuelingMachine.description></LanguageData>

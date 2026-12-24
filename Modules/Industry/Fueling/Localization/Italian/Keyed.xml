@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FuelingMachine_HelpText>La macchina di rifornimento è molto semplice da usare. Punta il braccio robotico indicato dalla cella gialla verso la struttura che vuoi alimentare, posiziona il carburante accanto ad essa nelle celle bianche e fornisci energia.\n\nRifornisce la maggior parte delle unità rifornibili standard.\nÈ anche in grado di rifornire mortai e alcuni mortai/turret modded.\n(Supporta i turret CE e i torpedini SoS).</PRF_FuelingMachine_HelpText></LanguageData>
+  <PRF_FuelingMachine_HelpText>La macchina di rifornimento è facile da usare. Punta il braccio robotico (cella gialla) verso l'edificio da rifornire, metti il combustibile sulle celle bianche e collega la corrente.\n\nRifornisce quasi tutti gli edifici comuni.\nPuò rifornire anche i mortai e alcuni mortai e torrette di altri mod.\n(Supporta le torrette di CE e i siluri di SoS.)</PRF_FuelingMachine_HelpText></LanguageData>

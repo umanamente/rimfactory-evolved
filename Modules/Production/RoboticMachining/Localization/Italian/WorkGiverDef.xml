@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsRoboticMachiningTable.label>esegui ordini sul tavolo di lavorazione robotica</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.label>lavora al banco di lavorazione robotizzata</DoBillsRoboticMachiningTable.label>
   <DoBillsRoboticMachiningTable.verb>lavorare</DoBillsRoboticMachiningTable.verb>
-  <DoBillsRoboticMachiningTable.gerund>lavoro su</DoBillsRoboticMachiningTable.gerund>
+  <DoBillsRoboticMachiningTable.gerund>lavorando a</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_T1_Aquaculture.label>piantagione di pesci d’acqua dolce</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Una macchina automatizzata per la pesca in acqua dolce. Per usarla, basta inserire un ordine e la macchina eseguirà il compito.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>piantagione di pesci d’acqua salata</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Una macchina automatizzata per la pesca in acqua salata. Per usarla, basta inserire un ordine e la macchina eseguirà il compito.</PRF_T2_Aquaculture.description>
+  <PRF_T1_Aquaculture.label>allevamento di pesci d'acqua dolce</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Un impianto automatico per allevare pesci d'acqua dolce. Basta aggiungere un ordine per avviarlo.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>allevamento di pesci di mare</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Un impianto automatico per allevare pesci di mare. Basta aggiungere un ordine per avviarlo.</PRF_T2_Aquaculture.description>
   <PRF_FishFood.label>cibo per pesci</PRF_FishFood.label>
-  <PRF_FishFood.description>Alimentazione animale realizzata con carne mista e fonti vegetali, usata per nutrire i pesci nei vasche. Gli umanoidi non dovrebbero mangiarla.</PRF_FishFood.description>
+  <PRF_FishFood.description>Un misto di carne e piante per i pesci nelle vasche. Meglio che gli umani non lo mangino.</PRF_FishFood.description>
 </LanguageData>

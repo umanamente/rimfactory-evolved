@@ -5,14 +5,14 @@
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>oikea näköanturi</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>vasen kuuloanturi</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>oikea kuuloanturi</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
-  <PRFDrone.corePart.parts.left_arm_joint.customLabel>vasen käsivarren liitos</PRFDrone.corePart.parts.left_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.customLabel>vasemman käsivarren nivel</PRFDrone.corePart.parts.left_arm_joint.customLabel>
   <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>vasen käsivarsi</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
-  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>vasen käsi</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
-  <PRFDrone.corePart.parts.right_arm_joint.customLabel>oikea käsivarren liitos</PRFDrone.corePart.parts.right_arm_joint.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>vasen tarttuja</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.customLabel>oikean käsivarren nivel</PRFDrone.corePart.parts.right_arm_joint.customLabel>
   <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>oikea käsivarsi</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
-  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>oikea käsi</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
-  <PRFDrone.corePart.parts.left_propeller.customLabel>vasen pyörre</PRFDrone.corePart.parts.left_propeller.customLabel>
-  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>vasen pyörren lehti</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
-  <PRFDrone.corePart.parts.right_propeller.customLabel>oikea pyörre</PRFDrone.corePart.parts.right_propeller.customLabel>
-  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>oikea pyörren lehti</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>oikea tarttuja</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.customLabel>vasen potkuri</PRFDrone.corePart.parts.left_propeller.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>vasemman potkurin lapa</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.customLabel>oikea potkuri</PRFDrone.corePart.parts.right_propeller.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>oikean potkurin lapa</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
 </LanguageData>

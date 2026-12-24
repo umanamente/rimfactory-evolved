@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalRefining.label>raffinazione metallica</PRF_MetalRefining.label>
-  <PRF_MetalRefining.description>Una raffineria in grado di produrre metalli rari tramite laminazione polimerica combinando chemfuel con acciaio per creare plasteel.</PRF_MetalRefining.description></LanguageData>
+  <PRF_MetalRefining.label>raffinazione dei metalli</PRF_MetalRefining.label>
+  <PRF_MetalRefining.description>Una raffineria che ricava plastacciaio da acciaio e chemfuel mediante laminazione polimerica.</PRF_MetalRefining.description></LanguageData>

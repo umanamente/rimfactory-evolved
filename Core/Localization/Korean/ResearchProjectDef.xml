@@ -1,28 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_CoreTierO.label>시계장치의 원리 (T0)</PRF_CoreTierO.label>
-    <PRF_CoreTierO.description>자동화의 출발점.\n쓰레기, 원자재, 고철 덩어리 등을 한 쪽으로 밀어넣으면 다른 쪽에서 유용한 물건을 얻을 수 있습니다.\n나무와 석탄을 태워 움직이는 톱니바퀴와 튜브.</PRF_CoreTierO.description>
+    <PRF_CoreTierO.label>톱니바퀴의 원리</PRF_CoreTierO.label>
+    <PRF_CoreTierO.description>산업화의 여명. 자원을 모아 쓸모 있는 것으로 바꾸는 더 나은 방법입니다. 폐기물, 원재료, 고철이 한쪽으로 들어가면 다른 쪽으로 쓸모 있는 제품이 나옵니다.\n이 초기 장치는 톱니바퀴와 미끄럼판으로 이루어져 있으며 나무와 석탄으로 작동합니다.</PRF_CoreTierO.description>
     <PRF_CoreTierO.discoveredLetterTitle>초기 자동화</PRF_CoreTierO.discoveredLetterTitle>
-    <PRF_CoreTierO.discoveredLetterText>프로젝트 림팩토리에 발을 딛으신 것을 환영합니다!\n\n나무와 석탄 연료로 가동하는 용광로에서부터 인공지능으로 제어되는 발전된 자가학습 조립기로 이어지는 자동화 발전의 긴 여행으로 당신을 초대합니다.\n\n일반적인 사용법 : 설비 주변의 하얀색 투입 구역에 충분한 재료를 넣으면 스스로 사용합니다.\n시간이 지나면 완성된 물건은 노란색 타일 위로 배출됩니다.\n\n톱니바퀴를 사용한 가장 오래된 기계는 기원전 2세기 후반에서 기원전 1세기 초반 사이에 그리스에서 만들어진 것으로 추정되는 안티키티라 기계로, 1901년 한 난파선에서 발견되었습니다.\n30개의 톱니바퀴를 사용하여 일식과 같은 천문 현상을 관측하고 날짜를 알아내는데 사용했습니다.\n이후 19세기 유럽에서 보다 높은 수준으로 발전을 이루었고, 오늘날에도 컴퓨터 없이 기계적인 부품으로만 이뤄진 자동화 시스템이 여전히 가동 중입니다.\n\n코드 - spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\n아트 - ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\n테스트 - Malkav, Extrien, Daemon976, AerosAtar, and the mandatory Steam volunteers.\n번역 - Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob\n\n지금은 더 이상 함께할 수 없는 ThornSwroth와 Nobo에게 감사의 말을 전합니다.\nRest In Productivity.</PRF_CoreTierO.discoveredLetterText>
+    <PRF_CoreTierO.discoveredLetterText>RimFactory Evolved에 오신 것을 환영합니다!\n\n나무와 석탄을 때는 제련로에서 인공지능이 제어하고 스스로 개선하는 조립기까지, 자동화의 세계로 떠나는 여행에 여러분을 초대합니다.\n\n기본 사용법: 흰색으로 표시된 입력 구역에 재료를 놓으면 기계가 사용합니다. 잠시 가공한 뒤 완제품을 노란색 출력 칸에 놓습니다.\n\n알려진 가장 오래된 톱니바퀴 장치는 그리스의 안티키테라 기계로, 1901년 기원전 50년경의 난파선에서 발견되었습니다. 톱니바퀴 30개로 일식과 월식, 그 밖의 천문 현상과 해의 바뀜을 예측했습니다. 19세기 유럽에서 정교한 톱니바퀴 장치는 새로운 수준에 올랐습니다. 컴퓨터 없는 자동화는 오늘날에도 산업에서 쓰입니다.\n\n코드: spdskatr, Nobo, Abnerchen, Little White Mouse, Madara Uchiha, Sn1p3rr3c0n.\n아트: ShotgunFrenzy, Chicken Plucker, Xen, Scythe, totoBrother, "Unknown Alien", Argon, spdskatr, Thornsworth.\n테스트: Malkav, Extrien, Daemon976, AerosAtar, 그리고 빠질 수 없는 Steam 자원봉사자들.\n번역: Natsu_Zirok, 十里小飞, AbnerChen, Lucas559-noob.\n더는 함께할 수 없는 Thornsworth와 Nobo에게 특별한 감사를 전합니다.\n생산성 속에 편히 잠드소서.</PRF_CoreTierO.discoveredLetterText>
 
-    <PRF_CoreTierI.label>오일러 공식 (T1)</PRF_CoreTierI.label>
-    <PRF_CoreTierI.description>"삼각함수와 지수함수는 동일하다."\n\n산업화된 정착지를 위한 관문입니다\n자동화와 기계 구조에 대한 기초를 연구합니다.\n전기를 사용하여 기초적인 수준의 석재 절삭과 요리같은 작업을 자동화하는데 필수적인 수학적 모델을 개발합니다.</PRF_CoreTierI.description>
+    <PRF_CoreTierI.label>오일러 항등식</PRF_CoreTierI.label>
+    <PRF_CoreTierI.description>레온하르트 오일러는 물리학, 기하학, 대수학 사이의 상호작용을 다루는 수학 체계를 세웠습니다.\n이 공식 덕분에 석재 같은 기본 재료를 자동으로 생산할 수 있습니다.\n계획서에 필요한 재료를 흰색 입력 구역에 놓으세요. 완제품은 노란색 출력 칸에 나오며 위치를 바꿀 수 있습니다.</PRF_CoreTierI.description>
     <PRF_CoreTierI.discoveredLetterTitle>진정한 자동화의 시작</PRF_CoreTierI.discoveredLetterTitle>
-    <PRF_CoreTierI.discoveredLetterText>레온하드 오일러는 물리학, 기하학, 대수학의 관계를 보다 밀접하게 연결시켜주는 수학적 구조를 고안해냈습니다.\n이 공식들이 만들어낸 결과로서, 벽돌이나 예술품과 같은 기본적인 석재 가공을 자동화할 수 있었습니다.\n\n계획서에 적힌 재료를 하얀색 구역에 집어넣으면 노란색 타일로 결과물을 배출합니다.</PRF_CoreTierI.discoveredLetterText>
+    <PRF_CoreTierI.discoveredLetterText>레온하르트 오일러는 물리학, 기하학, 대수학 사이의 상호작용을 다루는 수학 체계를 세웠습니다.\n이 공식 덕분에 석재 같은 기본 재료를 자동으로 생산할 수 있습니다.\n계획서에 필요한 재료를 흰색 입력 구역에 놓으세요. 완제품은 노란색 출력 칸에 나오며 위치를 바꿀 수 있습니다.</PRF_CoreTierI.discoveredLetterText>
 
     <PRF_CoreTierII.label>기계 학습</PRF_CoreTierII.label>
-    <PRF_CoreTierII.description>결과를 예측하는 기계는 기존 설계의 문제를 여럿 해결할 수 있습니다. 스스로 개선하는 기계를 상상해 보세요.\n더 연구하려면 첨단 연구 작업대에 공장 연구 단말기를 연결해야 합니다.</PRF_CoreTierII.description>
+    <PRF_CoreTierII.description>결과를 예측할 수 있는 장치는 우리의 많은 설계 문제를 해결할 수 있습니다. 스스로를 개선하는 장치를 상상해 보세요…\n계속하려면 첨단 연구 작업대에 연결된 공장 연구 단말기가 필요합니다.</PRF_CoreTierII.description>
     <PRF_CoreTierII.discoveredLetterTitle>기계 학습</PRF_CoreTierII.discoveredLetterTitle>
-    <PRF_CoreTierII.discoveredLetterText>18세기에 이뤄진 공학의 발전에 힘입어 전 세계적인 산업 혁명이 촉발되었으며, 석탄과 전기 에너지로 움직이는 일련의 기어 장치와 압력 장치를 통해 대량 생산의 시대를 열었습니다.\n1837년 토머스 대번포트는 에밀리 대번포트와 함께 개발한 전기 모터의 미국 최초 특허를 받았습니다. 1838년 모리츠 헤르만 폰 야코비는 전기 모터로 움직이는 선박을 시연했습니다.\n\n제작법 데이터베이스는 인근 작업대의 제작법을 학습하고 조립기와 공유합니다.\n조립기와 계획서 데이터베이스의 파란색 영역은 계획서를 원격으로 전달할 수 있는 통신 거리를 나타냅니다.
-    </PRF_CoreTierII.discoveredLetterText>
+    <PRF_CoreTierII.discoveredLetterText>18세기에 발전한 수학 모델은 전 세계적인 산업 혁명을 이끌었습니다. 톱니바퀴 전동과 가압 기술 덕분에 석탄과 전기로 기본 재료를 대량 가공할 수 있게 되었습니다.\n1837년 토머스 대번포트는 에밀리 대번포트와 함께 개발한 전기 모터로 미국 최초의 특허를 받았습니다. 1838년 모리츠 폰 야코비는 전기 모터로 움직이는 배를 선보였습니다.\n제작법 데이터베이스는 가까운 작업대에서 제작법을 배워 조립기와 공유합니다.\n조립기와 제작법 데이터베이스 주변의 파란색 구역은 데이터 전송 범위를 나타냅니다.</PRF_CoreTierII.discoveredLetterText>
   
     <PRF_CoreTierIII.label>이진법</PRF_CoreTierIII.label>
-    <PRF_CoreTierIII.description>충분한 1과 0이 있다면 모든 것을 1과 0으로 표현할 수 있습니다.</PRF_CoreTierIII.description>
+    <PRF_CoreTierIII.description>0과 1만 충분하면 세상의 모든 것을 나타낼 수 있습니다.</PRF_CoreTierIII.description>
     <PRF_CoreTierIII.discoveredLetterTitle>이진법</PRF_CoreTierIII.discoveredLetterTitle>
-    <PRF_CoreTierIII.discoveredLetterText>개량 연구를 진행하여 작업 효율을 점차 증가시키는 자가 수정기, 물체를 인식하여 원하는 자원만 캐내는 드릴, 메카나이트 군집 제어와 같은 기술이 적용된 정교한 설비를 구현할 수 있습니다.\n메카나이트 무리를 임의의 타일로 움직여 특정 작업을 지시할 수 있습니다.</PRF_CoreTierIII.discoveredLetterText>
+    <PRF_CoreTierIII.discoveredLetterText>개량을 거쳐 정교한 기계가 등장했습니다. 계획서를 완수할 때마다 빨라지는 기계, 필요한 것만 캐는 물체 인식 드릴, 그리고 최초의 기계입자 군집 기술입니다.\n기계입자를 쓰는 기계는 매초 구역 안의 칸 몇 개를 무작위로 처리합니다.</PRF_CoreTierIII.discoveredLetterText>
 
-    <PRF_CoreTierIV.label>양자 비트 기술 (T4)</PRF_CoreTierIV.label>
-    <PRF_CoreTierIV.description>시간이 지날수록 기하급수적인 속도로 까다로워지는 각종 연산 요구에 대응하기 위해 현실 자체를 꿰뚫는 양자적 특성을 활용합니다.</PRF_CoreTierIV.description>
-    <PRF_CoreTierIV.discoveredLetterTitle>양자 컴퓨팅 : 4단계 자동화 설비 해제</PRF_CoreTierIV.discoveredLetterTitle>
-    <PRF_CoreTierIV.discoveredLetterText>고수준 컴퓨팅, 초정밀 기계를 비롯한 각종 기술 연구를 위해 큐비트를 사용한다면,\n종국에는 심연의 광기를 들여다보게 되는 것은 아니겠지요?%.\n\n제안사항이 있다면 창작마당에 적어주시기 바랍니다. \n플레이해주셔서 감사합니다!</PRF_CoreTierIV.discoveredLetterText>
+    <PRF_CoreTierIV.label>큐비트 기술</PRF_CoreTierIV.label>
+    <PRF_CoreTierIV.description>현실의 양자적 본질을 이용해 난도가 기하급수적으로 커지는 계산 문제를 해결합니다.</PRF_CoreTierIV.description>
+    <PRF_CoreTierIV.discoveredLetterTitle>큐비트 기술: 4단계 해금</PRF_CoreTierIV.discoveredLetterTitle>
+    <PRF_CoreTierIV.discoveredLetterText>큐비트 기술은 고급 연산과 최첨단 기계, 공학을 뜻합니다. 어쩌면 우리는 이미 광기의 문턱에 서 있는지도 모릅니다! 다음은 무엇일까요?!¤%.\n창작마당 페이지에 제안을 남겨 주세요.\n\n플레이해 주셔서 감사합니다!</PRF_CoreTierIV.discoveredLetterText>
 </LanguageData>

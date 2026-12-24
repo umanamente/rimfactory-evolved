@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonSupply>Chargement</RFE_WagonSupply>
-  <RFE_WagonNetwork>Liaisons</RFE_WagonNetwork>
+  <RFE_WagonSupply>Stock</RFE_WagonSupply>
+  <RFE_WagonNetwork>Réseau</RFE_WagonNetwork>
   <RFE_WagonUpgrades>Modules</RFE_WagonUpgrades>
   <RFE_WagonLoad>Charge : {0}/{1}</RFE_WagonLoad>
   <RFE_WagonMove>Déplacer le chariot</RFE_WagonMove>
-  <RFE_WagonMoveDesc>Choisissez une cellule d’arrêt. Le chariot attend les transporteurs et les réservations de cargaison avant de partir.</RFE_WagonMoveDesc>
+  <RFE_WagonMoveDesc>Choisissez une case de stationnement. Le chariot attend la fin des manutentions et la levée des réservations avant de partir.</RFE_WagonMoveDesc>
   <RFE_WagonStop>Annuler destination</RFE_WagonStop>
-  <RFE_WagonDrive>Envoi automatique</RFE_WagonDrive>
-  <RFE_WagonDriveDesc>Envoie automatiquement le chariot vers les chantiers selon la demande de matériaux, le temps de trajet et le transport sauvegardé. Les déplacements manuels désactivent l’envoi automatique.</RFE_WagonDriveDesc>
+  <RFE_WagonDrive>Conduite automatique</RFE_WagonDrive>
+  <RFE_WagonDriveDesc>Envoie le chariot vers les chantiers selon les besoins en matériaux, le temps de trajet et les allers-retours évités. La conduite manuelle désactive la conduite automatique.</RFE_WagonDriveDesc>
   <RFE_WagonManual>Conduite manuelle</RFE_WagonManual>
   <RFE_WagonTravelling>En route vers {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Pas assez de chemfuel pour le trajet</RFE_WagonFuel>
   <RFE_WagonRouting>Calcul du trajet</RFE_WagonRouting>
-  <RFE_WagonWaiting>En attente d’accès à la cargaison</RFE_WagonWaiting>
-  <RFE_WagonNoRoad>Aucun itinéraire ou espace d’arrêt disponible</RFE_WagonNoRoad>
-  <RFE_WagonFitting>Installation d’un module</RFE_WagonFitting>
-  <RFE_WagonServiceSpace>Libérez une cellule adjacente pour l’installation</RFE_WagonServiceSpace>
+  <RFE_WagonWaiting>En attente d'accès à la cargaison</RFE_WagonWaiting>
+  <RFE_WagonNoRoad>Pas de chemin libre ni de place de stationnement</RFE_WagonNoRoad>
+  <RFE_WagonFitting>Installation d'un module</RFE_WagonFitting>
+  <RFE_WagonServiceSpace>Libérez une case voisine pour l'installation</RFE_WagonServiceSpace>
   <RFE_WagonEnabled>Réapprovisionner</RFE_WagonEnabled>
-  <RFE_WagonAutomatic>Remplissage automatique des emplacements libres</RFE_WagonAutomatic>
+  <RFE_WagonAutomatic>Choix automatique</RFE_WagonAutomatic>
   <RFE_WagonAdvanced>Avancé</RFE_WagonAdvanced>
   <RFE_WagonPlans>Plans</RFE_WagonPlans>
-  <RFE_WagonFrames>Cadres</RFE_WagonFrames>
+  <RFE_WagonFrames>Structures</RFE_WagonFrames>
   <RFE_WagonRadius>Rayon</RFE_WagonRadius>
   <RFE_WagonSearch>Rechercher</RFE_WagonSearch>
   <RFE_WagonMaterial>Matériau</RFE_WagonMaterial>
@@ -29,15 +29,15 @@
   <RFE_WagonMin>Min</RFE_WagonMin>
   <RFE_WagonMax>Max</RFE_WagonMax>
   <RFE_WagonOrder>Priorité</RFE_WagonOrder>
-  <RFE_WagonUnpin>Détacher</RFE_WagonUnpin>
-  <RFE_WagonPin>Attacher</RFE_WagonPin>
+  <RFE_WagonUnpin>Désépingler</RFE_WagonUnpin>
+  <RFE_WagonPin>Épingler</RFE_WagonPin>
   <RFE_WagonExclude>Exclure</RFE_WagonExclude>
   <RFE_WagonAllow>Autoriser</RFE_WagonAllow>
-  <RFE_WagonPolicy0>Transport sauvegardé</RFE_WagonPolicy0>
-  <RFE_WagonPolicy1>Plus proche d’abord</RFE_WagonPolicy1>
-  <RFE_WagonPolicy2>Petites tâches</RFE_WagonPolicy2>
+  <RFE_WagonPolicy0>Moins de trajets</RFE_WagonPolicy0>
+  <RFE_WagonPolicy1>Le plus proche d'abord</RFE_WagonPolicy1>
+  <RFE_WagonPolicy2>Petits chantiers</RFE_WagonPolicy2>
   <RFE_WagonWireless>Livraison sans fil</RFE_WagonWireless>
-  <RFE_WagonNetworkHelp>Les sources sont essayées dans l’ordre. La réserve conserve ce nombre d’unités de chaque matériau en stock.</RFE_WagonNetworkHelp>
+  <RFE_WagonNetworkHelp>Les stockages sont consultés dans l'ordre. La réserve de chaque matériau reste dans le stockage.</RFE_WagonNetworkHelp>
   <RFE_WagonSource>Stockage</RFE_WagonSource>
   <RFE_WagonReserve>Réserve</RFE_WagonReserve>
   <RFE_WagonNoSources>Aucun stockage compatible sur cette carte.</RFE_WagonNoSources>
@@ -45,24 +45,24 @@
   <RFE_WagonOnline>Connecté</RFE_WagonOnline>
   <RFE_WagonOffline>Déconnecté</RFE_WagonOffline>
   <RFE_WagonOff>Désactivé</RFE_WagonOff>
-  <RFE_WagonSlots>Installé {0} · En file d'attente {1}</RFE_WagonSlots>
-  <RFE_WagonResearch>Recherche de modernisation du wagon requise.</RFE_WagonResearch>
-  <RFE_WagonInstall>Mettre en file</RFE_WagonInstall>
-  <RFE_WagonCancel>Annuler la file</RFE_WagonCancel>
-  <RFE_WagonModuleHold>Caisse de chargement</RFE_WagonModuleHold>
+  <RFE_WagonSlots>Installés {0} · En file {1}</RFE_WagonSlots>
+  <RFE_WagonResearch>Nécessite la recherche « Modernisation des chariots ».</RFE_WagonResearch>
+  <RFE_WagonInstall>Ajouter à la file</RFE_WagonInstall>
+  <RFE_WagonCancel>Retirer de la file</RFE_WagonCancel>
+  <RFE_WagonModuleHold>Soute</RFE_WagonModuleHold>
   <RFE_WagonModuleEngine>Moteur</RFE_WagonModuleEngine>
-  <RFE_WagonModuleJacks>Jacks hydrauliques</RFE_WagonModuleJacks>
-  <RFE_WagonModuleTank>Système de carburant</RFE_WagonModuleTank>
-  <RFE_WagonModuleTyres>Roues tout-terrain</RFE_WagonModuleTyres>
+  <RFE_WagonModuleJacks>Vérins hydrauliques</RFE_WagonModuleJacks>
+  <RFE_WagonModuleTank>Système de réservoirs</RFE_WagonModuleTank>
+  <RFE_WagonModuleTyres>Pneus tout-terrain</RFE_WagonModuleTyres>
   <RFE_WagonModuleReceiver>Récepteur</RFE_WagonModuleReceiver>
   <RFE_WagonModuleController>Contrôleur</RFE_WagonModuleController>
   <RFE_WagonModuleSteering>Direction</RFE_WagonModuleSteering>
-  <RFE_WagonEffectHold>Emplacements de chargement supplémentaires</RFE_WagonEffectHold>
+  <RFE_WagonEffectHold>Plus de places de chargement</RFE_WagonEffectHold>
   <RFE_WagonEffectEngine>Conduite plus rapide</RFE_WagonEffectEngine>
-  <RFE_WagonEffectJacks>Déploiement plus rapide</RFE_WagonEffectJacks>
-  <RFE_WagonEffectTank>Plus de cellules par unité de carburant</RFE_WagonEffectTank>
-  <RFE_WagonEffectTyres>Réduction des pénalités de terrain</RFE_WagonEffectTyres>
-  <RFE_WagonEffectReceiver>Intervalle de transfert réduit</RFE_WagonEffectReceiver>
+  <RFE_WagonEffectJacks>Plus rapide sur vérins</RFE_WagonEffectJacks>
+  <RFE_WagonEffectTank>Plus de cases par unité de chemfuel</RFE_WagonEffectTank>
+  <RFE_WagonEffectTyres>Moins de ralentissement hors piste</RFE_WagonEffectTyres>
+  <RFE_WagonEffectReceiver>Livraison plus rapide</RFE_WagonEffectReceiver>
   <RFE_WagonEffectController>Une connexion supplémentaire</RFE_WagonEffectController>
   <RFE_WagonTurn1>Angle de direction 45°</RFE_WagonTurn1>
   <RFE_WagonTurn2>Essieux à braquage opposé</RFE_WagonTurn2>
@@ -75,35 +75,35 @@
   <RFE_WagonGrade4>Articulation</RFE_WagonGrade4>
   <RFE_WagonTransitOnly>Passage seul</RFE_WagonTransitOnly>
   <RFE_WagonHalt>Arrêt sûr</RFE_WagonHalt>
-  <RFE_WagonHaltHelp>S'arrêter à la prochaine place de stationnement libre et désactiver l'envoi automatique.</RFE_WagonHaltHelp>
-  <RFE_WagonHalting>Recherche d'un arrêt sûr</RFE_WagonHalting>
-  <RFE_WagonStoppedInTransit>Arrêté en route. Choisissez une nouvelle destination ou annulez l’itinéraire.</RFE_WagonStoppedInTransit>
-  <RFE_WagonNoLink>Aucune source active. Liez un magasin ou désactivez la livraison sans fil.</RFE_WagonNoLink>
-  <RFE_WagonFullPins>Les matériaux de priorité supérieure occupent tous les emplacements restants.</RFE_WagonFullPins>
+  <RFE_WagonHaltHelp>S'arrête à la prochaine place libre et désactive la conduite automatique.</RFE_WagonHaltHelp>
+  <RFE_WagonHalting>Cherche un arrêt sûr</RFE_WagonHalting>
+  <RFE_WagonStoppedInTransit>Arrêté en route. Choisissez une nouvelle destination ou dégagez le chemin.</RFE_WagonStoppedInTransit>
+  <RFE_WagonNoLink>Aucune source active. Reliez un stockage ou désactivez la livraison sans fil.</RFE_WagonNoLink>
+  <RFE_WagonFullPins>Les matériaux de priorité supérieure occupent toutes les places.</RFE_WagonFullPins>
   <RFE_WagonRetarget>Changer de destination</RFE_WagonRetarget>
-  <RFE_WagonRetargetDesc>Choisissez une nouvelle cellule d’arrêt. Le chariot planifie un nouveau trajet en cours de déplacement et change de direction dès la première opportunité sûre.</RFE_WagonRetargetDesc>
-  <RFE_WagonRetargeting>Réplanification du trajet vers {0}</RFE_WagonRetargeting>
-  <RFE_WagonModuleClearing>Défricheur</RFE_WagonModuleClearing>
+  <RFE_WagonRetargetDesc>Choisissez une nouvelle case de stationnement. Le chariot recalcule son trajet en roulant et tourne dès que c'est sûr.</RFE_WagonRetargetDesc>
+  <RFE_WagonRetargeting>Nouveau trajet vers {0}</RFE_WagonRetargeting>
+  <RFE_WagonModuleClearing>Scie</RFE_WagonModuleClearing>
   <RFE_WagonEffectClearing>Dégage les arbres admissibles du trajet</RFE_WagonEffectClearing>
-  <RFE_WagonModuleGateway>Port bidirectionnel</RFE_WagonModuleGateway>
-  <RFE_WagonEffectGateway>Transfère le surplus de chargement aux stockages liés</RFE_WagonEffectGateway>
+  <RFE_WagonModuleGateway>Passerelle bidirectionnelle</RFE_WagonModuleGateway>
+  <RFE_WagonEffectGateway>Envoie les surplus aux stockages reliés</RFE_WagonEffectGateway>
   <RFE_WagonClearRoad>Dégager le chemin</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>En déplacement, coupe les arbres sauvages admissibles si le dégagement fait gagner du temps. Les arbres protégés, plantés et réservés restent des obstacles.</RFE_WagonClearRoadHelp>
-  <RFE_WagonCutting>Coupe d’un arbre à {0}</RFE_WagonCutting>
+  <RFE_WagonCutting>Coupe un arbre en {0}</RFE_WagonCutting>
   <RFE_WagonSendEnabled>Envoyer les ressources</RFE_WagonSendEnabled>
-  <RFE_WagonSendFilter>Filtre d’envoi</RFE_WagonSendFilter>
-  <RFE_WagonSendQueue>File d’entrée : {0}/{1} piles</RFE_WagonSendQueue>
-  <RFE_WagonInputSlots>Places de la file d’entrée</RFE_WagonInputSlots>
-  <RFE_WagonReleaseSurplus>Libérer le surplus existant</RFE_WagonReleaseSurplus>
+  <RFE_WagonSendFilter>Filtre d'envoi</RFE_WagonSendFilter>
+  <RFE_WagonSendQueue>File d'entrée : {0}/{1} piles</RFE_WagonSendQueue>
+  <RFE_WagonInputSlots>Places de la file d'entrée</RFE_WagonInputSlots>
+  <RFE_WagonReleaseSurplus>Libérer les surplus</RFE_WagonReleaseSurplus>
   <RFE_WagonDirectionReceive>Recevoir</RFE_WagonDirectionReceive>
   <RFE_WagonDirectionSend>Envoyer</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Les deux</RFE_WagonDirectionBoth>
-  <RFE_WagonLimitSend>Limiter l’envoi</RFE_WagonLimitSend>
+  <RFE_WagonLimitSend>Limiter l'envoi</RFE_WagonLimitSend>
   <RFE_WagonModuleDroneBay>Baie de drones de chantier</RFE_WagonModuleDroneBay>
   <RFE_WagonDroneLevel>Drones : {0} · rayon {1}</RFE_WagonDroneLevel>
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Drones de chantier</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Déployez les drones pour ravitailler les chantiers proches depuis ce chariot. Lorsqu’un déplacement est ordonné, les drones terminent leurs livraisons et rentrent avant le départ.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Déployez les drones pour ravitailler les chantiers proches depuis ce chariot. Lorsqu'un déplacement est ordonné, les drones terminent leurs livraisons et rentrent avant le départ.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>À bord {0} · En vol {1} · Perdus {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Attend le retour des drones avant de partir</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Livre des matériaux de construction</RFE_WagonDroneDelivering>
@@ -112,7 +112,7 @@
   <RFE_WagonDroneDocked>À bord</RFE_WagonDroneDocked>
   <RFE_WagonDroneLost>Drone perdu</RFE_WagonDroneLost>
   <RFE_WagonReplaceDrone>Remplacer le drone perdu</RFE_WagonReplaceDrone>
-  <RFE_WagonDroneModuleNeeded>Chargez un module de drone non réservé dans le plateau de chargement pour remplacer un drone perdu.</RFE_WagonDroneModuleNeeded>
+  <RFE_WagonDroneModuleNeeded>Chargez un module de drone non réservé dans la soute pour remplacer un drone perdu.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Ravitaillement réseau</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Fait le plein depuis les stockages liés</RFE_WagonEffectNetworkRefuel>
 </LanguageData>

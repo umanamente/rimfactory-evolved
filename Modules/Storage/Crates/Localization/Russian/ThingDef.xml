@@ -2,10 +2,10 @@
 <LanguageData>
 
   <PRF_WoodCrate_II.label>большой деревянный ящик</PRF_WoodCrate_II.label>
-  <PRF_WoodCrate_II.description>Гигантский ящик, который может хранить {capacity} стаков. Предметы, хранящиеся в ящике, не ухудшаются.</PRF_WoodCrate_II.description>
+  <PRF_WoodCrate_II.description>Большой ящик на {capacity} стопок. Предметы внутри не портятся от пребывания под открытым небом.</PRF_WoodCrate_II.description>
 
   <PRF_SteelCrate_II.label>большой стальной ящик</PRF_SteelCrate_II.label>
-  <PRF_SteelCrate_II.description>Гигантский ящик, который может хранить {capacity} стаков. Предметы, хранящиеся в ящике, не ухудшаются.</PRF_SteelCrate_II.description>
+  <PRF_SteelCrate_II.description>Большой стальной ящик на {capacity} стопок. Предметы внутри не портятся от пребывания под открытым небом.</PRF_SteelCrate_II.description>
   <PRF_SteelCrate_I.label>малый стальной ящик</PRF_SteelCrate_I.label>
   <PRF_SteelCrate_I.description>Небольшой стальной ящик на {capacity} стопки. Предметы внутри не портятся от пребывания под открытым небом.</PRF_SteelCrate_I.description>
   <PRF_WoodCrate_I.label>малый деревянный ящик</PRF_WoodCrate_I.label>

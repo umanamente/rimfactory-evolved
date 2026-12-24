@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BeltsI.label>redes básicas de cinta transportadora</PRF_BeltsI.label>
-  <PRF_BeltsI.description>El movimiento continuo de recursos crudos y productos finales dentro de una fábrica es tedioso pero crucial. Entender los fundamentos de las redes de cintas transportadoras es muy importante para cumplir con las necesidades de fabricación y determinar las tasas de producción.</PRF_BeltsI.description>
-  <PRF_BeltsII.label>sistemas básicos de clasificación</PRF_BeltsII.label>
-  <PRF_BeltsII.description>Dirigir objetos al área adecuada de la fábrica agilizará y diversificará el diseño del taller.\nDesbloquea: extractor simple, extractor de zona de cultivo y distribuidor para cintas normales.</PRF_BeltsII.description>
-  <PRF_BeltsIII.label>sistemas avanzados de clasificación</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>La implementación logística sofisticada permite una clasificación avanzada de objetos.\nDesbloquea: cintas en pared y subterráneas, distribuidores, tolvas inteligentes, así como extractores Mk.II, angulares y de pared.</PRF_BeltsIII.description>
+  <PRF_BeltsI.label>sistemas de cintas básicos</PRF_BeltsI.label>
+  <PRF_BeltsI.description>Llevar sin parar materias primas y productos por la fábrica es agotador, pero necesario. Las redes de cintas se encargan de ello y marcan el ritmo de la producción.</PRF_BeltsI.description>
+  <PRF_BeltsII.label>sistemas de clasificación básicos</PRF_BeltsII.label>
+  <PRF_BeltsII.description>Llevar cada objeto a su sitio hace la fábrica más ordenada y variada.\nDesbloquea: mesa giratoria, brazo de transferencia Mk.I, recolector de área de cultivo y cinta transportadora rápida.</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>sistemas de clasificación avanzados</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>Una logística refinada permite una clasificación exigente.\nDesbloquea: cinta transportadora exprés, mesas giratorias subterránea y de pared, tolva inteligente y brazos de transferencia Mk.II normal, angulado y de pared.</PRF_BeltsIII.description>
 </LanguageData>

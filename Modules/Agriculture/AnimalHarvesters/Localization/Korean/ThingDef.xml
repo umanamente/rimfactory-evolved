@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_Shearer.label>전모기</PRF_Shearer.label>
-    <PRF_Shearer.description>동작 감지기와 산업 사양의 털 깎기 기계가 설치된 축산 설비. 정착지 동물들의 털을 전자동으로 슥삭해버립니다.\n\n작업을 위해서 동물을 유인하기 위한 먹이를 채워줘야 합니다.\n깎은 털은 작업이 진행된 위치에 떨어집니다.</PRF_Shearer.description>
+    <PRF_Shearer.description>동작 감지기와 산업용 이발기를 갖춘 스테이션으로 정착지 동물의 털을 빠르게 자동으로 깎습니다.\n\n먹이를 넣으면 동물이 찾아옵니다. 양털 같은 산물은 선택한 칸에 놓입니다.</PRF_Shearer.description>
    
     <PRF_Milker.label>착유기</PRF_Milker.label>
-    <PRF_Milker.description>젖이 나오는 유선에 서보모터로 유도되는 착유기가 설치된 축산 설비.\n\n작업을 위해서 동물을 유인하기 위한 먹이를 채워줘야 합니다.\n짜낸 우유는 작업이 진행된 위치에 떨어집니다.</PRF_Milker.description>
+    <PRF_Milker.description>서보로 조종하는 착유관을 갖춘 스테이션으로 젖을 스스로 찾아 짭니다.\n\n먹이를 넣으면 동물이 찾아옵니다. 젖은 선택한 칸에 놓입니다.</PRF_Milker.description>
    
-    <PRF_GenericAnimalHarvester.label>범용 가축 수확기</PRF_GenericAnimalHarvester.label>
-    <PRF_GenericAnimalHarvester.description>인류에게 친숙한 동물에서부터 생소한 외계종까지, 모든 종류의 가축으로부터 자원을 채집하기 위한 다양한 장치가 내장된 복잡한 기계.\n\n작업을 위해서 동물을 유인하기 위한 먹이를 채워줘야 합니다.\n채집한 자원은 작업이 진행된 위치에 떨어집니다.</PRF_GenericAnimalHarvester.description>
+    <PRF_GenericAnimalHarvester.label>가축 수확기 T2</PRF_GenericAnimalHarvester.label>
+    <PRF_GenericAnimalHarvester.description>여러 도구를 갖춘 정교한 시설로 아주 희귀한 종까지 포함해 다양한 축산물을 부드럽게 수확합니다.\n\n먹이를 넣으면 동물이 찾아옵니다. 산물은 선택한 칸에 놓입니다.</PRF_GenericAnimalHarvester.description>
    
-    <PRF_GenericAnimalHarvester_II.label>첨단 가축 수확기</PRF_GenericAnimalHarvester_II.label>
-    <PRF_GenericAnimalHarvester_II.description>동물로부터 다양한 자원을 채집할 수 있는 발전된 가축 수확기. 전면에 전력으로 크기를 조절할 수 있는 흡입기가 달려있습니다.\n림프리지 기술이 있다면 채집한 자원이 상하는 것을 방지합니다.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+    <PRF_GenericAnimalHarvester_II.label>첨단 가축 수확기 T3</PRF_GenericAnimalHarvester_II.label>
+    <PRF_GenericAnimalHarvester_II.description>동물에게서 여러 산물을 얻는 첨단 수확기입니다. 오버클럭하면 수확 구역이 넓어집니다. RimFridge가 있으면 먹이가 상하지 않도록 직접 냉장합니다.</PRF_GenericAnimalHarvester_II.description></LanguageData>

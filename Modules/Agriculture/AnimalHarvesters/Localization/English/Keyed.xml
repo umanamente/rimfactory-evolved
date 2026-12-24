@@ -5,7 +5,7 @@
   <!-- Translators: Help text for an automatic shearer: animals are sheared when they approach, bait food
        attracts them. -->
   <!-- Translators: Shearing means removing wool by clipping the coat of living animals. It does not injure, slaughter, cut up or harvest the animals themselves. Food is bait; the collected wool is the product. -->
-  <PRF_Shearer_HelpText>Automatically shears animals when they wander near the building. Store food as bait for the animals that they'll be drawn in to be sheared.</PRF_Shearer_HelpText>
+  <PRF_Shearer_HelpText>Automatically shears animals when they wander near the building. Store food as bait for the animals so that they'll be drawn in to be sheared.</PRF_Shearer_HelpText>
   <!-- Translators: Help text for an automatic milker: similar to shearer but produces milk; bait draws animals
        in. -->
   <!-- Translators: Milking means extracting milk from a living animal with a milking machine. The machine does not feed milk to the animal. Food is placed in the station as bait for the animal. -->

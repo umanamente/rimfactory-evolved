@@ -3,4 +3,4 @@
 
   <!-- Translators: Message box shown when a paperclip duplicator overflows its EMC storage, informing the player
        of the maximum balance reached. Reference: Building_PaperclipDuplicator.cs. -->
-  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\nCongratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all these EMC?</PRF_ArchoCipher_BankOverflow></LanguageData>
+  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\nCongratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all this EMC?</PRF_ArchoCipher_BankOverflow></LanguageData>

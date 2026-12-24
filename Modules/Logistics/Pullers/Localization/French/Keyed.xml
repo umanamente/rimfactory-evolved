@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Activer/Désactiver le tirage</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.NeedToTurnOnPuller>Le tireur est inactif jusqu'à activation.</PRF.NeedToTurnOnPuller>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Basculer l'état d'activité ON/OFF.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Allumer ou éteindre le bras</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>Le bras de transfert ne travaille qu'une fois allumé.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Active ou désactive le fonctionnement.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Changer de côté de sortie</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Changer de côté de sortie</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
-  <PRF.Puller.TakeForbiddenItems>Tirer interdits</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>Si activé, ce tireur récupérera également les articles interdits. Il les rendra automatiquement autorisés. Paramètre propre au tireur.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>Prendre un seul article à la fois</PRF.Puller.takeSingleItemsHmm>
-  <PRF.Puller.takeSingleItemsDesc>Si activé, ce tireur ne prendra qu'un seul article à la fois. Sinon, il récupère des piles entières d'articles en une seule fois ! Paramètre propre au tireur.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Change le côté où les objets sont déposés.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>Prendre les objets interdits</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Si activé, ce bras prend aussi les objets interdits et les autorise au passage. Le réglage est propre à chaque bras.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Prendre les objets un par un</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>Si activé, ce bras ne prend qu'un objet à la fois. Sinon, il prend des piles entières ! Le réglage est propre à chaque bras.</PRF.Puller.takeSingleItemsDesc>
   <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Stockage</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Définir le filtre pour les articles à extraire.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Sélectionner la copie depuis</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF_SimplePuller_I_HelpText>Un extracteur simple, plus lent que les versions ultérieures.\nIl peut tirer depuis des convoyeurs, caisses, DSU, zones de stockage, étagères et trémies intelligentes. Il est désactivé par défaut et doit être activé pour fonctionner. Pas requis pour terminer un convoyeur vers le stockage, mais peut aider à une logique plus avancée. Pour un meilleur contrôle, définissez des filtres et paramètres. Par défaut, les extracteurs ne déposent rien si l'article n'est pas autorisé à la destination cible ou si la sortie est bloquée par un mur ou un autre article.\n\nLes cellules blanches représentent la portée d'entrée, et la cellule jaune représente la sortie.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>Un extracteur de zone de culture fonctionne comme tout autre extracteur, mais au lieu de tirer depuis une zone de stockage, il récupère les articles sur le sol dans une zone de culture adjacente. Cela permet de ramasser les plantes récoltées qui n'ont pas encore été transportées.</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>Les extracteurs Mk.II de dernière génération avec options avancées.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Ceci est la version murale du Mk.II extracteur.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>Un extracteur angulaire fonctionnant à 90° ; possède les mêmes caractéristiques que l'extracteur standard, avec des cellules blanches comme entrée et des cellules jaunes comme sortie. La direction peut être changée après placement. Peut être utile dans certains cas.</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>La cellule d'entrée doit toucher une zone de croissance.</PRF_PlaceWorker_GrowZonePuller>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Choisissez les objets que cet appareil peut prendre.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Copier le filtre de…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>Un bras de transfert simple, plus lent que les versions suivantes.\nIl prend des objets sur les convoyeurs, dans les caisses, les unités de stockage, les zones de stockage, les étagères et les trémies intelligentes. Au départ il est éteint et il faut l'allumer. Un convoyeur peut entrer dans un stockage sans lui, mais les filtres et réglages du bras contrôlent mieux le flux. Par défaut, le bras ne dépose rien si la destination refuse l'objet ou si la sortie est bloquée par un mur ou un autre objet.\n\nLa case blanche est l'entrée, la jaune la sortie.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Un collecteur de zone agricole fonctionne comme un bras de transfert, mais au lieu d'une seule case, il prend tous les objets au sol d'une zone agricole voisine. Il ramasse ainsi la récolte que personne n'a encore emportée.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Un bras de transfert Mk.II. Plus rapide que le Mk.I.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>La version murale du bras de transfert Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Un bras de transfert qui travaille à 90 degrés. Pour le reste, il est comme le bras ordinaire : la case blanche est l'entrée, la jaune la sortie. La direction peut être changée après la pose.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>La case d'entrée doit toucher une zone agricole.</PRF_PlaceWorker_GrowZonePuller>
   <RFE_Extraction_Title>Extraction</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Ouvrir les contrôles d’extraction. Choisissez de tirer, combien prendre à la fois et si les objets interdits sont inclus. Les changements s’appliquent immédiatement aux extracteurs sélectionnés.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Opération</RFE_Extraction_Work>
+  <RFE_Extraction_Tip>Ouvre les paramètres d'extraction. Choisissez si le bras travaille, combien il prend à la fois et s'il prend les objets interdits. Les changements s'appliquent aussitôt aux bras sélectionnés.</RFE_Extraction_Tip>
+  <RFE_Extraction_Work>Fonctionnement</RFE_Extraction_Work>
   <RFE_Extraction_Portion>À la fois</RFE_Extraction_Portion>
   <RFE_Extraction_Forbidden>Objets interdits</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Désactivé(e)</RFE_Extraction_Off>
-  <RFE_Extraction_On>Activé(e)</RFE_Extraction_On>
-  <RFE_Extraction_Single>Un seul</RFE_Extraction_Single>
+  <RFE_Extraction_Off>Arrêt</RFE_Extraction_Off>
+  <RFE_Extraction_On>Marche</RFE_Extraction_On>
+  <RFE_Extraction_Single>Un seul objet</RFE_Extraction_Single>
   <RFE_Extraction_Stack>Pile entière</RFE_Extraction_Stack>
   <RFE_Extraction_Skip>Ignorer</RFE_Extraction_Skip>
   <RFE_Extraction_Take>Prendre</RFE_Extraction_Take>
   <RFE_Extraction_Mixed>Mixte</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} de {1} activés</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Les objets livrés deviennent autorisés.</RFE_Extraction_Unforbid>
+  <RFE_Extraction_MixedWork>{0} sur {1} en marche</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>Les objets sortis sont autorisés.</RFE_Extraction_Unforbid>
 
   <RFE_Route_Title>Itinéraire</RFE_Route_Title>
   <RFE_Route_MixedTitle>Bras</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>Clic gauche définit la sortie, clic droit l'entrée. En mode clic gauche uniquement, choisissez d'abord l'entrée puis la sortie. Chaque clic prend effet immédiatement.</RFE_Route_Tip>
+  <RFE_Route_Tip>Le clic gauche fixe la sortie, le clic droit l'entrée. En mode « Clic gauche uniquement », choisissez d'abord l'entrée, puis la sortie. Chaque clic agit aussitôt.</RFE_Route_Tip>
   <RFE_Route_Unavailable>Ce côté ne peut pas être utilisé pour cette action.</RFE_Route_Unavailable>
-  <RFE_Route_Finish>Étape 2. Choisissez la cellule de dépôt</RFE_Route_Finish>
-  <RFE_Route_Matched>Bras associés aux ports</RFE_Route_Matched>
+  <RFE_Route_Finish>Étape 2. Choisissez la sortie</RFE_Route_Finish>
+  <RFE_Route_Matched>Bras adaptés aux ports</RFE_Route_Matched>
   <RFE_Route_Reversed>Itinéraires inversés</RFE_Route_Reversed>
   <RFE_Route_NoChange>Pas de changement</RFE_Route_NoChange>
-  <RFE_Route_Floor>Cellule disponible</RFE_Route_Floor>
+  <RFE_Route_Floor>Case disponible</RFE_Route_Floor>
   <RFE_Route_Belt>Convoyeur</RFE_Route_Belt>
   <RFE_Route_Storage>Stockage</RFE_Route_Storage>
-  <RFE_Route_Source>Port sortant — récupérer ici</RFE_Route_Source>
-  <RFE_Route_Sink>Port entrant — déposer ici</RFE_Route_Sink>
-  <RFE_Route_Wall>Cellule bloquée</RFE_Route_Wall>
-  <RFE_Route_Offline>Vérifiez l'alimentation du port et le lien de stockage.</RFE_Route_Offline>
-  <RFE_Route_Pusher>Les poussoirs ne peuvent pas être utilisés par un bras.</RFE_Route_Pusher>
+  <RFE_Route_Source>Port de sortie : prendre ici</RFE_Route_Source>
+  <RFE_Route_Sink>Port d'entrée : déposer ici</RFE_Route_Sink>
+  <RFE_Route_Wall>Case bloquée</RFE_Route_Wall>
+  <RFE_Route_Offline>Vérifiez le courant du port et sa liaison au stockage.</RFE_Route_Offline>
+  <RFE_Route_Pusher>Un bras ne peut pas utiliser un poussoir.</RFE_Route_Pusher>
   <RFE_Route_Edge>Hors carte</RFE_Route_Edge>
   <RFE_Route_Take>Entrée</RFE_Route_Take>
   <RFE_Route_Put>Sortie</RFE_Route_Put>
-  <RFE_Route_All>Tout</RFE_Route_All>
-  <RFE_Route_Dual>Clic gauche + droit</RFE_Route_Dual>
+  <RFE_Route_All>Tous</RFE_Route_All>
+  <RFE_Route_Dual>Clics gauche + droit</RFE_Route_Dual>
   <RFE_Route_Steps>Clic gauche uniquement</RFE_Route_Steps>
   <RFE_Route_RMB>Droit</RFE_Route_RMB>
   <RFE_Route_LMB>Gauche</RFE_Route_LMB>
-  <RFE_Route_Grab>Ramasser</RFE_Route_Grab>
+  <RFE_Route_Grab>Prendre</RFE_Route_Grab>
   <RFE_Route_Drop>Déposer</RFE_Route_Drop>
-  <RFE_Route_LeftAssign>Clic gauche suivant</RFE_Route_LeftAssign>
+  <RFE_Route_LeftAssign>Prochain clic gauche</RFE_Route_LeftAssign>
   <RFE_Route_Mixed>Mixte</RFE_Route_Mixed>
-  <RFE_Route_Swap>Échanger les extrémités</RFE_Route_Swap>
-  <RFE_Route_SwapHint>Échangez l'entrée et la sortie si possible.</RFE_Route_SwapHint>
+  <RFE_Route_Swap>Inverser</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Inverse l'entrée et la sortie là où c'est possible.</RFE_Route_SwapHint>
   <RFE_Route_Recommended>Recommandé</RFE_Route_Recommended>
-  <RFE_Route_Auto>Associer ports</RFE_Route_Auto>
-  <RFE_Route_AutoHint>Associez uniquement les ports sans ambiguïté.</RFE_Route_AutoHint>
-  <RFE_Route_Scope>Carte d'un bras, diagramme du groupe.</RFE_Route_Scope>
-  <RFE_Route_Focus>Utilisez Tout pour modifier l'ensemble du groupe.</RFE_Route_Focus>
-  <RFE_Route_Hint>Cliquez sur une case pour changer immédiatement le trajet.</RFE_Route_Hint>
-  <RFE_Route_LeftOnly>Utilisez le bouton gauche de la souris en ce mode.</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>Case partagée. Sélectionnez un bras par numéro.</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>Choisissez le point de dépôt du groupe sur le diagramme.</RFE_Route_UseDiagram>
-  <RFE_Route_Stay>Terminez d'abord le trajet sélectionné.</RFE_Route_Stay>
+  <RFE_Route_Auto>Selon les ports</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Ne relie que les ports sans ambiguïté.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>La carte pour un bras, le schéma pour le groupe.</RFE_Route_Scope>
+  <RFE_Route_Focus>« Tous » permet de régler à nouveau tout le groupe.</RFE_Route_Focus>
+  <RFE_Route_Hint>Cliquez sur une case pour changer aussitôt l'itinéraire.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>Utilisez le clic gauche dans ce mode.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>Case commune. Choisissez un bras par son numéro.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Choisissez la sortie du groupe sur le schéma.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>Terminez d'abord l'itinéraire commencé.</RFE_Route_Stay>
   <RFE_Route_Updated>Bras modifiés</RFE_Route_Updated>
 </LanguageData>

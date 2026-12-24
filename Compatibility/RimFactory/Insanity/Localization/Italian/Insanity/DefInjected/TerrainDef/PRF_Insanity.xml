@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFXCompositeTile.label>Pavimento X‑Composite</PRFXCompositeTile.label>
-  <PRFXCompositeTile.description>Piastrelle X‑Composite incise con motivi intricati. Sono incredibilmente belle. Perfette per mostrare se stessi come un quindecillionario glitterworld.</PRFXCompositeTile.description>
-  <PRFYCompositeTile.label>Pavimento Y‑Composite</PRFYCompositeTile.label>
-  <PRFYCompositeTile.description>Piastrelle Y‑Composite. Meno belle di quelle X‑Composite ma più facili da costruire, e offrono un grande bonus alla pulizia.</PRFYCompositeTile.description>
-  <PRFZCompositeTile.label>Pavimento Z‑Composite</PRFZCompositeTile.label>
-  <PRFZCompositeTile.description>Piastrelle Z‑Composite incise con 3‑d hologrammi. Estremamente belle e offrono una pulizia moderata.</PRFZCompositeTile.description>
-  <PRFFloorComputer.label>Pavimento IA</PRFFloorComputer.label>
-  <PRFFloorComputer.description>Luci lampeggianti dall’aspetto minaccioso integrate nel pavimento. Ridicolmente costose. Offrono bellezza moderata. Mi chiedo a cosa servano davvero…</PRFFloorComputer.description>
+  <PRFXCompositeTile.label>piastrelle in X-Composite</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Piastrelle in X-Composite con incisioni elaborate. Incredibilmente belle. Perfette per vantarsi come un quindecilionario dei Mondi scintillanti.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>piastrelle in Y-Composite</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Piastrelle in Y-Composite. Molto meno belle dell'X-Composite, ma più facili da posare e con un ottimo bonus di pulizia.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>piastrelle in Z-Composite</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Piastrelle in Z-Composite con ologrammi 3D incisi. Ridicolmente belle e un po' più pulite.</PRFZCompositeTile.description>
+  <PRFFloorComputer.label>pavimento IA</PRFFloorComputer.label>
+  <PRFFloorComputer.description>Inquietanti luci lampeggianti incassate nel pavimento. Ridicolmente costoso. Moderatamente bello. Chissà a cosa serve…</PRFFloorComputer.description>
 </LanguageData>

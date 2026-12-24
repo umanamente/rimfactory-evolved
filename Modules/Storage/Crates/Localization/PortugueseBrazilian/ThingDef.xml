@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_WoodCrate_I.label>pequena caixa de madeira</PRF_WoodCrate_I.label>
-    <PRF_WoodCrate_I.description>Caixa pequena de madeira que armazena {capacity} pilhas. Os itens armazenados não se deterioram.</PRF_WoodCrate_I.description>
+    <PRF_WoodCrate_I.label>caixote de madeira pequeno</PRF_WoodCrate_I.label>
+    <PRF_WoodCrate_I.description>Um caixote pequeno e simples para {capacity} pilhas. Os itens dentro dele não se deterioram.</PRF_WoodCrate_I.description>
 
     <PRF_WoodCrate_II.label>caixote de madeira</PRF_WoodCrate_II.label>
-    <PRF_WoodCrate_II.description>Caixa grande de madeira que armazena {capacity} pilhas. Os itens armazenados não se deterioram.</PRF_WoodCrate_II.description>
+    <PRF_WoodCrate_II.description>Um caixote grande para {capacity} pilhas. Os itens dentro dele não se deterioram.</PRF_WoodCrate_II.description>
 
-    <PRF_SteelCrate_I.label>pequena caixa de aço</PRF_SteelCrate_I.label>
-    <PRF_SteelCrate_I.description>Caixa pequena de aço que armazena {capacity} pilhas. Os itens armazenados não se deterioram.</PRF_SteelCrate_I.description>
+    <PRF_SteelCrate_I.label>caixote de aço pequeno</PRF_SteelCrate_I.label>
+    <PRF_SteelCrate_I.description>Um caixote de aço pequeno para {capacity} pilhas. Os itens dentro dele não se deterioram.</PRF_SteelCrate_I.description>
 
-    <PRF_SteelCrate_II.label>caixa de aço</PRF_SteelCrate_II.label>
-    <PRF_SteelCrate_II.description>Caixa grande de aço que armazena {capacity} pilhas. Os itens armazenados não se deterioram.</PRF_SteelCrate_II.description></LanguageData>
+    <PRF_SteelCrate_II.label>caixote de aço</PRF_SteelCrate_II.label>
+    <PRF_SteelCrate_II.description>Um caixote de aço grande para {capacity} pilhas. Os itens dentro dele não se deterioram.</PRF_SteelCrate_II.description></LanguageData>

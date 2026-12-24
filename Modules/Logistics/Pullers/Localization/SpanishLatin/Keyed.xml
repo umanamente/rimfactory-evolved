@@ -1,54 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Alternar extracción</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.NeedToTurnOnPuller>El extractor está inactivo hasta que se active.</PRF.NeedToTurnOnPuller>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Cambiar el estado operativo encendido/apagado.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Cambiar lado de salida.</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Cambiar lado de salida.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
-  <PRF.Puller.TakeForbiddenItems>Extraer prohibidos</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>Si se activa, este extractor también recogerá artículos prohibidos. Esto desprohibirá automáticamente todos los artículos tomados por el extractor. Esta es una configuración específica del extractor.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>Tomar un solo artículo a la vez</PRF.Puller.takeSingleItemsHmm>
-  <PRF.Puller.takeSingleItemsDesc>Si se activa, este extractor solo recogerá un único artículo a la vez. De lo contrario, recogerá pilas completas de artículos de una sola vez! Esta es una configuración específica del extractor.</PRF.Puller.takeSingleItemsDesc>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Almacén</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Establece el filtro para qué artículo extraer.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Seleccionar copiar de</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF_SimplePuller_I_HelpText>Un extractor simple, más lento que las versiones posteriores.\nPuede extraer de cintas, cajas, DSU, zonas de stockpile, estanterías y hopper inteligentes. Se desactiva por defecto y necesita activarse para funcionar. No es necesario terminar una cinta en almacenamiento, pero ayuda con lógica avanzada. Para mayor control, establece filtros y configuraciones. Por defecto, los extractores no emitirán si el artículo no está permitido en el destino o si la salida está bloqueada por una pared u otro objeto.\n\nLas celdas blancas representan el rango de entrada, y la celda amarilla representa la salida.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>Un extractor de zona de cultivo funciona como cualquier otro extractor, pero en lugar de extraer de una zona de stockpile, recogerá cualquier artículo en el suelo dentro de una zona de cultivo adyacente. Esto permite recoger plantas cosechadas que aún no han sido transportadas.</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>Los extractores Mk.II de última generación con opciones avanzadas.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Esta es la versión con pared del extractor Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>Un extractor angulado que funciona a 90 grados. Tiene características similares al extractor estándar, con celdas blancas como entrada y celdas amarillas como salida. La dirección se puede cambiar después de colocar. Puede ser útil en algunos casos.</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>La celda de entrada debe tocar una zona de crecimiento.</PRF_PlaceWorker_GrowZonePuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Encender o apagar el brazo</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>El brazo de transferencia solo trabaja después de encenderlo.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Activa o desactiva el funcionamiento.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Cambiar el lado de salida</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Cambia el lado en el que se dejan los objetos.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>Tomar objetos prohibidos</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Si está activado, este brazo toma también los objetos prohibidos y así los permite. El ajuste vale para cada brazo por separado.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Tomar los objetos de uno en uno</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>Si está activado, este brazo toma un solo objeto cada vez. ¡Si no, toma pilas enteras! El ajuste vale para cada brazo por separado.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Filtro</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Elige qué objetos puede tomar este dispositivo.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Copiar el filtro de…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>Un brazo de transferencia sencillo, más lento que las versiones posteriores.\nToma objetos de cintas, cajas, unidades de almacenamiento, zonas de almacenamiento, estanterías y tolvas inteligentes. Al principio está apagado y hay que encenderlo. Una cinta puede entrar en un almacén también sin brazo, pero con sus filtros y ajustes controlas mejor el flujo. Normalmente el brazo no deja nada si el destino no acepta el objeto o si la salida está bloqueada por una pared u otro objeto.\n\nLa celda blanca es la entrada y la amarilla, la salida.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Un recolector de área de cultivo trabaja como un brazo de transferencia, pero no toma de una sola celda: recoge del piso todos los objetos de un área de cultivo contigua. Así recupera la cosecha que nadie se ha llevado todavía.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Un brazo de transferencia Mk.II. Más rápido que el Mk.I.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>La versión de pared del brazo de transferencia Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Un brazo de transferencia que trabaja a 90 grados. Por lo demás es como el normal: la celda blanca es la entrada y la amarilla, la salida. La dirección se puede cambiar después de colocarlo.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>La celda de entrada debe tocar un área de cultivo.</PRF_PlaceWorker_GrowZonePuller>
   <RFE_Extraction_Title>Extracción</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Abrir controles de extracción. Elige si extraer, cuántos objetos tomar a la vez y si incluir artículos prohibidos. Los cambios se aplican inmediatamente a los extractores seleccionados.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Operación</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>A la vez</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Artículos prohibidos</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Tip>Abre los ajustes de extracción. Elige si el brazo trabaja, cuánto toma cada vez y si toma objetos prohibidos. Los cambios valen de inmediato para los brazos seleccionados.</RFE_Extraction_Tip>
+  <RFE_Extraction_Work>Funcionamiento</RFE_Extraction_Work>
+  <RFE_Extraction_Portion>Cada vez</RFE_Extraction_Portion>
+  <RFE_Extraction_Forbidden>Objetos prohibidos</RFE_Extraction_Forbidden>
   <RFE_Extraction_Off>Apagado</RFE_Extraction_Off>
   <RFE_Extraction_On>Encendido</RFE_Extraction_On>
   <RFE_Extraction_Single>Un objeto</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Pila completa</RFE_Extraction_Stack>
+  <RFE_Extraction_Stack>Pila entera</RFE_Extraction_Stack>
   <RFE_Extraction_Skip>Omitir</RFE_Extraction_Skip>
   <RFE_Extraction_Take>Tomar</RFE_Extraction_Take>
   <RFE_Extraction_Mixed>Mixto</RFE_Extraction_Mixed>
   <RFE_Extraction_MixedWork>{0} de {1} encendidos</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Los objetos entregados dejan de estar prohibidos.</RFE_Extraction_Unforbid>
+  <RFE_Extraction_Unforbid>Los objetos que salen quedan permitidos.</RFE_Extraction_Unforbid>
 
   <RFE_Route_Title>Ruta</RFE_Route_Title>
   <RFE_Route_MixedTitle>Brazos</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>El clic izquierdo establece la salida, el clic derecho la entrada. En modo solo clic izquierdo, selecciona primero la entrada y luego la salida. Cada clic se aplica inmediatamente.</RFE_Route_Tip>
-  <RFE_Route_Unavailable>Ese lado no puede usarse para esta acción.</RFE_Route_Unavailable>
-  <RFE_Route_Finish>Paso 2. Elige la celda de descarga</RFE_Route_Finish>
-  <RFE_Route_Matched>Brazos emparejados con puertos</RFE_Route_Matched>
+  <RFE_Route_Tip>El clic izquierdo fija la salida y el derecho, la entrada. En el modo «Solo clic izquierdo» elige primero la entrada y luego la salida. Cada clic se aplica al momento.</RFE_Route_Tip>
+  <RFE_Route_Unavailable>Este lado no se puede usar para esta acción.</RFE_Route_Unavailable>
+  <RFE_Route_Finish>Paso 2. Elige la salida</RFE_Route_Finish>
+  <RFE_Route_Matched>Brazos adaptados a los puertos</RFE_Route_Matched>
   <RFE_Route_Reversed>Rutas invertidas</RFE_Route_Reversed>
   <RFE_Route_NoChange>Sin cambios</RFE_Route_NoChange>
   <RFE_Route_Floor>Celda disponible</RFE_Route_Floor>
   <RFE_Route_Belt>Cinta transportadora</RFE_Route_Belt>
   <RFE_Route_Storage>Almacén</RFE_Route_Storage>
-  <RFE_Route_Source>Puerto de salida — recoger aquí</RFE_Route_Source>
-  <RFE_Route_Sink>Puerto de entrada — descargar aquí</RFE_Route_Sink>
+  <RFE_Route_Source>Puerto de salida: toma aquí</RFE_Route_Source>
+  <RFE_Route_Sink>Puerto de entrada: deja aquí</RFE_Route_Sink>
   <RFE_Route_Wall>Celda bloqueada</RFE_Route_Wall>
-  <RFE_Route_Offline>Comprueba la energía del puerto y el enlace al almacén.</RFE_Route_Offline>
-  <RFE_Route_Pusher>Los empujadores no pueden usarse con un brazo.</RFE_Route_Pusher>
+  <RFE_Route_Offline>Revisa la energía del puerto y su enlace con el almacén.</RFE_Route_Offline>
+  <RFE_Route_Pusher>Un brazo no puede usar los empujadores.</RFE_Route_Pusher>
   <RFE_Route_Edge>Fuera del mapa</RFE_Route_Edge>
   <RFE_Route_Take>Entrada</RFE_Route_Take>
   <RFE_Route_Put>Salida</RFE_Route_Put>
@@ -57,21 +57,21 @@
   <RFE_Route_Steps>Solo clic izquierdo</RFE_Route_Steps>
   <RFE_Route_RMB>Derecho</RFE_Route_RMB>
   <RFE_Route_LMB>Izquierdo</RFE_Route_LMB>
-  <RFE_Route_Grab>Recoger</RFE_Route_Grab>
-  <RFE_Route_Drop>Descargar</RFE_Route_Drop>
+  <RFE_Route_Grab>Tomar</RFE_Route_Grab>
+  <RFE_Route_Drop>Dejar</RFE_Route_Drop>
   <RFE_Route_LeftAssign>Siguiente clic izquierdo</RFE_Route_LeftAssign>
   <RFE_Route_Mixed>Mixto</RFE_Route_Mixed>
-  <RFE_Route_Swap>Cambiar extremos</RFE_Route_Swap>
-  <RFE_Route_SwapHint>Cambia entrada y salida cuando sea posible.</RFE_Route_SwapHint>
+  <RFE_Route_Swap>Invertir</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Invierte la entrada y la salida donde es posible.</RFE_Route_SwapHint>
   <RFE_Route_Recommended>Recomendado</RFE_Route_Recommended>
-  <RFE_Route_Auto>Emparejar puertos</RFE_Route_Auto>
-  <RFE_Route_AutoHint>Empareja solo puertos sin ambigüedad.</RFE_Route_AutoHint>
-  <RFE_Route_Scope>Mapa de un brazo, diagrama del grupo.</RFE_Route_Scope>
-  <RFE_Route_Focus>Usa Todos para editar todo el grupo.</RFE_Route_Focus>
-  <RFE_Route_Hint>Haz clic en una celda para cambiar la ruta inmediatamente.</RFE_Route_Hint>
-  <RFE_Route_LeftOnly>Usa el botón izquierdo del ratón en este modo.</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>Celda compartida. Selecciona un brazo por número.</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>Elige el punto de descarga del grupo en el diagrama.</RFE_Route_UseDiagram>
-  <RFE_Route_Stay>Termina primero la ruta seleccionada.</RFE_Route_Stay>
+  <RFE_Route_Auto>Según los puertos</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Conecta solo los puertos sin ambigüedad.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>El mapa para un brazo, el esquema para el grupo.</RFE_Route_Scope>
+  <RFE_Route_Focus>«Todos» vuelve a ajustar el grupo entero.</RFE_Route_Focus>
+  <RFE_Route_Hint>Haz clic en una celda para cambiar la ruta al momento.</RFE_Route_Hint>
+  <RFE_Route_LeftOnly>En este modo usa el botón izquierdo.</RFE_Route_LeftOnly>
+  <RFE_Route_Shared>Celda común. Elige un brazo por su número.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Elige la salida del grupo en el esquema.</RFE_Route_UseDiagram>
+  <RFE_Route_Stay>Termina antes la ruta empezada.</RFE_Route_Stay>
   <RFE_Route_Updated>Brazos cambiados</RFE_Route_Updated>
 </LanguageData>

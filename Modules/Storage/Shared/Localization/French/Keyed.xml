@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Compter les piles</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Compter les piles d'articles au lieu du nombre total de l'article donné</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Compte les piles au lieu de la quantité totale de cet objet.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
   <PRF_TotalStacksNum>Nombre total de piles : {0}</PRF_TotalStacksNum>
-  <PRFItemsTab>Articles</PRFItemsTab>
+  <PRFItemsTab>Objets</PRFItemsTab>
   <PRF.Common.ObeysStorageFilters>Respecter les filtres de stockage</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>Ne sort que les objets acceptés par le filtre de destination. Retient les produits jusqu'à ce qu'une destination valide soit disponible.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRF.Common.ObeysStorageFiltersDesc>Ne sort que les objets admis par le filtre de la destination. Les autres produits restent dans la machine jusqu'à ce qu'une destination adaptée se libère.</PRF.Common.ObeysStorageFiltersDesc>
   <PRFStorageBuildingGainsName>Ce bâtiment de stockage s'appelle désormais {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Piles : {0} · Résultats : {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Piles : {0}/{1} · Résultats : {2}</PRFItemsTabLabel_Crate>
@@ -14,35 +14,35 @@
   <PRFRenameMassStorageUnitDesc>Renommer ce bâtiment.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0} piles</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1} piles</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Sélectionner un colon...</PRFMassStorageRightClickSelectPawn>
+  <PRFMassStorageRightClickSelectPawn>Choisir un colon…</PRFMassStorageRightClickSelectPawn>
   <PRFReorganize>Réorganiser</PRFReorganize>
-  <PRFReorganize_Desc>Ré-enregistrer les ports E/S, réorganiser et re-piler les objets.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Réorganisation terminée.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>Source d'objets</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>EMC dans l'unité de stockage : {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>Aucune unité de stockage liée.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>L'unité de stockage liée n'est pas disponible pour le transfert d'objets.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>Glissez le bord droit pour redimensionner. Double-cliquez pour restaurer la largeur par défaut.</RFE_Stock_Resize>
+  <PRFReorganize_Desc>Relie à nouveau les ports E/S, trie les objets et refait les piles.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Réorganisé.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>Source des objets</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>EMC dans le stockage : {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>Aucune unité de stockage reliée.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>L'unité de stockage reliée n'est pas disponible pour le transfert.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>Faites glisser le bord droit pour changer la largeur. Double-cliquez pour rétablir la largeur par défaut.</RFE_Stock_Resize>
   <RFE_Stock_All>Tous</RFE_Stock_All>
   <RFE_Stock_Materials>Matériaux</RFE_Stock_Materials>
   <RFE_Stock_Food>Nourriture</RFE_Stock_Food>
   <RFE_Stock_Products>Produits</RFE_Stock_Products>
-  <RFE_Stock_Medical>Médical</RFE_Stock_Medical>
+  <RFE_Stock_Medical>Médecine</RFE_Stock_Medical>
   <RFE_Stock_Gear>Équipement</RFE_Stock_Gear>
   <RFE_Stock_Other>Autre</RFE_Stock_Other>
   <RFE_Stock_Stacks>Piles</RFE_Stock_Stacks>
   <RFE_Stock_Kinds>Types</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0} unités</RFE_Stock_Units>
   <RFE_Stock_Available>Disponible {0}</RFE_Stock_Available>
-  <RFE_Stock_Locked>Interdit {0}</RFE_Stock_Locked>
-  <RFE_Stock_Search>Rechercher tous les objets</RFE_Stock_Search>
+  <RFE_Stock_Locked>Interdits {0}</RFE_Stock_Locked>
+  <RFE_Stock_Search>Rechercher</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>Effacer la recherche</RFE_Stock_ClearSearch>
-  <RFE_Stock_Families>Toutes les sous‑catégories</RFE_Stock_Families>
-  <RFE_Stock_Most>Les plus nombreux en premier</RFE_Stock_Most>
-  <RFE_Stock_Least>Les moins nombreux en premier</RFE_Stock_Least>
+  <RFE_Stock_Families>Toutes les sous-catégories</RFE_Stock_Families>
+  <RFE_Stock_Most>Plus nombreux</RFE_Stock_Most>
+  <RFE_Stock_Least>Moins nombreux</RFE_Stock_Least>
   <RFE_Stock_Name>Par nom</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>Plus de piles en premier</RFE_Stock_StackOrder>
-  <RFE_Stock_Favorites>Éléments épinglés uniquement</RFE_Stock_Favorites>
+  <RFE_Stock_StackOrder>Plus de piles d'abord</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>Objets épinglés seulement</RFE_Stock_Favorites>
   <RFE_Stock_Compact>Grille compacte</RFE_Stock_Compact>
   <RFE_Stock_Normal>Afficher les noms</RFE_Stock_Normal>
   <RFE_Stock_First>Première page</RFE_Stock_First>
@@ -53,7 +53,7 @@
   <RFE_Stock_Pin>Épingler ce type</RFE_Stock_Pin>
   <RFE_Stock_Unpin>Désépingler ce type</RFE_Stock_Unpin>
   <RFE_Stock_Reset>Effacer les filtres</RFE_Stock_Reset>
-  <RFE_Stock_Empty>Aucun élément correspondant</RFE_Stock_Empty>
+  <RFE_Stock_Empty>Aucun objet correspondant</RFE_Stock_Empty>
   <RFE_Stock_Material>Matériau</RFE_Stock_Material>
   <RFE_Stock_Quality>Qualité</RFE_Stock_Quality>
   <RFE_Stock_AnyMaterial>Tous les matériaux</RFE_Stock_AnyMaterial>
@@ -64,20 +64,20 @@
   <RFE_Stock_Allow>Autoriser</RFE_Stock_Allow>
   <RFE_Stock_Forbid>Interdire</RFE_Stock_Forbid>
   <RFE_Stock_Total>Total</RFE_Stock_Total>
-  <RFE_Stock_Full>Piles complètes</RFE_Stock_Full>
-  <RFE_Stock_Partial>Piles partielles</RFE_Stock_Partial>
-  <RFE_Stock_Single>Élément unique</RFE_Stock_Single>
-  <RFE_Stock_Instances>Afficher les éléments individuellement</RFE_Stock_Instances>
+  <RFE_Stock_Full>Piles pleines</RFE_Stock_Full>
+  <RFE_Stock_Partial>Piles incomplètes</RFE_Stock_Partial>
+  <RFE_Stock_Single>Objets seuls</RFE_Stock_Single>
+  <RFE_Stock_Instances>Exemplaires</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>Toutes les piles</RFE_Stock_AllStacks>
   <RFE_Stock_Close>Réduire les détails</RFE_Stock_Close>
   <RFE_Stock_Back>Retour au stockage</RFE_Stock_Back>
-  <RFE_Stock_Actions>Ordres des colons</RFE_Stock_Actions>
+  <RFE_Stock_Actions>Ordres aux colons</RFE_Stock_Actions>
   <RFE_Stock_NoOrders>Aucun ordre disponible</RFE_Stock_NoOrders>
   <RFE_Stock_Drop>Éjecter</RFE_Stock_Drop>
   <RFE_Stock_Failed>Impossible d'éjecter la pile sélectionnée.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>Impossible de retourner la pile. Vérifiez les réservations, filtres de stockage et l'espace disponible.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_ReturnFailed>Impossible de remettre la pile. Vérifiez les réservations, le filtre du stockage et la place libre.</RFE_Stock_ReturnFailed>
   <RFE_Stock_Undo>Annuler</RFE_Stock_Undo>
   <RFE_Stock_Ejected>Éjecté {0}</RFE_Stock_Ejected>
-  <RFE_Stock_Details>Afficher les éléments correspondants</RFE_Stock_Details>
-  <RFE_Stock_Durability>Points de durabilité</RFE_Stock_Durability>
+  <RFE_Stock_Details>Afficher les objets correspondants</RFE_Stock_Details>
+  <RFE_Stock_Durability>État</RFE_Stock_Durability>
 </LanguageData>

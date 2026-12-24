@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFXCompositeTile.label>X-Композитная плитка</PRFXCompositeTile.label>
-  <PRFXCompositeTile.description>X-Композитные плитки выгравированы сложными узорами. Они невероятно красивы. Идеально подходит для того, чтобы показать себя как красно-серебряный блеск.</PRFXCompositeTile.description>
-  <PRFYCompositeTile.label>Y-Композитная плитка</PRFYCompositeTile.label>
-  <PRFYCompositeTile.description>Y-Композитная плитка. Гораздо менее красиво, чем X-Композитная, но проще в сборке, и предлагает отличный стимул к чистоте.</PRFYCompositeTile.description>
-  <PRFZCompositeTile.label>Z-Композитная плитка</PRFZCompositeTile.label>
-  <PRFZCompositeTile.description>Z-Композитные плитки, выгравированные 3D голограммами. Нелепо красиво и предлагает умеренную чистоту.</PRFZCompositeTile.description>
+  <PRFXCompositeTile.label>плитка из X-композита</PRFXCompositeTile.label>
+  <PRFXCompositeTile.description>Плитка из X-композита со сложной гравировкой. Невероятно красива. Идеально, чтобы пустить пыль в глаза, как квиндециллионер с блистающего мира.</PRFXCompositeTile.description>
+  <PRFYCompositeTile.label>плитка из Y-композита</PRFYCompositeTile.label>
+  <PRFYCompositeTile.description>Плитка из Y-композита. Гораздо скромнее плитки из X-композита, зато её проще укладывать и она заметно повышает чистоту.</PRFYCompositeTile.description>
+  <PRFZCompositeTile.label>плитка из Z-композита</PRFZCompositeTile.label>
+  <PRFZCompositeTile.description>Плитка из Z-композита с объёмными голограммами. До нелепости красива и немного повышает чистоту.</PRFZCompositeTile.description>
   <PRFFloorComputer.label>ИИ-пол</PRFFloorComputer.label>
-  <PRFFloorComputer.description>Страшные мигающие огни встроены в пол. Смешно дорого. Обеспечивает умеренную красоту. Интересно, что они даже используются для...</PRFFloorComputer.description>
+  <PRFFloorComputer.description>Пол с зловеще мигающими огоньками. До смешного дорогой. Умеренно красив. Интересно, для чего он вообще нужен…</PRFFloorComputer.description>
 </LanguageData>

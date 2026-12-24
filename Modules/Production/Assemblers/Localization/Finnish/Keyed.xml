@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_TypeOneAssembler_I_HelpText>Lisää tilaukset halutussa järjestyksessä, valitse lähtöruutu, toimita raaka-aineet ja kytke virta. Opeta lähistöllä olevien työpöytien reseptit siirrettävälle reseptitietokannalle ja asenna se sitten kokoonpanokoneen tietokantakantaman sisälle.\n\nTaitotaso: 10. Taiteellisuus: 9.</PRF_TypeOneAssembler_I_HelpText>
-  <PRF_TypeTwoAssembler_I_HelpText>Tämän kokoonpanokoneen nopeus ja laatu paranevat harjoittelun myötä. Nopeusbonus hiipuu koneen ollessa käyttämättömänä. Lisää tilaukset, valitse lähtöruutu, toimita raaka-aineet ja kytke virta. Käytä siirrettävää reseptitietokantaa reseptien oppimiseen ja jakamiseen kokoonpanokoneelle.\n\nTaitotaso: 20. Taiteellisuus: 12.</PRF_TypeTwoAssembler_I_HelpText>
-  <SAL3_BillReport>Nykyinen tilaus: {0} ({1} työ jäljellä)</SAL3_BillReport>
-  <SAL3_Products>Odotettavat tuotteet: {0}/{1}</SAL3_Products>
+  <PRF_TypeOneAssembler_I_HelpText>Lisää tilaukset haluamaasi järjestykseen, valitse lähtöruutu, tuo raaka-aineet ja kytke virta. Opi reseptit lähistön työpöydiltä siirrettävällä reseptitietokannalla ja sijoita se sitten kokoonpanokoneen tietokanta-alueelle.\n\nTaitotaso: {baseSkill}. Taiteenteko: {artisticSkill}.</PRF_TypeOneAssembler_I_HelpText>
+  <PRF_TypeTwoAssembler_I_HelpText>Tämä kokoonpanokone nopeutuu ja paranee harjoituksen myötä. Käyttämättömänä nopeusbonus laskee. Lisää tilauksia, valitse lähtöruutu, tuo raaka-aineet ja kytke virta. Siirrettävällä tietokannalla opit reseptit ja siirrät ne kokoonpanokoneelle.\n\nTaitotaso: {baseSkill}. Taiteenteko: {artisticSkill}.</PRF_TypeTwoAssembler_I_HelpText>
+  <SAL3_BillReport>Nykyinen tilaus: {0} (työtä jäljellä: {1})</SAL3_BillReport>
+  <SAL3_Products>Lähtöä odottavat tuotteet: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Reseptejä ei löytynyt.</SALMessage_NoRecipes>
   <SAL_Name>kone</SAL_Name>
-  <SALInspect_RecipeReport>Nykyinen resepti: {0}\n Työ jäljellä: {1}</SALInspect_RecipeReport>
-  <SAL3Alert_SomeBillsRemoved>Jotkut tilaukset on poistettu, koska älykäs kokoonpanokone ei voi enää valmistaa niitä.</SAL3Alert_SomeBillsRemoved>
+  <SALInspect_RecipeReport>Nykyinen resepti: {0}\nTyötä jäljellä: {1}</SALInspect_RecipeReport>
+  <SAL3Alert_SomeBillsRemoved>Osa tilauksista poistettiin, koska kokoonpanokone ei enää voi tehdä niitä.</SAL3Alert_SomeBillsRemoved>
   <SAL3_BillsTabLabel>Tilaukset</SAL3_BillsTabLabel>
-  <SALToggleForbidden>Salli kielletyt</SALToggleForbidden>
-  <SALToggleForbidden_Desc>Sallii/takaa automaattisen kokoonpanokoneen ottavan kiellettyjä esineitä. Valittu = sallitaan.</SALToggleForbidden_Desc>
-  <SALCurrentProductionSpeed>Tuotannon nopeus nykyiselle reseptille ({0}): {1}</SALCurrentProductionSpeed>
+  <SALToggleForbidden>Salli kielletyt esineet</SALToggleForbidden>
+  <SALToggleForbidden_Desc>Kokoonpanokone saa ottaa kiellettyjä esineitä. Valittuna sallittu.</SALToggleForbidden_Desc>
+  <SALCurrentProductionSpeed>Nykyisen reseptin nopeus ({0}): {1}</SALCurrentProductionSpeed>
   <RFE.Quantum.Command>Yhteenveto</RFE.Quantum.Command>
-  <RFE.Quantum.Description>Näytä legendaariset ja mestariteokset, joita kaikki ensisijaiset kvantti-kokoonpanokoneet ovat tuottaneet tälle kartalle, ja hallitse ilmoituksia.</RFE.Quantum.Description>
-  <RFE.Quantum.Title>Kvantti-kokoonpanokoneet</RFE.Quantum.Title>
-  <RFE.Quantum.LegendaryCount>Legendaarinen ×{0}</RFE.Quantum.LegendaryCount>
-  <RFE.Quantum.MasterworkCount>Mestariteos ×{0}</RFE.Quantum.MasterworkCount>
-  <RFE.Quantum.Tooltip>Kvantti-kokoonpanokoneet tällä kartalla\n\nViimeksi katsottua lähtien\nLegendaarinen ×{0}\nMestariteos ×{1}\n\nNapsauta avataksesi yhteenveto.</RFE.Quantum.Tooltip>
-  <RFE.Quantum.Recent>Viimeksi katsottua lähtien</RFE.Quantum.Recent>
-  <RFE.Quantum.Lifetime>Kaikki aikaiset</RFE.Quantum.Lifetime>
+  <RFE.Quantum.Description>Näyttää kaikkien tämän kartan kvanttikokoonpanokoneiden (Prime) legendaariset esineet ja mestariteokset. Täällä säädetään myös ilmoitukset.</RFE.Quantum.Description>
+  <RFE.Quantum.Title>Kvanttikokoonpanokoneet</RFE.Quantum.Title>
+  <RFE.Quantum.LegendaryCount>Legendaarisia ×{0}</RFE.Quantum.LegendaryCount>
+  <RFE.Quantum.MasterworkCount>Mestariteoksia ×{0}</RFE.Quantum.MasterworkCount>
+  <RFE.Quantum.Tooltip>Tämän kartan kvanttikokoonpanokoneet\n\nViime käynnin jälkeen\nLegendaarisia ×{0}\nMestariteoksia ×{1}\n\nAvaa yhteenveto napsauttamalla.</RFE.Quantum.Tooltip>
+  <RFE.Quantum.Recent>Viime käynnin jälkeen</RFE.Quantum.Recent>
+  <RFE.Quantum.Lifetime>Yhteensä</RFE.Quantum.Lifetime>
   <RFE.Quantum.Item>Tuote</RFE.Quantum.Item>
-  <RFE.Quantum.Legendary>legendaarinen</RFE.Quantum.Legendary>
-  <RFE.Quantum.Masterwork>mestariteos</RFE.Quantum.Masterwork>
+  <RFE.Quantum.Legendary>Legendaariset</RFE.Quantum.Legendary>
+  <RFE.Quantum.Masterwork>Mestariteokset</RFE.Quantum.Masterwork>
   <RFE.Quantum.Total>Yhteensä</RFE.Quantum.Total>
-  <RFE.Quantum.Empty>Kokoonpanokoneet eivät ole vielä tuottaneet legendaarista tai mestariteosta.</RFE.Quantum.Empty>
-  <RFE.Quantum.NoNew>Ei uusia tuotteita viimeisestä vierailustasi lähtien.</RFE.Quantum.NoNew>
+  <RFE.Quantum.Empty>Kokoonpanokoneet eivät ole vielä valmistaneet legendaarisia esineitä tai mestariteoksia.</RFE.Quantum.Empty>
+  <RFE.Quantum.NoNew>Ei uusia esineitä viime käynnin jälkeen.</RFE.Quantum.NoNew>
   <RFE.Quantum.Show>Näytä yhteenveto oikealla</RFE.Quantum.Show>
-  <RFE.Quantum.ShowTip>Sulkemalla yhteenveto piilottaa hälytyksen 5 sekunnin reaaliaikaiselle ajalle. Se palautuu vain, jos ilmestyy uusia tuotteita. Tämä asetus koskee kaikkia karttoja tässä tallennuksessa. Tuotantomäärät ovat aina saatavilla jokaisessa kokoonpanokoneessa.</RFE.Quantum.ShowTip>
+  <RFE.Quantum.ShowTip>Kun suljet yhteenvedon, rivi katoaa 5 sekunniksi oikeaa aikaa. Se palaa vasta, kun uusia esineitä valmistuu. Asetus koskee kaikkia tämän tallennuksen karttoja. Kokonaismäärät näkyvät aina kokoonpanokoneessa.</RFE.Quantum.ShowTip>
 </LanguageData>

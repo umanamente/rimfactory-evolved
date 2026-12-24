@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.ThornyMemorialTitle>O Pégaso de Thornsworth</PRF.ThornyMemorialTitle>
-  <PRF.ThornyMemorialDesc>Este pégaso parece estar defecando bolinhos. É a última obra do grande artista e programador Thornsworth, enquanto perdia a visão. O pégaso está rodeado por uma comunidade de amigos felizes.\n\nDescanse em paz, Thornsworth, falecido em 19 de setembro de 2020.\n\nSentiremos sua falta.</PRF.ThornyMemorialDesc>
+  <PRF.ThornyMemorialDesc>Este pégaso parece estar soltando bolinhos pelo traseiro. É a última obra do grande artista e programador Thornsworth, criada enquanto ele perdia a visão. O pégaso está rodeado por uma comunidade de amigos felizes.\n\nDescanse em paz, Thornsworth, falecido em 19 de setembro de 2020.\n\nSentiremos sua falta.</PRF.ThornyMemorialDesc>
   <PRF.ThornyAuthor>Thornsworth</PRF.ThornyAuthor>
 
   <RFE.Collection.Tab>Coleção</RFE.Collection.Tab>
   <RFE.Collection.Title>Coleção Thornsworth</RFE.Collection.Title>
   <RFE.Collection.Legendary>Escultura lendária</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0} criou uma escultura única, “{1}”. Não haverá outra igual neste mundo.</RFE.Collection.Created>
-  <RFE.Collection.Collect>Leia a história da escultura e complete a coleção. Encomende mais esculturas grandes na máquina. Cada obra-prima pode se tornar uma nova peça da série.</RFE.Collection.Collect>
-  <RFE.Collection.Collected>Você completou a coleção! Leia a história da última escultura. Todas as histórias estão disponíveis na aba “{0}” da máquina.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0} criou esta escultura. Nunca fará outra igual.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>Criadas {0} de {1}   ·   Restam {2}</RFE.Collection.Progress>
+  <RFE.Collection.Created>{0} criou uma escultura única, "{1}". É a única do tipo no mundo.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Leia a história dela e complete a coleção. Encomende mais esculturas grandes à máquina. Cada obra-prima pode se tornar uma nova peça da série.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>Você completou a coleção! Leia a história da última escultura. Todas as histórias estão na aba "{0}" da máquina de arte.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} criou esta escultura. A máquina não fará um segundo exemplar.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Criadas {0} de {1}   ·   faltam {2}</RFE.Collection.Progress>
   <RFE.Collection.Complete>Criadas {0} de {1}   ·   Coleção completa</RFE.Collection.Complete>
   <RFE.Collection.Locked>Ainda não criada</RFE.Collection.Locked>
-  <RFE.Collection.Empty>As esculturas comemorativas aparecerão aqui. Encomende uma escultura grande na máquina de arte de Thornsworth. Cada obra-prima tem a chance de se tornar uma escultura lendária única.</RFE.Collection.Empty>
+  <RFE.Collection.Empty>As esculturas comemorativas aparecerão aqui. Encomende uma escultura grande à máquina de arte de Thornsworth. Cada obra-prima pode se tornar uma escultura lendária única.</RFE.Collection.Empty>
   <RFE.Collection.Jump>Ir até a escultura</RFE.Collection.Jump>
   <RFE.Collection.Series>Coleção {0}</RFE.Collection.Series>
   <RFE.Collection.Total>Total de {0} de {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Página {0} de {1}</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>As esculturas únicas aparecerão aqui. Encomende uma escultura grande na máquina de arte de Thornsworth. Cada obra-prima tem a chance de se tornar uma escultura lendária única.</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>As esculturas únicas aparecerão aqui. Encomende uma escultura grande à máquina de arte de Thornsworth. Cada obra-prima pode se tornar uma escultura lendária única.</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>Impressão 3D</RFE.Memorial.Printer.Title>
   <!-- Para a equipe de tradução: a “poeira cinzenta” faz alusão ao cenário de ficção científica conhecido como “grey goo” ou “gray goo”, em que máquinas minúsculas se replicam sem controle. Preserve a aparência de poeira comum e o fato de a quantidade dobrar durante a noite. Deixe que o jogador perceba a piada. -->
@@ -29,7 +29,7 @@
   <RFE.Memorial.InfinityBelt.Description>A esteira transportadora forma o símbolo do infinito. Um pequeno cubo repousa na curva mais próxima. Para voltar ao mesmo lugar, ele passará duas vezes pelo centro do oito, uma por cima da esteira e outra por baixo.\n\nEm memória de Thornsworth, artista e desenvolvedor de Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
 
   <RFE.Memorial.Handover.Title>De mão em mão</RFE.Memorial.Handover.Title>
-  <RFE.Memorial.Handover.Description>Dois braços mecânicos seguram pelos cantos uma placa com o projeto de uma esteira. Um já sustenta o peso da placa. O outro ainda não abriu a garra.\n\nApós a morte de Thornsworth, seus colegas deram continuidade ao Project RimFactory Revived. Em dezembro de 2020, lançaram uma atualização com as esteiras e os divisores que ele havia desenhado.\n\nEm memória de Thornsworth, artista e desenvolvedor de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.Handover.Description>Dois braços robóticos seguram pelos cantos uma laje com o projeto de uma esteira transportadora. Um já sustenta o peso e o outro ainda não a soltou.\n\nDepois da morte de Thornsworth, seus colegas de equipe continuaram trabalhando no Project RimFactory Revived. Em dezembro de 2020, publicaram uma atualização com as esteiras e os divisores projetados por ele.\n\nEm memória de Thornsworth, artista e desenvolvedor do Project RimFactory Revived.</RFE.Memorial.Handover.Description>
 
   <RFE.Memorial.SharedPlan.Title>Um projeto em conjunto</RFE.Memorial.SharedPlan.Title>
   <RFE.Memorial.SharedPlan.Description>Três colonos se debruçam sobre o desenho de uma esteira. É fácil distinguir três caligrafias nas anotações à margem. Já na curva suave da esteira, é impossível saber onde um deles parou de traçar a linha e outro a continuou.\n\nEm memória de Thornsworth, artista e desenvolvedor de Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
@@ -37,7 +37,7 @@
   <RFE.Memorial.Pegasus.Title>Pégaso</RFE.Memorial.Pegasus.Title>
   <RFE.Memorial.Pegasus.Description>Um pequeno Pégaso se empina de cabeça erguida. A estátua parece ter saído de uma impressora 3D. Linhas finas e regulares no pescoço e nos flancos permitem contar as camadas.\n\nEm memória de Thornsworth, artista e desenvolvedor de Project RimFactory Revived.</RFE.Memorial.Pegasus.Description>
 
-  <RFE.Memorial.AncientConveyor.Title>Esteira antiga</RFE.Memorial.AncientConveyor.Title>
+  <RFE.Memorial.AncientConveyor.Title>Esteira transportadora antiga</RFE.Memorial.AncientConveyor.Title>
   <RFE.Memorial.AncientConveyor.Description>Uma esteira antiga foi esculpida na estela. Junto à base, a esteira faz uma curva e suas placas se abrem em leque. Há muito tempo esse modelo caiu em desuso, mas seu projeto serviu de base para os modernos classificadores e alimentadores de peças.\n\nEm memória de Thornsworth, artista e desenvolvedor de Project RimFactory Revived.</RFE.Memorial.AncientConveyor.Description>
 
   <RFE.Memorial.PegasusWing.Title>Asa de Pégaso</RFE.Memorial.PegasusWing.Title>

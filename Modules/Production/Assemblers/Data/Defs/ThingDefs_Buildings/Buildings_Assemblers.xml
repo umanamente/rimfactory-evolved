@@ -385,7 +385,7 @@ Mod extennsion for assemblers
     <label>quantum assembler (overclocked)</label>
     <!-- Translators: Description on the overclocked assembler’s info card, highlighting its high rate, better
          ramp‑up, low output quality, large database range, and cell layout. -->
-    <description>A high-end assembler that works at a high rate starts faster and can ramp up higher than other assemblers. The output isn't very good quality though. The database input range is huge.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.</description>
+    <description>A high-end assembler that works at a high rate, starts faster and can ramp up higher than other assemblers. The output isn't very good quality though. The database input range is huge.\n\nThe white cells represent the input range; the blue cells represent the database range, and the yellow cell represents the output.</description>
     <designatorDropdown>PRF_AssemblerGroup</designatorDropdown>
     <thingClass>ProjectRimFactory.SAL3.Things.Assemblers.Special.Building_Assembler_Learning</thingClass>
     <graphicData>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_RecipeDatabase_HelpText>Установіть базу рецептів у радіусі дії верстака. Відкрийте її вкладку «Рецепти», виберіть рецепт і запустіть навчання. Перевстановіть базу в радіусі підключення складального автомата, щоб передати йому вивчені рецепти. База може зберігати рецепти з кількох верстаків.</PRF_RecipeDatabase_HelpText>
+  <PRF_RecipeDatabase_HelpText>Поставте базу даних рецептів у радіусі верстата. Відкрийте вкладку «Рецепти», виберіть рецепт і почніть вивчення. Потім поставте базу даних в область даних складальника, щоб передати йому вивчені рецепти. Вона може зберігати рецепти кількох верстаків.</PRF_RecipeDatabase_HelpText>
   <PRF_RecipeTab_TabName>Рецепти</PRF_RecipeTab_TabName>
-  <PRF_RecipeTab_FilterSaved>Показати збережені</PRF_RecipeTab_FilterSaved>
-  <PRF_RecipeTab_FilterLearnable>Показати доступні для вивчення</PRF_RecipeTab_FilterLearnable>
-  <PRF_RecipeTab_FilterQueue>Показати чергу</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Збережені</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_FilterLearnable>Можна вивчити</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>У черзі</PRF_RecipeTab_FilterQueue>
   <PRF_RecipeTab_Button_Learn>Вивчити</PRF_RecipeTab_Button_Learn>
   <PRF_RecipeTab_Button_Cancel>Скасувати</PRF_RecipeTab_Button_Cancel>
   <PRF_RecipeTab_Button_Forget>Забути</PRF_RecipeTab_Button_Forget>
   <PRF_RecipeTab_Button_Abort>({0}) Скасувати</PRF_RecipeTab_Button_Abort>
-  <SALMessage_NoDataDiskFound>Спочатку розташуйте поблизу диск даних.</SALMessage_NoDataDiskFound>
-  <SALDataStartEncoding>Імпортувати рецепт...</SALDataStartEncoding>
-  <SALDataStartEncoding_Desc>Імпортуйте новий рецепт з сусідніх робочих столів.</SALDataStartEncoding_Desc>
+  <SALMessage_NoDataDiskFound>Спершу покладіть поруч носій даних.</SALMessage_NoDataDiskFound>
+  <SALDataStartEncoding>Імпортувати рецепт…</SALDataStartEncoding>
+  <SALDataStartEncoding_Desc>Імпортує новий рецепт із сусідніх верстаків.</SALDataStartEncoding_Desc>
   <SALDataCancelBills>Скасувати замовлення</SALDataCancelBills>
   <SAL3_StoredRecipes>Збережені рецепти: {0}</SAL3_StoredRecipes></LanguageData>

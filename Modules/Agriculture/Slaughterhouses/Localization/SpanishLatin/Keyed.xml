@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Configuración</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Especifica el objetivo de matanza de esta máquina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>¿Debería esta máquina matar animales?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>¿Debería esta máquina matar animales ligados?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>¿Debería esta máquina matar animales embarazadas?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>¿Debería esta máquina matar animales entrenados?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Especifica el número de {0} {1} a conservar sin matar.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Ajustes</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Decide qué animales puede sacrificar esta máquina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>¿Debe esta máquina sacrificar animales?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>¿Sacrificar animales vinculados a un colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>¿Sacrificar animales preñados?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>¿Sacrificar animales adiestrados?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Cuántos {0} {1} conservar sin sacrificar.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
   <PRF_Slaughterhouse_HelpText>Sacrifica automáticamente a los animales que cumplan los criterios especificados, como edad, sexo o cantidad total de animales. Para automatizar por completo la ganadería, prueba también la trituradora de carne y las estaciones de recolección de productos animales.</PRF_Slaughterhouse_HelpText>
-  <PRFSlaughterhouseTab>Corteza</PRFSlaughterhouseTab>
+  <PRFSlaughterhouseTab>Sacrificio</PRFSlaughterhouseTab>
   <RFE.Slaughter.Effect>Al morir</RFE.Slaughter.Effect>
   <RFE.Slaughter.Blast>Explosión</RFE.Slaughter.Blast>
   <RFE.Slaughter.ChanceBlast>Explosión posible</RFE.Slaughter.ChanceBlast>
   <RFE.Slaughter.Gas>Nube tóxica</RFE.Slaughter.Gas>
-  <RFE.Slaughter.Drops>Objetos caídos</RFE.Slaughter.Drops>
-  <RFE.Slaughter.Splits>Separa</RFE.Slaughter.Splits>
+  <RFE.Slaughter.Drops>Objetos</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>División</RFE.Slaughter.Splits>
   <RFE.Slaughter.NoBody>Sin cadáver</RFE.Slaughter.NoBody>
   <RFE.Slaughter.Unknown>? Desconocido</RFE.Slaughter.Unknown>
-  <RFE.Slaughter.UnknownTip>Un mod añade un efecto de muerte desconocido. La cámara puede no contenerlo. Comprueba el animal antes de permitir la matanza.</RFE.Slaughter.UnknownTip>
-  <RFE.Slaughter.UnknownAlert>{0} — efecto de muerte desconocido. La matanza puede ser insegura incluso con una cámara blindada.</RFE.Slaughter.UnknownAlert>
-  <RFE.Slaughter.Contained>La cámara blindada contiene la explosión y evita daños por ráfaga y fuego.</RFE.Slaughter.Contained>
-  <RFE.Slaughter.Exposed>La explosión ocurrirá fuera de la cámara, romperá el edificio y pondrá en peligro objetos y animales cercanos.</RFE.Slaughter.Exposed>
-  <RFE.Slaughter.GasInside>La cámara atrapa el gas tóxico.</RFE.Slaughter.GasInside>
-  <RFE.Slaughter.GasOutside>El gas tóxico se esparcirá desde la cámara.</RFE.Slaughter.GasOutside>
-  <RFE.Slaughter.DropsTip>El animal puede dejar caer objetos extra. La probabilidad de caída del mod sigue aplicándose.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.UnknownTip>Un mod agrega un efecto de muerte desconocido. Puede que la cámara no lo contenga. Comprueba el animal antes de permitir el sacrificio.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — efecto de muerte desconocido. El sacrificio puede ser peligroso incluso en una cámara blindada.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>La cámara blindada contiene la explosión y evita daños e incendios.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>La explosión se producirá en el matadero. Después habrá que repararlo, y los objetos y animales cercanos pueden sufrir daños.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>La cámara retiene el gas tóxico.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>El gas tóxico se extenderá alrededor del matadero.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>El animal puede soltar otros objetos. Sigue valiendo la probabilidad fijada por el mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Pueden aparecer nuevas criaturas cuando este animal muere.</RFE.Slaughter.SplitsTip>
-  <RFE.Slaughter.NoBodyTip>Este efecto puede destruir el cuerpo. La cámara puede no entregar ningún cadáver.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.NoBodyTip>Este efecto puede destruir el cuerpo. En ese caso es posible que el matadero no entregue ningún cadáver.</RFE.Slaughter.NoBodyTip>
 </LanguageData>

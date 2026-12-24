@@ -3,8 +3,8 @@
   
   <AtomicReconstructorProgress>Progresso da reconstrução: {0}</AtomicReconstructorProgress>
   <PRFAtomicReconstructionTab>Ajustes</PRFAtomicReconstructionTab>
-  <AtomicReconstructionTab_NowProducing>Produzindo:</AtomicReconstructionTab_NowProducing>
-  <AtomicReconstructionTab_PaperclipCost>Custo de EMC:</AtomicReconstructionTab_PaperclipCost>
+  <AtomicReconstructionTab_NowProducing>Em produção:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>Custo em EMC:</AtomicReconstructionTab_PaperclipCost>
   <AtomicReconstructionTab_ConsumptionPerSecond>Consumo por segundo:</AtomicReconstructionTab_ConsumptionPerSecond>
   <AtomicReconstructionTab_Progress>Progresso:</AtomicReconstructionTab_Progress>
   <AtomicReconstructionTab_Speed>Velocidade: ×{0} (consumo de EMC: ×{1})</AtomicReconstructionTab_Speed></LanguageData>

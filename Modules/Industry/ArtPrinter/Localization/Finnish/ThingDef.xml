@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_MrTsArtMachine.label>Thornsworthin taidekone</PRF_MrTsArtMachine.label>
-  <PRF_MrTsArtMachine.description>Thornsworthin taidekone, joka voi tuottaa taidetta tasolla {artisticSkill}. \n Thorny oli suuri intohimo 3D-tulostimien ja taiteen tuottamiseen suuren armeijansa kokoajien avulla. Hän loi tämän koneen ennen kuolemaansa, ja nyt se on lopulta täällä tuottaakseen armeijan veistoksia pitkälle tulevaisuuteen. \n RIP Thornsworth 2020.</PRF_MrTsArtMachine.description></LanguageData>
+  <PRF_MrTsArtMachine.description>Thornsworthin taidekone luo teoksia taiteentekotaidolla {artisticSkill}.\nThorny rakasti 3D-tulostimia ja loi taidetta suurella kokoonpanokoneiden joukollaan. Hän rakensi tämän koneen ennen kuolemaansa, ja nyt se luo vielä pitkään kokonaisen armeijan veistoksia.\nLepää rauhassa, Thornsworth, 2020.</PRF_MrTsArtMachine.description></LanguageData>

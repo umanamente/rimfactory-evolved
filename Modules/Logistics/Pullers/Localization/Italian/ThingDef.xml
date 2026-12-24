@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_GrowzonePuller_I.label>estrattore zona coltivazione</PRF_GrowzonePuller_I.label>
-  <PRF_GrowzonePuller_I.description>Un estrattore specializzato che preleva da zone di crescita adiacenti. Deve essere collegato alla zona di crescita per funzionare correttamente.</PRF_GrowzonePuller_I.description>
+  <PRF_GrowzonePuller_I.label>raccoglitore di zona agricola</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Prende oggetti da una zona agricola adiacente. Per funzionare deve toccarla.</PRF_GrowzonePuller_I.description>
   <PRF_SimplePuller_I.label>braccio di trasferimento Mk.I</PRF_SimplePuller_I.label>
-  <PRF_SimplePuller_I.description>Dispositivo che tira gli oggetti dalla cella di ingresso (bianca) e li spinge verso la cella di uscita (gialla). Accendilo dopo aver impostato i filtri.\nQuesto dispositivo è molto flessibile nelle sue connessioni e funziona con stockpile, deposito, nastri (tutte le versioni), porte I/O e altri.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_I.description>Sposta oggetti dalla cella di ingresso (bianca) a quella di uscita (gialla). Imposta i filtri e poi accendilo.\nMolto flessibile: funziona con zone deposito, depositi, tutti i nastri, porte I/O e altro.</PRF_SimplePuller_I.description>
   <PRF_SimplePuller_II.label>braccio di trasferimento Mk.II</PRF_SimplePuller_II.label>
-  <PRF_SimplePuller_II.description>Un estrattore ottimizzato che gira a velocità più elevate. Tira dalla cella di ingresso (bianca) alla cella di uscita (gialla). Molto flessibile nelle sue connessioni.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II.description>Un braccio di trasferimento migliorato e più veloce. Sposta oggetti dalla cella di ingresso (bianca) a quella di uscita (gialla). Molto flessibile nei collegamenti.</PRF_SimplePuller_II.description>
   <PRF_SimplePuller_II_Side.label>braccio di trasferimento angolato Mk.II</PRF_SimplePuller_II_Side.label>
-  <PRF_SimplePuller_II_Side.description>Un braccio di trasferimento con layout a angolo retto per impostazione predefinita. Seleziona le celle di ingresso e uscita adiacenti dopo l'installazione.</PRF_SimplePuller_II_Side.description>
-  <PRF_SimplePuller_II_Wall.label>braccio di trasferimento murale Mk.II</PRF_SimplePuller_II_Wall.label>
-  <PRF_SimplePuller_II_Wall.description>Un estrattore specializzato che funge da muro, spingendo gli oggetti dalla cella di ingresso (bianca) alla cella di uscita (gialla). Il braccio murale è sufficientemente isolato per l'uso in congelatori e sicuro per le prigioni.</PRF_SimplePuller_II_Wall.description>
+  <PRF_SimplePuller_II_Side.description>Un braccio di trasferimento che di norma depone ad angolo retto. Dopo il piazzamento puoi scegliere celle di ingresso e uscita vicine.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>braccio di trasferimento a parete Mk.II</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>Un braccio di trasferimento che fa da parete e sposta oggetti dalla cella di ingresso (bianca) a quella di uscita (gialla). Isola abbastanza per le celle frigorifere ed è abbastanza sicuro per le prigioni.</PRF_SimplePuller_II_Wall.description>
 </LanguageData>

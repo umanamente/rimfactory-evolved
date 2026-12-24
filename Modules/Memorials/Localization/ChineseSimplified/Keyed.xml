@@ -7,19 +7,19 @@
   <RFE.Collection.Tab>收藏</RFE.Collection.Tab>
   <RFE.Collection.Title>Thornsworth 纪念雕塑收藏</RFE.Collection.Title>
   <RFE.Collection.Legendary>传奇雕塑</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0}创作了独一无二的雕塑《{1}》。这个世界上不会再有第二件。</RFE.Collection.Created>
-  <RFE.Collection.Collect>阅读这件作品的故事，集齐整套收藏吧！继续让艺术机制作大型雕塑，每件大师级作品都有机会成为该系列的新藏品。</RFE.Collection.Collect>
-  <RFE.Collection.Collected>你已集齐整套收藏！来读读最后一件作品的故事吧。你可以在艺术机的“{0}”选项卡中重温所有作品的故事。</RFE.Collection.Collected>
-  <RFE.Collection.Credit>这件雕塑由{0}创作，世上仅此一件。</RFE.Collection.Credit>
-  <RFE.Collection.Progress>已制作 {0}/{1}   ·   剩余 {2}</RFE.Collection.Progress>
-  <RFE.Collection.Complete>已制作 {0}/{1}   ·   已集齐</RFE.Collection.Complete>
-  <RFE.Collection.Locked>尚未制作</RFE.Collection.Locked>
-  <RFE.Collection.Empty>纪念雕塑将显示在这里。请给 Thornsworth 艺术机下达制作大型雕塑的订单。每件大师级作品都有机会成为独一无二的传奇雕塑。</RFE.Collection.Empty>
-  <RFE.Collection.Jump>跳转至雕塑</RFE.Collection.Jump>
-  <RFE.Collection.Series>{0} 系列</RFE.Collection.Series>
+  <RFE.Collection.Created>{0}创作了一件独一无二的雕塑“{1}”。这个世界上仅此一件。</RFE.Collection.Created>
+  <RFE.Collection.Collect>阅读它的故事，集齐整个系列。向机器订制更多大型雕塑：每件大师级作品都有机会成为系列中的新作。</RFE.Collection.Collect>
+  <RFE.Collection.Collected>你已集齐整个系列！阅读最后一件雕塑的故事吧。所有故事都可以在机器的“{0}”页面重温。</RFE.Collection.Collected>
+  <RFE.Collection.Credit>这件雕塑由{0}创作。它不会再制作第二件同样的作品。</RFE.Collection.Credit>
+  <RFE.Collection.Progress>已创作 {0} / {1}   ·   剩余 {2}</RFE.Collection.Progress>
+  <RFE.Collection.Complete>已创作 {0} / {1}   ·   系列已集齐</RFE.Collection.Complete>
+  <RFE.Collection.Locked>尚未创作</RFE.Collection.Locked>
+  <RFE.Collection.Empty>纪念雕塑会显示在这里。请向 Thornsworth 的艺术机订制大型雕塑：每件大师级作品都有机会成为独一无二的传奇级雕塑。</RFE.Collection.Empty>
+  <RFE.Collection.Jump>前往雕塑</RFE.Collection.Jump>
+  <RFE.Collection.Series>“{0}”系列</RFE.Collection.Series>
   <RFE.Collection.Total>共 {0} / {1} 件</RFE.Collection.Total>
   <RFE.Collection.Page>第 {0} 页，共 {1} 页</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>独特雕塑将显示在这里。请给 Thornsworth 艺术机下达制作大型雕塑的订单。每件大师级作品都有机会成为独一无二的传奇雕塑。</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>独一无二的雕塑会显示在这里。请向 Thornsworth 的艺术机订制大型雕塑：每件大师级作品都有机会成为独一无二的传奇级雕塑。</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>3D 打印</RFE.Memorial.Printer.Title>
   <!-- 译者注：“灰色粉尘”暗指科幻中的“灰蛊”（grey goo / gray goo）情景，即微型机器不受控制地自我复制。请保留看似普通的灰色粉尘一夜之间恰好翻倍的细节，让玩家自己领会其中的幽默。 -->

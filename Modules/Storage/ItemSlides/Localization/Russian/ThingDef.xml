@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_ItemSlide.label>загрузочный лоток</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Поселенцы и дроны загружают через лоток предметы на конвейер перед ним. Лоток сам подаёт на ленту лежащие в нём предметы, поэтому отдельная зона хранения и извлекатель не нужны.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.description>Поселенцы и дроны загружают через лоток предметы на конвейер перед ним. Лоток сам подаёт на ленту лежащие в нём предметы, поэтому отдельная зона хранения и поворотная рука не нужны.</PRF_ItemSlide.description></LanguageData>

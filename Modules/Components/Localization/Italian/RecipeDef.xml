@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeDataDisk.label>Crea nastro di dati magnetico</MakeDataDisk.label>
-  <MakeDataDisk.description>Crea un rotolo di nastro di dati magnetici.</MakeDataDisk.description>
-  <MakeDataDisk.jobString>Produzione di disco di dati.</MakeDataDisk.jobString>
-  <MakePRF_DroneModule.label>Crea UAV (impacchettato)</MakePRF_DroneModule.label>
-  <MakePRF_DroneModule.description>Crea un modulo per droni.</MakePRF_DroneModule.description>
-  <MakePRF_DroneModule.jobString>Produzione di modulo drone.</MakePRF_DroneModule.jobString>
-  <MakePRF_ElectronicChip_I.label>Crea chip IA base</MakePRF_ElectronicChip_I.label>
-  <MakePRF_ElectronicChip_I.description>Crea un chip IA base.</MakePRF_ElectronicChip_I.description>
-  <MakePRF_ElectronicChip_I.jobString>Produzione di chip IA base.</MakePRF_ElectronicChip_I.jobString>
-  <MakePRF_ElectronicChip_II.label>Crea nucleo IA avanzato</MakePRF_ElectronicChip_II.label>
-  <MakePRF_ElectronicChip_II.description>Crea un nucleo IA avanzato.</MakePRF_ElectronicChip_II.description>
-  <MakePRF_ElectronicChip_II.jobString>Produzione di nucleo IA avanzato.</MakePRF_ElectronicChip_II.jobString>
-  <MakePRF_ElectronicChip_III.label>Crea processore a qubit</MakePRF_ElectronicChip_III.label>
-  <MakePRF_ElectronicChip_III.description>Crea un processore a qubit.</MakePRF_ElectronicChip_III.description>
-  <MakePRF_ElectronicChip_III.jobString>Produzione di processore a qubit.</MakePRF_ElectronicChip_III.jobString>
-  <MakePRF_RoboticArm.label>Crea braccio robotico</MakePRF_RoboticArm.label>
-  <MakePRF_RoboticArm.description>Crea un braccio robotico.</MakePRF_RoboticArm.description>
-  <MakePRF_RoboticArm.jobString>Produzione di braccio robotico.</MakePRF_RoboticArm.jobString>
-  <MakeSmallFrame.label>Crea telaio macchina piccolo</MakeSmallFrame.label>
-  <MakeSmallFrame.description>Crea un telaio macchina piccolo per edifici industriali.</MakeSmallFrame.description>
-  <MakeSmallFrame.jobString>Produzione di telaio.</MakeSmallFrame.jobString>
-  <MakeMediumFrame.label>Crea telaio macchina medio</MakeMediumFrame.label>
-  <MakeMediumFrame.description>Crea un telaio macchina medio per edifici industriali.</MakeMediumFrame.description>
-  <MakeMediumFrame.jobString>Produzione di telaio.</MakeMediumFrame.jobString>
-  <MakeLargeFrame.label>Crea telaio macchina avanzato</MakeLargeFrame.label>
-  <MakeLargeFrame.description>Crea un telaio macchina avanzato per edifici industriali.</MakeLargeFrame.description>
-  <MakeLargeFrame.jobString>Produzione di telaio.</MakeLargeFrame.jobString>
+  <MakeDataDisk.label>fabbrica una bobina di nastro magnetico</MakeDataDisk.label>
+  <MakeDataDisk.description>Fabbrica una bobina di nastro magnetico.</MakeDataDisk.description>
+  <MakeDataDisk.jobString>Fabbrica una bobina di nastro magnetico.</MakeDataDisk.jobString>
+  <MakePRF_DroneModule.label>fabbrica un modulo drone</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>Fabbrica un modulo drone.</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>Fabbrica un modulo drone.</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>fabbrica un chip IA semplice</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Fabbrica un chip IA semplice.</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Fabbrica un chip IA semplice.</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>fabbrica un nucleo IA avanzato</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Fabbrica un nucleo IA avanzato.</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Fabbrica un nucleo IA avanzato.</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>fabbrica un processore a qubit</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Fabbrica un processore a qubit.</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Fabbrica un processore a qubit.</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>fabbrica un braccio robotico</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Fabbrica un braccio robotico.</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Fabbrica un braccio robotico.</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>fabbrica un telaio piccolo per macchine</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Fabbrica un telaio piccolo per gli edifici della fabbrica.</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Fabbrica un telaio.</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>fabbrica un telaio medio per macchine</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Fabbrica un telaio medio per gli edifici della fabbrica.</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Fabbrica un telaio.</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>fabbrica un telaio avanzato per macchine</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Fabbrica un telaio avanzato per gli edifici della fabbrica.</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Fabbrica un telaio.</MakeLargeFrame.jobString>
 </LanguageData>

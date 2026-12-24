@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFQuantumComputing.label>量子計算</PRFQuantumComputing.label>
-  <PRFQuantumComputing.description>解如何創建量子計算機來幫助研究項目.</PRFQuantumComputing.description>
+  <PRFQuantumComputing.label>量子運算</PRFQuantumComputing.label>
+  <PRFQuantumComputing.description>學會建造輔助研究的量子設備。要推進這些瘋狂的科技，設備必須連接到高科技研究桌。</PRFQuantumComputing.description>
   <PRFAtomicReconstruction.label>原子重建</PRFAtomicReconstruction.label>
-  <PRFAtomicReconstruction.description>允許殖民者將迴紋針變成原材料.</PRFAtomicReconstruction.description>
+  <PRFAtomicReconstruction.description>殖民者可以把 EMC 變回原材料。</PRFAtomicReconstruction.description>
   <PRFNanoMaterials.label>奈米材料</PRFNanoMaterials.label>
-  <PRFNanoMaterials.description>允許原子設計人員創建X-複合和Y-複合.</PRFNanoMaterials.description>
-  <PRFEdiblesSynthesis.label>物質合成</PRFEdiblesSynthesis.label>
-  <PRFEdiblesSynthesis.description>通過操縱迴紋針的分子結構來創建物品.</PRFEdiblesSynthesis.description>
-  <PRFManufacturablesProduction.label>技術生產</PRFManufacturablesProduction.label>
-  <PRFManufacturablesProduction.description>允許殖民者還將迴紋針轉換為“生產”類別中的物品.</PRFManufacturablesProduction.description>
-  <PRFAIPersonaProduction.label>AI核心生產</PRFAIPersonaProduction.label>
-  <PRFAIPersonaProduction.description>允許殖民者製作低階AI芯片以構成AI核心.</PRFAIPersonaProduction.description>
-  <PRFOrdoDataRummaging.label>Ordo雜亂訊號</PRFOrdoDataRummaging.label>
-  <PRFOrdoDataRummaging.description>AI研究人員發現了一個擾亂的無線電信號，該信號源於地球上廣播《鄂爾多史》的記錄的深度。 擴展信號並蒐索記錄，以發現更多技術.</PRFOrdoDataRummaging.description>
-  <PRFRiemannHypothesis.label>黎曼假設</PRFRiemannHypothesis.label>
+  <PRFNanoMaterials.description>可以在原子重建機中製作 X 型和 Y 型複合材料。</PRFNanoMaterials.description>
+  <PRFEdiblesSynthesis.label>食物合成</PRFEdiblesSynthesis.label>
+  <PRFEdiblesSynthesis.description>透過改變 EMC 的分子結構來製造食物。</PRFEdiblesSynthesis.description>
+  <PRFManufacturablesProduction.label>製成品生產</PRFManufacturablesProduction.label>
+  <PRFManufacturablesProduction.description>殖民者還可以把 EMC 轉換成製成品。</PRFManufacturablesProduction.description>
+  <PRFAIPersonaProduction.label>人格核心生產</PRFAIPersonaProduction.label>
+  <PRFAIPersonaProduction.description>殖民者可以把簡易 AI 晶片熔合成人格核心。</PRFAIPersonaProduction.description>
+  <PRFOrdoDataRummaging.label>翻查 Ordo 資料</PRFOrdoDataRummaging.label>
+  <PRFOrdoDataRummaging.description>量子設備接收到來自星球深處的加密無線電訊號，訊號中傳送著 Ordo Historia 的檔案。破譯訊號，翻查檔案，也許能發現更多科技。</PRFOrdoDataRummaging.description>
+  <PRFRiemannHypothesis.label>黎曼猜想</PRFRiemannHypothesis.label>
   <PRFRiemannHypothesis.description>ζ(0.5 ± 1/g + π(g) * i) = 0，其中 g 為葛立恆數，π 為質數計數函數。\n\nOrdo Historia，記錄 {fb640e1a-1021-474b-b4ba-5ffe61bd2649}，上次與銀河核心同步於 1208YYtp 前。</PRFRiemannHypothesis.description>
-  <PRFPVersusNP.label>P與NP</PRFPVersusNP.label>
-  <PRFPVersusNP.description>為了破壞RSA加密，您所需要的就是治愈癌症。\n\nOrdo歷史記錄{490c3481-b420-4cf9-aa6d-88bcfe651cb0}，最後同步到銀河系核心1208YYtp 返回.</PRFPVersusNP.description>
+  <PRFPVersusNP.label>P 與 NP</PRFPVersusNP.label>
+  <PRFPVersusNP.description>想破解 RSA 加密，你只需要找到治癒癌症的方法。\n\nOrdo Historia，記錄 {490c3481-b420-4cf9-aa6d-88bcfe651cb0}，上次與銀河核心同步於 1208YYtp 前。</PRFPVersusNP.description>
   <PRFFermiParadox.label>費米悖論</PRFFermiParadox.label>
-  <PRFFermiParadox.description>外星人？什麼外星人？\n— 一臺完全無辜的機械體\n\nOrdo Historia，記錄 {43039413-a9ad-436d-99e1-63ec2cd944e5}，首次發表於 &lt;i&gt;Euterpe Musings&lt;/i&gt;（公元 4256 年）。\n\n上次與銀河核心同步於 1208YYtp 前。</PRFFermiParadox.description>
-  <PRFVanometrics.label>Vanometrics</PRFVanometrics.label>
-  <PRFVanometrics.description>用於生產容積式動力電池，環形化學反應器以及其他建築和建築。還能解鎖原子反應器中Z-複合物的產生.</PRFVanometrics.description>
-  <PRFSimulationHypothesis.label>考古技術</PRFSimulationHypothesis.label>
-  <PRFSimulationHypothesis.description>了解如何創建計算設備以改善現有AI核心的智能.</PRFSimulationHypothesis.description>
-  <PRFPsychics.label>心理學</PRFPsychics.label>
-  <PRFPsychics.description>解鎖心理物品的生產.</PRFPsychics.description>
-  <PRFTheoryOfEverything.label>萬有理論</PRFTheoryOfEverything.label>
-  <PRFTheoryOfEverything.description>破解這一模擬，理解它真正的運行原理。</PRFTheoryOfEverything.description>
-  <PRFTheoryOfEverything.researchMods.0.text>奇怪的感覺涌上殖民者心頭。他們猜測精神感應信號可能來自自己的量子裝置。也許它試圖告訴你些什麼……</PRFTheoryOfEverything.researchMods.0.text>
-  <PaperclipProduction.label>迴紋針生產</PaperclipProduction.label>
-  <PaperclipProduction.description>允許殖民者建立一個工廠，該工廠可以用任何材料創建迴紋針，並可以使用一台機器從迴紋針中產生能量.</PaperclipProduction.description>
-  <PaperclipGeneratorSelfImprovement.label>迴紋針生產器：自我改進</PaperclipGeneratorSelfImprovement.label>
-  <PaperclipGeneratorSelfImprovement.description>除非切斷燃料供應，否則迴紋針生產器會緩慢增加迴紋針的功率（最多500％）。.</PaperclipGeneratorSelfImprovement.description>
-  <PaperclipGeneratorKugelblitz.label>迴紋針生產器：自我改進</PaperclipGeneratorKugelblitz.label>
-  <PaperclipGeneratorKugelblitz.description>將迴紋針生產器的最大效率提高到1000%.</PaperclipGeneratorKugelblitz.description>
-  <PaperclipGeneratorQuantumFoamManipulation.label>迴紋針生產器：量子操作</PaperclipGeneratorQuantumFoamManipulation.label>
-  <PaperclipGeneratorQuantumFoamManipulation.description>將迴紋針生產器的最大效率已提高到1000%.</PaperclipGeneratorQuantumFoamManipulation.description>
+  <PRFFermiParadox.description>外星人？什麼外星人？\n— 一台完全無辜的機械體\n\nOrdo Historia，記錄 {43039413-a9ad-436d-99e1-63ec2cd944e5}，首次發表於 &lt;i&gt;Euterpe Musings&lt;/i&gt;（西元 4256 年）。\n\n上次與銀河核心同步於 1208YYtp 前。</PRFFermiParadox.description>
+  <PRFVanometrics.label>虛量科技</PRFVanometrics.label>
+  <PRFVanometrics.description>可以製作虛量發電機、無限化學反應爐和其他超凡科技建築。還可以在原子重建機中製作 Z 型複合材料。</PRFVanometrics.description>
+  <PRFSimulationHypothesis.label>超凡科技</PRFSimulationHypothesis.label>
+  <PRFSimulationHypothesis.description>學會生產計算質，提升現有人格核心的智慧。</PRFSimulationHypothesis.description>
+  <PRFPsychics.label>心靈科技</PRFPsychics.label>
+  <PRFPsychics.description>可以製作心靈物品。</PRFPsychics.description>
+  <PRFTheoryOfEverything.label>萬物理論</PRFTheoryOfEverything.label>
+  <PRFTheoryOfEverything.description>入侵這個模擬世界，弄清它究竟如何運作。</PRFTheoryOfEverything.description>
+  <PRFTheoryOfEverything.researchMods.0.text>殖民者們有一種奇怪的感覺。他們懷疑心靈訊號來自自己的量子設備。也許它想說些什麼……</PRFTheoryOfEverything.researchMods.0.text>
+  <PaperclipProduction.label>E=mc² 方程</PaperclipProduction.label>
+  <PaperclipProduction.description>充分利用愛因斯坦方程 E=mc²。殖民者可以建造能量凝聚器，把原材料變成小小的能量方塊（EMC）。</PaperclipProduction.description>
+  <PaperclipGeneratorSelfImprovement.label>EMC 發電機：自我改進</PaperclipGeneratorSelfImprovement.label>
+  <PaperclipGeneratorSelfImprovement.description>只要 EMC 發電機保持開啟且燃料不中斷，每單位 EMC 產生的電力就會逐漸增加（最高 500%）。</PaperclipGeneratorSelfImprovement.description>
+  <PaperclipGeneratorKugelblitz.label>EMC 發電機：球狀閃電黑洞</PaperclipGeneratorKugelblitz.label>
+  <PaperclipGeneratorKugelblitz.description>EMC 發電機的最高效率提升到 1000%。</PaperclipGeneratorKugelblitz.description>
+  <PaperclipGeneratorQuantumFoamManipulation.label>EMC 發電機：量子泡沫操控</PaperclipGeneratorQuantumFoamManipulation.label>
+  <PaperclipGeneratorQuantumFoamManipulation.description>EMC 發電機的最高效率提升到 2500%。</PaperclipGeneratorQuantumFoamManipulation.description>
 </LanguageData>

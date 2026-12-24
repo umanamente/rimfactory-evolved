@@ -2,24 +2,24 @@
 <LanguageData>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Считать стопки</PRF.AutoMachineTool.ProductLimitation.CountStacks>
   <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Считать стопки вместо общего количества предметов этого вида.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
-  <PRF_TotalStacksNum>Общее количество стаков: {0}</PRF_TotalStacksNum>
+  <PRF_TotalStacksNum>Всего стопок: {0}</PRF_TotalStacksNum>
   <PRFItemsTab>Предметы</PRFItemsTab>
   <PRFStorageBuildingGainsName>Это хранилище теперь называется {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>Стопки: {0} · Результаты: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>Стопки: {0}/{1} · Результаты: {2}</PRFItemsTabLabel_Crate>
   <PRFRenameMassStorageUnitLabel>Переименовать</PRFRenameMassStorageUnitLabel>
   <PRFRenameMassStorageUnitDesc>Переименовать это здание.</PRFRenameMassStorageUnitDesc>
-  <PRFMassStorageUIThingLabel>{0} стаков</PRFMassStorageUIThingLabel>
-  <PRFCrateUIThingLabel>{0}/{1} стаков</PRFCrateUIThingLabel>
+  <PRFMassStorageUIThingLabel>Стопок: {0}</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>Стопок: {0}/{1}</PRFCrateUIThingLabel>
   <PRFMassStorageRightClickSelectPawn>Выбрать колониста...</PRFMassStorageRightClickSelectPawn>
 
-  <PRFReorganize>Реорганизация</PRFReorganize>
-  <PRFReorganize_Desc>Перерегистрировать порты ввода-вывода, реорганизовать и переупаковать предметы.</PRFReorganize_Desc>
-  <PRFReorganize_Message>Реорганизация завершена.</PRFReorganize_Message>
+  <PRFReorganize>Навести порядок</PRFReorganize>
+  <PRFReorganize_Desc>Заново подключить порты ввода-вывода, рассортировать и собрать предметы в стопки.</PRFReorganize_Desc>
+  <PRFReorganize_Message>Порядок наведён.</PRFReorganize_Message>
   <PRFBoundStorageBuilding>Источник предметов</PRFBoundStorageBuilding>
   <PaperclipsInStorageUnit>EMC в хранилище: {0}</PaperclipsInStorageUnit>
   <PRFNoBoundStorageUnit>Нет связанного хранилища.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>Связанный блок хранения недоступен для переноса предмета.</PRFBoundStorageUnitNotAvailableForIO>
+  <PRFBoundStorageUnitNotAvailableForIO>Связанное хранилище недоступно для переноса предмета.</PRFBoundStorageUnitNotAvailableForIO>
   <PRF.Common.ObeysStorageFilters>Учитывать фильтры склада</PRF.Common.ObeysStorageFilters>
   <PRF.Common.ObeysStorageFiltersDesc>Машина выдаёт только предметы, разрешённые фильтром места назначения. Если подходящей клетки нет, продукция остаётся в машине.</PRF.Common.ObeysStorageFiltersDesc>
   <PRFItemsTabLabel_Empty>Сейчас здесь ничего не хранится.</PRFItemsTabLabel_Empty>

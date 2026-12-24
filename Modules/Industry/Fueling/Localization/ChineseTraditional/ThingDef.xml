@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_FuelingMachine.label>燃料補充機</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>裝了機械手臂的機器，可以自動為建築物供料.</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>自動裝填機</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>簡單的裝填機，可為發電機、火盆、迫擊砲等所有普通的可裝填建築補充燃料。它會用輸入區域（白色格子）的物品裝填輸出位置（黃色格子）的建築。\n\n（適用於帶有「refuelable comp」的建築和一些其他模組的建築，例如 SoS、CE。）</PRF_FuelingMachine.description></LanguageData>

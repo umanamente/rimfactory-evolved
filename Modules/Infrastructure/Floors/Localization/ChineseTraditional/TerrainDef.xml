@@ -8,8 +8,8 @@
   <PRF_ConcreteDarkGrey.description>無縫混凝土地面。可用不同顏色區分工作區和通道。</PRF_ConcreteDarkGrey.description>
   <PRF_ConcreteWhite.label>白色混凝土</PRF_ConcreteWhite.label>
   <PRF_ConcreteWhite.description>無縫混凝土地面。可用不同顏色區分工作區和通道。</PRF_ConcreteWhite.description>
-  <PRF_StripedTileRight.label>右斜紋地磚</PRF_StripedTileRight.label>
-  <PRF_StripedTileRight.description>帶有黃色斜紋的鋼製地磚。條紋朝右上方延伸，可搭配反向斜紋地磚鋪設轉角。</PRF_StripedTileRight.description>
-  <PRF_StripedTileLeft.label>左斜紋地磚</PRF_StripedTileLeft.label>
-  <PRF_StripedTileLeft.description>帶有黃色斜紋的鋼製地磚。條紋朝左上方延伸，可搭配反向斜紋地磚鋪設轉角。</PRF_StripedTileLeft.description>
+  <PRF_StripedTileRight.label>右斜條紋地磚</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>黃色條紋向右上方傾斜的鋼製地板。與相反方向的條紋搭配，可以標出拐角。</PRF_StripedTileRight.description>
+  <PRF_StripedTileLeft.label>左斜條紋地磚</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>黃色條紋向左上方傾斜的鋼製地板。與相反方向的條紋搭配，可以標出拐角。</PRF_StripedTileLeft.description>
 </LanguageData>

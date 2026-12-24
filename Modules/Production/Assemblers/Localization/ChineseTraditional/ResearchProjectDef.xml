@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_UniversalAutocrafting.label>PRF：通用自動化製造</PRF_UniversalAutocrafting.label>
-  <PRF_UniversalAutocrafting.description>可以建造自動化製造設施，它就像是你的私人工匠，但不會因為各種奇葩理由而精神失常。</PRF_UniversalAutocrafting.description>
+  <PRF_UniversalAutocrafting.label>通用自動製造</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>可以建造透過配方資料庫獲得配方並進行製作的建築。它們就像你的專職工匠，只是不用睡覺，也不會死於薄片過量。</PRF_UniversalAutocrafting.description>
 
-  <PRF_SelfCorrectingAssemblers.label>自校正彙編器</PRF_SelfCorrectingAssemblers.label>
-  <PRF_SelfCorrectingAssemblers.description>學習如何製作一種新型的彙編程序，以緩慢提高創建速度.</PRF_SelfCorrectingAssemblers.description>
+  <PRF_SelfCorrectingAssemblers.label>智慧組裝機</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>學會製造一種新型組裝機，它的製作速度會隨時間慢慢提高。</PRF_SelfCorrectingAssemblers.description>
 
 
 
-  <PRF_MachineLearning.label>PRF：機械學習</PRF_MachineLearning.label>
-  <PRF_MachineLearning.description>讓工作站通過機械學習提高工作效率。</PRF_MachineLearning.description>
-  <PRF_SelfCorrectingAssemblersII.label>智慧量子組裝機</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>學會製作兩種自適應組裝機。一種速度極快，但產物品質很低。另一種工作較慢，但初始品質較好。</PRF_SelfCorrectingAssemblersII.description>
-  <PRF_UniversalAutocrafting.discoveredLetterTitle>組裝機入門</PRF_UniversalAutocrafting.discoveredLetterTitle>
-  <PRF_UniversalAutocrafting.discoveredLetterText>你已解鎖第一台真正的組裝機。原則上，它可以製作各類工作台能生產的物品。用配方資料庫複製工作台上的配方，將資料庫放在組裝機旁即可新增工作。\n組裝機會消耗輸入物品，無法原樣歸還同一件物品。因此，Mend and Recycle 等必須歸還輸入物品的配方無法使用。\n\n這台組裝機的技能等級為 10，只會讀取要求 10 級以下或等於 10 級的配方。較高級的組裝機技能也較高。\n這台組裝機的速度固定，不會像下一級組裝機那樣逐步提升。</PRF_UniversalAutocrafting.discoveredLetterText>
+  <PRF_MachineLearning.label>複雜機器應用</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>教會機器自己提升能力。能學習任何配方的智慧組裝機需要此項研究。</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>量子智慧組裝機</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>學會製造兩種新型機械學習組裝機。一種速度極快，但成品品質很差；另一種速度慢，但起始品質就不錯。</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>提示：組裝機入門</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>你解鎖了第一台真正的組裝機。這是一台通用機器，工作台能製作的它都能製作。用配方資料庫學習配方，然後把它放在組裝機附近共享配方。\n請注意，組裝機不能返還投入的物品，因此 Mend and Recycle 這類模組對它無效。它會銷毀取用的物品。\n\n這台組裝機的技能等級為 10，因此只能使用要求等級不超過 10 的配方。下一級組裝機更聰明，技能等級也更高。\n這台組裝機的速度是固定的，不會像下一級那樣隨時間提高。</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

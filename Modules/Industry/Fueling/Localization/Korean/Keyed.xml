@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_FuelingMachine_HelpText>로봇 팔의 노란색 칸이 급유할 시설을 향하도록 하고 흰색 칸에 연료를 놓은 뒤 전력을 공급하세요. 일반 급유 가능 시설과 박격포, 일부 모드의 박격포 및 포탑을 지원합니다. CE 포탑과 SoS 어뢰를 지원합니다.</PRF_FuelingMachine_HelpText></LanguageData>
+  <PRF_FuelingMachine_HelpText>연료 공급기는 사용법이 아주 간단합니다. 노란색 칸으로 표시된 로봇 팔을 연료를 넣을 건물로 향하게 하고, 옆의 흰색 칸에 연료를 놓고 전력을 공급하세요.\n\n연료를 쓰는 일반 건물 대부분에 연료를 넣습니다.\n박격포와 일부 모드의 박격포, 포탑도 장전할 수 있습니다.\n(CE 포탑과 SoS 어뢰를 지원합니다.)</PRF_FuelingMachine_HelpText></LanguageData>

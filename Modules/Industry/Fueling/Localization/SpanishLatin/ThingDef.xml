@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FuelingMachine.label>dispensador de combustible</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>Una máquina simple de repostar capaz de repostar todos los objetos estándar reabastecibles como generadores, braseros y morteros. Intentará repostar la salida (celda amarilla) con objetos de la entrada (celda blanca).\n\n(Funciona con edificios "comp comp reabastecible" y otros, por ejemplo, SoS, CE.)</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>máquina de reabastecimiento</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>Una máquina sencilla que abastece generadores, braseros, morteros y otros edificios. Abastece el edificio de la celda amarilla con el material de la celda blanca.\n\n(Funciona con los edificios que tienen el componente de abastecimiento normal y con algunos otros, por ejemplo de SoS y CE.)</PRF_FuelingMachine.description></LanguageData>

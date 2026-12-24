@@ -16,7 +16,7 @@
     <!-- Translators: Title of the discovery letter sent when magnetic tape is unlocked; appears in the
          notification inbox. -->
     <discoveredLetterTitle>About: Intro to recipe database</discoveredLetterTitle>
-    <!-- Translators: Body of the discovery letter explaining how to create and use magnetic tape for recipe
-         importation; shown in the notifications panel. -->
-    <discoveredLetterText>You have learned how to make and use old-school magnetic tape to store instructions.\nMake data disks at the machining table.\nThis is used to import recipes from any workbench into your recipe database.\nYou do so by placing it near a workbench and clicking import on those recipes you want it to store. Afterward, you can move it to another workbench and copy more. Or you can move it to the assembler you want to link to it.\nRecipes will be stored forever in your database, and you can safely move it around. Please note that if you remove it from your assemblers, they will lose their configured bills.</discoveredLetterText>
+    <!-- Translators: Body of the discovery letter: how to make audio tape reels and how the portable recipe
+         database learns recipes. Use the local text of the Recipes tab and the Learn button. -->
+    <discoveredLetterText>You have learned how to make and use old-school magnetic tape to store instructions.\nMake audio tape reels at the machining table. You need them to build a portable recipe database.\nPlace the database near a workbench, open its Recipes tab and choose Learn for each recipe you want to store. Afterward, you can move it to another workbench and learn more. Or you can move it to the assembler you want to link to it.\nRecipes will be stored forever in your database, and you can safely move it around. Please note that if you remove it from your assemblers, they will lose their configured bills.</discoveredLetterText>
   </ResearchProjectDef></Defs>

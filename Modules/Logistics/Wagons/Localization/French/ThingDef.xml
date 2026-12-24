@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonPlatform.label>Chariot de construction</RFE_WagonPlatform.label>
-  <RFE_WagonPlatform.description>Un stockmobile à conduite manuelle. Définissez des cibles de stockage ou laissez le chariot choisir les matériaux de construction proches pour les transporteurs.</RFE_WagonPlatform.description>
+  <RFE_WagonPlatform.description>Un stockage roulant. Choisissez vous-même la place et les matériaux, ou laissez le chariot choisir pour les chantiers proches. Les colons le chargent.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>Courrier de construction</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Un chariot de construction compact pouvant recevoir des fournitures de plusieurs magasins numériques liés. Peut se déplacer vers les projets automatiquement.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Un chariot connecté compact qui reçoit des livraisons de plusieurs stockages numériques. Peut rejoindre les chantiers automatiquement.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>Caravane de construction</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Un chariot de construction étendu avec un châssis plus long et une deuxième articulation lorsqu'il est amélioré. Prend en charge l'envoi automatique et la fourniture sans fil.</RFE_WagonCaravan.description>
-  <RFE_WagonService.label>Amélioration du chariot</RFE_WagonService.label>
-  <RFE_WagonService.description>Livrez des composants ici pour installer le module sélectionné sur un chariot de construction stationné.</RFE_WagonService.description>
-  <RFE_WagonTransit.label>Chariot en transit</RFE_WagonTransit.label>
-  <RFE_WagonTransit.description>Stockmobile en transit. Le chargement devient disponible à nouveau après l'arrêt.</RFE_WagonTransit.description>
+  <RFE_WagonCaravan.description>Un long chariot connecté qui peut recevoir une seconde articulation. Prend en charge la conduite automatique et la livraison sans fil.</RFE_WagonCaravan.description>
+  <RFE_WagonService.label>modernisation de chariot</RFE_WagonService.label>
+  <RFE_WagonService.description>Livrez ici les pièces pour installer le module choisi dans un chariot garé.</RFE_WagonService.description>
+  <RFE_WagonTransit.label>chariot en route</RFE_WagonTransit.label>
+  <RFE_WagonTransit.description>Un stockage en mouvement. Le chargement redevient disponible dès que le chariot se gare.</RFE_WagonTransit.description>
 </LanguageData>

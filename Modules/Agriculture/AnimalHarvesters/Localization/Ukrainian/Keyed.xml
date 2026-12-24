@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Shearer_HelpText>Автоматично стриже вовну з тварин, коли вони проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати тварин для стрижки.</PRF_Shearer_HelpText>
-  <PRF_Milker_HelpText>Автоматично доїть тварин, коли вони проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати тварин для доїння.</PRF_Milker_HelpText>
-  <PRF_GenericAnimalHarvester_HelpText>Автоматично збирає продукти тварин, коли ті проходять поблизу будівлі. Зберігайте в будівлі корм як приманку, щоб приваблювати їх для збору продукції.</PRF_GenericAnimalHarvester_HelpText>
+  <PRF_Shearer_HelpText>Автоматично стриже тварин, які проходять поруч. Тримайте в станції корм, щоб приваблювати їх.</PRF_Shearer_HelpText>
+  <PRF_Milker_HelpText>Автоматично доїть тварин, які проходять поруч. Тримайте в станції корм, щоб приваблювати їх.</PRF_Milker_HelpText>
+  <PRF_GenericAnimalHarvester_HelpText>Автоматично збирає продукцію з тварин, які проходять поруч. Тримайте в станції корм, щоб приваблювати їх.</PRF_GenericAnimalHarvester_HelpText>
   <RFE_HarvesterModeBoth>Обидва</RFE_HarvesterModeBoth>
   <RFE_HarvesterModeShearing>Стрижка</RFE_HarvesterModeShearing>
   <RFE_HarvesterModeMilking>Доїння</RFE_HarvesterModeMilking>

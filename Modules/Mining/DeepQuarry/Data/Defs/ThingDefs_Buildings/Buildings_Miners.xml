@@ -8,9 +8,10 @@
     <!-- Translators: Label for an auger drill (early automated quarry); appears in the build menu and info card. -->
     <label>auger drill</label>
     <thingClass>ProjectRimFactory.Industry.Building_DeepQuarry</thingClass>
-    <!-- Translators: Info card text describing continuous extraction of random resources every ~8 hours and
-         warning that it may attract insectoid infestations. -->
-    <description>An early automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
+    <!-- Translators: Info card text describing continuous extraction of random resources and warning about
+         insectoid infestations. {period} is a period with its unit, such as "8 hours". Keep the name
+         unchanged. -->
+    <description>An early automated quarry that continuously extracts resources from the ground, including rock chunks and raw materials. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
     <uiIconPath>Industry/Drills/AugerMkIPreview</uiIconPath>
     <uiIconOffset>(0,-0.065)</uiIconOffset>
     <graphicData>
@@ -108,9 +109,10 @@
     <!-- Translators: Label for a pulse drill Mk.I (deep quarry) displayed in the build menu and info card. -->
     <label>pulse drill Mk.I</label>
     <thingClass>ProjectRimFactory.Industry.Building_DeepQuarry</thingClass>
-    <!-- Translators: Info card text describing continuous resource extraction every ~3 hours and warning about
-         attracting insectoid infestations; appears on the info card. -->
-    <description>An automated quarry that continuously extracts resources from the ground, including rock chunks, materials and components. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
+    <!-- Translators: Info card text describing continuous extraction of random resources and warning about
+         insectoid infestations. {period} is a period with its unit, such as "3 hours". Keep the name
+         unchanged. -->
+    <description>An automated quarry that continuously extracts resources from the ground, including rock chunks and raw materials. Produces a random resource roughly once every {period}.\n\nWARNING: Automated mining operations can draw insectoid infestations to your location!</description>
     <castEdgeShadows>false</castEdgeShadows>
     <uiIconPath>Industry/Drills/PulseMkIPreview</uiIconPath>
     <uiIconOffset>(0,-0.065)</uiIconOffset>

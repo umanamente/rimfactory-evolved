@@ -34,4 +34,4 @@ A colonist cuts the blocks and puts them in the first stockpile. The arm loads t
 
 ## Next steps
 
-Replace the colonist with a [S.A.L assembler Mk.I](Devices/Production/SAL/PRF_AutoCrafterSimple.md) in the [stone block tutorial](Tutorials/StoneBlocks.md). Then learn to [sort several kinds of items](Tutorials/MixedFlowSorting.md).
+Replace the colonist with a [S.A.L. assembler Mk.I](Devices/Production/SAL/PRF_AutoCrafterSimple.md) in the [stone block tutorial](Tutorials/StoneBlocks.md). Then learn to [sort several kinds of items](Tutorials/MixedFlowSorting.md).

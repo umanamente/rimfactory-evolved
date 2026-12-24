@@ -17,8 +17,8 @@
   <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>правая клешня</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
   <!--Propellers-->
   <PRFDrone.corePart.parts.left_propeller.customLabel>левый пропеллер</PRFDrone.corePart.parts.left_propeller.customLabel>
-  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>лезвие левого пропеллера</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>лопасть левого пропеллера</PRFDrone.corePart.parts.left_propeller.parts.PRFPropellerBlade.customLabel>
   <PRFDrone.corePart.parts.right_propeller.customLabel>правый пропеллер</PRFDrone.corePart.parts.right_propeller.customLabel>
-  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>лезвие правого пропеллера</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
+  <PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>лопасть правого пропеллера</PRFDrone.corePart.parts.right_propeller.parts.PRFPropellerBlade.customLabel>
 
 </LanguageData>

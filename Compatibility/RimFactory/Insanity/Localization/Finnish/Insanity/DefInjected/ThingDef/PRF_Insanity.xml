@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFQuantumComputer.label>kvanttilaite</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>Välttämätön mielettömän teknologian tutkimiseen. Nostaa tutkimusnopeutta 75 %. Sijoitettava edistyneen tutkimuspöydän lähelle. Kuluttaa runsaasti sähköä. Yhteen tutkimuspöytään voi yhdistää vain yhden kvanttilaitteen.</PRFQuantumComputer.description>
-  <PaperclipFactory.label>energiakondensaattori</PaperclipFactory.label>
-  <PaperclipFactory.description>Laite, joka tiivistää EMC:tä mistä tahansa siihen syötetystä raaka-aineesta, kuten metallista, kasvista tai ruhosta.</PaperclipFactory.description>
-  <AtomicReconstructor.label>atomitason rekonstruktori</AtomicReconstructor.label>
-  <AtomicReconstructor.description>Muunna energiakuutiot (EMC) takaisin raaka-aineiksi.\nToimii piirustustietokantana, jonka avulla EMC voidaan palauttaa raaka-aineiksi.</AtomicReconstructor.description>
+  <PRFQuantumComputer.description>Tarvitaan hulluuden teknologioihin ja nopeuttaa tutkimusta 75 %. Sijoita edistyneen tutkimuspöydän lähelle. Kuluttaa paljon virtaa. Yhteen tutkimuspöytään voi yhdistää vain yhden kvanttilaitteen.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>energiatiivistin</PaperclipFactory.label>
+  <PaperclipFactory.description>Kone, joka tuottaa EMC:tä mistä tahansa raaka-aineesta: metallista, kasvista tai ruumiista.</PaperclipFactory.description>
+  <AtomicReconstructor.label>atominen rekonstruoija</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Muuttaa energiakuutiot (EMC) takaisin raaka-aineiksi.\nToimii piirustusarkistona, jonka avulla EMC muutetaan materiaaleiksi.</AtomicReconstructor.description>
   <PRFMegaCapacitor.label>megakondensaattori</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>Akku, joka varastoi 1000000 Wd energiaa. Hyötysuhde on 100 %. Myös vesitiivis.</PRFMegaCapacitor.description>
-  <PRFHexCapacitor.label>heksakondensaattori</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>Akku, joka käyttää kuusikulmaisia kennoja ja varastoi 16 miljoonaa wattivuorokautta energiaa. Hyötysuhde on 100 %. Myös vesitiivis.</PRFHexCapacitor.description>
+  <PRFMegaCapacitor.description>Akku, joka varastoi 1000000 Wd energiaa. Hyötysuhde on 100 %, ja akku kestää vettä.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>kuusiokondensaattori</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Kuusikulmaisista kennoista koottu akku, joka varastoi 16 miljoonaa Wd energiaa. Hyötysuhde on 100 %, ja akku kestää vettä.</PRFHexCapacitor.description>
   <PRFPaperclipDuplicator.label>EMC-monistin</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>Banachin–Tarskin monistin, joka on säädetty monistamaan EMC:tä. Varastoidun EMC:n määrä kasvaa päivittäin 5 %. Kaikki yritykset kajota monistimeen tuhoavat sen sisältämän EMC:n.</PRFPaperclipDuplicator.description>
+  <PRFPaperclipDuplicator.description>Banachin–Tarskin monistin, joka on viritetty lisäämään EMC:tä. EMC-varasto kasvaa 5 % päivässä. Jos monistinta yritetään peukaloida, kaikki siinä oleva EMC tuhoutuu.</PRFPaperclipDuplicator.description>
   <Paperclip.label>EMC</Paperclip.label>
-  <Paperclip.description>EMC:tä (Energy Matter Covalence, energian ja aineen kovalenssi) käytetään "valuuttana", kun esineitä muunnetaan EMC:ksi.\nSitä edustavat pienet energiakuutiot, joista jokainen painaa täsmälleen 1 g.\nKuutiot voidaan muuntaa takaisin raaka-aineiksi tai käyttää eri laitteiden polttoaineena. Ajattele samanarvoista vaihtoa.\n\n -EMC saattaa jopa liittyä Einsteinin kuuluiseen yhtälöön E=mc², joka osoittaa massan ja energian ekvivalenssin.</Paperclip.description>
+  <Paperclip.description>EMC (Energy Matter Covalence, energian ja aineen kovalenssi) toimii "valuuttana", kun esineitä muutetaan EMC:ksi.\nSe on pieniä energiakuutioita, joista jokainen painaa täsmälleen 1 g.\nKuutiot voi muuttaa takaisin raaka-aineiksi tai käyttää eri laitteiden polttoaineena. Ajattele samanarvoista vaihtoa.\n\nEMC saattaa jopa liittyä Einsteinin kuuluisaan yhtälöön E=mc², joka kuvaa massan ja energian vastaavuutta.</Paperclip.description>
   <PRFComputronium.label>computronium</PRFComputronium.label>
   <PRFComputronium.description>Elektroniikkakokonaisuus, joka pystyy suorittamaan yli 10^63 rinnakkaista liukulukuoperaatiota sekunnissa. Se ei itsessään sisällä tekoälyä, vaan se on todennäköisesti valmistettu keinotekoisen superälyn alustaksi.</PRFComputronium.description>
   <PRFXComposite.label>X-komposiitti</PRFXComposite.label>
-  <PRFXComposite.description>Erittäin kaunis ja pehmeä materiaali. Ainutlaatuisen molekyylirakenteensa ansiosta se voi toimia sekä kankaana että metallina.</PRFXComposite.description>
+  <PRFXComposite.description>Hyvin kaunis ja pehmeä materiaali. Ainutlaatuisen molekyylirakenteensa ansiosta se käy sekä kankaaksi että metalliksi.</PRFXComposite.description>
   <PRFYComposite.label>Y-komposiitti</PRFYComposite.label>
-  <PRFYComposite.description>Erittäin jäykkä ja sitkeä materiaali, jolla on nelinkertainen kestävyys verrattuna muoviteräkseen. Y-komposiitista valmistettujen aseiden palautumisaika on huomattavasti lyhyempi.</PRFYComposite.description>
+  <PRFYComposite.description>Hyvin kova ja luja materiaali, jonka kestävyys on nelinkertainen muoviteräkseen verrattuna. Y-komposiitista tehtyjen aseiden palautumisaika on selvästi lyhyempi.</PRFYComposite.description>
   <PRFZComposite.label>Z-komposiitti</PRFZComposite.label>
-  <PRFZComposite.description>Eksoottinen materiaali, joka voi oikeissa olosuhteissa saada lähes minkä tahansa emergentin ominaisuuden. Toimii puuna, metallina, kivenä tai kankaana. On jäykkä mutta helposti taivutettava, terävä mutta helposti muovattava.</PRFZComposite.description>
+  <PRFZComposite.description>Eksoottinen materiaali, joka voi oikeissa oloissa saada lähes minkä tahansa ominaisuuden. Käy puuksi, metalliksi, kiveksi tai kankaaksi. Kova mutta helppo taivuttaa. Terävä mutta helppo muotoilla.</PRFZComposite.description>
   <PRFVolatiteChunk.label>volatiittilohkare</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>Tätä esinettä ei voi käyttää materiaalina. Sitä käytetään vanometristen laitteiden valmistamiseen. Se on niin epävakaa, että hajoaa 24 tunnissa.</PRFVolatiteChunk.description>
+  <PRFVolatiteChunk.description>Ei käy rakennusmateriaaliksi, mutta sitä tarvitaan vanometrisiin laitteisiin. Niin haihtuvaa, että se hajoaa 24 tunnissa.</PRFVolatiteChunk.description>
   <PRF_EmcPowerGenerator.label>EMC-generaattori</PRF_EmcPowerGenerator.label>
-  <PRF_EmcPowerGenerator.description>Tuottaa sähköä kuluttamalla EMC:tä. Tankattava käsin.</PRF_EmcPowerGenerator.description>
+  <PRF_EmcPowerGenerator.description>Tuottaa virtaa kuluttamalla EMC:tä. Täytettävä käsin.</PRF_EmcPowerGenerator.description>
 </LanguageData>

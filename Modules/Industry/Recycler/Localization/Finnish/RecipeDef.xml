@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Anything.label>tuhoa mitä tahansa</PRF_Destroy_Anything.label>
-  <PRF_Destroy_Anything.description>Tuhoa mitä tahansa. Näin pääset nopeasti eroon tarpeettomasta tavarasta.\nMääritä suodattimet ennen työtilauksen aloittamista, tai siirtokuntalaisesi sulattavat kaikki kalliit tavarasikin.</PRF_Destroy_Anything.description>
-  <PRF_Destroy_Anything.jobString>Pulverointi</PRF_Destroy_Anything.jobString>
-  <PRF_Destroy_Chunks.label>tuhoa kivipaloja</PRF_Destroy_Chunks.label>
-  <PRF_Destroy_Chunks.description>Pursuta ei-toivotut kivipalat hiukkasiksi, jotta ne tuhoutuvat kokonaan.</PRF_Destroy_Chunks.description>
-  <PRF_Destroy_Chunks.jobString>Pursuminen</PRF_Destroy_Chunks.jobString>
-  <PRF_Recycle_Apparel.label>kierrätä vaatetus</PRF_Recycle_Apparel.label>
-  <PRF_Recycle_Apparel.description>Kierrä vaatteet raaka-aineiksi.</PRF_Recycle_Apparel.description>
-  <PRF_Recycle_Apparel.jobString>Vaatteiden kierrättäminen</PRF_Recycle_Apparel.jobString>
-  <PRF_Recycle_Weapon.label>kierrätä ase</PRF_Recycle_Weapon.label>
-  <PRF_Recycle_Weapon.description>Kierrä aseet raaka-aineiksi.</PRF_Recycle_Weapon.description>
-  <PRF_Recycle_Weapon.jobString>Aseen sulaminen</PRF_Recycle_Weapon.jobString>
+  <PRF_Destroy_Anything.label>tuhoa esineitä</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Tuhoaa esineitä. Näin pääset nopeasti eroon tarpeettomasta.\nAseta suodattimet ensin, muuten arvoesineesi sulavat.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Tuhoaa esineitä.</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>tuhoa kivilohkareita</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Murskaa tarpeettomat kivilohkareet pölyksi.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Murskaa kivilohkareita.</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>kierrätä vaatteita</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>Hajota vaatteita raaka-aineiksi.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Kierrättää vaatteita.</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>kierrätä aseita</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Hajota aseita raaka-aineiksi.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Kierrättää aseita.</PRF_Recycle_Weapon.jobString>
 </LanguageData>

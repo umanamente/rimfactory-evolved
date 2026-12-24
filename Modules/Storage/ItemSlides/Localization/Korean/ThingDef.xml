@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_ItemSlide.label>물품 투입구</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>정착민이나 드론이 마주 보는 벨트에 물품을 올려놓을 수 있게 해 주는 투입구입니다. 비축 구역이나 흡입기를 따로 설치할 필요 없이 물품을 모아 벨트로 자동 공급합니다.</PRF_ItemSlide.description>
+  <PRF_ItemSlide.description>정착민이나 드론이 물품을 넣으면 앞에 있는 벨트로 보내는 투입구입니다. 저장구역이나 물품 이송기가 필요 없습니다. 말하자면 물품을 벨트로 자동으로 밀어 넣는 작은 저장구역입니다.</PRF_ItemSlide.description>
 </LanguageData>

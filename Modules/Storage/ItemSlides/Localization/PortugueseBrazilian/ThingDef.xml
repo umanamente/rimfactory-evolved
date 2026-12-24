@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>calha de itens</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Peões ou drones abastecem a esteira em frente à calha, sem precisar de uma área de estoque separada nem de um extrator. A calha funciona como uma pequena área que empurra itens para a esteira automaticamente.</PRF_ItemSlide.description>
+  <PRF_ItemSlide.label>rampa de esteira</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Com esta rampa, colonos ou drones enchem a esteira à frente dela, sem zona de estoque nem braço de transferência. Na prática é um pequeno depósito que empurra sozinho seu conteúdo para a esteira.</PRF_ItemSlide.description>
 </LanguageData>

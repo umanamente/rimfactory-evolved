@@ -3,6 +3,6 @@
   <PRF_DigitalStorageUnit_I.label>digitaalinen varasto</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Varastoi {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Kapasiteettia voi muuttaa modin asetuksissa. Varastoidut tavarat ovat turvassa myös sähkökatkon aikana.</PRF_DigitalStorageUnit_I.description>
   <PRF_ColdStorageUnit_I.label>arkistovarasto</PRF_ColdStorageUnit_I.label>
-  <PRF_ColdStorageUnit_I.description>Varastoi enintään {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Varastoidut tavarat säilyvät turvassa sähkökatkon aikana. Siirtokuntalaiset pääsevät käsiksi arkiston esineisiin tulo-/lähtöporttien kautta.</PRF_ColdStorageUnit_I.description>
-  <PRF_IOPPusher_I.label>työntävä tulo-/lähtöportti</PRF_IOPPusher_I.label>
-  <PRF_IOPPusher_I.description>Muokattu tulo-/lähtöportti työntää tavarat suoraan seuraavaan ruutuun, kuljetinhihnalle tai muuhun kohteeseen. Säästää tilaa verrattuna erilliseen poimijaan.\nToimii lähinnä lähtöporttina.</PRF_IOPPusher_I.description></LanguageData>
+  <PRF_ColdStorageUnit_I.description>Varastoi enintään {capacity} pinoa ja kuluttaa {powerPerStack} W varastoitua pinoa kohti. Tavarat ovat turvassa sähkökatkon aikana. Yhdyskuntalaiset pääsevät arkiston tavaroihin tulo-/lähtöporttien kautta.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>työntöportti</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Tämä muunneltu tulo-/lähtöportti työntää esineet suoraan viereiseen ruutuun, hihnalle tai maahan, ja säästää siirtovarren viemän tilan.\nVain luovuttaa tavaroita.</PRF_IOPPusher_I.description></LanguageData>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_MeatGrinder.label>moedor de carne</PRF_MeatGrinder.label>
-    <PRF_MeatGrinder.description>Moedor preciso que processa cadáveres em pilhas de materiais utilizáveis: carne, couro, etc..</PRF_MeatGrinder.description>
+    <PRF_MeatGrinder.label>moedor de carne industrial</PRF_MeatGrinder.label>
+    <PRF_MeatGrinder.description>Uma máquina de precisão que separa os cadáveres em materiais úteis, como carne e couro.</PRF_MeatGrinder.description>
 
-    <PRF_SelfPrepper.label>processador industrial de alimentos</PRF_SelfPrepper.label>
-    <PRF_SelfPrepper.description>Uma máquina projetada para ferver, moer ou moer alimentos crus em ingredientes mais adequados para cozinhar e preparar cerveja.</PRF_SelfPrepper.description>
+    <PRF_SelfPrepper.label>processador de alimentos</PRF_SelfPrepper.label>
+    <PRF_SelfPrepper.description>Cozinha, pica ou mói alimentos crus para obter ingredientes melhores para cozinhar e fazer cerveja.</PRF_SelfPrepper.description>
 </LanguageData>

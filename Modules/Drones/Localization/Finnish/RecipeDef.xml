@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ButcherCorpseDrone.label>korjaa lennokkinen ruumis</ButcherCorpseDrone.label>
-  <ButcherCorpseDrone.description>Korjaa rikkoutuneen lennokkinen materiaalit.</ButcherCorpseDrone.description>
-  <ButcherCorpseDrone.jobString>Korjataan lennokkinen ruumista.</ButcherCorpseDrone.jobString>
+  <ButcherCorpseDrone.label>pura lennokin hylky</ButcherCorpseDrone.label>
+  <ButcherCorpseDrone.description>Ota rikkinäisen lennokin materiaalit talteen.</ButcherCorpseDrone.description>
+  <ButcherCorpseDrone.jobString>Purkaa lennokin hylkyä.</ButcherCorpseDrone.jobString>
 </LanguageData>

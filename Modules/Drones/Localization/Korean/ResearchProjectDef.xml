@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_BasicDrones.label>기초 드론 지식</PRF_BasicDrones.label>
-    <PRF_BasicDrones.description>최초의 무인 비행기는 제 1차 세계 대전 중 개발되었습니다.\n이 초기형 모델들은 캐터펄트로 날리거나 라디오 전파를 쏘아 조종하는 등의 방법이 적용되었습니다.\n그 때로부터 많은 것이 바뀌었고, 지금은 보다 일반적인 영역에서도 드론이 쓰입니다.\n\n드론의 스킬 레벨을 10으로 조정합니다.</PRF_BasicDrones.description>
-    <PRF_BasicDrones.discoveredLetterTitle>드론 레벨 향상</PRF_BasicDrones.discoveredLetterTitle>
-    <PRF_BasicDrones.discoveredLetterText>각기 다른 작업에 드론을 이용할 수 있는 기본적인 지식을 터득했습니다.\n또한 자동화 재배 기술 연구를 시작할 수 있습니다.\n\n 모든 드론의 최소 스킬 레벨이 10으로 조정됩니다.</PRF_BasicDrones.discoveredLetterText>
+    <PRF_BasicDrones.description>최초의 무인기는 제1차 세계 대전 중에 만들어졌습니다. 이 초기 모델은 사출기로 발사하거나 무선으로 조종했습니다. 그 뒤로 많은 것이 바뀌어 이제 드론은 훨씬 일상적인 일에 쓰입니다.\n드론의 기본 기술을 {basicDroneSkill}레벨로 정합니다.</PRF_BasicDrones.description>
+    <PRF_BasicDrones.discoveredLetterTitle>알림: 이제 드론이 10레벨입니다</PRF_BasicDrones.discoveredLetterTitle>
+    <PRF_BasicDrones.discoveredLetterText>드론에 관한 기초 지식을 얻어 이제 여러 작업에 드론을 쓸 수 있습니다.\n모든 드론의 기본 레벨이 {basicDroneSkill}(으)로 바뀝니다. 단, 스테이션에 자체 기술 설정이 있으면 예외입니다.</PRF_BasicDrones.discoveredLetterText>
   
-    <PRF_ImprovedDrones.label>개선된 드론 엔진</PRF_ImprovedDrones.label>
-    <PRF_ImprovedDrones.description>드론 기술의 발전으로 더 많은 드론을 조종하고 수행중인 작업에 대한 높은 수준의 제어 능력을 달성합니다.\n\n드론의 스킬 레벨을 15로 조정합니다.</PRF_ImprovedDrones.description>
-    <PRF_ImprovedDrones.discoveredLetterTitle>드론 레벨 향상</PRF_ImprovedDrones.discoveredLetterTitle>
-    <PRF_ImprovedDrones.discoveredLetterText>드론을 더 효율적으로 활용하기 위해 엔진을 개선하고 더 좋은 배터리를 달았습니다.\n\n모든 드론의 최소 스킬 레벨이 15로 조정됩니다.</PRF_ImprovedDrones.discoveredLetterText>
+    <PRF_ImprovedDrones.label>개량 드론 엔진</PRF_ImprovedDrones.label>
+    <PRF_ImprovedDrones.description>드론을 더욱 개량해 더 많은 드론을 쓰고 작업을 더 잘 관리할 수 있습니다.\n드론의 기본 기술을 {improvedDroneSkill}레벨로 정합니다.</PRF_ImprovedDrones.description>
+    <PRF_ImprovedDrones.discoveredLetterTitle>알림: 이제 드론이 15레벨입니다</PRF_ImprovedDrones.discoveredLetterTitle>
+    <PRF_ImprovedDrones.discoveredLetterText>드론에 더 좋은 엔진과 배터리를 달아 작업 효율이 높아졌습니다.\n모든 드론의 기본 레벨이 {improvedDroneSkill}(으)로 바뀝니다. 단, 스테이션에 자체 기술 설정이 있으면 예외입니다.</PRF_ImprovedDrones.discoveredLetterText>
   
     <PRF_AdvancedDrones.label>고급 드론 인공지능</PRF_AdvancedDrones.label>
-    <PRF_AdvancedDrones.description>항공 역학적으로 완전하게 설계된 고출력 엔진과 인공지능의 조합으로, 대부분의 인간이 해낼 수 있는 수준보다 더 뛰어난 수행 능력을 지닐 수 있도록 완벽하게 균형잡힌 드론을 만들어냅니다.\n\n드론의 스킬 레벨을 20으로 조정합니다.</PRF_AdvancedDrones.description>
-    <PRF_AdvancedDrones.discoveredLetterTitle>드론 레벨 향상</PRF_AdvancedDrones.discoveredLetterTitle>
-    <PRF_AdvancedDrones.discoveredLetterText>드론에 고급 인공지능 코어를 접목하여 대부분의 인간보다 뛰어난 수준으로 작업을 수행할 수 있도록 만들었습니다.\n\n 모든 드론의 스킬 레벨이 20으로 조정됩니다.</PRF_AdvancedDrones.discoveredLetterText>
+    <PRF_AdvancedDrones.description>완벽한 공기역학, 더 강한 엔진, 인공지능이 만나 균형 잡힌 초고성능 드론이 탄생했습니다. 대부분의 정착민이 평생 따라잡지 못할 만큼 일을 잘합니다.\n드론의 기본 기술을 {advancedDroneSkill}레벨로 정합니다.</PRF_AdvancedDrones.description>
+    <PRF_AdvancedDrones.discoveredLetterTitle>알림: 이제 드론이 20레벨입니다</PRF_AdvancedDrones.discoveredLetterTitle>
+    <PRF_AdvancedDrones.discoveredLetterText>드론에 고급 인공지능 코어를 달았습니다. 이제 대부분의 사람보다 일을 잘합니다.\n모든 드론의 기본 레벨이 {advancedDroneSkill}(으)로 바뀝니다. 단, 스테이션에 자체 기술 설정이 있으면 예외입니다.</PRF_AdvancedDrones.discoveredLetterText>
 </LanguageData>

@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Maximale Anzahl von Gegenständen/Stapeln festlegen </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
-  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Die Verarbeitung stoppt, wenn die Grenze erreicht ist. Du kannst einen Bereich für die Zählung auswählen. Stelle sicher, dass der Ausgang dort platziert werden kann.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
-  <PRF_DropFromConveyorDesc>Lasse das transportierte Item auf den nahegelegenen Boden fallen, auch von unterirdischen Förderbändern.</PRF_DropFromConveyorDesc>
-  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Splitter benötigen einen aktiven Ausgangslink!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Maximale Anzahl von Gegenständen oder Stapeln festlegen.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Die Verarbeitung stoppt, sobald die Grenze erreicht ist. Du kannst einen Bereich für die Zählung wählen. Stelle sicher, dass die Maschine dort Produkte ablegen kann.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Wirft den transportierten Gegenstand in der Nähe auf den Boden, auch von unterirdischen Bändern.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Ein Drehtisch braucht mindestens einen offenen Ausgang!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
   <PRF.Conveyor.IsEndOfLineSetting>Halteband</PRF.Conveyor.IsEndOfLineSetting>
-  <PRF.Conveyor.IsEndOfLineSetting.Desc>Ist dieses Band das Ende seiner Linie oder entlädt es in einen Montageautomaten? Wenn aktiviert, hält es die Gegenstände, bis etwas sie nimmt. Wenn deaktiviert, schickt es die Gegenstände weiter zum nächsten Förderband oder wirft sie auf den Boden (falls Platz vorhanden).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Liegt dieses Band am Ende der Linie oder versorgt es einen Montageautomaten? Wenn aktiviert, hält es Gegenstände fest, bis sie jemand nimmt. Wenn deaktiviert, gibt es sie an das nächste Band weiter oder legt sie auf den Boden, falls Platz ist.</PRF.Conveyor.IsEndOfLineSetting.Desc>
   <PRF.Conveyor.IsAtEndOfLine>Ende der Förderbandlinie</PRF.Conveyor.IsAtEndOfLine>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>sehr hoch</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>hoch</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normal</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>niedrig</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filter</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Stellen Sie den Artikelfilter für diese Ausgangsrichtung ein.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Lege den Filter für diese Ausgaberichtung fest.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Nicht verbunden)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
-  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Auswahl kopieren von</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
-  <PRF_Conveyor_Simple_I_HelpText>Förderbänder senden Gegenstände entlang ihres Pfades. Sie verbinden sich automatisch mit anderen Bändern, auch wenn diese in andere Richtungen zeigen, jedoch nicht mit gegenüberliegenden Bändern. Du kannst Stapel aufteilen oder gezielt Gegenstände zu anderen Bändern filtern, indem du Splitter einsetzt (sofern Band und Splitter sowohl ober- als auch unterirdisch sind). Das Verbinden von Ober- und Untergrundbändern erfordert einen unterirdischen Eingang oder Ausgang; Puller benötigen dafür keine Umwandlung, unabhängig von ihrer Position.\n\nBänder sind nicht ausgeklügelt: sie schieben Gegenstände in jeden freien Raum vor sich, einschließlich Lagerbehälter und Lagerzonen. Wenn du Gegenstände in die gesamte Zielzone legen möchtest, aktiviere "Ausgabe auf ganze Lagerzone" in den Bander-Einstellungen. Sie folgen auch nicht Filtereinstellungen; dafür sind Puller nötig.\n\nDu kannst jedes Segment als "Endband" in den Einstellungen festlegen, damit der Gegenstand anhält und von einem Montageautomaten verwendet werden kann – ohne Regal oder Hopper.</PRF_Conveyor_Simple_I_HelpText>
-  <PRF_Conveyor_Wall_I_HelpText>Wandförderbänder funktionieren ähnlich wie Standardförderbänder, halten aber Räume voneinander isoliert. Sie arbeiten mit allen Pullertypen und verbinden sich nahtlos mit Standardbändern. Du kannst ihre Ausgabe direkt in ein Lager führen, ohne einen Puller zu benutzen.</PRF_Conveyor_Wall_I_HelpText>
-  <PRF_Conveyor_UG_I_HelpText>Untergrundbänder können unter Maschinen und Wänden hindurchgehen. Sie interagieren jedoch nicht mit Standardbändern, es sei denn, sie sind über unterirdische Eingänge/Exits verbunden. Untergrundbänder benötigen ebenfalls einen Puller oder einen unterirdischen Ausgang, um Gegenstände abzurufen. Beachte, dass Splitter übereinstimmen müssen: Oberflächenbänder nutzen oberflächenbasierte Splitter, Untergrundbänder nutzen untergrundbasierte Splitter.</PRF_Conveyor_UG_I_HelpText>
-  <PRF_Conveyor_Connector_To_UG_HelpText>Untergrund-Eingang: Erforderlich, um Standardbänder mit Untergrundbändern zu verbinden; nicht nötig, um eine beliebige Länge von Untergrundband zu starten. Du kannst also einen Puller an der Oberfläche direkt mit einem Untergrundband verbinden, um ihn unterirdisch zu führen.</PRF_Conveyor_Connector_To_UG_HelpText>
-  <PRF_Conveyor_Connector_To_Floor_HelpText>Untergrund-Ausgang: Erforderlich für Untergrundbänder, um nach oben zu interagieren oder in Lager, Lagerzonen und Bänder zu gelangen. Ohne Ausgang wird ein unvollendetes Untergrundband Gegenstände weitertragen, bis etwas es zieht oder ein weiterer Abschnitt hinzugefügt wird.</PRF_Conveyor_Connector_To_Floor_HelpText>
-  <PRF_Conveyor_Splitter_I_HelpText>Setze Ausgaberausschläge, Prioritäten und Filter im "Route"-Modul. Das Drehtablett wählt die höchste verfügbare Ausgabe mit höchster Priorität aus und wechselt zwischen gleichrangigen Ausgängen.</PRF_Conveyor_Splitter_I_HelpText>
-  <RFE_Belt_Start>Linke Maustaste gedrückt halten und ziehen, um einen Förderbandabschnitt zu legen.</RFE_Belt_Start>
-  <RFE_Belt_Turn>Diesen Abschnitt drehen, um die Gegenstände in diese Richtung zu schicken.</RFE_Belt_Turn>
-  <RFE_Belt_Clash>Diesen Abschnitt drehen. Die beiden Bänder werden einander gegenüberstehen und keine Gegenstände übertragen können.</RFE_Belt_Clash>
-  <RFE_Belt_Drag>Linke Maustaste gedrückt halten und ziehen, um das Band zu verlängern. Zurückziehen verkürzt es. Loslassen platziert Baupläne oder drücke Esc zum Abbrechen.</RFE_Belt_Drag>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Filter kopieren von…</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>Förderbänder bewegen Gegenstände entlang ihres Wegs. Sie verbinden sich automatisch mit anderen Bändern, auch in anderer Richtung, aber nicht mit entgegenkommenden. Mit Drehtischen kannst du Stapel aufteilen oder Gegenstände sortieren, solange Band und Drehtisch beide ober- oder unterirdisch liegen. Um ober- und unterirdische Bänder zu verbinden, brauchst du einen Untergrundeingang oder -ausgang. Transferarme kommen ohne diesen Übergang aus.\n\nBänder sind einfach gestrickt. Sie schieben Gegenstände auf jede freie Zelle vor ihnen, auch in Lager und Lagerzonen. Damit ein Band die gesamte Zone füllt, aktiviere in seinen Einstellungen „Ganze Lagerzone nutzen“.\n\nJeden Abschnitt kannst du als „Halteband“ einstellen. Gegenstände bleiben dann dort liegen, und ein Montageautomat kann sie nehmen, ganz ohne Regal oder Trichter.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Wandbänder funktionieren wie normale Förderbänder, halten Räume aber voneinander isoliert. Sie arbeiten mit allen Transferarmen und verbinden sich nahtlos mit normalen Bändern. Sie können ohne Transferarm direkt in ein Lager ausgeben.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Untergrundbänder laufen problemlos unter Maschinen und Wänden hindurch. Mit normalen Bändern verbinden sie sich nur über Untergrundeingänge und -ausgänge. Um Gegenstände heraufzuholen, brauchst du einen Transferarm oder einen Untergrundausgang. Auch die Drehtische müssen passen: oberirdische für oberirdische Bänder, unterirdische für Untergrundbänder.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Untergrundeingang: nötig, um normale Bänder mit Untergrundbändern zu verbinden. Ein Untergrundband kann auch ohne ihn beginnen: Ein Transferarm kann Gegenstände direkt darauf legen.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Untergrundausgang: verbindet Untergrundbänder mit Lagern, Lagerzonen und Bändern an der Oberfläche. Ohne Ausgang bleiben Gegenstände auf dem Untergrundband, bis ein Transferarm sie nimmt oder ein weiterer Abschnitt gebaut wird.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Lege unter „Route“ Ausgaberichtungen, Prioritäten und Filter fest. Der Drehtisch wählt den verfügbaren Ausgang mit der höchsten Priorität und wechselt zwischen gleichrangigen Ausgängen ab.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Linke Maustaste gedrückt halten und ziehen, um ein Band zu verlegen.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Dreht diesen Abschnitt, sodass er Gegenstände in diese Richtung befördert.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Dreht diesen Abschnitt. Die Bänder laufen dann gegeneinander und können nichts übergeben.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Linke Maustaste auf dem „+“ gedrückt halten und ziehen, um das Band zu verlängern. Zurückziehen verkürzt es. Loslassen setzt die Baupläne, Esc bricht ab.</RFE_Belt_Drag>
   <RFE_Belt_Count>Bandabschnitte ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Pfad blockiert. Kehre zum letzten gültigen Feld zurück.</RFE_Belt_Blocked>
-  <RFE_Belt_Undo>Pfad rückgängig machen</RFE_Belt_Undo>
-  <RFE_Belt_UndoTip>Alle {0} Baupläne der letzten Ziehung abbrechen (Ctrl+Z).</RFE_Belt_UndoTip>
+  <RFE_Belt_Blocked>Weg blockiert. Kehre zur letzten freien Zelle zurück.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Weg rückgängig machen</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Alle {0} Baupläne des letzten Zugs abbrechen (Strg+Z).</RFE_Belt_UndoTip>
 
   <RFE_SplitterRoute_Title>Route</RFE_SplitterRoute_Title>
-  <RFE_SplitterRoute_MixedTitle>Umdrehungen</RFE_SplitterRoute_MixedTitle>
-  <RFE_SplitterRoute_Tip>Richtungen, Prioritäten und Artikelfilter für einen oder mehrere Förderband-Umdrehungen festlegen.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_MixedTitle>Drehtische</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Richtungen, Prioritäten und Filter für einen oder mehrere Drehtische festlegen.</RFE_SplitterRoute_Tip>
   <RFE_SplitterRoute_Scope>Bearbeiten</RFE_SplitterRoute_Scope>
-  <RFE_SplitterRoute_All>Alle ausgewählt</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_All>Alle ausgewählten</RFE_SplitterRoute_All>
   <RFE_SplitterRoute_SelectedCount>{0} ausgewählt</RFE_SplitterRoute_SelectedCount>
   <RFE_SplitterRoute_Input>Eingang</RFE_SplitterRoute_Input>
   <RFE_SplitterRoute_Output>Ausgang</RFE_SplitterRoute_Output>
@@ -45,27 +45,27 @@
   <RFE_SplitterRoute_Unavailable>Keine Route</RFE_SplitterRoute_Unavailable>
   <RFE_SplitterRoute_Floor>Boden</RFE_SplitterRoute_Floor>
   <RFE_SplitterRoute_AutomaticInput>Automatischer Eingang</RFE_SplitterRoute_AutomaticInput>
-  <RFE_SplitterRoute_NoEditable>Kein editierbarer Ausgang auf dieser Seite.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_NoEditable>Kein einstellbarer Ausgang auf dieser Seite.</RFE_SplitterRoute_NoEditable>
   <RFE_SplitterRoute_OpenCount>{0} von {1} offen</RFE_SplitterRoute_OpenCount>
   <RFE_SplitterRoute_Priority>Priorität</RFE_SplitterRoute_Priority>
-  <RFE_SplitterRoute_Filter>Artikelfilter</RFE_SplitterRoute_Filter>
-  <RFE_SplitterRoute_AllItems>Alle Artikel · Bearbeiten</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_Filter>Gegenstandsfilter</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Alle Gegenstände · Bearbeiten</RFE_SplitterRoute_AllItems>
   <RFE_SplitterRoute_MixedFilters>Verschiedene Filter · Bearbeiten</RFE_SplitterRoute_MixedFilters>
   <RFE_SplitterRoute_AllowedDefs>{0} Typen erlaubt · Bearbeiten</RFE_SplitterRoute_AllowedDefs>
-  <RFE_SplitterRoute_Copy>Filter aus Lager kopieren …</RFE_SplitterRoute_Copy>
-  <RFE_SplitterRoute_MouseTip>Linksklick – auswählen · Rechtsklick – umschalten</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_Copy>Filter aus Lager kopieren…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Linksklick: auswählen · Rechtsklick: umschalten</RFE_SplitterRoute_MouseTip>
   <RFE_SplitterRoute_GroupFilterTip>Gemeinsamer Filter für {0} Ausgänge.</RFE_SplitterRoute_GroupFilterTip>
-  <RFE_SplitterRoute_GroupFilterMixed>Verschiedene Filter. Erstes Ausgang als Vorlage für alle {0}.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_GroupFilterMixed>Verschiedene Filter. Vorlage ist der erste von {0} Ausgängen.</RFE_SplitterRoute_GroupFilterMixed>
   <RFE_SplitterRoute_ApplyFilter>Auf {0} Ausgänge anwenden</RFE_SplitterRoute_ApplyFilter>
 
-  <RFE_TunnelView>Unterirdische Förderbänder anzeigen</RFE_TunnelView>
-  <RFE_Tunnel_ChooseExit>Ausgang wählen · {0} unterirdische Segmente</RFE_Tunnel_ChooseExit>
-  <RFE_Tunnel_Forward>Wähle ein Feld vor dem Eingang.</RFE_Tunnel_Forward>
+  <RFE_TunnelView>Unterirdische Förderbänder auf der ganzen Karte anzeigen.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Ausgang wählen · unterirdische Abschnitte: {0}</RFE_Tunnel_ChooseExit>
+  <RFE_Tunnel_Forward>Wähle eine Zelle vor dem Eingang.</RFE_Tunnel_Forward>
   <RFE_Tunnel_Blocked>Hier kann kein Untergrundband gebaut werden.</RFE_Tunnel_Blocked>
-  <RFE_Tunnel_ExitFacing>Drehe den Ausgang so, dass er nicht zum ankommenden Band zeigt.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_ExitFacing>Drehe den Ausgang so, dass er vom ankommenden Band wegzeigt.</RFE_Tunnel_ExitFacing>
   <RFE_Tunnel_NoExit>Der Eingang ist mit keinem Untergrundausgang verbunden.</RFE_Tunnel_NoExit>
   <RFE_Tunnel_NoEntrance>Der Ausgang ist mit keinem Untergrundeingang verbunden.</RFE_Tunnel_NoEntrance>
   <RFE_Tunnel_LinkName>Unterbrochener Tunnel</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Tunnel verbinden</RFE_Tunnel_Connect>
-  <RFE_Tunnel_ConnectDesc>Plant fehlende unterirdische Segmente und dreht vorhandene Segmente zum Ausgang. Bei Bedarf werden auch Eingang oder Ausgang gedreht.</RFE_Tunnel_ConnectDesc>
+  <RFE_Tunnel_ConnectDesc>Plant fehlende unterirdische Abschnitte und dreht vorhandene zum Ausgang. Bei Bedarf werden auch Eingang oder Ausgang gedreht.</RFE_Tunnel_ConnectDesc>
 </LanguageData>

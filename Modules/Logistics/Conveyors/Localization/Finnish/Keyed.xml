@@ -1,71 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Aseta enimmäismäärä tavaroita/pinoja </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
-  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Prosessointi pysähtyy, kun määrä saavuttaa rajan. Valitse alue laskettavaksi. Varmista, että tuotanto voidaan sijoittaa siihen.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
-  <PRF_DropFromConveyorDesc>Heitä kuljetettu tavara lähellä olevaan maahan, myös maanalaisten hihnojen kautta.</PRF_DropFromConveyorDesc>
-  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Jakajat tarvitsevat aktiivisen lähtöyhteyden!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
-  <PRF.Conveyor.IsEndOfLineSetting>Pysäyttävä hihna</PRF.Conveyor.IsEndOfLineSetting>
-  <PRF.Conveyor.IsEndOfLineSetting.Desc>Onko tämä hihna linjan loppupiste vai lataa se kokoonpanokoneeseen? Jos valittu, hihna pitää esineet kiinni kunnes joku ottaa ne. Jos ei, hihna lähettää esineet seuraavalle kuljetinhihnalelle tai pudottaa maahan (jos tilaa on).</PRF.Conveyor.IsEndOfLineSetting.Desc>
-  <PRF.Conveyor.IsAtEndOfLine>Kuljetinhihnan loppupiste</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Aseta esineiden tai pinojen enimmäismäärä.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Työ pysähtyy, kun raja täyttyy. Voit valita alueen, jolta lasketaan. Varmista, että kone voi asettaa tuotteensa sinne.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Pudottaa kuljetettavan esineen lähelle maahan, myös maanalaisilta hihnoilta.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Kääntöpöydällä on oltava ainakin yksi avoin lähtö!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.Conveyor.IsEndOfLineSetting>Odotushihna</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Onko tämä hihna linjan lopussa tai syöttääkö se kokoonpanokonetta? Kun tämä on päällä, hihna pitää esineet, kunnes joku ottaa ne. Muuten se siirtää ne seuraavalle hihnalle tai asettaa ne maahan, jos tilaa on.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsAtEndOfLine>Kuljetinhihnan päätepiste</PRF.Conveyor.IsAtEndOfLine>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>erittäin korkea</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>korkea</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>normaali</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>matala</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Suodata</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Aseta esineiden suodatin tälle lähtösuunnalle.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Irrotettu)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
-  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Valitse kopioida lähteestä</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
-  <PRF_Conveyor_Simple_I_HelpText>Kuljetinhihnat siirtävät esineitä reittiään pitkin. Ne liittyvät automaattisesti muihin hihnoihin, myös eri suuntaan kulkeviin, kunhan hihnat eivät ole vastakkain. Voit jakaa pinoja tai ohjata suodatettuja esineitä muille hihnoille jakajilla, kunhan hihna ja jakaja ovat molemmat maan päällä tai maan alla. Maanpäällisen ja maanalaisen hihnan yhdistämiseen tarvitaan maanalainen sisään- tai uloskäynti. Poimijat eivät tarvitse tällaista muunninta sijainnistaan riippumatta.\n\nHihnat ovat yksinkertaisia: ne työntävät esineet mihin tahansa vapaaseen tilaan eteensä, myös varastosäiliöihin ja varastoalueille. Jos haluat sijoittaa esineitä koko kohdevarastoon, voit ottaa hihnan asetuksissa käyttöön toiminnon, joka sallii lähdön koko varastoalueelle. Hihnat eivät myöskään noudata varaston suodatinasetuksia; siihen tarvitaan poimija.\n\nVoit asettaa minkä tahansa hihnaosuuden asetuksista päätehihnaksi. Esine pysähtyy siihen kokoonpanokoneen käytettäväksi ilman hyllyä tai suppiloa.</PRF_Conveyor_Simple_I_HelpText>
-  <PRF_Conveyor_Wall_I_HelpText>Seinän läpi kulkevat kuljetinhihnat toimivat kuten tavalliset hihnat, mutta pitävät huoneet eristettyinä toisistaan. Ne toimivat kaikkien poimijatyyppien kanssa ja liittyvät saumattomasti tavallisiin hihnoihin. Voit suunnata niiden lähdön varastoon ilman poimijaa.</PRF_Conveyor_Wall_I_HelpText>
-  <PRF_Conveyor_UG_I_HelpText>Maanalaiset kuljetinhihnat voivat kulkea ongelmitta koneiden ja seinien alla. Ne eivät kuitenkaan toimi tavallisten hihnojen kanssa ilman maanalaisia sisään- ja uloskäyntejä. Esineiden nostamiseen maan alta tarvitaan poimija tai maanalainen uloskäynti. Myös jakajan on oltava samaa tyyppiä: maanpäällisille hihnoille maanpäällinen jakaja ja maanalaisille hihnoille maanalainen jakaja.</PRF_Conveyor_UG_I_HelpText>
-  <PRF_Conveyor_Connector_To_UG_HelpText>Maanalainen sisäänkäynti: tarvitaan tavallisten hihnojen yhdistämiseen maanalaisiin hihnoihin. Sitä ei kuitenkaan tarvita maanalaisen hihnan aloittamiseen. Voit siis yhdistää maanpäällisen poimijan suoraan maanalaisen hihnan alkuun ja siirtää esineitä maan alle.</PRF_Conveyor_Connector_To_UG_HelpText>
-  <PRF_Conveyor_Connector_To_Floor_HelpText>Maanalainen uloskäynti: maanalainen hihna tarvitsee sen päästäkseen maan pinnalle tai toimiakseen maanpäällisten varastojen, varastoalueiden ja hihnojen kanssa. Ilman uloskäyntiä päätteetön maanalainen hihna kuljettaa esineitä, kunnes jokin laite poimii ne tai hihnaan lisätään uusi osuus.</PRF_Conveyor_Connector_To_Floor_HelpText>
-  <PRF_Conveyor_Splitter_I_HelpText>Aseta lähdön suunnat, tärkeysjärjestys ja esinesuodattimet Reitti-valikossa. Kääntöpöytä valitsee käytettävissä olevan lähdön, jolla on suurin tärkeys, ja vuorottelee yhtä tärkeiden, kelvollisten lähtöjen välillä.</PRF_Conveyor_Splitter_I_HelpText>
-  <RFE_Belt_Start>Paina vasenta hiiren painiketta ja vedä asentaaksesi kuljetinhihnan.</RFE_Belt_Start>
-  <RFE_Belt_Turn>Käännä tämä osio ohjaamaan esineitä tässä suuntaan.</RFE_Belt_Turn>
-  <RFE_Belt_Clash>Käännä tämä osio. Kaksi hihnaa kohdistuu toisiaan kohti ja ne eivät voi siirtää esineitä keskenään.</RFE_Belt_Clash>
-  <RFE_Belt_Drag>Paina vasenta hiiren painiketta ja vedä laajentaaksesi hihnaa. Vedä taaksepäin lyhentääksesi sitä. Vapauta asentaaksesi suunnitelmat, tai paina Esc peruuttaaksesi.</RFE_Belt_Drag>
-  <RFE_Belt_Count>Hihna‑osat ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Polku estynyt. Palaa viimeiseen kelvolliseen soluun.</RFE_Belt_Blocked>
-  <RFE_Belt_Undo>Peruuta polku</RFE_Belt_Undo>
-  <RFE_Belt_UndoTip>Peru kaikki {0} suunnitelmat viimeisestä vetämisestä (Ctrl+Z).</RFE_Belt_UndoTip>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Suodatin</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Aseta tämän lähtösuunnan suodatin.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Ei yhteyttä)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Kopioi suodatin…</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>Kuljetinhihnat siirtävät esineitä reittiään pitkin. Ne liittyvät itsestään muihin hihnoihin, myös eri suuntaan kulkeviin, mutta eivät vastaan tuleviin. Kääntöpöydillä voit jakaa pinoja tai lajitella esineitä, kunhan hihna ja kääntöpöytä ovat molemmat maan päällä tai molemmat maan alla. Pinnan ja maanalaisen hihnan yhdistämiseen tarvitaan maanalainen sisäänmeno tai ulostulo. Siirtovarret eivät tarvitse niitä.\n\nHihnat ovat yksinkertaisia kavereita. Ne työntävät esineet mihin tahansa vapaaseen ruutuun edessään, myös varastoihin ja varastoalueille. Jos haluat täyttää koko alueen, valitse hihnan asetuksista "Käytä koko varastoaluetta".\n\nMistä tahansa osasta voi tehdä odotushihnan. Esineet jäävät siihen, ja kokoonpanokone voi ottaa ne ilman hyllyjä tai suppiloita.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Seinähihnat toimivat kuten tavalliset, mutta pitävät huoneet eristettyinä. Ne toimivat kaikkien siirtovarsien kanssa ja liittyvät tavallisiin hihnoihin. Ne voivat syöttää suoraan varastoon ilman siirtovartta.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Maanalaiset hihnat kulkevat vaivatta koneiden ja seinien alta. Ne liittyvät tavallisiin hihnoihin vain maanalaisten sisäänmenojen ja ulostulojen kautta. Esineiden tuominen takaisin pinnalle vaatii siirtovarren tai maanalaisen ulostulon. Myös kääntöpöydän on sovittava hihnaan: pinnalla pintahihnoille ja maan alla maanalaisille.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Maanalainen sisäänmeno yhdistää tavalliset hihnat maanalaisiin. Maanalainen hihna voi alkaa ilmankin sitä: siirtovarsi voi asettaa esineet suoraan sille.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Maanalainen ulostulo yhdistää maanalaiset hihnat varastoihin, varastoalueisiin ja pintahihnoihin. Ilman ulostuloa esineet jäävät maanalaiselle hihnalle, kunnes siirtovarsi ottaa ne tai hihnaa jatketaan.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Aseta lähtösuunnat, prioriteetit ja suodattimet kohdassa "Reitti". Kääntöpöytä valitsee vapaan lähdön, jonka prioriteetti on korkein, ja vuorottelee samanarvoisten lähtöjen välillä.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Rakenna hihna pitämällä hiiren vasen painike pohjassa ja vetämällä.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Käännä tämä osa niin, että se kuljettaa tähän suuntaan.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Käännä tämä osa. Hihnat kulkevat vastakkain eivätkä voi siirtää mitään toisilleen.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Jatka hihnaa pitämällä hiiren vasen painike pohjassa "+"-merkin päällä ja vetämällä. Lyhennä palaamalla takaisin. Vapauta, niin suunnitelmat asetetaan. Esc peruu.</RFE_Belt_Drag>
+  <RFE_Belt_Count>Hihnan osia ×{0}</RFE_Belt_Count>
+  <RFE_Belt_Blocked>Reitti on tukossa. Palaa viimeiseen vapaaseen ruutuun.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Peru hihnan veto</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Peru kaikki viimeisimmän vedon {0} suunnitelmaa (Ctrl+Z).</RFE_Belt_UndoTip>
 
   <RFE_SplitterRoute_Title>Reitti</RFE_SplitterRoute_Title>
-  <RFE_SplitterRoute_MixedTitle>Käännösohjain</RFE_SplitterRoute_MixedTitle>
-  <RFE_SplitterRoute_Tip>Aseta lähtösuunnat, prioriteetit ja esine-suodattimet yhdelle tai useammalle kuljetin‑käännösohjainelle.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_MixedTitle>Kääntöpöydät</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Aseta yhden tai usean kääntöpöydän suunnat, prioriteetit ja suodattimet.</RFE_SplitterRoute_Tip>
   <RFE_SplitterRoute_Scope>Muokkaa</RFE_SplitterRoute_Scope>
   <RFE_SplitterRoute_All>Kaikki valitut</RFE_SplitterRoute_All>
-  <RFE_SplitterRoute_SelectedCount>{0} valittua</RFE_SplitterRoute_SelectedCount>
-  <RFE_SplitterRoute_Input>Sisääntulo</RFE_SplitterRoute_Input>
+  <RFE_SplitterRoute_SelectedCount>Valittuja: {0}</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Input>Tulo</RFE_SplitterRoute_Input>
   <RFE_SplitterRoute_Output>Lähtö</RFE_SplitterRoute_Output>
   <RFE_SplitterRoute_Open>Avoin</RFE_SplitterRoute_Open>
   <RFE_SplitterRoute_Closed>Suljettu</RFE_SplitterRoute_Closed>
   <RFE_SplitterRoute_OpenAction>Avaa</RFE_SplitterRoute_OpenAction>
   <RFE_SplitterRoute_CloseAction>Sulje</RFE_SplitterRoute_CloseAction>
   <RFE_SplitterRoute_Unavailable>Ei reittiä</RFE_SplitterRoute_Unavailable>
-  <RFE_SplitterRoute_Floor>Pohja</RFE_SplitterRoute_Floor>
-  <RFE_SplitterRoute_AutomaticInput>Automaattinen sisääntulo</RFE_SplitterRoute_AutomaticInput>
-  <RFE_SplitterRoute_NoEditable>Tällä sivulla ei ole muokattavia lähtöjä.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_Floor>Lattia</RFE_SplitterRoute_Floor>
+  <RFE_SplitterRoute_AutomaticInput>Automaattinen tulo</RFE_SplitterRoute_AutomaticInput>
+  <RFE_SplitterRoute_NoEditable>Tällä puolella ei ole säädettäviä lähtöjä.</RFE_SplitterRoute_NoEditable>
   <RFE_SplitterRoute_OpenCount>{0} / {1} avoinna</RFE_SplitterRoute_OpenCount>
-  <RFE_SplitterRoute_Priority>Prioriteetti</RFE_SplitterRoute_Priority>
-  <RFE_SplitterRoute_Filter>Esine-suodatin</RFE_SplitterRoute_Filter>
-  <RFE_SplitterRoute_AllItems>Kaikki esineet · Muokkaa</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_Priority>Tärkeys</RFE_SplitterRoute_Priority>
+  <RFE_SplitterRoute_Filter>Tavarasuodatin</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Kaikki tavarat · Muokkaa</RFE_SplitterRoute_AllItems>
   <RFE_SplitterRoute_MixedFilters>Eri suodattimet · Muokkaa</RFE_SplitterRoute_MixedFilters>
   <RFE_SplitterRoute_AllowedDefs>{0} tyyppiä sallittu · Muokkaa</RFE_SplitterRoute_AllowedDefs>
   <RFE_SplitterRoute_Copy>Kopioi suodatin varastosta…</RFE_SplitterRoute_Copy>
-  <RFE_SplitterRoute_MouseTip>Vasen napsautus – valitse · Oikea napsautus – vaihda</RFE_SplitterRoute_MouseTip>
-  <RFE_SplitterRoute_GroupFilterTip>Jaettu suodatin {0} lähtöille.</RFE_SplitterRoute_GroupFilterTip>
-  <RFE_SplitterRoute_GroupFilterMixed>Eri suodattimet. Ensimmäinen lähtö toimii mallina kaikille {0}:lle.</RFE_SplitterRoute_GroupFilterMixed>
-  <RFE_SplitterRoute_ApplyFilter>Käytä {0} lähtöihin</RFE_SplitterRoute_ApplyFilter>
+  <RFE_SplitterRoute_MouseTip>Vasen painike: valitse · Oikea painike: avaa tai sulje</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Yhteinen suodatin {0} lähdölle.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Eri suodattimet. Mallina on ensimmäinen {0} lähdöstä.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Käytä {0} lähdössä</RFE_SplitterRoute_ApplyFilter>
 
-  <RFE_TunnelView>Näytä maanalaisten kuljetinhihnojen verkko kartalla.</RFE_TunnelView>
-  <RFE_Tunnel_ChooseExit>Valitse ulostulo · {0} maanalaista osaa</RFE_Tunnel_ChooseExit>
+  <RFE_TunnelView>Näytä maanalaiset hihnat koko kartalla.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Valitse ulostulo · maanalaisia osia: {0}</RFE_Tunnel_ChooseExit>
   <RFE_Tunnel_Forward>Valitse ruutu sisäänmenon edestä.</RFE_Tunnel_Forward>
   <RFE_Tunnel_Blocked>Maanalaista kuljetinhihnaa ei voi rakentaa tähän.</RFE_Tunnel_Blocked>
   <RFE_Tunnel_ExitFacing>Käännä ulostulo poispäin saapuvasta hihnasta.</RFE_Tunnel_ExitFacing>
-  <RFE_Tunnel_NoExit>Sisäänmenoa ei ole yhdistetty maanalaiseen ulostuloon.</RFE_Tunnel_NoExit>
-  <RFE_Tunnel_NoEntrance>Ulostuloa ei ole yhdistetty maanalaiseen sisäänmenoon.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_NoExit>Sisäänmenoa ei ole yhdistetty mihinkään maanalaiseen ulostuloon.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>Ulostuloa ei ole yhdistetty mihinkään maanalaiseen sisäänmenoon.</RFE_Tunnel_NoEntrance>
   <RFE_Tunnel_LinkName>Katkennut tunneli</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Yhdistä tunneli</RFE_Tunnel_Connect>
-  <RFE_Tunnel_ConnectDesc>Suunnittelee puuttuvat maanalaiset osat ja kääntää olemassa olevat osat kohti ulostuloa. Tarvittaessa kääntää myös sisäänmenon tai ulostulon.</RFE_Tunnel_ConnectDesc>
+  <RFE_Tunnel_ConnectDesc>Suunnittelee puuttuvat maanalaiset osat ja kääntää olemassa olevat ulostuloa kohti. Tarvittaessa kääntää myös sisäänmenon tai ulostulon.</RFE_Tunnel_ConnectDesc>
 </LanguageData>

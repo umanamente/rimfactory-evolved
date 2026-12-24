@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_ResearchTerminal.label>terminal de pesquisa de fábrica</PRF_ResearchTerminal.label>
-    <PRF_ResearchTerminal.description>É um linkable como um multianalyzer, mas tem algumas funções especiais.\nFunciona como uma tabela de pesquisa simples e pode pesquisar qualquer pesquisa que não exija HitechResearchBench.\nClaro que também aumentará sua velocidade de pesquisa.\nIsso é necessário para as camadas finais Pesquisa de fábrica.</PRF_ResearchTerminal.description></LanguageData>
+    <PRF_ResearchTerminal.label>terminal de pesquisa da fábrica</PRF_ResearchTerminal.label>
+    <PRF_ResearchTerminal.description>Conecta-se a uma bancada de pesquisa de alta tecnologia como um multi-analisador, mas faz mais.\nTambém serve de bancada de pesquisa simples para todos os projetos que não exigem a de alta tecnologia.\nAcelera a pesquisa e é necessário para algumas tecnologias avançadas.</PRF_ResearchTerminal.description></LanguageData>

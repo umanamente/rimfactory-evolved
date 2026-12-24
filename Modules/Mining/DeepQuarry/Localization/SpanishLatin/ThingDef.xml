@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DeepQuarry_mkII.label>taladro presionado Mk.I</PRF_DeepQuarry_mkII.label>
-  <PRF_DeepQuarry_mkII.description>Una cantera automática que extrae recursos continuamente del suelo, incluyendo trozos de roca, materiales y componentes. Produce un recurso aleatorio aproximadamente cada {period}.\n\nADVERTENCIA: Las operaciones mineras automáticas pueden atraer infestaciones insectoides a tu ubicación!</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkII.label>taladro de pulsos Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Una instalación automática que extrae sin parar recursos del subsuelo, entre ellos trozos de roca y materias primas. Da un recurso al azar aproximadamente cada {period}.\n\nATENCIÓN: ¡la extracción automática puede causar una infestación!</PRF_DeepQuarry_mkII.description>
   <PRF_DeepQuarry_mkI.label>taladro de barrena</PRF_DeepQuarry_mkI.label>
-  <PRF_DeepQuarry_mkI.description>Una mina automática temprana que extrae continuamente recursos del suelo, incluidos fragmentos de roca, materiales y componentes. Produce un recurso aleatorio aproximadamente cada {period}.\n\nADVERTENCIA: Las operaciones mineras automáticas pueden atraer infestaciones insectoides a tu ubicación!</PRF_DeepQuarry_mkI.description>
-  <PRF_DeepQuarry_mkIII.label>taladro pulsante Mk.II</PRF_DeepQuarry_mkIII.label>
-  <PRF_DeepQuarry_mkIII.description>La forma más avanzada de la mina automática, este dispositivo utiliza técnicas avanzadas para extraer con seguridad sin llamar la atención de los insectoides. También solo producirá minerales valiosos, nunca piedra.</PRF_DeepQuarry_mkIII.description></LanguageData>
+  <PRF_DeepQuarry_mkI.description>Una primera instalación automática que extrae sin parar recursos del subsuelo, entre ellos trozos de roca y materias primas. Da un recurso al azar aproximadamente cada {period}.\n\nATENCIÓN: ¡la extracción automática puede causar una infestación!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>taladro de pulsos Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>La instalación de extracción automática más avanzada. La tecnología moderna le permite perforar sin atraer insectos. Solo da minerales valiosos y nunca trozos de roca.</PRF_DeepQuarry_mkIII.description></LanguageData>

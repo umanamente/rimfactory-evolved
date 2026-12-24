@@ -4,6 +4,6 @@
     <defName>PRFStaticJob</defName>
     <driverClass>ProjectRimFactory.AutoMachineTool.JobDriver_StaticJob</driverClass>
     <!-- Translators: Report string for a static job; used in the activity log during operation. -->
-    <reportString>S.A.L Working</reportString>
+    <reportString>S.A.L. working</reportString>
   </JobDef>
 </Defs>

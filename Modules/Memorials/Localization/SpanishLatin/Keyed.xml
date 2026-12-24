@@ -7,19 +7,19 @@
   <RFE.Collection.Tab>Colección</RFE.Collection.Tab>
   <RFE.Collection.Title>Colección Thornsworth</RFE.Collection.Title>
   <RFE.Collection.Legendary>Escultura legendaria</RFE.Collection.Legendary>
-  <RFE.Collection.Created>{0} ha creado una escultura única, “{1}”. Es la única de su tipo en el mundo.</RFE.Collection.Created>
-  <RFE.Collection.Collect>Lee su historia y completa la colección. Encarga más esculturas medianas a la máquina. Cada pieza de calidad magistral puede convertirse en una nueva pieza de la serie.</RFE.Collection.Collect>
-  <RFE.Collection.Collected>¡Has completado la colección! Lee la historia de la última escultura. Puedes volver a leer cada historia en la pestaña {0} del arte máquina.</RFE.Collection.Collected>
-  <RFE.Collection.Credit>{0} creó esta escultura. Nunca hará otra igual.</RFE.Collection.Credit>
-  <RFE.Collection.Progress>Creadas {0} de {1} · {2} restantes</RFE.Collection.Progress>
-  <RFE.Collection.Complete>Creadas {0} de {1} · Colección completa</RFE.Collection.Complete>
-  <RFE.Collection.Locked>Aún no hecho</RFE.Collection.Locked>
-  <RFE.Collection.Empty>Las esculturas conmemorativas aparecerán aquí. Encarga una escultura mediana a la máquina artística de Thornsworth. Cada pieza de calidad magistral puede convertirse en una escultura legendaria única.</RFE.Collection.Empty>
+  <RFE.Collection.Created>{0} ha creado una escultura única, «{1}». Es la única de su tipo en el mundo.</RFE.Collection.Created>
+  <RFE.Collection.Collect>Lee su historia y completa la colección. Encarga más esculturas grandes a la máquina. Cada obra maestra puede convertirse en una nueva pieza de la serie.</RFE.Collection.Collect>
+  <RFE.Collection.Collected>¡Has completado la colección! Lee la historia de la última escultura. Todas las historias están en la pestaña «{0}» de la máquina de arte.</RFE.Collection.Collected>
+  <RFE.Collection.Credit>{0} ha creado esta escultura. La máquina no hará un segundo ejemplar.</RFE.Collection.Credit>
+  <RFE.Collection.Progress>Creadas {0} de {1}   ·   quedan {2}</RFE.Collection.Progress>
+  <RFE.Collection.Complete>Creadas {0} de {1}   ·   Colección completa</RFE.Collection.Complete>
+  <RFE.Collection.Locked>Aún no creada</RFE.Collection.Locked>
+  <RFE.Collection.Empty>Las esculturas conmemorativas aparecerán aquí. Encarga una escultura grande a la máquina de arte de Thornsworth. Cada obra maestra puede convertirse en una escultura legendaria única.</RFE.Collection.Empty>
   <RFE.Collection.Jump>Ir a la escultura</RFE.Collection.Jump>
   <RFE.Collection.Series>Colección {0}</RFE.Collection.Series>
   <RFE.Collection.Total>Total {0} de {1}</RFE.Collection.Total>
   <RFE.Collection.Page>Página {0} de {1}</RFE.Collection.Page>
-  <RFE.Collection.EmptySeries>Las esculturas únicas aparecerán aquí. Encarga una escultura mediana a la máquina artística de Thornsworth. Cada pieza de calidad magistral puede convertirse en una escultura legendaria única.</RFE.Collection.EmptySeries>
+  <RFE.Collection.EmptySeries>Las esculturas únicas aparecerán aquí. Encarga una escultura grande a la máquina de arte de Thornsworth. Cada obra maestra puede convertirse en una escultura legendaria única.</RFE.Collection.EmptySeries>
 
   <RFE.Memorial.Printer.Title>Impresión 3D</RFE.Memorial.Printer.Title>
   <!-- Translators: The grey dust alludes to the grey goo scenario. Preserve the overnight doubling and the understated clue. See the detailed English source comment. -->
@@ -27,7 +27,7 @@
   <RFE.Memorial.InfinityBelt.Title>Una vuelta más</RFE.Memorial.InfinityBelt.Title>
   <RFE.Memorial.InfinityBelt.Description>Una cinta transportadora dibuja el símbolo del infinito. Un pequeño cubo descansa en la curva más cercana. Para volver a este punto, pasará dos veces por el centro del ocho, una vez por encima de la cinta y otra por debajo.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.InfinityBelt.Description>
   <RFE.Memorial.Handover.Title>De mano en mano</RFE.Memorial.Handover.Title>
-  <RFE.Memorial.Handover.Description>Dos brazos mecánicos sostienen por las esquinas una placa con los planos de una cinta transportadora. Uno ya ha recibido su peso. El otro todavía no la ha soltado.\n\nDespués de la muerte de Thornsworth, sus compañeros continuaron trabajando en Project RimFactory Revived. En diciembre de 2020 publicaron una actualización con las cintas transportadoras y los distribuidores que él había dibujado.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
+  <RFE.Memorial.Handover.Description>Dos brazos robóticos sostienen por las esquinas una losa con el plano de una cinta transportadora. Uno ya soporta su peso y el otro aún no la ha soltado.\n\nTras la muerte de Thornsworth, sus compañeros de equipo siguieron trabajando en Project RimFactory Revived. En diciembre de 2020 publicaron una actualización con las cintas y los distribuidores diseñados por él.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.Handover.Description>
   <RFE.Memorial.SharedPlan.Title>Un plano compartido</RFE.Memorial.SharedPlan.Title>
   <RFE.Memorial.SharedPlan.Description>Tres colonos se inclinan sobre el dibujo de una cinta transportadora. En las notas al margen se distinguen con facilidad tres caligrafías. En la suave curva de la cinta es imposible saber dónde una mano dejó el trazo y otra lo retomó.\n\nEn memoria de Thornsworth, artista y desarrollador de Project RimFactory Revived.</RFE.Memorial.SharedPlan.Description>
   <RFE.Memorial.Pegasus.Title>Pegaso</RFE.Memorial.Pegasus.Title>

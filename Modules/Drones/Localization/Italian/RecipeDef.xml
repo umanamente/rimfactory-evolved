@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ButcherCorpseDrone.label>recupera cadavere di drone</ButcherCorpseDrone.label>
-  <ButcherCorpseDrone.description>Recupera i materiali da un drone danneggiato.</ButcherCorpseDrone.description>
-  <ButcherCorpseDrone.jobString>Recupero del cadavere di drone.</ButcherCorpseDrone.jobString>
+  <ButcherCorpseDrone.label>smonta un relitto di drone</ButcherCorpseDrone.label>
+  <ButcherCorpseDrone.description>Recupera i materiali da un drone rotto.</ButcherCorpseDrone.description>
+  <ButcherCorpseDrone.jobString>Smonta un relitto di drone.</ButcherCorpseDrone.jobString>
 </LanguageData>

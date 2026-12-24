@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Slaughterhouse_II.label>matadouro blindado</PRF_Slaughterhouse_II.label>
-  <PRF_Slaughterhouse_II.description>Abate automaticamente animais excedentes conforme os limites do rebanho e entrega carcaças inteiras na saída escolhida. A câmara blindada contém explosões e nuvens tóxicas durante o abate. Confira nas configurações efeitos desconhecidos que possam escapar à proteção.</PRF_Slaughterhouse_II.description>
+  <PRF_Slaughterhouse_II.label>matadouro blindado T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Abate automaticamente os animais excedentes conforme os limites do rebanho e deixa os cadáveres inteiros na célula de saída escolhida. A câmara blindada contém explosões e nuvens tóxicas. Confira nos ajustes de abate os efeitos desconhecidos que podem escapar da proteção.</PRF_Slaughterhouse_II.description>
 
 
-    <PRF_Slaughterhouse.label>Matadouro</PRF_Slaughterhouse.label>
-    <PRF_Slaughterhouse.description>Um matadouro automático. Usa câmeras e um computador rudimentar para rastrear sua população animal e para mantê-la dentro dos limites definidos.</PRF_Slaughterhouse.description>
+    <PRF_Slaughterhouse.label>matadouro</PRF_Slaughterhouse.label>
+    <PRF_Slaughterhouse.description>Abate automaticamente os animais excedentes conforme os limites do rebanho e deixa os cadáveres inteiros na célula de saída escolhida. Animais explosivos, como bumalopes e ratabuns, explodem dentro da máquina, que depois precisa de reparo. Os efeitos de morte aparecem nos ajustes de abate.</PRF_Slaughterhouse.description>
 </LanguageData>

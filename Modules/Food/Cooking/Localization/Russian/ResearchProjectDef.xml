@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_SelfCooking.label>Самоприготовление</PRF_SelfCooking.label>
-  <PRF_SelfCooking.description>Создавайте здания, которые сами могут готовить еду. Как ваш преданный повар, но не будет иметь умственных разрывов по глупым причинам.</PRF_SelfCooking.description>
+  <PRF_SelfCooking.label>автоматическое приготовление пищи</PRF_SelfCooking.label>
+  <PRF_SelfCooking.description>Первый уровень автоматической кухни открывает машины, которые готовят сами. Они работают как ваш преданный повар, только без нервных срывов по пустякам.\nОткрывает простую еду и специальные машины. Хорошее начало автоматизации.</PRF_SelfCooking.description>
   <PRF_SelfCookingII.label>усовершенствованное автоматическое приготовление пищи</PRF_SelfCookingII.label>
   <PRF_SelfCookingII.description>Второй уровень автоматического приготовления позволяет готовить блюда более высокого качества.</PRF_SelfCookingII.description></LanguageData>

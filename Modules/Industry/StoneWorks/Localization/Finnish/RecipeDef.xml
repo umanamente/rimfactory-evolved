@@ -10,12 +10,12 @@
   <PRF_SandstoneBlocksBulk.description>Leikkaa hiekkakivi-ruuvit käyttökelpoisiin hiekkakiviharkoihin massassa.</PRF_SandstoneBlocksBulk.description>
   <PRF_SlateBlocksBulk.label>Massatuota saviliuskeharkkoja</PRF_SlateBlocksBulk.label>
   <PRF_SlateBlocksBulk.description>Leikkaa saviliuske-ruuvit käyttökelpoisiin saviliuskeharkkoihin massassa.</PRF_SlateBlocksBulk.description>
-  <PRF_StoneBlocksAnyBulk.label>Massatuota mitä tahansa kivenharkkoja</PRF_StoneBlocksAnyBulk.label>
-  <PRF_StoneBlocksAnyBulk.description>Leikkaa kiviruuviä käyttökelpoisiin kivenharkoihin massassa.</PRF_StoneBlocksAnyBulk.description>
+  <PRF_StoneBlocksAnyBulk.label>leikkaa mitä tahansa kiviharkkoja (suuri erä)</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Leikkaa suuria määriä kivilohkareita harkoiksi.</PRF_StoneBlocksAnyBulk.description>
   <PRF_GraniteBlocksBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_GraniteBlocksBulk.jobString>
   <PRF_LimestoneBlocksBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_LimestoneBlocksBulk.jobString>
   <PRF_MarbleBlocksBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_MarbleBlocksBulk.jobString>
   <PRF_SandstoneBlocksBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_SandstoneBlocksBulk.jobString>
   <PRF_SlateBlocksBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_SlateBlocksBulk.jobString>
-  <PRF_StoneBlocksAnyBulk.jobString>Leikkaa kivenharkkoja ruuvista.</PRF_StoneBlocksAnyBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Leikkaa kiviharkkoja.</PRF_StoneBlocksAnyBulk.jobString>
 </LanguageData>

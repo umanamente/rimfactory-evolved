@@ -2,8 +2,8 @@
 <LanguageData>
     
     <PRF_MeatGrinder.label>육류 분쇄기</PRF_MeatGrinder.label>
-    <PRF_MeatGrinder.description>도축된 사체를 해체하여 고기, 가죽과 기타 부산물로 가공하는 정밀한 분쇄기입니다.</PRF_MeatGrinder.description>
+    <PRF_MeatGrinder.description>사체를 고기와 가죽 같은 쓸모 있는 재료 더미로 가공하는 정밀 분쇄기입니다.</PRF_MeatGrinder.description>
    
     <PRF_SelfPrepper.label>산업용 식자재 가공기</PRF_SelfPrepper.label>
-    <PRF_SelfPrepper.description>식품 자재를 익히고, 빻고, 잘라내어 요리나 양조에 사용할 수 있도록 적합한 형태로 가공하는 기계입니다.</PRF_SelfPrepper.description>
+    <PRF_SelfPrepper.description>날식재료를 삶고 갈고 빻아 조리와 양조에 더 알맞은 재료로 만드는 기계입니다.</PRF_SelfPrepper.description>
 </LanguageData>

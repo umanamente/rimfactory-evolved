@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_DigitalStorageUnit_I.label>디지털 스토리지 유닛</PRF_DigitalStorageUnit_I.label>
-    <PRF_DigitalStorageUnit_I.description>용량은 {capacity}더미이며 저장한 더미마다 {powerPerStack}W를 소비합니다. 모드 설정에서 용량을 변경할 수 있습니다. 정전 시 물품은 안전하게 보관됩니다.</PRF_DigitalStorageUnit_I.description>
+    <PRF_DigitalStorageUnit_I.label>디지털 저장 장치</PRF_DigitalStorageUnit_I.label>
+    <PRF_DigitalStorageUnit_I.description>{capacity}더미를 보관하며 더미당 {powerPerStack} W를 소비합니다. 용량은 모드 설정에서 바꿀 수 있습니다. 정전이 되어도 보관 중인 물품은 안전합니다.</PRF_DigitalStorageUnit_I.description>
   <PRF_ColdStorageUnit_I.label>아카이브 저장 장치</PRF_ColdStorageUnit_I.label>
-  <PRF_ColdStorageUnit_I.description>최대 {capacity}더미를 보관하며 더미당 {powerPerStack}W를 소비합니다. 정전 시 저장한 물품은 안전합니다. 정착민은 입출력 포트를 통해 보관품을 이용합니다.</PRF_ColdStorageUnit_I.description>
+  <PRF_ColdStorageUnit_I.description>최대 {capacity}더미를 보관하며 더미당 {powerPerStack} W를 소비합니다. 정전이 되어도 보관 중인 물품은 안전합니다. 정착민은 입출력 포트로 아카이브의 물품을 넣고 꺼냅니다.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>입출력 푸셔</PRF_IOPPusher_I.label>
-  <PRF_IOPPusher_I.description>물품을 바로 옆 칸이나 컨베이어 벨트로 밀어내는 개조 입출력 포트입니다. 별도의 흡입기가 필요 없어 공간을 절약합니다. 주로 출력용으로 사용합니다.</PRF_IOPPusher_I.description></LanguageData>
+  <PRF_IOPPusher_I.description>물품을 옆 칸이나 벨트 등으로 바로 밀어내는 개조된 입출력 포트로, 물품 이송기가 필요 없어 공간을 아낍니다.\n출력만 할 수 있습니다.</PRF_IOPPusher_I.description></LanguageData>

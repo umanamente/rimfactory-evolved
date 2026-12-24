@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfPrepper_HelpText>Ein automatischer Essensvorbereitungstisch. Stellen Sie Zutaten bereit und er produziert Rezepte in der ausgewählten Ausgangszelle.</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>Diese gefährlich aussehende Maschine verarbeitet tote Kreaturen, gibt Fleisch, Fell und andere Nebenprodukte aus, wie es angemessen ist. Achten Sie darauf, die Ausgangszelle schnell zu leeren, damit sie nicht blockiert wird, da nur ein Produkt gleichzeitig platziert werden kann und die meisten Tiere mindestens zwei haben.</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>Ein automatischer Tisch zur Lebensmittelverarbeitung. Stelle Zutaten bereit, und er legt die Produkte auf die gewählte Ausgabezelle.</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>Diese gefährlich aussehende Maschine verarbeitet tote Tiere zu Fleisch, Leder und anderen Nebenprodukten. Räume die Ausgabezelle schnell frei, damit sie nicht verstopft: Es kann immer nur ein Produkt abgelegt werden, und die meisten Tiere liefern mindestens zwei.</PRF_MeatGrinder_HelpText></LanguageData>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_Shearer.label>Станок для стрижки</PRF_Shearer.label>
-  <PRF_Shearer.description>Станция с промышленными машинками для стрижки и датчиками движения. Быстро и автоматически стрижёт животных колонии.\n\nДержите в ней корм, чтобы приманивать животных. Шерсть падает там, где стоит остриженное животное.</PRF_Shearer.description>
+  <PRF_Shearer.label>станок для стрижки</PRF_Shearer.label>
+  <PRF_Shearer.description>Станция с промышленными машинками для стрижки и датчиками движения. Быстро и автоматически стрижёт животных колонии.\n\nДержите в ней корм, чтобы приманивать животных. Шерсть выгружается на выбранную клетку выдачи.</PRF_Shearer.description>
 
-  <PRF_Milker.label>Дояр</PRF_Milker.label>
-  <PRF_Milker.description>Станция с трубками на сервоприводах, которые сами находят вымя и доят животных.\n\nДержите в ней корм, чтобы приманивать животных. Молоко остаётся там, где стоит животное.</PRF_Milker.description>
+  <PRF_Milker.label>дояр</PRF_Milker.label>
+  <PRF_Milker.description>Станция с трубками на сервоприводах, которые сами находят вымя и доят животных.\n\nДержите в ней корм, чтобы приманивать животных. Молоко выгружается на выбранную клетку выдачи.</PRF_Milker.description>
 
-  <PRF_GenericAnimalHarvester.label>Зоокомбайн T2</PRF_GenericAnimalHarvester.label>
-  <PRF_GenericAnimalHarvester.description>Универсальная станция для стрижки, дойки и сбора других продуктов животноводства. Обслуживает животных на площадке и в пределах одной клетки вокруг неё. В кормушку можно положить сено, чтобы привлечь животных.</PRF_GenericAnimalHarvester.description>
+  <PRF_GenericAnimalHarvester.label>зоокомбайн T2</PRF_GenericAnimalHarvester.label>
+  <PRF_GenericAnimalHarvester.description>Универсальная станция с набором инструментов, которые бережно собирают любую продукцию животноводства, даже у экзотических видов.\n\nДержите в ней корм, чтобы приманивать животных. Продукция выгружается на выбранную клетку выдачи.</PRF_GenericAnimalHarvester.description>
 
-  <PRF_GenericAnimalHarvester_II.label>Зоокомбайн T3</PRF_GenericAnimalHarvester_II.label>
-  <PRF_GenericAnimalHarvester_II.description>Улучшенная универсальная станция для стрижки, дойки и сбора других продуктов животноводства. Форму зоны сбора можно менять. Дополнительное питание увеличивает дальность с одной до четырёх клеток. С модом RimFridge станция охлаждает корм.</PRF_GenericAnimalHarvester_II.description></LanguageData>
+  <PRF_GenericAnimalHarvester_II.label>зоокомбайн T3</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Улучшенная универсальная станция собирает самую разную продукцию животноводства. Разгон увеличивает зону сбора. Если установлен мод RimFridge, станция охлаждает корм, чтобы он не портился.</PRF_GenericAnimalHarvester_II.description></LanguageData>

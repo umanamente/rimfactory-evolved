@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_GraniteBlocksBulk.jobString>正在切割石塊。</PRF_GraniteBlocksBulk.jobString>
-  <PRF_LimestoneBlocksBulk.jobString>正在切割石塊。</PRF_LimestoneBlocksBulk.jobString>
-  <PRF_MarbleBlocksBulk.jobString>正在切割石塊。</PRF_MarbleBlocksBulk.jobString>
-  <PRF_SandstoneBlocksBulk.jobString>正在切割石塊。</PRF_SandstoneBlocksBulk.jobString>
-  <PRF_SlateBlocksBulk.jobString>正在切割石塊。</PRF_SlateBlocksBulk.jobString>
-  <PRF_StoneBlocksAnyBulk.jobString>正在切割石塊。</PRF_StoneBlocksAnyBulk.jobString>
-  <PRF_GraniteBlocksBulk.label>批次製作花崗岩石磚</PRF_GraniteBlocksBulk.label>
-  <PRF_GraniteBlocksBulk.description>將花崗岩岩塊批次切割成可用的石磚。</PRF_GraniteBlocksBulk.description>
-  <PRF_LimestoneBlocksBulk.label>批次製作石灰岩石磚</PRF_LimestoneBlocksBulk.label>
-  <PRF_LimestoneBlocksBulk.description>將石灰岩岩塊批次切割成可用的石磚。</PRF_LimestoneBlocksBulk.description>
-  <PRF_MarbleBlocksBulk.label>批次製作大理石石磚</PRF_MarbleBlocksBulk.label>
-  <PRF_MarbleBlocksBulk.description>將大理石岩塊批次切割成可用的石磚。</PRF_MarbleBlocksBulk.description>
-  <PRF_SandstoneBlocksBulk.label>批次製作砂岩石磚</PRF_SandstoneBlocksBulk.label>
-  <PRF_SandstoneBlocksBulk.description>將砂岩岩塊批次切割成可用的石磚。</PRF_SandstoneBlocksBulk.description>
-  <PRF_SlateBlocksBulk.label>批次製作板岩石磚</PRF_SlateBlocksBulk.label>
-  <PRF_SlateBlocksBulk.description>將板岩岩塊批次切割成可用的石磚。</PRF_SlateBlocksBulk.description>
+  <PRF_GraniteBlocksBulk.jobString>正在切割石磚。</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>正在切割石磚。</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>正在切割石磚。</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>正在切割石磚。</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>正在切割石磚。</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>正在切割石磚。</PRF_StoneBlocksAnyBulk.jobString>
+  <PRF_GraniteBlocksBulk.label>批次製作花崗岩磚</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>把花崗岩塊批次切割成可用的花崗岩磚。</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>批次製作石灰岩磚</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>把石灰岩塊批次切割成可用的石灰岩磚。</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>批次製作大理石磚</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>把大理石塊批次切割成可用的大理石磚。</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>批次製作砂岩磚</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>把砂岩塊批次切割成可用的砂岩磚。</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>批次製作板岩磚</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>把板岩塊批次切割成可用的板岩磚。</PRF_SlateBlocksBulk.description>
   <PRF_StoneBlocksAnyBulk.label>批次製作任意石磚</PRF_StoneBlocksAnyBulk.label>
-  <PRF_StoneBlocksAnyBulk.description>將岩塊批次切割成可用的石磚。</PRF_StoneBlocksAnyBulk.description>
+  <PRF_StoneBlocksAnyBulk.description>把石塊批次切割成可用的石磚。</PRF_StoneBlocksAnyBulk.description>
 </LanguageData>

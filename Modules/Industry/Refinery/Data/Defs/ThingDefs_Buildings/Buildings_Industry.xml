@@ -7,9 +7,8 @@
     <!-- Translators: Label shown in the build menu and on the building’s info card; indicates a facility that
          processes metal into rare alloys via polymer lamination. -->
     <label>metal refinery</label>
-    <!-- Translators: Displayed as the building’s description when inspected; explains its function of producing
-         rare metals through polymer lamination. -->
-    <description>A metal refinery capable of producing rare metals through polymer lamination.</description>
+    <!-- Translators: Description of the building. Its only recipe turns steel and chemfuel into plasteel. -->
+    <description>A metal refinery that turns steel and chemfuel into plasteel through polymer lamination.</description>
     <thingClass>ProjectRimFactory.SAL3.Things.Assemblers.Building_SimpleAssembler</thingClass>    <!-- Using assembler type -->
     <graphicData>
       <texPath>Industry/MetalRefinery</texPath>

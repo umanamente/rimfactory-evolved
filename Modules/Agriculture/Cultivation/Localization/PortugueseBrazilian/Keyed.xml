@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CultivatorTools_AdjustDirection_Output>Ajustar a direção de saída</CultivatorTools_AdjustDirection_Output>
-  <CultivatorTools_AdjustDirection_Desc>Clique para girar no sentido horário. A direção atual é: {0}</CultivatorTools_AdjustDirection_Desc>
-  <CultivatorTools_SeedsPleaseActiveDesc>NOTA: Como você está usando o SeedsPlease, o cultivador irá procurar por sementes em seu raio para plantar.</CultivatorTools_SeedsPleaseActiveDesc>
-  <CultivatorTools_SeedsPleaseInactiveDesc>Não requer sementes, pois o mod SeedsPlease não foi detectado.</CultivatorTools_SeedsPleaseInactiveDesc>
+  <CultivatorTools_AdjustDirection_Desc>Clique para girar no sentido horário. Direção atual: {0}</CultivatorTools_AdjustDirection_Desc>
+  <CultivatorTools_SeedsPleaseActiveDesc>NOTA: como você usa o SeedsPlease, o cultivador procura sementes em seu alcance (área marrom).</CultivatorTools_SeedsPleaseActiveDesc>
+  <CultivatorTools_SeedsPleaseInactiveDesc>O mod SeedsPlease não foi encontrado. Este dispositivo não precisa de sementes.</CultivatorTools_SeedsPleaseInactiveDesc>
 
-  <PRF_DroneCultivator_I_HelpText>O drone agrícola de primeira geração cuida das plantas. Ele deixa a colheita no local, sem levá-la ao armazenamento.</PRF_DroneCultivator_I_HelpText>
-  <PRF_DroneCultivator_II_sun_HelpText>Cultivador de segunda geração com drones mais rápidos para cuidar das plantações, cortar e transportar. A lâmpada solar integrada permite que as plantas cresçam mesmo no escuro.</PRF_DroneCultivator_II_sun_HelpText>
-  <PRF_DroneCultivator_II_HelpText>Os drones de segunda geração são mais rápidos para cuidar das plantações, cortar e transportar.</PRF_DroneCultivator_II_HelpText>
-  <PRF_DroneCultivator_III_HelpText>Cultivador de terceira geração. Comporta mais drones que o anterior, com habilidade agrícola superior. Eles plantam, cortam e colhem e levam a produção para áreas de estoque ao alcance.</PRF_DroneCultivator_III_HelpText>
-  <PRF_OldTypeCultivator_I_HelpText>O nanocultivador não precisa de drones e trabalha ao dobro da velocidade. Planta, corta, colhe e mantém sistemas hidropônicos. A produção pode ser levada para uma área de estoque ao alcance.</PRF_OldTypeCultivator_I_HelpText>
-  <PRF_OldTypeCultivator_Sun_HelpText>O nanocultivador com lâmpada solar não precisa de drones e trabalha ao dobro da velocidade. Planta, corta, colhe, mantém sistemas hidropônicos e pode levar a produção a uma área de estoque ao alcance.</PRF_OldTypeCultivator_Sun_HelpText>
-  <PRF_OldTypeCultivator_Xl_HelpText>Versão aprimorada do primeiro nanocultivador. Trabalha a cinco vezes a velocidade dos modelos anteriores.</PRF_OldTypeCultivator_Xl_HelpText>
-  <PRF_Sprinkler_I_HelpText>A cada ciclo, o aspersor escolhe plantas aleatoriamente e adianta seu crescimento em uma hora. Selecione o aspersor para ver a célula que ele está atendendo.</PRF_Sprinkler_I_HelpText></LanguageData>
+  <PRF_DroneCultivator_I_HelpText>Um drone agrícola de primeira geração que cuida das plantas. Ele não leva a colheita ao depósito.</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_sun_HelpText>Uma versão melhorada do primeiro cultivador com drones. A segunda geração cuida, corta e transporta mais rápido. Graças à lâmpada solar embutida, as plantas crescem também no escuro.</PRF_DroneCultivator_II_sun_HelpText>
+  <PRF_DroneCultivator_II_HelpText>Uma versão melhorada do primeiro cultivador com drones. A segunda geração cuida, corta e transporta mais rápido.</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>Um cultivador com drones de terceira geração. É mais habilidoso e tem mais drones que o antecessor. Ele semeia, corta, colhe e leva tudo para uma zona de estoque, se houver alguma ao alcance.</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_I_HelpText>Um cultivador de ponta com uma nanotecnologia incrivelmente complexa. Ao contrário dos cultivadores com drones, ele dispensa os drones e trabalha sua área célula por célula. Semeia, corta, colhe e cuida das bacias de hidroponia. A colheita sai pela célula escolhida.</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>Um cultivador de ponta com uma nanotecnologia incrivelmente complexa. Ao contrário dos cultivadores com drones, ele dispensa os drones e trabalha sua área célula por célula. Semeia, corta, colhe e cuida das bacias de hidroponia. A colheita sai pela célula escolhida.\nEsta variante tem uma lâmpada solar embutida para as plantas.</PRF_OldTypeCultivator_Sun_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>Uma evolução do nanocultivador de primeira geração. Cobre uma área muito maior e trabalha cerca de quatro vezes mais rápido que o antecessor.</PRF_OldTypeCultivator_Xl_HelpText>
+  <PRF_Sprinkler_I_HelpText>O aspersor rega uma célula após a outra, do centro para fora, e adianta o crescimento de cada planta em {growth}. Selecione-o para ver qual célula está sendo tratada.</PRF_Sprinkler_I_HelpText></LanguageData>

@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PaperclipFactory_OrdoText>&lt;b&gt;Archivio di standardizzazione Ordo Historia - OHS 15616 - Una graffetta usata come materia prima per un dispositivo standard di stampa atomica 3D (OHS 6011)&lt;/b&gt;
-Sezione 1.1 - Proprietà fisiche
-- Una singola graffetta deve pesare 1.0 ± 1*10^-8 grammi.
-- Può essere realizzata con qualsiasi forma di materia, compresa la materia esotica (OHS 11279) come il dalekanium, l’unobtainium o il vibranio; il prodotto finale deve tuttavia presentare le proprietà di un metallo: flessibilità, duttilità e malleabilità.
-- Le graffette devono avere una massa reale positiva.
-- Per le istruzioni sulla produzione di graffette a partire dalla materia, consultare il metodo Lantz-Foddy (OHS 58281)
-- Le graffette dev&lt;color=red&gt;&lt;b&gt;[TRASMISSIONE INTERROTTA - RILEVATA UNA POTENZIALE VIOLAZIONE DELLA SICUREZZA]&lt;/b&gt;&lt;/color&gt;
-</PaperclipFactory_OrdoText>
-  <PaperclipFactory_HelpText>Producono EMC dalla massa combinata dei materiali in ingresso. Ogni chilogrammo fornisce 250 EMC, arrotondato all'unità intera.</PaperclipFactory_HelpText>
-  <AtomicReconstructor_HelpText>Fornisci EMC e energia, poi seleziona l'articolo da produrre. Il costo di EMC per articolo cresce con il quadrato del moltiplicatore di velocità. A ×2 velocità, un articolo costa ×4 EMC. Gli articoli costosi richiedono più tempo, e gli articoli pesanti costano più EMC. Gli articoli che richiedono un materiale specifico non possono essere ricostruiti.</AtomicReconstructor_HelpText>
-  <PRF_EmcPowerGenerator_HelpText>Produce energia dall'EMC. Regola il consumo di carburante al secondo per modificare la potenza prodotta. Dopo aver rilasciato la ricerca sull'auto‑miglioramento, l'efficienza aumenta mentre il generatore è in funzione. Spegnere o esaurire il carburante reimposta l'efficienza al 100%.</PRF_EmcPowerGenerator_HelpText>
-  <PRFPaperclipDuplicator_HelpText>Memorizza e duplica EMC, aumentando il saldo del 5% al giorno. Collega un'unità di stoccaggio per depositare o prelevare EMC.\n\nSaldo corrente = saldo iniziale × 1.05^giorni trascorsi.</PRFPaperclipDuplicator_HelpText>
+  <PaperclipFactory_OrdoText>&lt;b&gt;Archivi di standardizzazione dell'Ordo Historia - OHS 15616 - Graffetta come materia prima per un dispositivo standard di stampa atomica 3D (OHS 6011)&lt;/b&gt;\nSezione 1.1 - Proprietà fisiche\n- Una singola graffetta deve pesare 1,0 ± 1*10^-8 grammi.\n- Può essere fabbricata con qualsiasi forma di materia, comprese le materie esotiche (OHS 11279) come dalekanio, unobtanio o vibranio. Il prodotto finale deve però avere le proprietà di un metallo: flessibilità, duttilità e malleabilità.\n- Le graffette devono avere massa reale positiva.\n- Per fabbricare graffette dalla materia, vedi il metodo Lantz-Foddy (OHS 58281)\n- Le graffette dev&lt;color=red&gt;&lt;b&gt;[TRASMISSIONE INTERROTTA - RILEVATA POSSIBILE VIOLAZIONE DELLA SICUREZZA]&lt;/b&gt;&lt;/color&gt;\n</PaperclipFactory_OrdoText>
+  <PaperclipFactory_HelpText>Produce EMC dalla massa totale dei materiali in ingresso. Ogni chilogrammo dà 250 EMC, arrotondati a un'unità intera.</PaperclipFactory_HelpText>
+  <AtomicReconstructor_HelpText>Fornisci EMC ed energia, poi scegli l'oggetto da produrre. Il costo in EMC per oggetto cresce con il quadrato del moltiplicatore di velocità. A velocità ×2 un oggetto costa ×4 EMC. Gli oggetti costosi richiedono in genere più tempo, quelli pesanti più EMC. Gli oggetti per cui va scelto un materiale non possono essere prodotti.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>Produce energia dall'EMC. Regola il consumo al secondo per cambiare la potenza. Dopo la ricerca «auto-miglioramento» l'efficienza cresce durante il funzionamento. Se il generatore viene spento o finisce il combustibile, torna al 100%.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>Conserva e moltiplica l'EMC: il saldo cresce del 5% al giorno. Collega un'unità di deposito per versare o prelevare EMC.\n\nSaldo attuale = saldo iniziale × 1,05^giorni trascorsi.</PRFPaperclipDuplicator_HelpText>
 </LanguageData>

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_DroneCultivator_I.label>дроновий культиватор</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>Перший автоматизований культиватор, що використовує прості дрони для посіву, поливу та збору врожаю. Він повільний, але все ж є хорошим першим кроком до автоматизації сільського господарства.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_I.description>Перший автоматичний культиватор сіє і збирає врожай одним простим дроном. Він повільний, але це добрий перший крок до автоматизованого землеробства.</PRF_DroneCultivator_I.description>
   <PRF_DroneCultivator_II_sun.label>дроновий культиватор Mk.II (сонячна лампа)</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>Марка II автоматизований культиватор. Завдяки покращеним дронам, що виконують ваші аграрні завдання, функціональність операцій автоматизованого сільського господарства значно підвищується. Дрони доставлятимуть продукцію до складу, I/O або ящика, якщо вони знаходяться в діапазоні. Ця версія включає інтегровану сонячну лампу і з спеціалізованим дослідженням можна оновити дронів до рівня {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
-  <PRF_Sprinkler_I.label>распилювач</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>Мала розпилювачка, що поливає рослини та збільшує їх ріст на {growth} за раунд. Ефекти також сумуються!</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_II_sun.description>Автоматичний культиватор Mk.II. Його покращені дрони працюють у полі значно ефективніше. Вони відносять урожай до зони складу, порту введення-виведення або ящика в радіусі. Ця версія має вбудовану сонячну лампу, а особливе дослідження підвищує навичку дронів до {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
+  <PRF_Sprinkler_I.label>розбризкувач</PRF_Sprinkler_I.label>
+  <PRF_Sprinkler_I.description>Невеликий розбризкувач, який поливає рослини й щоразу пришвидшує їхній ріст на {growth}. Дія кількох розбризкувачів додається!</PRF_Sprinkler_I.description>
   <PRF_DroneCultivator_II.label>дроновий культиватор Mk.II</PRF_DroneCultivator_II.label>
-  <PRF_DroneCultivator_II.description>Марка II автоматизований культиватор. Завдяки покращеним дронам, що виконують ваші аграрні завдання, функціональність операцій автоматизованого сільського господарства значно підвищується. Дрони доставлятимуть продукцію до складу, I/O або ящика, якщо вони знаходяться в діапазоні.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_II.description>Автоматичний культиватор Mk.II. Його покращені дрони працюють у полі значно ефективніше. Вони відносять урожай до зони складу, порту введення-виведення або ящика в радіусі.</PRF_DroneCultivator_II.description>
   <PRF_DroneCultivator_III.label>дроновий культиватор Mk.III</PRF_DroneCultivator_III.label>
-  <PRF_DroneCultivator_III.description>Марка III автоматизований культиватор. За допомогою надзвичайно просунутих дронів цей пристрій може підняти ваші операції сільського господарства на новий рівень. Вбудовані дрони доставлятимуть продукцію до складу, I/O або ящика, якщо вони знаходяться в діапазоні.</PRF_DroneCultivator_III.description>
-  <PRF_OldTypeCultivator_I.label>nano культиватор</PRF_OldTypeCultivator_I.label>
-  <PRF_OldTypeCultivator_I.description>Альтернативна форма високотехнологічного культиватора, що містить робітників-мікронів замість дронів. Мікрони можуть посівати, збирати та підтримувати зону вирощування або гідропоніку. Він також виводитиме продукцію на клітинку для подальшої обробки.</PRF_OldTypeCultivator_I.description>
-  <PRF_OldTypeCultivator_Sun.label>nano культиватор (сонячна лампа)</PRF_OldTypeCultivator_Sun.label>
-  <PRF_OldTypeCultivator_Sun.description>Альтернативна форма високотехнологічного культиватора, що містить робітників-мікронів замість дронів. Мікрони можуть посівати, збирати та підтримувати зону вирощування або гідропоніку. Він також виводитиме продукцію на клітинку для подальшої обробки. Ця модель має інтегровану сонячну лампу.</PRF_OldTypeCultivator_Sun.description>
-  <PRF_OldTypeCultivator_Xl.label>nano культиватор Mk.II</PRF_OldTypeCultivator_Xl.label>
-  <PRF_OldTypeCultivator_Xl.description>Високотехнологічний XL культиватор, що містить робітників-мікронів замість дронів. Вбудовані мікрони посивають, збирають та підтримують зону вирощування або гідропоніку. Він також виводитиме продукцію на клітинку для подальшої обробки.</PRF_OldTypeCultivator_Xl.description>
-  <PRF_Sprinkler_II.label>распилювач Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>Покращений розпилювач, що використовує передовий штучний інтелект для розрахунку та розподілу потреб у добривах кожної рослини в кожному розпиленні, оптимізуючи швидкість росту кожної рослини. Прискорення росту рослин за раунд: {growth}. Ефекти сумуються.</PRF_Sprinkler_II.description>
+  <PRF_DroneCultivator_III.description>Автоматичний культиватор Mk.III. Надзвичайно досконалі дрони піднімають ваше землеробство на новий рівень. Вони відносять урожай до зони складу, порту введення-виведення або ящика в радіусі.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>нанокультиватор</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Інший високотехнологічний культиватор, який замість дронів використовує механітів. Механіти сіють, збирають урожай і доглядають за зонами вирощування або гідропонними фермами. Урожай виходить у клітинку, звідки його можна переробляти далі.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>нанокультиватор (сонячна лампа)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Інший високотехнологічний культиватор, який замість дронів використовує механітів. Механіти сіють, збирають урожай і доглядають за зонами вирощування або гідропонними фермами. Урожай виходить у клітинку, звідки його можна переробляти далі. Ця модель має вбудовану сонячну лампу.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>нанокультиватор Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Дуже досконалий великий культиватор, який замість дронів використовує механітів. Механіти сіють, збирають урожай і доглядають за зонами вирощування або гідропонними фермами. Урожай виходить у клітинку, звідки його можна переробляти далі.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>розбризкувач Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>Покращений розбризкувач, передовий ШІ якого обчислює й подає добриво, потрібне кожній рослині. Щоразу ріст рослин пришвидшується на {growth}. Дія кількох розбризкувачів додається.</PRF_Sprinkler_II.description>
 </LanguageData>

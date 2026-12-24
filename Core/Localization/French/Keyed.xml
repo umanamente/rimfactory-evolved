@@ -3,109 +3,109 @@
   <PRF.AutoMachineTool.MustInWall>Doit être installé dans un mur.</PRF.AutoMachineTool.MustInWall>
   <PRF.AutoMachineTool.SelectOutputDirectionDesc>Indiquez où déposer le produit fini. Il sera placé dans la zone de sortie ou dans la zone de stockage appropriée si celle-ci recouvre la zone de sortie et accepte ce produit.</PRF.AutoMachineTool.SelectOutputDirectionDesc>
   <PRF.AutoMachineTool.ForbidOutputItemLabel>Interdire les articles sortants</PRF.AutoMachineTool.ForbidOutputItemLabel>
-  <PRF.AutoMachineTool.ForbidOutputItemDesc>La machine interdit automatiquement les objets qu’elle produit pour empêcher les colons de les déplacer manuellement.</PRF.AutoMachineTool.ForbidOutputItemDesc>
+  <PRF.AutoMachineTool.ForbidOutputItemDesc>La machine interdit automatiquement les objets qu'elle produit pour empêcher les colons de les déplacer manuellement.</PRF.AutoMachineTool.ForbidOutputItemDesc>
   <PRF.AutoMachineTool.OutputDirectionN>Nord</PRF.AutoMachineTool.OutputDirectionN>
-  <PRF.AutoMachineTool.OutputDirectionNE>Nord‑Est</PRF.AutoMachineTool.OutputDirectionNE>
+  <PRF.AutoMachineTool.OutputDirectionNE>Nord-Est</PRF.AutoMachineTool.OutputDirectionNE>
   <PRF.AutoMachineTool.OutputDirectionE>Est</PRF.AutoMachineTool.OutputDirectionE>
-  <PRF.AutoMachineTool.OutputDirectionSE>Sud‑Est</PRF.AutoMachineTool.OutputDirectionSE>
+  <PRF.AutoMachineTool.OutputDirectionSE>Sud-Est</PRF.AutoMachineTool.OutputDirectionSE>
   <PRF.AutoMachineTool.OutputDirectionS>Sud</PRF.AutoMachineTool.OutputDirectionS>
   <PRF.AutoMachineTool.OutputDirectionSW>Sud-Ouest</PRF.AutoMachineTool.OutputDirectionSW>
   <PRF.AutoMachineTool.OutputDirectionW>Ouest</PRF.AutoMachineTool.OutputDirectionW>
   <PRF.AutoMachineTool.OutputDirectionNW>Nord-Ouest</PRF.AutoMachineTool.OutputDirectionNW>
-  <PRF.AutoMachineTool.PlaceNotAllowed>L’outil doit faire face à l’établi et être placé en position de travail.</PRF.AutoMachineTool.PlaceNotAllowed>
-  <PRF.AutoMachineTool.StatWorking>En cours. [{0} / {1} ({2} %)]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.PlaceNotAllowed>La machine doit être placée sur la case de travail d'un établi et tournée vers lui.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.StatWorking>En cours. [{0} / {1} ({2}%)]</PRF.AutoMachineTool.StatWorking>
   <PRF.AutoMachineTool.StatWorkingNotParam>En cours.</PRF.AutoMachineTool.StatWorkingNotParam>
   <PRF.AutoMachineTool.StatReady>Prêt.</PRF.AutoMachineTool.StatReady>
-  <PRF.AutoMachineTool.WaitingForBench>En attente d’un établi.</PRF.AutoMachineTool.WaitingForBench>
-  <PRF.AutoMachineTool.StatPaused>Suspendu. [{0} / {1} ({2} %) ]</PRF.AutoMachineTool.StatPaused>
-  <PRF.AutoMachineTool.StatPlacing>Placement. [en attente : {0}]</PRF.AutoMachineTool.StatPlacing>
-  <PRF.AutoMachineTool.PlacingSingle>Placement {0}.</PRF.AutoMachineTool.PlacingSingle>
-  <PRF.AutoMachineTool.Priority>priorité</PRF.AutoMachineTool.Priority>
+  <PRF.AutoMachineTool.WaitingForBench>En attente d'un établi.</PRF.AutoMachineTool.WaitingForBench>
+  <PRF.AutoMachineTool.StatPaused>En pause. [{0} / {1} ({2}%)]</PRF.AutoMachineTool.StatPaused>
+  <PRF.AutoMachineTool.StatPlacing>Dépose. [en attente : {0}]</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.PlacingSingle>Dépose : {0}.</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.Priority>Priorité</PRF.AutoMachineTool.Priority>
   <PRF.AutoMachineTool.OutputDirection>Destination de sortie. [{0}]</PRF.AutoMachineTool.OutputDirection>
   <PRF.AutoMachineTool.OutputDirection.N>Nord</PRF.AutoMachineTool.OutputDirection.N>
-  <PRF.AutoMachineTool.OutputDirection.NE>Nord‑Est</PRF.AutoMachineTool.OutputDirection.NE>
+  <PRF.AutoMachineTool.OutputDirection.NE>Nord-Est</PRF.AutoMachineTool.OutputDirection.NE>
   <PRF.AutoMachineTool.OutputDirection.E>Est</PRF.AutoMachineTool.OutputDirection.E>
-  <PRF.AutoMachineTool.OutputDirection.SE>Sud‑Est</PRF.AutoMachineTool.OutputDirection.SE>
+  <PRF.AutoMachineTool.OutputDirection.SE>Sud-Est</PRF.AutoMachineTool.OutputDirection.SE>
   <PRF.AutoMachineTool.OutputDirection.S>Sud</PRF.AutoMachineTool.OutputDirection.S>
   <PRF.AutoMachineTool.OutputDirection.SW>Sud-Ouest</PRF.AutoMachineTool.OutputDirection.SW>
   <PRF.AutoMachineTool.OutputDirection.W>Ouest</PRF.AutoMachineTool.OutputDirection.W>
   <PRF.AutoMachineTool.OutputDirection.NW>Nord-Ouest</PRF.AutoMachineTool.OutputDirection.NW>
-  <PRF.AutoMachineTool.SupplyPower.TabName>Surcadencement</PRF.AutoMachineTool.SupplyPower.TabName>
-  <PRF.AutoMachineTool.SupplyPower.Description>Surcadencement de la puissance pour augmenter la vitesse de travail</PRF.AutoMachineTool.SupplyPower.Description>
-  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Surcadencement de la puissance pour augmenter l’aire d’action</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.TabName>Cadence</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.Description>Fournissez plus de courant pour augmenter la vitesse de travail.</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Fournissez plus de courant pour augmenter la portée.</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
   <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Puissance pour accélérer ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
   <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Puissance pour étendre la portée ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
-  <PRF.AutoMachineTool.SupplyPower.SunLampText>Lampe solaire (puissance : 2000 W)</PRF.AutoMachineTool.SupplyPower.SunLampText>
-  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Consommation totale : \n Base [{0}] + Vitesse de travail [{1}] + Aire d’action [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>Lampe solaire (puissance : 2000 W)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Consommation totale :\nBase [{0}] + vitesse de travail [{1}] + portée [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
   <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append> + {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
   <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End> = [{0} W]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
   <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} W</PRF.AutoMachineTool.SupplyPower.wdLabel>
   <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
-  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Vitesse de travail actuelle {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
-  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} cellules</PRF.AutoMachineTool.SupplyPower.CellsLabel>
-  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Rayon d'action actuel {0} cellules</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Vitesse de travail actuelle : {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} cases</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Portée actuelle : {0} cases</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
   <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Valeur limite</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Activer la limite</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
   <PRF.AutoMachineTool.EntierMap>Aucune zone (toute la carte)</PRF.AutoMachineTool.EntierMap>
-  <PRF.AutoMachineTool.CountZone>Pour quelle zone ?</PRF.AutoMachineTool.CountZone>
-  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Sélectionnez la zone à compter. Choisir « Aucune zone » comptera tous les articles.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
-  <PRF.AutoMachineTool.Male>Mâle</PRF.AutoMachineTool.Male>
-  <PRF.AutoMachineTool.Female>Femelle</PRF.AutoMachineTool.Female>
-  <PRF.AutoMachineTool.None>Aucun</PRF.AutoMachineTool.None>
-  <PRF.AutoMachineTool.Adult>Adulte</PRF.AutoMachineTool.Adult>
-  <PRF.AutoMachineTool.Young>Jeune</PRF.AutoMachineTool.Young>
-  <PRF.AutoMachineTool.RaceName>Nom de race</PRF.AutoMachineTool.RaceName>
-  <PRF.AutoMachineTool.AutoMiner.MineOre>Exploitation de {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
-  <PRF.AutoMachineTool.ProductLimitation.Description>Le traitement s’arrête lorsque le compte atteint la limite. Vous pouvez sélectionner une zone pour le comptage. Assurez‑vous que la sortie peut y être placée.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.CountZone>Compter dans quelle zone ?</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Choisissez la zone à compter. Avec « Aucune zone », tous les objets de la carte sont comptés.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.Male>mâles</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.Female>femelles</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.None>tous</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.Adult>adultes</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.Young>jeunes</PRF.AutoMachineTool.Young>
+  <PRF.AutoMachineTool.RaceName>Espèce</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>extraire : {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.ProductLimitation.Description>Le traitement s'arrête quand la limite est atteinte. Vous pouvez choisir une zone de comptage. Vérifiez que la machine peut y déposer ses produits.</PRF.AutoMachineTool.ProductLimitation.Description>
 
   <PRFHelp>Aide</PRFHelp>
-  <PRFHelpDesc>Voir l’aide pour cet objet.</PRFHelpDesc>
-  <PRFViewOrdo>Ordo Historia: {0}</PRFViewOrdo>
-  <PRF_UTD_ModExtension_Skills_ThisOverrides>Compétence de base :</PRF_UTD_ModExtension_Skills_ThisOverrides>
-  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Niveau de compétence (limité par la recherche) :</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
-  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Niveau maximum de compétence (basé sur la recherche) :</PRF_UTD_ModExtension_Skills_ThisIsCapping>
-  <PRF_UTD_ModExtension_Skills_ReserchOverrides>Compétence dépend de la recherche</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRFHelpDesc>Afficher l'aide sur cet objet.</PRFHelpDesc>
+  <PRFViewOrdo>Ordo Historia : {0}</PRFViewOrdo>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>Compétence de base :</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Niveau de compétence (limité par la recherche) :</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Niveau maximum de compétence (basé sur la recherche) :</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>La compétence dépend de la recherche</PRF_UTD_ModExtension_Skills_ReserchOverrides>
   <PRF_UTD_ModExtension_Skills_Base> {0}</PRF_UTD_ModExtension_Skills_Base>
-  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Vitesse : {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
-  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Portée : {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
-  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Type de portée : {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
-  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>Le type de portée peut être modifié manuellement</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
-  <PRF_UTD_ModExtension_LearningAssembler_Speed>Facteur de vitesse : {0} %</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Vitesse : {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Portée : {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Forme de la zone : {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>La forme de la zone peut être modifiée</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>Facteur de vitesse : {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
   <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
-  <PRF_UTD_ModExtension_LearningAssembler_Quality>Qualité : {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
-  <PRF_UTD_CompProperties_RecipeImportRange_Range>Portée d’importation des recettes : {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
-  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Drones max. : {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
-  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Spawn avec {0} drones</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
-  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Sommeil à : {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
-  <PRF_UTD_DefModExtension_DroneStation_Range>Portée : {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>Qualité : {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>Portée d'importation des recettes : {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Drones max. : {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Drones inclus : {0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Dort à : {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_Range>Portée : {0}</PRF_UTD_DefModExtension_DroneStation_Range>
   <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
-  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Types de travail :</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
-  <PRF_UTD_CultivatorDefModExtension_Range>Portée : {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Types de travail :</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_CultivatorDefModExtension_Range>Portée : {0}</PRF_UTD_CultivatorDefModExtension_Range>
   <PRF_UTD_CultivatorDefModExtension_Tickdev>Fonctionne tous les {0} ticks</PRF_UTD_CultivatorDefModExtension_Tickdev>
   <PRF_DescriptionPeriodMinutes>{0} minutes</PRF_DescriptionPeriodMinutes>
 
-  <PRF_PlaceWorker_NaturalWall_denied>Doit être placé sur roche naturelle ou lisse.</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_PlaceWorker_NaturalWall_denied>Doit être placé dans de la roche naturelle ou lissée.</PRF_PlaceWorker_NaturalWall_denied>
   <PRF_Toggle_ForbidOnPlacement>Interdire la sortie</PRF_Toggle_ForbidOnPlacement>
   <PRF_Toggle_ForbidOnPlacementDesc>Interdit automatiquement les objets lorsqu'ils sont placés.</PRF_Toggle_ForbidOnPlacementDesc>
   <PRF_SettingsITab_TipSignal_RotInputRange>Faire pivoter la zone d'entrée dans le sens horaire</PRF_SettingsITab_TipSignal_RotInputRange>
-  <PRF_DropThing>Lâcher {0}</PRF_DropThing>
-  <PRF_CouldNotPlaceThing>Aucun emplacement valide trouvé pour placer {0}.</PRF_CouldNotPlaceThing>
+  <PRF_DropThing>Éjecter : {0}</PRF_DropThing>
+  <PRF_CouldNotPlaceThing>Aucun emplacement libre pour {0}.</PRF_CouldNotPlaceThing>
   <PRFBlockedBy>Bloqué par {0}</PRFBlockedBy>
   <PRF_Default_Tag>{0} (défaut)</PRF_Default_Tag>
-  <PRFSettingsTab>Paramètres</PRFSettingsTab>
-  <PRF.Common.OutputToStockpile>Utiliser tout le stockpile</PRF.Common.OutputToStockpile>
-  <PRF.Common.OutputToStockpileDesc>Autorise cette machine à placer les produits dans n'importe quelle cellule disponible du stockpile de destination.</PRF.Common.OutputToStockpileDesc>
-  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Paramètres de sortie:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
-  <PRF_ITab_ProductionSettings_ProductLimitation_Header>Limite de traitement : &lt;b&gt;&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRFSettingsTab>Réglages</PRFSettingsTab>
+  <PRF.Common.OutputToStockpile>Utiliser toute la zone de stockage</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>Permet à cette machine de déposer ses produits sur n'importe quelle case libre de la zone de stockage visée.</PRF.Common.OutputToStockpileDesc>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Paramètres de sortie :&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Limite de production :&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
   <PRFNoDesc>Pas de description.</PRFNoDesc>
-  <PRF_SettingsTab_RangeType_Label>Changer le type de zone</PRF_SettingsTab_RangeType_Label>
-  <PRF_SettingsTab_RangeType_CircleRange>Type circulaire</PRF_SettingsTab_RangeType_CircleRange>
-  <PRF_SettingsTab_RangeType_FacingRectRange>Rectangle orienté</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>Changer la forme de la zone</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_CircleRange>Cercle</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>Rectangle devant la machine</PRF_SettingsTab_RangeType_FacingRectRange>
   <PRF_SettingsTab_RangeType_RectRange>Carré centré</PRF_SettingsTab_RangeType_RectRange>
-  <PRF_DescriptionUpdate_CanMine>Peut être extrait :\n</PRF_DescriptionUpdate_CanMine>
-  <PRF_ModifyProduct_AdditionalChance>{0} % chance d'obtenir supplémentaire :\n</PRF_ModifyProduct_AdditionalChance>
-  <PRF_ModifyProduct_ReplaceChance>{0} % chance de remplacer par :\n</PRF_ModifyProduct_ReplaceChance>
-  <PRF_ModifyProduct_Percent>Chance :</PRF_ModifyProduct_Percent>
+  <PRF_DescriptionUpdate_CanMine>Peut extraire :\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_ModifyProduct_AdditionalChance>{0}% de chances d'obtenir en plus :\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_ReplaceChance>{0}% de chances d'être remplacé par :\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_ModifyProduct_Percent>Chance :</PRF_ModifyProduct_Percent>
   <PRF_MakeStockpileZoneLabel>Créer une zone de stockage</PRF_MakeStockpileZoneLabel>
   <PRF_TimeLeftToDisintegrate>Temps restant avant désintégration : {0}</PRF_TimeLeftToDisintegrate>
   <PRF_DisintegrationMessage>{0} s'est désintégré.</PRF_DisintegrationMessage>
@@ -115,9 +115,9 @@
   <PRFWithdraw>Retirer</PRFWithdraw>
   <PRFAmount>Montant</PRFAmount>
   <PRFInputInvalid>Entrée invalide.</PRFInputInvalid>
-  <PRFOutputItems>Article produit</PRFOutputItems>
+  <PRFOutputItems>Objet produit</PRFOutputItems>
   <PRFPawnAccessLabel>Accès des colons</PRFPawnAccessLabel>
-  <PRFPawnAccessDesc>Accès des colons</PRFPawnAccessDesc>
+  <PRFPawnAccessDesc>Si activé, les colons peuvent prendre et déposer des objets directement dans cette unité. Sinon, ils doivent passer par des ports E/S.</PRFPawnAccessDesc>
   <PRF_ChangeColorGizmo>Couleur ({0})</PRF_ChangeColorGizmo>
   <PRF_Warm_White>blanc chaud</PRF_Warm_White>
   <PRF_Cool_White>blanc froid</PRF_Cool_White>
@@ -131,62 +131,62 @@
 
   <SearchingForIngredients>Recherche des ingrédients…</SearchingForIngredients>
   <PRF_OutputBufferWarning>Tampon de sortie plein</PRF_OutputBufferWarning>
-  <AdjustDirection_Output>Ajuster la direction de sortie</AdjustDirection_Output>
+  <AdjustDirection_Output>Changer la direction de sortie</AdjustDirection_Output>
   <AssemblerIdle>Inactif</AssemblerIdle>
-  <AssemblerNoBills>En attente d'instructions</AssemblerNoBills>
+  <AssemblerNoBills>En attente de tâches</AssemblerNoBills>
   <SwitchedOff>Éteint</SwitchedOff>
-  <PRF_CantCreateStockpile>Impossible de créer un stockpile (pas de cellules libres).</PRF_CantCreateStockpile>
-  <ProjectRimFactoryModName>Project RimFactory</ProjectRimFactoryModName>
-  <PRF_Settings_C_Lite_Header>Activer le mode PRF Lite</PRF_Settings_C_Lite_Header>
+  <PRF_CantCreateStockpile>Impossible de créer une zone de stockage (aucune case libre).</PRF_CantCreateStockpile>
+  <ProjectRimFactoryModName>RimFactory Evolved</ProjectRimFactoryModName>
+  <PRF_Settings_C_Lite_Header>Mode PRF Lite</PRF_Settings_C_Lite_Header>
   <PRF_Settings_C_Lite_Label>Mode PRF Lite</PRF_Settings_C_Lite_Label>
-  <PRF_Settings_C_Lite_ToolTip>En cochant cette case, vous activez le mode PRF Lite, qui désactive toutes les machines tout en laissant intactes les dispositifs logistiques et de stockage.\n\nCeci est principalement destiné à ceux qui souhaitent uniquement utiliser les éléments logistiques avec un autre mod d'automatisation tel que VEF : Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Lite_ToolTip>Le mode PRF Lite désactive toutes les machines de production. Les appareils de logistique et de stockage restent disponibles.\n\nDestiné à ceux qui veulent seulement la logistique avec un autre mod d'automatisation comme VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
   <PRF_Settings_C_Patches_Header>Correctifs</PRF_Settings_C_Patches_Header>
-  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Active le correctif Advanced IO CanReach.\n\nLorsqu'il est activé, le correctif permet aux pions d'accéder au contenu de la DSU via les ports E/S avancés même si le chemin vers la DSU est bloqué.\n\nCe correctif n'est pas actif par défaut car il peut provoquer des pics et n'est utile que dans certains cas.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
-  <PRF_Settings_C_Patches_Reachability_CanReach>Activer le correctif Advanced IO CanReach</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Si activé, les colons accèdent au contenu d'un stockage numérique par les ports E/S avancés même si le chemin vers le stockage est bloqué.\n\nCe correctif est désactivé par défaut car il peut causer de brefs ralentissements et n'est utile que dans certains cas.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_C_Patches_Reachability_CanReach>Correctif d'accès par les ports E/S avancés</PRF_Settings_C_Patches_Reachability_CanReach>
   <PRF_Settings_GeneralOptions_Header>Options générales</PRF_Settings_GeneralOptions_Header>
-  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Afficher les correspondances approximatives si aucun nom d'article stocké ne contient le texte de recherche.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
-  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Recherche floue d'articles</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
-  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Active la mise en place automatique d'un câble lors de la construction d'un convoyeur.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
-  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Placer automatiquement le câble avec le convoyeur</PRF_Settings_GeneralOptions_PlaceConveyorCable>
-  <PRF.Common.ForbidOnPlacingDefault>Interdire les articles à l'installation</PRF.Common.ForbidOnPlacingDefault>
-  <PRF.Common.ForbidOnPlacingDefaultDesc>Lorsque activé, les produits des machines seront automatiquement interdits dès leur installation.</PRF.Common.ForbidOnPlacingDefaultDesc>
-  <PRF.Settings.RequireReboot>Redémarrer RimWorld pour appliquer ces paramètres ?</PRF.Settings.RequireReboot>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Affiche des résultats approchants si aucun nom d'objet stocké ne contient le texte recherché.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Recherche approximative d'objets</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Pose automatiquement un câble électrique lors de la construction d'un convoyeur.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Poser le câble électrique avec le convoyeur</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF.Common.ForbidOnPlacingDefault>Interdire les produits à la sortie</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>Si activé, les produits des machines sont automatiquement interdits à leur sortie.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>Redémarrer RimWorld pour appliquer ces paramètres ?</PRF.Settings.RequireReboot>
   <PRF.Settings.Select>Sélectionner</PRF.Settings.Select>
-  <PRF.Settings.TopMessage>&lt;size=20&gt;Tout changement de paramètre nécessitera &lt;b&gt;&lt;i&gt;&lt;color=red&gt;un redémarrage&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
-  <PRF.Settings.restartMessage>Toute modification entraînera le redémarrage automatique de RimWorld à la fermeture de ce menu.</PRF.Settings.restartMessage>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;Tout changement de paramètre &lt;b&gt;&lt;i&gt;&lt;color=red&gt;nécessite un redémarrage&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>Après une modification, RimWorld redémarre automatiquement à la fermeture de ce menu.</PRF.Settings.restartMessage>
   <PRF.Settings.AssemblerMessage>Paramètres des assembleurs</PRF.Settings.AssemblerMessage>
   <PRF.Settings.OtherMessage>Autres paramètres</PRF.Settings.OtherMessage>
   <PRF.Settings.StorageMessage>Paramètres du stockage</PRF.Settings.StorageMessage>
-  <PRF.Settings.TurnOffHelpButton.Label>Désactiver le bouton « Aide »</PRF.Settings.TurnOffHelpButton.Label>
-  <PRF.Settings.TurnOffHelpButton.Desc>Activez cette option pour masquer le bouton Aide dans la barre de commandes des machines PRF.</PRF.Settings.TurnOffHelpButton.Desc>
-  <PRF.Settings.TurnOffPulseGlowerEffect.Label>Activer l’effet de pulsatation lumineuse</PRF.Settings.TurnOffPulseGlowerEffect.Label>
-  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Active l’effet de pulsatation lumineuse</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
-  <PRF.Settings.TurnOffSwapTexture.Label>Désactiver l’échange de textures</PRF.Settings.TurnOffSwapTexture.Label>
-  <PRF.Settings.TurnOffSwapTexture.Desc>Désactive le changement dynamique des textures d’une construction vers un état « en fonctionnement » lorsqu’elle est utilisée.</PRF.Settings.TurnOffSwapTexture.Desc>
-  <PRF.Settings.TurnOffDrawStatus.Label>Désactiver l’indication d’état en fonctionnement</PRF.Settings.TurnOffDrawStatus.Label>
-  <PRF.Settings.TurnOffDrawStatus.Desc>Supprime les étiquettes indiquant l’état affichées au-dessus d’une machine en cours de travail.</PRF.Settings.TurnOffDrawStatus.Desc>
-  <PRF.Settings.TurnOffDoEffect.Label>Désactiver les effets audio-visuels des recettes</PRF.Settings.TurnOffDoEffect.Label>
-  <PRF.Settings.TurnOffDoEffect.Desc>Supprime les sons et dessins tels que les particules animées sur les machines pendant leur fonctionnement.</PRF.Settings.TurnOffDoEffect.Desc>
-  <PRF.Settings.TurnOffStorageDefault.Label>Désactiver les paramètres de stockage par défaut</PRF.Settings.TurnOffStorageDefault.Label>
-  <PRF.Settings.TurnOffStorageDefault.Desc>Activez cette option pour permettre aux caisses et autres bâtiments de stockage d’accepter n’importe quel article par défaut.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conserver les articles lors du démontage de la DSU</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Activez cette option pour laisser tomber les articles stockés lorsque vous déconstruisez manuellement la DSU.</PRF.Settings.TurnOffDsuDestroy.Desc>
-  <PRF.Settings.DsuLimit.Label>Remplacer la limite de stockage de la DSU</PRF.Settings.DsuLimit.Label>
-  <PRF.Settings.DsuLimit.Desc>Cochez ceci pour activer le curseur de remplacement sur la droite.</PRF.Settings.DsuLimit.Desc>
-  <PRF.Settings.recipeDB.Label>Remplacer l’intervalle de la base de recettes</PRF.Settings.recipeDB.Label>
-  <PRF.Settings.recipeDB.Desc>Cochez ceci pour afficher le curseur d’ajustement sur la droite.</PRF.Settings.recipeDB.Desc>
-  <PRF.Settings.TurnOffInfestation.Label>Désactiver l’infestation pour les mineurs T1/T2</PRF.Settings.TurnOffInfestation.Label>
-  <PRF.Settings.TurnOffInfestation.Desc>Arrête les mineurs automatisés de niveau 1 et 2 d’attirer des infestations insectoïdes.\n\n Cela peut déséquilibrer, car c’est la seule limite réelle à votre capacité à faire fonctionner cinquante d’entre eux simultanément.</PRF.Settings.TurnOffInfestation.Desc>
-  <PRF.Settings.TurnOffMinerNerf.Label>Mineurs extraient tout minerai</PRF.Settings.TurnOffMinerNerf.Label>
-  <PRF.Settings.TurnOffMinerNerf.Desc>Tous les niveaux de mineurs peuvent désormais extraire n’importe quel minerai, ignorant toute limite définie pour eux.\n\n Cela peut déséquilibrer, car vous pouvez creuser une quantité infinie de ce que vous voulez tant que c’est défini comme minerai.</PRF.Settings.TurnOffMinerNerf.Desc>
-  <PRF.Settings.TurnOffGrouping.Label>Supprimer regroupement menu</PRF.Settings.TurnOffGrouping.Label>
-  <PRF.Settings.TurnOffGrouping.Desc>Effets limités pour l’instant, mais les éléments groupés apparaîtront séparément.</PRF.Settings.TurnOffGrouping.Desc>
-  <PRF.Settings.TurnOffFurnacefuel.Label>Désactiver le carburant sur four T1</PRF.Settings.TurnOffFurnacefuel.Label>
-  <PRF.Settings.TurnOffFurnacefuel.Desc>Le four de niveau 1 devient gratuit.</PRF.Settings.TurnOffFurnacefuel.Desc>
-  <PRF.Settings.TurnOffCoalGen.Label>Désactiver la génération naturelle de charbon</PRF.Settings.TurnOffCoalGen.Label>
-  <PRF.Settings.TurnOffCoalGen.Desc>Désactiver la génération naturelle de charbon.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Inclure le stockage réfrigéré dans le calcul de richesse</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Activer pour inclure les objets stockés en froid lors du calcul de richesse.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+  <PRF.Settings.TurnOffHelpButton.Label>Masquer le bouton d'aide</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>Masque le bouton d'aide dans la barre de commandes des machines PRF.</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Label>Activer la lueur pulsée</PRF.Settings.TurnOffPulseGlowerEffect.Label>
+  <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Active la lueur pulsée.</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
+  <PRF.Settings.TurnOffSwapTexture.Label>Désactiver le changement de texture</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>Les bâtiments ne passent plus à leur texture de travail lorsqu'ils fonctionnent.</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>Masquer l'état de travail</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>Masque les textes d'état affichés au-dessus des machines.</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>Désactiver les sons et effets de travail</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>Désactive les sons de travail et les effets comme les particules de cuisine au-dessus des machines.</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.TurnOffStorageDefault.Label>Désactiver les filtres de stockage par défaut</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>Les caisses et autres bâtiments de stockage acceptent tous les objets par défaut.</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Conserver les objets au démontage des stockages</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Si activé, les objets tombent au sol quand vous démontez un stockage numérique, d'archives ou réfrigéré. Par défaut, ils sont détruits.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>Modifier la capacité du stockage numérique</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>Cochez pour régler la capacité avec le curseur de droite.</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.recipeDB.Label>Modifier la portée des recettes</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>Cochez pour régler avec le curseur de droite la portée des recettes des bases de données et des assembleurs.</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>Désactiver les infestations dues aux foreuses de niveaux 1 et 2</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>Les foreuses automatiques de niveaux 1 et 2 ne provoquent plus d'infestations.\n\nCela peut déséquilibrer le jeu : c'est le seul risque qui empêche d'en faire tourner cinquante à la fois.</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>Les foreuses extraient tous les minerais</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>Toutes les foreuses peuvent extraire n'importe quel minerai sans restriction.\n\nCela peut déséquilibrer le jeu : chaque minerai devient inépuisable.</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>Dégrouper le menu de construction</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>Certains bâtiments groupés apparaissent séparément dans le menu de construction.</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>Désactiver le combustible du four industriel</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Le four industriel fonctionne uniquement à l'électricité.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffCoalGen.Label>Désactiver les gisements naturels de charbon</PRF.Settings.TurnOffCoalGen.Label>
+  <PRF.Settings.TurnOffCoalGen.Desc>Le charbon n'apparaît plus sur les nouvelles cartes.</PRF.Settings.TurnOffCoalGen.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Compter les stockages d'archives dans la richesse</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Les objets des stockages d'archives comptent dans la richesse de la colonie.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Groupes de machines</RFE_Group_Title>
   <RFE_Group_Type>Type de machine</RFE_Group_Type>
@@ -204,294 +204,294 @@
   <RFE_Group_Jobs>Tâches</RFE_Group_Jobs>
   <RFE_Group_WorkingDevices>Appareils actifs</RFE_Group_WorkingDevices>
   <RFE_Group_StartedCycles>Cycles actifs</RFE_Group_StartedCycles>
-  <RFE_Group_Queue>File d’attente partagée</RFE_Group_Queue>
+  <RFE_Group_Queue>File d'attente partagée</RFE_Group_Queue>
   <RFE_Group_Shared>Répétitions partagées</RFE_Group_Shared>
   <RFE_Group_Individual>Répétitions individuelles</RFE_Group_Individual>
-  <RFE_Group_EmptyQueue>La file d’attente est vide.</RFE_Group_EmptyQueue>
+  <RFE_Group_EmptyQueue>La file d'attente est vide.</RFE_Group_EmptyQueue>
   <RFE_Group_AddJob>Ajouter une tâche</RFE_Group_AddJob>
-  <RFE_Group_QueueTip>Les modifications s’appliquent à tous les membres du groupe.</RFE_Group_QueueTip>
+  <RFE_Group_QueueTip>Les modifications s'appliquent à tous les membres du groupe.</RFE_Group_QueueTip>
   <RFE_Group_Position>Priorité {0}</RFE_Group_Position>
   <RFE_Group_RunningCount>En cours : {0}</RFE_Group_RunningCount>
   <RFE_Group_AvailableCount>Disponible sur {0}/{1}</RFE_Group_AvailableCount>
   <RFE_Group_Configure>Configurer la tâche</RFE_Group_Configure>
   <RFE_Group_DeleteJob>Supprimer la tâche</RFE_Group_DeleteJob>
-  <RFE_Group_ConfirmDeleteJob>Supprimer cette tâche de la file d’attente du groupe ? Les cycles en cours se termineront.</RFE_Group_ConfirmDeleteJob>
+  <RFE_Group_ConfirmDeleteJob>Supprimer cette tâche de la file d'attente du groupe ? Les cycles en cours se termineront.</RFE_Group_ConfirmDeleteJob>
   <RFE_Group_NoRecipes>Aucune recette disponible actuellement.</RFE_Group_NoRecipes>
   <RFE_Group_MemberList>Appareils du groupe</RFE_Group_MemberList>
   <RFE_Group_SelectMap>Sélectionner tout sur la carte</RFE_Group_SelectMap>
   <RFE_Group_Selected>Sélectionnés : {0}</RFE_Group_Selected>
-  <RFE_Group_Transfer>Transférer les appareils</RFE_Group_Transfer>
-  <RFE_Group_Leave>Supprimer les appareils</RFE_Group_Leave>
+  <RFE_Group_Transfer>Déplacer des appareils</RFE_Group_Transfer>
+  <RFE_Group_Leave>Retirer des appareils</RFE_Group_Leave>
   <RFE_Group_Locate>Localiser</RFE_Group_Locate>
   <RFE_Group_Working>En fonctionnement</RFE_Group_Working>
   <RFE_Group_Waiting>En attente</RFE_Group_Waiting>
-  <RFE_Group_Off>Pas d'alimentation</RFE_Group_Off>
-  <RFE_Group_Uninstalled>Non installé</RFE_Group_Uninstalled>
-  <RFE_Group_JobsCount>Jobs : {0}</RFE_Group_JobsCount>
+  <RFE_Group_Off>Pas de courant</RFE_Group_Off>
+  <RFE_Group_Uninstalled>Désinstallé</RFE_Group_Uninstalled>
+  <RFE_Group_JobsCount>Tâches : {0}</RFE_Group_JobsCount>
   <RFE_Group_FreeDevices>Machines non groupées</RFE_Group_FreeDevices>
   <RFE_Group_Name>Nom</RFE_Group_Name>
-  <RFE_Group_NoFree>Aucune machine libre compatible.</RFE_Group_NoFree>
-  <RFE_Group_Join>Rejoindre le groupe</RFE_Group_Join>
+  <RFE_Group_NoFree>Aucun appareil libre compatible.</RFE_Group_NoFree>
+  <RFE_Group_Join>Rejoindre</RFE_Group_Join>
   <RFE_Group_Continue>Continuer</RFE_Group_Continue>
   <RFE_Group_Back>Retour</RFE_Group_Back>
   <RFE_Group_JoinExisting>Rejoindre un groupe existant</RFE_Group_JoinExisting>
   <RFE_Group_Adjacent>Groupe adjacent</RFE_Group_Adjacent>
-  <RFE_Group_MergeTip>Sélectionner des groupes complets. Les files d'attente seront comparées avant fusion.</RFE_Group_MergeTip>
+  <RFE_Group_MergeTip>Choisissez des groupes complets. Leurs files d'attente seront comparées avant la fusion.</RFE_Group_MergeTip>
   <RFE_Group_Destination>Groupe de destination</RFE_Group_Destination>
   <RFE_Group_Compare>Comparer les files d'attente</RFE_Group_Compare>
-  <RFE_Group_TransferTip>Sélectionnez une destination. Les autres membres resteront dans leur groupe.</RFE_Group_TransferTip>
+  <RFE_Group_TransferTip>Choisissez une destination. Les autres appareils resteront dans leur groupe d'origine.</RFE_Group_TransferTip>
   <RFE_Group_SplitNew>Créer un nouveau groupe</RFE_Group_SplitNew>
   <RFE_Group_Save>Enregistrer</RFE_Group_Save>
   <RFE_Group_Dissolve>Dissoudre le groupe</RFE_Group_Dissolve>
-  <RFE_Group_DissolveTip>Les membres deviendront indépendants. Allouez les jobs restants avant d'appliquer.</RFE_Group_DissolveTip>
-  <RFE_Group_ConfirmEmptyDissolve>Supprimer le groupe vide et sa file d'attente enregistrée ?</RFE_Group_ConfirmEmptyDissolve>
-  <RFE_Group_Allocation>Allouer le travail restant</RFE_Group_Allocation>
-  <RFE_Group_Review>Résultat de l'examen</RFE_Group_Review>
+  <RFE_Group_DissolveTip>Les membres deviennent indépendants. Répartissez d'abord les tâches restantes.</RFE_Group_DissolveTip>
+  <RFE_Group_ConfirmEmptyDissolve>Supprimer le groupe vide et sa file d'attente enregistrée ?</RFE_Group_ConfirmEmptyDissolve>
+  <RFE_Group_Allocation>Répartir le travail restant</RFE_Group_Allocation>
+  <RFE_Group_Review>Vérifier le résultat</RFE_Group_Review>
   <RFE_Group_PlanSummary>Sources : {0} · appareils : {1}</RFE_Group_PlanSummary>
   <RFE_Group_Sources>Files d'attente sources</RFE_Group_Sources>
-  <RFE_Group_PartOfGroup>Déplacement de {0} sur {1}</RFE_Group_PartOfGroup>
-  <RFE_Group_AllocationTip>Choisissez les cycles non démarrés à transférer. Les cycles démarrés restent avec leurs appareils ; la quota restante reste dans le groupe d'origine.</RFE_Group_AllocationTip>
-  <RFE_Group_FutureAvailable>Non démarrés disponibles : {0}</RFE_Group_FutureAvailable>
-  <RFE_Group_MovingRunning>Cycles démarrés en déplacement : {0}</RFE_Group_MovingRunning>
-  <RFE_Group_AnalysisSummary>Jobs résultants : {0} · configurations différentes : {1}</RFE_Group_AnalysisSummary>
-  <RFE_Group_Unique>Nouveau job</RFE_Group_Unique>
-  <RFE_Group_Equivalent>Correspondance</RFE_Group_Equivalent>
+  <RFE_Group_PartOfGroup>{0} sur {1} seront déplacés</RFE_Group_PartOfGroup>
+  <RFE_Group_AllocationTip>Choisissez combien de cycles non commencés déplacer. Les cycles commencés suivent leurs appareils. Le reste demeure dans le groupe d'origine.</RFE_Group_AllocationTip>
+  <RFE_Group_FutureAvailable>Non commencés : {0}</RFE_Group_FutureAvailable>
+  <RFE_Group_MovingRunning>Cycles en cours déplacés : {0}</RFE_Group_MovingRunning>
+  <RFE_Group_AnalysisSummary>Résultat : {0} tâches · paramètres différents : {1}</RFE_Group_AnalysisSummary>
+  <RFE_Group_Unique>Nouvelle tâche</RFE_Group_Unique>
+  <RFE_Group_Equivalent>Identique</RFE_Group_Equivalent>
   <RFE_Group_Conflict>Paramètres différents</RFE_Group_Conflict>
   <RFE_Group_Excluded>Exclu</RFE_Group_Excluded>
   <RFE_Group_KeepSeparate>Conserver les variantes séparées</RFE_Group_KeepSeparate>
-  <RFE_Group_UseSource>Utiliser {0}</RFE_Group_UseSource>
+  <RFE_Group_UseSource>Reprendre de {0}</RFE_Group_UseSource>
   <RFE_Group_Maximum>Valeur maximale</RFE_Group_Maximum>
   <RFE_Group_Custom>Valeur personnalisée</RFE_Group_Custom>
-  <RFE_Group_Exclude>Exclure les exécutions futures</RFE_Group_Exclude>
-  <RFE_Group_Keep>Conserver le travail</RFE_Group_Keep>
-  <RFE_Group_Sum>Sommer les quotas restants</RFE_Group_Sum>
-  <RFE_Group_MaxStock>Objectif de stock maximal</RFE_Group_MaxStock>
-  <RFE_Group_Collapse>Fusionner les travaux identiques</RFE_Group_Collapse>
+  <RFE_Group_Exclude>Exclure les cycles futurs</RFE_Group_Exclude>
+  <RFE_Group_Keep>Garder la tâche</RFE_Group_Keep>
+  <RFE_Group_Sum>Additionner les quantités restantes</RFE_Group_Sum>
+  <RFE_Group_MaxStock>Objectif de stock le plus élevé</RFE_Group_MaxStock>
+  <RFE_Group_Collapse>Fusionner les tâches identiques</RFE_Group_Collapse>
   <RFE_Group_CompareParameters>Comparer les paramètres</RFE_Group_CompareParameters>
   <RFE_Group_Differences>Afficher les différences</RFE_Group_Differences>
   <RFE_Group_AllFields>Afficher tous les champs</RFE_Group_AllFields>
-  <RFE_Group_ActiveSummary>Cycles actifs réservés : {0} · fin séparée : {1}</RFE_Group_ActiveSummary>
+  <RFE_Group_ActiveSummary>Cycles en cours pris en compte : {0} · se terminent séparément : {1}</RFE_Group_ActiveSummary>
   <RFE_Group_ResultDetails>Détails du résultat</RFE_Group_ResultDetails>
   <RFE_Group_Quantity>Quantité</RFE_Group_Quantity>
   <RFE_Group_IndividualAllocation>Répétitions restantes par appareil</RFE_Group_IndividualAllocation>
   <RFE_Group_Cancel>Annuler</RFE_Group_Cancel>
-  <RFE_Group_ExcludedCount>Travaux sources exclus : {0}</RFE_Group_ExcludedCount>
-  <RFE_Group_PreserveCycles>Les cycles actifs se termineront.</RFE_Group_PreserveCycles>
-  <RFE_Group_Apply>Appliquer les changements</RFE_Group_Apply>
-  <RFE_Group_ConfirmExcluded>Exclure {0} travaux sources de la file d'attente future ? Les cycles actuels se termineront.</RFE_Group_ConfirmExcluded>
-  <RFE_Group_PlanChanged>Les appareils ou leurs travaux ont changé. Rouvrez la comparaison pour actualiser le plan.</RFE_Group_PlanChanged>
-  <RFE_Group_WholeMap>Carte entière</RFE_Group_WholeMap>
-  <RFE_Group_Mode>Mode répétition</RFE_Group_Mode>
+  <RFE_Group_ExcludedCount>Tâches exclues : {0}</RFE_Group_ExcludedCount>
+  <RFE_Group_PreserveCycles>Les cycles en cours se termineront.</RFE_Group_PreserveCycles>
+  <RFE_Group_Apply>Appliquer les modifications</RFE_Group_Apply>
+  <RFE_Group_ConfirmExcluded>Exclure {0} tâches de la future file d'attente ? Les cycles en cours se termineront.</RFE_Group_ConfirmExcluded>
+  <RFE_Group_PlanChanged>Les appareils ou leurs tâches ont changé. Rouvrez la comparaison pour actualiser le plan.</RFE_Group_PlanChanged>
+  <RFE_Group_WholeMap>Toute la carte</RFE_Group_WholeMap>
+  <RFE_Group_Mode>Mode de répétition</RFE_Group_Mode>
   <RFE_Group_Ingredients>Ingrédients autorisés</RFE_Group_Ingredients>
   <RFE_Group_IngredientQuality>Qualité des ingrédients</RFE_Group_IngredientQuality>
-  <RFE_Group_Condition>Condition de l'ingrédient</RFE_Group_Condition>
+  <RFE_Group_Condition>État des ingrédients</RFE_Group_Condition>
   <RFE_Group_SpecialFilters>Filtres spéciaux</RFE_Group_SpecialFilters>
   <RFE_Group_SearchRadius>Rayon de recherche</RFE_Group_SearchRadius>
-  <RFE_Group_Worker>Restriction du travailleur</RFE_Group_Worker>
-  <RFE_Group_AnyWorker>Tout</RFE_Group_AnyWorker>
-  <RFE_Group_Paused>Travail suspendu</RFE_Group_Paused>
+  <RFE_Group_Worker>Restriction des ouvriers</RFE_Group_Worker>
+  <RFE_Group_AnyWorker>N'importe qui</RFE_Group_AnyWorker>
+  <RFE_Group_Paused>Tâche en pause</RFE_Group_Paused>
   <RFE_Group_Yes>Oui</RFE_Group_Yes>
   <RFE_Group_No>Non</RFE_Group_No>
   <RFE_Group_Style>Style</RFE_Group_Style>
   <RFE_Group_Default>Par défaut</RFE_Group_Default>
-  <RFE_Group_Output>Production</RFE_Group_Output>
-  <RFE_Group_CountStock>Compter le stock</RFE_Group_CountStock>
-  <RFE_Group_ProductQuality>Qualité et condition du produit</RFE_Group_ProductQuality>
-  <RFE_Group_StockPolicy>Politique de stock</RFE_Group_StockPolicy>
-  <RFE_Group_PauseSatisfied>Mettre en pause lorsqu'il est satisfait</RFE_Group_PauseSatisfied>
-  <RFE_Group_ProductRules>Règles de production</RFE_Group_ProductRules>
+  <RFE_Group_Output>Sortie des produits</RFE_Group_Output>
+  <RFE_Group_CountStock>Stockage compté</RFE_Group_CountStock>
+  <RFE_Group_ProductQuality>Qualité et état du produit</RFE_Group_ProductQuality>
+  <RFE_Group_StockPolicy>Règles de stock</RFE_Group_StockPolicy>
+  <RFE_Group_PauseSatisfied>Mettre en pause une fois atteint</RFE_Group_PauseSatisfied>
+  <RFE_Group_ProductRules>Règles du produit</RFE_Group_ProductRules>
   <RFE_Group_Equipped>Équipé</RFE_Group_Equipped>
-  <RFE_Group_Tainted>Tainté</RFE_Group_Tainted>
-  <RFE_Group_AllowedStuff>Matériaux autorisés uniquement</RFE_Group_AllowedStuff>
-  <RFE_Group_Broken>En panne</RFE_Group_Broken>
-  <RFE_Group_JobName>Nom du travail</RFE_Group_JobName>
-  <RFE_Group_MentalBreakChance>Chance d'échec mental</RFE_Group_MentalBreakChance>
-  <RFE_Group_WorkerRules>Restrictions des ouvriers</RFE_Group_WorkerRules>
-  <RFE_Group_Slaves>Esclaves uniquement</RFE_Group_Slaves>
-  <RFE_Group_Mechs>Mécas uniquement</RFE_Group_Mechs>
-  <RFE_Group_NoMechs>Non-mécas uniquement</RFE_Group_NoMechs>
+  <RFE_Group_Tainted>Vêtements de cadavre</RFE_Group_Tainted>
+  <RFE_Group_AllowedStuff>Matériaux autorisés seulement</RFE_Group_AllowedStuff>
+  <RFE_Group_Broken>Endommagé</RFE_Group_Broken>
+  <RFE_Group_JobName>Nom de la tâche</RFE_Group_JobName>
+  <RFE_Group_MentalBreakChance>Risque de crise mentale</RFE_Group_MentalBreakChance>
+  <RFE_Group_WorkerRules>Type d'ouvriers</RFE_Group_WorkerRules>
+  <RFE_Group_Slaves>Esclaves seulement</RFE_Group_Slaves>
+  <RFE_Group_Mechs>Mécas seulement</RFE_Group_Mechs>
+  <RFE_Group_NoMechs>Sans mécas</RFE_Group_NoMechs>
   <RFE_Group_GlobalStyle>Style global</RFE_Group_GlobalStyle>
   <RFE_Group_Variant>Variante graphique</RFE_Group_Variant>
   <RFE_Group_Precept>Précepte</RFE_Group_Precept>
   <RFE_Group_Xenogerm>Xénogerme</RFE_Group_Xenogerm>
-  <RFE_Group_ClearInvalidLinks>Réinitialiser liens invalides</RFE_Group_ClearInvalidLinks>
-  <RFE_Group_InvalidLinks>Résoudre les liens de stockage indisponibles avant d’appliquer.</RFE_Group_InvalidLinks>
-  <RFE_Group_ApplyFailed>Le changement de groupe n’a pas pu être appliqué.</RFE_Group_ApplyFailed>
+  <RFE_Group_ClearInvalidLinks>Réinitialiser les liens de stockage invalides</RFE_Group_ClearInvalidLinks>
+  <RFE_Group_InvalidLinks>Corrigez les liens de stockage indisponibles avant d'appliquer.</RFE_Group_InvalidLinks>
+  <RFE_Group_ApplyFailed>Impossible d'appliquer la modification du groupe.</RFE_Group_ApplyFailed>
 
   <RFE_MachineSettings_Copy>Copier les paramètres</RFE_MachineSettings_Copy>
-  <RFE_MachineSettings_CopyTip>Copie tous les réglages portables. Clic droit pour choisir quels réglages copier.</RFE_MachineSettings_CopyTip>
+  <RFE_MachineSettings_CopyTip>Copie tous les paramètres transférables. Clic droit pour choisir des sections.</RFE_MachineSettings_CopyTip>
   <RFE_MachineSettings_Paste>Coller les paramètres</RFE_MachineSettings_Paste>
-  <RFE_MachineSettings_PasteTip>Applique les réglages copiés aux machines sélectionnées. Clic droit pour choisir sections ou ajouter des tâches.</RFE_MachineSettings_PasteTip>
+  <RFE_MachineSettings_PasteTip>Applique les paramètres copiés aux machines sélectionnées. Clic droit pour choisir des sections ou ajouter des tâches.</RFE_MachineSettings_PasteTip>
   <RFE_MachineSettings_Group>Groupe de tâches</RFE_MachineSettings_Group>
   <RFE_MachineSettings_GroupTip>Gérer une file de tâches partagée pour les machines du même type.</RFE_MachineSettings_GroupTip>
   <RFE_MachineSettings_GroupName>{0} ({1})</RFE_MachineSettings_GroupName>
   <RFE_MachineSettings_Buffer>Presse-papiers : {0} — {1}</RFE_MachineSettings_Buffer>
-  <RFE_MachineSettings_Empty>Aucun réglage de machine n'a été copié.</RFE_MachineSettings_Empty>
+  <RFE_MachineSettings_Empty>Aucun paramètre de machine n'a encore été copié.</RFE_MachineSettings_Empty>
   <RFE_MachineSettings_Advanced>Choisir les paramètres…</RFE_MachineSettings_Advanced>
-  <RFE_MachineSettings_Only>Uniquement : {0}</RFE_MachineSettings_Only>
-  <RFE_MachineSettings_NoSettings>La source sélectionnée ne possède pas cette section.</RFE_MachineSettings_NoSettings>
+  <RFE_MachineSettings_Only>Seulement : {0}</RFE_MachineSettings_Only>
+  <RFE_MachineSettings_NoSettings>La source choisie ne contient pas cette section.</RFE_MachineSettings_NoSettings>
   <RFE_MachineSettings_Manage>Gérer le groupe…</RFE_MachineSettings_Manage>
-  <RFE_MachineSettings_Copied>Réglages copiés depuis {0}.</RFE_MachineSettings_Copied>
-  <RFE_MachineSettings_Pasted>Réglages appliqués à {0} machines. Paramètres ou tâches incompatibles ignorés : {1}.</RFE_MachineSettings_Pasted>
+  <RFE_MachineSettings_Copied>Paramètres copiés depuis {0}.</RFE_MachineSettings_Copied>
+  <RFE_MachineSettings_Pasted>Paramètres appliqués à {0} machines. Paramètres ou tâches incompatibles ignorés : {1}.</RFE_MachineSettings_Pasted>
   <RFE_MachineSettings_NoTargets>Aucune machine compatible n'est sélectionnée.</RFE_MachineSettings_NoTargets>
-  <RFE_MachineSettings_ConfirmPaste>Appliquer les réglages copiés compatibles aux {0} machines sélectionnées ? Cela peut remplacer les tâches existantes pour l'ensemble de leurs groupes. Les réglages et recettes indisponibles seront ignorés.</RFE_MachineSettings_ConfirmPaste>
+  <RFE_MachineSettings_ConfirmPaste>Appliquer les paramètres pris en charge aux {0} machines sélectionnées ? Cela peut remplacer les tâches de groupes entiers. Les paramètres et recettes non pris en charge seront ignorés.</RFE_MachineSettings_ConfirmPaste>
   <RFE_MachineSettings_Bills>File des tâches</RFE_MachineSettings_Bills>
-  <RFE_MachineSettings_Production>Production et énergie</RFE_MachineSettings_Production>
+  <RFE_MachineSettings_Production>Production et électricité</RFE_MachineSettings_Production>
   <RFE_MachineSettings_Filters>Filtres de stockage et de ramassage</RFE_MachineSettings_Filters>
-  <RFE_MachineSettings_Routing>Routage d'entrée/sortie</RFE_MachineSettings_Routing>
-  <RFE_MachineSettings_Links>Zones et liaisons de stockage</RFE_MachineSettings_Links>
-  <RFE_MachineSettings_Specialized>Réglages spécifiques à l'appareil</RFE_MachineSettings_Specialized>
+  <RFE_MachineSettings_Routing>Entrée et sortie</RFE_MachineSettings_Routing>
+  <RFE_MachineSettings_Links>Zones et liens de stockage</RFE_MachineSettings_Links>
+  <RFE_MachineSettings_Specialized>Paramètres propres à l'appareil</RFE_MachineSettings_Specialized>
   <RFE_MachineSettings_Display>Apparence et signaux</RFE_MachineSettings_Display>
   <RFE_MachineSettings_Append>Ajouter les tâches à la file existante</RFE_MachineSettings_Append>
   <RFE_MachineSettings_All>Tout sélectionner</RFE_MachineSettings_All>
-  <RFE_MachineSettings_None>Effacer la sélection</RFE_MachineSettings_None>
+  <RFE_MachineSettings_None>Désélectionner</RFE_MachineSettings_None>
   <RFE_MachineSettings_NewGroup>Nouveau groupe</RFE_MachineSettings_NewGroup>
-  <RFE_MachineSettings_SelectedCount>Machines non regroupées sélectionnées : {0}</RFE_MachineSettings_SelectedCount>
+  <RFE_MachineSettings_SelectedCount>Machines sans groupe sélectionnées : {0}</RFE_MachineSettings_SelectedCount>
   <RFE_MachineSettings_JoinNearby>Rejoindre le groupe</RFE_MachineSettings_JoinNearby>
-  <RFE_MachineSettings_NearbyTip>Cette machine est à côté d'un groupe compatible. Choisissez un groupe pour l'y joindre manuellement.</RFE_MachineSettings_NearbyTip>
+  <RFE_MachineSettings_NearbyTip>Cette machine est à côté d'un groupe compatible. Choisissez un groupe pour la rattacher.</RFE_MachineSettings_NearbyTip>
   <RFE_MachineSettings_NearbyGroups>Groupes adjacents</RFE_MachineSettings_NearbyGroups>
   <RFE_MachineSettings_JoinGroup>Rejoindre {0} ({1})</RFE_MachineSettings_JoinGroup>
   <RFE_MachineSettings_Create>Créer le groupe</RFE_MachineSettings_Create>
-  <RFE_MachineSettings_Members>Membres : {0}</RFE_MachineSettings_Members>
+  <RFE_MachineSettings_Members>Membres : {0}</RFE_MachineSettings_Members>
   <RFE_MachineSettings_Rename>Renommer le groupe</RFE_MachineSettings_Rename>
-  <RFE_MachineSettings_InvalidName>Entrez un nom de groupe unique, maximum 30 caractères.</RFE_MachineSettings_InvalidName>
-  <RFE_MachineSettings_PauseGroup>Suspendre les nouveaux travaux pour tout le groupe</RFE_MachineSettings_PauseGroup>
+  <RFE_MachineSettings_InvalidName>Entrez un nom de groupe unique de 30 caractères au maximum.</RFE_MachineSettings_InvalidName>
+  <RFE_MachineSettings_PauseGroup>Suspendre les nouvelles tâches de tout le groupe</RFE_MachineSettings_PauseGroup>
   <RFE_MachineSettings_Working>En cours</RFE_MachineSettings_Working>
   <RFE_MachineSettings_Waiting>En attente</RFE_MachineSettings_Waiting>
-  <RFE_MachineSettings_Off>Désactivé(e)</RFE_MachineSettings_Off>
+  <RFE_MachineSettings_Off>Éteint</RFE_MachineSettings_Off>
   <RFE_MachineSettings_Uninstalled>Désinstallé</RFE_MachineSettings_Uninstalled>
-  <RFE_MachineSettings_Shared>Partager le nombre de répétitions entre les machines du groupe</RFE_MachineSettings_Shared>
-  <RFE_MachineSettings_Individual>Chaque machine a son propre compteur de répétitions</RFE_MachineSettings_Individual>
-  <RFE_MachineSettings_SharedTip>Activé : toutes les machines complètent une commande totale unique. Désactivé : chaque machine complète le nombre spécifié indépendamment. Les niveaux de stock cibles restent partagés.</RFE_MachineSettings_SharedTip>
-  <RFE_MachineSettings_ConfirmShared>Utiliser les répétitions restantes de la machine sélectionnée comme ordre total du groupe ?</RFE_MachineSettings_ConfirmShared>
-  <RFE_MachineSettings_ConfirmIndividual>Attribuer à chaque membre son propre compteur de répétitions, initialisé au reste actuel du groupe ?</RFE_MachineSettings_ConfirmIndividual>
+  <RFE_MachineSettings_Shared>Nombre de répétitions commun</RFE_MachineSettings_Shared>
+  <RFE_MachineSettings_Individual>Chaque machine a son propre compteur</RFE_MachineSettings_Individual>
+  <RFE_MachineSettings_SharedTip>Activé : toutes les machines exécutent ensemble une seule commande. Désactivé : chaque machine exécute elle-même le nombre indiqué. Les objectifs de stock restent toujours communs.</RFE_MachineSettings_SharedTip>
+  <RFE_MachineSettings_ConfirmShared>Utiliser les répétitions restantes de la machine sélectionnée comme quantité commune du groupe ?</RFE_MachineSettings_ConfirmShared>
+  <RFE_MachineSettings_ConfirmIndividual>Donner à chaque machine son propre compteur avec la quantité restante du groupe ?</RFE_MachineSettings_ConfirmIndividual>
   <RFE_MachineSettings_SelectMembers>Sélectionner tous les membres</RFE_MachineSettings_SelectMembers>
   <RFE_MachineSettings_JoinSelected>Ajouter les machines sélectionnées</RFE_MachineSettings_JoinSelected>
-  <RFE_MachineSettings_ConfirmJoin>Remplacer la file d’ordres des machines jointes par celle de ce groupe ? Les cycles actuels se termineront.</RFE_MachineSettings_ConfirmJoin>
-  <RFE_MachineSettings_Leave>Quitter le groupe (machines sélectionnées)</RFE_MachineSettings_Leave>
+  <RFE_MachineSettings_ConfirmJoin>Remplacer les files des machines ajoutées par celle de ce groupe ? Les cycles en cours se termineront.</RFE_MachineSettings_ConfirmJoin>
+  <RFE_MachineSettings_Leave>Retirer du groupe les machines sélectionnées</RFE_MachineSettings_Leave>
   <RFE_MachineSettings_Dissolve>Dissoudre le groupe</RFE_MachineSettings_Dissolve>
-  <RFE_MachineSettings_ConfirmDissolve>Dissoudre le groupe et conserver la configuration actuelle des ordres ? Les commandes finies partagées seront suspendues afin que chaque machine puisse recevoir son propre quota.</RFE_MachineSettings_ConfirmDissolve>
-  <RFE_MachineSettings_JoinExisting>Rejoindre un groupe existant</RFE_MachineSettings_JoinExisting>
-  <RFE_MachineSettings_RecipeUnavailable>Cette machine ne peut pas actuellement exécuter cette commande de groupe. Elle reprendra lorsque la recette sera disponible.</RFE_MachineSettings_RecipeUnavailable>
+  <RFE_MachineSettings_ConfirmDissolve>Dissoudre le groupe et garder les tâches actuelles ? Les tâches communes à nombre limité seront suspendues jusqu'à ce que vous fixiez des quantités individuelles.</RFE_MachineSettings_ConfirmDissolve>
+  <RFE_MachineSettings_JoinExisting>Ajouter à un groupe existant</RFE_MachineSettings_JoinExisting>
+  <RFE_MachineSettings_RecipeUnavailable>Cette machine ne peut pas exécuter la tâche du groupe pour l'instant. Elle reprendra dès que la recette sera disponible.</RFE_MachineSettings_RecipeUnavailable>
 
-  <RFE.Signal.Callout>Icône d’avertissement supplémentaire</RFE.Signal.Callout>
-  <RFE.Signal.CalloutDesc>Afficher une icône au-dessus de cet appareil en plus de son voyant d’avertissement intégré.</RFE.Signal.CalloutDesc>
+  <RFE.Signal.Callout>Icône d'avertissement supplémentaire</RFE.Signal.Callout>
+  <RFE.Signal.CalloutDesc>Affiche une icône au-dessus de cet appareil en plus de son voyant intégré.</RFE.Signal.CalloutDesc>
   <RFE.Signal.Settings>Avertissements</RFE.Signal.Settings>
-  <RFE.Signal.SettingsDesc>Choisissez comment chaque type de problème est indiqué pour cet appareil.</RFE.Signal.SettingsDesc>
+  <RFE.Signal.SettingsDesc>Choisissez comment chaque problème est signalé sur cet appareil.</RFE.Signal.SettingsDesc>
   <RFE.Signal.Show>Afficher les avertissements</RFE.Signal.Show>
   <RFE.Signal.Inherited>Par défaut ({0})</RFE.Signal.Inherited>
   <RFE.Signal.Restore>Restaurer les valeurs par défaut</RFE.Signal.Restore>
   <RFE.Signal.Matrix>Avertissements des appareils</RFE.Signal.Matrix>
-  <RFE.Signal.MatrixDesc>Cliquez sur une cellule pour changer le mode par défaut de ce groupe d’appareils. Les paramètres individuels ont la priorité.</RFE.Signal.MatrixDesc>
+  <RFE.Signal.MatrixDesc>Cliquez sur une case pour changer le mode par défaut de ce groupe d'appareils. Les réglages individuels sont prioritaires.</RFE.Signal.MatrixDesc>
   <RFE.Signal.Device>Appareil</RFE.Signal.Device>
   <RFE.Signal.Other>Autres problèmes</RFE.Signal.Other>
-  <RFE.Signal.Mode.Off>Désactivé(e)</RFE.Signal.Mode.Off>
-  <RFE.Signal.Mode.Steady>Stable</RFE.Signal.Mode.Steady>
-  <RFE.Signal.Mode.Pulse>Pulsé</RFE.Signal.Mode.Pulse>
-  <RFE.Signal.Name.Ingredients>Pas d’ingrédients</RFE.Signal.Name.Ingredients>
+  <RFE.Signal.Mode.Off>Aucun</RFE.Signal.Mode.Off>
+  <RFE.Signal.Mode.Steady>Fixe</RFE.Signal.Mode.Steady>
+  <RFE.Signal.Mode.Pulse>Clignotant</RFE.Signal.Mode.Pulse>
+  <RFE.Signal.Name.Ingredients>Pas d'ingrédients</RFE.Signal.Name.Ingredients>
   <RFE.Signal.Name.Output>Sortie bloquée</RFE.Signal.Name.Output>
   <RFE.Signal.Name.Full>Tampon plein</RFE.Signal.Name.Full>
-  <RFE.Signal.Name.Fuel>Pas de carburant</RFE.Signal.Name.Fuel>
-  <RFE.Signal.Name.Supply>Pas de carburant ou d’ammunition</RFE.Signal.Name.Supply>
+  <RFE.Signal.Name.Fuel>Pas de combustible</RFE.Signal.Name.Fuel>
+  <RFE.Signal.Name.Supply>Pas de combustible ni de munitions</RFE.Signal.Name.Supply>
   <RFE.Signal.Name.Seeds>Pas de graines</RFE.Signal.Name.Seeds>
   <RFE.Signal.Name.Modules>Pas de modules de drone</RFE.Signal.Name.Modules>
   <RFE.Signal.Name.Bench>Établi indisponible</RFE.Signal.Name.Bench>
   <RFE.Signal.Name.Skill>Compétence insuffisante</RFE.Signal.Name.Skill>
-  <RFE.Signal.Name.Link>Stockage indisponible</RFE.Signal.Name.Link>
-  <RFE.Signal.Group.Assemblers>Assemblers universels, adaptatifs et quantiques</RFE.Signal.Group.Assemblers>
-  <RFE.Signal.Group.Parts>Assemblage de pièces basiques</RFE.Signal.Group.Parts>
-  <RFE.Signal.Group.Kitchens>Cuisines automatiques</RFE.Signal.Group.Kitchens>
-  <RFE.Signal.Group.Grinder>Broyeur à viande</RFE.Signal.Group.Grinder>
-  <RFE.Signal.Group.FoodProcessing>Transformateurs alimentaires et fermenteurs</RFE.Signal.Group.FoodProcessing>
+  <RFE.Signal.Name.Link>Stockage inaccessible</RFE.Signal.Name.Link>
+  <RFE.Signal.Group.Assemblers>Assembleurs universels, adaptatifs et quantiques</RFE.Signal.Group.Assemblers>
+  <RFE.Signal.Group.Parts>Assembleur de pièces de base</RFE.Signal.Group.Parts>
+  <RFE.Signal.Group.Kitchens>Cuiseurs automatiques</RFE.Signal.Group.Kitchens>
+  <RFE.Signal.Group.Grinder>Hachoir à viande</RFE.Signal.Group.Grinder>
+  <RFE.Signal.Group.FoodProcessing>Transformateurs alimentaires et cuves de fermentation</RFE.Signal.Group.FoodProcessing>
   <RFE.Signal.Group.Stone>Tailleur de pierre automatique</RFE.Signal.Group.Stone>
-  <RFE.Signal.Group.Recycling>Recycler et raffinerie métallique</RFE.Signal.Group.Recycling>
-  <RFE.Signal.Group.Art>Machine artistique</RFE.Signal.Group.Art>
-  <RFE.Signal.Group.Furnaces>Fournières, tous niveaux</RFE.Signal.Group.Furnaces>
-  <RFE.Signal.Group.Fish>Ferme piscicole</RFE.Signal.Group.Fish>
-  <RFE.Signal.Group.SalAssemblers>Assemblages S.A.L.</RFE.Signal.Group.SalAssemblers>
+  <RFE.Signal.Group.Recycling>Recycleur et raffinerie de métaux</RFE.Signal.Group.Recycling>
+  <RFE.Signal.Group.Art>Machine d'art</RFE.Signal.Group.Art>
+  <RFE.Signal.Group.Furnaces>Fours, tous niveaux</RFE.Signal.Group.Furnaces>
+  <RFE.Signal.Group.Fish>Fermes piscicoles</RFE.Signal.Group.Fish>
+  <RFE.Signal.Group.SalAssemblers>Assembleurs S.A.L.</RFE.Signal.Group.SalAssemblers>
   <RFE.Signal.Group.SalKitchen>Cuiseur S.A.L.</RFE.Signal.Group.SalKitchen>
-  <RFE.Signal.Group.SalOther>Machines artistiques et minières S.A.L.</RFE.Signal.Group.SalOther>
-  <RFE.Signal.Group.Manual>Table de travail robotisée et tunnel minier</RFE.Signal.Group.Manual>
-  <RFE.Signal.Group.Quarry>Foreuses à hélice et perçage pulsé</RFE.Signal.Group.Quarry>
-  <RFE.Signal.Group.Plasma>Perceuse plasma</RFE.Signal.Group.Plasma>
-  <RFE.Signal.Group.Animal>Abattoirs et récolteurs d'animaux</RFE.Signal.Group.Animal>
+  <RFE.Signal.Group.SalOther>Machines d'art et mineur S.A.L.</RFE.Signal.Group.SalOther>
+  <RFE.Signal.Group.Manual>Établi d'usinage robotisé et puits de mine</RFE.Signal.Group.Manual>
+  <RFE.Signal.Group.Quarry>Foreuses à tarière et à impulsions</RFE.Signal.Group.Quarry>
+  <RFE.Signal.Group.Plasma>Foreuse à plasma</RFE.Signal.Group.Plasma>
+  <RFE.Signal.Group.Animal>Abattoirs et stations animales</RFE.Signal.Group.Animal>
   <RFE.Signal.Group.Nano>Nanocultivateurs</RFE.Signal.Group.Nano>
-  <RFE.Signal.Group.DroneCultivators>Cultivateurs drones</RFE.Signal.Group.DroneCultivators>
+  <RFE.Signal.Group.DroneCultivators>Cultivateurs à drones</RFE.Signal.Group.DroneCultivators>
   <RFE.Signal.Group.Drones>Stations et colonnes de drones</RFE.Signal.Group.Drones>
   <RFE.Signal.Group.Pullers>Bras de transfert, tous types</RFE.Signal.Group.Pullers>
-  <RFE.Signal.Group.Conveyors>Convoyeurs et répartiteurs</RFE.Signal.Group.Conveyors>
-  <RFE.Signal.Group.Growzone>Extracteur Growzone</RFE.Signal.Group.Growzone>
-  <RFE.Signal.Group.HopperSlide>Tonneaux intelligents et descentes</RFE.Signal.Group.HopperSlide>
-  <RFE.Signal.Group.Ports>Ports E/S et pousseurs</RFE.Signal.Group.Ports>
+  <RFE.Signal.Group.Conveyors>Convoyeurs et tables tournantes</RFE.Signal.Group.Conveyors>
+  <RFE.Signal.Group.Growzone>Collecteurs de zone agricole</RFE.Signal.Group.Growzone>
+  <RFE.Signal.Group.HopperSlide>Trémies intelligentes et toboggans</RFE.Signal.Group.HopperSlide>
+  <RFE.Signal.Group.Ports>Ports et poussoirs E/S</RFE.Signal.Group.Ports>
   <RFE.Signal.Group.Fueler>Machine de ravitaillement</RFE.Signal.Group.Fueler>
   <RFE.Signal.Shortage>Pas assez d'ingrédients</RFE.Signal.Shortage>
   <RFE.Signal.Ingredients>Pas assez d'ingrédients utilisables. Vérifiez la zone d'entrée, les filtres et les réservations.</RFE.Signal.Ingredients>
-  <RFE.Signal.Fuel>Aucun carburant adapté disponible.</RFE.Signal.Fuel>
-  <RFE.Signal.Supply>Alimentez le distributeur avec du carburant ou des munitions.</RFE.Signal.Supply>
+  <RFE.Signal.Fuel>Aucun combustible adapté disponible.</RFE.Signal.Fuel>
+  <RFE.Signal.Supply>Fournissez du combustible ou des munitions à la machine de ravitaillement.</RFE.Signal.Supply>
   <RFE.Signal.Seeds>Aucune graine adaptée n'a été trouvée dans la zone d'entrée.</RFE.Signal.Seeds>
   <RFE.Signal.Modules>Aucun module de drone installé.</RFE.Signal.Modules>
-  <RFE.Signal.Bench>Poste de travail indisponible. Vérifiez la connexion, l'alimentation et les réparations.</RFE.Signal.Bench>
-  <RFE.Signal.Skill>Cette commande dépasse le niveau de compétence de la machine.</RFE.Signal.Skill>
-  <RFE.Signal.Link>Stockage indisponible. Vérifiez la connexion du port et l'alimentation de l'unité de stockage.</RFE.Signal.Link>
-  <RFE.Signal.Output>En attente de placer un article. Vérifiez la destination, l'espace libre et les filtres de stockage.</RFE.Signal.Output>
-  <RFE.Signal.Full>Tampon de sortie plein. La production reprendra dès qu'il y aura de l'espace.</RFE.Signal.Full>
-  <RFE.Signal.Need>Requis — {0}</RFE.Signal.Need>
+  <RFE.Signal.Bench>Établi indisponible. Vérifiez la liaison, le courant et l'état.</RFE.Signal.Bench>
+  <RFE.Signal.Skill>Cette tâche demande plus de compétence que n'en a la machine.</RFE.Signal.Skill>
+  <RFE.Signal.Link>Stockage indisponible. Vérifiez la liaison du port et le courant du stockage.</RFE.Signal.Link>
+  <RFE.Signal.Output>Un produit attend sa sortie. Vérifiez la destination, la place libre et les filtres de stockage.</RFE.Signal.Output>
+  <RFE.Signal.Full>Tampon de sortie plein. La production reprendra dès qu'il y aura de la place.</RFE.Signal.Full>
+  <RFE.Signal.Need>Nécessaire — {0}</RFE.Signal.Need>
   <RFE.Signal.Queue>Piles en attente — {0}</RFE.Signal.Queue>
 
   <RFE_OutputMode>Sortie</RFE_OutputMode>
-  <RFE_OutputNormal>normal</RFE_OutputNormal>
+  <RFE_OutputNormal>Normale</RFE_OutputNormal>
   <RFE_OutputKeep>Garder à la sortie</RFE_OutputKeep>
-  <RFE_OutputForbid>Interdire l’usage</RFE_OutputForbid>
-  <RFE_OutputModeTip>La sortie normale permet le transport vers le stockage.\n\nGarder à la sortie laisse les matériaux disponibles pour le travail et les ordres manuels. Il protège tous les articles correspondants sur la cellule de sortie tout en désactivant temporairement leur distribution dans l’ensemble du stockpile.\n\nInterdire l’usage marque les nouveaux objets placés comme interdits.</RFE_OutputModeTip>
+  <RFE_OutputForbid>Interdire</RFE_OutputForbid>
+  <RFE_OutputModeTip>En sortie normale, les colons peuvent ranger les objets.\n\n« Garder à la sortie » laisse les matériaux disponibles pour le travail et les ordres manuels. La protection vaut pour tous les objets correspondants sur la case de sortie tant que ce mode est choisi. La répartition dans toute la zone de stockage est suspendue.\n\n« Interdire » interdit les objets nouvellement sortis.</RFE_OutputModeTip>
 
   <RFE_Output_Button>Sortie</RFE_Output_Button>
-  <RFE_Output_Description>Choisissez la cellule de sortie sur le diagramme ou la carte. Sélectionnez plusieurs machines pour définir une direction ou destination commune.</RFE_Output_Description>
+  <RFE_Output_Description>Choisissez la case de sortie sur le schéma ou sur la carte. Avec plusieurs machines, vous pouvez fixer une direction ou une destination commune.</RFE_Output_Description>
   <RFE_Output_Where>Destination</RFE_Output_Where>
   <RFE_Output_Machines>Machines : {0}</RFE_Output_Machines>
   <RFE_Output_Choose>Choisir la destination ({0})</RFE_Output_Choose>
   <RFE_Output_All>Pour toutes les machines</RFE_Output_All>
-  <RFE_Output_Hint>Vous pouvez aussi sélectionner une cellule sur la carte</RFE_Output_Hint>
+  <RFE_Output_Hint>Vous pouvez aussi choisir une case sur la carte</RFE_Output_Hint>
   <RFE_Output_Back>Retour</RFE_Output_Back>
   <RFE_Output_More>Plus</RFE_Output_More>
   <RFE_Output_Other>Options supplémentaires</RFE_Output_Other>
   <RFE_Output_Conveyor>Vers convoyeur</RFE_Output_Conveyor>
-  <RFE_Output_Own>Utiliser ports locaux</RFE_Output_Own>
-  <RFE_Output_Port>Vers port</RFE_Output_Port>
-  <RFE_Output_Storage>Vers stockage</RFE_Output_Storage>
+  <RFE_Output_Own>Ports propres à chacune</RFE_Output_Own>
+  <RFE_Output_Port>Vers le port</RFE_Output_Port>
+  <RFE_Output_Storage>Vers le stockage</RFE_Output_Storage>
   <RFE_Output_Ground>Au sol</RFE_Output_Ground>
   <RFE_Output_Via>Vers « {0} »</RFE_Output_Via>
-  <RFE_Output_Quoted>“{0}”</RFE_Output_Quoted>
-  <RFE_Output_WrongWay>Ce port ne distribue que des objets</RFE_Output_WrongWay>
+  <RFE_Output_Quoted>« {0} »</RFE_Output_Quoted>
+  <RFE_Output_WrongWay>Ce port ne fait que sortir des objets</RFE_Output_WrongWay>
   <RFE_Output_Offline>Port hors ligne ou stockage indisponible</RFE_Output_Offline>
-  <RFE_Output_Blocked>Choisissez une autre cellule. Celle-ci est indisponible.</RFE_Output_Blocked>
-  <RFE_Output_Shared>Cellule partagée. Choisissez une direction sur le diagramme.</RFE_Output_Shared>
-  <RFE_Output_PickCell>Cliquez sur cette cellule pour choisir entre deux destinations.</RFE_Output_PickCell>
-  <RFE_Output_PickAction>Survolez un bouton pour prévisualiser le résultat</RFE_Output_PickAction>
-  <RFE_Output_Changed>Les options de sortie ont changé. Rouvrez le sélecteur de sortie.</RFE_Output_Changed>
-  <RFE_Output_Count>{0} de {1}</RFE_Output_Count>
-  <RFE_Output_Apply>Appliquer à {0} de {1}</RFE_Output_Apply>
-  <RFE_Output_Review>Examiner les destinations</RFE_Output_Review>
-  <RFE_Output_Manual>Choisir ports manuellement</RFE_Output_Manual>
+  <RFE_Output_Blocked>Choisissez une autre case. Celle-ci n'est pas disponible pour toutes les machines.</RFE_Output_Blocked>
+  <RFE_Output_Shared>Case commune. Choisissez une direction sur le schéma.</RFE_Output_Shared>
+  <RFE_Output_PickCell>Deux destinations. Cliquez sur la case pour choisir.</RFE_Output_PickCell>
+  <RFE_Output_PickAction>Survolez un bouton pour voir l'aperçu</RFE_Output_PickAction>
+  <RFE_Output_Changed>Les options de sortie ont changé. Rouvrez le sélecteur.</RFE_Output_Changed>
+  <RFE_Output_Count>{0} sur {1}</RFE_Output_Count>
+  <RFE_Output_Apply>Appliquer à {0} sur {1}</RFE_Output_Apply>
+  <RFE_Output_Review>Vérifier les destinations</RFE_Output_Review>
+  <RFE_Output_Manual>Choisir les ports à la main</RFE_Output_Manual>
   <RFE_Output_Machine>Machine {0}</RFE_Output_Machine>
-  <RFE_Output_Skip>Pas de changement</RFE_Output_Skip>
-  <RFE_Output_SidesLink>Avant, arrière ou côté</RFE_Output_SidesLink>
-  <RFE_Output_Sides>Quel côté de chaque machine ?</RFE_Output_Sides>
-  <RFE_Output_RelativeHint>La flèche indique l’avant de la machine</RFE_Output_RelativeHint>
-  <RFE_Output_Front>Avant</RFE_Output_Front>
-  <RFE_Output_Rear>Arrière</RFE_Output_Rear>
+  <RFE_Output_Skip>Aucun changement</RFE_Output_Skip>
+  <RFE_Output_SidesLink>Devant, derrière ou sur le côté</RFE_Output_SidesLink>
+  <RFE_Output_Sides>De quel côté de chaque machine ?</RFE_Output_Sides>
+  <RFE_Output_RelativeHint>La flèche indique l'avant de la machine</RFE_Output_RelativeHint>
+  <RFE_Output_Front>Devant</RFE_Output_Front>
+  <RFE_Output_Rear>Derrière</RFE_Output_Rear>
   <RFE_Output_Left>Gauche</RFE_Output_Left>
   <RFE_Output_Right>Droite</RFE_Output_Right>
 
-  <RFE.Pickup.Stack.Count>{0} va ramasser {1} de cette pile.</RFE.Pickup.Stack.Count>
-  <RFE.Pickup.Stack.Some>{0} prendra ce dont il a besoin de cette pile.</RFE.Pickup.Stack.Some>
-  <RFE.Pickup.Stack.Whole>{0} va ramasser toute la pile.</RFE.Pickup.Stack.Whole>
-  <RFE.Pickup.Stack.Single>{0} va ramasser cet article.</RFE.Pickup.Stack.Single>
-  <RFE.Pickup.Stack.InUse>{0} utilise cet article.</RFE.Pickup.Stack.InUse>
-  <RFE.Pickup.Stack.Unknown>Certains articles seront bientôt récupérés.</RFE.Pickup.Stack.Unknown>
-  <RFE.Pickup.Wait.Count>En attente que {0} ramasse {1}.</RFE.Pickup.Wait.Count>
-  <RFE.Pickup.Wait.Some>En attente que {0} prenne ce dont il a besoin.</RFE.Pickup.Wait.Some>
-  <RFE.Pickup.Wait.Whole>En attente que {0} ramasse la pile.</RFE.Pickup.Wait.Whole>
-  <RFE.Pickup.Wait.Single>En attente que {0} ramasse l'article.</RFE.Pickup.Wait.Single>
-  <RFE.Pickup.Wait.InUse>En attente que {0} termine.</RFE.Pickup.Wait.InUse>
-  <RFE.Pickup.Wait.Unknown>En attente de la récupération des articles.</RFE.Pickup.Wait.Unknown>
+  <RFE.Pickup.Stack.Count>{0} va prendre {1} dans cette pile.</RFE.Pickup.Stack.Count>
+  <RFE.Pickup.Stack.Some>{0} va prendre le nécessaire dans cette pile.</RFE.Pickup.Stack.Some>
+  <RFE.Pickup.Stack.Whole>{0} va prendre toute la pile.</RFE.Pickup.Stack.Whole>
+  <RFE.Pickup.Stack.Single>{0} va prendre cet objet.</RFE.Pickup.Stack.Single>
+  <RFE.Pickup.Stack.InUse>{0} utilise cet objet.</RFE.Pickup.Stack.InUse>
+  <RFE.Pickup.Stack.Unknown>Des objets seront bientôt pris ici.</RFE.Pickup.Stack.Unknown>
+  <RFE.Pickup.Wait.Count>Attend que {0} prenne {1}.</RFE.Pickup.Wait.Count>
+  <RFE.Pickup.Wait.Some>Attend que {0} prenne le nécessaire.</RFE.Pickup.Wait.Some>
+  <RFE.Pickup.Wait.Whole>Attend que {0} prenne la pile.</RFE.Pickup.Wait.Whole>
+  <RFE.Pickup.Wait.Single>Attend que {0} prenne l'objet.</RFE.Pickup.Wait.Single>
+  <RFE.Pickup.Wait.InUse>Attend que {0} ait fini.</RFE.Pickup.Wait.InUse>
+  <RFE.Pickup.Wait.Unknown>Attend que les objets soient pris.</RFE.Pickup.Wait.Unknown>
 </LanguageData>

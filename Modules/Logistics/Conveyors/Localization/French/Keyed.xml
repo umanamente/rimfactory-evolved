@@ -1,71 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Définir le nombre maximal d'articles/piles </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
-  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Le traitement s'arrête lorsque le compte atteint la limite. Vous pouvez sélectionner une zone pour le comptage. Assurez‑vous que la sortie peut y être placée.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
-  <PRF_DropFromConveyorDesc>Déposer l'article transporté sur le sol à proximité, y compris depuis les convoyeurs souterrains.</PRF_DropFromConveyorDesc>
-  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Les répartiteurs doivent avoir un lien de sortie actif !</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Fixe le nombre maximal d'objets ou de piles.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Le traitement s'arrête quand la limite est atteinte. Vous pouvez choisir une zone de comptage. Vérifiez que la machine peut y déposer ses produits.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF_DropFromConveyorDesc>Dépose au sol à proximité l'objet transporté, y compris depuis un convoyeur souterrain.</PRF_DropFromConveyorDesc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Une table tournante doit garder au moins une sortie ouverte !</PRF.Conveyor.Splitter.MustHaveActiveOutput>
   <PRF.Conveyor.IsEndOfLineSetting>Convoyeur de maintien</PRF.Conveyor.IsEndOfLineSetting>
-  <PRF.Conveyor.IsEndOfLineSetting.Desc>Est‑ce que ce convoyeur est la fin de sa ligne ou décharge dans un assembleur ? Si coché, il retiendra les objets jusqu’à ce qu’ils soient pris. Si décoché, il enverra les objets vers le prochain convoyeur ou les déposera sur le sol (si espace).</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Ce convoyeur est-il en bout de ligne ou alimente-t-il un assembleur ? Si activé, il garde les objets jusqu'à ce que quelqu'un les prenne. Sinon, il les passe au convoyeur suivant ou les dépose au sol s'il y a de la place.</PRF.Conveyor.IsEndOfLineSetting.Desc>
   <PRF.Conveyor.IsAtEndOfLine>Fin de ligne du convoyeur</PRF.Conveyor.IsAtEndOfLine>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>Très haute</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>Haute</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>Normale</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>Basse</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filtre</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Définir le filtre d’objets pour cette direction de sortie.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Réglez le filtre de cette direction de sortie.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Déconnecté)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
-  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Sélectionner copie depuis</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
-  <PRF_Conveyor_Simple_I_HelpText>Les convoyeurs envoient les articles le long de leur trajectoire. Ils se connectent automatiquement aux autres convoyeurs, y compris ceux orientés différemment, sauf s'ils font face l'un à l'autre. Vous pouvez diviser les piles ou filtrer sélectivement les articles vers d'autres convoyeurs grâce aux répartiteurs (à condition que le convoyeur et le répartiteur soient tous deux au-dessus ou en dessous du sol). Relier des convoyeurs au-dessus et en dessous nécessite une entrée ou sortie souterraine, mais les extracteurs n'en ont pas besoin quel que soit leur emplacement.\n\nLes convoyeurs ne sont pas sophistiqués : ils poussent les objets dans tout espace vide devant eux, y compris les conteneurs de stockage et les zones de stockage. Si vous voulez placer des articles dans l'ensemble de la destination ciblée, envisagez d'activer « Peut sortir vers toute zone de stockage » dans les paramètres du convoyeur. Ils ne respectent pas non plus les filtres ; cette fonction nécessite l'utilisation d'extracteurs.\n\nVous pouvez définir n'importe quel segment comme « convoyeur final » dans les paramètres pour faire arrêter l'article afin qu'il soit utilisé par un assembleur, sans nécessiter de plateau ou de chariot.</PRF_Conveyor_Simple_I_HelpText>
-  <PRF_Conveyor_Wall_I_HelpText>Les convoyeurs muraux fonctionnent de la même manière que les convoyeurs standards mais gardent les pièces isolées les unes des autres. Ils fonctionnent avec tous les types d'extracteurs et se lient sans problème aux convoyeurs standards. Vous pouvez diriger leur sortie vers le stockage sans utiliser d'extracteur.</PRF_Conveyor_Wall_I_HelpText>
-  <PRF_Conveyor_UG_I_HelpText>Les convoyeurs souterrains peuvent passer sous les machines et les murs sans problème. Cependant, ils n'interagissent pas avec les convoyeurs standards à moins d'être reliés par des entrées et sorties souterraines. Les convoyeurs souterrains nécessitent également un extracteur ou une sortie souterraine pour récupérer les articles. Gardez à l'esprit que les répartiteurs doivent correspondre : les convoyeurs au-dessus utilisent des répartiteurs au-dessus, tandis que ceux en dessous utilisent des répartiteurs souterrains.</PRF_Conveyor_UG_I_HelpText>
-  <PRF_Conveyor_Connector_To_UG_HelpText>Entrée souterraine : nécessaire pour fusionner les convoyeurs standards avec les convoyeurs souterrains, mais pas requis pour démarrer une longueur de convoyeur souterrain. En d'autres termes, vous pouvez relier directement un extracteur au sol à un convoyeur souterrain standard afin de le faire descendre.</PRF_Conveyor_Connector_To_UG_HelpText>
-  <PRF_Conveyor_Connector_To_Floor_HelpText>Sortie souterraine : requise par les convoyeurs souterrains pour sortir ou interagir avec le stockage, les zones de stockage et les convoyeurs en surface. Sans sortie, un convoyeur souterrain non terminé transportera les articles jusqu'à ce qu'un extracteur les tire ou qu'une autre section du convoyeur souterrain soit ajoutée.</PRF_Conveyor_Connector_To_Floor_HelpText>
-  <PRF_Conveyor_Splitter_I_HelpText>Définissez les directions de sortie, les priorités et les filtres d'article dans Route. La table tournante choisit la sortie disponible ayant la priorité la plus élevée et alterne entre les sorties d'égal priorité.</PRF_Conveyor_Splitter_I_HelpText>
-  <RFE_Belt_Start>Maintenez le bouton gauche et faites glisser pour poser un convoyeur.</RFE_Belt_Start>
-  <RFE_Belt_Turn>Tournez cette section pour diriger les articles vers cette direction.</RFE_Belt_Turn>
-  <RFE_Belt_Clash>Tournez cette section. Les deux convoyeurs se feront face et ne pourront pas transférer d’articles entre eux.</RFE_Belt_Clash>
-  <RFE_Belt_Drag>Maintenez le bouton gauche et faites glisser pour étendre le convoyeur. Tracez en arrière pour raccourcir. Relâchez pour placer les plans, ou appuyez sur Esc pour annuler.</RFE_Belt_Drag>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Copier le filtre de…</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF_Conveyor_Simple_I_HelpText>Les convoyeurs déplacent les objets le long de leur parcours. Ils se relient automatiquement aux autres convoyeurs, même dans une autre direction, mais pas à ceux qui arrivent en face. Les tables tournantes permettent de répartir les piles ou de trier les objets, à condition que le convoyeur et la table soient tous deux en surface ou tous deux souterrains. Pour relier la surface au souterrain, il faut une entrée ou une sortie de convoyeur souterrain. Les bras de transfert s'en passent.\n\nLes convoyeurs sont simples d'esprit. Ils poussent les objets sur toute case libre devant eux, y compris dans les stockages et les zones de stockage. Pour qu'un convoyeur remplisse toute la zone, activez « Utiliser toute la zone de stockage » dans ses paramètres.\n\nChaque section peut être réglée en « Convoyeur de maintien ». Les objets y restent et un assembleur peut les prendre, sans étagère ni trémie.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>Les convoyeurs muraux fonctionnent comme les convoyeurs ordinaires, mais gardent les pièces isolées. Ils acceptent tous les bras de transfert et se relient aux convoyeurs ordinaires. Ils peuvent déposer directement dans un stockage, sans bras de transfert.</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_UG_I_HelpText>Les convoyeurs souterrains passent sous les machines et les murs. Ils ne se relient aux convoyeurs ordinaires que par des entrées et sorties souterraines. Pour remonter les objets, il faut un bras de transfert ou une sortie souterraine. Les tables tournantes doivent aussi correspondre : en surface pour la surface, souterraines pour le souterrain.</PRF_Conveyor_UG_I_HelpText>
+  <PRF_Conveyor_Connector_To_UG_HelpText>Entrée souterraine : nécessaire pour relier les convoyeurs ordinaires aux convoyeurs souterrains. Un convoyeur souterrain peut aussi commencer sans elle : un bras de transfert peut y déposer des objets directement.</PRF_Conveyor_Connector_To_UG_HelpText>
+  <PRF_Conveyor_Connector_To_Floor_HelpText>Sortie souterraine : relie les convoyeurs souterrains aux stockages, aux zones de stockage et aux convoyeurs de surface. Sans sortie, les objets restent sur le convoyeur souterrain jusqu'à ce qu'un bras de transfert les prenne ou qu'une autre section soit construite.</PRF_Conveyor_Connector_To_Floor_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>Sous « Itinéraire », réglez les directions de sortie, les priorités et les filtres. La table tournante choisit la sortie disponible de plus haute priorité et alterne entre les sorties de même priorité.</PRF_Conveyor_Splitter_I_HelpText>
+  <RFE_Belt_Start>Maintenez le clic gauche et faites glisser pour poser un convoyeur.</RFE_Belt_Start>
+  <RFE_Belt_Turn>Tourne cette section pour qu'elle transporte les objets dans cette direction.</RFE_Belt_Turn>
+  <RFE_Belt_Clash>Tourne cette section. Les convoyeurs iront alors l'un contre l'autre et ne pourront rien transmettre.</RFE_Belt_Clash>
+  <RFE_Belt_Drag>Maintenez le clic gauche sur le « + » et faites glisser pour prolonger le convoyeur. Revenez en arrière pour le raccourcir. Relâchez pour poser les plans, Échap pour annuler.</RFE_Belt_Drag>
   <RFE_Belt_Count>Sections de convoyeur ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Chemin bloqué. Revenez à la dernière case valide.</RFE_Belt_Blocked>
-  <RFE_Belt_Undo>Annuler parcours</RFE_Belt_Undo>
-  <RFE_Belt_UndoTip>Annulez tous les plans {0} du dernier glissement (Ctrl+Z).</RFE_Belt_UndoTip>
+  <RFE_Belt_Blocked>Chemin bloqué. Revenez à la dernière case libre.</RFE_Belt_Blocked>
+  <RFE_Belt_Undo>Annuler le tracé</RFE_Belt_Undo>
+  <RFE_Belt_UndoTip>Annuler les {0} plans du dernier tracé (Ctrl+Z).</RFE_Belt_UndoTip>
 
-  <RFE_SplitterRoute_Title>Voie</RFE_SplitterRoute_Title>
-  <RFE_SplitterRoute_MixedTitle>Plateaux</RFE_SplitterRoute_MixedTitle>
-  <RFE_SplitterRoute_Tip>Définir les directions de sortie, priorités et filtres d'articles pour un ou plusieurs plateaux de convoyeur.</RFE_SplitterRoute_Tip>
-  <RFE_SplitterRoute_Scope>Éditer</RFE_SplitterRoute_Scope>
-  <RFE_SplitterRoute_All>Tous sélectionnés</RFE_SplitterRoute_All>
-  <RFE_SplitterRoute_SelectedCount>{0} sélectionné(s)</RFE_SplitterRoute_SelectedCount>
+  <RFE_SplitterRoute_Title>Itinéraire</RFE_SplitterRoute_Title>
+  <RFE_SplitterRoute_MixedTitle>Tables tournantes</RFE_SplitterRoute_MixedTitle>
+  <RFE_SplitterRoute_Tip>Réglez les directions, les priorités et les filtres d'une ou plusieurs tables tournantes.</RFE_SplitterRoute_Tip>
+  <RFE_SplitterRoute_Scope>Modifier</RFE_SplitterRoute_Scope>
+  <RFE_SplitterRoute_All>Toutes les sélectionnées</RFE_SplitterRoute_All>
+  <RFE_SplitterRoute_SelectedCount>Sélection : {0}</RFE_SplitterRoute_SelectedCount>
   <RFE_SplitterRoute_Input>Entrée</RFE_SplitterRoute_Input>
   <RFE_SplitterRoute_Output>Sortie</RFE_SplitterRoute_Output>
-  <RFE_SplitterRoute_Open>Ouvert</RFE_SplitterRoute_Open>
-  <RFE_SplitterRoute_Closed>Fermé</RFE_SplitterRoute_Closed>
+  <RFE_SplitterRoute_Open>Ouverte</RFE_SplitterRoute_Open>
+  <RFE_SplitterRoute_Closed>Fermée</RFE_SplitterRoute_Closed>
   <RFE_SplitterRoute_OpenAction>Ouvrir</RFE_SplitterRoute_OpenAction>
   <RFE_SplitterRoute_CloseAction>Fermer</RFE_SplitterRoute_CloseAction>
-  <RFE_SplitterRoute_Unavailable>Pas de voie</RFE_SplitterRoute_Unavailable>
+  <RFE_SplitterRoute_Unavailable>Pas d'itinéraire</RFE_SplitterRoute_Unavailable>
   <RFE_SplitterRoute_Floor>Sol</RFE_SplitterRoute_Floor>
   <RFE_SplitterRoute_AutomaticInput>Entrée automatique</RFE_SplitterRoute_AutomaticInput>
-  <RFE_SplitterRoute_NoEditable>Aucune sortie modifiable sur ce côté.</RFE_SplitterRoute_NoEditable>
-  <RFE_SplitterRoute_OpenCount>{0} de {1} ouverts</RFE_SplitterRoute_OpenCount>
+  <RFE_SplitterRoute_NoEditable>Aucune sortie réglable de ce côté.</RFE_SplitterRoute_NoEditable>
+  <RFE_SplitterRoute_OpenCount>{0} sur {1} ouvertes</RFE_SplitterRoute_OpenCount>
   <RFE_SplitterRoute_Priority>Priorité</RFE_SplitterRoute_Priority>
-  <RFE_SplitterRoute_Filter>Filtre d'articles</RFE_SplitterRoute_Filter>
-  <RFE_SplitterRoute_AllItems>Tous les articles · Éditer</RFE_SplitterRoute_AllItems>
-  <RFE_SplitterRoute_MixedFilters>Filtres différents · Éditer</RFE_SplitterRoute_MixedFilters>
-  <RFE_SplitterRoute_AllowedDefs>{0} types autorisés · Éditer</RFE_SplitterRoute_AllowedDefs>
-  <RFE_SplitterRoute_Copy>Copier le filtre depuis un stockage…</RFE_SplitterRoute_Copy>
-  <RFE_SplitterRoute_MouseTip>Clic gauche — sélectionner · Clic droit — basculer</RFE_SplitterRoute_MouseTip>
-  <RFE_SplitterRoute_GroupFilterTip>Filtre partagé pour {0} sorties.</RFE_SplitterRoute_GroupFilterTip>
-  <RFE_SplitterRoute_GroupFilterMixed>Filtres différents. La première sortie est utilisée comme modèle pour tous les {0}.</RFE_SplitterRoute_GroupFilterMixed>
-  <RFE_SplitterRoute_ApplyFilter>Appliquer aux {0} sorties</RFE_SplitterRoute_ApplyFilter>
+  <RFE_SplitterRoute_Filter>Filtre d'objets</RFE_SplitterRoute_Filter>
+  <RFE_SplitterRoute_AllItems>Tous les objets · Modifier</RFE_SplitterRoute_AllItems>
+  <RFE_SplitterRoute_MixedFilters>Filtres différents · Modifier</RFE_SplitterRoute_MixedFilters>
+  <RFE_SplitterRoute_AllowedDefs>{0} types autorisés · Modifier</RFE_SplitterRoute_AllowedDefs>
+  <RFE_SplitterRoute_Copy>Copier le filtre d'un stockage…</RFE_SplitterRoute_Copy>
+  <RFE_SplitterRoute_MouseTip>Clic gauche : sélectionner · Clic droit : basculer</RFE_SplitterRoute_MouseTip>
+  <RFE_SplitterRoute_GroupFilterTip>Filtre commun à {0} sorties.</RFE_SplitterRoute_GroupFilterTip>
+  <RFE_SplitterRoute_GroupFilterMixed>Filtres différents. Le modèle est la première des {0} sorties.</RFE_SplitterRoute_GroupFilterMixed>
+  <RFE_SplitterRoute_ApplyFilter>Appliquer à {0} sorties</RFE_SplitterRoute_ApplyFilter>
 
-  <RFE_TunnelView>Afficher les convoyeurs souterrains sur la carte.</RFE_TunnelView>
-  <RFE_Tunnel_ChooseExit>Choisir une sortie · {0} sections souterraines</RFE_Tunnel_ChooseExit>
+  <RFE_TunnelView>Afficher les convoyeurs souterrains sur toute la carte.</RFE_TunnelView>
+  <RFE_Tunnel_ChooseExit>Choisissez la sortie · sections souterraines : {0}</RFE_Tunnel_ChooseExit>
   <RFE_Tunnel_Forward>Choisissez une case devant l'entrée.</RFE_Tunnel_Forward>
-  <RFE_Tunnel_Blocked>Impossible de construire une bande souterraine ici.</RFE_Tunnel_Blocked>
-  <RFE_Tunnel_ExitFacing>Orientez la sortie pour qu'elle ne fasse pas face à la bande entrante.</RFE_Tunnel_ExitFacing>
-  <RFE_Tunnel_NoExit>L'entrée n'est reliée à aucune sortie de convoyeur souterrain.</RFE_Tunnel_NoExit>
-  <RFE_Tunnel_NoEntrance>La sortie n'est reliée à aucune entrée de convoyeur souterrain.</RFE_Tunnel_NoEntrance>
+  <RFE_Tunnel_Blocked>Impossible de construire un convoyeur souterrain ici.</RFE_Tunnel_Blocked>
+  <RFE_Tunnel_ExitFacing>Tournez la sortie à l'opposé du convoyeur qui arrive.</RFE_Tunnel_ExitFacing>
+  <RFE_Tunnel_NoExit>L'entrée n'est reliée à aucune sortie souterraine.</RFE_Tunnel_NoExit>
+  <RFE_Tunnel_NoEntrance>La sortie n'est reliée à aucune entrée souterraine.</RFE_Tunnel_NoEntrance>
   <RFE_Tunnel_LinkName>Tunnel interrompu</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Relier le tunnel</RFE_Tunnel_Connect>
-  <RFE_Tunnel_ConnectDesc>Planifie les sections souterraines manquantes et oriente les sections existantes vers la sortie. Réoriente l’entrée ou la sortie si nécessaire.</RFE_Tunnel_ConnectDesc>
+  <RFE_Tunnel_ConnectDesc>Prévoit les sections souterraines manquantes et tourne celles qui existent vers la sortie. L'entrée ou la sortie est aussi tournée si besoin.</RFE_Tunnel_ConnectDesc>
 </LanguageData>

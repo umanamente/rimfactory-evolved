@@ -3,11 +3,11 @@
 
   <!-- General -->
 
-  <PRF_AnimalStations.label>PRF：自動飼養站</PRF_AnimalStations.label>
-  <PRF_AnimalStations.description>動物飼養站科技允許自動從動物身上獲取資源。</PRF_AnimalStations.description>
+  <PRF_AnimalStations.label>牲畜工作站 I</PRF_AnimalStations.label>
+  <PRF_AnimalStations.description>第一級牲畜工作站可以自動採集畜產品。</PRF_AnimalStations.description>
 
 
   <PRF_AnimalStationsII.label>牲畜工作站 II</PRF_AnimalStationsII.label>
-  <PRF_AnimalStationsII.description>二級牲畜工作站可自動取得更多動物產物，還能自動屠宰及管理繁殖。</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsII.description>第二級牲畜工作站可以在一座站點採集所有畜產品。</PRF_AnimalStationsII.description>
   <PRF_AnimalStationsIII.label>牲畜工作站 III</PRF_AnimalStationsIII.label>
-  <PRF_AnimalStationsIII.description>三級牲畜工作站可更全面、更有效地收集動物產物及管理牲畜。</PRF_AnimalStationsIII.description></LanguageData>
+  <PRF_AnimalStationsIII.description>第三級牲畜工作站可以自動屠宰，並讓畜群保持在設定的規模。</PRF_AnimalStationsIII.description></LanguageData>

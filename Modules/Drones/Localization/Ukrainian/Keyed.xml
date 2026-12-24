@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFDroneStation_NumberOfDrones>Збережені дрони: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneStation_NumberOfDrones>Дронів на борту: {0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>Дрон</PRFDroneName>
   <PRFDroneStationLockdown>Блокування</PRFDroneStationLockdown>
-  <PRFDroneStationLockdownDesc>Повернути всі активні дрони та вимкнути станцію дронів.</PRFDroneStationLockdownDesc>
-  <PRFDroneStationLockdownAll>Заблокувати усі</PRFDroneStationLockdownAll>
-  <PRFDroneStationLockdownAllDesc>Активувати блокування всіх станцій дронів на карті.</PRFDroneStationLockdownAllDesc>
-  <PRFDroneStationLiftLockdownAll>Відновити всі</PRFDroneStationLiftLockdownAll>
-  <PRFDroneStationLiftLockdownAllDesc>Відновити усі станції дронів на карті.</PRFDroneStationLiftLockdownAllDesc>
-  <PRFDroneStationSelectArea>{0}\nОбрати область</PRFDroneStationSelectArea>
+  <PRFDroneStationLockdownDesc>Повертає всіх активних дронів і вимикає станцію.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownAll>Заблокувати всі</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>Блокує всі станції дронів на карті.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationLiftLockdownAll>Розблокувати всі</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>Знімає блокування з усіх станцій дронів на карті.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\nВибрати область</PRFDroneStationSelectArea>
   <PRFDroneStationUnrestricted>Без обмежень</PRFDroneStationUnrestricted>
-  <ITab_DroneStation_labelKey>Налаштування</ITab_DroneStation_labelKey>
-  <ITab_DroneStation_InfoLabel>Увімкнути/Вимкнути роботу станції дронів</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_labelKey>Опції</ITab_DroneStation_labelKey>
+  <ITab_DroneStation_InfoLabel>Увімкніть або вимкніть завдання цієї станції дронів</ITab_DroneStation_InfoLabel>
   <ITab_DroneStation_HeaderLabel>Налаштування станції дронів</ITab_DroneStation_HeaderLabel>
-  <ITab_DroneStation_averageskill>Середнє відповідних навичок: </ITab_DroneStation_averageskill>
-  <ITab_DroneStation_Sleeptimes>Час сну станції дронів (помічено червоним)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_averageskill>Середнє потрібних навичок: </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_Sleeptimes>Години відпочинку дронів (червоні)</ITab_DroneStation_Sleeptimes>
   <ITab_DroneStation_SetTargetFuel>Рівень палива станції дронів</ITab_DroneStation_SetTargetFuel>
   <RFE_DroneControl_Title>Дрони</RFE_DroneControl_Title>
-  <RFE_DroneControl_Tip>Керуйте поверненням та дозвілом запуску дронів для вибраних станцій, їх груп або всіх ваших станцій на цій карті.</RFE_DroneControl_Tip>
+  <RFE_DroneControl_Tip>Керуйте поверненням і дозволом на виліт для виділених станцій, їхніх груп або всіх ваших станцій на цій карті.</RFE_DroneControl_Tip>
   <RFE_DroneControl_Groups>Групи</RFE_DroneControl_Groups>
   <RFE_DroneControl_Map>Уся карта</RFE_DroneControl_Map>
   <RFE_DroneControl_ThisStation>Ця станція</RFE_DroneControl_ThisStation>
-  <RFE_DroneControl_Selected>Вибрано</RFE_DroneControl_Selected>
+  <RFE_DroneControl_Selected>Виділені</RFE_DroneControl_Selected>
   <RFE_DroneControl_GroupName>Група: {0}</RFE_DroneControl_GroupName>
   <RFE_DroneControl_Assign>Призначити групу…</RFE_DroneControl_Assign>
   <RFE_DroneControl_Ungrouped>Без групи</RFE_DroneControl_Ungrouped>
@@ -29,13 +29,13 @@
   <RFE_DroneControl_NewGroup>Нова група</RFE_DroneControl_NewGroup>
   <RFE_DroneControl_Create>Створити</RFE_DroneControl_Create>
   <RFE_DroneControl_InvalidName>Введіть унікальну назву групи.</RFE_DroneControl_InvalidName>
-  <RFE_DroneControl_NoGroups>Груп не існує. Призначте групу, щоб створити одну.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_NoGroups>Груп немає. Призначте станції групу, щоб створити її.</RFE_DroneControl_NoGroups>
   <RFE_DroneControl_Empty>Станцій немає</RFE_DroneControl_Empty>
-  <RFE_DroneControl_Count>{0} з {1} заблоковано</RFE_DroneControl_Count>
-  <RFE_DroneControl_Allowed>Запуск дозволено</RFE_DroneControl_Allowed>
-  <RFE_DroneControl_Blocked>Запуск заборонено</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Count>Заблоковано {0} з {1}</RFE_DroneControl_Count>
+  <RFE_DroneControl_Allowed>Виліт дозволено</RFE_DroneControl_Allowed>
+  <RFE_DroneControl_Blocked>Виліт заблоковано</RFE_DroneControl_Blocked>
   <RFE_DroneControl_Recall>Повернути</RFE_DroneControl_Recall>
-  <RFE_DroneControl_Permit>Дозволити запуск</RFE_DroneControl_Permit>
-  <RFE_DroneControl_RecallTip>Перериває активні дрони та повертає їх до станцій. Нові запуски не допускаються, доки не буде знято блокування.</RFE_DroneControl_RecallTip>
-  <RFE_DroneControl_PermitTip>Знімає блокування. Станції можуть запускати дронів, коли вони мають живлення, доступних дронів і робіт. Повернення дронів завершиться після повернення.</RFE_DroneControl_PermitTip>
+  <RFE_DroneControl_Permit>Дозволити виліт</RFE_DroneControl_Permit>
+  <RFE_DroneControl_RecallTip>Перериває роботу активних дронів і повертає їх на станції. Нових вильотів не буде, доки блокування не знято.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>Знімає блокування. Станції запускають дронів, коли мають енергію, вільних дронів і завдання. Дрони, які вже повертаються, спершу завершують політ.</RFE_DroneControl_PermitTip>
 </LanguageData>

@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacks>무더기 개수로 계산</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>개별 물품의 총수 대신 물품 더미 수를 셉니다.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
-  <PRF_TotalStacksNum>저장된 물품: {0}개 품목</PRF_TotalStacksNum>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>더미로 세기</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>물품의 총개수 대신 더미 수를 셉니다</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF_TotalStacksNum>총 더미 수: {0}</PRF_TotalStacksNum>
   <PRFItemsTab>아이템</PRFItemsTab>
-  <PRF.Common.ObeysStorageFilters>저장 필터 준수</PRF.Common.ObeysStorageFilters>
-  <PRF.Common.ObeysStorageFiltersDesc>목적지 필터가 허용하는 물품만 출력합니다. 적절한 목적지가 없으면 생산품을 보관합니다.</PRF.Common.ObeysStorageFiltersDesc>
-  <PRFStorageBuildingGainsName>이제 이 저장소를 {0}라고 부릅니다.</PRFStorageBuildingGainsName>
+  <PRF.Common.ObeysStorageFilters>저장 필터 따르기</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>목적지의 필터가 받는 물품만 내보냅니다. 알맞은 목적지가 생길 때까지 완제품을 붙잡아 둡니다.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRFStorageBuildingGainsName>이 저장 건물의 새 이름: {0}.</PRFStorageBuildingGainsName>
   <PRFItemsTabLabel>더미: {0} · 결과: {1}</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>더미: {0}/{1} · 결과: {2}</PRFItemsTabLabel_Crate>
-  <PRFItemsTabLabel_Empty>저장된 물품이 없습니다.</PRFItemsTabLabel_Empty>
-  <PRFRenameMassStorageUnitLabel>저장구역 이름 변경</PRFRenameMassStorageUnitLabel>
-  <PRFRenameMassStorageUnitDesc>저장구역으로써 참조되는 이름을 바꿉니다.</PRFRenameMassStorageUnitDesc>
+  <PRFItemsTabLabel_Empty>지금은 보관 중인 물품이 없습니다.</PRFItemsTabLabel_Empty>
+  <PRFRenameMassStorageUnitLabel>이름 변경</PRFRenameMassStorageUnitLabel>
+  <PRFRenameMassStorageUnitDesc>이 건물의 이름을 바꿉니다.</PRFRenameMassStorageUnitDesc>
   <PRFMassStorageUIThingLabel>{0}더미</PRFMassStorageUIThingLabel>
   <PRFCrateUIThingLabel>{0}/{1}더미</PRFCrateUIThingLabel>
   <PRFMassStorageRightClickSelectPawn>정착민 선택…</PRFMassStorageRightClickSelectPawn>
-  <PRFReorganize>재정렬</PRFReorganize>
-  <PRFReorganize_Desc>입출력 포트를 다시 등록하고, 저장된 물품 목록을 정리합니다.</PRFReorganize_Desc>
-  <PRFReorganize_Message>스토리지를 재정렬했습니다.</PRFReorganize_Message>
-  <PRFBoundStorageBuilding>연결된 스토리지</PRFBoundStorageBuilding>
-  <PaperclipsInStorageUnit>저장고 내 EMC: {0}</PaperclipsInStorageUnit>
-  <PRFNoBoundStorageUnit>연결된 저장고가 없습니다.</PRFNoBoundStorageUnit>
-  <PRFBoundStorageUnitNotAvailableForIO>연결된 저장고에서 물품을 이송할 수 없습니다.</PRFBoundStorageUnitNotAvailableForIO>
-  <RFE_Stock_Resize>오른쪽 가장자리를 드래그해 크기를 변경하세요. 더블클릭하면 기본 너비로 복원됩니다.</RFE_Stock_Resize>
+  <PRFReorganize>재정리</PRFReorganize>
+  <PRFReorganize_Desc>입출력 포트를 다시 등록하고 물품을 정리해 다시 쌓습니다.</PRFReorganize_Desc>
+  <PRFReorganize_Message>재정리가 끝났습니다.</PRFReorganize_Message>
+  <PRFBoundStorageBuilding>물품 공급원</PRFBoundStorageBuilding>
+  <PaperclipsInStorageUnit>저장 장치의 EMC: {0}</PaperclipsInStorageUnit>
+  <PRFNoBoundStorageUnit>연결된 저장 장치가 없습니다.</PRFNoBoundStorageUnit>
+  <PRFBoundStorageUnitNotAvailableForIO>연결된 저장 장치가 물품을 주고받을 수 없는 상태입니다.</PRFBoundStorageUnitNotAvailableForIO>
+  <RFE_Stock_Resize>오른쪽 가장자리를 끌면 너비가 바뀝니다. 두 번 클릭하면 기본 너비로 돌아갑니다.</RFE_Stock_Resize>
   <RFE_Stock_All>전체</RFE_Stock_All>
   <RFE_Stock_Materials>재료</RFE_Stock_Materials>
   <RFE_Stock_Food>식품</RFE_Stock_Food>
-  <RFE_Stock_Products>제품</RFE_Stock_Products>
+  <RFE_Stock_Products>완제품</RFE_Stock_Products>
   <RFE_Stock_Medical>의료</RFE_Stock_Medical>
   <RFE_Stock_Gear>장비</RFE_Stock_Gear>
   <RFE_Stock_Other>기타</RFE_Stock_Other>
   <RFE_Stock_Stacks>더미</RFE_Stock_Stacks>
   <RFE_Stock_Kinds>종류</RFE_Stock_Kinds>
   <RFE_Stock_Units>{0}개</RFE_Stock_Units>
-  <RFE_Stock_Available>가용 {0}</RFE_Stock_Available>
-  <RFE_Stock_Locked>금지 {0}</RFE_Stock_Locked>
+  <RFE_Stock_Available>사용 가능 {0}</RFE_Stock_Available>
+  <RFE_Stock_Locked>{0} 금지됨</RFE_Stock_Locked>
   <RFE_Stock_Search>모든 물품 검색</RFE_Stock_Search>
   <RFE_Stock_ClearSearch>검색 지우기</RFE_Stock_ClearSearch>
-  <RFE_Stock_Families>모든 하위 범주</RFE_Stock_Families>
-  <RFE_Stock_Most>수량 많은 순</RFE_Stock_Most>
-  <RFE_Stock_Least>수량 적은 순</RFE_Stock_Least>
+  <RFE_Stock_Families>모든 하위 분류</RFE_Stock_Families>
+  <RFE_Stock_Most>많은 물품부터</RFE_Stock_Most>
+  <RFE_Stock_Least>적은 물품부터</RFE_Stock_Least>
   <RFE_Stock_Name>이름순</RFE_Stock_Name>
-  <RFE_Stock_StackOrder>더미 많은 순</RFE_Stock_StackOrder>
-  <RFE_Stock_Favorites>고정 물품만</RFE_Stock_Favorites>
+  <RFE_Stock_StackOrder>더미가 많은 것부터</RFE_Stock_StackOrder>
+  <RFE_Stock_Favorites>고정한 물품만</RFE_Stock_Favorites>
   <RFE_Stock_Compact>간단한 격자</RFE_Stock_Compact>
   <RFE_Stock_Normal>이름 표시</RFE_Stock_Normal>
   <RFE_Stock_First>첫 페이지</RFE_Stock_First>
   <RFE_Stock_Last>마지막 페이지</RFE_Stock_Last>
   <RFE_Stock_Previous>이전 페이지</RFE_Stock_Previous>
   <RFE_Stock_Next>다음 페이지</RFE_Stock_Next>
-  <RFE_Stock_Range>{0}–{1}/{2}</RFE_Stock_Range>
-  <RFE_Stock_Pin>이 유형 고정</RFE_Stock_Pin>
-  <RFE_Stock_Unpin>이 유형 고정 해제</RFE_Stock_Unpin>
+  <RFE_Stock_Range>{2} 중 {0}–{1}</RFE_Stock_Range>
+  <RFE_Stock_Pin>이 종류 고정</RFE_Stock_Pin>
+  <RFE_Stock_Unpin>이 종류 고정 해제</RFE_Stock_Unpin>
   <RFE_Stock_Reset>필터 지우기</RFE_Stock_Reset>
   <RFE_Stock_Empty>일치하는 물품 없음</RFE_Stock_Empty>
   <RFE_Stock_Material>재료</RFE_Stock_Material>
@@ -65,17 +65,17 @@
   <RFE_Stock_Forbid>금지</RFE_Stock_Forbid>
   <RFE_Stock_Total>합계</RFE_Stock_Total>
   <RFE_Stock_Full>가득 찬 더미</RFE_Stock_Full>
-  <RFE_Stock_Partial>일부 더미</RFE_Stock_Partial>
+  <RFE_Stock_Partial>덜 찬 더미</RFE_Stock_Partial>
   <RFE_Stock_Single>개별 물품</RFE_Stock_Single>
   <RFE_Stock_Instances>개별 물품</RFE_Stock_Instances>
   <RFE_Stock_AllStacks>모든 더미</RFE_Stock_AllStacks>
   <RFE_Stock_Close>상세 접기</RFE_Stock_Close>
   <RFE_Stock_Back>저장고로 돌아가기</RFE_Stock_Back>
   <RFE_Stock_Actions>정착민 명령</RFE_Stock_Actions>
-  <RFE_Stock_NoOrders>사용 가능한 명령 없음</RFE_Stock_NoOrders>
+  <RFE_Stock_NoOrders>내릴 수 있는 명령 없음</RFE_Stock_NoOrders>
   <RFE_Stock_Drop>꺼내기</RFE_Stock_Drop>
-  <RFE_Stock_Failed>선택한 더미를 꺼낼 수 없습니다.</RFE_Stock_Failed>
-  <RFE_Stock_ReturnFailed>더미를 되돌릴 수 없습니다. 예약, 저장 필터 및 빈 공간을 확인하세요.</RFE_Stock_ReturnFailed>
+  <RFE_Stock_Failed>선택한 더미를 꺼내지 못했습니다.</RFE_Stock_Failed>
+  <RFE_Stock_ReturnFailed>더미를 돌려놓지 못했습니다. 예약, 저장 필터, 빈자리를 확인하세요.</RFE_Stock_ReturnFailed>
   <RFE_Stock_Undo>실행 취소</RFE_Stock_Undo>
   <RFE_Stock_Ejected>{0} 꺼냄</RFE_Stock_Ejected>
   <RFE_Stock_Details>일치 물품 표시</RFE_Stock_Details>

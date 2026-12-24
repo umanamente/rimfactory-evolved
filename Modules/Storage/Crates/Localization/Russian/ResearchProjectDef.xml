@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_Crates.label>Cкладские ящики</PRF_Crates.label>
-  <PRF_Crates.description>Позволяет колонистам строить большие ящики для более компактного хранения.</PRF_Crates.description>
+  <PRF_Crates.label>складские ящики</PRF_Crates.label>
+  <PRF_Crates.description>Простые ящики помогают хранить много стопок в порядке и экономят место.</PRF_Crates.description>
   
-  <PRF_SteelCrates.label>Cкладские ящики II</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Позволяет колонистам строить укрепленные складские ящики.</PRF_SteelCrates.description></LanguageData>
+  <PRF_SteelCrates.label>складские ящики II</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Позволяет строить укреплённые складские ящики.</PRF_SteelCrates.description></LanguageData>

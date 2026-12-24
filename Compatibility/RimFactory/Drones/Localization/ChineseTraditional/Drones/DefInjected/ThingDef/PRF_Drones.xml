@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>守衛無人機站</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>可以容納多達50架無人機的工作站，這些無人機可以進行搬運，清潔，射擊和戰鬥。消耗大量能量。通常只需要一個。</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>建築無人機站</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>最多可容納50台能夠挖掘和建造無人機的工作站。消耗大量能量。通常只需要一個。</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>農耕無人機站</GrowingDroneStation.label>
-  <GrowingDroneStation.description>最多可容納50個能夠種植和收集的無人機。消耗大量能量。通常只需要一個。</GrowingDroneStation.description>
-  <WarDroneStation.label>戰地支援無人機站</WarDroneStation.label>
-  <WarDroneStation.description>配備無人機的站點，可在殖民地遭遇緊急情況時協助殖民者。無人機無法戰斗，但能滅火、為迫擊炮補給，并在兼容補丁支援時救援和俘獲倒地的人。</WarDroneStation.description>
+  <CaretakerDroneStation.label>看護無人機站</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>最多容納 20 架無人機的站點。無人機負責搬運物品、清潔、操作開關和滅火。耗電很大。一個殖民地通常有一座就夠了。</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>建造無人機站</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>最多容納 20 架無人機的站點。無人機負責建造和採礦。耗電很大。一個殖民地通常有一座就夠了。</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>野生植物採集站</GrowingDroneStation.label>
+  <GrowingDroneStation.description>最多容納 20 架無人機的站點。無人機負責砍伐樹木和割除植物。耗電很大。一個殖民地通常有一座就夠了。</GrowingDroneStation.description>
+  <WarDroneStation.label>應急無人機站</WarDroneStation.label>
+  <WarDroneStation.description>站內的無人機隨時準備在緊急情況下說明殖民者。它們負責滅火、為迫擊砲裝填彈藥，裝有相應補丁時還能救援或俘虜倒地者。它們不參加戰鬥。</WarDroneStation.description>
 </LanguageData>

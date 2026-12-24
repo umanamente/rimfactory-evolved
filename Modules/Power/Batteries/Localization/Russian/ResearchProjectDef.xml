@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_EnhancedBatteries.label>Компактные накопители</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.label>компактные накопители</PRF_EnhancedBatteries.label>
   <PRF_EnhancedBatteries.description>Разработайте аккумулятор на 4 кВт·сут, который занимает всего одну клетку.</PRF_EnhancedBatteries.description>
-  <PRF_LargeBatteries.label>Спаренные накопители</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.label>спаренные накопители</PRF_LargeBatteries.label>
   <PRF_LargeBatteries.description>Объедините две секции в одном корпусе, чтобы хранить до 16 кВт·сут.</PRF_LargeBatteries.description>
-  <PRF_VeryLargeBatteries.label>Герметичные аккумуляторные блоки</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.label>герметичные аккумуляторные блоки</PRF_VeryLargeBatteries.label>
   <PRF_VeryLargeBatteries.description>Герметичный корпус и новая схема зарядки позволят строить уличные аккумуляторы на 64 и 256 кВт·сут.</PRF_VeryLargeBatteries.description>
 </LanguageData>

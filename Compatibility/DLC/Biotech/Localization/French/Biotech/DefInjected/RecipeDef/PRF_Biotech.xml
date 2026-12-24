@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Wastepack.label>détruire le Wastepack</PRF_Destroy_Wastepack.label>
-  <PRF_Destroy_Wastepack.description>Détruit le Wastepack.</PRF_Destroy_Wastepack.description>
-  <PRF_Destroy_Wastepack.jobString>Pulvérisation du Wastepack.</PRF_Destroy_Wastepack.jobString>
+  <PRF_Destroy_Wastepack.label>détruire un pack de déchets toxiques</PRF_Destroy_Wastepack.label>
+  <PRF_Destroy_Wastepack.description>Détruire un pack de déchets toxiques.</PRF_Destroy_Wastepack.description>
+  <PRF_Destroy_Wastepack.jobString>Pulvérise un pack de déchets toxiques.</PRF_Destroy_Wastepack.jobString>
 </LanguageData>

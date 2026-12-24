@@ -3,25 +3,25 @@
   <RFE_MasonButton>石材加工</RFE_MasonButton>
   <RFE_RecyclerButton>粉碎机</RFE_RecyclerButton>
   <RFE_PrinterButton>3D 打印机</RFE_PrinterButton>
-  <RFE_RefineryButton>精炼机</RFE_RefineryButton>
+  <RFE_RefineryButton>精炼厂</RFE_RefineryButton>
   <RFE_PartsButton>零件</RFE_PartsButton>
   <RFE_PartArm>机械臂</RFE_PartArm>
   <RFE_PartFrameSmall>小型框架</RFE_PartFrameSmall>
   <RFE_PartFrameMedium>中型框架</RFE_PartFrameMedium>
   <RFE_PartFrameLarge>大型框架</RFE_PartFrameLarge>
   <RFE_RotorLights>粉碎机灯光</RFE_RotorLights>
-  <RFE_RotorLightsDesc>为此粉碎机的每种状态选择灯光颜色。</RFE_RotorLightsDesc>
+  <RFE_RotorLightsDesc>为这台粉碎机的每种状态选择灯光颜色。</RFE_RotorLightsDesc>
   <RFE_LightWorking>运行中</RFE_LightWorking>
-  <RFE_LightWaiting>空闲</RFE_LightWaiting>
+  <RFE_LightWaiting>等待</RFE_LightWaiting>
   <RFE_LightFault>故障</RFE_LightFault>
   <RFE_RotorAmber>琥珀色</RFE_RotorAmber>
   <RFE_RotorIce>青绿色</RFE_RotorIce>
   <RFE_RotorRed>红色</RFE_RotorRed>
   <RFE_RotorOff>关闭</RFE_RotorOff>
-  <RFE_RecycleApparel>服装</RFE_RecycleApparel>
+  <RFE_RecycleApparel>衣物</RFE_RecycleApparel>
   <RFE_RecycleWeapon>武器</RFE_RecycleWeapon>
   <RFE_RecycleWaste>废料</RFE_RecycleWaste>
-  <RFE_RecycleMech>机械体</RFE_RecycleMech>
+  <RFE_RecycleMech>机械族</RFE_RecycleMech>
   <RFE_RecycleChunks>石块</RFE_RecycleChunks>
   <RFE_PrintSmall>小型</RFE_PrintSmall>
   <RFE_PrintLarge>大型</RFE_PrintLarge>

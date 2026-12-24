@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_BeltsI.label>基礎輸送帶網路</PRF_BeltsI.label>
-  <PRF_BeltsI.description>持續搬運原料和成品雖然繁瑣，卻是工廠運作的基礎。輸送帶網路能接手這些運輸工作。</PRF_BeltsI.description>
+  <PRF_BeltsI.description>在工廠裡不斷搬運原材料和成品很枯燥，卻至關重要。要滿足生產需求並確定生產速度，就必須理解輸送帶網路的基本原理。</PRF_BeltsI.description>
   <PRF_BeltsII.label>基礎分揀系統</PRF_BeltsII.label>
-  <PRF_BeltsII.description>把物品自動送到工廠裡適當的位置，可讓產線配置更有效率。\n解鎖一般輸送帶的分流器，以及一般提取器和種植區提取器。</PRF_BeltsII.description>
+  <PRF_BeltsII.description>把物品送到工廠的正確區域，能讓佈局更流暢、更多樣。\n解鎖：輸送帶分流器、物品提取器 Mk.I、種植區提取器和快速輸送帶。</PRF_BeltsII.description>
   <PRF_BeltsIII.label>進階分揀系統</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>先進的物流技術能實現複雜的物品分揀。\n解鎖牆內輸送帶、地下輸送帶、分流器、智慧料斗，以及 Mk.II、轉角和牆內提取器。</PRF_BeltsIII.description>
+  <PRF_BeltsIII.description>精密的物流可以實現進階物品分揀。\n解鎖：高速輸送帶、地下分流器和牆內分流器、智慧進料口，以及普通、轉角和牆內物品提取器 Mk.II。</PRF_BeltsIII.description>
 </LanguageData>

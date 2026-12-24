@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-    <PRF_StorageIO.label>손스워스 홀로그래피</PRF_StorageIO.label>
-    <PRF_StorageIO.description>손스워스, 홀로그램 예술가.\n시력을 잃어가는 와중에도 수년간 많은 걸작을 만들었습니다.\n홀로그램 데이터 저장소를 완성할 당시 개발의 주역을 맡고 있었습니다.\n\n물건을 디지털 스토리지 유닛에 원격으로 전송할 수 있습니다.\n맵 상에 존재하는 어떤 입출력 포트와도 물건을 보내거나 받을 수 있습니다.\n\n손스워스를 위하여.</PRF_StorageIO.description>
-  <PRF_StorageIO_II.label>개량 무선 저장 기술</PRF_StorageIO_II.label>
-  <PRF_StorageIO_II.description>무선 저장 기술을 개선해 입출력 푸셔를 지을 수 있습니다.</PRF_StorageIO_II.description>
+    <PRF_StorageIO.label>Thornsworth 홀로그램 저장</PRF_StorageIO.label>
+    <PRF_StorageIO.description>홀로그램 예술가 Thornsworth는 점점 시력을 잃어 가면서도 오랫동안 걸작을 만들었습니다. 홀로그램 데이터 저장이 완성되자 홀로그램 물품 저장을 개발하는 데 핵심적인 역할을 했습니다.\n물품을 디지털 저장 장치에 보관하고, 지도에 있는 어떤 입출력 포트와도 무선으로 주고받을 수 있습니다.\n\n그리울 거예요, Thornsworth.</PRF_StorageIO.description>
+  <PRF_StorageIO_II.label>개량 무선 저장</PRF_StorageIO_II.label>
+  <PRF_StorageIO_II.description>무선 저장 기술의 발전입니다.\n고급 입출력 포트, 입출력 푸셔, 아카이브 저장 장치를 지을 수 있습니다.</PRF_StorageIO_II.description>
 </LanguageData>

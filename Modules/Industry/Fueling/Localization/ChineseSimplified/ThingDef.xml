@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FuelingMachine.label>自动燃料补给器</PRF_FuelingMachine.label>
-  <PRF_FuelingMachine.description>自动补充发电机、火盆和迫击炮等设施的燃料。它会从白色输入格取出燃料，补给黄色输出格上的设施。\n\n适用于带标准补给组件的建筑，也兼容 SoS、CE 等模组中的部分建筑。</PRF_FuelingMachine.description></LanguageData>
+  <PRF_FuelingMachine.label>自动装填机</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>简单的装填机，可为发电机、火盆、迫击炮等所有普通的可装填建筑补充燃料。它会用输入区域（白色格子）的物品装填输出位置（黄色格子）的建筑。\n\n（适用于带有“refuelable comp”的建筑和一些其他模组的建筑，例如 SoS、CE。）</PRF_FuelingMachine.description></LanguageData>

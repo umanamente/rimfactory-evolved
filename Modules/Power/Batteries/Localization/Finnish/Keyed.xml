@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery_HelpText>4 kW·d yhdessä ruudussa. Lataushyötysuhde 50 %. Pidä katon alla.</PRF_4k_Battery_HelpText>
-  <PRF_16k_Battery_HelpText>16 kW·d kahdessa ruudussa. Lataushyötysuhde 50 %. Suojaa molemmat ruudut sateelta.</PRF_16k_Battery_HelpText>
-  <PRF_64k_Battery_HelpText>64 kW·d, lataushyötysuhde 90 %. Sateenkestävä, mutta voi rikkoutua.</PRF_64k_Battery_HelpText>
-  <PRF_256k_Battery_HelpText>256 kW·d, lataushyötysuhde 100 %. Sade ja laiteviat eivät keskeytä toimintaa.</PRF_256k_Battery_HelpText></LanguageData>
+  <PRF_4k_Battery_HelpText>{storedEnergy} kWd yhdessä ruudussa. Latauksen hyötysuhde on {efficiency}. Tarvitsee katon.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>{storedEnergy} kWd kahdessa ruudussa. Latauksen hyötysuhde on {efficiency}. Suojaa molemmat ruudut sateelta.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>{storedEnergy} kWd, latauksen hyötysuhde {efficiency}. Kestää sadetta, mutta voi mennä epäkuntoon.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>{storedEnergy} kWd, latauksen hyötysuhde {efficiency}. Kestää sadetta eikä mene epäkuntoon.</PRF_256k_Battery_HelpText></LanguageData>

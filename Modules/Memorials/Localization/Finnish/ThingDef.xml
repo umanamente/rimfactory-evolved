@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_SteleAncientConveyor.label>Muinaisinen kuljettin</RFE_SteleAncientConveyor.label>
-  <RFE_SteleAncientConveyor.description>Kiviste, joka muistuttaa muinaista kuljetinta ja jonka alaosassa on kaarre.</RFE_SteleAncientConveyor.description>
-  <RFE_StelePegasusWing.label>Pegasuksen siipi</RFE_StelePegasusWing.label>
-  <RFE_StelePegasusWing.description>Kansikas, jossa kuvataan Pegasusta lentämässä. Levyn yläosa noudattaa siipien muotoa.</RFE_StelePegasusWing.description>
+  <RFE_SteleAncientConveyor.label>Vanha kuljetin</RFE_SteleAncientConveyor.label>
+  <RFE_SteleAncientConveyor.description>Vanhan kuljetinhihnan muotoinen kivipaasi, jonka juurella hihna kaartuu.</RFE_SteleAncientConveyor.description>
+  <RFE_StelePegasusWing.label>Pegasoksen siipi</RFE_StelePegasusWing.label>
+  <RFE_StelePegasusWing.description>Kivipaasi, joka esittää lentoon lähtevää Pegasosta. Paaden yläreuna noudattaa siiven muotoa.</RFE_StelePegasusWing.description>
   <RFE_SteleSplitter.label>Jakaja</RFE_SteleSplitter.label>
-  <RFE_SteleSplitter.description>Kiviste, joka muistuttaa kuljetinliittymää. Kaksi hihnaa haarautuu jakajan yläpuolelta.</RFE_SteleSplitter.description>
+  <RFE_SteleSplitter.description>Hihnan haarautumiskohdan muotoinen kivipaasi. Kaksi hihnaa erkanee jakajan kotelon yläpuolella.</RFE_SteleSplitter.description>
 </LanguageData>

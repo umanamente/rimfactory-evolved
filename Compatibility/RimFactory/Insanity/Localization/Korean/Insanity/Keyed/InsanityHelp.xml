@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PaperclipFactory_HelpText>투입 재료의 질량에 따라 EMC를 생산합니다. 재료 1kg당 250 EMC를 가장 가까운 정수로 반올림하여 생산합니다.</PaperclipFactory_HelpText>
-  <PaperclipFactory_OrdoText>&lt;b&gt;Ordo Historia Standardization Archive - OHS 15616 - A paperclip used as feedstock for a standard atomic 3d printing device(OHS 6011)&lt;/b&gt;
-Section 1.1 - Physical properties
-- A single paperclip must weigh 1.0 ± 1*10^-8 grams.
-- It can be made out of any form of matter, including exotic matter(OHS 11279) such as Dalekanium, Unobtainium or Vibranium; however, the end product has to exhibit the properties of a metal such that it is pliable, ductile and malleable.
-- Paperclips must have a positive real mass.
-- For instructions about how to manufacture a paperclip, see the Lantz-Foddy method for producing paperclips from matter(OHS 58281)
-- Paperclips mus&lt;color=red&gt;&lt;b&gt;[TRANSMISSION ABORTED - POTENTIAL SECURITY BREACH DETECTED]&lt;/b&gt;&lt;/color&gt;
-  </PaperclipFactory_OrdoText>
-  <AtomicReconstructor_HelpText>EMC와 전력을 공급하고 생산할 물품을 선택하세요. 물품당 EMC 비용은 속도 배율의 제곱에 비례합니다. 속도 ×2에서 비용은 ×4 EMC입니다. 비싼 물품은 대개 시간이 더 걸리며 무거운 물품은 EMC가 더 많이 필요합니다. 재료를 지정해야 하는 물품은 생산할 수 없습니다.</AtomicReconstructor_HelpText>
-  <PRF_EmcPowerGenerator_HelpText>EMC를 소모하여 전력을 생산합니다. 초당 연료 소모를 조정해 출력 전력을 바꿀 수 있습니다. 자기 개선 연구 후 계속 가동하면 효율이 증가하며, 끄거나 연료가 떨어지면 효율이 100%로 초기화됩니다.</PRF_EmcPowerGenerator_HelpText>
-  <PRFPaperclipDuplicator_HelpText>EMC를 저장하고 복제하여 잔량이 매일 5% 증가합니다. EMC를 예치하거나 인출하려면 저장고를 연결하세요.\n\n현재 잔량 = 초기 잔량 × 1.05^경과 일수.</PRFPaperclipDuplicator_HelpText>
+  <PaperclipFactory_HelpText>투입한 재료의 총질량에 따라 EMC를 생산합니다. 1킬로그램당 250 EMC가 나오며 결과는 반올림합니다.</PaperclipFactory_HelpText>
+  <PaperclipFactory_OrdoText>&lt;b&gt;오르도 히스토리아 표준화 기록 - OHS 15616 - 표준 3D 원자 프린터(OHS 6011)의 원료로 쓰이는 종이 클립&lt;/b&gt;\n제1.1절 - 물리적 특성\n- 종이 클립 하나의 무게는 1.0 ± 1*10^-8그램이어야 한다.\n- 달레카늄, 언옵테늄, 비브라늄 같은 특이 물질(OHS 11279)을 포함해 어떤 형태의 물질로든 만들 수 있다. 단, 완성품은 유연성, 연성, 전성 등 금속의 특성을 지녀야 한다.\n- 종이 클립은 양의 실수 질량을 가져야 한다.\n- 물질로 종이 클립을 만드는 방법은 란츠-포르디 방법(OHS 58281)을 참고할 것\n- 종이 클립은&lt;color=red&gt;&lt;b&gt;[전송 중단 - 보안 침해 가능성 감지]&lt;/b&gt;&lt;/color&gt;\n</PaperclipFactory_OrdoText>
+  <AtomicReconstructor_HelpText>EMC와 전력을 공급하고 생산할 물품을 고르세요. 물품당 EMC 비용은 속도 배율의 제곱에 비례해 늘어납니다. 속도가 ×2이면 비용은 ×4 EMC입니다. 비싼 물품은 대체로 시간이 더 걸리고 무거운 물품은 EMC가 더 많이 듭니다. 재료를 선택해야 하는 물품은 생산할 수 없습니다.</AtomicReconstructor_HelpText>
+  <PRF_EmcPowerGenerator_HelpText>EMC로 전력을 생산합니다. 초당 소비량을 조절해 출력을 바꾸세요. ‘자기 개선’ 연구를 마치면 작동하는 동안 효율이 점점 높아집니다. 발전기를 끄거나 연료가 떨어지면 효율은 100%로 돌아갑니다.</PRF_EmcPowerGenerator_HelpText>
+  <PRFPaperclipDuplicator_HelpText>EMC를 저장하고 늘립니다. 잔액은 매일 5%씩 증가합니다. 저장 장치를 연결하면 EMC를 넣거나 꺼낼 수 있습니다.\n\n현재 잔액 = 처음 잔액 × 1.05^지난 일수.</PRFPaperclipDuplicator_HelpText>
 </LanguageData>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Slaughterhouse.label>macello avanzato</PRF_Slaughterhouse.label>
-  <PRF_Slaughterhouse.description>Macella automaticamente gli animali in eccesso secondo i tuoi limiti di gregge e consegna interi carni al risultato selezionato. Animali esplosivi come boomalopes e boomrats detonano all'interno della macchina, danneggiandola e richiedendo una riparazione. Controlla gli effetti di morte nelle impostazioni del macello.</PRF_Slaughterhouse.description>
-  <PRF_Slaughterhouse_II.label>macello armato T2</PRF_Slaughterhouse_II.label>
-  <PRF_Slaughterhouse_II.description>Macella automaticamente gli animali in eccesso secondo i tuoi limiti di gregge e consegna interi carni al risultato selezionato. La camera armata trattiene esplosioni e nubi tossiche durante la macellazione. Controlla le impostazioni del macello per effetti non familiari che potrebbero bypassare la protezione.</PRF_Slaughterhouse_II.description>
+  <PRF_Slaughterhouse.label>macello</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Macella automaticamente gli animali in eccesso secondo i limiti della mandria e depone le carcasse intere sulla cella di uscita scelta. Gli animali esplosivi, come boomalope e boomrat, esplodono nella macchina, che poi va riparata. Gli effetti di morte si trovano nelle impostazioni di macellazione.</PRF_Slaughterhouse.description>
+  <PRF_Slaughterhouse_II.label>macello corazzato T2</PRF_Slaughterhouse_II.label>
+  <PRF_Slaughterhouse_II.description>Macella automaticamente gli animali in eccesso secondo i limiti della mandria e depone le carcasse intere sulla cella di uscita scelta. La camera corazzata trattiene esplosioni e nubi tossiche. Controlla nelle impostazioni di macellazione gli effetti sconosciuti che possono aggirare la protezione.</PRF_Slaughterhouse_II.description>
 </LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RFE_WagonDroneDeliver.reportString>正在運送施工所需的 TargetA。</RFE_WagonDroneDeliver.reportString>
-  <RFE_WagonDroneReturn.reportString>正在返回載貨車。</RFE_WagonDroneReturn.reportString>
+  <RFE_WagonDroneDeliver.reportString>正在將 TargetA 送往施工處。</RFE_WagonDroneDeliver.reportString>
+  <RFE_WagonDroneReturn.reportString>正在返回運輸車。</RFE_WagonDroneReturn.reportString>
   <RFE_WagonDroneWait.reportString>正在等待安全的返回路線。</RFE_WagonDroneWait.reportString>
 </LanguageData>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_MiniDroneColumn.label>无人机柱</PRF_MiniDroneColumn.label>
-  <PRF_MiniDroneColumn.description>柱子里有 {drones} 架实用无人机，可打扫王座厅或餐厅、灭火、给火盆补充燃料并搬走地上的杂物。它还能支撑屋顶，外观也不错。</PRF_MiniDroneColumn.description>
+  <PRF_MiniDroneColumn.description>装有 {drones} 架灵巧无人机的柱子。无人机会打扫王座厅或餐厅、灭火、为火盆添加燃料，并把地上的东西搬走。它还能支撑屋顶，样子也很好看。</PRF_MiniDroneColumn.description>
   <PRF_MiniHelper.label>车间无人机站</PRF_MiniHelper.label>
-  <PRF_MiniHelper.description>小型车间助手可以在设定范围内搬运物品、操作开关、灭火和清扫。范围越大，耗电越多。</PRF_MiniHelper.description>
+  <PRF_MiniHelper.description>车间小帮手，可以在可调的范围内搬运、操作开关、灭火和打扫车间。范围越大，耗电越多。</PRF_MiniHelper.description>
 
 
   <PRFDrone.label>无人机</PRFDrone.label>
-  <PRFDrone.description>一个能够在低空飞行的小型无人机。</PRFDrone.description>
+  <PRFDrone.description>一架小型低空无人机。</PRFDrone.description>
   <PRFDrone.tools.0.label>头</PRFDrone.tools.0.label>
   <!-- No Leather: Butcher Products -->
   <!-- Meat Amount: 0 -->

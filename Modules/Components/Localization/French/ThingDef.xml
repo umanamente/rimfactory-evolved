@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_RoboticArm.label>bras robotique</PRF_RoboticArm.label>
-  <PRF_RoboticArm.description>Un bras robotique alimenté électriquement, indispensable à la construction d’édifices automatisés. Peut être fabriqué sur l’établi de machinerie robotisée.</PRF_RoboticArm.description>
+  <PRF_RoboticArm.description>Un bras robotique électrique nécessaire à la construction de bâtiments automatiques. Se fabrique à l'établi d'usinage robotisé.</PRF_RoboticArm.description>
   <PRF_ElectronicChip_I.label>puce IA basique</PRF_ElectronicChip_I.label>
-  <PRF_ElectronicChip_I.description>Un processeur tensoriel contenant la forme la plus élémentaire d’IA. Utilisé pour les premières machines et robots.</PRF_ElectronicChip_I.description>
-  <PRF_MachineFrame_II.label>cadre de machine moyen</PRF_MachineFrame_II.label>
-  <PRF_MachineFrame_II.description>Un cadre de machine de taille moyenne, utilisé pour la construction de machines plus complexes et plus grandes.</PRF_MachineFrame_II.description>
-  <PRF_MachineFrame_I.label>cadre de machine petit</PRF_MachineFrame_I.label>
-  <PRF_MachineFrame_I.description>Un cadre de machine petit mais simple, employé dans la construction d’édifices automatisés.</PRF_MachineFrame_I.description>
-  <PRF_MachineFrame_III.label>cadre de machine avancé</PRF_MachineFrame_III.label>
-  <PRF_MachineFrame_III.description>La coque vide d’un bâtiment d’automatisation avancée.</PRF_MachineFrame_III.description>
-  <PRF_DroneModule.label>VANT (emballé)</PRF_DroneModule.label>
-  <PRF_DroneModule.description>Un véhicule aérien sans pilote capable d’accomplir des tâches simples. Il devra être installé dans une station de drones pour recevoir la programmation appropriée.</PRF_DroneModule.description>
-  <PRF_ElectronicChip_II.label>cœur IA avancé</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_I.description>Une unité de calcul tensoriel dotée d'une IA très simple. Pour les premières machines et les premiers robots.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>châssis de machine moyen</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Un châssis de taille moyenne pour des machines plus grandes et plus complexes.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>petit châssis de machine</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Un petit châssis simple pour construire des bâtiments automatiques.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>châssis de machine avancé</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>La coque vide d'un bâtiment automatique avancé.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>module de drone</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Un engin volant sans pilote pour des tâches simples. Il doit être installé dans une station de drones pour recevoir le bon programme.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>noyau IA avancé</PRF_ElectronicChip_II.label>
   <PRF_ElectronicChip_II.description>Une unité de traitement avancée contenant une IA haute technologie, utilisée pour les machines et robots avancés.</PRF_ElectronicChip_II.description>
   <PRF_ElectronicChip_III.label>processeur à qubits</PRF_ElectronicChip_III.label>
-  <PRF_ElectronicChip_III.description>En informatique quantique, un qubit ou bit quantique est l’unité de base de l’information quantique – la version quantique du bit binaire classique, physiquement réalisé avec un dispositif à deux états. Un qubit est un système quantique à deux états, l’un des systèmes les plus simples illustrant la particularité de la mécanique quantique.</PRF_ElectronicChip_III.description>
+  <PRF_ElectronicChip_III.description>En informatique quantique, un qubit ou bit quantique est l'unité de base de l'information quantique, l'équivalent du bit classique, réalisé physiquement par un système à deux états. C'est l'un des systèmes quantiques les plus simples où se manifeste l'étrangeté de la mécanique quantique.</PRF_ElectronicChip_III.description>
 
-  <PRF_DataDisk.label>bande magnétique audio</PRF_DataDisk.label>
-  <PRF_DataDisk.description>Un rouleau de bande magnétique. Apparemment, il peut contenir 64 mégaoctets. Quelle primitivité… Il sert à créer des bases de recettes pour les machines PRF.</PRF_DataDisk.description>
+  <PRF_DataDisk.label>bobine de bande magnétique</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Une bobine de bande magnétique. Elle contiendrait 64 mégaoctets. Comme c'est primitif… Sert à construire les bases de recettes des machines PRF.</PRF_DataDisk.description>
 </LanguageData>

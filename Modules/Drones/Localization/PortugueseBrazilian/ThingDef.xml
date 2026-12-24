@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_MiniHelper.label>Estação auxiliar de mini oficina</PRF_MiniHelper.label>
-    <PRF_MiniHelper.description>Um mini ajudante de oficina capaz de transportar, sacudir, firefight e limpar sua oficina dentro de um intervalo (pode ser expandido com powerlider)</PRF_MiniHelper.description>
+    <PRF_MiniHelper.label>estação de drones de oficina</PRF_MiniHelper.label>
+    <PRF_MiniHelper.description>Uma pequena estação de drones que transporta, limpa, aciona interruptores e apaga incêndios em uma área ajustável da sua oficina. Uma área maior consome mais energia.</PRF_MiniHelper.description>
 
-    <PRF_MiniDroneColumn.label>coluna de drone</PRF_MiniDroneColumn.label>
-    <PRF_MiniDroneColumn.description>Uma coluna cheia de {drones} drones úteis que podem limpar seu throneroom ou eatinghall, matar incêndios, reabastecer seus braseiros e mover suas coisas para longe do chão. Também é capaz de segurar um telhado e tem uma aparência muito boa.</PRF_MiniDroneColumn.description>
+    <PRF_MiniDroneColumn.label>coluna de drones</PRF_MiniDroneColumn.label>
+    <PRF_MiniDroneColumn.description>Uma coluna com {drones} drones práticos que limpam a sala do trono ou o refeitório, apagam incêndios, abastecem os braseiros e recolhem o que está no chão. Além disso, ela sustenta o teto e é bonita.</PRF_MiniDroneColumn.description>
 
     <PRFDrone.label>drone</PRFDrone.label>
-    <PRFDrone.description>Um pequeno drone, que voa baixo.</PRFDrone.description>
+    <PRFDrone.description>Um pequeno drone que voa a baixa altura.</PRFDrone.description>
   <PRFDrone.tools.0.label>cabeça</PRFDrone.tools.0.label>
 </LanguageData>

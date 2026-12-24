@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_RecipeDatabase.label>banco de dados de receitas</PRF_RecipeDatabase.label>
-    <PRF_RecipeDatabase.description>Armazena receitas aprendidas de bancadas próximas. Reinstale dentro do alcance da montadora para compartilhá-las. O deslocamento preserva as receitas aprendidas, mas interrompe o aprendizado atual. As células brancas mostram o alcance de importação.</PRF_RecipeDatabase.description></LanguageData>
+    <PRF_RecipeDatabase.label>banco de dados de receitas portátil</PRF_RecipeDatabase.label>
+    <PRF_RecipeDatabase.description>Guarda as receitas aprendidas nas bancadas próximas. Coloque-o na área de dados de um montador para transferi-las. Se você o mover, as receitas aprendidas são mantidas e só o aprendizado em andamento é interrompido. As células brancas mostram a área de importação.</PRF_RecipeDatabase.description></LanguageData>

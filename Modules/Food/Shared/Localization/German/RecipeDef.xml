@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MakeNutrientPaste.label>Nährstoffpaste zubereiten</MakeNutrientPaste.label>
-  <MakeNutrientPaste.description>Eine Nährstoffpaste zubereiten, indem du Nährstoffe aus rohem Essen extrahierst.</MakeNutrientPaste.description>
-  <MakeNutrientPaste.jobString>Zubereitung einer Nährstoffpaste.</MakeNutrientPaste.jobString>
+  <MakeNutrientPaste.label>Nährpastenmahlzeit zubereiten</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Eine Nährpastenmahlzeit aus den Nährstoffen roher Lebensmittel zubereiten.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Bereitet eine Nährpastenmahlzeit zu.</MakeNutrientPaste.jobString>
   <MakeNutrientPasteBulk.label>Nährpastenmahlzeiten zubereiten ×10</MakeNutrientPasteBulk.label>
-  <MakeNutrientPasteBulk.description>Ein Batch von 10 Nährstoffpasten herstellen, indem du Nährstoffe aus rohem Essen extrahierst.</MakeNutrientPasteBulk.description>
-  <MakeNutrientPasteBulk.jobString>Mehrere Nährstoffpasten gleichzeitig zubereiten.</MakeNutrientPasteBulk.jobString>
+  <MakeNutrientPasteBulk.description>10 Nährpastenmahlzeiten aus den Nährstoffen roher Lebensmittel zubereiten.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Bereitet Nährpastenmahlzeiten zu.</MakeNutrientPasteBulk.jobString>
 </LanguageData>

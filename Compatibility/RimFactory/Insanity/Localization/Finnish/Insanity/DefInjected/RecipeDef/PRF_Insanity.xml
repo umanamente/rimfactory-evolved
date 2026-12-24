@@ -23,23 +23,23 @@
   <ArchoMakeMechSerumResurrector.jobString>Valmistetaan elvyttävää mekaseerumia.</ArchoMakeMechSerumResurrector.jobString>
   <ArchoMakeVanometricPowerCell.label>valmista vanometrinen energiakenno</ArchoMakeVanometricPowerCell.label>
   <ArchoMakeVanometricPowerCell.description>Valmista vanometrinen energiakenno.</ArchoMakeVanometricPowerCell.description>
-  <ArchoMakeVanometricPowerCell.jobString>Valmistetaan vanometristä energiakennoa.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeVanometricPowerCell.jobString>Valmistetaan vanometrista energiakennoa.</ArchoMakeVanometricPowerCell.jobString>
   <ArchoMakeInfiniteChemreactor.label>valmista loputon biopolttoainereaktori</ArchoMakeInfiniteChemreactor.label>
   <ArchoMakeInfiniteChemreactor.description>Valmista loputon biopolttoainereaktori.</ArchoMakeInfiniteChemreactor.description>
   <ArchoMakeInfiniteChemreactor.jobString>Valmistetaan loputonta biopolttoainereaktoria.</ArchoMakeInfiniteChemreactor.jobString>
-  <PRFFuseXAndYCOmposite.label>Yhdistä X‑ ja Y‑komposiitti</PRFFuseXAndYCOmposite.label>
-  <PRFFuseXAndYCOmposite.description>Valmista 40 Z‑komposiittia yhdistämällä 10 X‑komposiittiä ja 10 Y‑komposiittiä sekä volatitea.</PRFFuseXAndYCOmposite.description>
-  <PRFFuseXAndYCOmposite.jobString>Valmistetaan Z‑komposiitti.</PRFFuseXAndYCOmposite.jobString>
-  <MakePaperclips.label>ttee EMC (käsittele 1 esine)</MakePaperclips.label>
-  <MakePaperclips.description>Tee EMC, käsittelee 1 esinettä (10 pienelle volyymille) kerralla.</MakePaperclips.description>
-  <MakePaperclips.jobString>Valmistetaan EMC.</MakePaperclips.jobString>
-  <MakePaperclipsTake10Items.label>ttee EMC (käsittele 10 esinettä)</MakePaperclipsTake10Items.label>
-  <MakePaperclipsTake10Items.description>Tee EMC, käsittelee 10 esinettä (100 pienelle volyymille) kerralla.</MakePaperclipsTake10Items.description>
-  <MakePaperclipsTake10Items.jobString>Valmistetaan EMC.</MakePaperclipsTake10Items.jobString>
-  <MakePaperclipsTake75Items.label>ttee EMC (käsittele 75 esinettä)</MakePaperclipsTake75Items.label>
-  <MakePaperclipsTake75Items.description>Tee EMC, käsittelee 75 esinettä (750 pienelle volyymille) kerralla.</MakePaperclipsTake75Items.description>
-  <MakePaperclipsTake75Items.jobString>Valmistetaan EMC.</MakePaperclipsTake75Items.jobString>
-  <MakeAIPersonaCoreFromWeakAIChips.label>ttee AI‑henkilöystävästä heikosta AI‑siruista</MakeAIPersonaCoreFromWeakAIChips.label>
-  <MakeAIPersonaCoreFromWeakAIChips.description>Valmista tekoälyn persoonaydin yhdistämällä 10 heikkoa tekoälysirua.</MakeAIPersonaCoreFromWeakAIChips.description>
-  <MakeAIPersonaCoreFromWeakAIChips.jobString>Valmistetaan tekoälyn persoonaydintä.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+  <PRFFuseXAndYCOmposite.label>yhdistä X- ja Y-komposiitti</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Valmista 40 Z-komposiittia yhdistämällä 10 X-komposiittia ja 10 Y-komposiittia volatiitin avulla.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Valmistaa Z-komposiittia.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>valmista EMC:tä (1 esine)</MakePaperclips.label>
+  <MakePaperclips.description>Valmista EMC:tä yhdestä esineestä kerrallaan (pienistä esineistä 10).</MakePaperclips.description>
+  <MakePaperclips.jobString>Valmistaa EMC:tä.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>valmista EMC:tä (10 esinettä)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Valmista EMC:tä 10 esineestä kerrallaan (pienistä esineistä 100).</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Valmistaa EMC:tä.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>valmista EMC:tä (75 esinettä)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Valmista EMC:tä 75 esineestä kerrallaan (pienistä esineistä 750).</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Valmistaa EMC:tä.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>valmista tekoälyn persoonaydin yksinkertaisista tekoälysiruista</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Valmista tekoälyn persoonaydin yhdistämällä 10 yksinkertaista tekoälysirua.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Valmistaa tekoälyn persoonaydintä.</MakeAIPersonaCoreFromWeakAIChips.jobString>
 </LanguageData>

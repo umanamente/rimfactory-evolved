@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CaretakerDroneStation.label>Станция дронов смотрителей</CaretakerDroneStation.label>
-  <CaretakerDroneStation.description>Станция, вмещающая до 50 дронов, способных перетаскивать и чистить, стрелять и сражаться. Потребляет значительную энергию. Обычно вашей колонии требуется только 1 из них.</CaretakerDroneStation.description>
-  <ConstructionDroneStation.label>Станция дронов строителей</ConstructionDroneStation.label>
-  <ConstructionDroneStation.description>Станция, вмещающая до 50 дронов, способных копать и строить. Потребляет значительную энергию. Обычно вашей колонии требуется только 1 из них.</ConstructionDroneStation.description>
-  <GrowingDroneStation.label>Станция дронов фермеров</GrowingDroneStation.label>
-  <GrowingDroneStation.description>Станция, вмещающая до 50 дронов, способных сажать и собирать. Потребляет значительную энергию. Обычно вашей колонии требуется только 1 из них.</GrowingDroneStation.description>
+  <CaretakerDroneStation.label>станция дронов-смотрителей</CaretakerDroneStation.label>
+  <CaretakerDroneStation.description>Станция вмещает до 20 дронов, которые переносят предметы, убирают, работают с выключателями и тушат пожары. Потребляет много энергии. Обычно колонии хватает одной такой станции.</CaretakerDroneStation.description>
+  <ConstructionDroneStation.label>станция дронов-строителей</ConstructionDroneStation.label>
+  <ConstructionDroneStation.description>Станция вмещает до 20 дронов, которые добывают руду и строят. Потребляет много энергии. Обычно колонии хватает одной такой станции.</ConstructionDroneStation.description>
+  <GrowingDroneStation.label>сборщик диких растений</GrowingDroneStation.label>
+  <GrowingDroneStation.description>Станция вмещает до 20 дронов, которые рубят деревья и срезают растения. Потребляет много энергии. Обычно колонии хватает одной такой станции.</GrowingDroneStation.description>
   <WarDroneStation.label>станция дронов боевой поддержки</WarDroneStation.label>
   <WarDroneStation.description>Станция дронов для экстренной помощи колонистам. Дроны не ведут бой, но могут тушить пожары и снабжать миномёты. При наличии совместимых патчей они спасают и захватывают упавших пешек.</WarDroneStation.description>
 </LanguageData>

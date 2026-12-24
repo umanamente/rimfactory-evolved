@@ -23,23 +23,23 @@
   <ArchoMakeMechSerumResurrector.jobString>Resurrektor-Mech-Serum wird hergestellt.</ArchoMakeMechSerumResurrector.jobString>
   <ArchoMakeVanometricPowerCell.label>vanometrische Energiezelle herstellen</ArchoMakeVanometricPowerCell.label>
   <ArchoMakeVanometricPowerCell.description>Eine vanometrische Energiezelle herstellen.</ArchoMakeVanometricPowerCell.description>
-  <ArchoMakeVanometricPowerCell.jobString>vanometrische Energiezelle wird hergestellt.</ArchoMakeVanometricPowerCell.jobString>
+  <ArchoMakeVanometricPowerCell.jobString>Vanometrische Energiezelle wird hergestellt.</ArchoMakeVanometricPowerCell.jobString>
   <ArchoMakeInfiniteChemreactor.label>Endlos-Chemreaktor herstellen</ArchoMakeInfiniteChemreactor.label>
   <ArchoMakeInfiniteChemreactor.description>Einen Endlos-Chemreaktor herstellen.</ArchoMakeInfiniteChemreactor.description>
   <ArchoMakeInfiniteChemreactor.jobString>Endlos-Chemreaktor wird hergestellt.</ArchoMakeInfiniteChemreactor.jobString>
-  <PRFFuseXAndYCOmposite.label>X‑ und Y‑Komposite verschmelzen</PRFFuseXAndYCOmposite.label>
-  <PRFFuseXAndYCOmposite.description>Erstelle 40 Z‑Komposite, indem du 10 X‑Komposite und 10 Y‑Komposite mit Volatit verschmilzt.</PRFFuseXAndYCOmposite.description>
-  <PRFFuseXAndYCOmposite.jobString>Z‑Komposite herstellen.</PRFFuseXAndYCOmposite.jobString>
-  <MakePaperclips.label>EMC erzeugen (1 Stück)</MakePaperclips.label>
-  <MakePaperclips.description>Erzeuge EMC, indem du 1 Stück verarbeitest (10 für kleine Menge) auf einmal.</MakePaperclips.description>
-  <MakePaperclips.jobString>EMC erzeugen.</MakePaperclips.jobString>
-  <MakePaperclipsTake10Items.label>EMC erzeugen (10 Stück)</MakePaperclipsTake10Items.label>
-  <MakePaperclipsTake10Items.description>Erzeuge EMC, indem du 10 Stücke verarbeitest (100 für kleine Menge) auf einmal.</MakePaperclipsTake10Items.description>
-  <MakePaperclipsTake10Items.jobString>EMC erzeugen.</MakePaperclipsTake10Items.jobString>
-  <MakePaperclipsTake75Items.label>EMC erzeugen (75 Stück)</MakePaperclipsTake75Items.label>
-  <MakePaperclipsTake75Items.description>Erzeuge EMC, indem du 75 Stücke verarbeitest (750 für kleine Menge) auf einmal.</MakePaperclipsTake75Items.description>
-  <MakePaperclipsTake75Items.jobString>EMC erzeugen.</MakePaperclipsTake75Items.jobString>
-  <MakeAIPersonaCoreFromWeakAIChips.label>AI‑Persona‑Kern aus schwachen KI‑Chips herstellen</MakeAIPersonaCoreFromWeakAIChips.label>
-  <MakeAIPersonaCoreFromWeakAIChips.description>Einen KI-Personakern herstellen, indem 10 schwache KI-Chips verschmolzen werden.</MakeAIPersonaCoreFromWeakAIChips.description>
-  <MakeAIPersonaCoreFromWeakAIChips.jobString>KI-Persona-Kern herstellen.</MakeAIPersonaCoreFromWeakAIChips.jobString>
+  <PRFFuseXAndYCOmposite.label>X- und Y-Komposit verschmelzen</PRFFuseXAndYCOmposite.label>
+  <PRFFuseXAndYCOmposite.description>Stelle 40 Z-Komposit her, indem du 10 X-Komposit und 10 Y-Komposit mit Volatit verschmilzt.</PRFFuseXAndYCOmposite.description>
+  <PRFFuseXAndYCOmposite.jobString>Stellt Z-Komposit her.</PRFFuseXAndYCOmposite.jobString>
+  <MakePaperclips.label>EMC erzeugen (1 Gegenstand)</MakePaperclips.label>
+  <MakePaperclips.description>Erzeuge EMC, indem du jeweils 1 Gegenstand verarbeitest (10 bei kleinen Gegenständen).</MakePaperclips.description>
+  <MakePaperclips.jobString>Erzeugt EMC.</MakePaperclips.jobString>
+  <MakePaperclipsTake10Items.label>EMC erzeugen (10 Gegenstände)</MakePaperclipsTake10Items.label>
+  <MakePaperclipsTake10Items.description>Erzeuge EMC, indem du jeweils 10 Gegenstände verarbeitest (100 bei kleinen Gegenständen).</MakePaperclipsTake10Items.description>
+  <MakePaperclipsTake10Items.jobString>Erzeugt EMC.</MakePaperclipsTake10Items.jobString>
+  <MakePaperclipsTake75Items.label>EMC erzeugen (75 Gegenstände)</MakePaperclipsTake75Items.label>
+  <MakePaperclipsTake75Items.description>Erzeuge EMC, indem du jeweils 75 Gegenstände verarbeitest (750 bei kleinen Gegenständen).</MakePaperclipsTake75Items.description>
+  <MakePaperclipsTake75Items.jobString>Erzeugt EMC.</MakePaperclipsTake75Items.jobString>
+  <MakeAIPersonaCoreFromWeakAIChips.label>Personakern aus einfachen KI-Chips herstellen</MakeAIPersonaCoreFromWeakAIChips.label>
+  <MakeAIPersonaCoreFromWeakAIChips.description>Einen Personakern herstellen, indem 10 einfache KI-Chips verschmolzen werden.</MakeAIPersonaCoreFromWeakAIChips.description>
+  <MakeAIPersonaCoreFromWeakAIChips.jobString>Stellt einen Personakern her.</MakeAIPersonaCoreFromWeakAIChips.jobString>
 </LanguageData>

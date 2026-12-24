@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRFCoolDSU.label>jäähdytetty digitaalinen varasto</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Jäähdytetty digitaalinen varasto (DSU), johon mahtuu enintään {capacity} pinoa ruokaa. Kuluttaa {powerPerStack} W esinepinoa kohti. Sähkökatkon aikana varastoidut esineet ovat turvassa, mutta varastoon ei voi lisätä uusia esineitä.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>jäähdytetyn DSU:n tulo-/lähtöportti</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Kehittynyt liitäntäportti digitaaliseen varastoon. Se voidaan asettaa vastaanottamaan tai lähettämään esineitä mistä tahansa DSU:sta kaukaa kartalla. Tämä versio toimii yhteensopivien jäähdytettyjen varastojen kanssa.</PRF_IOPort_IFridge.description>
+  <PRFCoolDSU.description>Jäähdytetty digitaalinen varasto (DSU) enintään {capacity} pinolle ruokaa. Kuluttaa {powerPerStack} W pinoa kohti. Sähkökatkon aikana varastoidut tavarat ovat turvassa, mutta uusia ei oteta vastaan.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>jäähdytetty tulo-/lähtöportti</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Edistynyt portti digitaalisille varastoille. Vastaanottaa tai luovuttaa tavaroita mille tahansa kartan digitaaliselle varastolle. Tämä versio toimii yhteensopivien jääkaappien kanssa.</PRF_IOPort_IFridge.description>
 </LanguageData>

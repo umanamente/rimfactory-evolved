@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsPRF_MineShaft.label>esegui ordini nella scava mineraria</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.label>lavora al pozzo minerario</DoBillsPRF_MineShaft.label>
   <DoBillsPRF_MineShaft.verb>estrarre</DoBillsPRF_MineShaft.verb>
-  <DoBillsPRF_MineShaft.gerund>estrazione in</DoBillsPRF_MineShaft.gerund></LanguageData>
+  <DoBillsPRF_MineShaft.gerund>lavorando a</DoBillsPRF_MineShaft.gerund></LanguageData>

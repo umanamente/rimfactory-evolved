@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_ItemSlide.label>підйомник предметів</PRF_ItemSlide.label>
-  <PRF_ItemSlide.description>Цей підйомник/гопер використовується для того, щоб колонисти або дрони заповнювали стрічку без потреби у складській зоні та вилучувачі. По суті це маленька складська зона, що автоматично викидає предмети на стрічку.</PRF_ItemSlide.description></LanguageData>
+  <PRF_ItemSlide.label>конвеєрна гірка</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Із цією гіркою колоністи або дрони наповнюють стрічку перед нею без зони складу й маніпулятора. По суті, це невелике сховище, яке саме штовхає свій вміст на стрічку.</PRF_ItemSlide.description></LanguageData>

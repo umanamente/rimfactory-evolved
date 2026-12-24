@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFDroneStation_NumberOfDrones>Drone memorizzati: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneStation_NumberOfDrones>Droni a bordo: {0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>Drone</PRFDroneName>
   <PRFDroneStationLockdown>Blocco</PRFDroneStationLockdown>
   <PRFDroneStationLockdownDesc>Richiama tutti i droni attivi e disabilita la stazione di droni.</PRFDroneStationLockdownDesc>
@@ -8,16 +8,16 @@
   <PRFDroneStationLockdownAllDesc>Attiva il blocco per tutte le stazioni di droni sulla mappa.</PRFDroneStationLockdownAllDesc>
   <PRFDroneStationLiftLockdownAll>Riattiva tutto</PRFDroneStationLiftLockdownAll>
   <PRFDroneStationLiftLockdownAllDesc>Riattiva tutte le stazioni di droni sulla mappa.</PRFDroneStationLiftLockdownAllDesc>
-  <PRFDroneStationSelectArea>{0}\n Seleziona area</PRFDroneStationSelectArea>
+  <PRFDroneStationSelectArea>{0}\nSeleziona area</PRFDroneStationSelectArea>
   <PRFDroneStationUnrestricted>Senza restrizioni</PRFDroneStationUnrestricted>
-  <ITab_DroneStation_labelKey>Impostazioni</ITab_DroneStation_labelKey>
-  <ITab_DroneStation_InfoLabel>Attiva/disattiva lavori per questa stazione di droni</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_labelKey>Opzioni</ITab_DroneStation_labelKey>
+  <ITab_DroneStation_InfoLabel>Attiva o disattiva i compiti di questa stazione di droni</ITab_DroneStation_InfoLabel>
   <ITab_DroneStation_HeaderLabel>Impostazioni della stazione di droni</ITab_DroneStation_HeaderLabel>
-  <ITab_DroneStation_averageskill>Livello medio competenze rilevanti: </ITab_DroneStation_averageskill>
-  <ITab_DroneStation_Sleeptimes>Orari di riposo della stazione di droni (in rosso)</ITab_DroneStation_Sleeptimes>
-  <ITab_DroneStation_SetTargetFuel>Livello carburante della stazione di droni</ITab_DroneStation_SetTargetFuel>
-  <RFE_DroneControl_Title>Drone</RFE_DroneControl_Title>
-  <RFE_DroneControl_Tip>Gestisci il richiamo e l'autorizzazione al lancio dei drone per le stazioni selezionate, i loro gruppi o tutte le tue stazioni su questa mappa.</RFE_DroneControl_Tip>
+  <ITab_DroneStation_averageskill>Media delle abilità rilevanti: </ITab_DroneStation_averageskill>
+  <ITab_DroneStation_Sleeptimes>Orari di riposo dei droni (in rosso)</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_SetTargetFuel>Livello di combustibile della stazione di droni</ITab_DroneStation_SetTargetFuel>
+  <RFE_DroneControl_Title>Droni</RFE_DroneControl_Title>
+  <RFE_DroneControl_Tip>Gestisci il richiamo e il permesso di decollo delle stazioni selezionate, dei loro gruppi o di tutte le tue stazioni su questa mappa.</RFE_DroneControl_Tip>
   <RFE_DroneControl_Groups>Gruppi</RFE_DroneControl_Groups>
   <RFE_DroneControl_Map>Tutta la mappa</RFE_DroneControl_Map>
   <RFE_DroneControl_ThisStation>Questa stazione</RFE_DroneControl_ThisStation>
@@ -29,13 +29,13 @@
   <RFE_DroneControl_NewGroup>Nuovo gruppo</RFE_DroneControl_NewGroup>
   <RFE_DroneControl_Create>Crea</RFE_DroneControl_Create>
   <RFE_DroneControl_InvalidName>Inserisci un nome di gruppo unico.</RFE_DroneControl_InvalidName>
-  <RFE_DroneControl_NoGroups>Nessun gruppo ancora. Assegna un gruppo per crearne uno.</RFE_DroneControl_NoGroups>
+  <RFE_DroneControl_NoGroups>Nessun gruppo. Assegna un gruppo a una stazione per crearne uno.</RFE_DroneControl_NoGroups>
   <RFE_DroneControl_Empty>Nessuna stazione</RFE_DroneControl_Empty>
   <RFE_DroneControl_Count>{0} di {1} bloccate</RFE_DroneControl_Count>
   <RFE_DroneControl_Allowed>Lancio consentito</RFE_DroneControl_Allowed>
   <RFE_DroneControl_Blocked>Lancio bloccato</RFE_DroneControl_Blocked>
   <RFE_DroneControl_Recall>Richiama</RFE_DroneControl_Recall>
   <RFE_DroneControl_Permit>Consenti lancio</RFE_DroneControl_Permit>
-  <RFE_DroneControl_RecallTip>Interrompi i drone attivi e riportali alle loro stazioni. Impedisci nuovi lanci finché il lockdown non viene sollevato.</RFE_DroneControl_RecallTip>
-  <RFE_DroneControl_PermitTip>Solleva il lockdown. Le stazioni possono lanciare droni quando dispongono di energia, droni disponibili e compiti. I droni in ritorno completano il viaggio.</RFE_DroneControl_PermitTip>
+  <RFE_DroneControl_RecallTip>Interrompe i droni attivi e li rimanda alle loro stazioni. Nessun nuovo decollo finché il blocco non viene tolto.</RFE_DroneControl_RecallTip>
+  <RFE_DroneControl_PermitTip>Toglie il blocco. Le stazioni lanciano droni quando hanno corrente, droni disponibili e compiti. I droni sulla via del ritorno finiscono prima il viaggio.</RFE_DroneControl_PermitTip>
 </LanguageData>

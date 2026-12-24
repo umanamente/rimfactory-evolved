@@ -2,12 +2,12 @@
 <LanguageData>
 
     <PRF_TypeOneAssembler_I.label>montador</PRF_TypeOneAssembler_I.label>
-    <PRF_TypeOneAssembler_I.description>Um montador automático controlado por um computador. Apesar de ser chamado de montador, ele também é capaz de procedimentos mais simples, como cortar blocos de pedra e trabalhar na refinaria.\n\nBaixa receitas de um banco de dados de receitas adjacente.\n\nCélula branca é o intervalo de entrada, célula azul é intervalo db, célula amarela é saída</PRF_TypeOneAssembler_I.description>
+    <PRF_TypeOneAssembler_I.description>Um montador controlado por computador. Apesar do nome, também sabe fazer trabalhos simples, como cortar pedra e refinar.\n\nCarrega as receitas de um banco de dados próximo.\n\nAs células brancas mostram a área de entrada, as azuis a área de dados e a amarela a saída.</PRF_TypeOneAssembler_I.description>
 
     <PRF_TypeTwoAssembler_I.label>montador adaptativo</PRF_TypeTwoAssembler_I.label>
-    <PRF_TypeTwoAssembler_I.description>Montadora automática com inteligência artificial primitiva. A rede neural melhora velocidade e qualidade com a prática e substitui gradualmente algoritmos de receitas em desuso. Conecta-se a bancos de dados próximos. Células brancas indicam entrada, azuis o alcance do banco de dados e a amarela a saída.</PRF_TypeTwoAssembler_I.description>
-  <PRF_TypeTwoAssembler_II.label>montadora quântica (prime)</PRF_TypeTwoAssembler_II.label>
-  <PRF_TypeTwoAssembler_II.description>Montadora aprimorada. Começa muito devagar, mas já produz com qualidade normal em vez de péssima e, assim, melhora mais rápido. O alcance do banco de receitas é muito amplo.\n\nAs células brancas mostram a área de entrada, as azuis indicam o alcance do banco de receitas e a amarela é a saída.</PRF_TypeTwoAssembler_II.description>
-  <PRF_TypeTwoAssembler_III.label>montadora quântica (com overclock)</PRF_TypeTwoAssembler_III.label>
-  <PRF_TypeTwoAssembler_III.description>Montadora de alto desempenho. Começa mais rápida e atinge uma velocidade maior que a das outras montadoras, mas produz itens de qualidade baixa. O alcance do banco de receitas é muito amplo.\n\nAs células brancas mostram a área de entrada, as azuis indicam o alcance do banco de receitas e a amarela é a saída.</PRF_TypeTwoAssembler_III.description>
+    <PRF_TypeTwoAssembler_I.description>Um montador dirigido por uma IA primitiva.\n\nUma rede neural simples permite que ele aprenda e faça cada receita com cada vez mais precisão e rapidez. Como seu processamento e sua memória são limitados, ele esquece aos poucos as receitas que não usa.\n\nCarrega as receitas de um banco de dados próximo.\n\nAs células brancas mostram a área de entrada, as azuis a área de dados e a amarela a saída.</PRF_TypeTwoAssembler_I.description>
+  <PRF_TypeTwoAssembler_II.label>montador quântico (Prime)</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>Esta versão melhorada trabalha muito devagar, mas começa com qualidade normal em vez de horrível e por isso melhora mais cedo. Sua área de dados é enorme.\n\nAs células brancas mostram a área de entrada, as azuis a área de dados e a amarela a saída.</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>montador quântico (overclock)</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>Um montador de alto nível que arranca mais rápido e atinge velocidades maiores que os outros, mas com má qualidade. Sua área de dados é enorme.\n\nAs células brancas mostram a área de entrada, as azuis a área de dados e a amarela a saída.</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

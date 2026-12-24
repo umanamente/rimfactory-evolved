@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <AtomicReconstructor.label>원자 재구성기</AtomicReconstructor.label>
-  <AtomicReconstructor.description>에너지 큐브(EMC)를 원재료로 되돌립니다. 청사진 데이터베이스처럼 작동해 EMC를 다시 필요한 자원으로 재구성합니다.</AtomicReconstructor.description>
+  <AtomicReconstructor.description>에너지 큐브(EMC)를 다시 원재료로 바꿉니다.\nEMC를 재료로 바꾸는 데 필요한 도식을 보관하고 있습니다.</AtomicReconstructor.description>
   <PRFComputronium.label>컴퓨트로늄</PRFComputronium.label>
-  <PRFComputronium.description>초당 엄청난 수의 병렬 부동 소수점 연산을 수행할 수 있는 전자 장치 집합체입니다. 자체 인공지능은 없으며 초지능 인공지능을 수용하기 위해 제작된 것으로 보입니다.</PRFComputronium.description>
+  <PRFComputronium.description>초당 10^63회가 넘는 병렬 부동 소수점 연산을 수행하는 전자 장치 묶음입니다. 자체 인공지능은 없으며, 아마도 초지능 인공지능을 담기 위해 만들어진 듯합니다.</PRFComputronium.description>
   <PRFHexCapacitor.label>육각 축전기</PRFHexCapacitor.label>
-  <PRFHexCapacitor.description>육각 셀을 이용해 1600만 W·일의 에너지를 저장하는 축전지입니다. 효율은 100%이며 방수 기능이 있습니다.</PRFHexCapacitor.description>
+  <PRFHexCapacitor.description>육각형 셀로 이루어진 축전지로 1600만 W·일을 저장합니다. 효율은 100%이며 방수 처리되었습니다.</PRFHexCapacitor.description>
   <PRFMegaCapacitor.label>대형 축전기</PRFMegaCapacitor.label>
-  <PRFMegaCapacitor.description>100만 W·일의 에너지를 저장하는 축전지입니다. 효율은 100%이며 방수 기능이 있습니다.</PRFMegaCapacitor.description>
+  <PRFMegaCapacitor.description>1000000 W·일을 저장하는 축전지입니다. 효율은 100%이며 방수 처리되었습니다.</PRFMegaCapacitor.description>
   <PRFPaperclipDuplicator.label>EMC 복제기</PRFPaperclipDuplicator.label>
-  <PRFPaperclipDuplicator.description>EMC를 복제하도록 설정한 바나흐-타르스키 복제기입니다. 저장 EMC가 매일 5% 증가합니다. 장치를 조작하면 저장된 EMC가 모두 파괴됩니다.</PRFPaperclipDuplicator.description>
+  <PRFPaperclipDuplicator.description>EMC를 늘리도록 조정한 바나흐-타르스키 복제기입니다. EMC 보유량이 매일 5%씩 늘어납니다. 복제기를 개조하려 하면 안에 저장된 EMC가 모두 파괴됩니다.</PRFPaperclipDuplicator.description>
   <PRFQuantumComputer.label>양자 장치</PRFQuantumComputer.label>
-  <PRFQuantumComputer.description>인새니티 기술 연구에 필요한 장치로 연구 속도를 75% 높입니다. 하이테크 연구 작업대 근처에 배치해야 하며 많은 전력을 소비합니다. 연구 작업대 하나에는 양자 장치 하나만 연결할 수 있습니다.</PRFQuantumComputer.description>
+  <PRFQuantumComputer.description>광기 어린 기술을 연구하는 데 필요하며 연구 속도를 75% 높입니다. 첨단 연구 작업대 가까이에 놓아야 합니다. 전력을 많이 소비합니다. 연구 작업대 하나에 양자 장치 하나만 연결할 수 있습니다.</PRFQuantumComputer.description>
   <PRFVolatiteChunk.label>볼라타이트 덩어리</PRFVolatiteChunk.label>
-  <PRFVolatiteChunk.description>재료로는 사용할 수 없습니다. 바노메트릭스 제작에 사용됩니다. 매우 불안정하여 24시간 내에 분해됩니다.</PRFVolatiteChunk.description>
+  <PRFVolatiteChunk.description>재료로는 쓸 수 없지만 배노메트릭 장치를 만드는 데 필요합니다. 매우 불안정해서 24시간 안에 붕괴합니다.</PRFVolatiteChunk.description>
   <PRFXComposite.label>X 복합재</PRFXComposite.label>
-  <PRFXComposite.description>매우 아름답고 부드러운 소재입니다. 독특한 분자 구조로 직물과 금속의 역할을 모두 수행합니다.</PRFXComposite.description>
+  <PRFXComposite.description>매우 아름답고 부드러운 소재입니다. 독특한 분자 구조 덕분에 직물로도 금속으로도 쓸 수 있습니다.</PRFXComposite.description>
   <PRFYComposite.label>Y 복합재</PRFYComposite.label>
-  <PRFYComposite.description>매우 단단하고 질긴 소재입니다. 플라스틸의 네 배 내구도를 가지며 이 재료로 만든 무기의 재사용 대기 시간이 크게 단축됩니다.</PRFYComposite.description>
+  <PRFYComposite.description>매우 단단하고 튼튼한 소재로 내구도가 플라스틸의 네 배입니다. Y 복합재로 만든 무기는 재사용 대기시간이 눈에 띄게 짧습니다.</PRFYComposite.description>
   <PRFZComposite.label>Z 복합재</PRFZComposite.label>
-  <PRFZComposite.description>적절한 조건에서는 사실상 어떤 창발적 특성도 가질 수 있는 특이 물질입니다. 목재, 금속, 석재, 직물로 기능하며 단단하면서도 쉽게 휘고 날카로우면서도 성형하기 쉽습니다.</PRFZComposite.description>
+  <PRFZComposite.description>알맞은 조건에서는 거의 모든 성질을 가질 수 있는 기이한 소재입니다. 나무, 금속, 석재, 직물로 쓸 수 있습니다. 단단하면서도 잘 휘고, 날카로우면서도 빚기 쉽습니다.</PRFZComposite.description>
   <PRF_EmcPowerGenerator.label>EMC 발전기</PRF_EmcPowerGenerator.label>
-  <PRF_EmcPowerGenerator.description>EMC를 소비하여 전력을 생산합니다. 연료는 수동으로 공급해야 합니다.</PRF_EmcPowerGenerator.description>
+  <PRF_EmcPowerGenerator.description>EMC로 전기를 생산합니다. 사람이 직접 연료를 넣어야 합니다.</PRF_EmcPowerGenerator.description>
   <Paperclip.label>EMC</Paperclip.label>
-  <Paperclip.description>EMC(에너지-물질 공유)는 물품을 EMC로 변환할 때 사용하는 일종의 화폐입니다. 각 에너지 큐브의 질량은 정확히 1g입니다. 원재료로 되돌리거나 다른 장치의 연료로 사용할 수 있습니다. 등가교환의 개념입니다.\n\nEMC는 질량과 에너지의 등가를 나타내는 아인슈타인의 E=mc² 공식과 관련이 있을지도 모릅니다.</Paperclip.description>
+  <Paperclip.description>EMC(Energy Matter Covalence, 에너지 물질 공유가)는 물품을 EMC로 바꿀 때 쓰는 ‘화폐’입니다.\n하나의 무게가 정확히 1그램인 작은 에너지 큐브입니다.\n다시 원재료로 바꾸거나 여러 장치의 연료로 쓸 수 있습니다. 일종의 등가 교환이라고 생각하면 됩니다.\n\nEMC는 질량과 에너지의 등가를 나타내는 아인슈타인의 유명한 방정식 E=mc²와도 관련이 있을 수 있습니다.</Paperclip.description>
   <PaperclipFactory.label>에너지 응축기</PaperclipFactory.label>
-  <PaperclipFactory.description>금속, 식물, 사체 등 투입된 원재료를 EMC로 응축하는 기계입니다.</PaperclipFactory.description>
+  <PaperclipFactory.description>금속, 식물, 시체를 가리지 않고 어떤 원재료에서든 EMC를 뽑아내는 기계입니다.</PaperclipFactory.description>
 </LanguageData>

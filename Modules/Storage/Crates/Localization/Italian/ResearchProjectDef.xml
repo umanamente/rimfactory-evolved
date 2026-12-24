@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Crates.label>casse di deposito in legno</PRF_Crates.label>
-  <PRF_Crates.description>Le semplici casse di stoccaggio permettono a molte pile di oggetti di rimanere organizzate ed efficienti nello spazio.</PRF_Crates.description>
-  <PRF_SteelCrates.label>casse di deposito in acciaio</PRF_SteelCrates.label>
-  <PRF_SteelCrates.description>Materiali più resistenti consentono un maggiore spazio di stoccaggio.</PRF_SteelCrates.description></LanguageData>
+  <PRF_Crates.label>casse di legno</PRF_Crates.label>
+  <PRF_Crates.description>Semplici casse tengono molte pile in ordine e in poco spazio.</PRF_Crates.description>
+  <PRF_SteelCrates.label>casse d'acciaio</PRF_SteelCrates.label>
+  <PRF_SteelCrates.description>Un materiale più resistente aumenta la capacità.</PRF_SteelCrates.description></LanguageData>

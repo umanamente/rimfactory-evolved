@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_Destroy_Wastepack.label>знищити Wastepack</PRF_Destroy_Wastepack.label>
-  <PRF_Destroy_Wastepack.description>Знищити Wastepack.</PRF_Destroy_Wastepack.description>
-  <PRF_Destroy_Wastepack.jobString>Порошіння Wastepack.</PRF_Destroy_Wastepack.jobString>
+  <PRF_Destroy_Wastepack.label>знищити пакет з відходами</PRF_Destroy_Wastepack.label>
+  <PRF_Destroy_Wastepack.description>Знищити пакет з відходами.</PRF_Destroy_Wastepack.description>
+  <PRF_Destroy_Wastepack.jobString>Розпилює пакет з відходами.</PRF_Destroy_Wastepack.jobString>
 </LanguageData>

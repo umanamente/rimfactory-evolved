@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SALAutoMinerI.label>Minería automática S.A.L</PRF_SALAutoMinerI.label>
-  <PRF_SALAutoMinerI.description>Un fabricante modificado capaz de realizar operaciones mineras avanzadas; más útil frente a un extractor de núcleo profundo.</PRF_SALAutoMinerI.description>
-  <PRF_AutoCrafter.label>Ensamblador Mk.II S.A.L</PRF_AutoCrafter.label>
-  <PRF_AutoCrafter.description>El ensamblador automático Mk.II es la columna vertebral del Proyecto S.A.L, una construcción pequeña pero potente capaz de fabricar recetas de forma autónoma. Aunque más avanzado que el modelo básico con habilidad de fabricación {craftingSkill}, cualquier obra producida por este dispositivo sigue siendo muy básica.</PRF_AutoCrafter.description>
-  <PRF_AutoCrafterSimple.label>Ensamblador Mk.I S.A.L</PRF_AutoCrafterSimple.label>
-  <PRF_AutoCrafterSimple.description>Un ensamblador S.A.L de primera generación. Habilidad de fabricación: {craftingSkill}; otras habilidades varían según la tarea. Apunta su flecha hacia el punto de interacción del banco de trabajo.</PRF_AutoCrafterSimple.description>
-  <PRF_GodlyCrafter.label>Fabricante principal S.A.L</PRF_GodlyCrafter.label>
-  <PRF_GodlyCrafter.description>Un dispositivo capaz de asombrar hasta a los archotecnológicos: el fabricante divino S.A.L trabaja a una velocidad que desafía toda lógica. Ideal para fabricar en masa objetos de gran calidad, probablemente vale tanto como el resto de tu colonia junta. Puede que incinere el universo. O puede que no.\n¿Será este el primer paso hacia la locura?!#...</PRF_GodlyCrafter.description>
-  <PRF_OverclockedAutoAssembler.label>Ensamblador sobreacelerado S.A.L</PRF_OverclockedAutoAssembler.label>
-  <PRF_OverclockedAutoAssembler.description>Un ensamblador automático modificado para priorizar la velocidad sobre la calidad. Cualquier idiota de tu colonia lo haría mejor, pero esta máquina trabaja a un ritmo absurdo y nunca descansa.</PRF_OverclockedAutoAssembler.description>
-  <PRF_OverclockedAutoAssemblerII.label>Ensamblador sobreacelerado Mk.II S.A.L</PRF_OverclockedAutoAssemblerII.label>
-  <PRF_OverclockedAutoAssemblerII.description>Un ensamblador automático avanzado y sobreacelerado que deja en ridículo las líneas de producción de Henry Ford. La calidad es de risa, pero puede hacer el trabajo de todo un equipo de idiotas.\n«¿Entonces te hace más listo?» «No, te hace tonto más deprisa».</PRF_OverclockedAutoAssemblerII.description>
-  <PRF_SALAutoCooker.label>Cocina automática S.A.L</PRF_SALAutoCooker.label>
-  <PRF_SALAutoCooker.description>Un ensamblador S.A.L especializado en cocina. Su habilidad de cocina de {cookingSkill} supera la de los ensambladores S.A.L generales Mk.I y Mk.II. Trabaja a la misma velocidad que el Mk.I y más despacio que el Mk.II.</PRF_SALAutoCooker.description>
-  <PRF_TheArtMachine.label>Máquina de arte Mk.I S.A.L</PRF_TheArtMachine.label>
-  <PRF_TheArtMachine.description>Un fabricante automático diseñado específicamente para crear obras de arte de calidad moderada mediante algoritmos heurísticos a un ritmo inalcanzable para cualquier ser humano: produce arte como una manguera contra incendios arroja agua.</PRF_TheArtMachine.description>
-  <PRF_TheArtMaster.label>Máquina de arte Mk.II S.A.L</PRF_TheArtMaster.label>
-  <PRF_TheArtMaster.description>Un auto-fabricante altamente avanzado que utiliza una base de datos con varios miles de años de expresión artística para producir obras de calidad magistral a un ritmo absurdo: ¡una explosión volcánica de arte!</PRF_TheArtMaster.description>
+  <PRF_SALAutoMinerI.label>minero S.A.L.</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Un ensamblador modificado para la extracción exigente. Útil sobre todo delante de un taladro de profundidad.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>ensamblador S.A.L. Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>El ensamblador Mk.II es la columna vertebral de S.A.L., un edificio pequeño pero capaz que hace recetas por su cuenta. Con una habilidad de fabricación de {craftingSkill} supera al modelo básico, pero su arte sigue siendo muy simple.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>ensamblador S.A.L. Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>Ensamblador S.A.L. de primera generación. Habilidad de fabricación: {craftingSkill}. Las demás habilidades dependen de la tarea. Apunta la flecha a la celda de trabajo de una mesa.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>artífice supremo S.A.L.</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Un dispositivo que asombraría incluso a los arcotecs. Trabaja tan rápido que desafía la razón. Perfecto para producir en masa objetos de alta calidad, y probablemente vale tanto como el resto de la colonia. Podría incinerar el universo. O quizá no.\n¿¡Es este el primer paso hacia la locura!?#…</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>ensamblador S.A.L. con overclock</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Un ensamblador modificado para dar prioridad a la velocidad sobre la calidad. Cualquier idiota de tu colonia lo haría mejor, pero esta máquina trabaja a un ritmo absurdo y nunca descansa.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>ensamblador S.A.L. con overclock Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Un ensamblador avanzado con overclock que deja en ridículo las cadenas de montaje de Henry Ford. La calidad es penosa, pero hace el trabajo de todo un equipo de idiotas.\n«¿Entonces te hace más listo?» «No, tonto más rápido.»</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>cocina S.A.L.</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Un ensamblador S.A.L. especializado en cocina. Su habilidad de cocina de {cookingSkill} supera la de los modelos S.A.L. genéricos Mk.I y Mk.II. Trabaja a la velocidad del Mk.I y más despacio que el Mk.II.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>máquina de arte S.A.L. Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Un autómata especial que crea arte de calidad media con algoritmos heurísticos. Trabaja al ritmo de un artista humano, pero no para nunca: escupe arte como una boca de incendios escupe agua.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>máquina de arte S.A.L. Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Un autómata de vanguardia que recurre a una base de datos con milenios de arte y crea obras magistrales. Trabaja al ritmo de un artista humano, pero sin una sola pausa: ¡una lenta erupción volcánica de arte!</PRF_TheArtMaster.description>
 </LanguageData>

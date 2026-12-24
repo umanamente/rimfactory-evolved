@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DoBillsRoboticMachiningTable.label>在機器人加工台執行工作</DoBillsRoboticMachiningTable.label>
-  <DoBillsRoboticMachiningTable.verb>加工</DoBillsRoboticMachiningTable.verb>
-  <DoBillsRoboticMachiningTable.gerund>正在加工</DoBillsRoboticMachiningTable.gerund>
+  <DoBillsRoboticMachiningTable.label>在機器人加工桌執行清單</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.verb>工作</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>工作於</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_MasonButton>Maçon</RFE_MasonButton>
-  <RFE_RecyclerButton>Déchiqueteur</RFE_RecyclerButton>
+  <RFE_RecyclerButton>Broyeur</RFE_RecyclerButton>
   <RFE_PrinterButton>Imprimante 3D</RFE_PrinterButton>
   <RFE_RefineryButton>Raffinerie</RFE_RefineryButton>
   <RFE_PartsButton>Pièces</RFE_PartsButton>
   <RFE_PartArm>Bras robotique</RFE_PartArm>
-  <RFE_PartFrameSmall>Cadre petit</RFE_PartFrameSmall>
-  <RFE_PartFrameMedium>Cadre moyen</RFE_PartFrameMedium>
-  <RFE_PartFrameLarge>Cadre grand</RFE_PartFrameLarge>
-  <RFE_RotorLights>Lumières du déchiqueteur</RFE_RotorLights>
-  <RFE_RotorLightsDesc>Choisissez une couleur de lumière pour chaque état de ce déchiqueteur.</RFE_RotorLightsDesc>
-  <RFE_LightWorking>Fonctionnement</RFE_LightWorking>
+  <RFE_PartFrameSmall>Petit châssis</RFE_PartFrameSmall>
+  <RFE_PartFrameMedium>Châssis moyen</RFE_PartFrameMedium>
+  <RFE_PartFrameLarge>Grand châssis</RFE_PartFrameLarge>
+  <RFE_RotorLights>Éclairage</RFE_RotorLights>
+  <RFE_RotorLightsDesc>Choisissez une couleur pour chaque état de ce broyeur.</RFE_RotorLightsDesc>
+  <RFE_LightWorking>En marche</RFE_LightWorking>
   <RFE_LightWaiting>Inactif</RFE_LightWaiting>
   <RFE_LightFault>Panne</RFE_LightFault>
   <RFE_RotorAmber>Ambre</RFE_RotorAmber>
   <RFE_RotorIce>Turquoise</RFE_RotorIce>
   <RFE_RotorRed>Rouge</RFE_RotorRed>
-  <RFE_RotorOff>Désactivé(e)</RFE_RotorOff>
+  <RFE_RotorOff>Éteint</RFE_RotorOff>
   <RFE_RecycleApparel>Vêtements</RFE_RecycleApparel>
   <RFE_RecycleWeapon>Armes</RFE_RecycleWeapon>
-  <RFE_RecycleWaste>Dérivés</RFE_RecycleWaste>
-  <RFE_RecycleMech>Mechanoïdes</RFE_RecycleMech>
+  <RFE_RecycleWaste>Déchets</RFE_RecycleWaste>
+  <RFE_RecycleMech>Mécanoïdes</RFE_RecycleMech>
   <RFE_RecycleChunks>Blocs</RFE_RecycleChunks>
   <RFE_PrintSmall>Petite</RFE_PrintSmall>
   <RFE_PrintLarge>Grande</RFE_PrintLarge>

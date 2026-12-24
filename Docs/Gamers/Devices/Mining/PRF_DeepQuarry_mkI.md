@@ -12,7 +12,7 @@ language: en
 
 ## What it does
 
-Digs out stone, ore and components at random. It burns wood and needs no electricity.
+Digs out stone and raw materials at random. It burns wood and needs no electricity.
 
 ## How to build
 

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>是否宰殺與殖民者建立羈絆的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>設定此機器可以宰殺哪些動物。</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>是否允許這台機器宰殺動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>指定要留下的{0}{1}動物數量。</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>是否宰殺懷孕的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>是否宰殺受過訓練的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>此機器是否屠宰與殖民者有羈絆的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>設定此機器的屠宰對象。</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>此機器是否屠宰動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>設定保留多少隻{0}{1}不屠宰。</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>此機器是否屠宰懷孕的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>此機器是否屠宰受過訓練的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>設定</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF_Slaughterhouse_HelpText>依年齡、性別或牲畜總數等設定自動宰殺。可搭配絞肉機及牲畜工作站，讓畜牧作業全自動化。</PRF_Slaughterhouse_HelpText>
+  <PRF_Slaughterhouse_HelpText>自動屠宰符合設定條件的動物，條件包括年齡、性別和總數。搭配絞肉機和牲畜工作站，即可實現真正的自動化畜牧。</PRF_Slaughterhouse_HelpText>
   <PRFSlaughterhouseTab>屠宰</PRFSlaughterhouseTab>
   <RFE.Slaughter.Effect>死亡效果</RFE.Slaughter.Effect>
   <RFE.Slaughter.Blast>爆炸</RFE.Slaughter.Blast>
   <RFE.Slaughter.ChanceBlast>可能爆炸</RFE.Slaughter.ChanceBlast>
-  <RFE.Slaughter.Gas>毒氣云</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Gas>毒雲</RFE.Slaughter.Gas>
   <RFE.Slaughter.Drops>掉落物品</RFE.Slaughter.Drops>
   <RFE.Slaughter.Splits>分裂</RFE.Slaughter.Splits>
-  <RFE.Slaughter.NoBody>無尸體</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.NoBody>沒有屍體</RFE.Slaughter.NoBody>
   <RFE.Slaughter.Unknown>？未知</RFE.Slaughter.Unknown>
-  <RFE.Slaughter.UnknownTip>某個模群組添加了未知的死亡效果。屠宰室可能無法防護。允許屠宰前請檢查該動物。</RFE.Slaughter.UnknownTip>
-  <RFE.Slaughter.UnknownAlert>{0} — 未知的死亡效果。即使裝甲屠宰室也可能不安全。</RFE.Slaughter.UnknownAlert>
-  <RFE.Slaughter.Contained>裝甲屠宰室容納爆炸，防止爆炸傷害和火災。</RFE.Slaughter.Contained>
-  <RFE.Slaughter.Exposed>爆炸將在屠宰場發生，損壞機器并危及附近物品及動物。</RFE.Slaughter.Exposed>
-  <RFE.Slaughter.GasInside>屠宰室可阻隔毒氣。</RFE.Slaughter.GasInside>
-  <RFE.Slaughter.GasOutside>毒氣將從屠宰場擴散。</RFE.Slaughter.GasOutside>
-  <RFE.Slaughter.DropsTip>動物可能掉落額外物品。仍采用模群組設定的掉落概率。</RFE.Slaughter.DropsTip>
-  <RFE.Slaughter.SplitsTip>此動物死亡時可能產生新的生物。</RFE.Slaughter.SplitsTip>
-  <RFE.Slaughter.NoBodyTip>此效果可能摧毀尸體。屠宰場可能不會輸出尸體。</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.UnknownTip>某個模組新增了無法識別的死亡效果。屠宰艙可能無法阻擋它。允許屠宰前請先檢查該動物。</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0}：未知的死亡效果。即使在裝甲艙中屠宰也可能不安全。</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>裝甲艙會困住爆炸，避免爆炸傷害和火災。</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>爆炸會在屠宰場發生，使其故障，並危及附近的物體和動物。</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>屠宰艙會困住毒氣。</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>毒氣會從屠宰場擴散出去。</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>該動物可能掉落額外物品。模組設定的掉落機率仍然有效。</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.SplitsTip>該動物死亡時可能出現新的生物。</RFE.Slaughter.SplitsTip>
+  <RFE.Slaughter.NoBodyTip>此效果可能毀掉屍體。屠宰場可能不會產出屍體。</RFE.Slaughter.NoBodyTip>
 </LanguageData>

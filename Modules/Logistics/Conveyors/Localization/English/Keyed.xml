@@ -13,9 +13,9 @@
        Building_BeltConveyor.cs. -->
   <PRF_DropFromConveyorDesc>Drop the carried item onto nearby ground, including from underground belts.</PRF_DropFromConveyorDesc>
 
-  <!-- Translators: Error message displayed when configuring a splitter without any active output link; informs
-       user that at least one output must be enabled. Reference: Building_BeltSplitter.cs. -->
-  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Splitters must have an active output link!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <!-- Translators: Error message displayed when the player closes the last output of a conveyor turntable; at
+       least one output must stay open. Reference: Building_BeltSplitter.cs. -->
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>Turntables must have an active output link!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
 
 
   <!-- Translators: Checkbox label in belt inspector: indicates whether this belt is considered an end of line
@@ -48,7 +48,7 @@
        outputs. -->
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
   <!-- Translators: Label on a button used to copy filter settings from another conveyor instance. -->
-  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Copy filter from…</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
 
 
   <!--================================ Belts and pullers ==============================-->
@@ -56,18 +56,16 @@
        filtering via splitters, underground linking requirements, puller compatibility, and the ability to stop
        items for assemblers without a shelf or hopper. Mentions enabling "Can output to entire stockpile" for
        broader distribution. -->
-  <PRF_Conveyor_Simple_I_HelpText>Conveyor belts will send items along their path. They automatically connect to other belts, including other belts facing different directions, excluding belts facing each other. You can split stacks or selectively filter items to other belts using belt splitters (so long as the belt and splitter are both above or below ground). Linking above and below ground belts requires a subterranean entrance or exit, but pullers do not require this conversion regardless of their position.\n\nBelts are not sophisticated, they will shove the objects into any empty space in front of them, including storage containers and stockpiles. If you want to place items into the entire targeted destination consider enabling "Can output to entire stockpile" in the belt's settings. They also do not obey filter settings, this function requires using pullers.\n\nYou can set any segment as the "end belt" in settings to make the item stop in order to be used by an assembler, this does not require a shelf or hopper.</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Simple_I_HelpText>Conveyor belts will send items along their path. They automatically connect to other belts, including other belts facing different directions, excluding belts facing each other. You can split stacks or selectively filter items to other belts using conveyor turntables (so long as the belt and turntable are both above or below ground). Linking above and below ground belts requires a subterranean entrance or exit, but transfer arms do not require this conversion regardless of their position.\n\nBelts are not sophisticated. They will shove the objects into any empty space in front of them, including storage containers and stockpiles. If you want to place items into the entire targeted destination, enable “Use whole stockpile” in the belt settings.\n\nYou can set any segment as a “Holding belt” in the settings to make items stop there so that an assembler can use them. This does not require a shelf or hopper.</PRF_Conveyor_Simple_I_HelpText>
   <!-- Translators: Description of wall conveyor belts that maintain room insulation while functioning like
-       standard belts; they work with all puller types and can directly output to storage without a puller. -->
-  <PRF_Conveyor_Wall_I_HelpText>Wall conveyor belts function similarly to standard conveyor belts except that they keep rooms insulated from one another. They work in conjunction with all puller types and link seamlessly with standard belts. You can direct their output into storage without using a puller.</PRF_Conveyor_Wall_I_HelpText>
-  <!-- Translators: Explanation of underground belt capabilities, limitations with standard belts, need for
-       subterranean entrances/exits or pullers to retrieve items, and matching splitter types for above- vs.
-       below-ground operation. -->
-  <PRF_Conveyor_UG_I_HelpText>Underground belts are capable of going under machinery and walls without issue. However, they do not interact with standard belts unless linked with subterranean entrances and exits. Underground belts also require the use of a puller or subterranean exit in order to retrieve items from underground. Keep in mind that splitters must also match: Above-ground belts use above-ground splitters, and underground belts use underground splitters respectively.</PRF_Conveyor_UG_I_HelpText>
-  <!-- Translators: Clarifies that an underground entrance is required only to merge standard belts with
-       underground ones; it is not needed to start any length of underground belt, allowing direct linking from
-       an above-ground puller. -->
-  <PRF_Conveyor_Connector_To_UG_HelpText>Underground entrance: Required for use to merge standard belts with underground belts, however, they are not required in order to initiate any length of underground belt. In other words, you can link an above-ground puller directly to a standard underground belt to send it underground.</PRF_Conveyor_Connector_To_UG_HelpText>
+       standard belts; they work with all transfer arms and can output directly to storage. -->
+  <PRF_Conveyor_Wall_I_HelpText>Wall conveyor belts function similarly to standard conveyor belts except that they keep rooms insulated from one another. They work with all types of transfer arms and link seamlessly with standard belts. You can direct their output into storage without using a transfer arm.</PRF_Conveyor_Wall_I_HelpText>
+  <!-- Translators: Explanation of underground belts: they need subterranean entrances and exits or transfer
+       arms, and turntables of the matching type for above- and below-ground operation. -->
+  <PRF_Conveyor_UG_I_HelpText>Underground belts are capable of going under machinery and walls without issue. However, they do not interact with standard belts unless linked with subterranean entrances and exits. Underground belts also require the use of a transfer arm or subterranean exit in order to retrieve items from underground. Keep in mind that turntables must also match: above-ground belts use above-ground turntables, and underground belts use underground turntables.</PRF_Conveyor_UG_I_HelpText>
+  <!-- Translators: An underground entrance is required only to merge standard belts with underground ones. A
+       transfer arm can also place items directly onto an underground belt. -->
+  <PRF_Conveyor_Connector_To_UG_HelpText>Underground entrance: Required to merge standard belts with underground belts. An underground belt can also start without it: a transfer arm can place items directly onto an underground belt.</PRF_Conveyor_Connector_To_UG_HelpText>
   <!-- Translators: States that an underground exit is necessary for underground belts to interact with
        above-ground storage or belts; without it the belt will continue until pulled or extended. -->
   <PRF_Conveyor_Connector_To_Floor_HelpText>Underground exit: Required by underground belts in order to exit or interact with above-ground storage, stockpiles, and belts. Without an exit, an unterminated underground belt will carry items until something pulls it or another section of the underground belt is added.</PRF_Conveyor_Connector_To_Floor_HelpText>

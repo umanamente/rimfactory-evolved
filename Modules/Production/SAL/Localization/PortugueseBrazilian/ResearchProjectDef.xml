@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <PRF_SALResearchI.label>S.A.L Fabricação autônoma I</PRF_SALResearchI.label>
-    <PRF_SALResearchI.description>Comece a aprender a programar máquinas para realizar mão de obra qualificada.</PRF_SALResearchI.description>
-    <PRF_SALResearchI.discoveredLetterTitle>Sobre: ​​robôs de automação S.A.L</PRF_SALResearchI.discoveredLetterTitle>
-    <PRF_SALResearchI.discoveredLetterText>Com esta pesquisa, você desbloqueou robôs de automação SAL.\nEstes são robôs posicionáveis ​​que você coloca em uma célula de trabalho da bancada, então eles começarão a trabalhar naquela bancada.\n\nIsso é adicionado como um tributo ao mod SAL que foi o Projeto RimFactory começou como antes, tornou-se montadores como os conhecemos hoje em PRF.\nAs configurações e a maioria das coisas são tiradas diretamente do mod SAL, mas podem ser alteradas / ajustadas posteriormente. Também não inclui mineiros, fique à vontade para perguntar se acha que sentimos falta deles.</PRF_SALResearchI.discoveredLetterText>
+    <PRF_SALResearchI.label>fabricação autônoma S.A.L. I</PRF_SALResearchI.label>
+    <PRF_SALResearchI.description>Aprenda a programar máquinas para trabalhos exigentes.</PRF_SALResearchI.description>
+    <PRF_SALResearchI.discoveredLetterTitle>Informação: robôs S.A.L.</PRF_SALResearchI.discoveredLetterTitle>
+    <PRF_SALResearchI.discoveredLetterText>Você desbloqueou os robôs S.A.L.\nColoque-os diante de uma bancada, onde uma pessoa ficaria, e eles começarão a fazer as tarefas.\n\nO nome "S.A.L." é uma homenagem ao mod original SAL, do qual nasceu o Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
     
-    <PRF_SALResearchII.label>S.A.L Fabricação autônoma II</PRF_SALResearchII.label>
-    <PRF_SALResearchII.description>Comece a aprender como programar máquinas mais avançadas para poder fabricar mais rápido, melhor e com mais precisão.</PRF_SALResearchII.description>
+    <PRF_SALResearchII.label>fabricação autônoma S.A.L. II</PRF_SALResearchII.label>
+    <PRF_SALResearchII.description>Entender melhor as máquinas autônomas deixa o trabalho delas mais rápido, melhor e mais preciso.</PRF_SALResearchII.description>
 
-    <PRF_SALResearchIII.label>S.A.L. Especialização</PRF_SALResearchIII.label>
-    <PRF_SALResearchIII.description>Comece a aprender como se especializar e criar diferentes montadores automáticos com funções diferentes.</PRF_SALResearchIII.description>
+    <PRF_SALResearchIII.label>especialização S.A.L.</PRF_SALResearchIII.label>
+    <PRF_SALResearchIII.description>Novos avanços permitem especializar as máquinas S.A.L. em certas tarefas, que elas então fazem com mais eficiência.</PRF_SALResearchIII.description>
 
-    <PRF_SALResearchIV.label>S.A.L Arte I</PRF_SALResearchIV.label>
-    <PRF_SALResearchIV.description>Aprenda as formas de hipercomputação e redes neurais, permitindo que as máquinas criem arte semidecente adequada.</PRF_SALResearchIV.description>
+    <PRF_SALResearchIV.label>arte S.A.L. I</PRF_SALResearchIV.label>
+    <PRF_SALResearchIV.description>A computação de alto desempenho e as redes neurais permitem que as máquinas criem arte quase apresentável.</PRF_SALResearchIV.description>
 
-    <PRF_SALResearchV.label>S.A.L Arte II</PRF_SALResearchV.label>
-    <PRF_SALResearchV.description>Combinado com overclocking, faça suas redes neurais reagirem muito mais rápido, melhorando a qualidade da arte.</PRF_SALResearchV.description>
+    <PRF_SALResearchV.label>arte S.A.L. II</PRF_SALResearchV.label>
+    <PRF_SALResearchV.description>Com o overclock, as redes neurais reagem muito mais rápido. A qualidade da arte das máquinas melhora enormemente.</PRF_SALResearchV.description>
 
-    <PRF_SALResearchVII.label>cozinha autônoma</PRF_SALResearchVII.label>
-    <PRF_SALResearchVII.description>Aprenda a dar aos montadores de automóveis destreza e precisão suficientes para que se tornem cozinheiros.</PRF_SALResearchVII.description>
+    <PRF_SALResearchVII.label>cozinha S.A.L.</PRF_SALResearchVII.label>
+    <PRF_SALResearchVII.description>Dá aos montadores destreza e precisão suficientes para substituir seus cozinheiros.</PRF_SALResearchVII.description>
 
-    <PRF_SALResearchVI.label>S.A.L Overclocking autônomo I</PRF_SALResearchVI.label>
-    <PRF_SALResearchVI.description>SAL. as máquinas geralmente trabalham muito devagar para tarefas repetitivas em que a qualidade não importa. Aprenda como acelerá-los ao custo da qualidade.</PRF_SALResearchVI.description>
+    <PRF_SALResearchVI.label>overclock S.A.L. I</PRF_SALResearchVI.label>
+    <PRF_SALResearchVI.description>As máquinas S.A.L. genéricas costumam ser lentas demais. Os sistemas com overclock aceleram a produção às custas da qualidade.</PRF_SALResearchVI.description>
 
-    <PRF_SALResearchVIII.label>S.A.L Overclocking autônomo II</PRF_SALResearchVIII.label>
-    <PRF_SALResearchVIII.description>Aumentos na velocidade do servo e nos computadores de visualização interna permitem que este artesão S.A.L trabalhe ainda mais rápido do que antes</PRF_SALResearchVIII.description>
+    <PRF_SALResearchVIII.label>overclock S.A.L. II</PRF_SALResearchVIII.label>
+    <PRF_SALResearchVIII.description>Servomotores mais rápidos e um reconhecimento de imagens melhor deixam este S.A.L. ainda mais veloz. Henry Ford ficaria orgulhoso.</PRF_SALResearchVIII.description>
 
-    <PRF_SALGodlyCrafting.label>S.A.L Elaboração Divina</PRF_SALGodlyCrafting.label>
-    <PRF_SALGodlyCrafting.description>Um artesão divino feito com quantidades insanas de materiais, você pode ficar sem recursos antes de desligar este artesão, isso pode estar à beira da insanidade, isso é mesmo seguro ?!</PRF_SALGodlyCrafting.description>
+    <PRF_SALGodlyCrafting.label>fabricação suprema S.A.L.</PRF_SALGodlyCrafting.label>
+    <PRF_SALGodlyCrafting.description>Depois de uma pesquisa longa e intensa, a melhor máquina está enfim ao alcance da mão. Só as sociedades mais avançadas conhecem este nível de fabricação. Mas a que preço?</PRF_SALGodlyCrafting.description>
 </LanguageData>

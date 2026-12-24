@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_IOPort_I_HelpText>Conecta el puerto a una unidad de almacenamiento, selecciona Almacén o Desde almacén, luego establece el filtro de artículos y los límites de salida según sea necesario.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Esto funciona como un puerto de E/S.\nEl comportamiento con RimFridge puede ser extraño. Si el puerto no funciona, revisa la configuración y alterna entre modo entrada y salida. Puede resultar algo complicado.</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>Configuración de salida…</PRFIOOutputSettings>
+  <PRF_IOPort_I_HelpText>Vincula el puerto a una unidad de almacenamiento, elige «Al almacén» o «Del almacén» y, si hace falta, configura los filtros y límites de salida.</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como un puerto E/S.\nLa compatibilidad con RimFridge a veces es caprichosa. Si el puerto no trabaja, revisa los ajustes y cambia una vez de entrada a salida y de vuelta.</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>Ajustes de salida…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>
   <PRFIOOutput>Salida</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>Cuando se habilita, el puerto E/S devolverá el artículo a la plataforma de carga si su pila es menor que X. También solo aceptará artículos si hay suficientes en almacenamiento para superar el mínimo.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>Cuando se habilita, el puerto E/S dejará de aceptar artículos si la pila está llena o si su tamaño es mayor o igual a X.</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum_UseTooltip>Si está activado, el puerto E/S devuelve su objeto al almacén en cuanto la pila baja de X. Además, solo saca objetos si en el almacén hay más que el mínimo.</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>Si está activado, el puerto E/S deja de tomar objetos en cuanto la pila está llena o contiene al menos X unidades.</IOPort_Maximum_UseTooltip>
   <IOPort_Minimum>Mínimo actual: {0}</IOPort_Minimum>
   <IOPort_Maximum>Máximo actual: {0}</IOPort_Maximum>
   <RFE_PortPawnIntake>Aceptar entregas</RFE_PortPawnIntake>
-  <RFE_PortPawnIntakeDesc>Los colonos pueden dejar objetos aquí cuando este puerto está más cerca que su unidad de almacenamiento elegida. La unidad controla la prioridad, los filtros y el acceso. Las recogidas pueden continuar durante las entregas.</RFE_PortPawnIntakeDesc>
-  <RFE_PortMachineAccess>Suministrar máquinas</RFE_PortMachineAccess>
-  <RFE_PortMachineAccessDesc>Permite que las máquinas con este puerto en su área de entrada tomen objetos no reservados directamente desde la unidad de almacenamiento vinculada. Los colonos pueden usar el puerto al mismo tiempo.</RFE_PortMachineAccessDesc>
+  <RFE_PortPawnIntakeDesc>Los colonos pueden dejar aquí los objetos cuando este puerto está más cerca que el almacén elegido. El almacén determina la prioridad, los filtros y el acceso. Las recogidas pueden continuar durante las entregas.</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>Abastecer a las máquinas</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>Permite que las máquinas que tienen este puerto en su área de entrada tomen directamente del almacén vinculado los objetos sin reservar. Los colonos pueden usar el puerto al mismo tiempo.</RFE_PortMachineAccessDesc>
 
-  <RFE_Ports_Access>Acceso de colonos</RFE_Ports_Access>
+  <RFE_Ports_Access>Acceso de los colonos</RFE_Ports_Access>
   <RFE_Ports_Back>Atrás</RFE_Ports_Back>
   <RFE_Ports_Choose>Editar puertos</RFE_Ports_Choose>
   <RFE_Ports_Close>Cerrar</RFE_Ports_Close>
-  <RFE_Ports_Compatible>Disponibles</RFE_Ports_Compatible>
+  <RFE_Ports_Compatible>Adecuado</RFE_Ports_Compatible>
   <RFE_Ports_Connected>Puertos vinculados</RFE_Ports_Connected>
   <RFE_Ports_Count>Puertos</RFE_Ports_Count>
   <RFE_Ports_Current>Vinculado</RFE_Ports_Current>
-  <RFE_Ports_Direct>Selecciona almacenamiento en el mapa o de la lista</RFE_Ports_Direct>
+  <RFE_Ports_Direct>Elige el almacén en el mapa o en la lista</RFE_Ports_Direct>
   <RFE_Ports_Edit>Renombrar</RFE_Ports_Edit>
   <RFE_Ports_EditAll>Para todos</RFE_Ports_EditAll>
   <RFE_Ports_Editable>Puede cambiarse</RFE_Ports_Editable>
-  <RFE_Ports_Empty>Sin puertos vinculados</RFE_Ports_Empty>
-  <RFE_Ports_Filter>Filtro de artículos</RFE_Ports_Filter>
+  <RFE_Ports_Empty>No hay puertos vinculados</RFE_Ports_Empty>
+  <RFE_Ports_Filter>Filtro de objetos</RFE_Ports_Filter>
   <RFE_Ports_Fixed>Solo salida</RFE_Ports_Fixed>
   <RFE_Ports_Flow>Dirección</RFE_Ports_Flow>
-  <RFE_Ports_Forbid>Prohibir objetos dispensados</RFE_Ports_Forbid>
+  <RFE_Ports_Forbid>Prohibir los objetos que salen</RFE_Ports_Forbid>
   <RFE_Ports_From>Del almacén</RFE_Ports_From>
-  <RFE_Ports_High>Alto</RFE_Ports_High>
+  <RFE_Ports_High>Máx.</RFE_Ports_High>
   <RFE_Ports_Hint>Solo los ajustes editados cambiarán</RFE_Ports_Hint>
-  <RFE_Ports_InvalidLimit>Introduce un número válido. El mínimo no puede superar el máximo.</RFE_Ports_InvalidLimit>
+  <RFE_Ports_InvalidLimit>Escribe un número válido. El mínimo no puede superar el máximo.</RFE_Ports_InvalidLimit>
   <RFE_Ports_Limit>Ajustes de salida</RFE_Ports_Limit>
-  <RFE_Ports_LinkEdit>Cambiar almacén</RFE_Ports_LinkEdit>
-  <RFE_Ports_Low>Bajo</RFE_Ports_Low>
+  <RFE_Ports_LinkEdit>Cambian de almacén</RFE_Ports_LinkEdit>
+  <RFE_Ports_Low>Mín.</RFE_Ports_Low>
   <RFE_Ports_Map>Elige aquí o en el mapa</RFE_Ports_Map>
   <RFE_Ports_MapOver>Haz clic para seleccionar</RFE_Ports_MapOver>
-  <RFE_Ports_NoLink>Sin enlace</RFE_Ports_NoLink>
-  <RFE_Ports_NoneAvailable>No se encontró almacenamiento compatible</RFE_Ports_NoneAvailable>
-  <RFE_Ports_Now>Vinculado</RFE_Ports_Now>
+  <RFE_Ports_NoLink>Sin vínculo</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>No se ha encontrado ningún almacén compatible</RFE_Ports_NoneAvailable>
+  <RFE_Ports_Now>Vinculados</RFE_Ports_Now>
   <RFE_Ports_OutOf>de</RFE_Ports_OutOf>
-  <RFE_Ports_Picker>Selecciona almacenamiento</RFE_Ports_Picker>
+  <RFE_Ports_Picker>Elige un almacén</RFE_Ports_Picker>
   <RFE_Ports_Port>Puerto</RFE_Ports_Port>
-  <RFE_Ports_PortTip>Establece el almacenamiento y la dirección de los puertos seleccionados. Elige almacenamiento directamente en el mapa o desde la lista.</RFE_Ports_PortTip>
+  <RFE_Ports_PortTip>Fija el almacén y la dirección de los puertos seleccionados. Elige el almacén en el mapa o en la lista.</RFE_Ports_PortTip>
   <RFE_Ports_Ports>Puertos</RFE_Ports_Ports>
   <RFE_Ports_Preview>Vista previa</RFE_Ports_Preview>
-  <RFE_Ports_Search>Buscar almacenamiento</RFE_Ports_Search>
-  <RFE_Ports_Shared>Unidades de almacenamiento distintas</RFE_Ports_Shared>
-  <RFE_Ports_Sort>Reorganizar</RFE_Ports_Sort>
+  <RFE_Ports_Search>Buscar almacén</RFE_Ports_Search>
+  <RFE_Ports_Shared>Varios almacenes</RFE_Ports_Shared>
+  <RFE_Ports_Sort>Reordenar</RFE_Ports_Sort>
   <RFE_Ports_Store>Almacén</RFE_Ports_Store>
-  <RFE_Ports_StoreTip>Gestiona el almacenamiento y sus puertos conectados.</RFE_Ports_StoreTip>
-  <RFE_Ports_Switch>Almacén nuevo</RFE_Ports_Switch>
+  <RFE_Ports_StoreTip>Gestiona el almacén y los puertos vinculados.</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>Cambian de almacén</RFE_Ports_Switch>
   <RFE_Ports_To>Al almacén</RFE_Ports_To>
   <RFE_Ports_Unchanged>Sin cambios</RFE_Ports_Unchanged>
   <RFE_Ports_Unlink>Desvincular</RFE_Ports_Unlink>
   <RFE_Ports_Varies>Mixto</RFE_Ports_Varies>
-  <RFE_Ports_Planned>Plano</RFE_Ports_Planned>
-  <RFE_Ports_Building>Construcción</RFE_Ports_Building>
+  <RFE_Ports_Planned>Planificado</RFE_Ports_Planned>
+  <RFE_Ports_Building>En construcción</RFE_Ports_Building>
   <RFE_Ports_SmartPort>Puerto avanzado</RFE_Ports_SmartPort>
   <RFE_Ports_Pusher>Empujador</RFE_Ports_Pusher>
-  <RFE_Ports_CooledPort>Puerto frío</RFE_Ports_CooledPort>
-  <RFE_Ports_Waiting>Esperando construcción de almacén</RFE_Ports_Waiting>
-  <RFE_Ports_PendingLinks>Los puertos se conectarán tras la construcción</RFE_Ports_PendingLinks>
+  <RFE_Ports_CooledPort>Puerto refrigerado</RFE_Ports_CooledPort>
+  <RFE_Ports_Waiting>Esperando a que se construya el almacén</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>Los puertos se vincularán después de la construcción</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>A demanda</RFE_Ports_OnDemand>
-  <RFE_Ports_Smart>Entrada de colonos y acceso a máquina</RFE_Ports_Smart>
+  <RFE_Ports_Smart>Entregas de los colonos y acceso de las máquinas</RFE_Ports_Smart>
 </LanguageData>

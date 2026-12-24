@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_FurnaceI.label>forno a blast</PRF_FurnaceI.label>
-  <PRF_FurnaceI.description>Un semplice forno di prima generazione con minima automazione. Brucia l'abbigliamento indesiderato e fonde risorse grezze in materiali utili.\n\nPrende automaticamente i materiali (o rifiuti) nelle celle bianche circostanti il forno - ha un raggio di ingresso di una cella - e produce (cellula gialla) qualsiasi metallo finito in una cella che puoi specificare.\n(Ricorda di rimuoverlo rapidamente così non si intasera).\nUsa legno come combustibile per la fusione.</PRF_FurnaceI.description>
-  <PRF_FurnaceII.label>forno industriale</PRF_FurnaceII.label>
-  <PRF_FurnaceII.description>Questo secondo, più avanzato, forno è un dispositivo industriale avanzato capace di bruciare oggetti e fondere risorse grezze in materiali utili.\nRichiede sia carburante che elettricità, anche se è più efficiente del forno precedente.</PRF_FurnaceII.description>
-  <PRF_FurnaceIII.label>forno avanzato</PRF_FurnaceIII.label>
-  <PRF_FurnaceIII.description>Un forno avanzato capace di bruciare cose e fondere risorse grezze in materiali utili molto più velocemente delle versioni precedenti.\n\n(Questo forno è il migliore e più veloce in Project RimFactory.)\n\nImporta qualsiasi ricetta dall'elettroforno e dal crematorio.</PRF_FurnaceIII.description></LanguageData>
+  <PRF_FurnaceI.label>altoforno</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Una semplice fornace primitiva con un po' di automazione. Brucia i vestiti indesiderati e fonde le materie prime in materiali utili.\n\nPrende automaticamente i materiali (o i rifiuti) dalle celle bianche intorno e depone il metallo finito sulla cella gialla, che puoi scegliere.\n(Svuotala in fretta per evitare blocchi.)\nBrucia legna.</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>fornace industriale</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>Una fornace industriale più avanzata, che brucia oggetti e fonde le materie prime in materiali utili.\nRichiede combustibile e corrente, ma è più efficiente della fornace primitiva.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>fornace avanzata</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Una fornace avanzata che brucia oggetti e fonde materie prime più in fretta delle precedenti.\n\n(La fornace migliore e più veloce di Project RimFactory.)\n\nConosce tutte le ricette della fonderia elettrica e del crematorio.</PRF_FurnaceIII.description></LanguageData>

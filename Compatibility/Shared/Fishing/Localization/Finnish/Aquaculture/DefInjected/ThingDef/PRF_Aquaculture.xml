@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_T1_Aquaculture.label>makean veden kalanviljelylaitos</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Automaattinen kalastuslaite, joka pyytää makean veden kaloja. Lisää koneeseen työtilaus, niin se hoitaa työn.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>merikalanviljelylaitos</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Automaattinen kalastuslaite, joka pyytää merikaloja. Lisää koneeseen työtilaus, niin se hoitaa työn.</PRF_T2_Aquaculture.description>
+  <PRF_T1_Aquaculture.label>makean veden kalankasvattamo</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>Automaattinen laitos makean veden kalojen kasvatukseen. Käynnistyy, kun lisäät tilauksen.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>merikalojen kasvattamo</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>Automaattinen laitos merikalojen kasvatukseen. Käynnistyy, kun lisäät tilauksen.</PRF_T2_Aquaculture.description>
   <PRF_FishFood.label>kalanrehu</PRF_FishFood.label>
-  <PRF_FishFood.description>Lihasta ja kasveista valmistettu eläinten rehu, jolla ruokitaan altaiden kaloja. Ihmisen kaltaisten olentojen ei pidä syödä sitä.</PRF_FishFood.description>
+  <PRF_FishFood.description>Lihan ja kasvien seosta altaiden kaloille. Ihmisten ei kannata syödä sitä.</PRF_FishFood.description>
 </LanguageData>

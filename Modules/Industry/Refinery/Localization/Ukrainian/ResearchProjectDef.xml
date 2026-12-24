@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalRefining.label>обробка металів</PRF_MetalRefining.label>
-  <PRF_MetalRefining.description>Металургійний завод, здатний виробляти рідкісні метали через полімерне ламінування шляхом поєднання хімпаливу з сталью для створення пласталі.</PRF_MetalRefining.description></LanguageData>
+  <PRF_MetalRefining.label>очищення металів</PRF_MetalRefining.label>
+  <PRF_MetalRefining.description>Установка, яка полімерним ламінуванням отримує пласталь зі сталі й хімпалива.</PRF_MetalRefining.description></LanguageData>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MetalFromSlagBulk.label>fonderizza metallo dal fusso in serie</PRF_MetalFromSlagBulk.label>
-  <PRF_MetalFromSlagBulk.description>Usa calore e potenti elettromagneti per estrarre metallo utile dai pezzi di fusso in serie.</PRF_MetalFromSlagBulk.description>
-  <PRF_MetalFromSlagBulk.jobString>Fonderizzazione del metallo dal fusso.</PRF_MetalFromSlagBulk.jobString></LanguageData>
+  <PRF_MetalFromSlagBulk.label>fondi metallo dai rottami (in grandi quantità)</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>Ricava grandi quantità di metallo utile dai rottami d'acciaio con calore e potenti elettromagneti.</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>Fonde metallo dai rottami.</PRF_MetalFromSlagBulk.jobString></LanguageData>

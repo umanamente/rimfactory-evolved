@@ -6,19 +6,19 @@
   <RFE.Conflict.Revived>RimFactory Evolved et Project RimFactory Revived sont tous deux activés. Pour éviter les conflits, le jeu a ignoré les bâtiments et fonctionnalités d'Evolved.\n\nDésactivez Project RimFactory Revived et ne gardez que RimFactory Evolved activé.</RFE.Conflict.Revived>
   <RFE.Conflict.Lite>RimFactory Evolved et Project RimFactory Lite sont tous deux activés. Pour éviter les conflits, le jeu a ignoré les bâtiments et fonctionnalités d'Evolved.\n\nOuvrez la liste des mods, désactivez Lite et ne gardez que RimFactory Evolved activé. Redémarrez RimWorld.</RFE.Conflict.Lite>
   <RFE.Conflict.Both>Evolved, Revived et Lite sont tous activés. Pour éviter les conflits, le jeu a ignoré les bâtiments et fonctionnalités d'Evolved.\n\nOuvrez la liste des mods, désactivez Revived et Lite et ne gardez que RimFactory Evolved activé. Redémarrez RimWorld.</RFE.Conflict.Both>
-  <RFE.Conflict.QuickSwitch>Le bouton ci‑dessous désactive Revived et redémarre RimWorld. Tous les autres mods restent dans le même ordre.</RFE.Conflict.QuickSwitch>
+  <RFE.Conflict.QuickSwitch>Le bouton ci-dessous désactive Revived et redémarre RimWorld. Tous les autres mods restent dans le même ordre.</RFE.Conflict.QuickSwitch>
   <RFE.Conflict.BackupSave>Pour une colonie existante, conservez votre sauvegarde originale et testez le changement sur une copie.</RFE.Conflict.BackupSave>
   <RFE.Conflict.Disable>Désactiver Revived et redémarrer</RFE.Conflict.Disable>
   <RFE.Conflict.Mods>Ouvrir la liste des mods</RFE.Conflict.Mods>
   <RFE.Conflict.Exit>Quitter le jeu</RFE.Conflict.Exit>
   <RFE.Conflict.CommandLine>L'option de lancement -mod contrôle la liste active. Retirez les autres versions de RimFactory de cette option et redémarrez RimWorld.</RFE.Conflict.CommandLine>
   <RFE.Conflict.Mismatch>Les mods actifs ne correspondent pas au profil enregistré, ou un paquet est répertorié deux fois. Vérifiez la liste des mods manuellement.</RFE.Conflict.Mismatch>
-  <RFE.Conflict.Order>Vérifiez l'ordre de chargement pour {0}. Utilisez la commande trier dans la liste des mods avant de redémarrer.</RFE.Conflict.Order>
-  <RFE.Conflict.Unverified>Un changement sûr n'a pas été confirmé pour {0}. Vérifiez la compatibilité dans la liste des mods avant de désactiver Revived.</RFE.Conflict.Unverified>
+  <RFE.Conflict.Order>Vérifiez l'ordre de chargement pour {0}. Utilisez le tri automatique de la liste des mods avant de redémarrer.</RFE.Conflict.Order>
+  <RFE.Conflict.Unverified>Un changement sûr n'a pas pu être confirmé pour {0}. Vérifiez la compatibilité dans la liste des mods avant de désactiver Revived.</RFE.Conflict.Unverified>
   <RFE.Conflict.ReadFailed>Impossible de vérifier ce profil. Vérifiez ModsConfig.xml et la liste des mods manuellement.</RFE.Conflict.ReadFailed>
-  <RFE.Conflict.BackupFailed>Impossible de vérifier une sauvegarde de ModsConfig.xml. Le jeu restera ouvert. Vérifiez les autorisations du fichier et du dossier.</RFE.Conflict.BackupFailed>
-  <RFE.Conflict.WriteFailed>Impossible de vérifier la nouvelle liste de mods. Vérifiez ModsConfig.xml avant de redémarrer. L'original a été sauvegardé vers \n{0}</RFE.Conflict.WriteFailed>
-  <RFE.Conflict.Restarting>Revived est désactivé. Redémarrage de RimWorld… Si le jeu reste ouvert, quittez et relancez-le.</RFE.Conflict.Restarting>
-  <RFE.Conflict.ManualRestart>Les changements prennent effet après un redémarrage. Si le jeu reste ouvert, quittez et relancez-le.</RFE.Conflict.ManualRestart>
+  <RFE.Conflict.BackupFailed>Impossible de confirmer la copie de sauvegarde de ModsConfig.xml. Le jeu restera ouvert. Vérifiez les autorisations du fichier et du dossier.</RFE.Conflict.BackupFailed>
+  <RFE.Conflict.WriteFailed>Impossible de confirmer la nouvelle liste de mods. Vérifiez ModsConfig.xml avant de redémarrer. L'original a été sauvegardé ici :\n{0}</RFE.Conflict.WriteFailed>
+  <RFE.Conflict.Restarting>Revived est désactivé. Redémarrage de RimWorld… Si le jeu reste ouvert, quittez-le et relancez-le.</RFE.Conflict.Restarting>
+  <RFE.Conflict.ManualRestart>Les changements prennent effet après un redémarrage. Si le jeu reste ouvert, quittez-le et relancez-le.</RFE.Conflict.ManualRestart>
   <RFE.Conflict.OutsideMenu>Les bâtiments et fonctionnalités d'Evolved ne sont pas disponibles. Quittez sans sauvegarder. Désactivez le chargement automatique, gardez uniquement RimFactory Evolved activé et relancez RimWorld.</RFE.Conflict.OutsideMenu>
 </LanguageData>

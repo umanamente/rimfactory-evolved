@@ -2,7 +2,7 @@
 <LanguageData>
 
   <PRF_SmartHopper.label>智能进料口</PRF_SmartHopper.label>
-  <PRF_SmartHopper.description>一个可以从附近的工作范围内自动拿取资源的进料口，可以指定资源的类型和数量。遗憾的是，它不能用来作为营养高膏合成机的进料口。</PRF_SmartHopper.description>
+  <PRF_SmartHopper.description>智能进料口会收集输入范围（白色格子）内的物品。可以设置为只从储存区收集。它不会把物品推到别处，只负责收集，也会从附近的传送带上取货。此设备与营养膏合成机的进料口无关，不能与营养膏合成机搭配使用。</PRF_SmartHopper.description>
 
 
 </LanguageData>

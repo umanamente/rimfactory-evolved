@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_AnimalStations.label>Tierstationen I</PRF_AnimalStations.label>
-  <PRF_AnimalStations.description>Die erste Stufe der Tierstations-Technologie ermöglicht die automatische Ernte von Tieren mit erntbaren Ressourcen.</PRF_AnimalStations.description>
+  <PRF_AnimalStations.description>Die erste Stufe der Tierstationen ermöglicht es, tierische Produkte automatisch zu gewinnen.</PRF_AnimalStations.description>
 
   <PRF_AnimalStationsII.label>Tierstationen II</PRF_AnimalStationsII.label>
-  <PRF_AnimalStationsII.description>Die zweite Stufe der Tierstations-Technologie ermöglicht mehr Tiergewinnung sowie automatisierte Schlachtung und Zuchtkontrolle.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsII.description>Die zweite Stufe der Tierstationen ermöglicht es, alle tierischen Produkte an einer einzigen Station zu gewinnen.</PRF_AnimalStationsII.description>
   <PRF_AnimalStationsIII.label>Tierstationen III</PRF_AnimalStationsIII.label>
-  <PRF_AnimalStationsIII.description>Die dritte Stufe der Tierstations-Technologie erlaubt noch umfangreichere und bessere automatisierte Tiergewinnung und -steuerung.</PRF_AnimalStationsIII.description></LanguageData>
+  <PRF_AnimalStationsIII.description>Die dritte Stufe der Tierstationen ermöglicht die automatische Schlachtung und hält deine Herden auf der festgelegten Größe.</PRF_AnimalStationsIII.description></LanguageData>

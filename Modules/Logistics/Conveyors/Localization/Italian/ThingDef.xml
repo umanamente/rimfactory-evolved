@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_Conveyor_Simple_II.label>nastro trasportatore rapido</PRF_Conveyor_Simple_II.label>
-  <PRF_Conveyor_Simple_II.description>Una versione aggiornata del nastro trasportatore che viaggia a una velocità {beltSpeed} volte quella del modello standard. Funziona come il nastro tradizionale, scaricando in depositi, stockpile o su spazio vuoto.\nUn angolo può essere realizzato indirizzando il nastro sul lato di un altro; continuerà senza interruzioni.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_II.description>Un nastro migliorato, {beltSpeed} volte più veloce di quello normale. Scarica allo stesso modo in depositi, zone deposito o celle libere.\nPer fare una curva, porta la fine di un nastro contro il lato di un altro.</PRF_Conveyor_Simple_II.description>
   <PRF_Conveyor_Simple_III.label>nastro trasportatore express</PRF_Conveyor_Simple_III.label>
-  <PRF_Conveyor_Simple_III.description>Un nastro avanzato per logistica ottimale, che si muove a {beltSpeed} volte la velocità standard (o {fastBeltSpeed}× rispetto al predecessore). Funziona come il modello standard, scaricando in depositi, stockpile o su spazio vuoto.\nUn angolo può essere realizzato indirizzando il nastro sul lato di un altro; continuerà senza interruzioni.</PRF_Conveyor_Simple_III.description>
-  <PRF_Conveyor_Connector_To_Floor.label>uscita nastro sotterraneo</PRF_Conveyor_Connector_To_Floor.label>
-  <PRF_Conveyor_Connector_To_Floor.description>Collega il nastro sotterraneo al nastro sopraelevato. Fornisce un'uscita alla superficie e lascerà cadere gli oggetti a terra se non c'è un nastro.</PRF_Conveyor_Connector_To_Floor.description>
-  <PRF_Conveyor_Connector_To_UG.label>entrata nastro sotterraneo</PRF_Conveyor_Connector_To_UG.label>
-  <PRF_Conveyor_Connector_To_UG.description>Collega i nastri sopraelevati ai nastri sotterranei. È l'ingresso per i passaggi sotterranei.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_III.description>Un nastro all'avanguardia, {beltSpeed} volte più veloce di quello normale e {fastBeltSpeed} volte più veloce di quello rapido. Scarica allo stesso modo in depositi, zone deposito o celle libere.\nPer fare una curva, porta la fine di un nastro contro il lato di un altro.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>uscita sotterranea</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Collega i nastri sotterranei a quelli di superficie. Se sopra non c'è un nastro, gli oggetti finiscono a terra.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>ingresso sotterraneo</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Collega i nastri di superficie a quelli sotterranei. Qui comincia il tunnel.</PRF_Conveyor_Connector_To_UG.description>
   <PRF_Conveyor_Simple_I.label>nastro trasportatore</PRF_Conveyor_Simple_I.label>
-  <PRF_Conveyor_Simple_I.description>Un nastro di assemblaggio industriale usato per il trasporto di oggetti in una direzione specifica verso un luogo determinato. Utile per spostare automaticamente prodotti senza che i colonisti lo facciano da soli. Scaricherà in depositi o stockpile – oppure lascerà gli oggetti sul pavimento quando il nastro termina. Essendo piuttosto semplici, scaricheranno liberamente ciò che hanno se c'è spazio.\nUn angolo può essere realizzato indirizzando il nastro sul lato di un altro; continuerà senza interruzioni.</PRF_Conveyor_Simple_I.description>
-  <PRF_Conveyor_Splitter_I.label>turntable del nastro</PRF_Conveyor_Splitter_I.label>
-  <PRF_Conveyor_Splitter_I.description>Unisce i nastri in ingresso e dirige la merce verso le uscite abilitate. Imposta filtri e priorità per ogni uscita o alterna tra destinazioni con lo stesso rango.</PRF_Conveyor_Splitter_I.description>
-  <PRF_Conveyor_Splitter_UG.label>turntable sotterraneo</PRF_Conveyor_Splitter_UG.label>
-  <PRF_Conveyor_Splitter_UG.description>Un splitter di nastri sotterranei. Funziona come un splitter sopraelevato, ma senza il disordine a livello del suolo.</PRF_Conveyor_Splitter_UG.description>
-  <PRF_Conveyor_Splitter_Wall.label>turntable murale</PRF_Conveyor_Splitter_Wall.label>
-  <PRF_Conveyor_Splitter_Wall.description>Un splitter di nastri incorporato nelle pareti. Funziona come i splitter standard, collegandosi ai nastri sopraelevati.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_Simple_I.description>Un nastro industriale che porta gli oggetti in una direzione senza che i coloni debbano trasportarli. Alla fine li scarica in un deposito, in una zona deposito o a terra, se c'è spazio.\nPer fare una curva, porta la fine di un nastro contro il lato di un altro.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>piattaforma girevole</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Riunisce i nastri in arrivo e distribuisce gli oggetti sulle uscite aperte. Ogni uscita può avere un filtro e una priorità. A pari priorità alterna tra le uscite.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>piattaforma girevole sotterranea</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Una piattaforma girevole sotterranea. Funziona come quella di superficie, ma senza ingombro.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>piattaforma girevole a parete</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Una piattaforma girevole incassata nella parete. Funziona come quella normale e si collega ai nastri di superficie.</PRF_Conveyor_Splitter_Wall.description>
   <PRF_Conveyor_UG_I.label>nastro sotterraneo</PRF_Conveyor_UG_I.label>
-  <PRF_Conveyor_UG_I.description>I nastri sotterranei trasportano oggetti in tunnel sotto il suolo, al sicuro sotto muri, macchine e altri nastri senza connettersi.\nNon richiede ingresso o uscita a meno che non debba farsi strada con un nastro sopraelevato.</PRF_Conveyor_UG_I.description>
-  <PRF_Conveyor_Wall_I.label>nastro murale</PRF_Conveyor_Wall_I.label>
-  <PRF_Conveyor_Wall_I.description>Muove gli oggetti attraverso le pareti! Puoi usarli per attraversare muri o spostare oggetti all'interno di essi. Quando gli oggetti raggiungono la fine, escono sul pavimento se c'è spazio.</PRF_Conveyor_Wall_I.description></LanguageData>
+  <PRF_Conveyor_UG_I.description>Porta gli oggetti in tunnel sotto pareti, macchine e altri nastri, senza collegarsi a essi.\nIngresso e uscita servono solo per collegarlo ai nastri di superficie.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>nastro a parete</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Porta gli oggetti attraverso le pareti o lungo di esse. Alla fine li depone a terra, se c'è spazio.</PRF_Conveyor_Wall_I.description></LanguageData>

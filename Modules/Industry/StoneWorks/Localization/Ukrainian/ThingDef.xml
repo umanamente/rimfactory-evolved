@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_StoneWorks.label>промисловий автоматичний каменяр</PRF_StoneWorks.label>
-  <PRF_StoneWorks.description>Автоматизований пристрій, схожий на автоматичну CNC-обробку, здатний перетворювати камінь у цеглу або навіть деякі привабливі мистецькі вироби.</PRF_StoneWorks.description>
+  <PRF_StoneWorks.label>автоматичний каменяр</PRF_StoneWorks.label>
+  <PRF_StoneWorks.description>Автоматична машина, схожа на верстат із ЧПК, яка нарізає камінь на блоки.</PRF_StoneWorks.description>
 </LanguageData>

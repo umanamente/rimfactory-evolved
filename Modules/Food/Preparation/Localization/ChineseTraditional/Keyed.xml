@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_SelfPrepper_HelpText>自動食品加工臺。提供原料后，在選定輸出格產出制品。</PRF_SelfPrepper_HelpText>
-  <PRF_MeatGrinder_HelpText>自動將屍體加工成肉、皮革等產物。每次只能放置一項產物，請及時清空輸出格。</PRF_MeatGrinder_HelpText></LanguageData>
+  <PRF_SelfPrepper_HelpText>自動備餐台。提供原料後，它會按配方加工，並把成品放到所選輸出格。</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>這台看起來很危險的機器會處理死去的生物，產出肉、皮革和其他相應的副產品。請及時清空輸出格，以免堵塞：每次只能放置一種產品，而大多數動物至少產出兩種。</PRF_MeatGrinder_HelpText></LanguageData>

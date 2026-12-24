@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_MineShaft.label>矿井</PRF_MineShaft.label>
-  <PRF_MineShaft.description>早期矿井入口，可指定采矿工作，让殖民者进入山体开采目标资源。作业时也有小概率发现稀有物品或杂物。\n必须安装在山体的岩壁上。</PRF_MineShaft.description>
+  <PRF_MineShaft.description>早期的矿井入口。你可以设置要开采的目标，殖民者会进入山中挖出你想要的东西。工作时还有很小的概率找到稀有物品或废料作为额外收获。\n必须建在山壁中才能工作。</PRF_MineShaft.description>
 </LanguageData>

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Impostazione</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Specifica il bersaglio di macellazione di questa macchina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Questa macchina dovrebbe macellare animali?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Questa macchina dovrebbe macellare animali legati?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Questa macchina dovrebbe macellare animali incinta?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Questa macchina dovrebbe macellare animali addestrati?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Specifica il numero di {0} {1} da mantenere senza macellare.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
-  <PRF_Slaughterhouse_HelpText>Macella automaticamente gli animali che soddisfano i criteri impostati, come età, sesso o numero totale di capi. Per automatizzare completamente l’allevamento, prova anche il tritacarne e le stazioni di raccolta dei prodotti animali.</PRF_Slaughterhouse_HelpText>
-  <PRFSlaughterhouseTab>Macella</PRFSlaughterhouseTab>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Impostazioni</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Stabilisci quali animali può macellare questa macchina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Questa macchina deve macellare animali?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Macellare gli animali legati a un colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Macellare le femmine gravide?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Macellare gli animali addestrati?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Indica quanti {0} {1} tenere senza macellarli.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF_Slaughterhouse_HelpText>Macella automaticamente gli animali che soddisfano i criteri impostati, come età, sesso o numero totale di capi. Per automatizzare completamente l'allevamento, prova anche il tritacarne e le stazioni di raccolta dei prodotti animali.</PRF_Slaughterhouse_HelpText>
+  <PRFSlaughterhouseTab>Macello</PRFSlaughterhouseTab>
   <RFE.Slaughter.Effect>Alla morte</RFE.Slaughter.Effect>
   <RFE.Slaughter.Blast>Esplosione</RFE.Slaughter.Blast>
   <RFE.Slaughter.ChanceBlast>Possibile esplosione</RFE.Slaughter.ChanceBlast>
-  <RFE.Slaughter.Gas>Nebbia tossica</RFE.Slaughter.Gas>
-  <RFE.Slaughter.Drops>Oggetti caduti</RFE.Slaughter.Drops>
-  <RFE.Slaughter.Splits>Spezza</RFE.Slaughter.Splits>
-  <RFE.Slaughter.NoBody>Nessun carogna</RFE.Slaughter.NoBody>
+  <RFE.Slaughter.Gas>Nube tossica</RFE.Slaughter.Gas>
+  <RFE.Slaughter.Drops>Oggetti</RFE.Slaughter.Drops>
+  <RFE.Slaughter.Splits>Divisione</RFE.Slaughter.Splits>
+  <RFE.Slaughter.NoBody>Nessuna carcassa</RFE.Slaughter.NoBody>
   <RFE.Slaughter.Unknown>? Sconosciuto</RFE.Slaughter.Unknown>
-  <RFE.Slaughter.UnknownTip>Un mod aggiunge un effetto di morte non riconosciuto. La camera potrebbe non contenerlo. Controlla l’animale prima di consentire la macellazione.</RFE.Slaughter.UnknownTip>
-  <RFE.Slaughter.UnknownAlert>{0} — effetto di morte sconosciuto. La macellazione può essere pericolosa anche in una camera armata.</RFE.Slaughter.UnknownAlert>
-  <RFE.Slaughter.Contained>La camera armata contiene l’esplosione e previene danni da esplosione e fuoco.</RFE.Slaughter.Contained>
-  <RFE.Slaughter.Exposed>L’esplosione avverrà al macello, lo romperà e metterà in pericolo oggetti e animali vicini.</RFE.Slaughter.Exposed>
-  <RFE.Slaughter.GasInside>La camera intrappola il gas tossico.</RFE.Slaughter.GasInside>
-  <RFE.Slaughter.GasOutside>Il gas tossico si spargerà dal macello.</RFE.Slaughter.GasOutside>
-  <RFE.Slaughter.DropsTip>L’animale può lasciare oggetti extra. La probabilità di caduta del mod rimane valida.</RFE.Slaughter.DropsTip>
+  <RFE.Slaughter.UnknownTip>Un mod aggiunge un effetto di morte sconosciuto. La camera potrebbe non contenerlo. Controlla l'animale prima di permettere la macellazione.</RFE.Slaughter.UnknownTip>
+  <RFE.Slaughter.UnknownAlert>{0} — effetto di morte sconosciuto. La macellazione può essere pericolosa anche in una camera corazzata.</RFE.Slaughter.UnknownAlert>
+  <RFE.Slaughter.Contained>La camera corazzata contiene l'esplosione ed evita danni e incendi.</RFE.Slaughter.Contained>
+  <RFE.Slaughter.Exposed>L'esplosione avverrà nel macello. Poi andrà riparato, e oggetti e animali vicini possono subire danni.</RFE.Slaughter.Exposed>
+  <RFE.Slaughter.GasInside>La camera trattiene il gas tossico.</RFE.Slaughter.GasInside>
+  <RFE.Slaughter.GasOutside>Il gas tossico si diffonderà intorno al macello.</RFE.Slaughter.GasOutside>
+  <RFE.Slaughter.DropsTip>L'animale può lasciare altri oggetti. Vale comunque la probabilità stabilita dal mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Nuove creature possono apparire quando questo animale muore.</RFE.Slaughter.SplitsTip>
-  <RFE.Slaughter.NoBodyTip>Questo effetto può distruggere il corpo. Il macello potrebbe non fornire un carogna.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.NoBodyTip>Questo effetto può distruggere il corpo. In quel caso il macello potrebbe non consegnare alcuna carcassa.</RFE.Slaughter.NoBodyTip>
 </LanguageData>

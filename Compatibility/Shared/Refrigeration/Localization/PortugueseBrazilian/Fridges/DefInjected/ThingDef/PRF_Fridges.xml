@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCoolDSU.label>unidade de armazenamento digital refrigerada</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Unidade de armazenamento digital refrigerada com capacidade para até {capacity} pilhas de alimentos. Consome {powerPerStack} W por pilha. Se faltar energia, os itens já guardados ficam na unidade, mas ela não aceita novos itens.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>porta refrigerada de E/S</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Porta avançada que recebe e envia itens para unidades de armazenamento digital no mapa. Compatível com os refrigeradores da integração ativa.</PRF_IOPort_IFridge.description>
+  <PRFCoolDSU.label>armazenamento digital refrigerado</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Um armazenamento digital (DSU) refrigerado para até {capacity} pilhas de comida. Consome {powerPerStack} W por pilha. Durante uma queda de energia os itens guardados ficam seguros, mas itens novos não são aceitos.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>porta E/S refrigerada</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Uma porta avançada para armazenamentos digitais. Recebe ou entrega itens de qualquer armazenamento digital do mapa. Esta versão funciona com geladeiras compatíveis.</PRF_IOPort_IFridge.description>
 </LanguageData>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-  <PRF_ArchoCipher_BankOverflow>EMC 复制器的 AI 芯片发来了消息：\n\n恭喜！你已达到 EMC 复制器的余额上限。这么多 EMC 将如何使用呢？</PRF_ArchoCipher_BankOverflow></LanguageData>
+  <PRF_ArchoCipher_BankOverflow>EMC 复制器中的 AI 芯片给你发来一条消息：\n\n恭喜！你的复制器已达到 EMC 余额上限。真正的问题是：这么多 EMC，你打算拿来做什么？</PRF_ArchoCipher_BankOverflow></LanguageData>

@@ -5,9 +5,9 @@
   <PRF_SimplePuller_I.label>поворотная рука Mk.I</PRF_SimplePuller_I.label>
   <PRF_SimplePuller_I.description>Забирает предметы из белой клетки приёма и подаёт в жёлтую клетку выгрузки. Перед включением настройте фильтры.\nРаботает с зонами хранения, хранилищами, лентами всех типов, портами ввода-вывода и другими устройствами.</PRF_SimplePuller_I.description>
   <PRF_SimplePuller_II.label>поворотная рука Mk.II</PRF_SimplePuller_II.label>
-  <PRF_SimplePuller_II.description>Улучшенный и более быстрый извлекатель забирает предметы из белой клетки и подаёт их в жёлтую. Может соединяться со многими устройствами.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II.description>Улучшенная и более быстрая поворотная рука. Забирает предметы из белой клетки и подаёт их в жёлтую. Может соединяться со многими устройствами.</PRF_SimplePuller_II.description>
   <PRF_SimplePuller_II_Side.label>угловая рука Mk.II</PRF_SimplePuller_II_Side.label>
   <PRF_SimplePuller_II_Side.description>Поворотная рука с выдачей под прямым углом по умолчанию. После установки можно выбрать соседние клетки приёма и выдачи.</PRF_SimplePuller_II_Side.description>
   <PRF_SimplePuller_II_Wall.label>настенная рука Mk.II</PRF_SimplePuller_II_Wall.label>
-  <PRF_SimplePuller_II_Wall.description>Заменяет сегмент стены и передаёт предметы из белой клетки приёма в жёлтую клетку выгрузки. Достаточно герметичен для морозильника и достаточно надёжен для тюрьмы.</PRF_SimplePuller_II_Wall.description>
+  <PRF_SimplePuller_II_Wall.description>Поворотная рука, которая заменяет участок стены. Передаёт предметы из белой клетки приёма в жёлтую клетку выгрузки. Достаточно герметична для морозильника и достаточно надёжна для тюрьмы.</PRF_SimplePuller_II_Wall.description>
 </LanguageData>

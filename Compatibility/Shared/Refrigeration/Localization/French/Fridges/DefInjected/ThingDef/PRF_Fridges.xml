@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRFCoolDSU.label>unité de stockage numérique réfrigérée</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Une unité de stockage numérique réfrigérée (DSU), pouvant contenir jusqu’à {capacity} piles d’aliments. Consomme {powerPerStack} W par pile d’objets. En cas de coupure de courant, les objets déjà stockés restent en sécurité, mais la DSU ne peut plus en accueillir.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>port I/O réfrigérateur</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Un port de connexion avancé pour les unités de stockage numérique. Il permet de configurer l’entrée ou la sortie d’objets vers ou depuis n’importe quelle DSU à distance sur la carte. Cette version communique avec les stockages réfrigérés compatibles.</PRF_IOPort_IFridge.description>
+  <PRFCoolDSU.label>stockage numérique réfrigéré</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Un stockage numérique réfrigéré (DSU) pour jusqu'à {capacity} piles de nourriture. Consomme {powerPerStack} W par pile. En cas de coupure de courant, les objets stockés restent en sécurité, mais il n'en accepte plus de nouveaux.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>port E/S réfrigéré</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Un port avancé pour stockages numériques. Fait entrer ou sortir les objets de n'importe quel stockage numérique de la carte. Cette version fonctionne avec les réfrigérateurs compatibles.</PRF_IOPort_IFridge.description>
 </LanguageData>

@@ -2,11 +2,11 @@
 <LanguageData>
 
     <PRF_FurnaceI.label>용광로</PRF_FurnaceI.label>
-    <PRF_FurnaceI.description>기초적인 수준의 자동화를 제공하는 구시대 용광로.\n나무를 태워 필요없는 의류나 시체를 소각하고, 고철 덩어리로 강철을 제련합니다.\n\n주변의 하얀 영역에서 자동으로 재료를 끌어오며, 결과물은 노란 구역으로 배출됩니다.\n배출구가 물건으로 막혀있으면 작업을 정지합니다.</PRF_FurnaceI.description>
+    <PRF_FurnaceI.description>자동화가 거의 없는 단순한 초기 용광로입니다. 필요 없는 의류를 태우고 원재료를 녹여 쓸모 있는 재료로 만듭니다.\n\n주변 흰색 칸의 재료(또는 쓰레기)를 자동으로 가져오며(입력 범위 한 칸), 완성된 금속을 지정한 노란색 칸에 놓습니다.\n(막히지 않도록 빨리 치우세요.)\n나무를 연료로 씁니다.</PRF_FurnaceI.description>
   
     <PRF_FurnaceII.label>산업용 용광로</PRF_FurnaceII.label>
-    <PRF_FurnaceII.description>나무를 태워 필요없는 의류나 시체를 소각하고, 고철 덩어리로 강철을 제련합니다.\n\n전력 보조를 통해 목재 소모량이 매우 적으며, 사용하지 않을 때에는 자동으로 목재 공급을 중단합니다.</PRF_FurnaceII.description>
+    <PRF_FurnaceII.description>물품을 태우고 원재료를 녹여 쓸모 있는 재료로 만드는 더 발전된 산업 설비입니다.\n연료와 전기가 모두 필요하지만 초기 용광로보다 효율이 높습니다.</PRF_FurnaceII.description>
    
-    <PRF_FurnaceIII.label>산업용 전기로</PRF_FurnaceIII.label>
-    <PRF_FurnaceIII.description>전기를 이용하여 필요없는 의류나 시체를 소각하고, 고철 덩어리로 강철을 제련합니다.\n\n전기로와 전기 화장터의 모든 계획서를 사용할 수 있습니다.</PRF_FurnaceIII.description>
+    <PRF_FurnaceIII.label>고급 용광로</PRF_FurnaceIII.label>
+    <PRF_FurnaceIII.description>물품을 태우고 원재료를 녹이는 속도가 이전 모델보다 훨씬 빠른 고급 용광로입니다.\n\n(Project RimFactory에서 가장 좋고 빠른 용광로입니다.)\n\n전기로와 전기 화장터의 제작법을 모두 사용합니다.</PRF_FurnaceIII.description>
 </LanguageData>

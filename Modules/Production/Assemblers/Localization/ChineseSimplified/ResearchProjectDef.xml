@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_UniversalAutocrafting.label>PRF：通用自动化制造</PRF_UniversalAutocrafting.label>
-  <PRF_UniversalAutocrafting.description>可以建造自动化制造设施，它就像是你的私人工匠，但不会因为各种奇葩理由而精神崩溃。</PRF_UniversalAutocrafting.description>
+  <PRF_UniversalAutocrafting.label>通用自动制造</PRF_UniversalAutocrafting.label>
+  <PRF_UniversalAutocrafting.description>可以建造通过配方数据库获得配方并进行制作的建筑。它们就像你的专职工匠，只是不用睡觉，也不会死于薄片过量。</PRF_UniversalAutocrafting.description>
 
 
   <!-- Tier 2 -->
 
-  <PRF_SelfCorrectingAssemblers.label>PRF：自修正工作站</PRF_SelfCorrectingAssemblers.label>
-  <PRF_SelfCorrectingAssemblers.description>学习如何建造一种能够缓慢提高工作效率的新型工作站。</PRF_SelfCorrectingAssemblers.description>
+  <PRF_SelfCorrectingAssemblers.label>智能组装机</PRF_SelfCorrectingAssemblers.label>
+  <PRF_SelfCorrectingAssemblers.description>学会制造一种新型组装机，它的制作速度会随时间慢慢提高。</PRF_SelfCorrectingAssemblers.description>
 
 
 
 
-  <PRF_MachineLearning.label>PRF：机械学习</PRF_MachineLearning.label>
-  <PRF_MachineLearning.description>让机械学会如何提高自身能力。解锁建造AI研究台。可以在机器人加工台上制作无人机模块。</PRF_MachineLearning.description>
-  <PRF_SelfCorrectingAssemblersII.label>智能量子组装机</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>学会制作两种自适应组装机。一种速度极快，但产物品质很低。另一种工作较慢，但初始品质更好。</PRF_SelfCorrectingAssemblersII.description>
-  <PRF_UniversalAutocrafting.discoveredLetterTitle>组装机入门</PRF_UniversalAutocrafting.discoveredLetterTitle>
-  <PRF_UniversalAutocrafting.discoveredLetterText>你已经解锁第一台真正的组装机。原则上，它能制作各类工作台可生产的物品。用配方数据库复制工作台上的配方，再将数据库放到组装机旁即可添加工作。\n组装机会消耗输入物品，无法把同一件物品原样返还。因此，Mend and Recycle 等需要返还输入物品的配方不能使用。\n\n这台组装机的技能等级是 10，只能读取要求不超过 10 级的配方。更高级的组装机拥有更高的技能。\n这台组装机的工作速度固定，不能像下一级组装机那样逐步提升。</PRF_UniversalAutocrafting.discoveredLetterText>
+  <PRF_MachineLearning.label>复杂机器应用</PRF_MachineLearning.label>
+  <PRF_MachineLearning.description>教会机器自己提升能力。能学习任何配方的智能组装机需要此项研究。</PRF_MachineLearning.description>
+  <PRF_SelfCorrectingAssemblersII.label>量子智能组装机</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>学会制造两种新型自修正组装机。一种速度极快，但成品品质很差；另一种速度慢，但起始品质就不错。</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>提示：组装机入门</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>你解锁了第一台真正的组装机。这是一台通用机器，工作台能制作的它都能制作。用配方数据库学习配方，然后把它放在组装机附近共享配方。\n请注意，组装机不能返还投入的物品，因此 Mend and Recycle 这类模组对它无效。它会销毁取用的物品。\n\n这台组装机的技能等级为 10，因此只能使用要求等级不超过 10 的配方。下一级组装机更聪明，技能等级也更高。\n这台组装机的速度是固定的，不会像下一级那样随时间提高。</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

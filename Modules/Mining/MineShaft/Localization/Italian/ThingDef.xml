@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_MineShaft.label>entrata scavo</PRF_MineShaft.label>
-  <PRF_MineShaft.description>Un primo ingresso di scavo che ti permette di impostare un'operazione di estrazione dove un personaggio entrerà nella montagna e minerà ciò che desideri. Ha anche una piccola possibilità di trovare oggetti rari/rotti durante l'operazione.\n Deve essere posizionato in una parete della montagna per funzionare.</PRF_MineShaft.description>
+  <PRF_MineShaft.label>pozzo minerario</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Un pozzo minerario primitivo. Scegli una risorsa e un colono la estrarrà nella montagna. A volte trova rarità o rottami.\nVa costruito in una parete di roccia.</PRF_MineShaft.description>
 </LanguageData>

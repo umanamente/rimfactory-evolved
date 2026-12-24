@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_DroneCultivator_I.label>Drone-Kultivator</PRF_DroneCultivator_I.label>
-  <PRF_DroneCultivator_I.description>Der erste automatisierte Kultivator nutzt einfache Drohnen zum Säen, Bewässern und Ernten Ihrer Pflanzen. Er ist langsam, aber ein guter erster Schritt in die Automatisierung der Landwirtschaft.</PRF_DroneCultivator_I.description>
-  <PRF_DroneCultivator_II_sun.label>Drone‑Kultivator Mk.II (Sonnenlampe)</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>Mark II automatisierter Kultivator. Durch den Einsatz verbesserter Drohnen werden Ihre landwirtschaftlichen Aufgaben deutlich effizienter erledigt. Die Drohnen transportieren Erzeugnisse zu einem Lager, I/O oder einer Kiste, sofern sie in Reichweite sind. Diese Version verfügt über eine integrierte Sonnenlampe und kann mit spezieller Forschung die enthaltenen Drohnen auf Level {advancedDroneSkill} upgraden.</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_I.label>Drohnen-Kultivator</PRF_DroneCultivator_I.label>
+  <PRF_DroneCultivator_I.description>Der erste automatische Kultivator sät und erntet mit einer einfachen Drohne. Er ist langsam, aber ein guter erster Schritt in die automatisierte Landwirtschaft.</PRF_DroneCultivator_I.description>
+  <PRF_DroneCultivator_II_sun.label>Drohnen-Kultivator Mk.II (Sonnenlampe)</PRF_DroneCultivator_II_sun.label>
+  <PRF_DroneCultivator_II_sun.description>Der automatische Kultivator Mk.II. Verbesserte Drohnen erledigen die Feldarbeit deutlich effizienter. Sie bringen die Ernte in eine Lagerzone, einen E/A-Port oder eine Kiste in Reichweite. Diese Version hat eine eingebaute Sonnenlampe, und mit spezieller Forschung steigt die Fertigkeit der Drohnen auf {advancedDroneSkill}.</PRF_DroneCultivator_II_sun.description>
   <PRF_Sprinkler_I.label>Sprinkler</PRF_Sprinkler_I.label>
-  <PRF_Sprinkler_I.description>Ein kleiner Sprinkler bewässert Ihre Pflanzen und erhöht deren Wachstum pro Runde um {growth}. Die Effekte sind ebenfalls stapelbar!</PRF_Sprinkler_I.description>
-  <PRF_DroneCultivator_II.label>Drone‑Kultivator Mk.II</PRF_DroneCultivator_II.label>
-  <PRF_DroneCultivator_II.description>Mark II automatisierter Kultivator. Durch den Einsatz verbesserter Drohnen werden Ihre landwirtschaftlichen Aufgaben deutlich effizienter erledigt. Die Drohnen transportieren Erzeugnisse zu einem Lager, I/O oder einer Kiste, sofern sie in Reichweite sind.</PRF_DroneCultivator_II.description>
-  <PRF_DroneCultivator_III.label>Drone‑Kultivator Mk.III</PRF_DroneCultivator_III.label>
-  <PRF_DroneCultivator_III.description>Mark III automatisierter Kultivator. Mit extrem fortschrittlichen Drohnen kann dieses Gerät Ihre Landwirtschaft auf die nächste Stufe heben. Die enthaltenen Drohnen transportieren Erzeugnisse zu einem Lager, I/O oder einer Kiste, sofern sie in Reichweite sind.</PRF_DroneCultivator_III.description>
-  <PRF_OldTypeCultivator_I.label>Nano‑Kultivator</PRF_OldTypeCultivator_I.label>
-  <PRF_OldTypeCultivator_I.description>Eine alternative Hochtechnologie-Kultivatorform, die Mechaniten statt Drohnen einsetzt. Die Mechaniten säen, ernten und pflegen eine Wachstumszone oder Hydroponik-Anlage. Sie geben das Ergebnis in einen Zelle für weitere Verarbeitung aus.</PRF_OldTypeCultivator_I.description>
-  <PRF_OldTypeCultivator_Sun.label>Nano‑Kultivator (Sonnenlampe)</PRF_OldTypeCultivator_Sun.label>
-  <PRF_OldTypeCultivator_Sun.description>Eine alternative Hochtechnologie-Kultivatorform, die Mechaniten statt Drohnen einsetzt. Die Mechaniten säen, ernten und pflegen eine Wachstumszone oder Hydroponik-Anlage. Sie geben das Ergebnis in einen Zelle für weitere Verarbeitung aus. Dieses Modell verfügt über eine integrierte Sonnenlampe.</PRF_OldTypeCultivator_Sun.description>
-  <PRF_OldTypeCultivator_Xl.label>Nano‑Kultivator Mk.II</PRF_OldTypeCultivator_Xl.label>
-  <PRF_OldTypeCultivator_Xl.description>Ein hochentwickelter XL-Kultivator, der Mechaniten statt Drohnen einsetzt. Die enthaltenen Mechaniten säen, ernten und pflegen eine Wachstumszone oder Hydroponik-Anlage. Sie geben das Ergebnis in einen Zelle für weitere Verarbeitung aus.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_I.description>Ein kleiner Sprinkler, der deine Pflanzen bewässert und ihr Wachstum pro Durchgang um {growth} voranbringt. Die Effekte mehrerer Sprinkler addieren sich!</PRF_Sprinkler_I.description>
+  <PRF_DroneCultivator_II.label>Drohnen-Kultivator Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>Der automatische Kultivator Mk.II. Verbesserte Drohnen erledigen die Feldarbeit deutlich effizienter. Sie bringen die Ernte in eine Lagerzone, einen E/A-Port oder eine Kiste in Reichweite.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>Drohnen-Kultivator Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>Der automatische Kultivator Mk.III. Extrem fortschrittliche Drohnen heben deine Landwirtschaft auf die nächste Stufe. Sie bringen die Ernte in eine Lagerzone, einen E/A-Port oder eine Kiste in Reichweite.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>Nano-Kultivator</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Eine andere Bauart des Hightech-Kultivators, die Mechaniten statt Drohnen einsetzt. Die Mechaniten säen, ernten und pflegen Anbauzonen oder Hydrokulturen. Die Ernte landet auf einer Zelle, von der sie weiterverarbeitet werden kann.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>Nano-Kultivator (Sonnenlampe)</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Eine andere Bauart des Hightech-Kultivators, die Mechaniten statt Drohnen einsetzt. Die Mechaniten säen, ernten und pflegen Anbauzonen oder Hydrokulturen. Die Ernte landet auf einer Zelle, von der sie weiterverarbeitet werden kann. Dieses Modell hat eine eingebaute Sonnenlampe.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>Nano-Kultivator Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Ein hochentwickelter XL-Kultivator, der Mechaniten statt Drohnen einsetzt. Die Mechaniten säen, ernten und pflegen Anbauzonen oder Hydrokulturen. Die Ernte landet auf einer Zelle, von der sie weiterverarbeitet werden kann.</PRF_OldTypeCultivator_Xl.description>
   <PRF_Sprinkler_II.label>Sprinkler Mk.II</PRF_Sprinkler_II.label>
-  <PRF_Sprinkler_II.description>Ein aufgerüsteter Sprinkler nutzt fortschrittliche KI, um die Düngemittelbedürfnisse jeder Pflanze zu berechnen und zu verteilen, wodurch die Wachstumsrate aller Pflanzen optimiert wird. Betroffene Pflanzen wachsen pro Runde um {growth} weiter. Die Effekte sind stapelbar.</PRF_Sprinkler_II.description>
+  <PRF_Sprinkler_II.description>Ein verbesserter Sprinkler, dessen fortschrittliche KI den Düngerbedarf jeder Pflanze berechnet und verteilt. Pflanzen wachsen pro Durchgang um {growth} weiter. Die Effekte mehrerer Sprinkler addieren sich.</PRF_Sprinkler_II.description>
 </LanguageData>

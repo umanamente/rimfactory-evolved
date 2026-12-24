@@ -8,8 +8,8 @@
   <PRF_ConcreteDarkGrey.description>Suelo continuo de concreto teñido. Usa colores diferentes para marcar áreas de trabajo y pasillos.</PRF_ConcreteDarkGrey.description>
   <PRF_ConcreteWhite.label>concreto blanco</PRF_ConcreteWhite.label>
   <PRF_ConcreteWhite.description>Suelo continuo de concreto teñido. Usa colores diferentes para marcar áreas de trabajo y pasillos.</PRF_ConcreteWhite.description>
-  <PRF_StripedTileRight.label>azulejo rayado derecho</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.label>baldosa rayada (derecha)</PRF_StripedTileRight.label>
   <PRF_StripedTileRight.description>Pavimento de acero con franjas amarillas que suben a la derecha. Combínalo con el ángulo opuesto para marcar una esquina.</PRF_StripedTileRight.description>
-  <PRF_StripedTileLeft.label>azulejo rayado izquierdo</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.label>baldosa rayada (izquierda)</PRF_StripedTileLeft.label>
   <PRF_StripedTileLeft.description>Pavimento de acero con franjas amarillas que suben a la izquierda. Combínalo con el ángulo opuesto para marcar una esquina.</PRF_StripedTileLeft.description>
 </LanguageData>

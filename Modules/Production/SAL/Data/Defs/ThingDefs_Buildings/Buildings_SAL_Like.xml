@@ -6,12 +6,12 @@
     <iconSource>Placed</iconSource>
   </DesignatorDropdownGroupDef>
 
-  <!--======================================== S.A.L Base ========================================-->
-  <!-- S.A.L is what was originally became PRF later, it was a mod before prf came, this is a remake found in
+  <!--======================================== S.A.L. Base ========================================-->
+  <!-- S.A.L. is what was originally became PRF later, it was a mod before prf came, this is a remake found in
       Nobo's AutoMachineTool with a few changes to our needs.
       It was originally removed from PRF and replaced with "assemblers" as a new system, this system is slighhtly more mod compatible
       and give some other options, so we thought it would be nice to bring back as a addition to assemblers.-->
-  <!--======================================== S.A.L Base ========================================-->
+  <!--======================================== S.A.L. Base ========================================-->
   <ThingDef Name="PRF_SAL_Base" ParentName="PRF_BuildingBase" Abstract="True">
     <drawGUIOverlay>true</drawGUIOverlay>
     <defName>Building_NR_AutoMachineTool_Base</defName>
@@ -73,11 +73,11 @@
       <texPath>SAL3/Series/CrafterI</texPath>
     </graphicData>
     <uiIconPath>SAL3/Series/CrafterIIcon</uiIconPath>
-    <!-- Translators: Label for a first‑generation S.A.L assembler; displayed in the build menu and item card. -->
-    <label>S.A.L assembler Mk.I</label>
+    <!-- Translators: Label for a first‑generation S.A.L. assembler; displayed in the build menu and item card. -->
+    <label>S.A.L. assembler Mk.I</label>
     <!-- Translators: Description noting its crafting skill of 5, variable other skills, and that it must face a
          workbench’s interaction spot; appears on the item card and inspection panel. -->
-    <description>A first-generation S.A.L assembler. Crafting skill: {craftingSkill}; other skills vary by task. Place its arrow facing a workbench’s interaction spot.</description>
+    <description>A first-generation S.A.L. assembler. Crafting skill: {craftingSkill}; other skills vary by task. Place its arrow facing a workbench’s interaction spot.</description>
     <costList>
       <Steel>75</Steel>
       <Plasteel>45</Plasteel>
@@ -142,11 +142,11 @@
       <texPath>SAL3/SAL</texPath>
     </graphicData>
     <uiIconPath>SAL3/Series/CrafterIIIcon</uiIconPath>
-    <!-- Translators: Label for a second‑generation S.A.L assembler; appears in the build menu and item card. -->
-    <label>S.A.L assembler Mk.II</label>
+    <!-- Translators: Label for a second‑generation S.A.L. assembler; appears in the build menu and item card. -->
+    <label>S.A.L. assembler Mk.II</label>
     <!-- Translators: Description explaining it crafts autonomously with a 12 skill level, producing basic art;
          shown on the item card and when inspecting the building. -->
-    <description>The Mark II auto-assembler is the backbone of Project S.A.L, a small but powerful building capable of autonomously crafting recipes. Although more advanced than the basic model with a crafting skill of {craftingSkill}, any art produced by this device is still very basic.</description>
+    <description>The Mark II auto-assembler is the backbone of Project S.A.L., a small but powerful building capable of autonomously crafting recipes. Although more advanced than the basic model with a crafting skill of {craftingSkill}, any art produced by this device is still very basic.</description>
     <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
     <costList>
       <Steel>100</Steel>
@@ -214,11 +214,14 @@
     <uiIconPath>SAL3/Series/ArtistIIcon</uiIconPath>
     <!-- Translators: Label shown in the build menu and on the building’s info card; indicates a basic
          art‑producing machine. -->
-    <label>S.A.L art machine Mk.I</label>
+    <label>S.A.L. art machine Mk.I</label>
     <!-- Translators: Description appears when inspecting the building; explains its automated, high‑speed art
          creation using heuristic algorithms. -->
-    <!-- Translators: Heuristic algorithms are computational problem-solving methods rather than artificial consciousness. The firehose comparison is a humorous metaphor for prolific output: the machine produces art at the rate a fire hose sprays water, not artwork about water or a literal hose. -->
-    <description>A specially designed auto crafter that uses heuristic algorithms to produce moderately skilled art at a pace no human could ever match - it pumps out art like a firehose pumps out water.</description>
+    <!-- Translators: Heuristic algorithms are computational problem-solving methods rather than artificial
+         consciousness. The machine works as fast as a human artist but without breaks. The firehose
+         comparison is a humorous metaphor for the endless flow of artworks, not artwork about water or a
+         literal hose. -->
+    <description>A specially designed auto-crafter that uses heuristic algorithms to produce moderately skilled art. It works at the pace of a human artist but never stops - it pumps out art like a firehose pumps out water.</description>
     <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
     <costList>
       <Steel>150</Steel>
@@ -278,10 +281,10 @@
     </graphicData>
     <uiIconPath>SAL3/Series/ArtistIIIcon</uiIconPath>
     <!-- Translators: Build‑menu label for the upgraded Mk.II version of the art machine. -->
-    <label>S.A.L art machine Mk.II</label>
-    <!-- Translators: Inspection description highlighting the advanced database‑driven art output and extreme
-         speed. -->
-    <description>A highly advanced auto-crafter that uses a database of several thousand years of artistic expression to produce master quality art at an absurd pace - a volcanic explosion of art!</description>
+    <label>S.A.L. art machine Mk.II</label>
+    <!-- Translators: Inspection description highlighting the advanced database‑driven art output. The machine
+         works as fast as a human artist but without breaks. -->
+    <description>A highly advanced auto-crafter that uses a database of several thousand years of artistic expression to produce master quality art. It works at the pace of a human artist but never takes a break - a slow volcanic eruption of art!</description>
     <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
     <costList>
       <Steel>150</Steel>
@@ -340,8 +343,8 @@
       <texPath>SAL3/Series/OverclockedI</texPath>
     </graphicData>
     <uiIconPath>SAL3/Series/OverclockedIIcon</uiIconPath>
-    <!-- Translators: Label for an overclocked S.A.L assembler; appears in the build menu and item card. -->
-    <label>S.A.L overclocked assembler</label>
+    <!-- Translators: Label for an overclocked S.A.L. assembler; appears in the build menu and item card. -->
+    <label>S.A.L. overclocked assembler</label>
     <!-- Translators: Description noting it prioritizes speed over quality, operating continuously; shown on the
          item card and inspection panel. -->
     <!-- Translators: Comically insulting advertising tone for a machine optimized for speed at the expense of quality. A random idiot is deliberate exaggeration, not a named trait or a target pawn. Preserve the contrast between poor skill and nonstop production. -->
@@ -400,7 +403,7 @@
     <uiIconPath>SAL3/Series/OverclockedIIIcon</uiIconPath>
     <!-- Translators: Label for a second‑generation overclocked assembler; displayed in the build menu and item
          card. -->
-    <label>S.A.L overclocked assembler Mk.II</label>
+    <label>S.A.L. overclocked assembler Mk.II</label>
     <!-- Translators: Description explaining its absurdly fast output at low quality, with a humorous quote;
          appears on the item card and when inspecting the building. -->
     <!-- Translators: This is a deliberate joke about speed at the expense of intelligence or skill. Henry Ford’s assembly lines refer to the historic industrial production pioneer, not a game object. Quality is poor but the device works as fast as many unskilled workers. Preserve the final two-line dialogue’s reversal: the first speaker asks whether it makes you smarter, the second answers that it makes you stupid faster. Use a natural local joke with the paired concepts of intelligence/stupidity and speed; do not turn the second line into a claim that it improves intelligence. -->
@@ -450,7 +453,7 @@
     </modExtensions>
   </ThingDef>
 
-  <!-- AutoCooker S.A.L -->
+  <!-- AutoCooker S.A.L. -->
   <ThingDef ParentName="PRF_SAL_Base">
     <defName>PRF_SALAutoCooker</defName>
     <graphicData>
@@ -458,11 +461,11 @@
     </graphicData>
     <uiIconPath>SAL3/Series/CookerIcon</uiIconPath>
     <!-- Translators: Label for an automated cooker; shown in the build menu and item card. -->
-    <label>S.A.L automated cooker</label>
+    <label>S.A.L. automated cooker</label>
     <designatorDropdown>PRF_CookingGroup</designatorDropdown>
-    <!-- Translators: Description comparing cooking skill and speed with the general S.A.L assemblers Mk.I and Mk.II;
+    <!-- Translators: Description comparing cooking skill and speed with the general S.A.L. assemblers Mk.I and Mk.II;
          displayed on the item card and inspection panel. Use the names from their labels. -->
-    <description>A S.A.L assembler specialized in cooking. Its cooking skill of {cookingSkill} is higher than that of the general S.A.L assemblers Mk.I and Mk.II. It works as fast as the Mk.I and slower than the Mk.II.</description>
+    <description>A S.A.L. assembler specialized in cooking. Its cooking skill of {cookingSkill} is higher than that of the general S.A.L. assemblers Mk.I and Mk.II. It works as fast as the Mk.I and slower than the Mk.II.</description>
     <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
     <costList>
       <Steel>50</Steel>
@@ -517,7 +520,7 @@
     </modExtensions>
   </ThingDef>
 
-  <!-- auto-miner S.A.L -->
+  <!-- auto-miner S.A.L. -->
   <ThingDef ParentName="PRF_SAL_Base">
     <defName>PRF_SALAutoMinerI</defName>
     <graphicData>
@@ -526,10 +529,10 @@
     <uiIconPath>SAL3/Series/MinerIcon</uiIconPath>
     <!-- Translators: Label for an automated miner that can perform advanced mining tasks; shown in the build
          menu and item card. -->
-    <label>S.A.L automated miner</label>
-    <!-- Translators: Description noting its use in front of deep‑core miners for high‑level mining operations;
+    <label>S.A.L. automated miner</label>
+    <!-- Translators: Description noting its use in front of a deep drill (the vanilla building DeepDrill);
          displayed on the item card and inspection panel. -->
-    <description>A modified crafter that is capable of performing high-level mining operations, most useful in front of a deep-core miner.</description>
+    <description>A modified crafter that is capable of performing high-level mining operations, most useful in front of a deep drill.</description>
     <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
     <costList>
       <Steel>50</Steel>
@@ -581,13 +584,13 @@
       <texPath>SAL3/Series/Prime</texPath>
     </graphicData>
     <uiIconPath>SAL3/Series/PrimeIcon</uiIconPath>
-    <!-- Translators: Label for the top‑tier S.A.L crafter; shown in the build menu and item card. -->
-    <label>S.A.L prime crafter</label>
+    <!-- Translators: Label for the top‑tier S.A.L. crafter; shown in the build menu and item card. -->
+    <label>S.A.L. prime crafter</label>
     <!-- Translators: Description highlighting its extremely fast production, high quality output, and
          tongue‑in‑cheek warning about potential universe incineration; displayed on the item card and when
          inspecting the building. -->
     <!-- Translators: Comic science-fiction hyperbole. Archotechs are RimWorld’s extraordinarily advanced machine intelligences; sit up and blink is an idiom for astonishment. The machine is exceptionally fast and expensive. Incinerating the universe is an intentionally absurd joke, not a real gameplay warning. The last question hints at the Insanity add-on; retain its glitch-like punctuation and do not explain it. -->
-    <description>A device to make even the Archotechs sit up and blink, the Godly S.A.L crafter works so quickly it defies all rationality. Perfect for mass-producing high-quality items, this device is probably as valuable as the rest of your colony combined. May or may not incinerate the universe.\nThis might be the first step into insanity?!#...</description>
+    <description>A device to make even the Archotechs sit up and blink, the Godly S.A.L. crafter works so quickly it defies all rationality. Perfect for mass-producing high-quality items, this device is probably as valuable as the rest of your colony combined. May or may not incinerate the universe.\nThis might be the first step into insanity?!#...</description>
     <constructionSkillPrerequisite>18</constructionSkillPrerequisite>
     <costList>
       <Steel>10000</Steel>

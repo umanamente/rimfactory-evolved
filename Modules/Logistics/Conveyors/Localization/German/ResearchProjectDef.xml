@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_BeltsI.label>Grundlegende Förderbandsysteme</PRF_BeltsI.label>
-  <PRF_BeltsI.description>Die kontinuierliche Bewegung von Rohstoffen und Endprodukten innerhalb einer Fabrik ist mühsam, aber entscheidend. Das Verständnis der Grundlagen von Förderbandnetzwerken ist sehr wichtig, um Produktionsbedürfnisse zu erfüllen und die Produktionsraten festzulegen.</PRF_BeltsI.description>
+  <PRF_BeltsI.description>Rohstoffe und Produkte ständig durch die Fabrik zu tragen ist mühsam, aber notwendig. Förderbandnetze nehmen dir diese Arbeit ab und bestimmen das Tempo deiner Produktion.</PRF_BeltsI.description>
   <PRF_BeltsII.label>Grundlegende Sortiersysteme</PRF_BeltsII.label>
-  <PRF_BeltsII.description>Das Weiterleiten von Gegenständen in den richtigen Bereich der Fabrik beschleunigt und diversifiziert das Layout.\nEntsperrt: einfacher Entnehmer, Wachstumszone-Entnehmer und Förderbandverteiler für normale Bänder.</PRF_BeltsII.description>
+  <PRF_BeltsII.description>Wer Gegenstände gezielt an den richtigen Ort leitet, kann seine Fabrik übersichtlicher und vielfältiger aufbauen.\nSchaltet frei: Drehtisch, Transferarm Mk.I, Anbauzonen-Sammler und schnelles Förderband.</PRF_BeltsII.description>
   <PRF_BeltsIII.label>Fortgeschrittene Sortiersysteme</PRF_BeltsIII.label>
-  <PRF_BeltsIII.description>Komplexe logistische Umsetzung ermöglicht fortschrittliches Gegenstandsortieren.\nEntsperrt: Wand- und Untergrundbänder, Verteiler, intelligente Schaufeln sowie Mk.II-, Winkel- und Wandentnehmer.</PRF_BeltsIII.description>
+  <PRF_BeltsIII.description>Ausgefeilte Logistik ermöglicht anspruchsvolles Sortieren.\nSchaltet frei: Express-Förderband, Untergrund- und Wanddrehtisch, smarten Trichter sowie normalen, Winkel- und Wand-Transferarm Mk.II.</PRF_BeltsIII.description>
 </LanguageData>

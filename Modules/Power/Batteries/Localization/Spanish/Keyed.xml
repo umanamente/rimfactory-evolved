@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_4k_Battery_HelpText>4 kW·d en una celda. La eficiencia de carga es del 50%. Manténla bajo techo.</PRF_4k_Battery_HelpText>
-  <PRF_16k_Battery_HelpText>16 kW·d en dos celdas. Eficiencia de carga del 50%. Protege ambas celdas de la lluvia.</PRF_16k_Battery_HelpText>
-  <PRF_64k_Battery_HelpText>64 kW·d con una eficiencia de carga del 90%. Seguro bajo lluvia, pero puede fallar.</PRF_64k_Battery_HelpText>
-  <PRF_256k_Battery_HelpText>256 kW·d con una eficiencia de carga del 100%. La lluvia y las fallas no interrumpen el funcionamiento.</PRF_256k_Battery_HelpText></LanguageData>
+  <PRF_4k_Battery_HelpText>{storedEnergy} kWd en una celda. Eficiencia de carga: {efficiency}. Necesita un techo.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>{storedEnergy} kWd en dos celdas. Eficiencia de carga: {efficiency}. Protege ambas celdas de la lluvia.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>{storedEnergy} kWd con una eficiencia de carga del {efficiency}. Resiste la lluvia, pero puede averiarse.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>{storedEnergy} kWd con una eficiencia de carga del {efficiency}. Resiste la lluvia y no se avería.</PRF_256k_Battery_HelpText></LanguageData>

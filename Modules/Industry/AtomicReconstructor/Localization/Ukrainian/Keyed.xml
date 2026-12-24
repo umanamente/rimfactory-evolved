@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <AtomicReconstructorProgress>Прогрес реконструкції: {0}</AtomicReconstructorProgress>
-  <PRFAtomicReconstructionTab>Налаштування</PRFAtomicReconstructionTab>
-  <AtomicReconstructionTab_NowProducing>Виробляє:</AtomicReconstructionTab_NowProducing>
-  <AtomicReconstructionTab_PaperclipCost>Вартість EMC:</AtomicReconstructionTab_PaperclipCost>
+  <PRFAtomicReconstructionTab>Опції</PRFAtomicReconstructionTab>
+  <AtomicReconstructionTab_NowProducing>Виготовляється:</AtomicReconstructionTab_NowProducing>
+  <AtomicReconstructionTab_PaperclipCost>Вартість у EMC:</AtomicReconstructionTab_PaperclipCost>
   <AtomicReconstructionTab_ConsumptionPerSecond>Споживання за секунду:</AtomicReconstructionTab_ConsumptionPerSecond>
   <AtomicReconstructionTab_Progress>Прогрес:</AtomicReconstructionTab_Progress>
-  <AtomicReconstructionTab_Speed>Множник швидкості: {0} (модифікатор споживання EMC: {1}×)</AtomicReconstructionTab_Speed></LanguageData>
+  <AtomicReconstructionTab_Speed>Швидкість: ×{0} (споживання EMC: ×{1})</AtomicReconstructionTab_Speed></LanguageData>

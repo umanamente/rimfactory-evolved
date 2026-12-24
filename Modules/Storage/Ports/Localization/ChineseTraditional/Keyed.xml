@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_IOPort_I_HelpText>連接倉儲，選擇存入或取出，然后按需設定物品篩選器和輸出限制。</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>運作方式與一般 I/O 連接埠相同。若與 RimFridge 連接後沒有反應，請檢查設定，並試著切換輸入與輸出模式。</PRF_IOPort_IFridge_HelpText>
-  <PRFIOOutputSettings>輸出設置...</PRFIOOutputSettings>
-  <PRFIOMode>I/O模式</PRFIOMode>
+  <PRF_IOPort_I_HelpText>把連接埠連接到儲存單元，選擇存入倉庫或從倉庫取出，然後按需設定物品篩選和輸出上限。</PRF_IOPort_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>用法與 I/O 連接埠相同。\n與 RimFridge 搭配時可能表現異常。如果連接埠不工作，請檢查設定，並在輸入和輸出模式之間切換。可能需要多試幾次。</PRF_IOPort_IFridge_HelpText>
+  <PRFIOOutputSettings>輸出設定……</PRFIOOutputSettings>
+  <PRFIOMode>I/O 模式</PRFIOMode>
   <PRFIOInput>輸入</PRFIOInput>
   <PRFIOOutput>輸出</PRFIOOutput>
-  <IOPort_Minimum_UseTooltip>【使用最小值】被勾選時,如果物品小於設定值,則I/O端口會將撤回的物品返回到貨運平台.僅當倉庫中的物品數量超過最小數量時,I/O端口才會接受物品.</IOPort_Minimum_UseTooltip>
-  <IOPort_Maximum_UseTooltip>【使用最大值】被勾選時,如果堆棧已滿或堆棧大小大於或等於設定值,則I/O端口將停止接受項目.</IOPort_Maximum_UseTooltip>
-  <IOPort_Minimum>當前物品最小限制: {0}</IOPort_Minimum>
-  <IOPort_Maximum>當前物品最大限制: {0}</IOPort_Maximum>
+  <IOPort_Minimum_UseTooltip>啟用後，如果一堆少於 X，I/O 連接埠會把物品送回倉庫。它也只會在倉庫中的物品足以超過下限時取貨。</IOPort_Minimum_UseTooltip>
+  <IOPort_Maximum_UseTooltip>啟用後，當一堆已滿，或數量達到或超過 X 時，I/O 連接埠會停止取貨。</IOPort_Maximum_UseTooltip>
+  <IOPort_Minimum>當前下限：{0}</IOPort_Minimum>
+  <IOPort_Maximum>當前上限：{0}</IOPort_Maximum>
   <RFE_PortPawnIntake>接受送貨</RFE_PortPawnIntake>
-  <RFE_PortPawnIntakeDesc>當此連接埠比目標倉儲更近時，殖民者可在這里交付物品。倉儲控制優先級、篩選器和訪問權限。送貨期間仍可取貨。</RFE_PortPawnIntakeDesc>
-  <RFE_PortMachineAccess>供給機器</RFE_PortMachineAccess>
-  <RFE_PortMachineAccessDesc>允許輸入區內包含此連接埠的機器直接從連接的倉儲取用未預約物品。殖民者可同時使用連接埠。</RFE_PortMachineAccessDesc>
+  <RFE_PortPawnIntakeDesc>如果此連接埠比選定的儲存單元更近，殖民者可以把物品放在這裡。優先順序、篩選和存取由儲存單元決定。存放時也可以同時取貨。</RFE_PortPawnIntakeDesc>
+  <RFE_PortMachineAccess>供應機器</RFE_PortMachineAccess>
+  <RFE_PortMachineAccessDesc>輸入區域包含此連接埠的機器，可以直接從連接的儲存單元取用未被預留的物品。殖民者可以同時使用該連接埠。</RFE_PortMachineAccessDesc>
 
   <RFE_Ports_Close>關閉</RFE_Ports_Close>
   <RFE_Ports_Port>連接埠</RFE_Ports_Port>
-  <RFE_Ports_Store>倉儲</RFE_Ports_Store>
-  <RFE_Ports_Access>殖民者訪問</RFE_Ports_Access>
+  <RFE_Ports_Store>倉庫</RFE_Ports_Store>
+  <RFE_Ports_Access>殖民者存取</RFE_Ports_Access>
   <RFE_Ports_Back>返回</RFE_Ports_Back>
-  <RFE_Ports_Choose>編輯已連接埠</RFE_Ports_Choose>
-  <RFE_Ports_Compatible>相容</RFE_Ports_Compatible>
-  <RFE_Ports_Connected>已連接埠</RFE_Ports_Connected>
+  <RFE_Ports_Choose>編輯連接的連接埠</RFE_Ports_Choose>
+  <RFE_Ports_Compatible>適用</RFE_Ports_Compatible>
+  <RFE_Ports_Connected>連接的連接埠</RFE_Ports_Connected>
   <RFE_Ports_Count>連接埠</RFE_Ports_Count>
   <RFE_Ports_Current>已連接</RFE_Ports_Current>
-  <RFE_Ports_Direct>在地圖或列表中選擇倉儲</RFE_Ports_Direct>
-  <RFE_Ports_Edit>重命名</RFE_Ports_Edit>
-  <RFE_Ports_EditAll>全部</RFE_Ports_EditAll>
-  <RFE_Ports_Editable>可更改</RFE_Ports_Editable>
-  <RFE_Ports_Empty>沒有連接埠</RFE_Ports_Empty>
-  <RFE_Ports_Filter>物品篩選器</RFE_Ports_Filter>
+  <RFE_Ports_Direct>在地圖上或從列表中選擇倉庫</RFE_Ports_Direct>
+  <RFE_Ports_Edit>重新命名</RFE_Ports_Edit>
+  <RFE_Ports_EditAll>全部設定</RFE_Ports_EditAll>
+  <RFE_Ports_Editable>可以更改</RFE_Ports_Editable>
+  <RFE_Ports_Empty>沒有連接連接埠</RFE_Ports_Empty>
+  <RFE_Ports_Filter>物品篩選</RFE_Ports_Filter>
   <RFE_Ports_Fixed>僅輸出</RFE_Ports_Fixed>
   <RFE_Ports_Flow>方向</RFE_Ports_Flow>
-  <RFE_Ports_Forbid>禁止取用輸出物品</RFE_Ports_Forbid>
-  <RFE_Ports_From>從倉儲取出</RFE_Ports_From>
+  <RFE_Ports_Forbid>禁用取出的物品</RFE_Ports_Forbid>
+  <RFE_Ports_From>從倉庫取出</RFE_Ports_From>
   <RFE_Ports_High>最大</RFE_Ports_High>
-  <RFE_Ports_Hint>僅更改已編輯的設定</RFE_Ports_Hint>
-  <RFE_Ports_InvalidLimit>請輸入有效數位。最小值不能大于最大值。</RFE_Ports_InvalidLimit>
+  <RFE_Ports_Hint>只會更改編輯過的設定</RFE_Ports_Hint>
+  <RFE_Ports_InvalidLimit>請輸入有效的數字。最小值不能超過最大值。</RFE_Ports_InvalidLimit>
   <RFE_Ports_Limit>輸出設定</RFE_Ports_Limit>
-  <RFE_Ports_LinkEdit>更換倉儲</RFE_Ports_LinkEdit>
+  <RFE_Ports_LinkEdit>更換倉庫</RFE_Ports_LinkEdit>
   <RFE_Ports_Low>最小</RFE_Ports_Low>
   <RFE_Ports_Map>在此處或地圖上選擇</RFE_Ports_Map>
   <RFE_Ports_MapOver>點擊選擇</RFE_Ports_MapOver>
-  <RFE_Ports_NoLink>未連接</RFE_Ports_NoLink>
-  <RFE_Ports_NoneAvailable>未找到相容倉儲</RFE_Ports_NoneAvailable>
+  <RFE_Ports_NoLink>沒有連接</RFE_Ports_NoLink>
+  <RFE_Ports_NoneAvailable>沒有找到相容的倉庫</RFE_Ports_NoneAvailable>
   <RFE_Ports_Now>已連接</RFE_Ports_Now>
   <RFE_Ports_OutOf>/</RFE_Ports_OutOf>
-  <RFE_Ports_Picker>選擇倉儲</RFE_Ports_Picker>
-  <RFE_Ports_PortTip>為選定連接埠設定倉儲和方向。在地圖或列表中選擇倉儲。</RFE_Ports_PortTip>
+  <RFE_Ports_Picker>選擇倉庫</RFE_Ports_Picker>
+  <RFE_Ports_PortTip>為選中的連接埠設定倉庫和方向。可以直接在地圖上或從列表中選擇倉庫。</RFE_Ports_PortTip>
   <RFE_Ports_Ports>連接埠</RFE_Ports_Ports>
   <RFE_Ports_Preview>預覽</RFE_Ports_Preview>
-  <RFE_Ports_Search>搜索倉儲</RFE_Ports_Search>
-  <RFE_Ports_Shared>不同倉儲</RFE_Ports_Shared>
+  <RFE_Ports_Search>尋找倉庫</RFE_Ports_Search>
+  <RFE_Ports_Shared>不同的儲存單元</RFE_Ports_Shared>
   <RFE_Ports_Sort>重新整理</RFE_Ports_Sort>
-  <RFE_Ports_StoreTip>管理倉儲及其連接埠。</RFE_Ports_StoreTip>
-  <RFE_Ports_Switch>新倉儲</RFE_Ports_Switch>
-  <RFE_Ports_To>存入倉儲</RFE_Ports_To>
+  <RFE_Ports_StoreTip>管理倉庫及其連接的連接埠。</RFE_Ports_StoreTip>
+  <RFE_Ports_Switch>新倉庫</RFE_Ports_Switch>
+  <RFE_Ports_To>存入倉庫</RFE_Ports_To>
   <RFE_Ports_Unchanged>不變</RFE_Ports_Unchanged>
   <RFE_Ports_Unlink>斷開連接</RFE_Ports_Unlink>
   <RFE_Ports_Varies>混合</RFE_Ports_Varies>
-  <RFE_Ports_Planned>藍圖</RFE_Ports_Planned>
-  <RFE_Ports_Building>建筑</RFE_Ports_Building>
-  <RFE_Ports_SmartPort>高級連接埠</RFE_Ports_SmartPort>
+  <RFE_Ports_Planned>預定地</RFE_Ports_Planned>
+  <RFE_Ports_Building>建造中</RFE_Ports_Building>
+  <RFE_Ports_SmartPort>進階連接埠</RFE_Ports_SmartPort>
   <RFE_Ports_Pusher>推送器</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>冷藏連接埠</RFE_Ports_CooledPort>
-  <RFE_Ports_Waiting>等待倉儲建成</RFE_Ports_Waiting>
-  <RFE_Ports_PendingLinks>建成后自動連接埠</RFE_Ports_PendingLinks>
+  <RFE_Ports_Waiting>正在等待倉庫建成</RFE_Ports_Waiting>
+  <RFE_Ports_PendingLinks>連接埠會在建成後連接</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>按需</RFE_Ports_OnDemand>
-  <RFE_Ports_Smart>殖民者送貨和機器訪問</RFE_Ports_Smart>
+  <RFE_Ports_Smart>殖民者存放和機器取用</RFE_Ports_Smart>
 </LanguageData>

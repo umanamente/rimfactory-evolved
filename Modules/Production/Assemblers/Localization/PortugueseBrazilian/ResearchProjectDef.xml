@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_MachineLearning.label>Aprendizado de máquina</PRF_MachineLearning.label>
-    <PRF_MachineLearning.description>Ensine as máquinas a melhorar suas habilidades por conta própria. Destrava a bancada de pesquisa de IA. Também permite criar módulos de drones na mesa de usinagem robótica.</PRF_MachineLearning.description>
+    <PRF_MachineLearning.label>máquinas complexas</PRF_MachineLearning.label>
+    <PRF_MachineLearning.description>Ensine as máquinas a melhorarem a si mesmas. É necessário para os montadores inteligentes que podem aprender qualquer receita.</PRF_MachineLearning.description>
 
-    <PRF_UniversalAutocrafting.label>autocrafting universal</PRF_UniversalAutocrafting.label>
-    <PRF_UniversalAutocrafting.description>Faça construções que possam criar receitas fornecidas a eles por meio de um banco de dados de receitas. Como seu artesão dedicado, mas não terá interrupções mentais por motivos tolos.</PRF_UniversalAutocrafting.description>
-    <PRF_UniversalAutocrafting.discoveredLetterTitle>Sobre: ​​Introdução aos montadores</PRF_UniversalAutocrafting.discoveredLetterTitle>
-    <PRF_UniversalAutocrafting.discoveredLetterText>Você desbloqueou seu primeiro montador de tipo real, esta é basicamente uma máquina universal, que pode produzir qualquer coisa que suas bancadas podem fazer. Você apenas copia as contas com um banco de dados de receita e coloca perto de seu montador para mostrar as receitas.\n Observe que isso NÃO PODE devolver o mesmo item novamente, então mods como Mend e Recycle não funcionarão em montadores, pois destroem produtos que leva.\n\n Este montador tem estatísticas definidas para 10, o que significa que ele pode ver SOMENTE receitas com nível 10 ou menos no DB., se você atualizar para o próximo nível, ele será mais inteligente e terá um nível de habilidade superior.\n Este Assembler tem uma velocidade fixa definida e não ficará melhor com o tempo como o próximo nível.</PRF_UniversalAutocrafting.discoveredLetterText>
+    <PRF_UniversalAutocrafting.label>montadores universais</PRF_UniversalAutocrafting.label>
+    <PRF_UniversalAutocrafting.description>Construa edifícios que fazem as receitas de um banco de dados. Como seus melhores artesãos, só que não dormem nem morrem de overdose.</PRF_UniversalAutocrafting.description>
+    <PRF_UniversalAutocrafting.discoveredLetterTitle>Informação: introdução aos montadores</PRF_UniversalAutocrafting.discoveredLetterTitle>
+    <PRF_UniversalAutocrafting.discoveredLetterText>Você desbloqueou seu primeiro montador de verdade. Esta máquina universal faz tudo o que suas bancadas sabem fazer. Aprenda as receitas com um banco de dados de receitas e depois coloque-o perto do montador para transferi-las.\nAtenção: os montadores NÃO podem devolver o item original. Por isso mods como o Mend and Recycle não funcionam com eles. Os itens inseridos são consumidos.\n\nEste montador tem habilidade 10, então SÓ pode fazer receitas que exijam no máximo nível 10. A próxima geração é mais inteligente e mais habilidosa.\nEste montador trabalha em velocidade fixa e, ao contrário da próxima geração, não melhora com o tempo.</PRF_UniversalAutocrafting.discoveredLetterText>
     
-    <PRF_SelfCorrectingAssemblers.label>montadores autocorretivos</PRF_SelfCorrectingAssemblers.label>
-    <PRF_SelfCorrectingAssemblers.description>Aprenda a fazer um novo tipo de montador que aos poucos melhora sua velocidade de fabricação.</PRF_SelfCorrectingAssemblers.description>
-  <PRF_SelfCorrectingAssemblersII.label>montadoras quânticas inteligentes</PRF_SelfCorrectingAssemblersII.label>
-  <PRF_SelfCorrectingAssemblersII.description>Permite fabricar dois tipos de montadora adaptativa. Uma é muito rápida, mas produz itens de baixa qualidade. A outra é lenta, mas começa com qualidade melhor.</PRF_SelfCorrectingAssemblersII.description>
+    <PRF_SelfCorrectingAssemblers.label>montadores adaptativos</PRF_SelfCorrectingAssemblers.label>
+    <PRF_SelfCorrectingAssemblers.description>Desbloqueia um novo montador que com o tempo trabalha cada vez mais rápido.</PRF_SelfCorrectingAssemblers.description>
+  <PRF_SelfCorrectingAssemblersII.label>montadores quânticos adaptativos</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Desbloqueia dois novos montadores adaptativos. Um é rapidíssimo, mas de má qualidade. O outro é lento, mas começa com qualidade melhor.</PRF_SelfCorrectingAssemblersII.description>
 </LanguageData>

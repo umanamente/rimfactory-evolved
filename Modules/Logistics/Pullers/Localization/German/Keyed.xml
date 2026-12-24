@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Ziehen umschalten</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
-  <PRF.NeedToTurnOnPuller>Zieht ist inaktiv, bis es eingeschaltet wird.</PRF.NeedToTurnOnPuller>
-  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Schalte den Betriebsstatus ein/aus.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Transferarm umschalten</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.NeedToTurnOnPuller>Der Transferarm arbeitet erst, wenn du ihn einschaltest.</PRF.NeedToTurnOnPuller>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Betrieb ein- oder ausschalten.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
   <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Ausgabeseite wechseln</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
-  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Ausgabeseite wechseln</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
-  <PRF.Puller.TakeForbiddenItems>Verbotene Gegenstände ziehen</PRF.Puller.TakeForbiddenItems>
-  <PRF.Puller.TakeForbiddenItemsDesc>Falls gesetzt, zieht dieser Zieht auch verbotene Gegenstände. Diese werden dabei automatisch wieder freigegeben. Dies gilt nur für diesen Zieht.</PRF.Puller.TakeForbiddenItemsDesc>
-  <PRF.Puller.takeSingleItemsHmm>Einzelne Gegenstände einzeln ziehen</PRF.Puller.takeSingleItemsHmm>
-  <PRF.Puller.takeSingleItemsDesc>Wenn aktiviert, zieht dieser Zieht nur einen einzelnen Gegenstand auf einmal. Andernfalls zieht er ganze Stapel von Gegenständen gleichzeitig! Dies ist eine Einstellung pro Zieht.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Wechselt die Seite, auf der Gegenstände abgelegt werden.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.Puller.TakeForbiddenItems>Verbotene Gegenstände nehmen</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Wenn aktiviert, nimmt dieser Arm auch verbotene Gegenstände und erlaubt sie dabei. Die Einstellung gilt für jeden Arm einzeln.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Gegenstände einzeln nehmen</PRF.Puller.takeSingleItemsHmm>
+  <PRF.Puller.takeSingleItemsDesc>Wenn aktiviert, nimmt dieser Arm immer nur einen Gegenstand. Sonst nimmt er ganze Stapel auf einmal! Die Einstellung gilt für jeden Arm einzeln.</PRF.Puller.takeSingleItemsDesc>
   <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Lager</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Filter für zu ziehende Gegenstände festlegen.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Auswahl kopieren von</PRF.AutoMachineTool.Puller.FilterCopyFrom>
-  <PRF_SimplePuller_I_HelpText>Ein einfacher Gegenstandspuller, langsamer als spätere Versionen.\nEr kann von Bändern, Taschen, DSU, Lagerzonen, Regalen und smarten Hoppers ziehen. Standardmäßig deaktiviert; muss aktiviert werden, um zu funktionieren. Nicht nötig, um ein Band in ein Lager zu terminieren, aber hilfreich für fortgeschrittene Logik. Für bessere Kontrolle Filter und Einstellungen festlegen. Puller geben nicht aus, wenn das Ziel die Gegenstände nicht zulässt oder wenn die Ausgabe durch eine Wand oder einen anderen Gegenstand blockiert ist.\n\nDie weißen Zellen zeigen den Eingabebereich an, die gelbe Zelle die Ausgabe.</PRF_SimplePuller_I_HelpText>
-  <PRF_GrowzonePuller_I_HelpText>Ein Growzone-Puller funktioniert wie jeder andere Puller, zieht jedoch statt aus einer Lagerzone alle Gegenstände auf dem Boden in einer angrenzenden Growzone. So kann er geerntete Pflanzen aufnehmen, bevor sie gehaucht werden.</PRF_GrowzonePuller_I_HelpText>
-  <PRF_SimplePuller_II_HelpText>Die neuesten Mk.II‑Puller mit erweiterten Optionen.</PRF_SimplePuller_II_HelpText>
-  <PRF_SimplePuller_II_Wall_HelpText>Dies ist die Wandvariante des Mk.II‑Pullers.</PRF_SimplePuller_II_Wall_HelpText>
-  <PRF_SimplePuller_II_Side_HelpText>Ein schräger Puller, der bei 90° funktioniert. Hat ähnliche Eigenschaften wie der Standardpuller, weiße Zellen als Eingabe und gelbe Zellen als Ausgabe. Die Richtung lässt sich nach dem Platzieren ändern. Kann in manchen Fällen nützlich sein.</PRF_SimplePuller_II_Side_HelpText>
-  <PRF_PlaceWorker_GrowZonePuller>Eingabefeld muss eine Wachstumszone berühren.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Extraktion</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Öffne die Extraktionssteuerung. Wähle, ob extrahiert werden soll, wie viel auf einmal und ob verbotene Gegenstände mitgenommen werden. Änderungen gelten sofort für die ausgewählten Puller.</RFE_Extraction_Tip>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Wähle, welche Gegenstände dieses Gerät nehmen darf.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Filter kopieren von…</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF_SimplePuller_I_HelpText>Ein einfacher Transferarm, langsamer als spätere Versionen.\nEr nimmt Gegenstände von Bändern, aus Kisten, Lagereinheiten, Lagerzonen, Regalen und smarten Trichtern. Anfangs ist er ausgeschaltet und muss eingeschaltet werden. Ein Band kann auch ohne ihn in ein Lager laufen, aber mit Filtern und Einstellungen steuerst du den Fluss genauer. Standardmäßig legt der Arm nichts ab, wenn das Ziel den Gegenstand nicht annimmt oder die Ausgabe durch eine Wand oder einen anderen Gegenstand blockiert ist.\n\nDie weiße Zelle ist die Eingabe, die gelbe die Ausgabe.</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>Ein Anbauzonen-Sammler arbeitet wie ein Transferarm, nimmt aber nicht von einer einzelnen Zelle, sondern alle Gegenstände vom Boden einer angrenzenden Anbauzone. So holt er die Ernte, die noch niemand weggetragen hat.</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>Ein Transferarm Mk.II. Arbeitet schneller als der Mk.I.</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>Die Wandversion des Transferarms Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>Ein Transferarm, der im 90-Grad-Winkel arbeitet. Sonst gleicht er dem normalen Arm: Die weiße Zelle ist die Eingabe, die gelbe die Ausgabe. Die Richtung lässt sich nach dem Platzieren ändern.</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_PlaceWorker_GrowZonePuller>Die Eingabezelle muss eine Anbauzone berühren.</PRF_PlaceWorker_GrowZonePuller>
+  <RFE_Extraction_Title>Entnahme</RFE_Extraction_Title>
+  <RFE_Extraction_Tip>Öffnet die Entnahme-Einstellungen. Wähle, ob entnommen wird, wie viel auf einmal und ob verbotene Gegenstände genommen werden. Änderungen gelten sofort für die ausgewählten Arme.</RFE_Extraction_Tip>
   <RFE_Extraction_Work>Betrieb</RFE_Extraction_Work>
   <RFE_Extraction_Portion>Pro Durchgang</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Verbotene Gegenstände</RFE_Extraction_Forbidden>
+  <RFE_Extraction_Forbidden>Verbotenes</RFE_Extraction_Forbidden>
   <RFE_Extraction_Off>Aus</RFE_Extraction_Off>
   <RFE_Extraction_On>An</RFE_Extraction_On>
   <RFE_Extraction_Single>Ein Stück</RFE_Extraction_Single>
@@ -30,15 +30,15 @@
   <RFE_Extraction_Skip>Überspringen</RFE_Extraction_Skip>
   <RFE_Extraction_Take>Mitnehmen</RFE_Extraction_Take>
   <RFE_Extraction_Mixed>Gemischt</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>An {0} von {1}</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Gelieferte Gegenstände werden erlaubt.</RFE_Extraction_Unforbid>
+  <RFE_Extraction_MixedWork>{0} von {1} an</RFE_Extraction_MixedWork>
+  <RFE_Extraction_Unforbid>Ausgegebene Gegenstände werden erlaubt.</RFE_Extraction_Unforbid>
 
-  <RFE_Route_Title>Routen</RFE_Route_Title>
-  <RFE_Route_MixedTitle>Armen</RFE_Route_MixedTitle>
-  <RFE_Route_Tip>Linksklick legt Ausgabe fest, Rechtsklick legt Eingabe fest. Im Nur-Linksklick-Modus wähle zuerst Eingabe, dann Ausgabe. Jeder Klick wirkt sofort.</RFE_Route_Tip>
+  <RFE_Route_Title>Route</RFE_Route_Title>
+  <RFE_Route_MixedTitle>Arme</RFE_Route_MixedTitle>
+  <RFE_Route_Tip>Linksklick legt die Ausgabe fest, Rechtsklick die Eingabe. Im Modus „Nur Linksklick“ wählst du zuerst die Eingabe, dann die Ausgabe. Jeder Klick wirkt sofort.</RFE_Route_Tip>
   <RFE_Route_Unavailable>Diese Seite kann für diese Aktion nicht verwendet werden.</RFE_Route_Unavailable>
-  <RFE_Route_Finish>Schritt 2. Wähle die Ablagezelle</RFE_Route_Finish>
-  <RFE_Route_Matched>Arme zu Ports zugeordnet</RFE_Route_Matched>
+  <RFE_Route_Finish>Schritt 2. Wähle die Ausgabe</RFE_Route_Finish>
+  <RFE_Route_Matched>Arme an Ports angepasst</RFE_Route_Matched>
   <RFE_Route_Reversed>Routen umgekehrt</RFE_Route_Reversed>
   <RFE_Route_NoChange>Keine Änderungen</RFE_Route_NoChange>
   <RFE_Route_Floor>Verfügbare Zelle</RFE_Route_Floor>
@@ -53,7 +53,7 @@
   <RFE_Route_Take>Eingang</RFE_Route_Take>
   <RFE_Route_Put>Ausgang</RFE_Route_Put>
   <RFE_Route_All>Alle</RFE_Route_All>
-  <RFE_Route_Dual>Links + Rechtsklicks</RFE_Route_Dual>
+  <RFE_Route_Dual>Links- + Rechtsklick</RFE_Route_Dual>
   <RFE_Route_Steps>Nur Linksklick</RFE_Route_Steps>
   <RFE_Route_RMB>Rechts</RFE_Route_RMB>
   <RFE_Route_LMB>Links</RFE_Route_LMB>
@@ -61,17 +61,17 @@
   <RFE_Route_Drop>Ablegen</RFE_Route_Drop>
   <RFE_Route_LeftAssign>Nächster Linksklick</RFE_Route_LeftAssign>
   <RFE_Route_Mixed>Gemischt</RFE_Route_Mixed>
-  <RFE_Route_Swap>Enden tauschen</RFE_Route_Swap>
-  <RFE_Route_SwapHint>Eingang und Ausgang bei Möglichkeit tauschen.</RFE_Route_SwapHint>
+  <RFE_Route_Swap>Tauschen</RFE_Route_Swap>
+  <RFE_Route_SwapHint>Eingang und Ausgang tauschen, wo es möglich ist.</RFE_Route_SwapHint>
   <RFE_Route_Recommended>Empfohlen</RFE_Route_Recommended>
-  <RFE_Route_Auto>Ports verbinden</RFE_Route_Auto>
-  <RFE_Route_AutoHint>Nur eindeutige Ports verbinden.</RFE_Route_AutoHint>
-  <RFE_Route_Scope>Karte für ein Arm, Diagramm für die Gruppe.</RFE_Route_Scope>
-  <RFE_Route_Focus>Alle benutzen, um die ganze Gruppe zu bearbeiten.</RFE_Route_Focus>
-  <RFE_Route_Hint>Zelle anklicken, um Route sofort zu ändern.</RFE_Route_Hint>
+  <RFE_Route_Auto>Nach Ports</RFE_Route_Auto>
+  <RFE_Route_AutoHint>Verbindet nur eindeutige Ports.</RFE_Route_AutoHint>
+  <RFE_Route_Scope>Karte für einen Arm, Diagramm für die Gruppe.</RFE_Route_Scope>
+  <RFE_Route_Focus>„Alle“ bearbeitet wieder die ganze Gruppe.</RFE_Route_Focus>
+  <RFE_Route_Hint>Zelle anklicken, um die Route sofort zu ändern.</RFE_Route_Hint>
   <RFE_Route_LeftOnly>Verwende in diesem Modus die linke Maustaste.</RFE_Route_LeftOnly>
-  <RFE_Route_Shared>Gemeinsame Zelle. Wähle einen Arm per Nummer aus.</RFE_Route_Shared>
-  <RFE_Route_UseDiagram>Wähle den Gruppenabwurf im Diagramm aus.</RFE_Route_UseDiagram>
+  <RFE_Route_Shared>Gemeinsame Zelle. Wähle einen Arm nach Nummer.</RFE_Route_Shared>
+  <RFE_Route_UseDiagram>Wähle die Ausgabe der Gruppe im Diagramm.</RFE_Route_UseDiagram>
   <RFE_Route_Stay>Beende zuerst die ausgewählte Route.</RFE_Route_Stay>
   <RFE_Route_Updated>Arme geändert</RFE_Route_Updated>
 </LanguageData>

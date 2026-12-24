@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BasicDrones.label>无人机基础知识</PRF_BasicDrones.label>
-  <PRF_BasicDrones.description>第一批无人飞行器出现在第一次世界大战期间，用弹射器发射或通过无线电操控。如今无人机已用于多种日常工作。\n该研究将无人机的基础技能设为 10 级。</PRF_BasicDrones.description>
+  <PRF_BasicDrones.label>基础无人机知识</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>第一批无人驾驶飞行器制造于第一次世界大战期间。这些早期型号由弹射器发射，或通过无线电遥控飞行。此后变化巨大，如今无人机已用于更日常的工作。\n将无人机的基础技能设为 {basicDroneSkill} 级。</PRF_BasicDrones.description>
   <PRF_ImprovedDrones.label>改进型无人机引擎</PRF_ImprovedDrones.label>
-  <PRF_ImprovedDrones.description>改进后可以使用更多无人机，也能更精细地控制它们的工作。\n无人机的基础技能提升至 15 级。</PRF_ImprovedDrones.description>
+  <PRF_ImprovedDrones.description>无人机的进一步改进，让你能使用更多无人机，并更好地控制它们的工作。\n将无人机的基础技能设为 {improvedDroneSkill} 级。</PRF_ImprovedDrones.description>
   <PRF_AdvancedDrones.label>高级无人机 AI</PRF_AdvancedDrones.label>
-  <PRF_AdvancedDrones.description>优化气动外形、升级引擎和 AI 后，无人机能够胜任大多数殖民者难以企及的工作。\n无人机的基础技能提升至 20 级。</PRF_AdvancedDrones.description>
-  <PRF_BasicDrones.discoveredLetterTitle>无人机现在达到 10 级</PRF_BasicDrones.discoveredLetterTitle>
-  <PRF_BasicDrones.discoveredLetterText>你已经掌握了无人机基础知识，可以用无人机执行多种任务。\n无人机的基础技能为 10 级，以无人机站的专用设置为准。</PRF_BasicDrones.discoveredLetterText>
-  <PRF_ImprovedDrones.discoveredLetterTitle>无人机现在达到 15 级</PRF_ImprovedDrones.discoveredLetterTitle>
-  <PRF_ImprovedDrones.discoveredLetterText>你为无人机升级了引擎和电池，让它们工作得更高效。\n无人机的基础技能为 15 级，以无人机站的专用设置为准。</PRF_ImprovedDrones.discoveredLetterText>
-  <PRF_AdvancedDrones.discoveredLetterTitle>无人机现在达到 20 级</PRF_AdvancedDrones.discoveredLetterTitle>
-  <PRF_AdvancedDrones.discoveredLetterText>你为无人机安装了高级 AI 核心，使它们的工作表现超越大多数人类。\n无人机的基础技能为 20 级，以无人机站的专用设置为准。</PRF_AdvancedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.description>完美的空气动力学、更强大的引擎和 AI 造就了一款平衡完美的超级无人机，它的工作水平是大多数殖民者永远达不到的。\n将无人机的基础技能设为 {advancedDroneSkill} 级。</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>提示：无人机现在为 10 级</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>你掌握了无人机的基础知识，可以开始用它们执行各种工作。\n所有无人机的基础等级现在为 {basicDroneSkill}，除非其站点有自己的技能设置。</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>提示：无人机现在为 15 级</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>你为无人机换上了更好的引擎和电池，它们现在工作得更高效。\n所有无人机的基础等级现在为 {improvedDroneSkill}，除非其站点有自己的技能设置。</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>提示：无人机现在为 20 级</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>你为无人机装上了高级 AI 核心。它们的工作水平现在胜过大多数人类。\n所有无人机的基础等级现在为 {advancedDroneSkill}，除非其站点有自己的技能设置。</PRF_AdvancedDrones.discoveredLetterText>
 </LanguageData>

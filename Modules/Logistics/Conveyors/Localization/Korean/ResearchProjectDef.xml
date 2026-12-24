@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_BeltsI.label>컨베이어 벨트</PRF_BeltsI.label>
-    <PRF_BeltsI.description>공장에서 물건을 옮기는 일은 위험하고 고되기 때문에 컨베이어 벨트가 이를 도맡곤 합니다.\n컨베이어 벨트와 연료 공급 기계를 해제합니다.</PRF_BeltsI.description>
+    <PRF_BeltsI.description>공장 안에서 원재료와 완제품을 끊임없이 옮기는 일은 지루하지만 꼭 필요합니다. 생산 수요를 맞추고 생산 속도를 정하려면 컨베이어망의 기본을 이해해야 합니다.</PRF_BeltsI.description>
   
     <PRF_BeltsII.label>기초 물품 분류</PRF_BeltsII.label>
-    <PRF_BeltsII.description>물건을 각각 정해진 구역으로 가게 만들어 공장 구획을 정리하고 다양한 활용을 가능하게 합니다.\n배출기, 이송기, 고속 컨베이어 벨트와 재배구역 흡입기를 해제합니다.</PRF_BeltsII.description>
+    <PRF_BeltsII.description>물품을 공장의 알맞은 구역으로 보내면 배치가 간결하고 다양해집니다.\n해금: 컨베이어 분배기, 물품 이송기 Mk.I, 재배구역 이송기, 고속 컨베이어 벨트.</PRF_BeltsII.description>
     
     <PRF_BeltsIII.label>고급 물품 분류</PRF_BeltsIII.label>
-    <PRF_BeltsIII.description>발전된 물류 시스템을 도입하여 정교한 분류를 가능하게 합니다.\n지하 컨베이어 시스템과 스마트 흡입기, 다양한 종류의 향상된 이송기를 해제합니다.</PRF_BeltsIII.description>
+    <PRF_BeltsIII.description>정교한 물류로 고급 물품 분류를 할 수 있습니다.\n해금: 초고속 컨베이어 벨트, 지하 및 벽 분배기, 스마트 흡입기, 그리고 일반형, 직각형, 벽 물품 이송기 Mk.II.</PRF_BeltsIII.description>
 </LanguageData>

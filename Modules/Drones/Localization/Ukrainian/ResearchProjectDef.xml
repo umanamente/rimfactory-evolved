@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BasicDrones.label>основна інформація про дрони</PRF_BasicDrones.label>
-  <PRF_BasicDrones.description>Перші безпілотні транспортні засоби були створені під час Першої світової війни. Ці ранні моделі запускалися катапультами або літали за допомогою радіоуправління. З того часу багато змінилося, і дрони тепер використовуються для більш поширених завдань. \nЦе встановлює базові характеристики дронів на рівень 10.</PRF_BasicDrones.description>
-  <PRF_ImprovedDrones.label>покращені двигуни дронів</PRF_ImprovedDrones.label>
-  <PRF_ImprovedDrones.description>Подальші вдосконалення дронів тепер дозволяють використовувати більше дронів, а також забезпечують кращий контроль над виконуваними завданнями. \nЦе встановлює базові характеристики дронів на рівень 15.</PRF_ImprovedDrones.description>
-  <PRF_AdvancedDrones.label>передній ШІ дронів</PRF_AdvancedDrones.label>
-  <PRF_AdvancedDrones.description>Досконала аеродинаміка, потужні двигуни та ШІ створили ідеально збалансованого супердрона, який виконуватиме завдання краще за більшість людських працівників. \nЦе встановлює базові характеристики ваших дронів на рівень 20.</PRF_AdvancedDrones.description>
-  <PRF_BasicDrones.discoveredLetterTitle>Про: Дрони тепер на рівні 10</PRF_BasicDrones.discoveredLetterTitle>
-  <PRF_BasicDrones.discoveredLetterText>Тепер у вас є базові знання про дрони, і ви можете почати використовувати їх для різних завдань. \nЦе встановить базовий рівень будь-якого дрона на 10. \nЯкщо не вказано інші налаштування для конкретної станції дронів.</PRF_BasicDrones.discoveredLetterText>
-  <PRF_ImprovedDrones.discoveredLetterTitle>Про: Дрони тепер на рівні 15</PRF_ImprovedDrones.discoveredLetterTitle>
-  <PRF_ImprovedDrones.discoveredLetterText>Ви оновили свої дрони кращими двигунами та акумуляторами, і тому вони виконують завдання ще ефективніше. \nЦе встановить базовий рівень будь-якого дрона на 15. \nЯкщо не вказано інші налаштування для конкретної станції дронів.</PRF_ImprovedDrones.discoveredLetterText>
-  <PRF_AdvancedDrones.discoveredLetterTitle>Про: Дрони тепер на рівні 20</PRF_AdvancedDrones.discoveredLetterTitle>
-  <PRF_AdvancedDrones.discoveredLetterText>Ви оновили свої дрони передовими ядрами ШІ, що дозволить їм виконувати завдання краще за більшість людей. \nЦе встановить базовий рівень будь-якого дрона на 20. \nЯкщо не вказано інші налаштування для конкретної станції дронів.</PRF_AdvancedDrones.discoveredLetterText>
+  <PRF_BasicDrones.label>прості дрони</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>Перші безпілотні апарати з'явилися під час Першої світової війни. Їх запускали катапультою або керували ними по радіо. Відтоді багато що змінилося, і нині дрони виконують також повсякденні завдання.\nПідвищує базову навичку дронів до рівня {basicDroneSkill}.</PRF_BasicDrones.description>
+  <PRF_ImprovedDrones.label>покращені дрони</PRF_ImprovedDrones.label>
+  <PRF_ImprovedDrones.description>Подальші вдосконалення дозволяють використовувати більше дронів і краще керувати їхніми завданнями.\nПідвищує базову навичку дронів до рівня {improvedDroneSkill}.</PRF_ImprovedDrones.description>
+  <PRF_AdvancedDrones.label>передові дрони</PRF_AdvancedDrones.label>
+  <PRF_AdvancedDrones.description>Досконала аеродинаміка, потужніші двигуни й ШІ дають збалансований супердрон, який працює краще майже за будь-яку людину.\nПідвищує базову навичку дронів до рівня {advancedDroneSkill}.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>Довідка: дрони тепер рівня 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Тепер ви знаєте основи роботи з дронами й можете використовувати їх для різних завдань.\nБазова навичка всіх дронів тепер {basicDroneSkill}, якщо їхня станція не має власних навичок.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>Довідка: дрони тепер рівня 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Ви обладнали дронів кращими двигунами й акумуляторами, тож вони працюють ще ефективніше.\nБазова навичка всіх дронів тепер {improvedDroneSkill}, якщо їхня станція не має власних навичок.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>Довідка: дрони тепер рівня 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Ви обладнали дронів покращеними ШІ-ядрами. Тепер вони працюють краще майже за будь-яку людину.\nБазова навичка всіх дронів тепер {advancedDroneSkill}, якщо їхня станція не має власних навичок.</PRF_AdvancedDrones.discoveredLetterText>
 </LanguageData>

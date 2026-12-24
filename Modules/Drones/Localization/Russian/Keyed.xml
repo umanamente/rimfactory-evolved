@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-  <PRFDroneStation_NumberOfDrones>Хранимые дроны: {0}</PRFDroneStation_NumberOfDrones>
+  <PRFDroneStation_NumberOfDrones>Дронов на станции: {0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>Дрон</PRFDroneName>
   <PRFDroneStationLockdown>Заблокировать</PRFDroneStationLockdown>
-  <PRFDroneStationLockdownDesc>Созвать всех ахтивных дронов и отключить станцию дронов.</PRFDroneStationLockdownDesc>
+  <PRFDroneStationLockdownDesc>Отозвать всех активных дронов и отключить станцию.</PRFDroneStationLockdownDesc>
   <ITab_DroneStation_HeaderLabel>Настройки станции дронов</ITab_DroneStation_HeaderLabel>
   <ITab_DroneStation_InfoLabel>Разрешите или запретите виды работ для этой станции</ITab_DroneStation_InfoLabel>
   <ITab_DroneStation_SetTargetFuel>Уровень топлива на станции дронов</ITab_DroneStation_SetTargetFuel>
   <ITab_DroneStation_Sleeptimes>Время сна дронов отмечено красным</ITab_DroneStation_Sleeptimes>
-  <ITab_DroneStation_averageskill>Средний уровень нужных навыков:</ITab_DroneStation_averageskill>
+  <ITab_DroneStation_averageskill>Средний уровень нужных навыков: </ITab_DroneStation_averageskill>
   <PRFDroneStationLiftLockdownAll>Снова включить все станции</PRFDroneStationLiftLockdownAll>
   <PRFDroneStationLiftLockdownAllDesc>Снова включить все станции дронов на карте.</PRFDroneStationLiftLockdownAllDesc>
   <PRFDroneStationLockdownAll>Заблокировать все станции</PRFDroneStationLockdownAll>
@@ -34,7 +34,7 @@
   <RFE_DroneControl_Empty>Нет станций</RFE_DroneControl_Empty>
   <RFE_DroneControl_Count>Заблокировано {0} из {1}</RFE_DroneControl_Count>
   <RFE_DroneControl_Allowed>Вылет разрешён</RFE_DroneControl_Allowed>
-  <RFE_DroneControl_Blocked>Заблокирована</RFE_DroneControl_Blocked>
+  <RFE_DroneControl_Blocked>Вылет запрещён</RFE_DroneControl_Blocked>
   <RFE_DroneControl_Recall>Отозвать</RFE_DroneControl_Recall>
   <RFE_DroneControl_Permit>Разрешить вылет</RFE_DroneControl_Permit>
   <RFE_DroneControl_RecallTip>Прервать работу активных дронов, отозвать их к станциям и запретить новые вылеты до снятия блокировки.</RFE_DroneControl_RecallTip>

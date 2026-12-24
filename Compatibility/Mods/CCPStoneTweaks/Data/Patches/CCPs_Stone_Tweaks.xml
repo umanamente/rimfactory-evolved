@@ -25,7 +25,7 @@
 							<!-- Translators: Label for a recipe to mine pink marble, used in the mining bill menu. -->
 							<label>mine pink marble</label>
 							<!-- Translators: Description of mining pink marble; appears in the recipe tooltip. -->
-							<description>Mining pink marble.</description>
+							<description>Mine pink marble.</description>
 							<!-- Translators: Job string shown while mining pink marble. -->
 							<jobString>Mining pink marble.</jobString>
 							<workAmount>655</workAmount>
@@ -38,7 +38,7 @@
 							<!-- Translators: Label for a recipe to mine blue granite, used in the mining bill menu. -->
 							<label>mine blue granite</label>
 							<!-- Translators: Description of mining blue granite; appears in the recipe tooltip. -->
-							<description>Mining blue granite.</description>
+							<description>Mine blue granite.</description>
 							<!-- Translators: Job string shown while mining blue granite. -->
 							<jobString>Mining blue granite.</jobString>
 							<workAmount>655</workAmount>
@@ -51,7 +51,7 @@
 							<!-- Translators: Label for a recipe to mine green marble, used in the mining bill menu. -->
 							<label>mine green marble</label>
 							<!-- Translators: Description of mining green marble; appears in the recipe tooltip. -->
-							<description>Mining green marble.</description>
+							<description>Mine green marble.</description>
 							<!-- Translators: Job string shown during green marble mining. -->
 							<jobString>Mining green marble.</jobString>
 							<workAmount>655</workAmount>

@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_RoboticArm.label>роботизована рука</PRF_RoboticArm.label>
-  <PRF_RoboticArm.description>Електрично живлена роботизована рука, необхідна для побудови автоматизованих будівель. Можна виготовити на робочому столі для механічної обробки.</PRF_RoboticArm.description>
-  <PRF_ElectronicChip_I.label>основний штучний інтелект чіп</PRF_ElectronicChip_I.label>
-  <PRF_ElectronicChip_I.description>Тензорний процесор з найпростішим ШІ. Використовується в ранніх машинах та роботах.</PRF_ElectronicChip_I.description>
-  <PRF_MachineFrame_II.label>середня машинна рама</PRF_MachineFrame_II.label>
-  <PRF_MachineFrame_II.description>Середня машинна рама, що слугує основою для більш складних і великих автоматизованих будівель.</PRF_MachineFrame_II.description>
-  <PRF_MachineFrame_I.label>маленька машинна рама</PRF_MachineFrame_I.label>
-  <PRF_MachineFrame_I.description>Маленька, простіша машинна рама, яка використовується при створенні базових автоматизованих споруд.</PRF_MachineFrame_I.description>
-  <PRF_MachineFrame_III.label>покращена машинна рама</PRF_MachineFrame_III.label>
-  <PRF_MachineFrame_III.description>Порожня оболонка високотехнологічної автоматизованої будівлі.</PRF_MachineFrame_III.description>
-  <PRF_DroneModule.label>БПЛА (зібрано)</PRF_DroneModule.label>
-  <PRF_DroneModule.description>Безпілотник, здатний виконувати прості завдання. Потрібно встановити його у станцію дронів для отримання належного програмування.</PRF_DroneModule.description>
-  <PRF_ElectronicChip_II.label>покращений ядро ШІ</PRF_ElectronicChip_II.label>
-  <PRF_ElectronicChip_II.description>Покращений процесор з високотехнологічним ШІ, що використовується в передових машинах і роботах.</PRF_ElectronicChip_II.description>
-  <PRF_ElectronicChip_III.label>квіт-обробник</PRF_ElectronicChip_III.label>
-  <PRF_ElectronicChip_III.description>У квантовому обчисленні кібіт або квантова біт — це базова одиниця квантової інформації, версія класичного двійкового біта, фізично реалізована дво‑станним пристроєм. Кібіт є двостанковою квантово‑механічною системою, однією з найпростіших квантових систем, що демонструє особливості квантової механіки.</PRF_ElectronicChip_III.description>
+  <PRF_RoboticArm.description>Електрична роботизована рука, потрібна для будівництва автоматичних споруд. Виготовляється на верстаті для робототехніки.</PRF_RoboticArm.description>
+  <PRF_ElectronicChip_I.label>простий ШІ-чип</PRF_ElectronicChip_I.label>
+  <PRF_ElectronicChip_I.description>Тензорний обчислювальний блок із дуже простим ШІ. Для перших машин і роботів.</PRF_ElectronicChip_I.description>
+  <PRF_MachineFrame_II.label>середній корпус машини</PRF_MachineFrame_II.label>
+  <PRF_MachineFrame_II.description>Середній корпус для більших і складніших машин.</PRF_MachineFrame_II.description>
+  <PRF_MachineFrame_I.label>малий корпус машини</PRF_MachineFrame_I.label>
+  <PRF_MachineFrame_I.description>Малий простий корпус для будівництва автоматичних споруд.</PRF_MachineFrame_I.description>
+  <PRF_MachineFrame_III.label>складний корпус машини</PRF_MachineFrame_III.label>
+  <PRF_MachineFrame_III.description>Порожня оболонка передової автоматичної споруди.</PRF_MachineFrame_III.description>
+  <PRF_DroneModule.label>модуль дрона</PRF_DroneModule.label>
+  <PRF_DroneModule.description>Безпілотний апарат для простих завдань. Щоб отримати відповідну програму, його треба встановити в станцію дронів.</PRF_DroneModule.description>
+  <PRF_ElectronicChip_II.label>покращене ШІ-ядро</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>Передовий процесор із високотехнологічним ШІ. Використовується в передових машинах і роботах.</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>кубітний процесор</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>У квантових обчисленнях кубіт, або квантовий біт, — це основна одиниця квантової інформації, відповідник класичного біта, фізично втілений у системі з двома станами. Це одна з найпростіших квантових систем, у якій проявляється дивовижність квантової механіки.</PRF_ElectronicChip_III.description>
 
-  <PRF_DataDisk.label>плівка аудіо-касети</PRF_DataDisk.label>
-  <PRF_DataDisk.description>Рулон магнітної стрічки. Виглядає так, що вміщає 64 мегабайти. Як примітивно... Використовується для створення баз рецептів PRF-машин.</PRF_DataDisk.description>
+  <PRF_DataDisk.label>котушка магнітної стрічки</PRF_DataDisk.label>
+  <PRF_DataDisk.description>Котушка магнітної стрічки. Здається, вона містить 64 мегабайти. Як примітивно… Потрібна для будівництва баз даних рецептів для машин PRF.</PRF_DataDisk.description>
 </LanguageData>

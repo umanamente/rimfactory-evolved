@@ -5,18 +5,10 @@
 
 
 
-  <PRF_ConcreteBlack.description>Concreto áspero, barato e rápido de colocar.
-
-Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteBlack.description>
-  <PRF_ConcreteDarkGrey.description>Concreto áspero, barato e rápido de colocar.
-
-Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteDarkGrey.description>
-  <PRF_ConcreteWhite.description>Concreto áspero, barato e rápido de colocar.
-
-Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteWhite.description>
-  <PRF_ConcreteYellow.description>Concreto áspero, barato e rápido de colocar.
-
-Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteYellow.description>
+  <PRF_ConcreteBlack.description>Piso contínuo de concreto tingido. Use cores diferentes para marcar áreas de trabalho e corredores.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.description>Piso contínuo de concreto tingido. Use cores diferentes para marcar áreas de trabalho e corredores.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.description>Piso contínuo de concreto tingido. Use cores diferentes para marcar áreas de trabalho e corredores.</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.description>Piso contínuo de concreto tingido. Use cores diferentes para marcar áreas de trabalho e corredores.</PRF_ConcreteYellow.description>
 
     <PRF_ConcreteYellow.label>concreto amarelo</PRF_ConcreteYellow.label>
 
@@ -26,9 +18,9 @@ Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais
 
     <PRF_ConcreteWhite.label>concreto branco</PRF_ConcreteWhite.label>
 
-    <PRF_StripedTileRight.label>piso com faixas para a direita</PRF_StripedTileRight.label>
-    <PRF_StripedTileRight.description>Placa de aço com faixas amarelas que sobem para a direita. Combine com a placa oposta para sinalizar uma curva.</PRF_StripedTileRight.description>
+    <PRF_StripedTileRight.label>ladrilho listrado (direita)</PRF_StripedTileRight.label>
+    <PRF_StripedTileRight.description>Uma placa de aço com faixas amarelas que sobem para a direita. Combine com a placa oposta para sinalizar uma curva.</PRF_StripedTileRight.description>
 
-    <PRF_StripedTileLeft.label>piso com faixas para a esquerda</PRF_StripedTileLeft.label>
-    <PRF_StripedTileLeft.description>Placa de aço com faixas amarelas que sobem para a esquerda. Combine com a placa oposta para sinalizar uma curva.</PRF_StripedTileLeft.description>
+    <PRF_StripedTileLeft.label>ladrilho listrado (esquerda)</PRF_StripedTileLeft.label>
+    <PRF_StripedTileLeft.description>Uma placa de aço com faixas amarelas que sobem para a esquerda. Combine com a placa oposta para sinalizar uma curva.</PRF_StripedTileLeft.description>
 </LanguageData>

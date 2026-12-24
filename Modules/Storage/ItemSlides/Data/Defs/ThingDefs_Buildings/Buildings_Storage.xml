@@ -15,9 +15,9 @@
     <uiIconOffset>(0,-0.12)</uiIconOffset>
     <!-- Translators: Label for an item chute; used in build menu and as the building name. -->
     <label>item chute</label>
-    <!-- Translators: Inspection text describing its role as a small stockpile that automatically feeds items
-         onto a belt without separate pullers. -->
-    <description>This belt chute/hopper is used for pawns or drones to fill a facing belt without the need for a stockpile and a puller. Basically, it's a small stockpile that automatically pushes onto a belt.</description>
+    <!-- Translators: Description of a small stockpile that automatically feeds items onto a belt without a
+         transfer arm. -->
+    <description>This belt chute/hopper is used for pawns or drones to fill a facing belt without the need for a stockpile and a transfer arm. Basically, it's a small stockpile that automatically pushes onto a belt.</description>
     <fillPercent>0.5</fillPercent>
     <graphicData>
       <texPath>Storage/ItemSlide</texPath>

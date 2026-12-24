@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-    <PRF_BillTypeMiner_I.label>플래즈머 드릴(T3)</PRF_BillTypeMiner_I.label>
-    <PRF_BillTypeMiner_I.description>최신 우주 산업 기술로 그 어느 때보다 정밀한 채굴이 가능합니다.\n어떤 자원을 캐낼지 직접 설정할 수 있으며, 전력을 조절하여 채굴 속도도 조정할 수 있습니다.\n목표로 하는 자원을 캐면서 희소 자원을 얻을 가능성도 있습니다.</PRF_BillTypeMiner_I.description>
+    <PRF_BillTypeMiner_I.label>플라스마 드릴</PRF_BillTypeMiner_I.label>
+    <PRF_BillTypeMiner_I.description>고도로 발전한 우주 기술 덕분에 자동 채굴이 그 어느 때보다 정밀해졌습니다. 이제 캐낼 광석을 정하고 전력을 더 써서 속도를 높일 수도 있습니다. 정해 둔 주요 광석을 캐면서 가끔 희귀한 광석과 잡동사니를 덤으로 얻습니다.</PRF_BillTypeMiner_I.description>
 </LanguageData>
