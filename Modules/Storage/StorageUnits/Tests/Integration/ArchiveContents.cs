@@ -50,6 +50,7 @@ public sealed partial class MachineTests
         Section("Eggs", ArchiveEggs);
         Section("Nested", ArchiveNested);
         Section("Choice", ArchivePortChoice);
+        Section("Packed", DigitalPackedBuildings);
         Section("Random", ArchiveRandomChanges);
     }
 
@@ -259,6 +260,60 @@ public sealed partial class MachineTests
         if (packed.Spawned) packed.Destroy();
         port.Destroy();
         Remove(archive);
+    }
+
+    // The filter names the building inside the package.
+    private void DigitalPackedBuildings()
+    {
+        PrepareMap();
+        var digital = (Building_MassStorageUnit)Place(DigitalName, At(0, 0));
+        digital.PostMapInit();
+        Power(digital, true);
+        var port = (Building_StorageUnitIOBase)Place("PRF_IOPort_I", At(8, 0));
+        port.IOMode = StorageIOMode.Output;
+        port.BoundStorageUnit = digital;
+        Power(port, true);
+        var filter = port.GetStoreSettings().filter;
+        filter.SetDisallowAll();
+
+        var chair = Packed("DiningChair");
+        Advance(20);
+        Record(!OnPort(chair) && digital.StoredItems.Contains(chair), "Packed: with an empty filter the building stays in the digital storage unit");
+        foreach (string name in new[] { "Stool", "WallLamp" })
+        {
+            var wanted = Packed(name);
+            filter.SetAllow(ThingDef.Named(name), true);
+            Advance(20);
+            Record(OnPort(wanted), $"Packed: a port gives out the allowed {name}");
+            Record(digital.StoredItems.Contains(chair), $"Packed: the other building stays while {name} is allowed");
+            wanted.Destroy();
+            filter.SetDisallowAll();
+        }
+
+        var good = Packed("DiningChair");
+        Quality(chair, QualityCategory.Poor);
+        Quality(good, QualityCategory.Excellent);
+        filter.SetAllow(ThingDef.Named("DiningChair"), true);
+        filter.AllowedQualityLevels = new QualityRange(QualityCategory.Good, QualityCategory.Legendary);
+        Advance(20);
+        Record(OnPort(good) && digital.StoredItems.Contains(chair), "Packed: the quality range looks at the building inside");
+        good.Destroy();
+        chair.Destroy();
+        port.Destroy();
+        digital.Destroy();
+
+        Thing Packed(string name)
+        {
+            var def = ThingDef.Named(name);
+            var packed = ThingMaker.MakeThing(def, def.MadeFromStuff ? ThingDefOf.Steel : null).MakeMinified();
+            digital.HandleNewItem(packed);
+            return packed;
+        }
+
+        bool OnPort(Thing item) => item.Spawned && item.Position == port.Position;
+
+        static void Quality(Thing packed, QualityCategory quality) =>
+            packed.GetInnerIfMinified().TryGetComp<CompQuality>().SetQuality(quality, null);
     }
 
     private void ArchiveRandomChanges()

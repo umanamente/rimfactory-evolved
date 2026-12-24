@@ -401,9 +401,8 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     }
 
     // The filter looks inside a packed building, so the kind of the package decides nothing.
-    // A digital unit has always been searched by kind alone.
-    private bool MayAllow(ThingDef def) => settings.filter.Allows(def) || boundStorageUnit is Building_ColdStorage &&
-        (settings.filter.OnlySpecialFilters || typeof(MinifiedThing).IsAssignableFrom(def.thingClass));
+    private bool MayAllow(ThingDef def) => settings.filter.OnlySpecialFilters || settings.filter.Allows(def) ||
+        typeof(MinifiedThing).IsAssignableFrom(def.thingClass);
 
     protected List<Thing> LiveOutputCandidates(Thing current)
     {
