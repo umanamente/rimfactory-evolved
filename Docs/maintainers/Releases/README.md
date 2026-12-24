@@ -10,7 +10,7 @@ GitHub Actions checks every pull request and builds every push to `main`. A comm
 | `develop` | The next version | Every pull request |
 | `feat/…`, `fix/…`, `docs/…` and others | One change, started from `develop` | Your commits |
 
-A push to `develop` builds and releases nothing, so finished changes wait there until the owner decides to publish them together.
+A push to `develop` releases nothing, so finished changes wait there until the owner decides to publish them together.
 
 Squash a pull request into `develop`. Its title becomes the commit title. Rebase instead if the pull request holds several changes that each need their own line in the change notes. Delete the branch after the merge.
 
@@ -35,6 +35,7 @@ The source keeps version 0.0.0. The number is written into `About.xml`, `Manifes
 |---|---|
 | [build.yml](../../../.github/workflows/build.yml) | Builds the package, runs the offline tests and keeps the package for 7 days. In `main` a new version gets a tag and a GitHub release with the same package |
 | [release-notes.yml](../../../.github/workflows/release-notes.yml) | Writes, translates and saves the [texts of the release](#release-notes) |
+| [release-pr.yml](../../../.github/workflows/release-pr.yml) | Keeps the [release pull request](#release-pull-request) and brings `main` into `develop` |
 | [steam.yml](../../../.github/workflows/steam.yml) | Takes the package from that release and updates the Workshop item with the change note. Page texts, pictures and visibility are not touched |
 | [claude-token.yml](../../../.github/workflows/claude-token.yml) | Reminds the owner to renew the Claude token |
 
@@ -44,29 +45,32 @@ A failed test stops the release. GitHub cannot run the tests inside the game, so
 
 Publish only when the owner asks for it.
 
-1. Check that every pull request meant for this version is in `develop`. If `main` has commits that `develop` lacks, merge `main` into `develop` first.
-2. Preview the version and the change notes. The command changes nothing.
+The [release pull request](#release-pull-request) shows what is missing. Keep it a draft until the owner decides to publish.
 
-   ```powershell
-   git fetch origin --tags
-   git switch develop
-   git pull --ff-only
-   python -B Build/Release/release.py plan
-   ```
-
+1. Check that every pull request meant for this version is in `develop`, and that the summary has no warning about `main`.
+2. Read `notes.md` of the version. Write or complete it with the button **Release notes** if needed.
 3. Run the offline checks and the game suites for the changed systems on `develop`. For a large version, follow [the full list](#prepare-a-major-release).
-4. Prepare the [release notes](#release-notes) in `develop`. Show the owner the version, the notes and the checks that did not run.
-5. Open a pull request from `develop` to `main` with a title such as `release: 1.1.0`. Wait for its checks.
+4. Show the owner the version, the notes and the checks that did not run.
+5. Mark the pull request as ready for review. This starts **Build and release** for its last commit. Wait until it passes.
 6. Merge it with **Create a merge commit**. Never squash or rebase it. The version and the notes are read from the separate commit titles, and a squash would leave only one.
 7. Watch **Build and release** until the Steam upload finishes. Check the tag, the package in the GitHub release and the change note on Steam.
-8. Bring `develop` up to `main`, so that both contain the merge and the tag:
 
-   ```powershell
-   git fetch origin
-   git switch develop
-   git merge origin/main
-   git push origin develop
-   ```
+To see the version and the change notes without GitHub, run `python -B Build/Release/release.py plan` on an up-to-date `develop`.
+
+## Release pull request
+
+[release-pr.yml](../../../.github/workflows/release-pr.yml) runs after every change of `develop` or `main` and after the workflows that the summary describes. [release_pr.py](../../../Build/Release/release_pr.py) does the work:
+
+- **Brings `main` into `develop`.** This is a fast-forward when `develop` has no commits of its own, and a merge commit otherwise. It never forces a push. When both branches changed the same lines, `develop` stays as it is, the run fails, and the summary names the files. Merge `main` into `develop` by hand then.
+- **Opens a draft from `develop` to `main`** as soon as `develop` has a change to release. Saved release notes alone open nothing. A pull request that was closed without a merge is opened again after the next change.
+- **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
+- **Renews the summary**: the state of the release notes, the translations and the build. Text above or below the summary stays.
+
+The buttons open the page of a workflow and start nothing. **Release notes** and **Translations** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
+
+GitHub holds back the checks after a change made by a workflow, such as new release notes, until a person approves them. Marking the draft as ready also starts them.
+
+The repository setting Actions → General → "Allow GitHub Actions to create and approve pull requests" must be on.
 
 ## Urgent fix
 
@@ -74,7 +78,7 @@ Use this when players need a fix before `develop` is ready and the owner agrees.
 
 1. Start a `fix/…` branch from `main` and change only what the fix needs.
 2. Open the pull request against `main`. Merging it releases a new version at once.
-3. Merge `main` into `develop` right after the release, so that the next version keeps the fix.
+3. The [release pull request](#release-pull-request) workflow brings the fix into `develop`. If its run fails, merge `main` into `develop` by hand.
 
 ## Release notes
 

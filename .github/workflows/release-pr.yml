@@ -1,0 +1,50 @@
+name: Release pull request
+
+# Keeps a draft from develop to main with a summary of the next release, and brings new commits of main into develop.
+# It releases nothing. The pull request is merged by hand.
+on:
+  push:
+    branches: [develop, main]
+  # Pushes made by a workflow start no other workflow, so the end of "Release notes" is watched as well.
+  workflow_run:
+    workflows: [Build and release, Release notes]
+    types: [requested, completed]
+    branches: [develop, main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+  pull-requests: write
+
+# One at a time. GitHub drops the older of two waiting runs, and the newest sees everything.
+concurrency:
+  group: release-pr
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # Always develop, never the commit of the run that started this one.
+      - uses: actions/checkout@v7
+        with: { ref: develop, fetch-depth: 0, persist-credentials: false }
+      - name: Bring main into develop
+        id: sync
+        run: |
+          gh auth setup-git
+          python3 -B Build/Release/release_pr.py sync
+      - name: Update the pull request
+        env:
+          REASON: ${{ steps.sync.outputs.reason }}
+        run: python3 -B Build/Release/release_pr.py update
+      - name: Report commits of main that develop lacks
+        if: steps.sync.outputs.reason
+        env:
+          REASON: ${{ steps.sync.outputs.reason }}
+        run: |
+          echo "develop could not be updated: $REASON" >> "$GITHUB_STEP_SUMMARY"
+          exit 1
