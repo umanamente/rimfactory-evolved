@@ -49,3 +49,7 @@ The film also showed us that goods on the conveyors stuttered. They stopped for 
 Each correction meant filming again, which took about fourteen minutes. The graphics card was busy for 12% of that time. It mostly waited for pictures to be saved, one after another, at about 60 milliseconds each. We saved several at once and removed the frame rate limit. That brought a picture down to 17 milliseconds. We also let the graphics card encode the film in separate parts. The whole run now takes about six minutes, with the same number of frames.
 
 The final shot shows the entire base in the evening while a drone brings the last part of the logo. We kept a list of everything the script arranges, from the steady wind to the extra reach of the first claw. The belts, drones and wagons work by the same rules as in any other colony.
+
+[![RimFactory Evolved, the finished film](https://github.com/umanamente/rfe/blob/97d9adc8287e9feff2493055163e85f5718017a4/assets/artwork/decisions/film-cover.jpg?raw=true)](https://youtu.be/GdILytK4Ta0)
+
+*And this is the final film, 1 minute 52 seconds with music.*
