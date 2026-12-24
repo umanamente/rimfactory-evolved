@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Paramètres</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Choisissez les animaux que cette machine peut abattre.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Cette machine doit-elle abattre des animaux ?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Abattre les animaux liés à un colon ?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Abattre les femelles gestantes ?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>L'animal peut laisser des objets supplémentaires. La probabilité fixée par le mod s'applique toujours.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>De nouvelles créatures peuvent apparaître lorsque cet animal meurt.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Cet effet peut détruire le corps. L'abattoir peut alors ne livrer aucune carcasse.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Règles d'abattage de la colonie</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Règles propres à la machine</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Les limites viennent de l'onglet Animaux. Elles ne protègent pas les animaux dressés.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Indiquez combien d'animaux de chaque espèce garder. La machine prend le surplus.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Modifier les règles</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Ces règles sont en lecture seule ici. Cliquez sur « {0} » pour les changer.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Total</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>actuel</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>act. / max.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>act. / gardés</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Règles d'abattage : colonie</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Règles d'abattage : propres</RFE.Slaughter.OwnState>
 </LanguageData>

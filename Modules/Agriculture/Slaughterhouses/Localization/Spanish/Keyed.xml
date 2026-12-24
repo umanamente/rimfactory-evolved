@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Ajustes</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Decide qué animales puede sacrificar esta máquina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>¿Debe esta máquina sacrificar animales?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>¿Sacrificar animales vinculados a un colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>¿Sacrificar animales preñados?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>El animal puede soltar otros objetos. Sigue valiendo la probabilidad fijada por el mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Pueden aparecer nuevas criaturas cuando este animal muere.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Este efecto puede destruir el cuerpo. En ese caso es posible que el matadero no entregue ningún cadáver.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Reglas de sacrificio de la colonia</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Reglas propias de la máquina</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Los límites vienen de la pestaña Animales. No protegen a los animales adiestrados.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Indica cuántos animales de cada especie conservar. La máquina se lleva el resto.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Editar reglas de colonia</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Aquí estas reglas son de solo lectura. Pulsa «{0}» para cambiarlas.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Total</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>ahora</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>hay / máx.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>hay / dejar</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Reglas de sacrificio: colonia</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Reglas de sacrificio: propias</RFE.Slaughter.OwnState>
 </LanguageData>

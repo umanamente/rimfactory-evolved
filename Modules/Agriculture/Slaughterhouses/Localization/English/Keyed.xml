@@ -4,9 +4,6 @@
   <!-- Slaughterhouse SettingTab -->
   <!-- Translators: "Setting" – title of the slaughterhouse configuration tab. -->
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Setting</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <!-- Translators: Description explaining that the user can specify which animals the slaughterhouse machine
-       should target. Reference: ITab_Slaughterhouse.cs. -->
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Specify the slaughter target of this machine.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <!-- Translators: Tooltip asking whether the machine should perform slaughtering operations. Reference:
        ITab_Slaughterhouse.cs. -->
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Should this machine slaughter animals?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
@@ -78,4 +75,28 @@
   <!-- Translators: Tip noting the effect can destroy the body, possibly yielding no carcass. Reference:
        ITab_Slaughterhouse.cs. -->
   <RFE.Slaughter.NoBodyTip>This effect can destroy the body. The slaughterhouse may deliver no carcass.</RFE.Slaughter.NoBodyTip>
+  <!-- Translators: Tab of the slaughterhouse window: the machine follows the auto-slaughter window of the game. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.ColonyRules>Colony auto-slaughter rules</RFE.Slaughter.ColonyRules>
+  <!-- Translators: Tab of the slaughterhouse window: the machine uses the limits set in it. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.OwnRules>This machine's own rules</RFE.Slaughter.OwnRules>
+  <!-- Translators: Shown above the table of colony rules. "Animals" is the tab of the game. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.ColonyNote>Limits come from the Animals tab. They do not protect trained animals.</RFE.Slaughter.ColonyNote>
+  <!-- Translators: Shown above the table of the machine's own rules. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.OwnNote>Set how many animals of each kind to keep. The machine takes the surplus.</RFE.Slaughter.OwnNote>
+  <!-- Translators: Button that opens the auto-slaughter window of the game. Keep it short. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.EditColony>Edit colony rules</RFE.Slaughter.EditColony>
+  <!-- Translators: Shown for a few seconds after a click on a value of the colony rules. {0} = the text of the EditColony button. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.ViewOnly>These rules are view only here. Press “{0}” to change them.</RFE.Slaughter.ViewOnly>
+  <!-- Translators: Column header: all animals of a kind. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Total>Total</RFE.Slaughter.Total>
+  <!-- Translators: Small text under Total. Very little room. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.Now>now</RFE.Slaughter.Now>
+  <!-- Translators: Small text under a column: animals now / the maximum of the colony. Very little room. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.NowMax>now / max</RFE.Slaughter.NowMax>
+  <!-- Translators: Small text under a column: animals now / how many to keep. Very little room. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.NowKeep>now / keep</RFE.Slaughter.NowKeep>
+  <!-- Translators: Line in the inspect pane of the machine. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.ColonyState>Slaughter rules: colony</RFE.Slaughter.ColonyState>
+  <!-- Translators: Line in the inspect pane of the machine. Reference: ITab_Slaughterhouse.cs. -->
+  <RFE.Slaughter.OwnState>Slaughter rules: own</RFE.Slaughter.OwnState>
 </LanguageData>

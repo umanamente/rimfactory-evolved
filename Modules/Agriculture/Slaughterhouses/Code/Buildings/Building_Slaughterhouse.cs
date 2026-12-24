@@ -18,6 +18,10 @@ namespace ProjectRimFactory.AutoMachineTool
 
         private Dictionary<ThingDef, SlaughterSettings> slaughterSettings = new();
 
+        // Saves made before this option existed keep the machine's own limits.
+        private bool useColonyRules;
+        public bool UseColonyRules { get => useColonyRules; set => useColonyRules = value; }
+
         public override bool ProductLimitationDisable => true;
 
         // Old saves may have an animal in the original 400-work cycle.
@@ -151,6 +155,14 @@ namespace ProjectRimFactory.AutoMachineTool
                 SlaughterVisuals.Spray(drawLoc, drops, blood, ElapsedWorkTicks, (int)TotalWorkAmount);
         }
 
+        public override string GetInspectString()
+        {
+            string text = base.GetInspectString();
+            if (!Spawned) return text;
+            string rules = (useColonyRules ? "RFE.Slaughter.ColonyState" : "RFE.Slaughter.OwnState").Translate();
+            return text.NullOrEmpty() ? rules : text.TrimEnd() + "\n" + rules;
+        }
+
         public override IntVec3 OutputCell()
         {
             return CompOutputAdjustable.CurrentCell;
@@ -186,6 +198,7 @@ namespace ProjectRimFactory.AutoMachineTool
         {
             base.ExposeData();
             Scribe_Values.Look(ref scorched, "rfeScorched");
+            Scribe_Values.Look(ref useColonyRules, "rfeColonyRules");
             Scribe_Collections.Look(ref slaughterSettings, "slaughterSettings", LookMode.Def, LookMode.Deep);
         }
 
@@ -215,12 +228,44 @@ namespace ProjectRimFactory.AutoMachineTool
                 var settings = slaughterSettings[group.Def];
                 result.UnionWith(PopulationQuota.Select(animals, settings.KeepCount(group.Gender, group.Adult),
                     group.Adult, pawn =>
-                        (settings.hasBonds || pawn.relations.GetFirstDirectRelationPawn(PawnRelationDefOf.Bond) == null)
-                        && (settings.pregnancy || pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.Pregnant, true) == null)
-                        && (settings.trained || !pawn.training.HasLearned(TrainableDefOf.Obedience)),
+                        (settings.hasBonds || !HerdCount.IsBonded(pawn))
+                        && (settings.pregnancy || !HerdCount.IsPregnant(pawn))
+                        && (settings.trained || !HerdCount.IsTrained(pawn)),
                     pawn => pawn.ageTracker.AgeChronologicalTicks));
             }
             return result;
+        }
+
+        // The game rebuilds its list when an animal arrives, leaves or gets a new limit, but not when
+        // one grows up, becomes pregnant or bonds. Neither do the two check boxes of its window.
+        private const int ColonyRefreshTicks = 250;
+        private int nextColonyRefresh;
+
+        private Pawn ColonyTarget(List<Pawn> animals)
+        {
+            if (animals.Count == 0) return null;
+            var rules = Map.autoSlaughterManager;
+            int now = GenTicks.TicksGame;
+            bool fresh = now >= nextColonyRefresh;
+            if (fresh) Refresh();
+            var target = Find();
+            if (target == null || fresh) return target;
+            // Never take an animal that has been protected since the last update.
+            Refresh();
+            return Find();
+
+            void Refresh()
+            {
+                rules.Notify_ConfigChanged();
+                nextColonyRefresh = now + ColonyRefreshTicks;
+            }
+
+            // The second check respects an order to release the animal to the wild.
+            Pawn Find()
+            {
+                var surplus = rules.AnimalsToSlaughter;
+                return animals.FirstOrDefault(p => surplus.Contains(p) && p.ShouldBeSlaughtered());
+            }
         }
 
         protected override bool WorkInterruption(Pawn working)
@@ -232,21 +277,26 @@ namespace ProjectRimFactory.AutoMachineTool
         {
             workAmount = FarmCycle.Duration(PowerWorkSetting.GetSpeedFactor());
             target = null;
-            var tmp = GetTargetCells()
+            var animals = GetTargetCells()
                 .Where(c => c.InBounds(Map))
                 .SelectMany(c => c.GetThingList(Map))
-                .Where(t => t.def.category == ThingCategory.Pawn)
-                .SelectMany(t => Option(t as Pawn))
-                .Where(p => slaughterSettings.ContainsKey(p.def)).ToList();
-            if (tmp.Count == 0)
+                .OfType<Pawn>()
+                .Where(p => useColonyRules || slaughterSettings.ContainsKey(p.def))
+                .Where(p => !SlaughterVisuals.Claimed(p) && !StockReservations.Busy(Map, p))
+                .ToList();
+            if (animals.Count == 0)
             {
                 return false;
             }
-            var targets = ShouldSlaughterPawns();
-            
-            target = tmp.Where(p => targets.Contains(p) && !SlaughterVisuals.Claimed(p) && !StockReservations.Busy(Map, p))
-                .FirstOption()
-                .GetOrDefault(null);
+            if (useColonyRules)
+            {
+                target = ColonyTarget(animals);
+            }
+            else
+            {
+                var targets = ShouldSlaughterPawns();
+                target = animals.FirstOrDefault(targets.Contains);
+            }
             if (target != null)
             {
                 if ((SlaughterEffects.Predict(target) & SlaughterEffect.Unknown) != 0)

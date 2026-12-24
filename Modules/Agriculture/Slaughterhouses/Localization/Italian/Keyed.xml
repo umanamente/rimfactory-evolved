@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Impostazioni</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Stabilisci quali animali può macellare questa macchina.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Questa macchina deve macellare animali?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Macellare gli animali legati a un colono?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Macellare le femmine gravide?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>L'animale può lasciare altri oggetti. Vale comunque la probabilità stabilita dal mod.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Nuove creature possono apparire quando questo animale muore.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Questo effetto può distruggere il corpo. In quel caso il macello potrebbe non consegnare alcuna carcassa.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Regole di macellazione della colonia</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Regole proprie della macchina</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>I limiti vengono dalla scheda Animali. Non proteggono gli animali addestrati.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Indica quanti animali di ogni specie tenere. La macchina prende quelli in più.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Modifica regole colonia</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Qui queste regole sono di sola lettura. Premi "{0}" per cambiarle.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Totale</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>ora</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>ora / max</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>ora / tieni</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Regole di macellazione: colonia</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Regole di macellazione: proprie</RFE.Slaughter.OwnState>
 </LanguageData>

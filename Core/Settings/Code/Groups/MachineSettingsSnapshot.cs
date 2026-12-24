@@ -264,8 +264,10 @@ internal sealed class MachineSettingsSnapshot
         if (source is ISlaughterhouse animals)
         {
             var saved = animals.Settings.ToDictionary(pair => pair.Key, pair => pair.Value.Snapshot());
+            bool colony = animals.UseColonyRules;
             Add<ISlaughterhouse>(SettingsSection.Specialized, target =>
             {
+                target.UseColonyRules = colony;
                 target.Settings.Clear();
                 foreach (var pair in saved) target.Settings[pair.Key] = pair.Value.Snapshot();
             });

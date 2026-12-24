@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>此機器是否屠宰與殖民者有羈絆的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>設定此機器的屠宰對象。</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>此機器是否屠宰動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>設定保留多少隻{0}{1}不屠宰。</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>此機器是否屠宰懷孕的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>該動物可能掉落額外物品。模組設定的掉落機率仍然有效。</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>該動物死亡時可能出現新的生物。</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>此效果可能毀掉屍體。屠宰場可能不會產出屍體。</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>殖民地自動屠宰規則</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>本機器的獨立規則</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>上限來自「動物」分頁。這些規則不會保護受過訓練的動物。</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>設定每種動物的保留數量，超出的部分由機器屠宰。</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>編輯殖民地規則</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>這些規則在此處僅供檢視。點擊「{0}」進行修改。</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>總數</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>目前</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>目前 / 上限</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>目前 / 保留</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>屠宰規則：殖民地</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>屠宰規則：獨立</RFE.Slaughter.OwnState>
 </LanguageData>
