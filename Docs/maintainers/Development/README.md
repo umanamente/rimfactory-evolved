@@ -43,4 +43,6 @@ Tests link individual source files and use small stand-ins for engine types. Kee
 
 ## Commits
 
+Start from `develop` and open the pull request against it. `main` holds [released versions](../Releases/README.md#branches).
+
 Use Conventional Commit titles in English, such as `fix(storage): keep a refused stack in the port`. The type decides [the next version of the mod](../Releases/README.md#versions). Commit one complete change with its tests and documentation. Do not commit `artifacts`, local notes, game files, saves or logs.

@@ -31,4 +31,4 @@ Update a page in the change that makes it wrong. The [agent route table](../../A
 dotnet run --project Tests/Runner -c Release -- --docs
 ```
 
-The [device article guide](DeviceArticles.md) describes the checks. CI services are not configured, so run the command before committing.
+The [device article guide](DeviceArticles.md) describes the checks. GitHub runs the same command for every pull request. Run it yourself before committing.
