@@ -105,6 +105,7 @@ public sealed partial class MachineTests : GameComponent
                 ChunkHauling();
                 BeltObstacles();
                 BeltCargoInBills();
+                SlaughterRules();
                 RecipeProducts();
                 FeedDisplay();
             }

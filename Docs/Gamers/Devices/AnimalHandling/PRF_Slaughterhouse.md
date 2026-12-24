@@ -24,7 +24,12 @@ See the [device catalog](../README.md) for size, cost and power. The object can 
 
 ## Configuration
 
-Open **Slaughter** and set how many animals of each kind, sex and age to keep. Bonded, pregnant and trained animals have separate options. **Overclock** changes speed and range.
+Open **Slaughter** and choose whose rules the machine follows:
+
+- **This machine's own rules** set how many animals of each kind, sex and age to keep. Bonded, pregnant and trained animals have separate options. This is the default.
+- **Colony auto-slaughter rules** are the limits from the **Animals** tab of the game. The machine shows them for viewing only, and **Edit colony rules** opens the window where you can change them. These rules do not protect trained animals.
+
+Both tables show how many animals you have now. A number above its limit is orange. **Overclock** changes speed and range.
 
 Check these limits before you turn on the power.
 

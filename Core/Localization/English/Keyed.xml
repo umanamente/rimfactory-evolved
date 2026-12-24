@@ -169,7 +169,7 @@
   <PRF.AutoMachineTool.Young>Young</PRF.AutoMachineTool.Young>
   <!-- Translators: "Race name" – column header showing the animal race in the slaughterhouse tab. Reference:
        ITab_Slaughterhouse.cs. -->
-  <PRF.AutoMachineTool.RaceName>Race name</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.RaceName>Animal</PRF.AutoMachineTool.RaceName>
 
 
   <!-- AutoMiner -->

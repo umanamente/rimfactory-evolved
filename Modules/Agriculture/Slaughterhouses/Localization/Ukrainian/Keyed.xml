@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Налаштування</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Визначте, яких тварин може забивати ця машина.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Чи має ця машина забивати тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Забивати тварин, прив'язаних до колоніста?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Забивати вагітних тварин?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>З тварини можуть випасти інші предмети. Шанс, заданий модом, не змінюється.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Після смерті цієї тварини можуть з'явитися нові істоти.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Цей ефект може знищити тіло. Тоді бійня, можливо, не видасть трупа.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Правила автозабою колонії</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Власні правила машини</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Ліміти беруться з вкладки «Тварини». Навчених тварин вони не захищають.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Вкажіть, скільки тварин кожного виду залишити. Зайвих забере машина.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Змінити правила колонії</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Тут ці правила можна лише переглядати. Щоб змінити їх, натисніть «{0}».</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Усього</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>зараз</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>є / макс.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>є / треба</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Правила забою: колонія</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Правила забою: власні</RFE.Slaughter.OwnState>
 </LanguageData>

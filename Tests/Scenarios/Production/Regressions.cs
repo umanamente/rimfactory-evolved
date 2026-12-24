@@ -84,6 +84,7 @@ public sealed partial class MachineTests
                     case 215: ChunkHauling(); break;
                     case 183: BeltObstacles(); break;
                     case 729: BeltCargoInBills(); break;
+                    case 464: SlaughterRules(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();
