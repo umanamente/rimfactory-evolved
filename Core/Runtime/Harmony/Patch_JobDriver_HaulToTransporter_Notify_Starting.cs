@@ -23,7 +23,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
             
             var thingDist = AdvancedIO_PatchHelper.CalculatePath(pawnPos, thingPos, transporterPos);
             
-            var closest = AdvancedIO_PatchHelper.GetClosestPort(__instance.pawn.Map, pawnPos, transporterPos, __instance.job.targetA.Thing, thingDist);
+            var closest = AdvancedIO_PatchHelper.GetClosestPort(__instance.pawn, transporterPos, __instance.job.targetA.Thing, thingDist);
             var closestPort = closest.Value;
 
             if (closestPort is null) return;

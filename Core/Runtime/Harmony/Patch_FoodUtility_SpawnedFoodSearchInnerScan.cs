@@ -33,10 +33,10 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                     yield return instruction;
                     yield return new CodeInstruction(OpCodes.Ldarg_0);
                     yield return new CodeInstruction(OpCodes.Ldarg_1);
+                    yield return new CodeInstruction(OpCodes.Ldarg_S, (byte)4);
                     yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(
                         typeof(Patch_FoodUtility_SpawnedFoodSearchInnerScan),
-                        nameof(FindClosestPort), new[] { typeof(Pawn), typeof(IntVec3) }));
-
+                        nameof(StartScan), new[] { typeof(Pawn), typeof(IntVec3), typeof(TraverseParms) }));
 
                     continue;
                 }
@@ -50,11 +50,9 @@ namespace ProjectRimFactory.Common.HarmonyPatches
 
                     yield return new CodeInstruction(OpCodes.Ldloca_S, instruction.operand);
                     yield return new CodeInstruction(OpCodes.Ldloc_S, thingarg);
-                    yield return new CodeInstruction(OpCodes.Ldarg_0);
-                    yield return new CodeInstruction(OpCodes.Ldarg_1);
                     yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(
                         typeof(Patch_FoodUtility_SpawnedFoodSearchInnerScan),
-                        nameof(IsIOPortBetter), new[] { typeof(float).MakeByRefType(), typeof(Thing), typeof(Pawn), typeof(IntVec3) }));
+                        nameof(IsIOPortBetter), new[] { typeof(float).MakeByRefType(), typeof(Thing) }));
                     continue;
                 }
 
@@ -75,64 +73,67 @@ namespace ProjectRimFactory.Common.HarmonyPatches
 
         }
 
-        private static float mindist = float.MaxValue;
-        private static Building_AdvancedStorageUnitIOPort closestPort;
+        // Valid during one scan only.
+        private static Pawn walker;
+        private static IntVec3 root;
+        private static TraverseParms traverse;
+        // The closest usable port of each storage unit that holds a candidate.
+        private static readonly Dictionary<Building_MassStorageUnit,
+            KeyValuePair<float, Building_AdvancedStorageUnitIOPort>> Ports = [];
 
-        public static void FindClosestPort(Pawn pawn, IntVec3 _)
+        public static void StartScan(Pawn eater, IntVec3 start, TraverseParms traverseParams)
         {
-            //Init vals
-            mindist = float.MaxValue;
-            closestPort = null;
-
-            var pawnMap = pawn.Map;
-            if (pawn.Faction is not { IsPlayer: true } || pawnMap is null) return;
-
-            //TODO: Not Optimal for the search. might need update
-            var closest = AdvancedIO_PatchHelper.GetClosestPort(pawnMap, pawn.Position);
-            mindist = closest.Key;
-            closestPort = closest.Value;
+            Ports.Clear();
+            // The pawn that fetches the food has to reach the port, not a patient waiting for it.
+            walker = traverseParams.pawn ?? eater;
+            root = start;
+            traverse = traverseParams;
+            if (walker.Faction is not { IsPlayer: true } || walker.Map is not { } map ||
+                PatchStorageUtil.GetPRFMapComponent(map)?.GetAdvancedIOLocations.Count is not > 0) walker = null;
         }
-
-        private static bool ioPortSelected;
-        private static Thing ioPortSelectedFor;
-
 
         /// <summary>
-        /// Checks if the IO Port is a better or the only Option
+        /// Returns the port that should issue this food, or null if the pawn should walk to it
         /// </summary>
-        /// <param name="distance"></param>
-        /// <param name="thing"></param>
-        /// <param name="pawn"></param>
-        /// <param name="start"></param>
-        public static void IsIOPortBetter(ref float distance, Thing thing, Pawn pawn, IntVec3 start)
+        private static Building_AdvancedStorageUnitIOPort FindPort(Thing thing, float directDistance, out float distance)
         {
-            ioPortSelected = false;
+            distance = directDistance;
+            if (walker == null || thing is not { Spawned: true, def.category: ThingCategory.Item } || thing.Map != walker.Map ||
+                !PatchStorageUtil.GetPRFMapComponent(walker.Map).ShouldHideItemsAtPos(thing.Position) ||
+                thing.GetSlotGroup()?.parent is not Building_MassStorageUnit store) return null;
 
-            //If the Port is Closer than it is a better choice
-            //#691 If the Port is the only Option it must be used
-            if ( mindist < distance || (ConditionalPatchHelper.PatchReachabilityCanReach.Status 
-                                        && pawn.Map.reachability.CanReach(start,thing,Verse.AI.PathEndMode.Touch, TraverseParms.For(pawn)) 
-                                        && Patch_Reachability_CanReach.CanReachThing(thing) ))
-            {
-                //Check if the Port can be used
-                //TODO: Check TODO in Line 88
-                if (closestPort != null && AdvancedIO_PatchHelper.CanMoveItem(closestPort, thing)
-                    && !StockReservations.Busy(pawn.Map, thing))
-                {
-                    distance = mindist;
-                    ioPortSelected = true;
-                    ioPortSelectedFor = thing;
-                }
-            }
+            if (!Ports.TryGetValue(store, out var closest))
+                Ports[store] = closest = AdvancedIO_PatchHelper.GetClosestPort(store, walker, root, traverse);
+            if (closest.Value == null) return null;
+
+            // If the port is closer than the food, it is a better choice.
+            // #691 If the port is the only option, it must be used.
+            if (closest.Key >= directDistance && (!ConditionalPatchHelper.PatchReachabilityCanReach.Status ||
+                AdvancedIO_PatchHelper.CanWalkTo(walker.Map, thing.Position, root, traverse))) return null;
+            if (!AdvancedIO_PatchHelper.CanMoveItem(closest.Value, thing) ||
+                StockReservations.Busy(walker.Map, thing)) return null;
+
+            distance = closest.Key;
+            return closest.Value;
         }
 
+        /// <summary>
+        /// Rates food in a storage unit by the distance to the port that would issue it
+        /// </summary>
+        public static void IsIOPortBetter(ref float distance, Thing thing)
+        {
+            if (FindPort(thing, distance, out float portDistance) != null) distance = portDistance;
+        }
+
+        /// <summary>
+        /// Sends only the food the search has settled on
+        /// </summary>
         public static void MoveItemIfNeeded(Thing thing)
         {
-            //When using replimat it might replace thing  
-            if (thing != ioPortSelectedFor || !ioPortSelected || thing == null)  return;
-            
-            ioPortSelected = false;
-            closestPort.PlaceThingNow(thing);
+            // Replimat might replace the thing, so look at the actual result.
+            if (thing != null) FindPort(thing, (root - thing.PositionHeld).LengthManhattan, out _)?.PlaceThingNow(thing);
+            walker = null;
+            Ports.Clear();
         }
     }
 }
