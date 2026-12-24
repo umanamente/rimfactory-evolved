@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using HarmonyLib;
 using RimWorld;
@@ -36,17 +37,23 @@ internal sealed class TunnelConstruction(Map map, IntVec3 entrance, Rot4 facing,
     internal static bool Allowed(Designator_Build tool) => tool is { Visible: true, Disabled: false } &&
         Verse.Current.Game.Rules.DesignatorAllowed(tool);
 
-    internal static Thing PlaceSection(Designator_Build tool, Map map, IntVec3 cell, Rot4 direction)
+    internal static T WithRotation<T>(Designator_Build tool, Rot4 direction, Func<T> action)
     {
         var initial = PlacingRotation(tool);
         try
         {
             PlacingRotation(tool) = direction;
-            tool.DesignateSingleCell(cell);
-            return FindAt(map, cell, tool.PlacingDef.defName);
+            return action();
         }
         finally { PlacingRotation(tool) = initial; }
     }
+
+    internal static Thing PlaceSection(Designator_Build tool, Map map, IntVec3 cell, Rot4 direction) =>
+        WithRotation(tool, direction, () =>
+        {
+            tool.DesignateSingleCell(cell);
+            return FindAt(map, cell, tool.PlacingDef.defName);
+        });
 
     internal static TunnelConstruction Start(Map map, Designator_Build entranceTool, IntVec3 cell)
     {

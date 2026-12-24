@@ -18,7 +18,7 @@ Carries stacks at three times the speed of the basic belt. Use it for the main l
 
 Open the **Industrial** menu and choose the device from its group. It requires **advanced sorting systems** research.
 
-Hold the left mouse button and drag to lay a line. The arrow shows the direction of travel. Go back over the line to shorten it, or press Esc to cancel.
+Hold the left mouse button and drag to lay a line. The arrow shows the direction of travel. Go back over the line to shorten it, or press Esc to cancel. The line [passes walls and obstacles](README.md#walls-and-obstacles) on its own.
 
 See the [device catalog](../../README.md) for size, cost and power. The object can be uninstalled and moved.
 

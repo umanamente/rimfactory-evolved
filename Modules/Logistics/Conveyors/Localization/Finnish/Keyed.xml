@@ -26,7 +26,8 @@
   <RFE_Belt_Clash>Käännä tämä osa. Hihnat kulkevat vastakkain eivätkä voi siirtää mitään toisilleen.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Jatka hihnaa pitämällä hiiren vasen painike pohjassa "+"-merkin päällä ja vetämällä. Lyhennä palaamalla takaisin. Vapauta, niin suunnitelmat asetetaan. Esc peruu.</RFE_Belt_Drag>
   <RFE_Belt_Count>Hihnan osia ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Reitti on tukossa. Palaa viimeiseen vapaaseen ruutuun.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Reitti on tukossa. Hihna päättyy tähän.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Vie hihna vapaaseen ruutuun esteen taakse. Muuten tunnelia ei rakenneta.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Peru hihnan veto</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Peru kaikki viimeisimmän vedon {0} suunnitelmaa (Ctrl+Z).</RFE_Belt_UndoTip>
 

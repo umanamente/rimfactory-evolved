@@ -8,6 +8,22 @@ Choose a belt and hold the left mouse button. Drag along the route. Go back over
 
 The arrow shows the direction of travel. A belt can lead into the side or back of another belt. Two belts facing each other cannot exchange items.
 
+### Walls and obstacles
+
+Keep dragging when a wall or a machine is in the way:
+
+- Inside a wall the line uses [wall belts](PRF_Conveyor_Wall_I.md).
+- Machines and other buildings are passed in a tunnel. The last free cell in front becomes the [entrance](PRF_Conveyor_Connector_To_UG.md) and the first free cell behind becomes the [exit](PRF_Conveyor_Connector_To_Floor.md).
+- If you stop on another belt, the line joins it. If you drag across it, the line goes under it.
+
+The tunnel is built only if you reach a free cell behind the obstacle. If you release the button earlier, the line ends in front of it.
+
+Natural rock has to be mined first. The line ends in front of it.
+
+A tunnel does not carry electricity. Connect the line behind it to the grid.
+
+### Power
+
 Surface belts carry electricity along the line. A conduit is needed only to connect the first section to the grid.
 
 ## The end of a line
@@ -32,7 +48,7 @@ A stack gets smaller as it falls from a belt or a turntable into a crate. A stac
 
 ## Tunnels
 
-Place an [entrance](PRF_Conveyor_Connector_To_UG.md) where a surface belt goes down and an [exit](PRF_Conveyor_Connector_To_Floor.md) where it returns. **Connect tunnel** plans the sections between them. The underground overlay in the lower right corner shows all tunnels.
+Dragging a surface belt across an obstacle plans a tunnel for you. To choose the ends yourself, place an [entrance](PRF_Conveyor_Connector_To_UG.md) where a surface belt goes down and an [exit](PRF_Conveyor_Connector_To_Floor.md) where it returns. **Connect tunnel** plans the sections between them. The underground overlay in the lower right corner shows all tunnels.
 
 ## Join and sort
 

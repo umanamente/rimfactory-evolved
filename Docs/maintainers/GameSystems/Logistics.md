@@ -40,6 +40,7 @@ A splitter is a belt subclass. Code that searches for belts must decide whether 
 |---|---|
 | Motion, turns and clocks | [TransitTests](../../../Modules/Logistics/Conveyors/Tests/Unit/TransitTests.cs) |
 | Drag placement | [BeltStrokeTests](../../../Modules/Logistics/Conveyors/Tests/Unit/BeltStrokeTests.cs) |
+| Walls and obstacles on the way | [BeltObstacles](../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs) |
 | Buffer reuse | [TransitPoolTests](../../../Modules/Logistics/Shared/Tests/Performance/TransitPoolTests.cs) |
 | Timing in the game | [Conveyor timing](../Testing/Integration.md#conveyor-timing) |
 | Full belt after an arm | [Puller delivery](../Testing/Integration.md#puller-delivery-to-a-full-belt) |
