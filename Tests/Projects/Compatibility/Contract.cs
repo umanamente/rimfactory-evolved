@@ -6,7 +6,8 @@ internal static class Packages
         Lite = "zymex.prf.lite", Drones = Revived + ".drones", Materials = "prf.materials",
         Insanity = "com.spdskatr.projectrimfactory.insanity", Xml = "umanamente.rfe.legacyfixture",
         Menu = "umanamente.rfe.compatibilitytests", Fridge = "rimfridge.kv.rw", Atomic = "dubwise.rimatomics",
-        Fuse = "ratys.rtfuse", Pickup = "mehni.pickupandhaul", Core = "ludeon.rimworld",
+        Fuse = "ratys.rtfuse", Pickup = "mehni.pickupandhaul", Paste = "vanillaexpanded.vnutriente",
+        ExpandedFramework = "oskarpotocki.vanillafactionsexpanded.core", Core = "ludeon.rimworld",
         Royalty = Core + ".royalty", Ideology = Core + ".ideology", Biotech = Core + ".biotech",
         Odyssey = Core + ".odyssey", Anomaly = Core + ".anomaly";
     internal static readonly string[] Addons = [Drones, Materials, Insanity, Xml];

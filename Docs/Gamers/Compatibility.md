@@ -24,6 +24,8 @@ Many machines import recipes from ordinary workbenches. Recipes that another mod
 
 The mod also contains adjustments for selected stone, seed, cooking and brewing mods. They load only when the other mod is active.
 
+With Vanilla Nutrient Paste Expanded, the paste grinder takes food from a [smart hopper](Devices/Logistics/Hoppers/PRF_SmartHopper.md) and from an [I/O port](Devices/Storage/Ports/PRF_IOPort_I.md) in output mode. Put them next to the grinder. An advanced I/O port does not feed it.
+
 ## Add-ons for Revived
 
 Many add-ons name Revived as a requirement. Evolved can satisfy that requirement when Revived is disabled. The add-on may still depend on something that changed.

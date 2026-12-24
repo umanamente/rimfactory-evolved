@@ -12,7 +12,7 @@ language: en
 
 ## What it does
 
-Collects allowed items around itself onto one cell. Assemblers and transfer arms can then take them from there. It is not a nutrient paste hopper.
+Collects allowed items around itself onto one cell. Assemblers and transfer arms can then take them from there. A nutrient paste dispenser next to the hopper uses the food on it.
 
 ## How to build
 
