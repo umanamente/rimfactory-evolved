@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>La versione a parete del braccio di trasferimento Mk.II.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Un braccio di trasferimento che lavora a 90 gradi. Per il resto è come quello normale: la cella bianca è l'ingresso, la gialla l'uscita. La direzione si può cambiare dopo il piazzamento.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>La cella di ingresso deve toccare una zona agricola.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Prelievo</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Apre le impostazioni di prelievo. Scegli se il braccio lavora, quanto prende alla volta e se prende oggetti vietati. Le modifiche valgono subito per i bracci selezionati.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Funzionamento</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>Alla volta</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Oggetti vietati</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Spento</RFE_Extraction_Off>
-  <RFE_Extraction_On>Acceso</RFE_Extraction_On>
-  <RFE_Extraction_Single>Un oggetto</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Pila intera</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Salta</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Prendi</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Misto</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} su {1} accesi</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>Gli oggetti in uscita vengono permessi.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Regola braccio</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Scegli il compito dei bracci selezionati: spostare tutto, tenere una scorta all'uscita o spostare a lotti. Qui puoi anche accenderli e spegnerli. Le modifiche valgono subito.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Spento</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Acceso</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Sposta tutto</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Tieni una scorta</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>A lotti</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Prende pile intere finché c'è posto all'uscita.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Tieni {0} di ogni oggetto all'uscita</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Sposta esattamente {0} alla volta</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Sposta fino a {0} alla volta</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>Anche pile più piccole</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Il braccio conta ogni tipo di oggetto separatamente. Se può riempire un intero deposito, conta tutto il deposito.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Il braccio aspetta che una pila sia abbastanza grande. Se l'oggetto ha pile più piccole, basta una pila piena.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>I bracci hanno compiti diversi. Scegline uno per tutti e {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Prendi oggetti vietati</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Vengono permessi.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>{0} su {1} accesi</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Spento. Imposta percorso e filtro, poi accendilo.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Spento. Il braccio non prende niente.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Senza corrente.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Il filtro è vuoto. Scegli che cosa deve prendere il braccio.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Tiene {0}. L'uscita è piena.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Porta {0} all'uscita.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Aspetta oggetti.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Aspetta una pila da {0} o più.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Scorta completa: {0} su {1} all'uscita.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} su {1} all'uscita. Ne prenderà altri {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Percorso</RFE_Route_Title>
   <RFE_Route_MixedTitle>Bracci</RFE_Route_MixedTitle>

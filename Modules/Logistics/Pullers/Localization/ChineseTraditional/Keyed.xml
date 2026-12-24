@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>物品提取器 Mk.II 的牆內版本。</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>以 90 度角工作的物品提取器。功能與普通提取器相同：白色格子為輸入位置，黃色格子為輸出位置。放置後可以更改方向。</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>輸入格必須與種植區相鄰。</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>提取</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>打開提取設定。選擇是否提取、每次取走多少，以及是否取走被禁用的物品。更改會立即應用到選中的提取器。</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>運行</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>每次取走</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>被禁用的物品</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>關閉</RFE_Extraction_Off>
-  <RFE_Extraction_On>開啟</RFE_Extraction_On>
-  <RFE_Extraction_Single>一個物品</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>整堆</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>跳過</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>提取</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>混合</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>已開啟 {0} / {1}</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>送達的物品會解除禁用。</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>提取器設定</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>為選中的提取器選擇工作：搬運全部、在輸出格保持庫存，或分批搬運。也可以在這裡開啟和關閉提取器。更改立即生效。</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>關閉</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>開啟</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>搬運全部</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>保持庫存</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>分批搬運</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>只要輸出格有空位，就取走整堆物品。</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>每種物品在輸出格保持 {0} 個</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>每次正好搬運 {0} 個</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>每次最多搬運 {0} 個</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>也取較小的堆</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>提取器對每種物品分別計數。如果它可以填滿整個儲存區，則統計整個儲存區。</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>提取器會等到物品堆足夠大。如果該物品的堆疊上限更小，滿堆即可。</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>這些提取器的工作不同。選擇一項，應用到全部 {0} 個。</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>取走被禁用的物品</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>它們會解除禁用。</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>已開啟 {0} / {1}</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>已關閉。請先設定路線和篩選，然後開啟。</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>已關閉。提取器不會取走任何物品。</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>沒有電力。</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>篩選為空。請選擇要取走的物品。</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>正拿著 {0} 個。輸出格已滿。</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>正在把 {0} 個送往輸出格。</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>正在等待物品。</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>正在等待不少於 {0} 個的物品堆。</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>庫存充足：輸出格有 {0} / {1} 個。</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>輸出格有 {0} / {1} 個。還會取 {2} 個。</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>路線</RFE_Route_Title>
   <RFE_Route_MixedTitle>提取器</RFE_Route_MixedTitle>

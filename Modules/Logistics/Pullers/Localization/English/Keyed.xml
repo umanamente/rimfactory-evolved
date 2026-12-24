@@ -53,47 +53,70 @@
   <!-- Translators: Shows that an input cell for a machine must touch a growing zone; used during construction
        placement checks. Reference: PlaceWorker_GrowZonePuller.cs. -->
   <PRF_PlaceWorker_GrowZonePuller>Input cell must touch a growing zone.</PRF_PlaceWorker_GrowZonePuller>
-  <!-- Translators: Item extraction from stock/storage into logistics, use compact option labels. Extraction
-       means taking objects out of storage, different from mining. -->
-  <!-- Translators: Title of the extraction window shown when a puller is selected. Reference:
-       ExtractionCommand.cs. -->
-  <RFE_Extraction_Title>Extraction</RFE_Extraction_Title>
-  <!-- Translators: Tooltip explaining that the extraction panel lets you choose quantity, forbidden items and
-       applies changes immediately. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Tip>Open extraction controls. Choose whether to extract, how much to take at once and whether to take forbidden items. Changes apply to the selected arms immediately.</RFE_Extraction_Tip>
-  <!-- Translators: Label for the operation row in the extraction UI, indicating whether the machine is active.
-       Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Work>Operation</RFE_Extraction_Work>
-  <!-- Translators: Header for the portion selection row, describing how many items to take at once. Reference:
-       ExtractionCommand.cs. -->
-  <RFE_Extraction_Portion>At a time</RFE_Extraction_Portion>
-  <!-- Translators: Header for the forbidden‑items toggle row, controlling whether restricted items are
-       extracted. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Forbidden>Forbidden items</RFE_Extraction_Forbidden>
-  <!-- Translators: Text on the button that disables the puller’s extraction function. Reference:
-       ExtractionCommand.cs. -->
-  <RFE_Extraction_Off>Off</RFE_Extraction_Off>
-  <!-- Translators: Text on the button that enables the puller’s extraction function. Reference:
-       ExtractionCommand.cs. -->
-  <RFE_Extraction_On>On</RFE_Extraction_On>
-  <!-- Translators: Option to extract a single item from a stack. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Single>One item</RFE_Extraction_Single>
-  <!-- Translators: Option to extract an entire stack of items at once. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Stack>Whole stack</RFE_Extraction_Stack>
-  <!-- Translators: Option to skip extracting forbidden items when pulling. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Skip>Skip</RFE_Extraction_Skip>
-  <!-- Translators: Option to take forbidden items during extraction. Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Take>Take</RFE_Extraction_Take>
-  <!-- Translators: Label shown when multiple pullers share the same setting; indicates mixed configuration.
-       Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Mixed>Mixed</RFE_Extraction_Mixed>
-  <!-- Translators: Dynamic label showing how many machines out of a group are active, e.g., "3 of 5 on";
-       placeholders {0} is the number of active machines and {1} is the total machine count. Reference:
-       ExtractionCommand.cs. -->
-  <RFE_Extraction_MixedWork>{0} of {1} on</RFE_Extraction_MixedWork>
-  <!-- Translators: Note that any delivered items will automatically be marked as allowed (unforbidden).
-       Reference: ExtractionCommand.cs. -->
-  <RFE_Extraction_Unforbid>Delivered items become unforbidden.</RFE_Extraction_Unforbid>
+  <!-- Translators: Name of the command button on transfer arms and title of its window. Shorten if needed, it
+       stands under an icon. The arm also has a Settings tab, so the word for settings alone is not enough. -->
+  <RFE_ArmSettings_Title>Arm settings</RFE_ArmSettings_Title>
+  <!-- Translators: Tooltip of the command button. -->
+  <RFE_ArmSettings_Tip>Choose the job of the selected arms: move everything, keep a number of items at the output, or move items in batches. You also switch the arms on and off here. Changes apply immediately.</RFE_ArmSettings_Tip>
+  <!-- Translators: Button in the header of the window. Stops the selected arms. -->
+  <RFE_ArmSettings_Off>Off</RFE_ArmSettings_Off>
+  <!-- Translators: Button in the header of the window. Starts the selected arms. -->
+  <RFE_ArmSettings_On>On</RFE_ArmSettings_On>
+  <!-- Translators: Name of a job, under its picture. Two or three words. The arm moves whole stacks. -->
+  <RFE_ArmSettings_Everything>Move everything</RFE_ArmSettings_Everything>
+  <!-- Translators: Name of a job, under its picture. Two or three words. The arm refills the output to a chosen
+       number and stops. -->
+  <RFE_ArmSettings_Keep>Keep stocked</RFE_ArmSettings_Keep>
+  <!-- Translators: Name of a job, under its picture. The arm moves a chosen number of items at a time. -->
+  <RFE_ArmSettings_Batches>Batches</RFE_ArmSettings_Batches>
+  <!-- Translators: Explains the job Move everything. -->
+  <RFE_ArmSettings_EverythingNote>Takes whole stacks while the output has room.</RFE_ArmSettings_EverythingNote>
+  <!-- Translators: Setting of the job Keep stocked. {0} is a field with a number and buttons, so keep it once
+       in the sentence. -->
+  <RFE_ArmSettings_KeepText>Keep {0} of each item at the output</RFE_ArmSettings_KeepText>
+  <!-- Translators: Setting of the job Batches when the arm waits for a large enough stack. {0} is a field with
+       a number and buttons. -->
+  <RFE_ArmSettings_ExactText>Move exactly {0} at a time</RFE_ArmSettings_ExactText>
+  <!-- Translators: Setting of the job Batches when the arm also takes smaller stacks. {0} is a field with a
+       number and buttons. -->
+  <RFE_ArmSettings_UpToText>Move up to {0} at a time</RFE_ArmSettings_UpToText>
+  <!-- Translators: Check box beside the batch size. The arm does not wait for a stack of the chosen size. -->
+  <RFE_ArmSettings_Smaller>Smaller stacks too</RFE_ArmSettings_Smaller>
+  <!-- Translators: Tooltip of the job Keep stocked. -->
+  <RFE_ArmSettings_KeepTip>The arm counts each kind of item separately. If it may fill a whole stockpile, it counts the whole stockpile.</RFE_ArmSettings_KeepTip>
+  <!-- Translators: Tooltip of the job Batches. -->
+  <RFE_ArmSettings_BatchesTip>The arm waits until a stack is large enough. If the item has smaller stacks, a full stack is enough.</RFE_ArmSettings_BatchesTip>
+  <!-- Translators: Shown when the selected arms do different jobs. {0} is the number of selected arms, two or more. -->
+  <RFE_ArmSettings_Mixed>The arms do different jobs. Pick one to give it to all {0}.</RFE_ArmSettings_Mixed>
+  <!-- Translators: Check box at the bottom of the window. -->
+  <RFE_ArmSettings_Forbidden>Take forbidden items</RFE_ArmSettings_Forbidden>
+  <!-- Translators: Note beside the check box Take forbidden items. The delivered items lose their forbidden mark. -->
+  <RFE_ArmSettings_Unforbid>They become unforbidden.</RFE_ArmSettings_Unforbid>
+  <!-- Translators: Status line for several selected arms. {0} is the number of arms that are switched on, {1}
+       is the number of selected arms. -->
+  <RFE_ArmSettings_SomeOn>{0} of {1} on</RFE_ArmSettings_SomeOn>
+  <!-- Translators: Status line of a new arm that was never switched on. Route is the name of another command of the arm. -->
+  <RFE_ArmSettings_New>Off. Set the route and the filter, then switch on.</RFE_ArmSettings_New>
+  <!-- Translators: Status line of an arm that is switched off. -->
+  <RFE_ArmSettings_Idle>Off. The arm takes nothing.</RFE_ArmSettings_Idle>
+  <!-- Translators: Status line of an arm without electricity. -->
+  <RFE_ArmSettings_NoPower>No power.</RFE_ArmSettings_NoPower>
+  <!-- Translators: Status line of an arm that is on while its filter allows no item. Filter is the name of a tab of the arm. -->
+  <RFE_ArmSettings_NoFilter>The filter is empty. Choose what the arm takes.</RFE_ArmSettings_NoFilter>
+  <!-- Translators: Status line. {0} is the number of items in the grip of the arm. -->
+  <RFE_ArmSettings_Blocked>Holding {0}. The output is full.</RFE_ArmSettings_Blocked>
+  <!-- Translators: Status line. {0} is the number of items in the grip of the arm. -->
+  <RFE_ArmSettings_Moving>Moving {0} to the output.</RFE_ArmSettings_Moving>
+  <!-- Translators: Status line. Nothing suitable is at the input. -->
+  <RFE_ArmSettings_Waiting>Waiting for items.</RFE_ArmSettings_Waiting>
+  <!-- Translators: Status line of the job Batches. {0} is the smallest stack that the arm takes. -->
+  <RFE_ArmSettings_WaitingStack>Waiting for a stack of {0} or more.</RFE_ArmSettings_WaitingStack>
+  <!-- Translators: Status line of the job Keep stocked when nothing is missing. {0} is the number of items at
+       the output, {1} is the chosen number. -->
+  <RFE_ArmSettings_Stocked>Stocked: {0} of {1} at the output.</RFE_ArmSettings_Stocked>
+  <!-- Translators: Status line of the job Keep stocked. {0} is the number of items at the output, {1} is the
+       chosen number, {2} is the difference. The name of the item and a colon can stand in front. -->
+  <RFE_ArmSettings_Refill>{0} of {1} at the output. Will take {2} more.</RFE_ArmSettings_Refill>
 
   <!-- Translators: Belt route drag/adjustment, map overlays and selection commands. Straight/turn/reverse
        describe conveyor path geometry, not travel plans. -->

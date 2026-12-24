@@ -441,6 +441,7 @@ namespace ProjectRimFactory.Storage
         }
 
         readonly Dictionary<ThingDef, int> itemCounts = new();
+        internal int CountOf(ThingDef item) => itemCounts.GetValueOrDefault(item);
 
         private protected void CollectPartialStacks(StorageStackMerger<Thing, ThingDef> partialStacks)
         {

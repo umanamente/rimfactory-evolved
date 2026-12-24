@@ -3,13 +3,14 @@
 | Term | Meaning |
 |---|---|
 | Archival storage | A storage unit for a very large number of stacks, used through ports |
+| Arm settings | The window that turns a transfer arm on and chooses its job |
 | Assembler | A machine that makes recipes learned by a recipe database |
+| Batch | A number of items that travel together. Arms and belts can wait for one |
 | Bill | An order for a machine or workbench |
 | Bill group | Several similar machines that share orders |
 | Digital storage unit, DSU | A building that holds hundreds of stacks |
 | Dispatch | Automatic choice of a wagon's next destination |
 | Drone module | A spare drone for a workshop station |
-| Extraction | The window that turns a transfer arm on and controls what it takes |
 | Holding belt | A last belt section that keeps an item for an arm or machine |
 | Input area | White cells from which a device takes items |
 | Interaction cell | The place where a colonist stands to use a bench |

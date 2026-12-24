@@ -69,4 +69,24 @@
   <RFE_Tunnel_LinkName>Katkennut tunneli</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Yhdistä tunneli</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Suunnittelee puuttuvat maanalaiset osat ja kääntää olemassa olevat ulostuloa kohti. Tarvittaessa kääntää myös sisäänmenon tai ulostulon.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Erä</RFE_Batch_Title>
+  <RFE_Batch_Tip>Valitut hihnat keräävät esineet yhteen pinoon ennen kuin lähettävät sen eteenpäin. Muutokset tulevat heti voimaan.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Päästä läpi</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Kerää määrä</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Täytä pino</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Jokainen pino jatkaa heti matkaa.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Lähetä, kun {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Vähintään näin monta esinettä lähtee yhdessä. Jos esineen pinot ovat pienempiä, täysi pino lähtee. Jos hihnan takana odottaa eri esine, pino lähtee heti.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Lähettää täyden pinon esinettä, oli sen koko mikä tahansa.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Lähetä silti, kun {0} s ilman uusia esineitä</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>Hihnoilla on eri tilat. Valitse yksi kaikille {0} hihnalle.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Pinot kulkevat pysähtymättä.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Odottaa esineitä.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Kerää: {0} / {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Kerää: {0} / {1}. Lähettää {2} s kuluttua, jos mitään ei tule.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Lähettää {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Pitää {0}. Tie on tukossa.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Kaikki {0} hihnaa pidättävät esineitä. Yksi linjaa kohti riittää.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Kerää nyt: {0} / {1}</RFE_Batch_SomeCollect>
 </LanguageData>

@@ -32,6 +32,25 @@ The last belt puts items into the cell in front of it. That cell may contain sto
 
 Turn on **Holding belt** when a transfer arm or machine should take the item. The last section then keeps the stack instead of dropping it.
 
+## Collect items on a belt
+
+A belt can hold its stack until more items join it. Select one belt of the line and open **Batch**.
+
+| Mode | What it does |
+|---|---|
+| **Pass through** | Every stack moves on at once |
+| **Collect an amount** | Sends the stack when it has at least the chosen number of items |
+| **Fill a stack** | Sends the stack when it is full |
+
+While the belt collects, it shows the progress below the stack, for example 12 / 20. Zoom in to see it. The rest of the line waits behind it.
+
+An incomplete stack leaves early in two cases:
+
+- **Send anyway** is on and no new item arrived for the chosen time. This is on by default with 10 seconds.
+- A different item is waiting behind the belt. Different items cannot share a stack.
+
+If the item has smaller stacks than the chosen number, a full stack is enough. One collecting belt per line does the job. Turntables and tunnels cannot collect.
+
 ## Choose a belt
 
 | Belt | Use |

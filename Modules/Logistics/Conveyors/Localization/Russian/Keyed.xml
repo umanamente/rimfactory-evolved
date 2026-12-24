@@ -70,4 +70,24 @@
   <RFE_Tunnel_LinkName>Разрыв тоннеля</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Соединить тоннель</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Создаёт чертежи недостающих подземных секций и поворачивает существующие секции в сторону выхода. При необходимости также поворачивает вход или выход.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Партия</RFE_Batch_Title>
+  <RFE_Batch_Tip>Выделенные ленты соберут предметы в одну стопку и только потом отправят её дальше. Изменения действуют сразу.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Пропускать</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Набрать число</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Полная стопка</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Каждая стопка сразу едет дальше.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Отправлять от {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Вместе уедет не меньше этого числа предметов. Если предмет складывается в стопки меньшего размера, уедет полная стопка. Если за лентой ждёт другой предмет, стопка уедет сразу.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Отправляет полную стопку, какого бы размера она ни была.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Отправить, если {0} сек. нет новых предметов</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>У лент разные режимы. Выберите один, и его получат все {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Стопки проходят без остановки.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Ждёт предметы.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Собрано {0} из {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Собрано {0} из {1}. Если новых нет, отправит через {2} сек.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Отправляет {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Держит {0}. Дальше нет места.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Предметы задержат все ленты ({0}). Хватит одной на линию.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Собирают сейчас: {0} из {1}</RFE_Batch_SomeCollect>
 </LanguageData>

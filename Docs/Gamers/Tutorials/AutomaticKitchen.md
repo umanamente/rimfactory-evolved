@@ -13,7 +13,7 @@ Cook simple meals from cold storage and return them to a freezer.
 
 1. Place the cooker next to the freezer wall.
 2. Place a wall arm that takes raw food from the freezer and puts it in the white input area.
-3. Allow only raw plants and meat in its filter. Choose **One item** if food should not pile up.
+3. Allow only raw plants and meat in its filter. Open **Arm settings** and choose **Keep stocked**, so that food does not pile up in the kitchen.
 4. Add a bill for simple meals. Choose **Do until you have X** and set two meals for each colonist.
 5. Choose an output cell for the cooker.
 6. Place a second wall arm that takes meals from this cell and puts them in the freezer.
@@ -27,7 +27,7 @@ The number of meals rises to the target and stays there. The kitchen should not 
 
 | Problem | Solution |
 |---|---|
-| Raw food spoils in the kitchen | Take one item at a time or cool the room |
+| Raw food spoils in the kitchen | Set a smaller number in **Keep stocked** or cool the room |
 | Meals return to the kitchen | Exclude meals from the first arm |
 | The cooker waits | The bill may need both meat and plants. Check which food the first arm brings |
 
