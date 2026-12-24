@@ -1,8 +1,38 @@
 # Releases
 
-RimFactory Evolved has not been released. The version is 0.0.0 and the package is a development build. Publishing, tagging and uploading to the Workshop require the owner's direct decision each time.
+GitHub Actions builds every commit. A commit in `main` that changes the mod also becomes a version and goes to the Steam Workshop. The Workshop item is still hidden, and only the owner changes its visibility.
 
-## Prepare a candidate
+## Versions
+
+[release.py](../../../Build/Release/release.py) reads the commit titles since the last tag and raises one number. The largest change decides.
+
+| Commit title | Example | Version 1.4.2 becomes |
+|---|---|---|
+| `feat: …` | `feat(belts): add a bridge` | 1.5.0 |
+| `fix: …`, `perf: …`, `revert: …` | `fix(storage): keep a refused stack` | 1.4.3 |
+| `feat!: …`, or `BREAKING CHANGE: ` in the text | `feat!: drop old saves` | 2.0.0 |
+| Anything else, or the scopes `ci`, `test`, `promo`, `docs`, `release` | `docs: explain ports` | No release |
+
+Before 1.0.0 a breaking change raises the middle number. The owner chooses 1.0.0: Actions → **Build and release** → Run workflow → `major`.
+
+The source keeps version 0.0.0. The number is written into `About.xml`, `Manifest.xml` and the assembly during the release build, so no commit is needed for it.
+
+## What happens to a commit
+
+| Workflow | Does |
+|---|---|
+| [build.yml](../../../.github/workflows/build.yml) | Builds the package, runs the offline tests and keeps the package for 7 days. In `main` a new version gets a tag and a GitHub release with the same package |
+| [steam.yml](../../../.github/workflows/steam.yml) | Takes the package from that release and updates the Workshop item with the change note. Page texts, pictures and visibility are not touched |
+
+A failed test stops the release. GitHub cannot run the tests inside the game, so run them before pushing a risky change.
+
+## Steam sign-in
+
+The upload needs two repository secrets: `STEAM_USERNAME` and `STEAM_CONFIG_VDF`, the base64 text of `config/config.vdf` from a steamcmd that has signed in. This file gives access to the Steam account. Keep it out of the repository, chats and logs. Without the secrets the release is made and the upload is skipped with a warning.
+
+When Steam refuses the login, sign in with steamcmd again and replace `STEAM_CONFIG_VDF`. Then run **Send a release to Steam** with the tag that was not sent.
+
+## Prepare a major release
 
 1. Choose the commit and confirm that the tree is clean.
 2. Build in a fresh clone, then run Package, unit tests, performance tests, `--catalogs` and `--docs`.
@@ -19,4 +49,4 @@ If a fix is needed, choose a new commit and repeat the affected checks. Test the
 
 ## Roll back
 
-Keep the previous package and its manifest. A save written by a newer version may contain values that an older version cannot read. Before you tell a player to return to an older version, check the save changes between the two. The safe instruction is to restore the save made before the update.
+Run **Send a release to Steam** with the tag of the older version. Keep the previous package and its manifest. A save written by a newer version may contain values that an older version cannot read. Before you tell a player to return to an older version, check the save changes between the two. The safe instruction is to restore the save made before the update.

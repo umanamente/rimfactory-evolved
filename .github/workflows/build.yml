@@ -1,0 +1,106 @@
+name: Build and release
+
+# Every commit is built and tested. In main, new features and fixes also become a version:
+# a tag, a GitHub release with the package and an update of the Steam Workshop item.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Which number to raise. "auto" follows the commit titles
+        type: choice
+        options: [auto, patch, minor, major]
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      version: ${{ steps.plan.outputs.version }}
+      notes: ${{ steps.plan.outputs.notes }}
+    env:
+      DOTNET_NOLOGO: 'true'
+      DOTNET_CLI_TELEMETRY_OPTOUT: 'true'
+    steps:
+      # The version is counted from the last tag, so the whole history is needed.
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: actions/setup-dotnet@v6
+        with: { dotnet-version: 10.0.x }
+
+      - name: Test the release script
+        run: python3 -B -m unittest discover -s Build/Release
+
+      - name: Choose the version
+        id: plan
+        env:
+          BUMP: ${{ inputs.bump || 'auto' }}
+        run: |
+          python3 -B Build/Release/release.py plan --bump "$BUMP" | tee -a "$GITHUB_STEP_SUMMARY"
+          # MSBuild reads this variable. The stamped files would mark the revision as dirty otherwise.
+          echo "SourceRevisionId=$(git rev-parse --short=10 HEAD)" >> "$GITHUB_ENV"
+
+      - name: Write the version into the mod
+        if: steps.plan.outputs.version != ''
+        env:
+          VERSION: ${{ steps.plan.outputs.version }}
+        run: python3 -B Build/Release/release.py stamp "$VERSION"
+
+      - name: Build the package
+        run: dotnet build Build/ProjectRimFactory.csproj -c Release -t:Package
+      - name: Archive the package
+        run: cd artifacts/package && zip -qr "$RUNNER_TEMP/RimFactoryEvolved.zip" RimFactoryEvolved
+
+      - name: Unit tests
+        run: dotnet test Tests/Projects/Unit/ProjectRimFactory.Tests.csproj -c Release
+      - name: Performance tests
+        run: dotnet test Tests/Projects/Performance/ProjectRimFactory.PerformanceTests.csproj -c Release
+      - name: Catalogs
+        run: dotnet run --project Tests/Runner -c Release -- --catalogs
+      - name: Documentation
+        run: dotnet run --project Tests/Runner -c Release -- --docs
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: RimFactoryEvolved
+          path: ${{ runner.temp }}/RimFactoryEvolved.zip
+          retention-days: 7
+          compression-level: 0
+
+  release:
+    needs: build
+    if: needs.build.outputs.version != '' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { name: RimFactoryEvolved }
+      - name: Create the tag and the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v${{ needs.build.outputs.version }}
+          NOTES: ${{ needs.build.outputs.notes }}
+        run: |
+          mv RimFactoryEvolved.zip "RimFactoryEvolved-$TAG.zip"
+          gh release create "$TAG" "RimFactoryEvolved-$TAG.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "RimFactory Evolved $TAG" --notes "$NOTES"
+
+  steam:
+    needs: [build, release]
+    uses: ./.github/workflows/steam.yml
+    with:
+      tag: v${{ needs.build.outputs.version }}
+    secrets:
+      STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
+      STEAM_CONFIG_VDF: ${{ secrets.STEAM_CONFIG_VDF }}

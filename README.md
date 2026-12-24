@@ -15,7 +15,7 @@
 </p>
 
 > [!NOTE]
-> **Development version 0.0.0.** There is no public release yet. Use a separate test profile and a copy of your save.
+> **Development version.** There is no public release yet. Use a separate test profile and a copy of your save.
 
 RimFactory Evolved lets a colony run its own workshops. Goods travel by belt, storage hands them out through ports, machines work at your benches and drones look after the fields. It is an independent project based on Project RimFactory Revived 3.0.0 and maintained by Umanamente.
 

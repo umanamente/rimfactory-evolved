@@ -43,4 +43,4 @@ Tests link individual source files and use small stand-ins for engine types. Kee
 
 ## Commits
 
-Use Conventional Commit titles in English, such as `fix(storage): keep a refused stack in the port`. Commit one complete change with its tests and documentation. Do not commit `artifacts`, local notes, game files, saves or logs.
+Use Conventional Commit titles in English, such as `fix(storage): keep a refused stack in the port`. The type decides [the next version of the mod](../Releases/README.md#versions). Commit one complete change with its tests and documentation. Do not commit `artifacts`, local notes, game files, saves or logs.

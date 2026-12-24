@@ -1,0 +1,85 @@
+name: Send a release to Steam
+
+# Uploads the package of a GitHub release to the Workshop item. "Build and release" calls it for every new version.
+# Run it by hand to repeat a failed upload or to return to an older version.
+# Only the files and the change note are sent. The page and its visibility stay as they are.
+on:
+  workflow_call:
+    inputs:
+      tag: { type: string, required: true }
+    secrets:
+      STEAM_USERNAME: { required: false }
+      STEAM_CONFIG_VDF: { required: false }
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'Release, such as v1.2.0', type: string, required: true }
+
+permissions:
+  contents: read
+
+concurrency:
+  group: steam
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TAG: ${{ inputs.tag }}
+      STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
+      STEAM_CONFIG_VDF: ${{ secrets.STEAM_CONFIG_VDF }}
+    steps:
+      - name: Look for the Steam sign-in
+        id: login
+        run: |
+          if [ -n "$STEAM_USERNAME" ] && [ -n "$STEAM_CONFIG_VDF" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; exit; fi
+          echo "::warning title=Not sent to Steam::$TAG was built, but the secrets STEAM_USERNAME and STEAM_CONFIG_VDF are missing. See Docs/maintainers/Releases."
+
+      - uses: actions/checkout@v7
+        if: steps.login.outputs.ready
+        with: { persist-credentials: false }
+
+      - name: Download the release
+        if: steps.login.outputs.ready
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/item" && cd "$RUNNER_TEMP/item"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "RimFactoryEvolved-$TAG.zip"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' > body.txt
+          { echo "Version ${TAG#v}"; echo; cat body.txt; } > notes.txt
+          unzip -q "RimFactoryEvolved-$TAG.zip"
+          grep -F "<modVersion>${TAG#v}</modVersion>" RimFactoryEvolved/About/About.xml
+          python3 -B "$GITHUB_WORKSPACE/Build/Release/release.py" steam RimFactoryEvolved notes.txt item.vdf
+
+      - name: Install steamcmd
+        if: steps.login.outputs.ready
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lib32gcc-s1
+          mkdir "$HOME/steamcmd"
+          curl -fsSL https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar -xz -C "$HOME/steamcmd"
+          # The first start only updates steamcmd itself.
+          "$HOME/steamcmd/steamcmd.sh" +quit || "$HOME/steamcmd/steamcmd.sh" +quit
+
+      - name: Upload to the Workshop
+        if: steps.login.outputs.ready
+        run: |
+          # steamcmd uses either folder, depending on its version.
+          for folder in "$HOME/Steam" "$HOME/.local/share/Steam"; do
+            mkdir -p "$folder/config"
+            (umask 077; printf %s "$STEAM_CONFIG_VDF" | base64 -d > "$folder/config/config.vdf")
+          done
+          log="$RUNNER_TEMP/steam.log"
+          # Without a saved sign-in steamcmd asks for a password. The closed input makes it stop instead.
+          timeout 20m "$HOME/steamcmd/steamcmd.sh" +login "$STEAM_USERNAME" +workshop_build_item "$RUNNER_TEMP/item/item.vdf" +quit < /dev/null 2>&1 | tee "$log" || true
+          # The exit code of steamcmd is not reliable, its answer is.
+          if grep -q "ERROR!" "$log" || ! grep -q "Success\." "$log"; then
+            echo "::error title=Steam refused the upload::See the log above. If it mentions the login, renew STEAM_CONFIG_VDF. See Docs/maintainers/Releases."
+            exit 1
+          fi
+          echo "$TAG is on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3861838116" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove the sign-in
+        if: always()
+        run: rm -rf "$HOME/Steam" "$HOME/.local/share/Steam"
