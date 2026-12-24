@@ -12,7 +12,7 @@ language: en
 
 ## What it does
 
-Archives far more stacks than a digital storage unit. Colonists reach the contents through ports.
+Archives up to 10,000 stacks, far more than a digital storage unit. Colonists can deliver to it directly and take items through ports.
 
 ## How to build
 
@@ -38,13 +38,14 @@ Send tainted clothes and spare weapons to the archive. Keep daily materials in a
 |---|---|
 | Powered | Ports work and the unit accepts items |
 | Full | New stacks are refused. Partial stacks can still be filled |
-| No power | Existing items stay safe, but transfers stop |
+| Colonist access off | Colonists do not deliver. Ports still work |
+| No power | Existing items stay safe, but deliveries, ports and trade stop |
 
 ## Common problems
 
 | Symptom | What to check |
 |---|---|
-| Items do not arrive | Check power, the stack limit, filter and priority |
+| Items do not arrive | Check power, the stack limit, filter, priority and the colonist access button |
 | A port does not transfer | Check that the port is linked and both buildings have power |
 | Items disappear after deconstruction | By default, deconstruction destroys the contents. Empty the unit first or enable **Keep items when deconstructing the DSU** in the [mod settings](../../ModSettings.md) |
 | Food still spoils | The archive has no refrigerator. Cool its room or use a refrigerated unit |
@@ -57,6 +58,8 @@ Send tainted clothes and spare weapons to the archive. Keep daily materials in a
 - [How storage works](README.md)
 
 ## Technical details
+
+A powered archive works as a trade beacon for its own contents. Silver inside also pays for services such as a request to a faction.
 
 Archived items are kept in the building instead of on the map. Some mods that search map cells may not see them. A mod setting decides whether they count toward colony wealth.
 
