@@ -33,6 +33,9 @@
   <!-- Translators: Tooltip line indicating how many EMC units are currently inside the duplicator itself. Format
        arguments: {0} = amount of EMC in the duplicator. Reference: Building_PaperclipDuplicator.cs. -->
   <PaperclipsInDuplicator>EMC in duplicator: {0}</PaperclipsInDuplicator>
+  <!-- Translators: Shown for an EMC duplicator whose storage unit is on another map or not placed. Reference:
+       Building_PaperclipDuplicator.cs. -->
+  <RFE_Duplicator_Far>The storage unit is too far away. The duplicator cannot reach it.</RFE_Duplicator_Far>
   <!-- Translators: Error message shown when the user attempts a transfer with insufficient EMC available.
        Reference: ITab_PaperclipDuplicator.cs. -->
   <PRFNotEnoughPaperclips>Not enough EMC.</PRFNotEnoughPaperclips>

@@ -66,6 +66,7 @@
   <RFE_Ports_Pusher>Poussoir</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Port réfrigéré</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Attend la construction du stockage</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Le stockage est trop éloigné. Le port ne peut pas l’atteindre.</RFE_Ports_Far>
   <RFE_Ports_PendingLinks>Les ports seront reliés après la construction</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Sur demande</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Dépôts des colons et accès des machines</RFE_Ports_Smart>

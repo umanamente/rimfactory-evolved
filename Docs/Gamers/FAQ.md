@@ -25,7 +25,7 @@ No. Digital storage, belts and arms keep their items. Refrigerated storage stops
 Yes, by default. Empty it first or change the option in the [mod settings](ModSettings.md).
 
 **Can ports work between maps?**
-No. The port and storage unit must be on the same map.
+No. The port and storage unit must be on the same map. A port keeps its link while they are apart and works again when both are on one map.
 
 **Do machines train my colonists?**
 No. Machines and drones have their own skills. Keep a colonist at a bench when you want to train them.

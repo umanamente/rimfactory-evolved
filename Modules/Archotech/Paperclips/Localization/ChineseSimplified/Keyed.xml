@@ -11,6 +11,7 @@
   <SetPaperclipProductionPerSecond_Desc>更改每秒生产的 EMC 数量。</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>复制器</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>复制器内 EMC：{0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>仓库太远，复制器无法连接到它。</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>EMC 不足。</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>已存入 {0} EMC。</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>已取出 {0} EMC。</SuccessfullyWithdrawnPaperclips></LanguageData>

@@ -210,6 +210,9 @@
   <!-- Translators: Tooltip/message shown when a storage structure is not yet built; informs user of pending
        construction. Reference: PortPanel.cs. -->
   <RFE_Ports_Waiting>Waiting for storage construction</RFE_Ports_Waiting>
+  <!-- Translators: Shown for a port whose storage unit is on another map or not placed, in the inspect pane and in
+       the port window. Reference: Building_StorageUnitIOBase.cs. -->
+  <RFE_Ports_Far>The storage unit is too far away. The port cannot reach it.</RFE_Ports_Far>
   <!-- Translators: Notice displayed during blueprint preview, stating ports will link once construction
        completes; used in status area. Reference: PortLists.cs. -->
   <RFE_Ports_PendingLinks>Ports will connect after construction</RFE_Ports_PendingLinks>

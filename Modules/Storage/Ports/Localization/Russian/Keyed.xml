@@ -66,6 +66,7 @@
   <RFE_Ports_Pusher>Толкатель</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Холодильный порт</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Ожидает строительства склада</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Склад слишком далеко. Порт не может до него дотянуться.</RFE_Ports_Far>
   <RFE_Ports_PendingLinks>Порты подключатся после постройки</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>По запросу</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Приём от колонистов и доступ машин</RFE_Ports_Smart>
