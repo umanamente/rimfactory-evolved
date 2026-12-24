@@ -402,6 +402,17 @@ public sealed partial class MachineTests
         foreach (var port in ports) port.Destroy();
         ports.Clear();
         Time("mixed");
+        var counter = Stopwatch.StartNew();
+        for (int i = 0; i < 200; i++) map.resourceCounter.UpdateResourceCounts();
+        Report($"MEASURE|stock update, mixed|{counter.Elapsed.TotalMilliseconds / 200:F5}");
+        var bench = (Building_WorkTable)Place("TableMachining", At(12, 10));
+        var bill = new Bill_Production(DefDatabase<RecipeDef>.GetNamed("Make_ComponentIndustrial"))
+            { repeatMode = BillRepeatModeDefOf.TargetCount, targetCount = 1000 };
+        bench.BillStack.AddBill(bill);
+        counter.Restart();
+        for (int i = 0; i < 200; i++) bill.recipe.WorkerCounter.CountProducts(bill);
+        Report($"MEASURE|bill count, mixed|{counter.Elapsed.TotalMilliseconds / 200:F5}");
+        bench.Destroy();
         Clear();
 
         Fill(archive, ArchiveLimit - 100, _ => Stack(ThingDefOf.Steel, ThingDefOf.Steel.stackLimit));
@@ -409,6 +420,11 @@ public sealed partial class MachineTests
         for (int i = 0; i < 50; i++) archive.HandleNewItem(Stack(ThingDefOf.Gold, 30));
         Report($"MEASURE|intake of short stacks|{watch.Elapsed.TotalMilliseconds / 50:F5}");
         int held = archive.StoredItemsCount;
+        watch.Restart();
+        map.resourceCounter.UpdateResourceCounts();
+        watch.Restart();
+        for (int i = 0; i < 200; i++) map.resourceCounter.UpdateResourceCounts();
+        Report($"MEASURE|stock update, steel|{watch.Elapsed.TotalMilliseconds / 200:F5}");
         watch.Restart();
         int offers = TradeUtility.AllLaunchableThingsForTrade(map).Count();
         Report($"MEASURE|trade list|{watch.Elapsed.TotalMilliseconds:F3}");

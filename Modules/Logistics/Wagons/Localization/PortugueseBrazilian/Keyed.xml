@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Carregue um módulo de drone não reservado para substituir o drone perdido.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Abastecimento em rede</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Abastece a partir de depósitos vinculados</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>O depósito de arquivo só fornece. Ele não recebe nada de volta.</RFE_WagonSupplyOnly>
 </LanguageData>

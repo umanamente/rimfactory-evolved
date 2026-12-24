@@ -258,19 +258,6 @@ namespace ProjectRimFactory.Storage
             outputUtil = new StorageOutputUtil(this);
         }
 
-        public float GetItemWealth()
-        {
-            float output = 0;
-            var itemCount = Items.Count;
-            for (var i = 0; i < itemCount; i++)
-            {
-                var item = Items[i];
-                output += item.MarketValue * item.stackCount;
-            }
-
-            return output;
-        }
-
         public override void DrawGUIOverlay()
         {
             base.DrawGUIOverlay();

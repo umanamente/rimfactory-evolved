@@ -186,8 +186,6 @@
   <PRF.Settings.TurnOffInfestation.Desc>1 級和 2 級自動鑽機不再引發蟲災。\n\n可能破壞平衡：這是唯一能阻止你一口氣建五十台的風險。</PRF.Settings.TurnOffInfestation.Desc>
   <PRF.Settings.TurnOffMinerNerf.Label>鑽機可以開採任何礦石</PRF.Settings.TurnOffMinerNerf.Label>
   <PRF.Settings.TurnOffMinerNerf.Desc>所有鑽機都可以不受限制地開採任何礦石。\n\n可能破壞平衡：任何礦石都變得取之不盡。</PRF.Settings.TurnOffMinerNerf.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>將物品封存單元計入財富</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>物品封存單元中的物品會計入殖民地財富。</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
   <PRF.Settings.TurnOffCoalGen.Desc>新地圖上不再出現煤炭。</PRF.Settings.TurnOffCoalGen.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>關閉天然煤礦</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffPulseGlowerEffect.Desc>啟用脈動光效。</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
@@ -501,4 +499,6 @@
   <RFE.Pickup.Wait.Unknown>正在等待物品被取走。</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>計入輸送帶上的物品</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>達到目標數量即停止的清單會把輸送帶上的物品計為庫存。資源列表以及統計全部物品的機器上限也會計入。只統計單一儲存區的清單不計入。</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>計入封存的物品</RFE_CountArchive>
+  <RFE_CountArchiveTip>封存儲存單元中的物品計為殖民地庫存。資源列表、有目標數量的清單以及統計全部物品的機器上限都會計入。關閉後只有清單會計入。</RFE_CountArchiveTip>
 </LanguageData>

@@ -584,11 +584,6 @@
   <!-- Translators: Tooltip reiterating that natural coal production will be turned off. -->
   <PRF.Settings.TurnOffCoalGen.Desc>Disable natural coal generation.</PRF.Settings.TurnOffCoalGen.Desc>
 
-  <!-- Translators: Checkbox for including cold storage contents in colony wealth calculation; appears in
-       settings panel. -->
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Include cold storage in the colony wealth calculation</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <!-- Translators: Tooltip describing that enabling the checkbox adds cold‑stored items to wealth totals. -->
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Enable to include items kept in cold storage when the game calculates colony wealth.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <!-- Translators: Machine group manager window and contextual menus. Group means a named settings-sharing set.
        Device/machine is a physical building. Profile is a saved set of settings. Use concise labels. -->
@@ -1453,4 +1448,10 @@
        "Do until you have X" bills. The resource readout is the vanilla list in the top left corner. A machine
        limit is the "Activate limit" option with "No zone". Reference: ProjectRimFactory_ModSettings.cs. -->
   <RFE_CountBeltCargoTip>Bills that stop at a target amount count items on belts as stock. The resource readout and machine limits that count all items include them too. Bills that count a single storage area do not.</RFE_CountBeltCargoTip>
+  <!-- Translators: Checkbox in the mod options. The archive is the archival storage unit. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountArchive>Count archived items</RFE_CountArchive>
+  <!-- Translators: Tooltip of "Count archived items". "Bills with a target amount" are vanilla "Do until you have X"
+       bills. The resource readout is the vanilla list in the top left corner. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountArchiveTip>Items in archival storage count as colony stock. The resource readout, bills with a target amount and machine limits that count all items include them. When this is off, only bills count them.</RFE_CountArchiveTip>
 </LanguageData>

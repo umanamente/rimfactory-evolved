@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Der Industrieofen läuft allein mit Strom.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Natürliche Kohlevorkommen deaktivieren</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Auf neuen Karten entsteht keine Kohle mehr.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Archivlager beim Kolonievermögen berücksichtigen</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Gegenstände in Archivlagern zählen zum Vermögen der Kolonie.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Maschinengruppen</RFE_Group_Title>
   <RFE_Group_Type>Maschinentyp</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>Wartet, bis die Gegenstände abgeholt sind.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Gegenstände auf Förderbändern mitzählen</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Aufträge, die bei einer Zielmenge anhalten, zählen Gegenstände auf Förderbändern zum Vorrat. Auch die Ressourcenliste und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Aufträge, die nur ein Lager zählen, berücksichtigen sie nicht.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Gegenstände im Archivlager mitzählen</RFE_CountArchive>
+  <RFE_CountArchiveTip>Gegenstände im Archivlager zählen zum Vorrat der Kolonie. Die Ressourcenliste, Aufträge mit einer Zielmenge und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Ist die Option aus, zählen nur Aufträge sie mit.</RFE_CountArchiveTip>
 </LanguageData>

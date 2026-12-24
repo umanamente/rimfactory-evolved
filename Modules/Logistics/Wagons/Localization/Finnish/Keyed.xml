@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Lataa vaunun kuormatilaan varaamaton lennokkimoduuli korvataksesi menetetyn lennokin.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Verkkotankkaus</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Tankkaa yhdistetyistä varastoista</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>Arkistovarasto vain luovuttaa. Se ei ota mitään takaisin.</RFE_WagonSupplyOnly>
 </LanguageData>

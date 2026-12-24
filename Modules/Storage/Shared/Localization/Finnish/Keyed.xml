@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Poistettu {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Näytä vastaavat esineet</RFE_Stock_Details>
   <RFE_Stock_Durability>Kunto</RFE_Stock_Durability>
+  <RFE_InArchive>Arkistovarastossa: {0}. Siirtolaiset voivat käyttää näitä esineitä vasta, kun portti antaa ne ulos.</RFE_InArchive>
 </LanguageData>

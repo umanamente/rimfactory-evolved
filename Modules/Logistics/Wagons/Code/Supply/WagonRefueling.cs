@@ -42,7 +42,7 @@ public sealed partial class Wagon
                 if (available <= 0 || needed == 0) break;
                 int count = (int)Math.Min(available, Math.Min(needed, stack.stackCount));
                 var part = stack.SplitOff(count);
-                if (part == stack) link.Store.HandleMoveItem(part);
+                if (part == stack) link.Depot.HandleMoveItem(part);
                 part.Destroy();
                 delivered += count;
                 needed -= count;

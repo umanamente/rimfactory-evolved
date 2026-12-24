@@ -209,7 +209,9 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
                     if (!seen.TryGetValue(link.Store, out var stock))
                     {
                         stock = []; seen.Add(link.Store, stock);
-                        foreach (var t in w.SourceItems(link))
+                        // An archive can hold 10,000 stacks. Look only at what somebody wants.
+                        var items = link.SupplyOnly ? materials.Values.SelectMany(def => w.SourceItems(link, def)) : w.SourceItems(link);
+                        foreach (var t in items)
                         {
                             int m = t.def.shortHash;
                             stock[m] = stock.GetValueOrDefault(m) + t.stackCount;
@@ -220,11 +222,12 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             return depots.ToArray();
         }
         foreach (var w in Parked)
+            foreach (var p in w.Pins) materials[p.Material.shortHash] = p.Material;
+        foreach (var w in Parked)
         {
             if (!w.Ready || !w.Enabled || w.Destination.IsValid) continue;
             bool mobile = w.Network && w.Drive && w.Queue.Count == 0 && w.Tank.HasFuel && now >= w.LastPark + Math.Max(600, w.Setup);
             var pins = w.Pins.Select(p => p.Snapshot(w.Count(p.Material))).ToArray();
-            foreach (var p in w.Pins) materials[p.Material.shortHash] = p.Material;
             var depots = Sources(w);
             var cargo = new Dictionary<int, int>();
             foreach (var t in w.Cargo) cargo[t.def.shortHash] = cargo.GetValueOrDefault(t.def.shortHash) + t.stackCount;

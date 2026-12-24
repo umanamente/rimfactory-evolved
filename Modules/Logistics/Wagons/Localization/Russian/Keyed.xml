@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Поместите незарезервированный модуль дрона в кузов для замены.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Заправляться из сети</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Пополняет бак из связанных складов</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>Архив только выдаёт предметы и ничего не принимает обратно.</RFE_WagonSupplyOnly>
 </LanguageData>

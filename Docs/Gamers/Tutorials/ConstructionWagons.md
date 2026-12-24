@@ -31,4 +31,4 @@ Builders take materials from the wagon instead of walking to the warehouse.
 
 ## Next
 
-After network research, use a [construction courier](../Devices/Logistics/Wagons/RFE_WagonCourier.md) with **Automatic dispatch** and digital storage. Read [how wagons work](../Devices/Logistics/Wagons/README.md).
+After network research, use a [construction courier](../Devices/Logistics/Wagons/RFE_WagonCourier.md) with **Automatic dispatch** and digital or archival storage. Read [how wagons work](../Devices/Logistics/Wagons/README.md).

@@ -81,4 +81,5 @@
   <RFE_Stock_Ejected>Ejetado: {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Mostrar itens correspondentes</RFE_Stock_Details>
   <RFE_Stock_Durability>Pontos de vida</RFE_Stock_Durability>
+  <RFE_InArchive>No depósito de arquivo: {0}. Os colonos só podem usar esses itens depois que uma porta os retirar.</RFE_InArchive>
 </LanguageData>

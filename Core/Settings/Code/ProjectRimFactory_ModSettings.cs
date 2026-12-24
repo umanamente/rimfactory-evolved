@@ -105,7 +105,20 @@ namespace ProjectRimFactory.Common
             list.CheckboxLabeled("RFE_CountBeltCargo".Translate(), ref CountBeltCargo, "RFE_CountBeltCargoTip".Translate());
             list.Gap();
 
+            bool countArchive = CountArchive;
+            list.CheckboxLabeled("RFE_CountArchive".Translate(), ref countArchive, "RFE_CountArchiveTip".Translate());
+            if (countArchive != CountArchive) SetCountArchive(countArchive);
+            list.Gap();
 
+
+        }
+
+        // Bills must not count the archive twice or not at all until the next regular update.
+        internal static void SetCountArchive(bool count)
+        {
+            CountArchive = count;
+            if (Current.ProgramState == ProgramState.Playing)
+                foreach (var map in Find.Maps) map.resourceCounter.UpdateResourceCounts();
         }
 
         private static ContainerRow ParseSettingRows(ModContentPack content)
@@ -135,6 +148,7 @@ namespace ProjectRimFactory.Common
         internal static int StockTabWidth = Storage.UI.StockLayout.DefaultWidth;
         public static bool PRF_PlaceConveyorCable = true;
         internal static bool CountBeltCargo = true;
+        internal static bool CountArchive = true;
 
         public override void ExposeData()
         {
@@ -149,6 +163,7 @@ namespace ProjectRimFactory.Common
             SignalDefaults.ExposeData();
             Scribe_Values.Look(ref PRF_PlaceConveyorCable, "PRF_PlaceConveyorCable", true);
             Scribe_Values.Look(ref CountBeltCargo, "RFE_CountBeltCargo", true);
+            Scribe_Values.Look(ref CountArchive, "RFE_CountArchive", true);
             PRF_LiteMode_last = PRF_LiteMode;
         }
 

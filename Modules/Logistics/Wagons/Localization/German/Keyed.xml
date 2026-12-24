@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Lade ein nicht reserviertes Drohnenmodul auf die Ladefläche, um eine verlorene Drohne zu ersetzen.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Netzwerkbetankung</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Tankt aus verbundenen Lagern</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>Das Archivlager liefert nur. Es nimmt nichts zurück.</RFE_WagonSupplyOnly>
 </LanguageData>

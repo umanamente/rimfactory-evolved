@@ -83,7 +83,9 @@ namespace ProjectRimFactory.AutoMachineTool
 
         private int CountFromMap(ThingDef thingDef)
         {
-            return countStacks ? Map.listerThings.ThingsOfDef(thingDef).Count : Map.resourceCounter.GetCount(thingDef);
+            if (!countStacks) return Map.resourceCounter.GetCount(thingDef);
+            int stacks = Map.listerThings.ThingsOfDef(thingDef).Count;
+            return ProjectRimFactory_ModSettings.CountArchive ? stacks + Storage.ArchiveStock.Stacks(Map, thingDef) : stacks;
         }
 
         private bool CheckSlotGroup(SlotGroup slotGroup, ThingDef thingDef, int limit = int.MaxValue)

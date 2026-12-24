@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Teollisuusuuni toimii pelkällä sähköllä.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Poista luonnon hiiliesiintymät käytöstä</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Hiiltä ei enää synny uusille kartoille.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Laske arkistovarastot varallisuuteen</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Arkistovarastoissa olevat tavarat lasketaan yhdyskunnan varallisuuteen.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Koneryhmät</RFE_Group_Title>
   <RFE_Group_Type>Koneen tyyppi</RFE_Group_Type>
@@ -496,4 +494,6 @@
   <RFE.Pickup.Wait.Unknown>Odotetaan, että esineet haetaan.</RFE.Pickup.Wait.Unknown>
   <RFE_CountBeltCargo>Laske hihnoilla olevat esineet</RFE_CountBeltCargo>
   <RFE_CountBeltCargoTip>Tavoitemäärään pysähtyvät työtilaukset laskevat hihnoilla olevat esineet varastoon. Myös resurssiluettelo ja kaikki esineet laskevat koneiden rajat sisältävät ne. Vain yhden varaston laskevat työtilaukset eivät huomioi niitä.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Laske arkistoidut esineet</RFE_CountArchive>
+  <RFE_CountArchiveTip>Arkistovaraston esineet lasketaan yhdyskunnan varastoon. Resurssiluettelo, tavoitemäärälliset työtilaukset ja kaikki esineet laskevat koneiden rajat sisältävät ne. Kun asetus on pois päältä, vain työtilaukset laskevat ne.</RFE_CountArchiveTip>
 </LanguageData>

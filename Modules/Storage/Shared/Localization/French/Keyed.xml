@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Éjecté {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Afficher les objets correspondants</RFE_Stock_Details>
   <RFE_Stock_Durability>État</RFE_Stock_Durability>
+  <RFE_InArchive>Dans une unité d'archivage : {0}. Les colons ne peuvent utiliser ces objets qu'une fois sortis par un port.</RFE_InArchive>
 </LanguageData>

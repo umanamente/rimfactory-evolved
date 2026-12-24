@@ -59,6 +59,7 @@ Place the puller at the edge of a rice field and choose a belt as the output. It
 | It cannot be placed | Turn it so that the input cell belongs to a growing zone |
 | Harvest stays in the field | Allow the crop in the filter and switch the arm on in **Arm settings** |
 | Nothing grows or gets cut | The puller only collects items. Use colonists, drones or a cultivator for field work |
+| It stops at a limit although little stock is in sight | With **Activate limit** and **No zone**, items in an [archival storage unit](../../Storage/PRF_ColdStorageUnit_I.md) count too. Raise the limit, choose a zone, or turn off **Count archived items** in the [mod settings](../../../ModSettings.md) |
 
 ## Related devices
 

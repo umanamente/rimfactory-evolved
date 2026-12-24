@@ -7,8 +7,8 @@ A construction wagon is storage that travels to a building site. It keeps materi
 | Wagon | Driving | Supply |
 |---|---|---|
 | [Construction wagon](RFE_WagonPlatform.md) | You choose each destination | Haulers |
-| [Construction courier](RFE_WagonCourier.md) | Manual or automatic | Haulers and linked digital storage |
-| [Construction caravan](RFE_WagonCaravan.md) | Manual or automatic | Haulers and linked digital storage |
+| [Construction courier](RFE_WagonCourier.md) | Manual or automatic | Haulers and linked storage |
+| [Construction caravan](RFE_WagonCaravan.md) | Manual or automatic | Haulers and linked storage |
 
 Wagons use chemfuel. Each additional wagon on the map costs more than the previous one. Upgrade prices do not rise this way.
 
@@ -24,10 +24,12 @@ The wagon waits when a colonist or drone still uses its cargo. All drones return
 
 ## Wireless delivery
 
-1. Open **Links** and connect a powered digital storage unit.
+1. Open **Links** and connect a powered digital or [archival](../../Storage/PRF_ColdStorageUnit_I.md) storage unit.
 2. Set source priority if you use several units.
 3. Set a reserve that must stay in storage.
 4. Turn on **Wireless delivery**.
+
+An archival storage unit only supplies. A wagon with a two-way gateway returns extra cargo to digital storage, never to an archive.
 
 ## Upgrades
 
@@ -44,7 +46,7 @@ Open **Upgrades** and queue a module. Keep the wagon parked. Haulers bring compo
 | Controller | More linked storage units |
 | Steering | Tighter turns |
 | Road cutter | Clears wild trees on the way |
-| Two-way gateway | Returns extra cargo to linked storage |
+| Two-way gateway | Returns extra cargo to linked digital storage |
 | Drone bay | Construction drones on board |
 | Network refueling | Chemfuel from linked storage |
 
