@@ -124,15 +124,28 @@ public sealed partial class BeltControls
         var old = GUI.color;
         try
         {
-            for (int i = 0; i < path.Count; i++)
+            for (int i = 0; i < path.Length; i++)
             {
                 var pos = plan.Position(i);
                 if (!view.Contains(pos)) continue;
-                var center = pos.ToVector3Shifted().MapToUIPosition();
+                var area = Centered(pos.ToVector3Shifted().MapToUIPosition(), unit - 1);
                 GUI.color = Color.white;
-                Widgets.DrawBoxSolidWithOutline(Centered(center, unit - 1), new Color(.04f, .19f, .19f, .8f), Mint);
-                GUI.color = Mint;
-                GUI.DrawTexture(Centered(center, unit * .62f), RouteGlyphs.Arrows[path.Direction(i)]);
+                if (i >= path.Count)
+                {
+                    if (path.Unfinished) Widgets.DrawBoxSolidWithOutline(area, new Color(.58f, .3f, .03f, .3f), SelectedEdge);
+                    continue;
+                }
+                var part = path.Part(i);
+                // The obstacle above a tunnel stays visible. A wall belt has a light edge.
+                var fill = part == BeltPart.Tunnel ? new Color(.04f, .19f, .19f, .35f) : new Color(.04f, .19f, .19f, .8f);
+                Widgets.DrawBoxSolidWithOutline(area, fill, part == BeltPart.Wall ? Light : Mint);
+                if (part is BeltPart.Entrance or BeltPart.Exit)
+                {
+                    Widgets.DrawTextureRotated(Centered(area.center, unit * .85f), plan.Icon(part), new Rot4(path.Direction(i)).AsAngle);
+                    continue;
+                }
+                GUI.color = part == BeltPart.Wall ? Light : Mint;
+                GUI.DrawTexture(Centered(area.center, unit * .62f), RouteGlyphs.Arrows[path.Direction(i)]);
             }
         }
         finally { GUI.color = old; }
@@ -142,15 +155,13 @@ public sealed partial class BeltControls
             Widgets.DrawBoxSolidWithOutline(Centered(center, unit), new Color(.58f, .08f, .03f, .52f), Warning, 2);
         }
         using var text = new TextBlock(GameFont.Small, TextAnchor.MiddleLeft, Light);
-        string label = path.Blocked.HasValue ? "RFE_Belt_Blocked".Translate() : "RFE_Belt_Count".Translate(path.Count);
-        if (!path.Blocked.HasValue)
-            foreach (var cost in plan.Costs)
-                label += "   " + cost.thingDef.LabelCap + " ×" + (cost.count * path.Count);
+        string label = path.Blocked.HasValue ? "RFE_Belt_Blocked".Translate() :
+            path.Unfinished ? "RFE_Belt_Unfinished".Translate() : "RFE_Belt_Count".Translate(path.Count) + plan.CostText();
         var cursor = UI.MousePositionOnUIInverted;
         float width = Text.CalcSize(label).x + 20;
         var rect = new Rect(Mathf.Clamp(cursor.x + 20, 0, UI.screenWidth - width),
             Mathf.Clamp(cursor.y + 22, 0, UI.screenHeight - 32), width, 30);
-        Widgets.DrawBoxSolidWithOutline(rect, Dark, path.Blocked.HasValue ? Warning : Mint);
+        Widgets.DrawBoxSolidWithOutline(rect, Dark, path.Blocked.HasValue ? Warning : path.Unfinished ? SelectedEdge : Mint);
         Widgets.Label(rect.ContractedBy(4, 0), label);
     }
 

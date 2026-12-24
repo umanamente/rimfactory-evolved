@@ -26,7 +26,8 @@
   <RFE_Belt_Clash>Dreht diesen Abschnitt. Die Bänder laufen dann gegeneinander und können nichts übergeben.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Linke Maustaste auf dem „+“ gedrückt halten und ziehen, um das Band zu verlängern. Zurückziehen verkürzt es. Loslassen setzt die Baupläne, Esc bricht ab.</RFE_Belt_Drag>
   <RFE_Belt_Count>Bandabschnitte ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Weg blockiert. Kehre zur letzten freien Zelle zurück.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Weg blockiert. Das Band endet hier.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Führe das Band bis zu einer freien Zelle hinter dem Hindernis. Sonst wird der Tunnel nicht gebaut.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Weg rückgängig machen</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Alle {0} Baupläne des letzten Zugs abbrechen (Strg+Z).</RFE_Belt_UndoTip>
 

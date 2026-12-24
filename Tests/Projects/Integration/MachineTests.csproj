@@ -19,6 +19,7 @@
     <Compile Include="../../Scenarios/Compatibility/CompatibilityWork.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/ConveyorTiming.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltSpeeds.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/TurntablePlaces.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/CorpseEquipment.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneZones.cs" />
