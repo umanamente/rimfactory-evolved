@@ -12,6 +12,9 @@
   <RFE_WagonManual>Conduite manuelle</RFE_WagonManual>
   <RFE_WagonTravelling>En route vers {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Pas assez de chemfuel pour le trajet</RFE_WagonFuel>
+  <RFE_WagonEnergy>Pas assez de charge ni de chemfuel pour le trajet</RFE_WagonEnergy>
+  <RFE_WagonBattery>Batterie : {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Batterie : {0} · en charge</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Calcul du trajet</RFE_WagonRouting>
   <RFE_WagonWaiting>En attente d'accès à la cargaison</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Pas de chemin libre ni de place de stationnement</RFE_WagonNoRoad>

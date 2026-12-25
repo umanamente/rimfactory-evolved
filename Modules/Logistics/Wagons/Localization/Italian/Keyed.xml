@@ -12,6 +12,9 @@
   <RFE_WagonManual>Guida manuale</RFE_WagonManual>
   <RFE_WagonTravelling>In viaggio verso {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Chemfuel insufficiente per il viaggio</RFE_WagonFuel>
+  <RFE_WagonEnergy>Carica e chemfuel insufficienti per il viaggio</RFE_WagonEnergy>
+  <RFE_WagonBattery>Batteria: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Batteria: {0} · in carica</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Calcolo percorso</RFE_WagonRouting>
   <RFE_WagonWaiting>In attesa di accesso al carico</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Nessuna strada libera o parcheggio</RFE_WagonNoRoad>

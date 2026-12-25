@@ -128,8 +128,8 @@ Values come from the mod's definitions with default settings. Difficulty, mod se
 | [transfer arm Mk.II](Logistics/TransferArms/PRF_SimplePuller_II.md) | 1×1 | 5 ComponentIndustrial, 1 ComponentSpacer, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 150 Steel | 160 W | PRF_BeltsIII |
 | [angled transfer arm Mk.II](Logistics/TransferArms/PRF_SimplePuller_II_Side.md) | 1×1 | 5 ComponentIndustrial, 1 ComponentSpacer, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 150 Steel | 160 W | PRF_BeltsIII |
 | [wall transfer arm Mk.II](Logistics/TransferArms/PRF_SimplePuller_II_Wall.md) | 1×1 | 5 ComponentIndustrial, 1 ComponentSpacer, 1 PRF_MachineFrame_I, 2 PRF_RoboticArm, 150 Steel | 160 W | PRF_BeltsIII |
-| [construction caravan](Logistics/Wagons/RFE_WagonCaravan.md) | 1×3 | 6 ComponentIndustrial, 2 ComponentSpacer, 2 PRF_ElectronicChip_II, 2 PRF_MachineFrame_III, 40 Plasteel, 180 Steel | – | RFE_WagonNetwork |
-| [construction courier](Logistics/Wagons/RFE_WagonCourier.md) | 1×2 | 6 ComponentIndustrial, 2 ComponentSpacer, 2 PRF_ElectronicChip_II, 2 PRF_MachineFrame_III, 40 Plasteel, 180 Steel | – | RFE_WagonNetwork |
+| [construction caravan](Logistics/Wagons/RFE_WagonCaravan.md) | 1×3 | 6 ComponentIndustrial, 2 ComponentSpacer, 2 PRF_ElectronicChip_II, 2 PRF_MachineFrame_III, 40 Plasteel, 180 Steel | 2000 W | RFE_WagonNetwork |
+| [construction courier](Logistics/Wagons/RFE_WagonCourier.md) | 1×2 | 6 ComponentIndustrial, 2 ComponentSpacer, 2 PRF_ElectronicChip_II, 2 PRF_MachineFrame_III, 40 Plasteel, 180 Steel | 2000 W | RFE_WagonNetwork |
 | [construction wagon](Logistics/Wagons/RFE_WagonPlatform.md) | 2×2 | 2 ComponentIndustrial, 100 Steel | – | RFE_WagonLogistics |
 | [wagon upgrade](Logistics/Wagons/RFE_WagonService.md) | 1×1 | 20000 Silver, 10000 Steel | – | RFE_WagonUpgrades |
 

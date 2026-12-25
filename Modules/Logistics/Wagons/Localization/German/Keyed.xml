@@ -12,6 +12,9 @@
   <RFE_WagonManual>Manuelle Steuerung</RFE_WagonManual>
   <RFE_WagonTravelling>Unterwegs nach {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Nicht genug Sprit für die Fahrt</RFE_WagonFuel>
+  <RFE_WagonEnergy>Nicht genug Ladung und Sprit für die Fahrt</RFE_WagonEnergy>
+  <RFE_WagonBattery>Batterie: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Batterie: {0} · lädt</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Route wird berechnet</RFE_WagonRouting>
   <RFE_WagonWaiting>Wartet auf Zugang zur Ladung</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Kein freier Weg oder Parkplatz</RFE_WagonNoRoad>

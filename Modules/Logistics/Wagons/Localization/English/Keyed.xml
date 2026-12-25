@@ -41,6 +41,15 @@
   <!-- Translators: Error message indicating insufficient chemical fuel for the planned route; appears in status
        panel. Reference: WagonFleet.cs, WagonRoad.cs. -->
   <RFE_WagonFuel>Not enough chemfuel for the route</RFE_WagonFuel>
+  <!-- Translators: Status of a courier or caravan that cannot start a trip because its battery and its chemfuel
+       tank together do not hold enough energy. Reference: Wagon.cs. -->
+  <RFE_WagonEnergy>Not enough battery charge and chemfuel for the route</RFE_WagonEnergy>
+  <!-- Translators: Inspect line of a courier or caravan. {0} is the charge of the built-in battery as a
+       percentage that already contains the percent sign. Reference: Wagon.cs. -->
+  <RFE_WagonBattery>Battery: {0}</RFE_WagonBattery>
+  <!-- Translators: The same inspect line while the wagon takes power from a conduit. {0} is the charge
+       as a percentage. Keep the last word short. Reference: Wagon.cs. -->
+  <RFE_WagonBatteryCharging>Battery: {0} · charging</RFE_WagonBatteryCharging>
   <!-- Translators: Status shown while the system calculates a viable route for the wagon to reach its target.
        Reference: WagonFleet.cs. -->
   <RFE_WagonRouting>Calculating route</RFE_WagonRouting>

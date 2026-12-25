@@ -49,7 +49,8 @@ Use a caravan for a large outdoor project and a courier for narrow factory corri
 
 | Symptom | What to check |
 |---|---|
-| The wagon does not leave | Check chemfuel, cargo reservations and whether all drones have returned |
+| The wagon does not leave | Check the battery and chemfuel, cargo reservations and whether all drones have returned |
+| The battery does not charge | Park within six cells of a power conduit and check that the colony has power to spare |
 | No available route or parking space | The complete wagon must fit along the route and at the destination |
 | Wrong materials arrive | Check pinned materials, excluded materials and automatic filling on **Supplies** |
 | It cannot turn into a corridor | Widen the corner, choose another parking cell or upgrade **Steering** |

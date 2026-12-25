@@ -10,7 +10,17 @@ A construction wagon is storage that travels to a building site. It keeps materi
 | [Construction courier](RFE_WagonCourier.md) | Manual or automatic | Haulers and linked storage |
 | [Construction caravan](RFE_WagonCaravan.md) | Manual or automatic | Haulers and linked storage |
 
-Wagons use chemfuel. Each additional wagon on the map costs more than the previous one. Upgrade prices do not rise this way.
+The basic wagon runs on chemfuel. Couriers and caravans also have a battery. Each additional wagon on the map costs more than the previous one. Upgrade prices do not rise this way.
+
+## Battery
+
+Couriers and caravans have a built-in battery. It needs no upgrade and holds as much energy as a full tank of chemfuel.
+
+Park the wagon within six cells of a power conduit. It connects by itself, like any other device, and draws up to 2000 W until the battery is full. An empty battery takes half a day and 1000 Wd.
+
+Trips, wireless deliveries and drones use the battery first. Chemfuel is the reserve for places without power. When the batteries of the colony fall to 20%, the wagon takes only power that nothing else needs.
+
+The inspect panel shows the charge.
 
 ## Load materials
 

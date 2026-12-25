@@ -12,6 +12,9 @@
   <RFE_WagonManual>手动驾驶</RFE_WagonManual>
   <RFE_WagonTravelling>正在前往 {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>化合燃料不足以走完路线</RFE_WagonFuel>
+  <RFE_WagonEnergy>电量和化合燃料不足以走完路线</RFE_WagonEnergy>
+  <RFE_WagonBattery>蓄电池：{0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>蓄电池：{0} · 充电中</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>正在计算路线</RFE_WagonRouting>
   <RFE_WagonWaiting>等待货物可用</RFE_WagonWaiting>
   <RFE_WagonNoRoad>没有可用的路线或停车位</RFE_WagonNoRoad>

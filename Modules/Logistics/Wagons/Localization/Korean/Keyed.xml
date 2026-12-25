@@ -12,6 +12,9 @@
   <RFE_WagonManual>수동 운전</RFE_WagonManual>
   <RFE_WagonTravelling>{0}(으)로 이동 중 · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>경로를 완주할 화학연료 부족</RFE_WagonFuel>
+  <RFE_WagonEnergy>경로를 완주할 전력과 화학연료 부족</RFE_WagonEnergy>
+  <RFE_WagonBattery>축전지: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>축전지: {0} · 충전 중</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>경로 계산 중</RFE_WagonRouting>
   <RFE_WagonWaiting>화물 이용 가능 대기</RFE_WagonWaiting>
   <RFE_WagonNoRoad>갈 수 있는 경로나 주차할 자리 없음</RFE_WagonNoRoad>

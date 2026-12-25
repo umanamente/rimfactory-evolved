@@ -12,6 +12,9 @@
   <RFE_WagonManual>Ручное движение</RFE_WagonManual>
   <RFE_WagonTravelling>В пути к {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Недостаточно химтоплива для поездки</RFE_WagonFuel>
+  <RFE_WagonEnergy>Недостаточно заряда и химтоплива для поездки</RFE_WagonEnergy>
+  <RFE_WagonBattery>Аккумулятор: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Аккумулятор: {0} · заряжается</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Поиск пути</RFE_WagonRouting>
   <RFE_WagonWaiting>Ожидание освобождения груза</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Нет свободного пути или места для стоянки</RFE_WagonNoRoad>

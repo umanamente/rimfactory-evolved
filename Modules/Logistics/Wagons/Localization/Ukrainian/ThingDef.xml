@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>будівельний візок</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>Пересувне сховище. Самі виберіть стоянку й матеріали або дозвольте візку добирати їх для сусідніх будов. Завантажують його колоністи.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>кур'єрський візок</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Компактний візок у мережі, який приймає доставку з кількох цифрових сховищ. Може сам їздити на будови.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Компактний візок у мережі, який приймає доставку з кількох цифрових сховищ. Може сам їздити на будови. Вбудований акумулятор заряджається від найближчих електрокабелів.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>будівельний караван</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Довгий візок у мережі, який може отримати другий шарнір. Підтримує автоматичний рух і бездротову доставку.</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>Довгий візок у мережі, який може отримати другий шарнір. Підтримує автоматичний рух і бездротову доставку. Вбудований акумулятор заряджається від найближчих електрокабелів.</RFE_WagonCaravan.description>
   <RFE_WagonService.label>встановлення модуля візка</RFE_WagonService.label>
   <RFE_WagonService.description>Доставте сюди деталі, щоб установити вибраний модуль на візок, який стоїть.</RFE_WagonService.description>
   <RFE_WagonTransit.label>візок у русі</RFE_WagonTransit.label>

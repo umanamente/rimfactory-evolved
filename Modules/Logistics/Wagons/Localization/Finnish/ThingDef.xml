@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>rakennusvaunu</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>Liikkuva varasto. Valitse pysäköintipaikka ja materiaalit itse tai anna vaunun valita ne lähistön työmaille. Yhdyskuntalaiset lastaavat sen.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>rakennuskuriiri</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Pienikokoinen verkotettu vaunu, joka saa toimituksia useasta digitaalisesta varastosta. Voi ajaa työmaille automaattisesti.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Pienikokoinen verkotettu vaunu, joka saa toimituksia useasta digitaalisesta varastosta. Voi ajaa työmaille automaattisesti. Vaunun akku latautuu läheisistä sähkökaapeleista.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>rakennuskaravaani</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Pitkä verkotettu vaunu, johon voi lisätä toisen nivelen. Tukee automaattiajoa ja langatonta toimitusta.</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>Pitkä verkotettu vaunu, johon voi lisätä toisen nivelen. Tukee automaattiajoa ja langatonta toimitusta. Vaunun akku latautuu läheisistä sähkökaapeleista.</RFE_WagonCaravan.description>
   <RFE_WagonService.label>vaunun modernisointi</RFE_WagonService.label>
   <RFE_WagonService.description>Tuo osat tänne, niin valittu moduuli asennetaan pysäköityyn vaunuun.</RFE_WagonService.description>
   <RFE_WagonTransit.label>liikkuva vaunu</RFE_WagonTransit.label>

@@ -238,7 +238,31 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
     private int nextTreeCheck;
     internal IntVec3 CuttingCell => cuttingCell;
     internal bool Cutting => cuttingCell.IsValid && brakeSpeed == 0;
-    private float prepaid;
+    // What the trip cost, and the part of it that came from the battery.
+    private float prepaid, prepaidCharge;
+    private void Pay(float amount)
+    {
+        prepaidCharge += Vehicle.Spend(amount);
+        prepaid += amount;
+    }
+    private void Return(float amount)
+    {
+        amount = Math.Min(amount, prepaid);
+        if (amount <= 0) return;
+        float charge = WagonPower.Returned(amount, prepaid, prepaidCharge);
+        Vehicle.GiveBack(charge, amount - charge);
+        prepaidCharge = Math.Max(0, prepaidCharge - charge);
+        prepaid -= amount;
+    }
+    private bool Settle(float cost)
+    {
+        float delta = cost - prepaid;
+        if (delta > Vehicle.Energy) return false;
+        if (delta > 0) Pay(delta);
+        else Return(-delta);
+        prepaid = cost;
+        return true;
+    }
     internal readonly HashSet<IntVec3> Claimed = [];
     internal Wagon Vehicle => hold.Count == 0 ? null : hold[0] as Wagon;
     internal IEnumerable<Thing> Items => hold.Skip(1);
@@ -262,6 +286,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         Scribe_Values.Look(ref stalled, "stalled");
         Scribe_Values.Look(ref stopping, "stopRequested");
         Scribe_Values.Look(ref prepaid, "prepaid");
+        Scribe_Values.Look(ref prepaidCharge, "prepaidCharge");
         Scribe_Values.Look(ref driveVersion, "driveVersion");
         Scribe_Collections.Look(ref drivePoses, "drivePoses", LookMode.Value);
         Scribe_Collections.Look(ref driveMoves, "driveMoves", LookMode.Value);
@@ -423,8 +448,8 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         var map = w.Map;
         if (!w.Ready || route.Count == 0 || w.DronesAway > 0 || WagonRoad.Busy(w) || w.Queue.Count > 0 || w.Cargo.Count() > w.Capacity) return false;
         var cost = route.Sum(x => x.Cost) / w.Range;
-        if (cost > w.Tank.Fuel) w.RefuelFromNetwork(Find.TickManager.TicksGame);
-        if (cost > w.Tank.Fuel) { w.Status = "RFE_WagonFuel"; return false; }
+        if (cost > w.Energy) w.RefuelFromNetwork(Find.TickManager.TicksGame);
+        if (cost > w.Energy) { w.Status = "RFE_WagonFuel"; return false; }
         var end = route[^1].Step.To(route[^1].From);
         if (!WagonRoad.Available(map, w, end, future: true)) return false;
         var fleet = w.Fleet;
@@ -440,7 +465,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         var cargo = w.Cargo.ToList();
         var cell = w.Position;
         mover.prepaid = cost;
-        w.Tank.ConsumeFuel(cost);
+        mover.prepaidCharge = w.Spend(cost);
         w.Destination = WagonRoad.Root(w, end);
         // Storage that leaves the map scatters the stacks above the limit of a bare cell.
         // They would merge with each other or stay behind, so the cargo goes first.
@@ -652,14 +677,10 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
             return;
         }
         float fullCost = nextRoute.Sum(s => s.Cost) / Vehicle.Range;
-        float delta = fullCost - prepaid;
-        if (delta > Vehicle.Tank.Fuel)
+        if (!Settle(fullCost))
         {
             RejectReplacement("RFE_WagonFuel"); return;
         }
-        if (delta > 0) Vehicle.Tank.ConsumeFuel(delta);
-        else if (delta < 0) Vehicle.Tank.Refuel(-delta / Vehicle.Tank.Props.FuelMultiplierCurrentDifficulty);
-        prepaid = fullCost;
         trip = nextRoute;
         schedule = newTiming;
         revisedTimes = schedule.ExportTimes(); revisedSpeeds = schedule.ExportSpeeds();
@@ -687,11 +708,10 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         // Only the untravelled part of the old route can be used as credit.
         float remaining = (float)(UnusedDriveCost() / Vehicle.Range);
         float cost = route.Sum(s => s.Cost) / Vehicle.Range;
-        float delta = cost - remaining;
-        if (delta > Vehicle.Tank.Fuel) { RejectReplacement("RFE_WagonFuel"); return; }
-        if (delta > 0) Vehicle.Tank.ConsumeFuel(delta);
-        else if (delta < 0) Vehicle.Tank.Refuel(-delta / Vehicle.Tank.Props.FuelMultiplierCurrentDifficulty);
-        prepaid = cost;
+        if (cost - remaining > Vehicle.Energy) { RejectReplacement("RFE_WagonFuel"); return; }
+        prepaidCharge = Math.Max(0, prepaidCharge - Math.Max(0, prepaid - remaining));
+        prepaid = remaining;
+        Settle(cost);
         SetDriveRoute(route, Vehicle, Map.Size.x);
         Vehicle.Destination = WagonRoad.Root(Vehicle, end);
         pendingDestination = IntVec3.Invalid;
@@ -930,7 +950,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         search.Advance(1200);
         if (search.Result is { Count: > 0 } best)
         {
-            prepaid = 0; SetRoute(best, Vehicle, Map.Size.x); Reclaim();
+            prepaid = prepaidCharge = 0; SetRoute(best, Vehicle, Map.Size.x); Reclaim();
         }
     }
 
@@ -946,12 +966,12 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         {
             double total = trip.Sum(s => s.Cost);
             if (prepaid > 0 && total > 0)
-                w.Tank.Refuel((float)(prepaid * UnusedDriveCost() / total) / w.Tank.Props.FuelMultiplierCurrentDifficulty);
+                Return((float)(prepaid * UnusedDriveCost() / total));
         }
         else if (prepaid > 0 && leg < time.Count)
         {
             int unused = time.Skip(leg).Sum() - elapsed;
-            if (unused > 0) w.Tank.Refuel(prepaid * unused / time.Sum() / w.Tank.Props.FuelMultiplierCurrentDifficulty);
+            if (unused > 0) Return(prepaid * unused / time.Sum());
         }
         hold.Remove(w);
         w.Destination = IntVec3.Invalid; w.Status = "";

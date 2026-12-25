@@ -83,6 +83,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         for (int i = Parked.Count - 1; i >= 0; i--)
         {
             Wagon w = Parked[i];
+            if (now % Wagon.ChargeInterval == 0) w.ChargeFromGrid();
             if (!w.Ready) continue;
             if (now % 60 == 0) w.RefuelFromNetwork(now);
             if (now % 15 == 0)
@@ -95,7 +96,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             if (!searches.TryGetValue(w, out var search))
             {
                 if (launched > 0 || now < w.LastPark + w.Setup * 2 / 3) continue;
-                if (!w.Tank.HasFuel) { w.Status = "RFE_WagonFuel"; continue; }
+                if (!w.HasEnergy) { w.Status = "RFE_WagonFuel"; continue; }
                 launched++;
                 var request = WagonRoad.Request(map, w, WagonFreeDrive.At(WagonRoad.Location(w), w.Profile), w.Destination, w.Drive);
                 if (request == null)
@@ -226,7 +227,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         foreach (var w in Parked)
         {
             if (!w.Ready || !w.Enabled || w.Destination.IsValid) continue;
-            bool mobile = w.Network && w.Drive && w.Queue.Count == 0 && w.Tank.HasFuel && now >= w.LastPark + Math.Max(600, w.Setup);
+            bool mobile = w.Network && w.Drive && w.Queue.Count == 0 && w.HasEnergy && now >= w.LastPark + Math.Max(600, w.Setup);
             var pins = w.Pins.Select(p => p.Snapshot(w.Count(p.Material))).ToArray();
             var depots = Sources(w);
             var cargo = new Dictionary<int, int>();

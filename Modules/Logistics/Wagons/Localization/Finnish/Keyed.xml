@@ -12,6 +12,9 @@
   <RFE_WagonManual>Käsinajo</RFE_WagonManual>
   <RFE_WagonTravelling>Matkalla: {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Biopolttoaine ei riitä matkaan</RFE_WagonFuel>
+  <RFE_WagonEnergy>Akun varaus ja biopolttoaine eivät riitä matkaan</RFE_WagonEnergy>
+  <RFE_WagonBattery>Akku: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Akku: {0} · latautuu</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Lasketaan reittiä</RFE_WagonRouting>
   <RFE_WagonWaiting>Odottaa pääsyä kuormaan</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Ei vapaata tietä tai pysäköintipaikkaa</RFE_WagonNoRoad>

@@ -122,6 +122,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
         Scribe_Values.Look(ref LastPark, "lastPark");
         Scribe_Values.Look(ref NextTransfer, "nextTransfer");
         Scribe_Values.Look(ref Servicing, "service");
+        Scribe_Values.Look(ref Charge, "charge");
         Scribe_Collections.Look(ref Links, "sources", LookMode.Deep);
         Scribe_Collections.Look(ref Pins, "pins", LookMode.Deep);
         Scribe_Collections.Look(ref Excluded, "excluded", LookMode.Def);
@@ -256,7 +257,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
 
     internal void Receive(int now)
     {
-        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || Tank.Fuel < .25f) return;
+        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || Energy < .25f) return;
         ReconcileRemoteStock();
         NextTransfer = now + 30;
         if (PreferSend && TrySend(now)) { PreferSend = false; return; }
@@ -303,7 +304,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
                     if (!part.Destroyed) GenPlace.TryPlaceThing(part, link.Store.Position, Map, ThingPlaceMode.Near);
                     continue;
                 }
-                Tank.ConsumeFuel(.25f);
+                Spend(.25f);
                 RecordRemote(entry.Key, Math.Max(0, Count(entry.Key) - previous));
                 NextTransfer = now + Interval;
                 return true;
@@ -316,8 +317,9 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     {
         string info = base.GetInspectString() + "\n" + "RFE_WagonLoad".Translate(slotGroup.HeldThingsCount, Capacity);
         if (Network) info += "  ·  " + (Drive ? "RFE_WagonDrive" : "RFE_WagonManual").Translate();
+        if (Network) info += "\n" + (Charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / WagonPower.Capacity).ToStringPercent("F0"));
         if (DroneCapacity > 0) info += "\n" + "RFE_WagonDroneCounts".Translate(DronesDocked, DronesAway, DronesLost);
-        if (!string.IsNullOrEmpty(Status)) info += "\n" + Status.Translate();
+        if (!string.IsNullOrEmpty(Status)) info += "\n" + (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate();
         if (Spawned && Find.Selector.SingleSelectedThing == this) info += "\n" + WagonReach.Legend(Profile);
         return info;
     }

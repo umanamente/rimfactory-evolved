@@ -12,6 +12,9 @@
   <RFE_WagonManual>Ручне керування</RFE_WagonManual>
   <RFE_WagonTravelling>Їде до {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>Не вистачить хімпалива на поїздку</RFE_WagonFuel>
+  <RFE_WagonEnergy>Не вистачить заряду й хімпалива на поїздку</RFE_WagonEnergy>
+  <RFE_WagonBattery>Акумулятор: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>Акумулятор: {0} · заряджається</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>Обчислення маршруту</RFE_WagonRouting>
   <RFE_WagonWaiting>Чекає доступу до вантажу</RFE_WagonWaiting>
   <RFE_WagonNoRoad>Немає вільного шляху або стоянки</RFE_WagonNoRoad>

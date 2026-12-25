@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>Chariot de construction</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>Un stockage roulant. Choisissez vous-même la place et les matériaux, ou laissez le chariot choisir pour les chantiers proches. Les colons le chargent.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>Courrier de construction</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Un chariot connecté compact qui reçoit des livraisons de plusieurs stockages numériques. Peut rejoindre les chantiers automatiquement.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Un chariot connecté compact qui reçoit des livraisons de plusieurs stockages numériques. Peut rejoindre les chantiers automatiquement. La batterie intégrée se recharge grâce aux câbles électriques proches.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>Caravane de construction</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Un long chariot connecté qui peut recevoir une seconde articulation. Prend en charge la conduite automatique et la livraison sans fil.</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>Un long chariot connecté qui peut recevoir une seconde articulation. Prend en charge la conduite automatique et la livraison sans fil. La batterie intégrée se recharge grâce aux câbles électriques proches.</RFE_WagonCaravan.description>
   <RFE_WagonService.label>modernisation de chariot</RFE_WagonService.label>
   <RFE_WagonService.description>Livrez ici les pièces pour installer le module choisi dans un chariot garé.</RFE_WagonService.description>
   <RFE_WagonTransit.label>chariot en route</RFE_WagonTransit.label>
