@@ -66,7 +66,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
 - **Renews the summary**: the state of the release notes and the translations with links to the files, and the build. Text above or below the summary stays.
 
-When there are [drafts](#drafts-of-several-models), the summary links them and names the ones that are out of date.
+When there are [drafts](#drafts-of-several-models), a table compares them: which one is in use, how many commits each lacks, what it cost and how long it is. Commits that players do not notice are not counted. The table shows a warning when the program finds a mistake in a draft, such as a name that the mod does not have.
 
 The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 
@@ -126,7 +126,7 @@ Each model can write its own text, and you choose the best one:
 2. Compare the drafts on the page of the run, or in the folder `drafts` of the version. `notes.md` stays as it is.
 3. Run the task "Use the draft of this model". It copies the draft to `notes.md` and replaces the text there.
 
-A draft is named after its model in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. Whoever writes `notes.md` itself leaves a draft too, and `commits.md` names the models that wrote and completed the text.
+The file of a draft is named after its profile in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. Whoever writes `notes.md` itself leaves a draft too, and `commits.md` names the models that wrote and completed the text.
 
 - No other model steps in for a draft. When one fails, the others are saved. Run the task again, and only the missing drafts are written.
 - A draft that lacks new commits is completed by the same model. "From the beginning" writes it anew.
@@ -139,13 +139,13 @@ The form of the **Release notes** workflow has the field for the model. [note_wr
 
 | In the form | Mode and draft | Then | Secret |
 |---|---|---|---|
-| Claude, limits of the subscription | `claude-subscription` | OpenAI, the Claude API, free models | `CLAUDE_CODE_OAUTH_TOKEN` |
-| Claude, API credits | `claude-api` | OpenAI, free models | `ANTHROPIC_API_KEY` |
-| OpenAI, API credits | `openai` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
-| OpenAI, API credits, cheaper model | `openai-economy` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
-| Gemini, free | `gemini` | The other free models | `GEMINI_API_KEY` |
-| GLM, free | `glm` | The other free models | `OPENROUTER_API_KEY` |
-| INTELLECT, free | `intellect` | The other free models | `OPENROUTER_API_KEY` |
+| Claude (subscription), plan limits | `claude-subscription` | OpenAI, the Claude API, free models | `CLAUDE_CODE_OAUTH_TOKEN` |
+| Claude (API), API credits | `claude-api` | OpenAI, free models | `ANTHROPIC_API_KEY` |
+| OpenAI GPT-6.3 Astra, API credits | `openai` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
+| OpenAI GPT-6.2 Sol, API credits | `openai-economy` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
+| Gemini 3.8 Flash, free | `gemini` | The other free models | `GEMINI_API_KEY` |
+| GLM 5.3, free | `glm` | The other free models | `OPENROUTER_API_KEY` |
+| INTELLECT-4, free | `intellect` | The other free models | `OPENROUTER_API_KEY` |
 
 "Default order" and every release use `claude-subscription`. The repository variable `NOTE_WRITERS` can name another mode for them. The page of the run says which model wrote each text.
 

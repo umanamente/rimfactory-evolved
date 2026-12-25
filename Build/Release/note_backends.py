@@ -306,7 +306,7 @@ def connect(settings, name, keys, prices):
     """Opens the provider of a profile. Returns None when its key is not set."""
     profile = settings["profiles"][name]
     provider = settings["providers"][profile["provider"]]
-    key = keys.get(provider["key"], "").strip()
+    key = keys.get(provider["key"], "").strip("\ufeff \r\n\t")  # PowerShell may put a byte order mark before a secret.
     if not key:
         return None
     kind = KINDS.get(profile["provider"], OpenAiStyle)
