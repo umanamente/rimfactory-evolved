@@ -96,6 +96,7 @@ public sealed partial class MachineTests
                     case 7: ArchiveInStock(); break;
                     case 8: WagonsFromArchive(); break;
                     case 9: StorageClearing(); break;
+                    case 11: DroneLostJob(); break;
                     case 10: StorageClearingTiming(); break;
                     case 1:
                         BeltSpeeds();

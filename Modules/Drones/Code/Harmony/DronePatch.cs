@@ -3,6 +3,7 @@ using ProjectRimFactory.Drones;
 using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using Verse;
 using Verse.AI;
 
@@ -11,11 +12,20 @@ namespace ProjectRimFactory.Common.HarmonyPatches
     [HarmonyPatch(typeof(Pawn_JobTracker), "EndCurrentJob")]
     class Patch_EndCurrentJob_DroneJobs
     {
+        private static readonly MethodInfo Cleanup = AccessTools.Method(typeof(Pawn_JobTracker), "CleanupCurrentJob");
+        private static readonly object[] KeepCargo = [JobCondition.Errored, true, true, false, true];
 
         // ReSharper disable once UnusedMember.Local
         // ReSharper disable once UnusedParameter.Local
         static bool Prefix(Pawn_JobTracker __instance,Pawn ___pawn, JobCondition condition, bool startNewJob = true, bool canReturnToPool = true)
         {
+            // The mod that added this job is gone, so the save has restored neither its def nor its driver.
+            // Drop the job and keep the cargo. The drone looks for work on its next tick, when it is on the map.
+            if (___pawn is Pawn_Drone && __instance.curJob is { } lost && (lost.def == null || __instance.curDriver == null))
+            {
+                Cleanup.Invoke(__instance, KeepCargo);
+                return false;
+            }
             // A wagon drone retains its load and retries a blocked return.
             // The stationary station fallback intentionally destroys a drone
             // on a pathing error and must not apply to this dock.
@@ -42,7 +52,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                 Log.Warning($"Vanilla Pathing Failed - Drone Returning to Station - {___pawn.Position}->{__instance.curJob.GetTarget(TargetIndex.A).Cell}");
 
                 //Run default Code (may need to update that in the Future (if RW Updates This Method))
-                Traverse.Create(__instance).Method("CleanupCurrentJob", condition, true, true, canReturnToPool).GetValue();
+                Cleanup.Invoke(__instance, [condition, true, true, canReturnToPool, null]);
                 //Send the Drone Home
                 var drone = (Pawn_Drone)___pawn;
                 __instance.StartJob(new Job(PRFDefOf.PRFDrone_ReturnToStation, drone.BaseStation));

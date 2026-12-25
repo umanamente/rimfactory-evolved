@@ -24,6 +24,7 @@
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/Batches.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/TurntablePlaces.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/CorpseEquipment.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Integration/DroneLostJob.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneZones.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/DsuLimits.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveStorage.cs" />
