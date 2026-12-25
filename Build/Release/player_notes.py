@@ -36,6 +36,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import note_backends
+import note_status
 import release
 import site_pages
 from note_files import AUTHOR, FOLDER, FOR_TRANSLATORS, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
@@ -396,7 +397,9 @@ class Writer:
         return self.corrected(step, self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, task))
 
     def corrected(self, step, chat, earlier=None):
+        doing = {"text": "writes the text", "review": "checks the text", "addition": "adds the new changes"}[step]
         for left in 2, 1, 0:
+            note_status.tell(self.profile["name"], doing)
             notes = self.ask(chat, earlier)
             found = problems(notes, self.changes, earlier)
             mistakes = "\n- ".join(["", *found])
@@ -405,6 +408,7 @@ class Writer:
                 return notes
             if left:
                 print(f"Sent back:{mistakes}", file=sys.stderr)
+                doing = f"corrects {len(found)} mistake{'s' if len(found) > 1 else ''}"
                 chat.say(f"Correct these problems and return the complete notes:{mistakes}")
         raise RuntimeError(f"The notes are still wrong:{mistakes}")
 
@@ -420,6 +424,7 @@ class Writer:
 
     def complete(self, version, earlier):
         """Adds the new commits to a finished text. What a person wrote stays, unless the model insists."""
+        note_status.tell(self.profile["name"], "adds the new changes")
         chat = self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, COMPLETE.format(version=version, draft=draft(earlier)))
         self.draft = self.ask(chat)
         self.keep("addition", self.draft, "Sent back to check that the finished texts stay as they were.")
@@ -452,14 +457,17 @@ class Writer:
 ANSWER_ERRORS = (RuntimeError, ValueError, KeyError, StopIteration)
 
 
-def write_with_first(settings, names, keys, changes, version, connect=note_backends.connect, earlier=None, attempts=None):
-    """Tries the profiles in order. Returns (name, writer, notes, reasons why earlier ones failed)."""
+def write_with_first(settings, names, keys, changes, version, connect=note_backends.connect, earlier=None, attempts=None, patience=note_backends.PATIENCE):
+    """Tries the profiles in order. Returns (name, writer, notes, reasons why earlier ones failed).
+    The last one gets the patience, because nobody steps in for it."""
     failed = []
     for name in names:
         backend = connect(settings, name, keys, settings["prices"])
         if not backend:
             failed.append(f"{name}: no key")
             continue
+        if name == names[-1]:
+            backend.patience = patience
         profile = settings["profiles"][name]
         helper = profile.get("report") and connect(settings, profile["report"], keys, settings["prices"])
         reporter = (helper, settings["profiles"][profile["report"]]["writer"]) if helper else None
@@ -468,6 +476,8 @@ def write_with_first(settings, names, keys, changes, version, connect=note_backe
             return name, writer, writer.write(version, earlier), failed
         except (*backend.errors, *ANSWER_ERRORS) as error:
             failed.append(f"{name}: {error} (${backend.meter.cost:.2f} spent)")
+        finally:
+            note_status.finish(profile["name"])
     return None, None, None, failed
 
 
@@ -673,6 +683,7 @@ def main():
     parser.add_argument("--report", type=Path, help="also writes how the text was made")
     parser.add_argument("--attempts", type=Path, help="folder for every answer of a model with the mistakes that were found in it")
     parser.add_argument("--use", default="", help="a mode or a profile from note_writers.json")
+    parser.add_argument("--patience", type=float, default=note_backends.PATIENCE / 60, help="minutes to wait for a busy model when nobody steps in for it")
     parser.add_argument("--keys", type=Path, help="folder with files such as ANTHROPIC_API_KEY.txt, otherwise the environment is used")
     args = parser.parse_args()
     version, start, end = span(args.version)
@@ -703,7 +714,7 @@ def main():
 
     def write(names, changes, earlier):
         """Returns the notes, their origin and the report, or None."""
-        name, writer, notes, failed = write_with_first(settings, names, keys, changes, version, earlier=earlier, attempts=args.attempts)
+        name, writer, notes, failed = write_with_first(settings, names, keys, changes, version, earlier=earlier, attempts=args.attempts, patience=args.patience * 60)
         for reason in failed:
             warn(reason)
         if not notes:

@@ -154,7 +154,14 @@ The form of the **Release notes** workflow has the field for the model. [note_wr
 
 A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write anew".
 
-The free models allow only a few requests a day, Gemini about 20 and OpenRouter 50 for GLM and INTELLECT together. They are often busy, so the program waits and tries again for several minutes, and a text can take half an hour. The requests are enough for the English text, but not for all translations. Run the translation again on the next day, and it adds the missing languages. The providers may use the texts for training, which does no harm here, because this repository is public.
+The free models allow only a few requests a day, Gemini about 20 and OpenRouter 50 for GLM and INTELLECT together. They are often busy, so the program waits and tries again, and a text can take half an hour or more. The requests are enough for the English text, but not for all translations. Run the translation again on the next day, and it adds the missing languages. The providers may use the texts for training, which does no harm here, because this repository is public.
+
+How long the program waits for a busy model:
+
+- For up to an hour when no other model steps in: for a draft, and for the last model in the order. To stop earlier, press "Cancel workflow" on the page of the run.
+- For about 8 minutes when another model can step in, and in every release, so that the release does not wait. A release also waits for a run that is still working, so cancel it first.
+
+While the models work, the line "Release notes" among the checks of the release pull request says what they do, such as "Gemini 3.8 Flash is busy, retry in 4 min, 52 min left". The log of the running step shows the same lines. GitHub shows the summary of a run only at its end.
 
 A model without its secret is left out. The paid ones have a limit for each release, `max_cost` in dollars. When their credits run out, the next model takes over.
 

@@ -18,6 +18,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import note_backends
+import note_status
 import release
 from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, fingerprint, hints, markdown, parse, texts
 from player_notes import ANSWER_ERRORS, SETTINGS, STRINGS, record, span
@@ -280,9 +281,13 @@ def main():
         text = translate_with_first(settings, profiles, args.model, keys, notes, names, version, folder.translation(code) if folder.outdated(code, notes) else "")
         if text:  # Saved at once, so a stopped run can go on.
             folder.write(f"translations/{code}.md", text)
+        done.append(code)
+        note_status.tell("Translations:", f"{len(done)} of {len(codes)} languages are done")
 
+    done = []
+    codes = wanted or [code for code in LANGUAGES if folder.outdated(code, notes)]
     with ThreadPoolExecutor(args.jobs) as pool:
-        list(pool.map(work, wanted or [code for code in LANGUAGES if folder.outdated(code, notes)]))
+        list(pool.map(work, codes))
     for code in LANGUAGES:
         if (text := folder.translation(code)) and not folder.outdated(code, notes):
             try:
