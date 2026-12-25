@@ -52,6 +52,8 @@ Each correction meant filming again, which took about fourteen minutes. The grap
 
 The final shot shows the entire base in the evening while a drone brings the last part of the logo. We kept a list of everything the script arranges, from the steady wind to the extra reach of the first claw. The belts, drones and wagons work by the same rules as in any other colony.
 
+The finished film had one more lesson for us. On a phone the long pan across the base lost frames, although the same film played smoothly on a computer. [The cause was the path of the camera](why-the-film-stuttered-on-one-phone.md), which rose and fell by a cell and a half on its way.
+
 [![RimFactory Evolved, the finished film](https://github.com/umanamente/rfe/blob/97d9adc8287e9feff2493055163e85f5718017a4/assets/artwork/decisions/film-cover.jpg?raw=true)](https://youtu.be/GdILytK4Ta0)
 
 *And this is the final film, 1 minute 52 seconds with music.*
