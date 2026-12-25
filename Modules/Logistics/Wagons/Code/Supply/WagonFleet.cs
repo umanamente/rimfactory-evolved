@@ -15,7 +15,6 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
 {
     internal readonly List<Wagon> Parked = [];
     internal readonly List<WagonTransit> Moving = [];
-    internal int Count => Parked.Count(w => w.Faction == Faction.OfPlayer) + Moving.Count(w => w.Vehicle?.Faction == Faction.OfPlayer);
     private sealed record RouteWork(CancellationTokenSource Cancellation, Task<List<DriveLeg>> Task);
     private readonly Dictionary<Wagon, RouteWork> searches = [];
     private readonly SemaphoreSlim routeWorkers = new(2, 2);
@@ -26,6 +25,17 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     private readonly WagonDriveCharging charging = new(map);
     internal void Overlay(Wagon w) => view.Draw(w);
     internal void Request() => requested = true;
+    // The bottom bar asks this several times a frame.
+    internal int Count
+    {
+        get
+        {
+            int count = 0;
+            foreach (var w in Parked) if (w.Faction == Faction.OfPlayer) count++;
+            foreach (var t in Moving) if (t.Vehicle?.Faction == Faction.OfPlayer) count++;
+            return count;
+        }
+    }
     internal IEnumerable<Wagon> Wagons => Parked.Concat(Moving.Select(t => t.Vehicle)).Where(w => w?.Faction == Faction.OfPlayer);
     // Wagons of one kind are counted from 1. Wagons from older saves get their numbers when the map loads.
     internal void Register(Wagon w)

@@ -75,6 +75,30 @@ public sealed partial class InterfaceProbe
         Find.CameraDriver.SetRootPosAndSize(P(17, -7).ToVector3Shifted(), 13);
         Select(courier);
         yield return 8;
+        // The button in the bottom bar, for a player who does not see a wagon.
+        Rect Bar()
+        {
+            var buttons = DefDatabase<MainButtonDef>.AllDefs.Where(b => b.Worker.Visible).OrderBy(b => b.order).ToList();
+            int whole = (int)(UI.screenWidth / buttons.Sum(b => b.minimized ? .5f : 1f)), x = 0;
+            foreach (var b in buttons.TakeWhile(b => b != WagonDefs.RFE_Wagons)) x += b.minimized ? whole / 2 : whole;
+            return new Rect(x, UI.screenHeight - 35, whole / 2, 35);
+        }
+        var bar = Bar();
+        Shot("wagon-button", new Rect(bar.x - 260, bar.y - 60, UI.screenWidth - bar.x + 260, 95));
+        yield return 5;
+        var barClock = System.Diagnostics.Stopwatch.StartNew();
+        for (int i = 0; i < 10000; i++) _ = WagonDefs.RFE_Wagons.Worker.Visible;
+        double each = barClock.Elapsed.TotalMilliseconds / 10;
+        Places.Clear();
+        Click(bar.center);
+        yield return 10;
+        bool listed = all.All(w => Places.ContainsKey(w.State.Text));
+        Click(bar.center);
+        yield return 10;
+        Check("wagon-button", listed && Find.WindowStack.WindowOfType<WagonWindow>() == null && WagonDefs.RFE_Wagons.hotKey == WagonDefs.RFE_WagonsKey,
+            $"{bar}, list {listed}, one look {each:F2} us");
+        Events.Cursor = new Vector2(20, 160);
+        Places.Clear();
         var open = courier.GetGizmos().OfType<Command_Action>().Single(c => c.defaultLabel == W("Open"));
         open.action();
         yield return 10;

@@ -48,6 +48,15 @@ internal sealed partial class WagonWindow : Window
         window.Choose(wagon);
     }
 
+    /// <summary>Shows all wagons. Closes the window if it already shows them.</summary>
+    internal static void ToggleFleet()
+    {
+        var window = Find.WindowStack.WindowOfType<WagonWindow>();
+        if (window is { fleet: true }) { window.Close(); return; }
+        if (window == null) Find.WindowStack.Add(window = new WagonWindow());
+        (window.fleet, window.pointed) = (true, null);
+    }
+
     protected override float Margin => 0;
     public override Vector2 InitialSize => new(Mathf.Min(1020, UI.screenWidth - 16), Mathf.Min(646, UI.screenHeight - 43));
     protected override void SetInitialSizeAndPosition()
