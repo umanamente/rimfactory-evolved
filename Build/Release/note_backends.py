@@ -4,6 +4,7 @@
     calls, answer = chat.next()      either tool calls [(id, name, values)] or the finished JSON
     chat.reply(results) or chat.say(text)
 """
+import itertools
 import json
 import os
 import re
@@ -13,8 +14,11 @@ import sys
 import tempfile
 import time
 
+import note_status
+
 TIMEOUT = 300  # Seconds for one request. Free services sometimes stop answering.
-WAITS = 30, 60, 120, 240  # Seconds. Many people share the free models, so they are often busy for some minutes.
+PAUSES = 30, 60, 120, 240, 300  # Seconds. Many people share the free models, so they are often busy. The last pause repeats.
+PATIENCE = 450  # Seconds to wait for a busy model while another one can step in or a release waits.
 PLAN_TIMEOUT = 900  # Claude Code repeats failed requests itself, so one run can take longer.
 
 
@@ -93,11 +97,15 @@ class OpenAiStyle:
     """Gemini, OpenRouter, a local Ollama and other services with the older chat format of OpenAI. Only the address differs."""
 
     effort = None  # How much the model thinks. Without it the service decides.
+    retries = 0  # The chat repeats failed requests itself. More of them would only use up the few requests of a day.
+    name, patience = "The model", PATIENCE
 
     def __init__(self, key, meter, url=None):
         import openai
-        self.client = openai.OpenAI(api_key=key, base_url=url, timeout=TIMEOUT, max_retries=3)
-        self.errors, self.busy, self.meter = (openai.OpenAIError,), openai.RateLimitError, meter
+        self.client = openai.OpenAI(api_key=key, base_url=url, timeout=TIMEOUT, max_retries=self.retries)
+        self.errors, self.meter = (openai.OpenAIError,), meter
+        # OpenRouter answers 429 when a model is busy, Gemini 503.
+        self.busy, self.silent = (openai.RateLimitError, openai.InternalServerError), openai.APIConnectionError
 
     def estimate(self, model, system, text):
         return len(system + text) / 3 * self.meter.prices.get(model, {}).get("input", 0) / 1e6
@@ -134,14 +142,18 @@ class OpenAiChat:
         self.messages += [{"role": "tool", "tool_call_id": i, "content": text} for i, text, _ in results]
 
     def ask(self):
-        for wait in (*WAITS, None):
+        end = None
+        for number in itertools.count():
             try:
                 return self.backend.client.chat.completions.create(messages=self.messages, **self.request)
-            except self.backend.busy as error:
-                if not wait or re.search("per.day", str(error)):
+            except (*self.backend.busy, self.backend.silent) as error:
+                end = end or time.monotonic() + self.backend.patience
+                left = round(end - time.monotonic())
+                if left <= 0 or re.search("(?i)per.?day", str(error)):
                     raise
-            print(f"{self.model} is busy, the next try is in {wait} s", file=sys.stderr)
-            time.sleep(wait)
+                reason = "does not answer" if isinstance(error, self.backend.silent) else "is busy"
+            pause = min(PAUSES[min(number, len(PAUSES) - 1)], left)
+            note_status.wait(self.backend.name, reason, pause, left - pause)
 
     def say(self, text):
         self.messages.append({"role": "user", "content": text})
@@ -149,6 +161,8 @@ class OpenAiChat:
 
 class OpenAi(OpenAiStyle):
     """OpenAI itself. Its newer models use tools only in the Responses API, which the other services do not have."""
+
+    retries = 3
 
     def chat(self, *args):
         return OpenAiResponse(self, *args)
@@ -316,6 +330,7 @@ def connect(settings, name, keys, prices):
     kind = KINDS.get(profile["provider"], OpenAiStyle)
     # Without a cost limit nothing is paid, also when the same model has a price in the API.
     backend = kind(key, Meter(prices if profile["max_cost"] else {}, profile["max_cost"]), provider.get("url"))
+    backend.name = profile["name"]
     if "effort" in provider:
         backend.effort = provider["effort"]
     return backend
