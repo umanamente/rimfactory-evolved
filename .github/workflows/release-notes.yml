@@ -33,13 +33,13 @@ on:
         type: choice
         options:
           - Default order, Claude first
-          - Claude, limits of the subscription
-          - Claude, API credits
-          - OpenAI, API credits
-          - OpenAI, API credits, cheaper model
-          - Gemini, free
-          - GLM, free
-          - INTELLECT, free
+          - Claude (subscription), plan limits
+          - Claude (API), API credits
+          - OpenAI GPT-6.3 Astra, API credits
+          - OpenAI GPT-6.2 Sol, API credits
+          - Gemini 3.8 Flash, free
+          - GLM 5.3, free
+          - INTELLECT-4, free
           - All of them, only for drafts
       version: { description: 'Version, such as 1.2.0. Empty: the next one, or the last one to update its page', type: string, default: '' }
       again: { description: 'Write the text or the drafts from the beginning. Your corrections are lost', type: boolean, default: false }
@@ -63,13 +63,13 @@ jobs:
       # The modes are in note_writers.json. A release has no choice in a form and takes the default order.
       WRITERS: >-
         ${{ fromJSON('{
-          "Claude, limits of the subscription": "claude-subscription",
-          "Claude, API credits": "claude-api",
-          "OpenAI, API credits": "openai",
-          "OpenAI, API credits, cheaper model": "openai-economy",
-          "Gemini, free": "gemini",
-          "GLM, free": "glm",
-          "INTELLECT, free": "intellect",
+          "Claude (subscription), plan limits": "claude-subscription",
+          "Claude (API), API credits": "claude-api",
+          "OpenAI GPT-6.3 Astra, API credits": "openai",
+          "OpenAI GPT-6.2 Sol, API credits": "openai-economy",
+          "Gemini 3.8 Flash, free": "gemini",
+          "GLM 5.3, free": "glm",
+          "INTELLECT-4, free": "intellect",
           "All of them, only for drafts": "all"
         }')[inputs.writer] || vars.NOTE_WRITERS || 'claude-subscription' }}
     steps:
