@@ -30,7 +30,10 @@ internal sealed class TransitEntry
     private readonly int turn;
     private int tier;
     private readonly Vector3 center;
-    private readonly float floor, load;
+    private readonly float flatFloor, flatLoad;
+    private float floor, load;
+    // Another mod draws the body and the stack. The strip stays here, at the altitude of that mod.
+    private bool replaced;
     private readonly TransitBatch.Slot cargo = new();
     private readonly TransitBatch.Slot body = new();
     private List<TransitBatch.Slot> parts;
@@ -125,8 +128,8 @@ internal sealed class TransitEntry
         }
         else wall = machine.def.uiIconPath == "Transit/ArmWall";
         mounted = wall && Mounted(machine);
-        floor = (below ? AltitudeLayer.Gas : wall ? AltitudeLayer.BuildingOnTop : AltitudeLayer.Building).AltitudeFor(1);
-        load = (below ? AltitudeLayer.Gas : AltitudeLayer.ItemImportant).AltitudeFor(5);
+        floor = flatFloor = (below ? AltitudeLayer.Gas : wall ? AltitudeLayer.BuildingOnTop : AltitudeLayer.Building).AltitudeFor(1);
+        load = flatLoad = (below ? AltitudeLayer.Gas : AltitudeLayer.ItemImportant).AltitudeFor(5);
     }
 
     internal void Changed()
@@ -209,6 +212,7 @@ internal sealed class TransitEntry
         bool undecided = table != null && held != null && (table.IsStuck || !table.LeavesThrough(heading, held));
         int previous = table != null && held == belt.Shown.Item && direction != heading.AsInt ? direction : -1;
         Route(belt, heading);
+        CheckRenderer(belt);
         bool running = belt.MotorPowered;
         // A belt that collects a batch stands still like a blocked one, but in its usual color.
         int status = !running ? 1 : !belt.IsStuck ? 0 : belt.Collecting ? 3 : 2;
@@ -244,7 +248,7 @@ internal sealed class TransitEntry
             if (status != lastStatus)
             {
                 Part(cover.ToUnderground ? "EntranceBase" : "ExitBase", floor, direction, tint);
-                Part(cover.ToUnderground ? "EntranceLid" : "ExitLid", load + 2 * Altitudes.AltInc, direction, tint);
+                if (!replaced) Part(cover.ToUnderground ? "EntranceLid" : "ExitLid", load + 2 * Altitudes.AltInc, direction, tint);
             }
         }
         else if (status != lastStatus | Repaced(belt))
@@ -259,6 +263,42 @@ internal sealed class TransitEntry
         intoCrate = held != null && !below && DropsIntoCrate(belt, heading);
         SetLoad(held, load, mode, below ? .62f : .75f);
     }
+
+    private void CheckRenderer(Building_BeltConveyor belt)
+    {
+        bool now = !below && !wall && MachineView.Replaces(belt);
+        if (now != replaced)
+        {
+            replaced = now;
+            if (parts != null) foreach (var slot in parts) slot.Remove();
+            lastStatus = -1;
+        }
+        floor = now ? MachineView.Renderer.BeltAltitude(belt) : flatFloor;
+        load = now ? floor : flatLoad;
+    }
+
+    internal void DrawReplaced(Building_BeltConveyor belt)
+    {
+        if (!replaced || direction < 0 || !MachineView.Replaces(belt)) return;
+        PublishClock();
+        Vector3 at = default;
+        float travel = item == null ? 0 : CargoTravel(shown, Elapsed(shown.Motion));
+        bool visible = item is { Destroyed: false } && OnBelt(shown, travel, out at, out _);
+        MachineView.Renderer.DrawBelt(belt, new()
+        {
+            Shape = belt switch
+            {
+                Building_BeltSplitter => BeltShape.Table,
+                Building_BeltConveyorUGConnector cover => cover.ToUnderground ? BeltShape.TunnelEntrance : BeltShape.TunnelExit,
+                _ => turn == 0 ? BeltShape.Straight : turn > 0 ? BeltShape.FromLeft : BeltShape.FromRight
+            },
+            Direction = new Rot4(direction), Tier = tier,
+            Cargo = visible ? item : null, CargoPosition = at, CargoScale = .75f * (intoCrate ? CrateScale(travel) : 1)
+        });
+    }
+
+    // Matches RFE_TransitSprite.vert.glsl.
+    private static float CrateScale(float t) => 1 - .45f * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.35f, 1, t));
 
     // A record changes only when the goal does. The end of a job in the simulation is not visible.
     private void Follow(Building_BeltConveyor belt, Thing held, int previous, int stop, int tick)
@@ -438,7 +478,7 @@ internal sealed class TransitEntry
             fallback = data;
             fallback.Shape = new(size, size, 0, intoCrate ? 2 : 1);
             shown = fallback;
-            SetNative(true);
+            SetNative(!replaced);
             return;
         }
         SetNative(false);
@@ -459,7 +499,8 @@ internal sealed class TransitEntry
         }
         data.Tint = mat.color;
         shown = data;
-        cargo.SetCargo(layer, mat.mainTexture, below, data);
+        if (replaced) cargo.Remove();
+        else cargo.SetCargo(layer, mat.mainTexture, below, data);
     }
 
     // Preserve corpses, multi-mask shaders and third-party graphics which need
@@ -489,9 +530,7 @@ internal sealed class TransitEntry
         else
         {
             float scale = data.Shape.x / Math.Max(.01f, Math.Max(sprite.Size.x, sprite.Size.y));
-            // Matches RFE_TransitSprite.vert.glsl.
-            if (mode != Mode.Held && data.Shape.w > 1.5f)
-                scale *= 1 - .45f * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.35f, 1, t));
+            if (mode != Mode.Held && data.Shape.w > 1.5f) scale *= CrateScale(t);
             if (mode == Mode.Held)
                 scale *= Mathf.Lerp(1.7f, 1, TransitMotion.Ease(t / .15f) * TransitMotion.Ease((1 - t) / .15f));
             DrawSprite(mesh, sprite, p, scale);

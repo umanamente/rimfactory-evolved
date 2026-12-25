@@ -20,6 +20,7 @@ internal static class TransitDrawing
         {
             __instance.Transit?.CheckStack();
             __instance.DrawTransportComps(drawLoc, flip);
+            __instance.Transit?.DrawReplaced(__instance);
         }
         return false;
     }

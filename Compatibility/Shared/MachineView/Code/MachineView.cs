@@ -24,7 +24,7 @@ public static class MachineView
     public static void Refresh(Map map)
     {
         foreach (var building in map.listerThings.AllThings)
-            if (building is Building_ItemPuller { IsArm: true } arm) arm.Transit?.Changed();
+            if (building is Building_BaseMachine<Thing> machine) machine.Transit?.Changed();
     }
 }
 
@@ -35,6 +35,13 @@ public abstract class MachineRenderer
     public abstract bool Replaces(Building machine);
     /// <summary>Called in every frame for a visible transfer arm that this renderer replaces.</summary>
     public virtual void DrawArm(Building arm, in ArmView view) { }
+    /// <summary>
+    /// The altitude of the moving surface of a belt that this renderer replaces. Asked after a change of the belt.
+    /// The strip and the disc of a turntable stay with their own shader and are drawn there.
+    /// </summary>
+    public virtual float BeltAltitude(Building belt) => AltitudeLayer.Building.AltitudeFor();
+    /// <summary>Called in every frame for a visible belt that this renderer replaces. Tunnels and wall belts stay flat.</summary>
+    public virtual void DrawBelt(Building belt, in BeltView view) { }
     /// <summary>Called in every frame for a visible I/O port that this renderer replaces.</summary>
     public virtual void DrawPort(Building port, in PortView view) { }
 }
@@ -54,6 +61,25 @@ public readonly struct ArmView
     public float Reach { get; internal init; }
     /// <summary>From 0 for an open claw to 1 for a closed one.</summary>
     public float Grip { get; internal init; }
+}
+
+/// <summary>The form of a belt. A bend is named after the side that its stacks come from.</summary>
+public enum BeltShape { Straight, FromLeft, FromRight, Table, TunnelEntrance, TunnelExit }
+
+/// <summary>A belt in the current picture.</summary>
+public readonly struct BeltView
+{
+    public BeltShape Shape { get; internal init; }
+    /// <summary>Where the belt leads, or the exit that a turntable has chosen.</summary>
+    public Rot4 Direction { get; internal init; }
+    /// <summary>From 1 for the standard belt to 3 for the express belt.</summary>
+    public int Tier { get; internal init; }
+    /// <summary>The stack on the belt, or null while there is none in sight.</summary>
+    public Thing Cargo { get; internal init; }
+    /// <summary>The place of the stack on the map, at the altitude of the surface.</summary>
+    public Vector3 CargoPosition { get; internal init; }
+    /// <summary>The size of the stack. It gets smaller while the stack falls into a crate.</summary>
+    public float CargoScale { get; internal init; }
 }
 
 /// <summary>An I/O port in the current picture.</summary>
