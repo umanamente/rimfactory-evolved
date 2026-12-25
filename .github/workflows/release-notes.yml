@@ -48,6 +48,7 @@ on:
 
 permissions:
   contents: write
+  statuses: write  # The line "Release notes" among the checks. "Build and release" has to allow it too.
 
 concurrency:
   group: release-notes
@@ -56,7 +57,7 @@ concurrency:
 jobs:
   texts:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 210
     outputs:
       written: ${{ steps.write.outputs.written }}
     env:
@@ -85,6 +86,7 @@ jobs:
           if [ -z "$VERSION" ]; then VERSION="$(python3 -B Build/Release/release.py plan | sed -n "s/^$WANTED version: \([0-9.]*\)$/\1/p")"; fi
           if [ -z "$VERSION" ]; then echo "::error title=No next version::Nothing in develop changes the mod since the last release."; exit 1; fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "STATUS_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       # The first call for a release may have written a text that main does not have.
       - uses: actions/download-artifact@v8
@@ -107,14 +109,16 @@ jobs:
         if: contains(inputs.task, 'Write the English text')
         env:
           AGAIN: ${{ inputs.again && 'yes' || '' }}
+          STATUS_TOKEN: ${{ github.token }}
           RELEASE: ${{ inputs.commit }}
+          PATIENCE: ${{ inputs.commit && 7.5 || 60 }}  # Minutes. A release does not wait long for a busy model.
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
-          if timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --use "$WRITERS" --report "$RUNNER_TEMP/report.md" --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
+          if timeout 120m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --use "$WRITERS" --patience "$PATIENCE" --report "$RUNNER_TEMP/report.md" --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
           then
             echo "written=true" >> "$GITHUB_OUTPUT"
             cat "Docs/ReleaseNotes/$VERSION/notes.md" >> "$GITHUB_STEP_SUMMARY"
@@ -130,12 +134,13 @@ jobs:
         if: contains(inputs.task, 'drafts')
         env:
           AGAIN: ${{ inputs.again && 'yes' || '' }}
+          STATUS_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
+        run: timeout 120m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" --patience 60 --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
 
       # Every answer of a model with the mistakes found in it, also when the run failed, was cancelled or took too long. Never in the repository.
       - name: Keep the attempts
@@ -171,6 +176,7 @@ jobs:
         if: contains(inputs.task, 'Translate')
         env:
           LANGUAGES: ${{ inputs.languages }}
+          STATUS_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -213,3 +219,10 @@ jobs:
             if git push origin HEAD:develop; then exit; fi
           done
           exit 1
+
+      # Also after "Cancel workflow", otherwise the line would wait forever.
+      - name: End the status line
+        if: ${{ always() && env.STATUS_COMMIT && (contains(inputs.task, 'Write') || contains(inputs.task, 'Translate')) }}
+        env:
+          STATUS_TOKEN: ${{ github.token }}
+        run: python3 -B Build/Release/note_status.py "${{ job.status }}"
