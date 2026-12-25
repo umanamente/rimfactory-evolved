@@ -48,7 +48,7 @@ Publish only when the owner asks for it.
 The [release pull request](#release-pull-request) shows what is missing. Keep it a draft until the owner decides to publish.
 
 1. Check that every pull request meant for this version is in `develop`, and that the summary has no warning about `main`.
-2. Read `notes.md` of the version. Write or complete it with the button **Release notes** if needed.
+2. Read `notes.md` of the version. Write or complete it with the button **Generate release notes** if needed.
 3. Run the offline checks and the game suites for the changed systems on `develop`. For a large version, follow [the full list](#prepare-a-major-release).
 4. Show the owner the version, the notes and the checks that did not run.
 5. Mark the pull request as ready for review. This starts **Build and release** for its last commit. Wait until it passes.
@@ -66,7 +66,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
 - **Renews the summary**: the state of the release notes, the translations and the build. Text above or below the summary stays.
 
-The buttons open the page of a workflow and start nothing. **Release notes** and **Translations** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
+The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 
 GitHub holds back the checks after a change made by a workflow, such as new release notes, until a person approves them. Marking the draft as ready also starts them.
 
