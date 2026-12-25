@@ -23,6 +23,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     private int due;
     private bool requested;
     private readonly WagonReach view = new();
+    private readonly WagonDriveCharging charging = new(map);
     internal void Overlay(Wagon w) => view.Draw(w);
     internal void Request() => requested = true;
     internal void Forget(Wagon w)
@@ -72,6 +73,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         }
         int now = Find.TickManager.TicksGame;
         for (int i = Moving.Count - 1; i >= 0; i--) Moving[i].Advance();
+        if (now % Wagon.ChargeInterval == 0 && Moving.Count > 0) charging.Run(Moving);
         if (now % 15 == 0 && view.Owner != null && !Find.Selector.IsSelected(view.Owner)) view.Stop();
         if (Parked.Count == 0) return;
         if (now >= due || requested && now % 15 == 0)

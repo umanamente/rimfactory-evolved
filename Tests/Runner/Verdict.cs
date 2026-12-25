@@ -37,6 +37,7 @@ internal static class Verdict
         [12] = ("Harvest, chunks, wool and milk onto a belt", 11, 24740),
         [14] = ("Drones over traps", 20, 8000),
         [19] = ("Battery of construction wagons", 18, 11460),
+        [15] = ("Construction wagons charging on the way", 11, 10961),
         // Only on request: it measures and has nothing to compare with.
         [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720),
         // Only on request: it needs the Odyssey expansion.

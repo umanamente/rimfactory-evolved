@@ -13,6 +13,9 @@ public sealed partial class Wagon
     internal CompPowerTrader Socket => GetComp<CompPowerTrader>();
     internal bool Charging => Spawned && Socket is { PowerOn: true, PowerNet: not null, PowerOutput: < 0 };
 
+    internal string BatteryLine(bool charging) =>
+        (charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / WagonPower.Capacity).ToStringPercent("F0"));
+
     // Returns the part that came from the battery.
     internal float Spend(float amount)
     {

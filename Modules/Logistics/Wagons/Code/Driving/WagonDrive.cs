@@ -410,7 +410,7 @@ internal static class DriveMoves
     }
 }
 
-internal readonly record struct DriveLeg(Pose From, DriveMotion Step, float Cost, float Terrain, float Clearing = 0);
+internal readonly record struct DriveLeg(Pose From, DriveMotion Step, float Cost, float Terrain, float Clearing = 0, int Wire = 0);
 
 internal sealed class DriveSearch
 {

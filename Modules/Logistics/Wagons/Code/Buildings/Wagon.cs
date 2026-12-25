@@ -317,7 +317,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     {
         string info = base.GetInspectString() + "\n" + "RFE_WagonLoad".Translate(slotGroup.HeldThingsCount, Capacity);
         if (Network) info += "  ·  " + (Drive ? "RFE_WagonDrive" : "RFE_WagonManual").Translate();
-        if (Network) info += "\n" + (Charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / WagonPower.Capacity).ToStringPercent("F0"));
+        if (Network) info += "\n" + BatteryLine(Charging);
         if (DroneCapacity > 0) info += "\n" + "RFE_WagonDroneCounts".Translate(DronesDocked, DronesAway, DronesLost);
         if (!string.IsNullOrEmpty(Status)) info += "\n" + (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate();
         if (Spawned && Find.Selector.SingleSelectedThing == this) info += "\n" + WagonReach.Legend(Profile);

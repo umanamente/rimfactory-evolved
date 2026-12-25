@@ -171,14 +171,36 @@ internal static class WagonRoad
                     if (DriveGeometry.CanPark(grid, car, goal)) goals.Add(goal);
                 }
             }
-        return goals.Count == 0 ? null : new(grid, car, start, goals.ToArray());
+        return goals.Count == 0 ? null : new(grid, car, start, goals.ToArray()) { Wires = w.Network ? Wires(map) : null };
+    }
+
+    // The game already keeps a list of the wires in every net.
+    internal static WagonWires Wires(Map map)
+    {
+        bool[] cells = null;
+        int width = map.Size.x;
+        foreach (var net in map.powerNetManager.AllNetsListForReading)
+            foreach (var wire in net.transmitters)
+            {
+                if (wire.parent.def.building is { allowWireConnection: false }) continue;
+                var cell = wire.parent.Position;
+                (cells ??= new bool[width * map.Size.z])[cell.z * width + cell.x] = true;
+            }
+        return cells == null ? null : new(width, map.Size.z, cells);
     }
 }
 
 internal sealed record WagonRouteRequest(RouteGrid Grid, Chassis Car, Body[] Start, Pose[] Goals)
 {
     internal DriveLeg? Retreat { get; init; }
+    internal WagonWires Wires { get; init; }
     internal List<DriveLeg> Run(CancellationToken token)
+    {
+        var route = Find(token);
+        if (route != null) Wires?.Connect(route);
+        return route;
+    }
+    private List<DriveLeg> Find(CancellationToken token)
     {
         var route = WagonFreeDrive.Plan(Grid, Car, Start, Goals, token);
         if (route != null || Retreat == null) return route;
@@ -200,6 +222,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
     private List<float> driveTerrain = [], driveCosts = [];
     private List<int> driveEnds = [];
     private List<string> driveFree = [];
+    private List<int> driveWires = [];
     private double clock, previousClock;
     private List<double> revisedTimes = [], revisedSpeeds = [];
     private IntVec3 pendingDestination = IntVec3.Invalid;
@@ -224,6 +247,16 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
     internal bool Continuous => driveVersion >= 2;
     internal bool StoppedInTransit => suspended;
     internal DriveLeg[] Trip => trip;
+    // The wire beside the current leg, and whether it gave power at the last check.
+    internal IntVec3 Wire
+    {
+        get
+        {
+            int cell = HasDriveLeg ? WagonWires.Cell(trip[leg].Wire) : -1;
+            return cell < 0 ? IntVec3.Invalid : new IntVec3(cell % Map.Size.x, 0, cell / Map.Size.x);
+        }
+    }
+    internal bool Charging;
     internal bool HasDriveLeg => Continuous && trip != null && leg < trip.Length;
     private bool stopping;
     private bool suspended;
@@ -294,6 +327,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         Scribe_Collections.Look(ref driveCosts, "driveCosts", LookMode.Value);
         Scribe_Collections.Look(ref driveEnds, "driveEnds", LookMode.Value);
         Scribe_Collections.Look(ref driveFree, "driveFree", LookMode.Value);
+        Scribe_Collections.Look(ref driveWires, "driveWires", LookMode.Value);
         Scribe_Values.Look(ref clock, "driveClock");
         Scribe_Collections.Look(ref revisedTimes, "revisedTimes", LookMode.Value);
         Scribe_Collections.Look(ref revisedSpeeds, "revisedSpeeds", LookMode.Value);
@@ -389,6 +423,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         driveTerrain = trip.Select(s => s.Terrain).ToList();
         driveCosts = trip.Select(s => s.Cost).ToList();
         driveEnds = trip.Select(s => DriveGeometry.Encode(s.Step.To(s.From), width)).ToList();
+        driveWires = trip.Select(s => s.Wire).ToList();
         driveFree = trip.Select(s => s.Step.IsFree ? s.Step.SaveFree() : "").ToList();
         var last = trip[^1];
         drivePoses.Add(DriveGeometry.Encode(last.Step.To(last.From), width));
@@ -408,7 +443,8 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
                 m = DriveMotion.RestoreFree(Vehicle.Profile, end with { X = end.X - p.X, Z = end.Z - p.Z }, driveFree[i]);
             }
             else m = DriveMoves.For(Vehicle.Profile, p).First(s => s.Id == driveMoves[i]);
-            trip[i] = new(p, m, driveCosts[i], driveTerrain[i]);
+            // A trip from an older save has no wires and goes on without charging.
+            trip[i] = new(p, m, driveCosts[i], driveTerrain[i], Wire: driveWires?.Count == trip.Length ? driveWires[i] : 0);
         }
         schedule = new DriveSchedule(trip, Vehicle.Profile, Vehicle.Speed, savedTimes: revisedTimes, savedSpeeds: revisedSpeeds);
         previousClock = clock;
@@ -986,7 +1022,8 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         if (selected && Find.CurrentMap == map) Find.Selector.Select(w, false, false);
     }
     public override string LabelNoCount => Vehicle?.LabelNoCount ?? base.LabelNoCount;
-    public override string GetInspectString() => cuttingCell.IsValid ? "RFE_WagonCutting".Translate(cuttingCell) :
+    public override string GetInspectString() => Vehicle is { Network: true } wagon ? State + "\n" + wagon.BatteryLine(Charging) : State;
+    private string State => cuttingCell.IsValid ? "RFE_WagonCutting".Translate(cuttingCell) :
         pendingDestination.IsValid ? "RFE_WagonRetargeting".Translate(pendingDestination) :
         suspended ? "RFE_WagonStoppedInTransit".Translate() :
         stopping ? "RFE_WagonHalting".Translate() :

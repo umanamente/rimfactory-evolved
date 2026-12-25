@@ -18,6 +18,8 @@ Couriers and caravans have a built-in battery. It needs no upgrade and holds as 
 
 Park the wagon within six cells of a power conduit. It connects by itself, like any other device, and draws up to 2000 W until the battery is full. An empty battery takes half a day and 1000 Wd.
 
+The battery also charges on the move, with the same power, wherever the route passes within six cells of a conduit. Conduits along the usual roads give a wagon power for the whole trip.
+
 Trips, wireless deliveries and drones use the battery first. Chemfuel is the reserve for places without power. When the batteries of the colony fall to 20%, the wagon takes only power that nothing else needs.
 
 The inspect panel shows the charge.

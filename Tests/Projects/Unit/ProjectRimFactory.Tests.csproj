@@ -86,6 +86,7 @@
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonDrive.cs" Link="WagonDrive.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonFreeDrive.cs" Link="WagonFreeDrive.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonPlanner.cs" Link="WagonPlanner.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonWires.cs" Link="WagonWires.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonPower.cs" Link="WagonPower.cs" />
   </ItemGroup>
   <Target Name="PrepareTestPackage" BeforeTargets="VSTest;CoreCompile" Condition="'$(DesignTimeBuild)' != 'true' And '$(PreparedPackage)' != 'true'">
