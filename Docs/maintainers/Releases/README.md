@@ -126,11 +126,12 @@ Each model can write its own text, and you choose the best one:
 2. Compare the drafts on the page of the run, or in the folder `drafts` of the version. `notes.md` stays as it is.
 3. Run the task "Use the draft of this model". It copies the draft to `notes.md` and replaces the text there.
 
-The file of a draft is named after its profile in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. Whoever writes `notes.md` itself leaves a draft too, and `commits.md` names the models that wrote and completed the text.
+The file of a draft is named after its profile in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. A model that writes `notes.md` itself leaves a draft too and keeps it up to date until somebody corrects `notes.md` by hand. `commits.md` names the models that wrote and completed the text.
 
 - No other model steps in for a draft. When one fails, the others are saved. Run the task again, and only the missing drafts are written.
 - A draft that lacks new commits is completed by the same model. "Write anew" starts from the beginning.
 - Nothing is published or translated from `drafts`. Without `notes.md`, the release writes a new text and does not choose a draft. All drafts stay in the repository.
+- The page of the run holds every attempt in the archive `attempts` for 30 days, for drafts and for the English text. Each file names the mistakes for which the program sent the text back. The archive also exists when the run failed or took too long. Anyone who is signed in to GitHub can download it.
 - All drafts of a large release cost about $7 of the OpenAI credits and some of the limits of the Claude subscription.
 
 ### Models and accounts

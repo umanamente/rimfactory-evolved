@@ -26,7 +26,7 @@
     "subscription": { "key": "CLAUDE_CODE_OAUTH_TOKEN" },
     "openai": { "key": "OPENAI_API_KEY" },
     "gemini": { "key": "GEMINI_API_KEY", "url": "https://generativelanguage.googleapis.com/v1beta/openai/" },
-    "openrouter": { "key": "OPENROUTER_API_KEY", "url": "https://openrouter.ai/api/v1" }
+    "openrouter": { "key": "OPENROUTER_API_KEY", "url": "https://openrouter.ai/api/v1", "effort": "high" }
   },
   "prices": {
     "claude-opus-5-6": { "input": 4.0, "cache_write": 5.0, "cache_read": 0.2, "output": 20.0 },
