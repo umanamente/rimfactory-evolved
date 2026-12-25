@@ -68,6 +68,8 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 
 When there are [drafts](#drafts-of-several-models), a table compares them: which one is in use, how many commits each lacks, what it cost and how long it is. Commits that players do not notice are not counted. The table shows a warning when the program finds a mistake in a draft, such as a name that the mod does not have.
 
+The marks: ✅ is ready, ⚠️ is out of date or needs a look, ⏳ waits, ❌ has failed or cannot be used, ⭐ is the draft in use.
+
 The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 
 GitHub holds back the checks after a change made by a workflow, such as new release notes, until a person approves them. Marking the draft as ready also starts them.
