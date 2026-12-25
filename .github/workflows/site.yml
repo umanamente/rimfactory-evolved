@@ -1,0 +1,52 @@
+name: Check the website
+
+# Builds the website with the code, the articles and the release notes of develop. The live scenes of the website compile the code of the mod,
+# so a change here can stop the website from following the next release. The summary of the release pull request shows the result.
+# It publishes nothing and does not hold a release back.
+on:
+  push:
+    branches: [develop]
+    # What the website reads.
+    paths: [Core/**, Modules/**, Compatibility/**, Docs/**, CREDITS.md, LICENSE, LICENSES/**, .github/workflows/site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.version.outputs.tag }}
+    steps:
+      # The version is counted from the last tag, so the whole history is needed.
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0, persist-credentials: false }
+      - id: version
+        run: python3 -B Build/Release/release_pr.py tag | tee -a "$GITHUB_OUTPUT"
+
+  site:
+    needs: version
+    uses: umanamente/rfe/.github/workflows/check.yml@main
+    with:
+      tag: ${{ needs.version.outputs.tag }}
+      revision: ${{ github.sha }}
+      draft: true
+
+  # "Release pull request" renews the summary. A finished workflow starts another one only with the files of main, so it is started here.
+  summary:
+    needs: site
+    if: ${{ !cancelled() && github.ref == 'refs/heads/develop' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run release-pr.yml --repo "$GITHUB_REPOSITORY" --ref develop

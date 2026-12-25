@@ -4,6 +4,7 @@
     release_pr.py sync       brings the commits of main into develop, and pushes develop
     release_pr.py update     opens the pull request when develop has something to release, and renews the summary
     release_pr.py show       prints the summary, changes nothing
+    release_pr.py tag        prints the tag of the next version, or of the last one when nothing changes for players
 
 release-pr.yml runs the first two after every change. They look only at the present state of both branches, so
 the history of develop may be rewritten at any time. "gh" must be signed in.
@@ -29,6 +30,8 @@ START, END = "<!-- release summary: start -->", "<!-- release summary: end -->"
 WRITTEN = re.compile(r"<!-- release title: (\w+) -->")  # The last title of this script. Any other was written by a person and stays.
 APPROVAL, FAILED = f"{WAITING} [**Waiting for your approval**]", f"{BAD} [**Failed**]"
 RESULTS = {"success": f"{GOOD} [Passed]", "failure": FAILED, "timed_out": FAILED, "startup_failure": FAILED, "action_required": APPROVAL, "cancelled": f"{OLD} [**Cancelled**]"}
+SITE = ".github/workflows/site.yml"
+SITE_FILES = ("Core", "Modules", "Compatibility", "Docs", ":!Docs/ReleaseNotes")
 
 
 def succeeds(*args):
@@ -125,14 +128,34 @@ def build_state(runs, checks):
     return f"{result}({run['html_url']})", run["html_url"]
 
 
-def summary(notes, translations, drafts, build, build_page, lacks=0, reason=None):
+def site_state(runs, jobs):
+    """Takes the last runs of all workflows in develop, the newest first. Returns the row about the website."""
+    run = next((r for r in runs if r["path"].split("@")[0] == SITE), None)
+    if not run:
+        return f"{WAITING} [Not started]({PAGE}/actions/workflows/{SITE.split('/')[-1]})"
+    # The last job of the run renews this summary, so the run itself is still going on.
+    job = next((j for j in jobs(run["id"]) if j["name"].startswith("site")), run)
+    page = run["html_url"]
+    # A commit of a workflow starts no check. Usually it only saves release notes.
+    if not succeeds("diff", "--quiet", run["head_sha"], "HEAD", "--", *SITE_FILES):
+        return f"{OLD} [**Changed since the last check**]({page})"
+    if job["status"] != "completed":
+        return f"{WAITING} [Running]({page})"
+    if job["conclusion"] == "success":
+        return f"{GOOD} [Ready for this version]({page})"
+    if job["conclusion"] in ("failure", "timed_out", "startup_failure"):
+        return f"{BAD} [**Cannot follow this version yet**]({page})"
+    return f"{OLD} [**Not checked**]({page})"
+
+
+def summary(notes, translations, drafts, build, build_page, site, lacks=0, reason=None):
     pictures = BUTTONS.format(commit=release.git("log", "-1", "--format=%H", "--", ".github/buttons").strip() or "develop")
     button = lambda name, text, page: f'<a href="{page}"><img src="{pictures}/{name}.svg" alt="{text}" height="56"></a>'
     texts = f"{PAGE}/actions/workflows/release-notes.yml"
     parts = [START]
     if lacks:
         parts.append(f"> [!WARNING]\n> develop lacks {lacks} commit{'s' if lacks > 1 else ''} of main and could not be updated: {reason or 'the workflow has not run yet'}. Merge main into develop by hand.")
-    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | {build} |")
+    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | {build} |\n| Website | {site} |")
     if drafts:
         parts.append(f"**Drafts of the release notes**\n\n{drafts}")
         parts.append('Only commits that players notice are counted. To use another draft, press **Generate release notes** and select "Use the draft of this model".')
@@ -172,7 +195,8 @@ def update(reason=None, api=api, dry=False):
         request = api("pulls", "POST", title=title, head="develop", base="main", draft=True, body=f"{START}\n{mark(title)}\n{END}")
     checks = f"{PAGE}/pull/{request['number']}/checks" if request else f"{PAGE}/actions/workflows/build.yml"
     runs = api(f"actions/workflows/build.yml/runs?head_sha={head}&per_page=30")["workflow_runs"]
-    text = summary(*texts, *build_state(runs, checks), behind(), reason)
+    site = site_state(api("actions/runs?branch=develop&per_page=100")["workflow_runs"], lambda run: api(f"actions/runs/{run}/jobs")["jobs"])
+    text = summary(*texts, *build_state(runs, checks), site, behind(), reason)
     if dry:
         print(f"{title}\n\n{text}")
         return None
@@ -203,6 +227,9 @@ def main():
         print(f"{PAGE}/pull/{number} is up to date" if number else "Nothing waits for a release")
     elif command == "show":
         update(dry=True)
+    elif command == "tag":
+        last, planned, _ = release.next_version()
+        print(f"tag=v{planned or last}")
     else:
         sys.exit(__doc__)
 
