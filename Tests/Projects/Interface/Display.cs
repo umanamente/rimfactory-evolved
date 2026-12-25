@@ -12,6 +12,8 @@ internal sealed record DisplayPlan(string Name, string Language, int Width, int 
         new("en", "English", 1920, 1080, 1, true),
         new("ru", "Russian", 1920, 1080, 1, true),
         new("compact", "Russian", 1024, 640, 1, false),
+        new("compact-en", "English", 1024, 640, 1, false),
+        new("compact-de", "German", 1024, 640, 1, false),
         new("scaled", "English", 1920, 1080, 1.25f, false),
         new("zh-hans", "ChineseSimplified", 1600, 900, 1, false),
         new("zh-hant", "ChineseTraditional", 1600, 900, 1, false),
@@ -79,10 +81,14 @@ internal sealed class UiResult
             Warnings.Add($"Window size rounded from {r.Plan.Width}x{r.Plan.Height} to {Width}x{Height}.");
         if (Failures.Count != 0) return;
         string[] shots = r.Input != null ? ["restored"] :
-            ["day", "night", "build", "ports", "drills", "tooltip", "limits", "stores", "filter", "map-pick", "output", "group", "group-create", "work", "flight", "done", "order"];
+            ["day", "night", "build", "ports", "drills", "tooltip", "limits", "stores", "filter", "map-pick", "output", "group", "group-create", "work", "flight", "done", "order",
+             "arm", "arm-filter", "arm-keep", "arm-batches", "arm-group", "batch", "batch-collect", "batch-fill", "batch-map", "batch-line", "stock", "stock-tree", "wagon-links",
+             "clearing-sign", "clearing-choice", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert"];
         string[] required = r.Input != null ? ["restore", "port", "language", "format", "catalog-coverage"] :
             ["language", "format", "catalog-coverage", "icons", "port", "min", "max", "speed", "scroll", "search", "link", "pick", "output",
-             "context", "group", "group-create", "cancel", "drone", "meal", "order", "airborne", "tooltip"];
+             "context", "group", "group-create", "cancel", "drone", "meal", "order", "airborne", "tooltip",
+             "arm", "arm-number", "arm-keep", "arm-batches", "batch", "batch-collect", "batch-fill", "stock", "stock-tree", "wagon-links",
+             "clearing-sign", "clearing-hover", "clearing-choice", "clearing-still", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert", "clearing-cancel"];
         if (required.Any(k => !Checks.ContainsKey(k)) || shots.Any(s => Shots.Count(i => i.Name == s) != 1) ||
             Shots.Select(s => s.Name).Distinct().Count() != Shots.Count || r.Input == null && Icons.Count == 0 ||
             r.Input == null && r.Plan.Restart && string.IsNullOrEmpty(Output))

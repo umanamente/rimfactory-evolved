@@ -1,0 +1,15 @@
+- "refill its output": The output is the cell or storage where the arm puts items down. It is not a product of the arm.
+- "connect the line behind a tunnel to power": A tunnel carries no electricity. The belts after its exit need their own connection to the power grid.
+- "pause sign above it": A yellow sign with a pause symbol over the storage unit. The game itself does not pause.
+- "unload the items around it": The items are put on free cells on the ground near the storage unit.
+- "without a fridge mod": Before, both buildings existed only with another mod installed, such as RimFridge. They now cool on their own.
+- "Construction couriers and caravans": Two kinds of construction wagon, vehicles that bring materials to building sites. They are not people or trade caravans.
+- "in archives": Inside archival storage units, buildings for up to 10,000 stacks. It has nothing to do with documents.
+- "walled-off storage unit": A storage unit that colonists cannot walk to, for example behind walls. It is not switched off.
+- "Bills with a target": Bills of the type "Do until you have X". They stop when the colony has the chosen number.
+- "trade only with power": Without power, the items inside cannot be sold, and the unit does not work as a trade beacon.
+- "pays for services": Services that cost silver, such as a request to a faction. Before, the silver was counted but not taken.
+- "packed buildings": Buildings that were uninstalled and can be carried and stored as an item.
+- "a mod that had given them a job": Another mod that adds its own kind of work, which a drone was doing when the game was saved. "Them" means the drones.
+- "with a limit but no zone": The machine option that stops work at a set number of items, when no single storage area is chosen for counting.
+- "skip the choice": As soon as the player orders the unit to be deconstructed or packed, its items go to the ground without a question.

@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Expulsado {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Mostrar objetos coincidentes</RFE_Stock_Details>
   <RFE_Stock_Durability>Durabilidad</RFE_Stock_Durability>
+  <RFE_InArchive>En el almacén de archivo: {0}. Los colonos no pueden usar estos objetos hasta que un puerto los saque.</RFE_InArchive>
 </LanguageData>

@@ -69,14 +69,11 @@
     "defName": "PRFCoolDSU",
     "type": "ThingDef",
     "label": "refrigerated digital storage unit",
-    "description": "An Owlchemist branded, refrigerated version of the digital storage unit that stores up to 512 stacks of food. Consumes 10 W of power per stack of items. In the event of a power outage, items already inside will be safe, but the DSU will not be able to store more.",
-    "module": "Compatibility/Mods/FridgeUtilities",
+    "description": "A refrigerated digital storage unit for food. Stores up to 512 stacks and uses 10 W per stored stack. During a power outage, stored items remain in the unit but slowly warm up.",
+    "module": "Modules/Storage/StorageUnits",
     "menu": "Industrial",
     "group": "PRF_IoGroup",
-    "requires": [
-      "Simple Utilities: Fridge",
-      "RimFridge: Now with Shelves!"
-    ],
+    "requires": [],
     "research": [
       "PRF_StorageIO"
     ],
@@ -101,7 +98,7 @@
     "minifiable": true,
     "texture": "Storage/CoolDSU",
     "icon": "Storage/RefrigeratedIcon",
-    "source": "Compatibility/Mods/FridgeUtilities/Data/Patches/SimpleFridge.xml"
+    "source": "Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
   },
   {
     "defName": "PRF_16k_Battery",
@@ -1514,14 +1511,11 @@
     "defName": "PRF_IOPort_IFridge",
     "type": "ThingDef",
     "label": "fridge I/O port",
-    "description": "An advanced connection port for the digital storage unit. It can be set to input/output from any DSU remotely within the map. This version interfaces with Simple Utilities: Fridge branded coolers.",
-    "module": "Compatibility/Mods/FridgeUtilities",
+    "description": "Transfers items to or from a linked storage unit anywhere on the map and keeps the item on its cell cold. Cooling needs power.",
+    "module": "Modules/Storage/Ports",
     "menu": "Industrial",
     "group": "PRF_IoGroup",
-    "requires": [
-      "Simple Utilities: Fridge",
-      "RimFridge: Now with Shelves!"
-    ],
+    "requires": [],
     "research": [
       "PRF_StorageIO",
       "AirConditioning"
@@ -1542,7 +1536,7 @@
     "minifiable": true,
     "texture": "Storage/IO_Fridge",
     "icon": "Storage/IO_FridgeIcon",
-    "source": "Compatibility/Mods/FridgeUtilities/Data/Patches/SimpleFridge.xml"
+    "source": "Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml"
   },
   {
     "defName": "PRF_IOPort_II",
@@ -3069,7 +3063,7 @@
     "defName": "PRF_SmartHopper",
     "type": "ThingDef",
     "label": "smart hopper",
-    "description": "An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. This device is unrelated to a nutrient dispenser hopper and does not interface with a nutrient dispenser.",
+    "description": "An intelligent hopper that gathers objects within its input range (white cells). It can be toggled to only gather items in stockpiles. Does not push objects elsewhere, only gathers them, and will also grab from nearby belts. A nutrient paste dispenser next to it uses the food on it.",
     "module": "Modules/Logistics/Hoppers",
     "menu": "Industrial",
     "group": null,

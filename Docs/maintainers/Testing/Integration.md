@@ -1,6 +1,6 @@
 # Machine regression tests
 
-## Run the three machine regressions
+## Run the machine regressions
 
 Use Windows, .NET SDK 10, RimWorld 1.7 and Harmony for 1.7. Run from the repository root.
 
@@ -15,9 +15,29 @@ The runner looks for a single RimWorld installation under Steam in Program Files
 | #938 | Four S.A.L. bills each produce 20 blocks of the matching stone. An unknown special product returns its input and leaves the order pending. | 6,500 |
 | #953 | The assembler learns from its database in either build order, including power loss, duplicate notifications and relocation. | 13,200 |
 | #935 | The auger uses fuel only while operating, including shutdown, breakdown, partial fuel and refilling. | 83,250 |
+| #215 | Drills mark new chunks for hauling only when the button is on. Copied settings, the forbid output setting, stored chunks, a delayed product and reinstalling are included. | 120 |
+| #183 | One mouse stroke crosses a wall, batteries and another belt. Undo, strokes that stop under a battery and at natural rock, and a stack that travels the whole line are included. | 1,500 |
+| #729 | Bills with a target count stacks on belts once, also while a stack moves into storage. The setting, a single storage area, stone blocks, quality, tainted apparel, a removed belt and the queue of an assembler are included. | 816 |
+| #464 | The slaughterhouse follows its own limits or the auto-slaughter rules of the colony. A new pregnancy, a bond, a reserved animal, an order to release, copied settings and the numbers in the tab are included. | 1,800 |
+| #740 | Arms keep a number at the output, wait for a batch and split the load of a belt. Belts collect an amount or a full stack and send it by timer or when another item waits. Two kinds of items, a switched-off arm, an empty filter, saved and copied settings, a mixed line and a turntable are included. Covers #441 as well. | 9,600 |
+| #890 | A colonist packs, moves or deconstructs a deep drill in front of a S.A.L. miner. There is ore left, nothing left, or only rock left and the game has forbidden the drill. A second drill without a miner shows what the game does. | 81,000 |
+| #895 | The refrigerated storage unit and the fridge port freeze food without a fridge mod. Food in them stays fresh with power, warms up slowly without it, and follows the chosen temperature, also after the building moves. Plain storage does not cool. | 123,000 |
 | #1 | Turntables and wall belts take the speed of the fastest belt at their chain. The number is not a reported issue. | 1,231 |
+| #2 | The archival storage unit takes deliveries only with power, access and room. Two colonists deliver at once, the limit is exact, and an older save above the limit loads. Silver in storage units and near a beacon pays together. Bills count the contents once. The number is not a reported issue. | 1,260 |
+| #3 | A port sleeps while its storage unit is on another map or packed, and works again when both are together. Both storage units, the pusher, the smart port, the duplicator, a saved link, a destroyed unit, a removed map and a ship with 500 stacks are included. The number is not a reported issue. | 1,980 |
+| #4 | Items in the archival storage unit live as in any container. Every tick call is compared with a plain container, with and without power. Rot before and after a save, food that rots away, hatching eggs, a corpse, a packed unit with food, the stack that a port takes and 3,000 random changes are included. A port of a digital storage unit gives out packed buildings by the building inside. The number is not a reported issue. | 17,390 |
+| #7 | The archival storage unit counts once in the resource list, bills and machine limits, with the setting on and off. No power, another map, another owner, rotten food, a loaded save, wealth and the alerts for food and medicine are included. The number is not a reported issue. | 0 |
+| #8 | Construction wagons take materials and fuel from the archival storage unit. A finished wall, two wagons with a reserve, a power failure, a packed archive, a port on the same archive, a gateway that returns nothing and saved links are included. The number is not a reported issue. | 16,820 |
+| #9 | A digital or archival storage unit with contents waits when it should be deconstructed, packed or moved. Waiting, unloading, no room, destroying, cancelling, ports, two units at once, a save in every state, the mod setting and four other ways to lose the building are included. Every stack keeps its amount, quality and hit points. The number is not a reported issue. | 23,861 |
+| #11 | A drone loses its job because the mod that added it was removed, on the way to an item and with the item in hand. A pathing error is included. The drone keeps its load, releases its reservations, delivers and returns to its station. The number is not a reported issue. | 6,000 |
 
-The command builds the probe and Evolved in a new workspace. It copies the game runtime, Core, Harmony and mod content to a disposable installation and creates a fresh save data folder. No installed mods, saves or settings are updated. The three tests share one new quick-test map in a single headless process. They use controlled power and the quarry test changes the drop probability. These scenarios do not cover normal pawn AI, graphics or save migration.
+The command builds the probe and Evolved in a new workspace. It copies the game runtime, Core, Harmony and mod content to a disposable installation and creates a fresh save data folder. No installed mods, saves or settings are updated. The tests share one new quick-test map in a single headless process. They use controlled power and the quarry test changes the drop probability. These scenarios do not cover normal pawn AI, graphics or save migration.
+
+Case 5 measures the archival storage unit with 10,000 stacks and one or ten idle ports. It runs only with `--issue 5`. Compare the `MEASURE` lines in results.txt over several runs of both versions, in turns. The lines with `alone` leave out the rest of the map.
+
+Case 10 measures the removal of a storage unit with 10,000 stacks. It runs only with `--issue 10`. Each line starting with `Timing` gives the average and the longest time that one tick spends on it. The case fails above 5 ms.
+
+Case 6 moves an archival storage unit with 500 stacks, a digital storage unit with 200 stacks and four ports by gravship to a second map and back. Four more ports stay on the ground. The ship lands rotated, and it is saved and loaded in flight before the return. The case calls the launch and landing routines of the game and leaves out the cutscene. It runs only with `--issue 6` and needs the Odyssey expansion. Without Odyssey, the runner prints `SKIPPED`. The `MEASURE` lines give the time of each launch and landing.
 
 ### Storage and pawn logistics
 
@@ -220,6 +240,20 @@ unpowered and occupied ports, construction material discovery when the pawn is
 enclosed with the port, and selection of the accessible port when another linked
 port is sealed off. A successful job must reserve the actual stack and return it
 intact after cancellation.
+
+The test then lets hungry colonists eat meals from a storage unit behind walls and
+from an open one, with the mode on and off. The game searches for the food and runs
+the job. The nearest port can be walled in or belong to another unit. An unpowered,
+occupied or forbidden port must not give access. Meals are counted after each case.
+
+Bills with one and two ingredients follow the same setups. Each bill must finish in one
+job. Other cases cover two ports, a bench beside the port, two stacks of one kind and a
+ready job without the ingredient search. An interrupted job, or a port that loses power
+during one, must not lose stock.
+
+Add `-ports-case=<group>` to run only some groups, separated by commas: `reach`, `food`,
+`near`, `denied`, `bill1`, `bill2`, `ports`, `interrupted` or `bypass`. `ports-jobs.txt`
+in the profile records jobs and deliveries.
 
 ### Storage repair menu
 

@@ -81,6 +81,23 @@ public sealed partial class MachineTests
                         RecipeImport(assemblerFirst: false);
                         break;
                     case 935: QuarryFuel(); break;
+                    case 215: ChunkHauling(); break;
+                    case 183: BeltObstacles(); break;
+                    case 729: BeltCargoInBills(); break;
+                    case 464: SlaughterRules(); break;
+                    case 740: Batches(); break;
+                    case 890: ExhaustedDrill(); break;
+                    case 895: ColdFood(); break;
+                    case 2: ArchiveStock(); break;
+                    case 3: PortsOnAnotherMap(); break;
+                    case 4: ArchiveContents(); break;
+                    case 5: ArchiveTiming(); break;
+                    case 6: StorageOnGravship(); break;
+                    case 7: ArchiveInStock(); break;
+                    case 8: WagonsFromArchive(); break;
+                    case 9: StorageClearing(); break;
+                    case 11: DroneLostJob(); break;
+                    case 10: StorageClearingTiming(); break;
                     case 1:
                         BeltSpeeds();
                         TurntablePlaces();

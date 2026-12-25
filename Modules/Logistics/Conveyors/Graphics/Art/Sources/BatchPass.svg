@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="108" viewBox="0 0 124 54">
+  <title>Pass through</title>
+  <path d="M3 48h118" stroke="#B3C9D6" stroke-width="4"/>
+  <rect x="6" y="30" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M13.5 31v6.75" stroke="#FDEBCD" stroke-width="3"/>
+  <path d="M29 37h14M36 31l7 6-7 6" fill="none" stroke="#73E8CA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="52" y="30" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M59.5 31v6.75" stroke="#FDEBCD" stroke-width="3"/>
+  <path d="M75 37h14M82 31l7 6-7 6" fill="none" stroke="#73E8CA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="98" y="30" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M105.5 31v6.75" stroke="#FDEBCD" stroke-width="3"/>
+</svg>

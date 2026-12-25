@@ -177,6 +177,11 @@ internal sealed class MachineSettingsSnapshot
                 return true;
             }));
         }
+        if (source.GetComp<CompChunkHauling>() is { } hauling)
+        {
+            bool mark = hauling.Enabled;
+            AddComp<CompChunkHauling>(SettingsSection.Routing, target => target.Enabled = mark);
+        }
         if (source is Building_StorageUnitIOBase port)
         {
             var options = port.Options;
@@ -198,11 +203,12 @@ internal sealed class MachineSettingsSnapshot
         }
         if (source is Building_ItemPuller arm)
         {
-            bool single = arm.TakeSingleItems, forbid = arm.ExtractForbidden;
+            var rule = arm.Rule;
+            bool forbid = arm.ExtractForbidden;
             int offset = (arm.DeliverySide.AsInt - arm.IntakeSide.AsInt + 4) & 3;
             Add<Building_ItemPuller>(SettingsSection.Routing, target =>
             {
-                target.TakeSingleItems = single;
+                target.Rule = rule;
                 target.ExtractForbidden = forbid;
                 if (target.IsArm) target.SetRoute(target.IntakeSide, new Rot4((target.IntakeSide.AsInt + offset) & 3));
             });
@@ -227,7 +233,12 @@ internal sealed class MachineSettingsSnapshot
         else if (source is Building_BeltConveyor belt)
         {
             bool endOfLine = belt.IsEndOfLine;
-            Add<Building_BeltConveyor>(SettingsSection.Routing, target => target.IsEndOfLine = endOfLine);
+            BeltBatch? batch = belt.SupportsBatch ? belt.Batch : null;
+            Add<Building_BeltConveyor>(SettingsSection.Routing, target =>
+            {
+                target.IsEndOfLine = endOfLine;
+                if (batch is { } rule && target.SupportsBatch) target.Batch = rule;
+            });
         }
     }
 
@@ -259,8 +270,10 @@ internal sealed class MachineSettingsSnapshot
         if (source is ISlaughterhouse animals)
         {
             var saved = animals.Settings.ToDictionary(pair => pair.Key, pair => pair.Value.Snapshot());
+            bool colony = animals.UseColonyRules;
             Add<ISlaughterhouse>(SettingsSection.Specialized, target =>
             {
+                target.UseColonyRules = colony;
                 target.Settings.Clear();
                 foreach (var pair in saved) target.Settings[pair.Key] = pair.Value.Snapshot();
             });

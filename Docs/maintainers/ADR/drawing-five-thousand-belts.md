@@ -1,5 +1,7 @@
 # Drawing 5,000 conveyor sections
 
+<!-- summary: How thousands of moving belts are drawn by the graphics card, with measurements in a large factory. -->
+
 When we looked at the cost of animating the conveyors, we already had an example of a moving object that the game could draw between positions. A drone had a location the simulation used for its work and a position we could show on the screen as it flew. We wanted to know how much of the same work the graphics card could do for a belt carrying steel.
 
 The belt itself was a good place to start. Most of the surface repeats. The rails stay in place, the ribs pass between them and the small coloured marks tell us which way the belt runs. We had been keeping a large texture with pictures of successive stages of that movement.

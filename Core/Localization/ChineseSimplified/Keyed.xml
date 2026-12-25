@@ -214,8 +214,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>关闭默认存储筛选</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>储存箱和其他存储建筑默认接受所有物品。</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>拆除存储单元时保留物品</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>启用后，拆除数字、归档或冷藏存储单元时，物品会掉在地上。否则物品会被销毁。</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>拆除前先清空存储单元</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>下令拆除或打包数字、归档或冷藏存储单元时，会把其中的物品逐步放到周围。关闭后，存储单元会等待并询问如何处理。</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>更改数字存储单元的容量</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>勾选后，可用右侧的滑块设置容量。</PRF.Settings.DsuLimit.Desc>
@@ -247,8 +247,6 @@
   <PRF.Settings.TurnOffGrouping.Desc>一些归为一组的建筑会在建造菜单中单独显示。</PRF.Settings.TurnOffGrouping.Desc>
   <PRF.Settings.TurnOffFurnacefuel.Label>工业熔炉无需燃料</PRF.Settings.TurnOffFurnacefuel.Label>
   <PRF.Settings.TurnOffFurnacefuel.Desc>工业熔炉只靠电力运行。</PRF.Settings.TurnOffFurnacefuel.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>将物品归档计入财富</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>物品归档中的物品会计入殖民地财富。</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
   <PRF.Settings.TurnOffCoalGen.Desc>新地图上不再出现煤炭。</PRF.Settings.TurnOffCoalGen.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>关闭天然煤矿</PRF.Settings.TurnOffCoalGen.Label>
 
@@ -558,4 +556,8 @@
   <RFE.Pickup.Wait.Single>正在等待{0}取走物品。</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>正在等待{0}用完。</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>正在等待物品被取走。</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>计入传送带上的物品</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>达到目标数量即停止的清单会把传送带上的物品计为库存。资源列表以及统计全部物品的机器上限也会计入。只统计单个储存区的清单不计入。</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>计入归档的物品</RFE_CountArchive>
+  <RFE_CountArchiveTip>归档存储单元中的物品计为殖民地库存。资源列表、有目标数量的清单以及统计全部物品的机器上限都会计入。关闭后只有清单会计入。</RFE_CountArchiveTip>
 </LanguageData>

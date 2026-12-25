@@ -1,5 +1,7 @@
 # Stopping a transfer arm while it still has power
 
+<!-- summary: The Arm settings window: switching a transfer arm on and off without cutting its power, keeping stock and moving batches. Also the Batch button of belts. -->
+
 A new transfer arm has a pickup cell, a delivery cell and a power connection. It also has a switch that determines whether it should take anything. We leave that switch off at first so the player can set the [route](editing-an-arm-route.md) and the item filter before the first pickup.
 
 The old command bar had separate buttons for pulling items and taking forbidden items. The choice between one item and a stack was in a tab. The game also supplied its usual power button.
@@ -27,7 +29,7 @@ The timing mattered when we tried to stop a line. Clicking the power button crea
 
 *A normal transfer cycle on the Mk.I and Mk.II. Both arms have a supply of items on the left. As long as the next pickup is allowed, neither needs to wait for a colonist.*
 
-We kept the standard power command where players already knew to find it. We put the three pickup rules in a small window above a single **Extraction** button. A player who only needs to pause the line can turn **Operation** off and leave the other two rows alone.
+We kept the standard power command where players already knew to find it. We put the three pickup rules in a small window above a single **Extraction** button. (Since then, it has become [Arm settings](#jobs-instead-of-quantities).) A player who only needs to pause the line can turn **Operation** off and leave the other two rows alone.
 
 <!-- decision-figure: ux10-arm-styles0.png -->
 
@@ -60,3 +62,15 @@ We showed how many arms had each rule and left mixed choices unselected. We swit
 *First we changed one row. We then started all three arms, selected one item at a time and told them to skip forbidden items.*
 
 We made the window close when the selection changes. Opening Route also closes Extraction, so the player cannot leave a set of rules for three arms open over the controls for a single one.
+
+## Jobs instead of quantities
+
+Players of the original mod had asked for [arms that move a given amount or keep a number at the output](https://github.com/zymex22/Project-RimFactory-Revived/issues/740) and for [belts that wait for a full load](https://github.com/zymex22/Project-RimFactory-Revived/issues/441). A row with more quantities would have covered the first half of the first request only. Refilling a hopper to twenty items is a different task from moving twenty items at a time.
+
+We replaced the quantity row with three jobs. **Move everything** is the old whole stack. **Keep stocked** counts what already lies at the output and stops at the chosen number. **Batches** moves the chosen number at a time, and one item is now a batch of one. Each job has a picture of the arm between its input and output, and its number appears only after the job is chosen. A line at the bottom says what the arm is waiting for, because an arm that has enough at the output looks the same as one that is broken.
+
+The first prototype of this window had rows of buttons for every setting. We dropped it because the player had to read all of them to find out which ones mattered. The switch moved into the title bar and got the red and green icons that the drone station already used.
+
+Belts got the second half as a separate **Batch** button. A belt sends an incomplete stack after ten seconds without new items unless the player turns this off. Otherwise the last few items of an order would stay on the belt forever. A different item behind the belt also sends the stack, so a mixed line does not lock up.
+
+The name **Extraction** did not fit the new jobs. **Settings** was already the name of a tab, so the button is called **Arm settings**.

@@ -507,7 +507,7 @@ public sealed partial class MachineTests
         internal void Ripen()
         {
             foreach (var plant in Map.zoneManager.AllZones.OfType<Zone_Growing>().SelectMany(z => z.Cells).Select(c => c.GetPlant(Map)))
-                if (plant != null && Rand.ChanceSeeded(.45f,plant.thingIDNumber)) plant.Growth = 1f;
+                if (plant != null && plant.LifeStage != PlantLifeStage.Sowing && Rand.ChanceSeeded(.45f,plant.thingIDNumber)) plant.Growth = 1f;
         }
         private int Count(string name) => Map.listerThings.ThingsOfDef(ThingDef.Named(name)).Sum(t => t.stackCount);
     }

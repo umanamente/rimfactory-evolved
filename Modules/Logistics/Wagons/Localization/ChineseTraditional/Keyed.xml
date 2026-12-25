@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>請在貨廂中放入一個未被預留的無人機模組，以補充損失的無人機。</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>網路加油</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>從已連接的倉庫補充燃料</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>封存儲存單元只供貨，不會收回物品。</RFE_WagonSupplyOnly>
 </LanguageData>

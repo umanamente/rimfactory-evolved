@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Vincula el puerto a una unidad de almacenamiento, elige «Al almacén» o «Del almacén» y, si hace falta, configura los filtros y límites de salida.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funciona como un puerto E/S.\nLa compatibilidad con RimFridge a veces es caprichosa. Si el puerto no trabaja, revisa los ajustes y cambia una vez de entrada a salida y de vuelta.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como un puerto E/S.\nMantiene frío el objeto de su celda mientras tiene electricidad.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Ajustes de salida…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Empujador</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Puerto refrigerado</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Esperando a que se construya el almacén</RFE_Ports_Waiting>
+  <RFE_Ports_Far>El almacén está demasiado lejos. El puerto no puede alcanzarlo.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>El almacén está demasiado lejos</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Los puertos se vincularán después de la construcción</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>A demanda</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Entregas de los colonos y acceso de las máquinas</RFE_Ports_Smart>

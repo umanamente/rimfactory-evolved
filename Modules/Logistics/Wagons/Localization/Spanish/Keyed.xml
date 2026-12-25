@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Carga un módulo de dron sin reservar en la zona de carga para reemplazar un dron perdido.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Repostaje en red</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Reposta desde almacenes vinculados</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>El almacén de archivo solo suministra. No admite devoluciones.</RFE_WagonSupplyOnly>
 </LanguageData>

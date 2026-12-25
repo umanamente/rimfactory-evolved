@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>Digitallager</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Speichert {capacity} Stapel und verbraucht {powerPerStack} W pro gespeicherten Stapel. Die Kapazität lässt sich in den Mod-Einstellungen ändern. Gelagerte Gegenstände bleiben bei Stromausfall sicher.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>gekühltes Digitallager</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Ein gekühltes Digitallager für Lebensmittel. Speichert bis zu {capacity} Stapel und verbraucht {powerPerStack} W pro Stapel. Bei einem Stromausfall bleiben die Gegenstände im Lager, werden aber langsam warm.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>Archivlager</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Speichert bis zu {capacity} Stapel und verbraucht {powerPerStack} W pro gelagertem Stapel. Gelagerte Gegenstände sind bei einem Stromausfall sicher. Kolonisten greifen über E/A-Ports auf den Archivbestand zu.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>E/A-Schieber</PRF_IOPPusher_I.label>

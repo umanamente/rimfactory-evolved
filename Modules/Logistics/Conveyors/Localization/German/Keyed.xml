@@ -26,7 +26,8 @@
   <RFE_Belt_Clash>Dreht diesen Abschnitt. Die Bänder laufen dann gegeneinander und können nichts übergeben.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Linke Maustaste auf dem „+“ gedrückt halten und ziehen, um das Band zu verlängern. Zurückziehen verkürzt es. Loslassen setzt die Baupläne, Esc bricht ab.</RFE_Belt_Drag>
   <RFE_Belt_Count>Bandabschnitte ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Weg blockiert. Kehre zur letzten freien Zelle zurück.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Weg blockiert. Das Band endet hier.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Führe das Band bis zu einer freien Zelle hinter dem Hindernis. Sonst wird der Tunnel nicht gebaut.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Weg rückgängig machen</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Alle {0} Baupläne des letzten Zugs abbrechen (Strg+Z).</RFE_Belt_UndoTip>
 
@@ -68,4 +69,24 @@
   <RFE_Tunnel_LinkName>Unterbrochener Tunnel</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Tunnel verbinden</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Plant fehlende unterirdische Abschnitte und dreht vorhandene zum Ausgang. Bei Bedarf werden auch Eingang oder Ausgang gedreht.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Portion</RFE_Batch_Title>
+  <RFE_Batch_Tip>Die ausgewählten Bänder sammeln Gegenstände zu einem Stapel, bevor sie ihn weitergeben. Änderungen gelten sofort.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Durchlassen</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Menge sammeln</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Stapel füllen</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Jeder Stapel fährt sofort weiter.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Ab {0} senden</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Mindestens so viele Gegenstände fahren zusammen los. Hat der Gegenstand kleinere Stapel, fährt ein voller Stapel los. Wartet hinter dem Band ein anderer Gegenstand, fährt der Stapel sofort los.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Sendet einen vollen Stapel des Gegenstands, egal wie groß er ist.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Nach {0} s ohne Nachschub trotzdem senden</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>Die Bänder haben verschiedene Modi. Wähle einen für alle {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Stapel fahren ohne Halt durch.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Wartet auf Gegenstände.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Sammelt: {0} von {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Sammelt: {0} von {1}. Sendet in {2} s, wenn nichts mehr kommt.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Sendet {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Hält {0}. Der Weg ist blockiert.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Alle {0} Bänder halten Gegenstände fest. Eines pro Linie genügt.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Sammeln gerade: {0} von {1}</RFE_Batch_SomeCollect>
 </LanguageData>

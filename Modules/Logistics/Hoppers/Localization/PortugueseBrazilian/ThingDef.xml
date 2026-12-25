@@ -2,4 +2,4 @@
 <LanguageData>
 
     <PRF_SmartHopper.label>funil inteligente</PRF_SmartHopper.label>
-    <PRF_SmartHopper.description>Um funil inteligente que recolhe os itens da sua área de entrada (células brancas). Pode ser limitado às zonas de estoque. Também pega itens das esteiras próximas, mas não os devolve. Não tem nada a ver com o funil do dispensador de pasta de nutrientes nem funciona com ele.</PRF_SmartHopper.description></LanguageData>
+    <PRF_SmartHopper.description>Um funil inteligente que recolhe os itens da sua área de entrada (células brancas). Pode ser limitado às zonas de estoque. Também pega itens das esteiras próximas, mas não os devolve. Um dispensador de pasta de nutrientes ao lado usa a comida que está nele.</PRF_SmartHopper.description></LanguageData>

@@ -13,6 +13,10 @@ internal static class SignalArt
     internal static readonly Texture2D Rim = Load("Rim");
     internal static readonly Texture2D Strip = Load("Strip");
     internal static readonly Texture2D Light = Load("Light");
+    // A storage unit with an order to take it apart.
+    internal static readonly Texture2D Pause = Load("Pause");
+    internal static readonly Texture2D Unload = Load("Unload");
+    internal static readonly Color Attention = new Color32(255, 208, 78, 255);
     private static readonly Texture2D[] Symbols = new Texture2D[(int)MachineIssue.Full + 1];
 
     static SignalArt()
@@ -28,7 +32,7 @@ internal static class SignalArt
     internal static Color Tint(MachineIssue issue, bool icon) => issue switch
     {
         MachineIssue.Seeds when icon => new Color32(173, 243, 85, 255),
-        MachineIssue.Ingredients or MachineIssue.Seeds => new Color32(255, 208, 78, 255),
+        MachineIssue.Ingredients or MachineIssue.Seeds => Attention,
         MachineIssue.Output => new Color32(255, 99, 61, 255),
         MachineIssue.Full => new Color32(255, 51, 94, 255),
         MachineIssue.Fuel or MachineIssue.Supply => new Color32(255, 162, 45, 255),

@@ -1,5 +1,7 @@
 # Giving the Pegasus a shadow in the shape of its wings
 
+<!-- summary: Sculptures and steles cast shadows in their own shape, and the preview for moving them shows the right piece. -->
+
 We put the five sculptures and the three steles on a patch of concrete so we could compare them at the same camera distance. The shape of the Pegasus’s wing was clear against the ground. Its shadow looked as though it belonged to a rectangular block.
 
 The effect was easiest to see on the splitter. The two branches leave a gap at the top of the monument. The shadow filled that gap and extended past the narrow part of the base on both sides.

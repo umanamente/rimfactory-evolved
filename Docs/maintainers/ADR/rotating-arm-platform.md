@@ -1,5 +1,7 @@
 # Rotating the platform under the transfer arm
 
+<!-- summary: The look of transfer arms: a turning platform with a green fork at the pickup side and a yellow arrow at the drop-off side. -->
+
 We wanted to be able to follow a production line without selecting each transfer arm to check where it would put the next stack. A picture of the gripper showed where it was at that moment. Halfway through a turn, the same pose could belong to an arm carrying a load in one direction or returning empty in the other.
 
 We put two markings on the base. The green fork marks the side where the arm picks up a stack. The yellow arrow points to the cell where it puts the stack down.

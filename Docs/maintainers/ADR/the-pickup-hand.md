@@ -1,5 +1,7 @@
 # Why a hopper leaves 75 steel on the floor
 
+<!-- summary: Why a smart hopper or belt leaves a stack that a colonist is coming for, and what the hand sign above it means. -->
+
 A builder was on the way to collect five steel. There were 75 in the stack beside a smart hopper. We wanted to know whether the hopper could take the other 70 while the builder was walking across the map.
 
 We checked the construction job and the reservation separately. The job asked the builder to carry five. In this particular case RimWorld had reserved the entire stack for the job. A machine looking only at the quantity on the floor could remove the builder’s target before the builder arrived.

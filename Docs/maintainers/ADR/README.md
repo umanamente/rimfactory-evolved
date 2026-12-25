@@ -1,6 +1,6 @@
 # Architecture decision records
 
-The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 69 reviewed articles.
+The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 74 reviewed articles.
 
 [Project history](../History/README.md) · [Illustrated website source](https://github.com/umanamente/rfe)
 
@@ -59,6 +59,10 @@ The illustrated articles record the decisions made during the development of Rim
 | 41 | [Merging two stacks inside a full store](merging-inside-storage.md) | 16 December |
 | 42 | [What happened when we gave a colonist two portals](portal-experiment.md) | 19 December |
 | 43 | [The last step into a digital store](smart-port-walking-cost.md) | 19 December |
+| 70 | [Taking apart a store that is not empty](taking-apart-a-full-store.md) | 24 December |
+| 71 | [What a port does when its store flies away](when-the-store-flies-away.md) | 24 December |
+| 72 | [The meal behind the wall](the-meal-behind-the-wall.md) | 24 December |
+| 74 | [Ten thousand stacks that nobody touches](ten-thousand-idle-stacks.md) | 24 December |
 
 ### Conveyors and transfer arms
 
@@ -116,3 +120,4 @@ The illustrated articles record the decisions made during the development of Rim
 | 66 | [Running the slaughterhouse in a web page](the-same-code-in-the-browser.md) | 22 December |
 | 68 | [Filming a game that is paused](filming-a-paused-game.md) | 22 December |
 | 69 | [A licence with a year in it](a-licence-with-a-year-in-it.md) | 22 December |
+| 73 | [Why the film stuttered on one phone](why-the-film-stuttered-on-one-phone.md) | 23 December |

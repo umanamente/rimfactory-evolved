@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Сбросить</RFE_DisplayReset>
   <RFE_DisplayCopied>Оформление хранилища скопировано.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Перенести цвета и эффекты с хранилища того же типа. Содержимое и фильтры не изменятся.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>внутри остались предметы, стопок: {0}</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Разборка приостановлена. Стопок внутри: {0}.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Упаковка приостановлена. Стопок внутри: {0}.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Ждать, пока опустеет</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Новое не принимает. Остальное могут забрать порты.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Выложить вокруг</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Предметы постепенно окажутся на земле.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Поиск свободных клеток…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Займёт примерно {0} клеток вокруг</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>Под крышей: {0}</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>Под открытым небом: {0}, могут испортиться</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Не хватит места, стопок: {0}. Они останутся внутри.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Уничтожить содержимое</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Потребуется подтверждение.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Уничтожить всё, стопок: {0}? Это нельзя отменить.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Уничтожить всё</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>После этого хранилище разберут.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>После этого хранилище упакуют.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Назад</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Ничего не изменится.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Отменить разборку</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Отменить упаковку</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Хранилище и предметы останутся.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Предметы выкладываются вокруг</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>Осталось стопок: {0}</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Остановить</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Уже выложенные предметы останутся снаружи.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Содержимое уничтожается</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Остановить</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Оставшиеся предметы сохранятся внутри.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Хранилище не пусто, стопок: {0}</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Хранилище освобождается, стопок: {0}</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Эти хранилища нужно разобрать или упаковать, но внутри ещё есть предметы. Нажмите, чтобы выбрать, что с ними делать.</RFE_Clearing_AlertDesc>
 </LanguageData>

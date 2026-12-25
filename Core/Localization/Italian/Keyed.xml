@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Disattiva i suoni di lavoro e gli effetti come le particelle di cucina sopra le macchine.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Disattiva i filtri di deposito predefiniti</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Le casse e gli altri edifici di deposito accettano di norma tutti gli oggetti.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conserva gli oggetti allo smontaggio dei depositi</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Se attivo, quando smonti un deposito digitale, d'archivio o refrigerato gli oggetti cadono a terra. Di norma vengono distrutti.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Svuota i depositi prima dello smontaggio</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Quando ordini di smontare o imballare un deposito digitale, d'archivio o refrigerato, il contenuto viene posato poco a poco lì intorno. Se l'opzione è disattivata, il deposito aspetta e chiede cosa farne.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Cambia la capacità del deposito digitale</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Spunta per impostare la capacità con il cursore a destra.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Cambia il raggio delle ricette</PRF.Settings.recipeDB.Label>
@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>La fornace industriale funziona solo a corrente.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Disattiva i giacimenti naturali di carbone</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Il carbone non compare più sulle nuove mappe.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Conta i depositi d'archivio nella ricchezza</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Gli oggetti nei depositi d'archivio contano nella ricchezza della colonia.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Gruppi di macchine</RFE_Group_Title>
   <RFE_Group_Type>Tipo di macchina</RFE_Group_Type>
@@ -494,4 +492,8 @@
   <RFE.Pickup.Wait.Single>In attesa che {0} prenda l'oggetto.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>In attesa che {0} finisca.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>In attesa che gli oggetti vengano presi.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Conta gli oggetti sui nastri</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Gli ordini che si fermano a una quantità prefissata contano gli oggetti sui nastri come scorte. Anche la lista delle risorse e i limiti delle macchine che contano tutti gli oggetti li includono. Gli ordini che contano un solo deposito li ignorano.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Conta gli oggetti archiviati</RFE_CountArchive>
+  <RFE_CountArchiveTip>Gli oggetti nel deposito d'archivio contano come scorte della colonia. Li includono la lista delle risorse, gli ordini con una quantità prefissata e i limiti delle macchine che contano tutti gli oggetti. Se l'opzione è disattivata, li contano solo gli ordini.</RFE_CountArchiveTip>
 </LanguageData>

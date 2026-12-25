@@ -20,6 +20,7 @@ Each invocation creates `artifacts/machine-tests/<run-id>`. The interface suite 
 | en | English | 1920×1080 | 1 | yes |
 | ru | Russian | 1920×1080 | 1 | yes |
 | compact | Russian | 1024×640 | 1 | |
+| compact-en, compact-de | English, German | 1024×640 | 1 | |
 | scaled | English | 1920×1080 | 1.25 | |
 | zh-hans, zh-hant, ko, pt-br | Simplified Chinese, Traditional Chinese, Korean, Brazilian Portuguese | 1600×900 | 1 | |
 | uk, it, fi, fr, de | Ukrainian, Italian, Finnish, French, German | 1600×900 | 1 | |
@@ -33,6 +34,8 @@ A window rounded by one physical pixel is reported for review. Larger changes or
 - Inspect resolved construction commands, including standalone entries, shared groups and inherited dropdowns. Test each visible group's active command and actual float menu option against the expected texture, including the dedicated small drill icons. Render the cooking, drill and port menus with their real widgets. The harness places those menus directly.
 - Send synthetic mouse, scroll and key events through game windows and the play UI. Observe a drawn tooltip, text focus, 12/37 limits, speed-key suppression, scrolling nine rows, filtering to Store 08, then picking Store 00 on the map with 23 stored steel. Check the binding and selection, target bounds, overlapping controls and text widths. Change the output on the map. Open the group context menu, enter group creation and dismiss it.
 - Create and cancel a bill through the bill stack API. Cook one meal from ten rice. Observe the drone's in-flight draw position and the removal of a designated oak. Ask the storage tab's real order provider for a fine meal, open its menu, click the order and verify a forced ingest job, consumption within 2,000 ticks and the remaining steel.
+- Switch a transfer arm on, choose a job and type the number of items. The digits must not change the speed of the game. Open the window for two arms with different jobs. Let a belt collect 12 of 20 steel and select a whole line of belts.
+- Point at steel in both forms of the resource list and read the archived amount. Open the links of a wagon with an archive and a digital storage unit.
 - Verify PNG structure, CRC, dimensions, visible region, contrast, distinct captures and day/night brightness. Inspect the screenshots for appearance, overlap and legibility. Pixel checks alone cannot decide artistic quality or translation accuracy.
 
 ## Reading results

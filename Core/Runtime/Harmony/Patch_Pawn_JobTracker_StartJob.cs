@@ -67,6 +67,25 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         }
 
 
+        /// <summary>
+        /// Hands over an item the pawn cannot walk to.
+        /// Further items of the same job wait for the tray that the job already uses.
+        /// </summary>
+        private static void DeliverRemotely(Thing item, Pawn pawn, Job job,
+            ref List<Storage.Building_AdvancedStorageUnitIOPort> jobPorts)
+        {
+            if (jobPorts?.Find(used => AdvancedIO_PatchHelper.CanMoveItem(used, item.Position)) is { } shared)
+            {
+                shared.AddItemToQueue(item, pawn, job);
+                return;
+            }
+
+            var port = Patch_Reachability_CanReach.FindPort(item, pawn.Map, pawn.Position, TraverseParms.For(pawn));
+            if (port == null) return;
+            port.PlaceThingNow(item, pawn, job);
+            if (item.Position == port.Position) (jobPorts ??= []).Add(port);
+        }
+
         public static bool Prefix(Job newJob, ref Pawn ___pawn, JobCondition lastJobEndCondition = JobCondition.None,
             ThinkNode jobGiver = null, bool resumeCurJobAfterwards = false, bool cancelBusyStances = true
         , ThinkTreeDef thinkTree = null, JobTag? tag = null, bool fromQueue = false, bool canReturnCurJobToPool = false)
@@ -92,6 +111,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
             if (!TryGetTargetPos(out var targetPos, usHaulJobType, newJob, pawnPos)) return true;
 
             List<KeyValuePair<float, Storage.Building_AdvancedStorageUnitIOPort>> ports = null;
+            List<Storage.Building_AdvancedStorageUnitIOPort> jobPorts = null;
             GetTargetItems(out var targetItems, usHaulJobType, newJob);
             foreach (var target in targetItems)
             {
@@ -105,13 +125,11 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                 //Might have false Positives They are then filterd by AdvancedIO_PatchHelper.CanMoveItem
                 //But should not have false Negatives
                 if (!prfMapComponent.ShouldHideItemsAtPos(target.Cell)) continue;
-                bool remoteAccess = ConditionalPatchHelper.PatchReachabilityCanReach.Status;
                 var traverse = TraverseParms.For(___pawn);
-                if (remoteAccess && pawnMap.reachability.CanReach(pawnPos, target.Thing, PathEndMode.Touch, traverse) &&
-                    Patch_Reachability_CanReach.CanReachThing(target.Thing))
+                if (ConditionalPatchHelper.PatchReachabilityCanReach.Status &&
+                    Patch_Reachability_CanReach.NeedsPort(target.Thing, ___pawn))
                 {
-                    var remotePort = Patch_Reachability_CanReach.FindPort(target.Thing, pawnMap, pawnPos, traverse);
-                    remotePort?.PlaceThingNow(target.Thing, ___pawn, newJob);
+                    DeliverRemotely(target.Thing, ___pawn, newJob, ref jobPorts);
                     continue;
                 }
 
@@ -120,9 +138,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                 foreach (var port in ports)
                 {
                     if (port.Key >= distanceToTarget) break;
-                    if (remoteAccess && !pawnMap.reachability.CanReach(pawnPos, port.Value.Position,
-                        PathEndMode.Touch, traverse)) continue;
-                    if (!AdvancedIO_PatchHelper.CanMoveItem(port.Value, target.Cell)) continue;
+                    if (!AdvancedIO_PatchHelper.CanMoveItem(port.Value, target.Cell) ||
+                        !AdvancedIO_PatchHelper.CanUse(port.Value, ___pawn, pawnPos, traverse)) continue;
 
                     // StartJob has not installed newJob yet. Only subsequent
                     // requests have to wait for the current delivery.

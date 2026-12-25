@@ -1,5 +1,7 @@
 # Gold dust for Thornsworth’s sculptures
 
+<!-- summary: The golden shimmer that marks the five Legendary sculptures in memory of Thornsworth. -->
+
 The original art machine in Project RimFactory Revived had a hidden memorial to Thornsworth, an artist and developer who worked on the mod. Its description mentions his interest in 3D printing. The original dedication describes a Pegasus surrounded by friends. When we reworked the memorial as a collection of five small sculptures, we kept both the printer and the Pegasus. We gave the Pegasus fine layers along the neck and flanks, like the layers of a 3D print.
 
 <!-- decision-figure: dust-early.png -->

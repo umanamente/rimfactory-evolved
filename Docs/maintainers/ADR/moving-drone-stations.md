@@ -1,5 +1,7 @@
 # Moving a station while its drones are working
 
+<!-- summary: Moving a drone station while its drones are away: they finish safely, keep what they carry, and the station keeps its modules. -->
+
 We put two workshop drone stations side by side, fitted each with two modules and marked the right station for reinstallation two cells north of its neighbour. Both stations could reach the destination. In one run a drone moved the station successfully. In another, the installation blueprint remained on the map and there was only one station left.
 
 We repeated the move from the same save and recorded which station supplied the worker. The difference was the order in which the two stations looked for work. When the left station found the job first, its drone could pick up the right station and install it. When the right station found the job first, it sent a drone to collect its own base.

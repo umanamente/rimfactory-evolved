@@ -1,0 +1,38 @@
+{
+  "use": "claude-api",
+  "modes": {
+    "claude-subscription": ["claude-subscription", "openai", "claude-api", "claude-api-economy", "gemini", "glm", "intellect"],
+    "claude-api": ["claude-api", "openai", "claude-api-economy", "gemini", "glm", "intellect"],
+    "openai": ["openai", "claude-subscription", "claude-api", "claude-api-economy", "gemini", "glm", "intellect"],
+    "openai-economy": ["openai-economy", "claude-subscription", "claude-api-economy", "gemini", "glm", "intellect"],
+    "gemini": ["gemini", "glm", "intellect"],
+    "glm": ["glm", "intellect", "gemini"],
+    "intellect": ["intellect", "glm", "gemini"]
+  },
+  "drafts": ["claude-subscription", "openai", "openai-economy", "gemini", "glm", "intellect"],
+  "profiles": {
+    "claude-api": { "name": "Claude (API)", "pays": "API credits", "provider": "claude", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 3.0 },
+    "claude-api-economy": { "name": "Claude Sonnet (API)", "pays": "API credits", "provider": "claude", "scout": "claude-haiku-5-5", "writer": "claude-sonnet-5-6", "translator": "claude-sonnet-5-6", "max_cost": 1.0 },
+    "openai": { "name": "OpenAI GPT-6.3 Astra", "pays": "API credits", "provider": "openai", "writer": "gpt-6.3-astra", "translator": "gpt-6.2-sol", "max_cost": 6.0 },
+    "openai-economy": { "name": "OpenAI GPT-6.2 Sol", "pays": "API credits", "provider": "openai", "writer": "gpt-6.2-sol", "translator": "gpt-6.2-sol", "max_cost": 2.0 },
+    "claude-subscription": { "name": "Claude (subscription)", "pays": "plan limits", "provider": "subscription", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
+    "claude-subscription-report": { "name": "Claude (subscription) with a report", "pays": "plan limits", "provider": "subscription", "report": "gemini", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
+    "gemini": { "name": "Gemini 3.8 Flash", "pays": "free", "provider": "gemini", "writer": "gemini-3.8-flash", "translator": "gemini-3.8-flash", "max_cost": 0 },
+    "glm": { "name": "GLM 5.3", "pays": "free", "provider": "openrouter", "writer": "z-ai/glm-5.3:free", "translator": "z-ai/glm-5.3:free", "max_cost": 0 },
+    "intellect": { "name": "INTELLECT-4", "pays": "free", "provider": "openrouter", "writer": "prime-intellect/intellect-4:free", "translator": "prime-intellect/intellect-4:free", "max_cost": 0 }
+  },
+  "providers": {
+    "claude": { "key": "ANTHROPIC_API_KEY" },
+    "subscription": { "key": "CLAUDE_CODE_OAUTH_TOKEN" },
+    "openai": { "key": "OPENAI_API_KEY" },
+    "gemini": { "key": "GEMINI_API_KEY", "url": "https://generativelanguage.googleapis.com/v1beta/openai/" },
+    "openrouter": { "key": "OPENROUTER_API_KEY", "url": "https://openrouter.ai/api/v1", "effort": "high" }
+  },
+  "prices": {
+    "claude-opus-5-6": { "input": 4.0, "cache_write": 5.0, "cache_read": 0.2, "output": 20.0 },
+    "claude-sonnet-5-6": { "input": 2.0, "cache_write": 2.5, "cache_read": 0.1, "output": 10.0 },
+    "claude-haiku-5-5": { "input": 0.1, "cache_write": 0.125, "cache_read": 0.01, "output": 0.5 },
+    "gpt-6.3-astra": { "input": 8.0, "cache_write": 10.0, "cache_read": 0.4, "output": 40.0 },
+    "gpt-6.2-sol": { "input": 2.0, "cache_write": 2.5, "cache_read": 0.1, "output": 10.0 }
+  }
+}

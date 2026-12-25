@@ -1,5 +1,7 @@
 # A licence with a year in it
 
+<!-- summary: What the license of the mod allows, and when others may continue the mod: after it breaks and gets no update for a year. -->
+
 We had [traced the code and the artwork](checking-the-licenses.md) we inherited, and drawn our own set of graphics. That left the question of what others would be allowed to do with the result. We wanted anyone to be able to read the code. We did not want a second copy of the mod on the Workshop a week later, with the same machines under another name.
 
 We also knew how mods end. A new version of RimWorld comes out, something stops working and the people who could repair it have moved on. RimFactory Evolved exists because Project RimFactory Revived had a licence that let us continue it. It would have been odd to close that door behind us.

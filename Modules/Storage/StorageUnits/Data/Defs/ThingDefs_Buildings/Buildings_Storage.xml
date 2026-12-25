@@ -151,6 +151,107 @@
     </modExtensions>
   </ThingDef>
 
+  <!--==================== Refrigerated Digital Storage Unit ====================-->
+  <ThingDef ParentName="PRF_MassStorageBase">
+    <defName>PRFCoolDSU</defName>
+    <!-- Translators: Thing label shown in the build menu and inspection panel for a refrigerated digital
+         storage unit (DSU). -->
+    <label>refrigerated digital storage unit</label>
+    <designatorDropdown>PRF_IoGroup</designatorDropdown>
+    <uiIconPath>Storage/RefrigeratedIcon</uiIconPath>
+    <uiIconScale>0.95</uiIconScale>
+    <thingClass>ProjectRimFactory.Storage.Building_MassStorageUnitPowered</thingClass>
+    <graphicData>
+      <graphicClass>ProjectRimFactory.Storage.Graphic_StorageUnit</graphicClass>
+      <texPath>Storage/CoolDSU</texPath>
+      <drawSize>(3,4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <Mass>15</Mass>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>5000</WorkToBuild>
+      <MarketValue>10900</MarketValue>
+      <Flammability>0.05</Flammability>
+      <Beauty>0.5</Beauty>
+    </statBases>
+    <building>
+      <storageGroupTag>RFE_RefrigeratedStorage</storageGroupTag>
+      <defaultStorageSettings>
+        <priority>Normal</priority>
+        <filter>
+          <categories>
+            <li>AnimalProductRaw</li>
+            <li>Corpses</li>
+            <li>Drugs</li>
+            <li>EggsFertilized</li>
+            <li>EggsUnfertilized</li>
+            <li>Foods</li>
+            <li>Medicine</li>
+            <li>PlantMatter</li>
+            <li>PlantFoodRaw</li>
+            <li>BodyParts</li>
+          </categories>
+          <thingDefs>
+            <li>Wort</li>
+          </thingDefs>
+          <specialFiltersToDisallow>
+            <li>AllowRotten</li>
+          </specialFiltersToDisallow>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <!-- Translators: Capacity, power use and behavior during a power outage. The items stay in the unit but get warm. -->
+    <description>A refrigerated digital storage unit for food. Stores up to {capacity} stacks and uses {powerPerStack} W per stored stack. During a power outage, stored items remain in the unit but slowly warm up.</description>
+    <size>(3,3)</size>
+    <pathCost>150</pathCost>
+    <costList>
+      <Steel>300</Steel>
+      <Gold>50</Gold>
+      <Uranium>20</Uranium>
+      <Silver>20</Silver>
+      <Plasteel>100</Plasteel>
+      <ComponentIndustrial>100</ComponentIndustrial>
+      <ComponentSpacer>15</ComponentSpacer>
+      <PRF_MachineFrame_III>1</PRF_MachineFrame_III>
+      <PRF_ElectronicChip_II>1</PRF_ElectronicChip_II>
+    </costList>
+    <tickerType>Normal</tickerType>
+    <researchPrerequisites>
+      <li>PRF_StorageIO</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="ProjectRimFactory.Storage.CompProperties_StorageDisplay"><kind>Refrigerated</kind></li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(115,198,206,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>500</basePowerConsumption>
+      </li>
+      <li Class="ProjectRimFactory.Storage.CompProperties_StorageCooler" />
+      <li Class="ProjectRimFactory.Common.CompProperties_CompOutputAdjustable"/>
+      <li>
+        <compClass>ProjectRimFactory.Common.CompCallTickRareFromTick</compClass>
+      </li>
+    </comps>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <modExtensions>
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_CanUseStorageIOPorts" />
+      <li Class="ProjectRimFactory.Storage.Editables.DefModExtension_Crate">
+        <limit>512</limit>
+        <destroyContainsItems>true</destroyContainsItems>
+        <hideItems>true</hideItems>
+        <forbidPawnAccess>false</forbidPawnAccess>
+        <hideRightClickMenus>true</hideRightClickMenus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
   <!--==================== Archival Storage Unit ====================-->
   <ThingDef ParentName="PRF_BuildingBase">
     <thingClass>ProjectRimFactory.Storage.Building_ColdStoragePowered</thingClass>

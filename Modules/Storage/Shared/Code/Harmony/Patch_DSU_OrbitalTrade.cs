@@ -28,6 +28,27 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         }
     }
 
+    // The game counts silver in powered storage units but takes the payment only from the cells of a trade beacon.
+    // The storage units pay first. The original method then takes the rest from the beacons.
+    [HarmonyPatch(typeof(TradeUtility), nameof(TradeUtility.LaunchThingsOfType))]
+    class Patch_TradeUtility_LaunchThingsOfType
+    {
+        // ReSharper disable once UnusedMember.Local
+        static void Prefix(ThingDef resDef, ref int debt, Map map, TradeShip trader)
+        {
+            if (debt <= 0) return;
+            foreach (var store in TradePatchHelper.AllPowered(map).ToArray())
+                foreach (var stack in store.StoredItems.Where(t => t.def == resDef).ToArray())
+                {
+                    int count = Math.Min(debt, stack.stackCount);
+                    if (trader != null) trader.GiveSoldThingToTrader(stack, count, TradeSession.playerNegotiator);
+                    else stack.SplitOff(count).Destroy();
+                    debt -= count;
+                    if (debt == 0) return;
+                }
+        }
+    }
+
     //This Patch Allows the player to start an orvital Trade without a Trade beacon but with a DSU.
     //Without this patch a player would need a dummy beacon to use Patch_DSU_OrbitalTrade
     [HarmonyPatch]
@@ -122,12 +143,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
                     if (any) break;
                 }
             }
-            var cs = PatchStorageUtil.GetPRFMapComponent(map).ColdStorageBuildings
-                .Select(ILinkableStorageParent (b) => b);
-            foreach (var item in cs)
-            {
-                yield return item;
-            }
+            foreach (var archive in PatchStorageUtil.GetPRFMapComponent(map).ColdStorageBuildings)
+                if (archive.Powered) yield return archive;
         }
     }
 

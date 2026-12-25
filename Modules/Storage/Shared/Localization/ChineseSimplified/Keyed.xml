@@ -81,4 +81,5 @@
   <RFE_Stock_Ejected>已取出 {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>显示匹配物品</RFE_Stock_Details>
   <RFE_Stock_Durability>耐久度</RFE_Stock_Durability>
+  <RFE_InArchive>归档存储单元中：{0}。端口取出后，殖民者才能使用这些物品。</RFE_InArchive>
 </LanguageData>

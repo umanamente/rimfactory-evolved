@@ -1,5 +1,7 @@
 # Setting both ends of a transfer arm
 
+<!-- summary: The Route window sets the pickup and drop-off cells of a transfer arm, also for several arms at once. -->
+
 A transfer arm between two storage ports has two different sets of directions to describe. The output port is where the arm picks things up. The input port is where the arm puts them down. With separate controls labelled Input and Output it was easy to start at the wrong end.
 
 We had already used a drawing of the cells around a machine to choose where it should put its products. We tried the same arrangement for an arm, with one **Route** button and the arm in the middle of the diagram. Both ends of the trip were visible at once.

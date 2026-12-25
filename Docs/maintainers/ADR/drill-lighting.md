@@ -1,5 +1,7 @@
 # Fading the light around a working drill
 
+<!-- summary: Working drills light up the ground around them in their own color, without extra work for the game's light system. -->
+
 We had already made the lights on the drill housings brighten as the machines started. At night the indicators came on gradually, but the floor around the drills stayed dark. We wanted each model to cast its own colour onto the surrounding cells and for that light to come up at the same rate as the lights on the machine.
 
 <!-- decision-figure: glow-AugerMkI.png -->

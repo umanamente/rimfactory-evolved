@@ -61,11 +61,11 @@
   <Part Package="Defs/ThingDefs_Buildings/Buildings_Miners.xml" Order="6" Source="Modules/Mining/Shared/Data/Defs/ThingDefs_Buildings/Buildings_Miners.xml" Start="3" Count="1" />
   <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="1" Source="Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="1" Count="3" />
   <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="2" Source="Modules/Storage/Crates/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="1" Count="4" />
-  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="3" Source="Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="4" Count="2" />
-  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="4" Source="Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="1" Count="1" />
-  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="5" Source="Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="6" Count="1" />
+  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="3" Source="Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="4" Count="3" />
+  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="4" Source="Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="1" Count="2" />
+  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="5" Source="Modules/Storage/StorageUnits/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="7" Count="1" />
   <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="6" Source="Modules/Storage/ItemSlides/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="1" Count="1" />
-  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="7" Source="Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="2" Count="1" />
+  <Part Package="Defs/ThingDefs_Buildings/Buildings_Storage.xml" Order="7" Source="Modules/Storage/Ports/Data/Defs/ThingDefs_Buildings/Buildings_Storage.xml" Start="3" Count="1" />
   <Part Package="Defs/WorkGiverDefs/WorkGivers.xml" Order="1" Source="Modules/Production/RoboticMachining/Data/Defs/WorkGiverDefs/WorkGivers.xml" Start="1" Count="1" />
   <Part Package="Defs/WorkGiverDefs/WorkGivers.xml" Order="2" Source="Modules/Mining/MineShaft/Data/Defs/WorkGiverDefs/WorkGivers.xml" Start="1" Count="1" />
 </Compositions>

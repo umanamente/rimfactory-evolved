@@ -17,7 +17,7 @@ namespace ProjectRimFactory.Storage
     {
         private static readonly Texture2D RenameTex = ContentFinder<Texture2D>.Get("UI/Buttons/Rename");
 
-        private List<Building_StorageUnitIOBase> ports = [];
+        private readonly PortLinks ports;
 
         public override void Notify_ThingSelected()
         {
@@ -118,6 +118,8 @@ namespace ProjectRimFactory.Storage
 
         public bool AdvancedIOAllowed => true;
 
+        protected Building_MassStorageUnit() => ports = new PortLinks(this);
+
         public void DeregisterPort(Building_StorageUnitIOBase port)
         {
             ports.Remove(port);
@@ -209,7 +211,7 @@ namespace ProjectRimFactory.Storage
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_Collections.Look(ref ports, "ports", LookMode.Reference);
+            ports.ExposeData();
             Scribe_Values.Look(ref uniqueName, "uniqueName");
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
         }
@@ -228,6 +230,7 @@ namespace ProjectRimFactory.Storage
             if (CanUseIOPort) PortConstruction.ReplaceStore(Map, this, null);
             pendingIntakes?.Clear();
             var thingsToSplurge = new List<Thing>(Position.GetThingList(Map));
+            var kept = this is IClearableStorage ? new ThingOwner<Thing>(null, false) : null;
             foreach (var item in thingsToSplurge)
             {
                 if (item.def.category != ThingCategory.Item || !item.Spawned) continue;
@@ -240,9 +243,12 @@ namespace ProjectRimFactory.Storage
                     continue;
                 }
                 item.DeSpawn();
-                if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
+                // The map keeps the contents and lays them out little by little.
+                if (kept != null) kept.TryAdd(item, false);
+                else if (!PlaceThingUtility.TryPlaceNear(item, Position, Map))
                     Map.GetComponent<PRFMapComponent>().KeepUnplacedItem(item, Position);
             }
+            if (kept != null) StorageClearings.On(Map).Keep(this.OccupiedRect(), kept);
             Map.GetComponent<PRFMapComponent>().RemoveIHideRightClickMenu(this);
             foreach (var cell in this.OccupiedRect().Cells)
             {
@@ -251,6 +257,18 @@ namespace ProjectRimFactory.Storage
             }
             base.DeSpawn(mode);
             ConditionalPatchHelper.Deregister(this);
+        }
+
+        public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
+        {
+            base.Destroy(mode);
+            if (Destroyed) ports.Release();
+        }
+
+        public override void Notify_MyMapRemoved()
+        {
+            base.Notify_MyMapRemoved();
+            if (Destroyed) ports.Release();
         }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -267,21 +285,6 @@ namespace ProjectRimFactory.Storage
             }
             ModExtensionCrate ??= def.GetModExtension<DefModExtension_Crate>();
             RefreshStorage();
-            foreach (var port in ports.ToList())
-            {
-                if (port is null || !port.Spawned) continue;
-                if (port.Map != map)
-                {
-                    port.BoundStorageUnit = null;
-                }
-            }
-
-            // Remove destroyed ports from th linking
-            if (GravshipTransfer.Landing)
-            {
-                ports.RemoveAll(port => port is null || port.Destroyed);  
-            }
-
             def.building.groupingLabel = LabelCapNoCount;
         }
 
@@ -441,6 +444,7 @@ namespace ProjectRimFactory.Storage
         }
 
         readonly Dictionary<ThingDef, int> itemCounts = new();
+        internal int CountOf(ThingDef item) => itemCounts.GetValueOrDefault(item);
 
         private protected void CollectPartialStacks(StorageStackMerger<Thing, ThingDef> partialStacks)
         {

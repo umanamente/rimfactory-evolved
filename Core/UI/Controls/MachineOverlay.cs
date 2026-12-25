@@ -72,17 +72,10 @@ internal static class MachineOverlay
         }
         if (panel.Surface == SignalSurface.Callout || settings?.Enabled == true)
         {
-            // Anchor to occupied cells, independently of sprite overhangs and rotation.
-            var bounds = machine.OccupiedRect();
-            var origin = GenMapUI.LabelDrawPosFor(new IntVec3(bounds.minX, 0, bounds.maxZ));
-            float x = origin.x + (bounds.Width - 1) * cell * .5f;
-            float y = origin.y + 1f - cell * .5f;
-            float h = Mathf.Min(Mathf.Clamp(cell * .61f, 19f, 38f), bounds.Width * cell * (both ? .54f : 1f));
-            // Keep the small S.A.L. screen and its north-facing pointer unobstructed.
-            if (machine is AutoMachineTool.Building_AutoMachineTool) y -= h * .5f + 1f;
-            float w = h * (38f / 44f);
-            float offset = both ? (w + 1f) * .5f : 0;
-            Render(Centered(x - offset, y, w, h), Centered(x + offset, y, w, h), SignalSurface.Callout);
+            var sign = Sign(machine, both);
+            float offset = both ? (sign.width + 1f) * .5f : 0;
+            Render(new Rect(sign.x - offset, sign.y, sign.width, sign.height),
+                new Rect(sign.x + offset, sign.y, sign.width, sign.height), SignalSurface.Callout);
         }
         GUI.color = oldColor;
 
@@ -95,6 +88,34 @@ internal static class MachineOverlay
         }
     }
 
+    /// <summary>The place of a sign above a building. With <paramref name="pair"/> there is room for two.</summary>
+    internal static Rect Sign(Building machine, bool pair = false)
+    {
+        // Anchor to occupied cells, independently of sprite overhangs and rotation.
+        float cell = Find.CameraDriver.CellSizePixels;
+        var bounds = machine.OccupiedRect();
+        var origin = GenMapUI.LabelDrawPosFor(new IntVec3(bounds.minX, 0, bounds.maxZ));
+        float x = origin.x + (bounds.Width - 1) * cell * .5f;
+        float y = origin.y + 1f - cell * .5f;
+        float h = Mathf.Min(Mathf.Clamp(cell * .61f, 19f, 38f), bounds.Width * cell * (pair ? .54f : 1f));
+        // Keep the small S.A.L. screen and its north-facing pointer unobstructed.
+        if (machine is AutoMachineTool.Building_AutoMachineTool) y -= h * .5f + 1f;
+        return Centered(x, y, h * (38f / 44f), h);
+    }
+
+    internal static void DrawSign(Rect rect, Texture2D symbol, Color color, float brightness)
+    {
+        var dim = color * brightness;
+        dim.a = 1;
+        GUI.color = new Color(1f, 1f, 1f, .65f + .35f * brightness);
+        GUI.DrawTexture(rect, SignalArt.Bubble);
+        GUI.color = dim;
+        GUI.DrawTexture(rect, SignalArt.Rim);
+        var side = rect.height * .53f;
+        GUI.DrawTexture(Centered(rect.center.x, rect.y + rect.height * .42f, side, side), symbol);
+        GUI.color = Color.white;
+    }
+
     private static Rect Centered(float x, float y, float width, float height)
         => new(x - width * .5f, y - height * .5f, width, height);
 
@@ -103,20 +124,11 @@ internal static class MachineOverlay
     {
         bool callout = surface == SignalSurface.Callout;
         var color = SignalArt.Tint(issue, callout);
-        var dim = color * brightness;
-        dim.a = 1;
-        if (callout)
-        {
-            GUI.color = new Color(1f, 1f, 1f, .65f + .35f * brightness);
-            GUI.DrawTexture(rect, SignalArt.Bubble);
-            GUI.color = dim;
-            GUI.DrawTexture(rect, SignalArt.Rim);
-            GUI.color = dim;
-            var side = rect.height * .53f;
-            GUI.DrawTexture(Centered(rect.center.x, rect.y + rect.height * .42f, side, side), SignalArt.Symbol(issue));
-        }
+        if (callout) DrawSign(rect, SignalArt.Symbol(issue), color, brightness);
         else
         {
+            var dim = color * brightness;
+            dim.a = 1;
             GUI.color = dim;
             var texture = surface switch
             {

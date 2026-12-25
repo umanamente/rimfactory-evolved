@@ -15,23 +15,51 @@ internal readonly record struct BeltCell(int X, int Z)
     };
 }
 
-internal enum BeltSpace { Free, OccupiedBelt, Blocked }
+// Everything that can be built in a cell. None of them means that the stroke stops there.
+[Flags]
+internal enum BeltSpace
+{
+    Blocked = 0,
+    Free = 1,
+    Wall = 2,
+    Tunnel = 4,
+    // Room for an entrance or an exit of a tunnel. Only counts together with Free.
+    Connector = 8,
+    OccupiedBelt = 16
+}
+
+internal enum BeltPart { Surface, Wall, Entrance, Tunnel, Exit }
 
 // Keep the stroke independent of the frame rate. Only enter cells crossed by
 // the pointer, including fast movements between two input events.
+//
+// Each cell keeps the cheapest way to reach it on the surface and underground.
+// A tunnel is therefore used only where the surface is impassable, and it goes
+// under a single free cell that has no room for both an exit and an entrance.
 internal sealed class BeltStroke
 {
+    private const int Unreachable = int.MaxValue / 2, ConnectorCost = 1, TunnelCost = 2;
+
+    private readonly record struct Step(BeltSpace Space, int Above, int Below, bool Exit, bool Entrance);
+
     private readonly Func<BeltCell, int, BeltSpace> inspect;
     private readonly BeltCell? origin;
     private readonly int initialDirection;
     private readonly List<BeltCell> cells;
+    private readonly List<Step> steps = [];
+    private readonly List<BeltPart> parts = [];
     private readonly HashSet<BeltCell> visited;
     private double x, z;
 
     internal BeltCell? Blocked { get; private set; }
+    // The existing belt that the last section leads into.
     internal BeltCell? End { get; private set; }
-    internal int Count => cells.Count;
+    // Sections to build. The cells after them lie under an obstacle whose far side is not reached yet.
+    internal int Count => parts.Count;
+    internal int Length => cells.Count;
+    internal bool Unfinished => Length > Count + (End.HasValue ? 1 : 0);
     internal BeltCell this[int i] => cells[i];
+    internal BeltPart Part(int i) => parts[i];
 
     internal BeltStroke(double x, double z, int direction, BeltCell? origin, Func<BeltCell, int, BeltSpace> inspect)
     {
@@ -43,6 +71,8 @@ internal sealed class BeltStroke
         var first = new BeltCell((int)Math.Floor(x), (int)Math.Floor(z));
         cells = [first];
         visited = [first];
+        steps.Add(Reach(new Step(default, 0, Unreachable, false, false), inspect(first, direction)));
+        Arrange();
     }
 
     internal int Direction(int index)
@@ -50,6 +80,43 @@ internal sealed class BeltStroke
         if (index + 1 < Count) return cells[index].DirectionTo(cells[index + 1]);
         if (End is { } end) return cells[index].DirectionTo(end);
         return index > 0 ? cells[index - 1].DirectionTo(cells[index]) : initialDirection;
+    }
+
+    private static Step Reach(Step last, BeltSpace space)
+    {
+        bool connector = (space & (BeltSpace.Free | BeltSpace.Connector)) == (BeltSpace.Free | BeltSpace.Connector);
+        int above = (space & (BeltSpace.Free | BeltSpace.Wall)) != 0 ? last.Above : Unreachable;
+        int exit = connector ? last.Below + ConnectorCost : Unreachable;
+        int below = (space & BeltSpace.Tunnel) != 0 ? last.Below + TunnelCost : Unreachable;
+        int entrance = connector ? last.Above + ConnectorCost : Unreachable;
+        return new Step(space, Math.Min(Math.Min(above, exit), Unreachable), Math.Min(Math.Min(below, entrance), Unreachable),
+            exit < above, entrance < below);
+    }
+
+    // Keep the part of the stroke that ends on the surface.
+    private void Arrange()
+    {
+        parts.Clear();
+        End = null;
+        int count = cells.Count;
+        while (count > 0 && steps[count - 1].Above >= Unreachable) count--;
+        bool below = false;
+        for (int i = count - 1; i >= 0; i--)
+        {
+            var step = steps[i];
+            if (below)
+            {
+                parts.Add(step.Entrance ? BeltPart.Entrance : BeltPart.Tunnel);
+                below = !step.Entrance;
+            }
+            else
+            {
+                parts.Add(step.Exit ? BeltPart.Exit : (step.Space & BeltSpace.Free) != 0 ? BeltPart.Surface : BeltPart.Wall);
+                below = step.Exit;
+            }
+        }
+        parts.Reverse();
+        if (count > 0 && count < cells.Count && (steps[count].Space & BeltSpace.OccupiedBelt) != 0) End = cells[count];
     }
 
     internal void Move(double toX, double toZ)
@@ -78,39 +145,35 @@ internal sealed class BeltStroke
         var last = cells[^1];
         if (cell == last)
         {
-            Blocked = End = null;
+            Blocked = null;
             return;
         }
         // The user must return to the tip after hitting an obstacle.
         if (Blocked.HasValue) return;
-        if (End.HasValue || cell == origin)
-        {
-            Blocked = cell;
-            return;
-        }
-        if (Count > 1 && cell == cells[^2])
+        if (Length > 1 && cell == cells[^2])
         {
             visited.Remove(last);
-            cells.RemoveAt(Count - 1);
+            cells.RemoveAt(Length - 1);
+            steps.RemoveAt(Length);
+            Arrange();
             return;
         }
-        if (visited.Contains(cell))
+        if (cell == origin || visited.Contains(cell))
         {
             Blocked = cell;
             return;
         }
-        switch (inspect(cell, last.DirectionTo(cell)))
+        var previous = steps[^1];
+        var step = Reach(previous, inspect(cell, last.DirectionTo(cell)));
+        bool joins = (step.Space & BeltSpace.OccupiedBelt) != 0 && previous.Above < Unreachable;
+        if (step.Above >= Unreachable && step.Below >= Unreachable && !joins)
         {
-            case BeltSpace.Free:
-                cells.Add(cell);
-                visited.Add(cell);
-                break;
-            case BeltSpace.OccupiedBelt:
-                End = cell;
-                break;
-            default:
-                Blocked = cell;
-                break;
+            Blocked = cell;
+            return;
         }
+        cells.Add(cell);
+        steps.Add(step);
+        visited.Add(cell);
+        Arrange();
     }
 }

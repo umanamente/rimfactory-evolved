@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="128" height="128" viewBox="0 0 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Batch</title>
+  <defs>
+    <g id="box">
+      <rect x="-18" y="-17" width="36" height="34" rx="4" fill="#161a1e" stroke="#161a1e" stroke-width="7"/>
+      <rect x="-18" y="-17" width="36" height="34" rx="3" fill="#cc6c1f"/>
+      <rect x="-18" y="-17" width="34" height="31" rx="3" fill="#f2933a"/>
+      <path d="M-14.5 -14H12.5" stroke="#ffc988" stroke-width="2.4"/>
+      <rect x="-6" y="-17" width="12" height="15" rx="1.5" fill="#fdebcd"/>
+    </g>
+    <g id="roller">
+      <circle r="9.5" fill="#161a1e"/>
+      <circle r="6" fill="#8398a4"/>
+      <circle cy="-.5" r="5.4" fill="#b4c3cb"/>
+      <circle r="2" fill="#161a1e"/>
+    </g>
+  </defs>
+  <!-- The same light and outlines as in ExtractionCommand.svg. -->
+  <g id="belt">
+    <rect x="6" y="91" width="116" height="30" rx="15" fill="#161a1e"/>
+    <rect x="9.5" y="94.5" width="109" height="23" rx="11.5" fill="#4a5964"/>
+    <path d="M22 97.4H106" stroke="#6e808c" stroke-width="2.4"/>
+    <use xlink:href="#roller" x="24" y="106"/>
+    <use xlink:href="#roller" x="64" y="106"/>
+    <use xlink:href="#roller" x="104" y="106"/>
+  </g>
+  <use xlink:href="#box" x="43" y="72"/>
+  <use xlink:href="#box" x="85" y="72"/>
+  <use xlink:href="#box" x="64" y="32"/>
+</svg>

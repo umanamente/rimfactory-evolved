@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Reliez le port à une unité de stockage, choisissez « Vers le stockage » ou « Depuis le stockage » et réglez au besoin les filtres et les limites de sortie.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Fonctionne comme un port E/S.\nL'entente avec RimFridge est parfois capricieuse. Si le port ne marche pas, vérifiez les paramètres et basculez une fois entre entrée et sortie.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Fonctionne comme un port E/S.\nGarde au froid l'objet posé sur sa case tant qu'il est alimenté.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Paramètres de sortie…</PRFIOOutputSettings>
   <PRFIOMode>Mode E/S</PRFIOMode>
   <PRFIOInput>Entrée</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Poussoir</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Port réfrigéré</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Attend la construction du stockage</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Le stockage est trop éloigné. Le port ne peut pas l’atteindre.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Le stockage est trop éloigné</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Les ports seront reliés après la construction</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Sur demande</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Dépôts des colons et accès des machines</RFE_Ports_Smart>

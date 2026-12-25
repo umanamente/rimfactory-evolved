@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="108" viewBox="0 0 124 54">
+  <title>Keep stocked</title>
+  <rect x="8" y="31" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M15.5 32v6.75" stroke="#FDEBCD" stroke-width="3"/>
+  <path d="M31 38h20M44 32l7 6-7 6" fill="none" stroke="#73E8CA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 10v38h50V10" fill="none" stroke="#B3C9D6" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="70" y="30" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M77.5 31v6.75" stroke="#FDEBCD" stroke-width="3"/>
+  <rect x="87" y="30" width="15" height="15" rx="1.5" fill="#FFB53F" stroke="#21100B" stroke-width="2"/>
+  <path d="M94.5 31v6.75" stroke="#FDEBCD" stroke-width="3"/>
+  <path d="M58 21h62" stroke="#FFCD68" stroke-width="3" stroke-dasharray="6 4"/>
+</svg>

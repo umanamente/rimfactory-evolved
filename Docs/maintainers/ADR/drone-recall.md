@@ -1,5 +1,7 @@
 # Recalling drones from one station, a group or the whole map
 
+<!-- summary: Calling drones home from one station, from a group of stations or from the whole map, and allowing flights again. -->
+
 The original drone controls let us stop launches at a station or bring the drones home across the map. The red and green power symbols on the action bar looked much the same. To recall the drones from a workshop, the player had to check which button affected the workshop and which would also stop work on the farm.
 
 We tried three arrangements with the same four stations. We selected the workshop and the farm together. One allowed flights and the other was already blocked.

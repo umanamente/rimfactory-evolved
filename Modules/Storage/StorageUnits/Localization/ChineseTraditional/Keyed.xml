@@ -29,4 +29,37 @@
   <RFE_DisplayReset>恢復預設</RFE_DisplayReset>
   <RFE_DisplayCopied>已複製倉庫外觀。</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>貼上同類型儲存單元的顏色和效果。倉庫篩選和內容保持不變。</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>裡面還有 {0} 堆物品</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>拆除已暫停。裡面有 {0} 堆。</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>打包已暫停。裡面有 {0} 堆。</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>等待清空</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>不再接收新物品。其餘物品可由連接埠取走。</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>放到周圍</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>把物品逐步放到地上。</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>正在尋找空格…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>約佔周圍 {0} 格範圍</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>屋頂下：{0}</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>露天：{0}，可能損壞</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>{0} 堆沒有位置，會留在裡面。</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>銷毀物品</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>會再確認一次。</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>銷毀 {0} 堆？此操作無法復原。</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>全部銷毀</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>然後拆除儲存單元。</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>然後打包儲存單元。</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>返回</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>不做任何改變。</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>取消拆除</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>取消打包</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>保留儲存單元和其中的物品。</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>正在放到周圍</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>剩餘 {0} 堆</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>停止取出</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>已放在外面的物品保持原位。</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>正在銷毀物品</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>停止銷毀</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>剩下的物品留在裡面。</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>儲存單元未清空：{0} 堆</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>儲存單元清空中：{0} 堆</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>這些儲存單元等待拆除或打包，但裡面還有物品。點擊以選擇如何處理。</RFE_Clearing_AlertDesc>
 </LanguageData>

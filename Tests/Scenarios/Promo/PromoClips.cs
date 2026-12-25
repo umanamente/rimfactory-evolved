@@ -166,10 +166,10 @@ public sealed partial class MachineTests
             Click(() => PlayerHand.Hit("dir2"),1.4f),
             Click(() => PlayerHand.Hit("dir1"),1.4f),
             Click(() => PlayerHand.Hit("close"),.5f),
-            Click(() => PlayerHand.Gizmo("Extraction"),1),
-            Click(() => PlayerHand.Hit("Portion-False"),1.2f),
-            Click(() => PlayerHand.Hit("Portion-True"),1.2f),
-            Click(() => PlayerHand.Hit("close"),1.5f));
+            Click(() => PlayerHand.Gizmo("Arm settings"),1),
+            Click(() => PlayerHand.Text("Keep stocked"),1.2f),
+            Click(() => PlayerHand.Text("Move everything"),1.2f),
+            Click(() => PlayerHand.Text("×"),1.5f));
 
         private IEnumerable<int> PortLink() => Play(
             Begin("ui-port",9,-1.5f,8.5f),
@@ -231,12 +231,12 @@ public sealed partial class MachineTests
                 bunker.Settings.Clear();
                 foreach (var animal in herd.Select(e => e.Pawn.def).Distinct()) house.Settings[animal] = NoReserve(animal,false);
             }),
-            Begin("ui-slaughter",-27,2.5f,8),
+            Begin("ui-slaughter",house.Position.x - Origin.x - 3,house.Position.z - Origin.z - 2.5f,8),
             Film(.8f),
-            Click(() => OnMap(-24,5),.6f),
+            Click(() => OnMap(house.Position.x - Origin.x,house.Position.z - Origin.z),.6f),
             Click(() => PlayerHand.Text("Slaughter"),1.2f),
             Then(() => Note("quota")),
-            Click(() => { var row = PlayerHand.Area("sheep"); return new Vector2(row.x + 668 * .444f + 12,row.center.y); },.1f),
+            Click(() => { var row = PlayerHand.Area("sheep"); return new Vector2(row.x + 352,row.center.y); },.1f),
             Then(() => house.Settings[ThingDef.Named("Sheep")].doSlaughter = true),
             Film(9));
 

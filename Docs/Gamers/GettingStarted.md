@@ -19,7 +19,7 @@ Check the current cost of the [conveyor belt](Devices/Logistics/Conveyors/PRF_Co
 ## Turn it on
 
 1. Select the arm and allow only stone blocks on **Storage**.
-2. Open **Extraction** and turn on **Operation**.
+2. Open **Arm settings** and press **On**.
 3. Add a bill for stone blocks to the table.
 
 A colonist cuts the blocks and puts them in the first stockpile. The arm loads them onto the belt, and the belt drops them into the second stockpile.
@@ -28,7 +28,7 @@ A colonist cuts the blocks and puts them in the first stockpile. The arm loads t
 
 | What you see | What to do |
 |---|---|
-| The arm does not move | Turn on **Operation**, then check power and the filter |
+| The arm does not move | Switch it on in **Arm settings**, then check power and the filter |
 | Blocks stay on the last belt | Free a cell in the second stockpile and check its filter |
 | Colonists carry blocks back | Give both stockpiles the same priority |
 

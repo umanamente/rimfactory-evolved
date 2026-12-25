@@ -34,7 +34,17 @@ namespace ProjectRimFactory.Common
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
-            
+
+            // The list is empty when the ship was loaded in flight. Fill it before the index is turned.
+            if (Props.SupportDiagonal)
+            {
+                possibleOutputs = [..GenAdj.CellsAdjacent8Way(parent)];
+            }
+            else
+            {
+                possibleOutputs = [..GenAdj.CellsAdjacentCardinal(parent)];
+            }
+
             if (GravshipTransfer.Landing)
             {
                 var rotInCurrentLanding = Find.CurrentGravship.Rotation;
@@ -47,14 +57,6 @@ namespace ProjectRimFactory.Common
                 };
 
                 Index += ((possibleOutputs.Count / 4) * rotInt);
-            }
-            if (Props.SupportDiagonal)
-            {
-                possibleOutputs = [..GenAdj.CellsAdjacent8Way(parent)];
-            }
-            else
-            {
-                possibleOutputs = [..GenAdj.CellsAdjacentCardinal(parent)];
             }
         }
         public override void PostDrawExtraSelectionOverlays()

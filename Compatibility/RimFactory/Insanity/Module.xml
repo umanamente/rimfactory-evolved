@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module Schema="1" Id="Compat.RimFactory.Insanity">
-  <Load Version="v1.7" Ordinal="13" Folder="Compatibility/Insanity" IfModActive="com.spdskatr.projectrimfactory.insanity" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="12" Folder="Compatibility/Insanity" IfModActive="com.spdskatr.projectrimfactory.insanity" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

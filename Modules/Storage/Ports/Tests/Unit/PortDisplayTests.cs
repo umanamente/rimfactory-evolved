@@ -38,8 +38,7 @@ public sealed class PortDisplayTests
     [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_IOPort_I", "IO_Port")]
     [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_IOPort_II", "IO_Advanced")]
     [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_IOPPusher_I", "IO_Pusher")]
-    [InlineData("Patches/Fridge/RimFridge.xml", "PRF_IOPort_IFridge", "IO_Fridge")]
-    [InlineData("Patches/Fridge/SimpleFridge.xml", "PRF_IOPort_IFridge", "IO_Fridge")]
+    [InlineData("Defs/ThingDefs_Buildings/Buildings_Storage.xml", "PRF_IOPort_IFridge", "IO_Fridge")]
     public void PortsKeepTheirPlacementGroupAndHaveMatchingTextures(string file, string id, string art)
     {
         var def = XDocument.Load(Path.Combine(Root, file)).Descendants("ThingDef")

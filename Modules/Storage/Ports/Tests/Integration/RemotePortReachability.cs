@@ -36,8 +36,12 @@ public sealed class RemotePortReachability : GameComponent
         {
             map = Find.CurrentMap;
             Find.TickManager.Pause();
-            Setup();
-            Run();
+            if (RemotePortJobs.Selected("reach"))
+            {
+                Setup();
+                Run();
+            }
+            new RemotePortJobs(map, Check, Report).Run();
         }
         catch (Exception ex)
         {

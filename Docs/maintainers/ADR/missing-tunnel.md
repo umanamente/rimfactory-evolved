@@ -1,5 +1,7 @@
 # Why 150 units of chemfuel stopped at a tunnel entrance
 
+<!-- summary: How a belt warns about a gap in an underground tunnel, and how "Connect tunnel" repairs it. -->
+
 In one colony a conveyor was delivering chemfuel to an underground entrance. There were 150 units at the entrance and none at the exit. The two buildings were in line, three cells apart. One of the two cells between them contained a wall.
 
 We checked all four cells along the line. There was no belt under the wall. The next cell was empty underground as well. Both sections were missing in every earlier autosave we checked, so we could not tell whether they had ever been built.
@@ -26,7 +28,7 @@ We had just decided to keep [surface routes under manual control](drawing-belts.
 
 We changed the construction tool to switch to the exit as soon as the entrance blueprint is placed. A second click lays out the exit and the missing underground sections. Escape leaves the entrance blueprint in place. The player can come back to it later. The direction in which the exit puts goods onto the surface can be chosen separately.
 
-A correctly oriented section already on the route can stay. If we encounter an incompatible section, we stop before placing any part of the new run. Dragging an ordinary belt into a wall still stops the surface preview. We left the choice to build a tunnel with the player.
+A correctly oriented section already on the route can stay. If we encounter an incompatible section, we stop before placing any part of the new run. At the time, dragging an ordinary belt into a wall stopped the surface preview, and the choice to build a tunnel stayed with the player. Later we let [the same stroke pass walls and obstacles](drawing-belts.md#through-walls-and-under-obstacles).
 
 <!-- decision-figure: buried-map.mp4 -->
 

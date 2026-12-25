@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Verbinde den Port mit einer Lagereinheit, wähle „Ins Lager“ oder „Aus dem Lager“ und lege bei Bedarf Filter und Ausgabegrenzen fest.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funktioniert wie ein E/A-Port.\nDas Zusammenspiel mit RimFridge ist manchmal eigenwillig. Wenn der Port nicht arbeitet, prüfe die Einstellungen und schalte einmal zwischen Eingabe und Ausgabe um.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funktioniert wie ein E/A-Port.\nHält den Gegenstand auf seinem Feld kalt, solange Strom da ist.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Ausgabeeinstellungen…</PRFIOOutputSettings>
   <PRFIOMode>E/A-Modus</PRFIOMode>
   <PRFIOInput>Eingabe</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Schieber</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Gekühlter Port</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Wartet auf den Bau des Lagers</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Das Lager ist zu weit entfernt. Der Port kann es nicht erreichen.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Das Lager ist zu weit entfernt</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Ports werden nach dem Bau verbunden</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Auf Abruf</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Kolonistenannahme und Maschinenzugriff</RFE_Ports_Smart>

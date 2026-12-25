@@ -15,10 +15,12 @@ internal static class DocsAudit
     internal const string Folder = "Docs/Gamers/Devices";
     internal const string Data = Folder + "/devices.json";
     internal const string Index = Folder + "/README.md";
+    private const string Decisions = "Docs/maintainers/ADR";
     private static readonly string[] Fields = ["id", "defName", "category", "family", "related", "requires", "scene", "language"];
     private static readonly string[] Static = ["What it does", "How to build", "Related devices"];
     private static readonly string[] Active = [.. Static, "Operating states", "Common problems", "Technical details"];
     private static readonly Regex Link = new(@"\]\(([^)\s]+)\)");
+    private static readonly Regex Summary = new(@"\A# .+\n\n<!-- summary: \S.{18,198}\S -->\n");
     private static readonly Regex Heading = new(@"(?m)^#{1,6} +(.+?)\s*$");
     private static readonly HashSet<string> Skipped = [".git", ".local", ".vs", "artifacts", "obj", "bin", "node_modules"];
 
@@ -46,6 +48,7 @@ internal static class DocsAudit
     {
         List<string> errors = [];
         CheckLinks(root, errors);
+        CheckSummaries(root, errors);
         var articles = ReadArticles(root, errors);
         var known = devices.ToDictionary(d => d.DefName, StringComparer.Ordinal);
         var ids = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -81,6 +84,15 @@ internal static class DocsAudit
         CheckGenerated(root, Data, DeviceCatalog.Serialize(devices), errors);
         CheckGenerated(root, Index, BuildIndex(devices, articles), errors);
         return errors;
+    }
+
+    private static void CheckSummaries(string root, List<string> errors)
+    {
+        var folder = Path.Combine(root, Decisions);
+        if (!Directory.Exists(folder)) return;
+        foreach (var file in Directory.EnumerateFiles(folder, "*.md").Order(StringComparer.Ordinal))
+            if (Path.GetFileName(file) != "README.md" && !Summary.IsMatch(File.ReadAllText(file).ReplaceLineEndings("\n")))
+                errors.Add($"{Decisions}/{Path.GetFileName(file)}: put <!-- summary: ... --> below the title, 20 to 200 characters about what the article tells.");
     }
 
     private static void CheckGenerated(string root, string path, string expected, List<string> errors)
@@ -209,7 +221,8 @@ internal static class DocsAudit
         while (next.TryPop(out var page))
             if (reached.Add(page))
                 foreach (var target in graph.GetValueOrDefault(page, [])) next.Push(target);
-        foreach (var page in graph.Keys.Where(p => p.StartsWith("Docs/", StringComparison.Ordinal) && !reached.Contains(p)))
+        // A program adds the folders of the releases, so no page has to list them.
+        foreach (var page in graph.Keys.Where(p => Regex.IsMatch(p, "^Docs/(?!ReleaseNotes/.+/)") && !reached.Contains(p)))
             errors.Add($"{page}: not reachable from Docs/README.md.");
     }
 

@@ -80,4 +80,5 @@
   <RFE_Stock_Ejected>Ausgeworfen {0}</RFE_Stock_Ejected>
   <RFE_Stock_Details>Passende Gegenstände anzeigen</RFE_Stock_Details>
   <RFE_Stock_Durability>Zustand</RFE_Stock_Durability>
+  <RFE_InArchive>Im Archivlager: {0}. Kolonisten können diese Gegenstände erst nutzen, wenn ein Port sie ausgibt.</RFE_InArchive>
 </LanguageData>

@@ -20,6 +20,7 @@ public sealed class StorageConstructionTests
     [InlineData("PRF_SteelCrate_II", "RFE_Crate")]
     [InlineData("PRF_DigitalStorageUnit_I", "RFE_DigitalStorage")]
     [InlineData("PRF_ColdStorageUnit_I", "RFE_Archive")]
+    [InlineData("PRFCoolDSU", "RFE_RefrigeratedStorage")]
     public void ConstructionUsesNativeStorageTabs(string name, string tag)
     {
         CheckStorage(Storage.Single(x => (string)x.Element("defName") == name), tag);
@@ -28,11 +29,17 @@ public sealed class StorageConstructionTests
     [Theory]
     [InlineData("RimFridge.xml")]
     [InlineData("SimpleFridge.xml")]
-    public void RefrigeratedStorageKeepsItsOwnGroup(string file)
+    public void AFridgeModReplacesTheCoolerOfBothBuildings(string file)
     {
-        var patch = XDocument.Load(Path.Combine(Root, "Patches/Fridge", file));
-        CheckStorage(patch.Descendants("ThingDef").Single(x => (string)x.Element("defName") == "PRFCoolDSU"),
-            "RFE_RefrigeratedStorage");
+        const string cooler = "ProjectRimFactory.Storage.CompProperties_StorageCooler";
+        string xpath = XDocument.Load(Path.Combine(Root, "Patches/Fridge", file)).Descendants("xpath")
+            .Select(x => x.Value).Single(x => x.Contains(cooler));
+        foreach (string name in new[] { "PRFCoolDSU", "PRF_IOPort_IFridge" })
+        {
+            Assert.Contains(Storage.Single(x => (string)x.Element("defName") == name).Element("comps").Elements("li"),
+                c => (string)c.Attribute("Class") == cooler);
+            Assert.Contains($"defName=\"{name}\"", xpath);
+        }
     }
 
     private static void CheckStorage(XElement def, string tag)

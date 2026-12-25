@@ -1,5 +1,7 @@
 # Filming a game that is paused
 
+<!-- summary: How the film about the mod was made: a script builds the colony and the game runs one step for each picture. -->
+
 We wanted a film of a working colony, a little under two minutes long. The camera would start in a pasture, fly over workshops, a mine, a storage hall, fields and a building site, and rise until the whole map was visible. Every belt, machine and drone on that map had to work while we filmed it. A screen recording would have kept every moment in which the game fell behind.
 
 We took the clock away from the game instead. A script builds the base, moves the camera and lets the game calculate one step. The game pauses, we save the picture, and only then does the next step begin. A picture may take a few milliseconds or a whole second. In the film it always lasts one sixtieth.
@@ -49,6 +51,8 @@ The film also showed us that goods on the conveyors stuttered. They stopped for 
 Each correction meant filming again, which took about fourteen minutes. The graphics card was busy for 12% of that time. It mostly waited for pictures to be saved, one after another, at about 60 milliseconds each. We saved several at once and removed the frame rate limit. That brought a picture down to 17 milliseconds. We also let the graphics card encode the film in separate parts. The whole run now takes about six minutes, with the same number of frames.
 
 The final shot shows the entire base in the evening while a drone brings the last part of the logo. We kept a list of everything the script arranges, from the steady wind to the extra reach of the first claw. The belts, drones and wagons work by the same rules as in any other colony.
+
+The finished film had one more lesson for us. On a phone the long pan across the base lost frames, although the same film played smoothly on a computer. [The cause was the path of the camera](why-the-film-stuttered-on-one-phone.md), which rose and fell by a cell and a half on its way.
 
 [![RimFactory Evolved, the finished film](https://github.com/umanamente/rfe/blob/97d9adc8287e9feff2493055163e85f5718017a4/assets/artwork/decisions/film-cover.jpg?raw=true)](https://youtu.be/GdILytK4Ta0)
 

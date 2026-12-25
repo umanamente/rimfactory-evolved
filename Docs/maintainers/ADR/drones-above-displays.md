@@ -1,5 +1,7 @@
 # Keeping a flying drone above the machine display
 
+<!-- summary: Flying drones are now drawn above the screens and labels of machines and batteries. -->
+
 In the first screenshot the drone was crossing a meat grinder. We could see the upper half of its body against the metal case. Lower down, the picture of the meat and the blue progress bar covered the drone.
 
 <!-- decision-figure: fly-report.png -->

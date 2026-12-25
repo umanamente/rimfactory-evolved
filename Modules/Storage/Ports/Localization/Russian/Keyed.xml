@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Подключите порт к складу, выберите направление «На склад» или «Со склада», при необходимости задайте фильтр предметов и ограничения выдачи.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода. Если подключение к RimFridge не сработало, проверьте настройки и попробуйте переключить режим между приёмом и выгрузкой.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Работает как обычный порт ввода-вывода.\nПока есть питание, охлаждает предмет на своей клетке.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Настройки выдачи…</PRFIOOutputSettings>
   <PRFIOMode>Режим порта</PRFIOMode>
   <PRFIOInput>Ввод</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Толкатель</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Холодильный порт</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Ожидает строительства склада</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Склад слишком далеко. Порт не может до него дотянуться.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Склад слишком далеко</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Порты подключатся после постройки</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>По запросу</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Приём от колонистов и доступ машин</RFE_Ports_Smart>

@@ -1,5 +1,7 @@
 # Counting items and stacks in the storage panel
 
+<!-- summary: The Items tab of a storage unit adds up all stacks of a kind and has pictures, categories and a search. -->
+
 The original inventory listed each stack separately. A store holding 2,663 steel could have 36 entries for steel alone. To find out how much steel was available, the player had to add the amounts together. We also found cases where scrolling through a large store failed to show the contents as one continuous list.
 
 We started with three layouts for the same sample inventory of 48 item types. In the first we gave each type one tile, with a picture, a name and the total quantity. Tabs along the top limited the grid to one category at a time. In the second we put all the categories on the same page and made each section collapsible.

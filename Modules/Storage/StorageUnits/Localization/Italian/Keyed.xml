@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Ripristina</RFE_DisplayReset>
   <RFE_DisplayCopied>Aspetto del deposito copiato.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Incolla colori ed effetti da un deposito dello stesso tipo. Filtri e contenuto non cambiano.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>ci sono ancora {0} pile all'interno</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Smontaggio in attesa. {0} pile all'interno.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Imballaggio in attesa. {0} pile all'interno.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Aspetta che sia vuoto</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Non accetta altro. Le porte possono portare via il resto.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Svuota intorno</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Posa gli oggetti a terra poco a poco.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Ricerca di caselle libere…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Copre circa {0} caselle intorno</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} sotto un tetto</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} all'aperto, possono deteriorarsi</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Manca spazio per {0} pile. Restano all'interno.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Distruggi il contenuto</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Chiede ancora una conferma.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Distruggere {0} pile? Non si può annullare.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Distruggi tutto</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Poi il deposito viene smontato.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Poi il deposito viene imballato.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Indietro</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Non cambia nulla.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Annulla lo smontaggio</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Annulla l'imballaggio</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Conserva il deposito e il contenuto.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Svuotamento in corso</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>{0} pile rimaste</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Ferma lo svuotamento</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Gli oggetti già fuori restano lì.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Distruzione del contenuto</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Ferma la distruzione</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Gli oggetti rimasti restano all'interno.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Deposito non vuoto: {0} pile</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Deposito in svuotamento: {0} pile</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Questi depositi vanno smontati o imballati, ma contengono ancora oggetti. Fai clic per scegliere cosa farne.</RFE_Clearing_AlertDesc>
 </LanguageData>

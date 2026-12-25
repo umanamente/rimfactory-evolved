@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>Asetukset</PRF.AutoMachineTool.Slaughterhouse.Setting.TabName>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Määritä, mitkä eläimet tämä kone saa teurastaa.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Teurastaako tämä kone eläimiä?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Teurastetaanko eläimet, joilla on side yhdyskuntalaiseen?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Teurastetaanko tiineet eläimet?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -26,4 +25,16 @@
   <RFE.Slaughter.DropsTip>Eläimestä voi jäädä muitakin esineitä. Modin määräämä todennäköisyys pätee silti.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>Uusia olentoja voi syntyä, kun tämä eläin kuolee.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Tämä vaikutus voi tuhota ruumiin. Silloin teurastamo ei ehkä anna ruhoa lainkaan.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Siirtokunnan teurastussäännöt</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Koneen omat säännöt</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Rajat tulevat Eläimet-välilehdeltä. Ne eivät suojaa koulutettuja eläimiä.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Aseta, montako eläintä kutakin lajia säilytetään. Kone ottaa ylimääräiset.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Muokkaa siirtokunnan sääntöjä</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Näitä sääntöjä voi tässä vain katsella. Muuta niitä painamalla ”{0}”.</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Yhteensä</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>nyt</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>nyt / enint.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>nyt / jätä</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Teurastussäännöt: siirtokunta</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Teurastussäännöt: omat</RFE.Slaughter.OwnState>
 </LanguageData>

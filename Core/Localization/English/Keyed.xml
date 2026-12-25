@@ -169,7 +169,7 @@
   <PRF.AutoMachineTool.Young>Young</PRF.AutoMachineTool.Young>
   <!-- Translators: "Race name" – column header showing the animal race in the slaughterhouse tab. Reference:
        ITab_Slaughterhouse.cs. -->
-  <PRF.AutoMachineTool.RaceName>Race name</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.RaceName>Animal</PRF.AutoMachineTool.RaceName>
 
 
   <!-- AutoMiner -->
@@ -538,12 +538,12 @@
        manually set. -->
   <PRF.Settings.TurnOffStorageDefault.Desc>Enable this to let crates and other storage buildings accept any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <!-- Translators: Checkbox keeping stored items when a digital, archival or refrigerated storage unit is
-       deconstructed. -->
-  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing storage units</PRF.Settings.TurnOffDsuDestroy.Label>
-  <!-- Translators: Tooltip of the checkbox above. Without this option, deconstructing the storage unit
-       destroys its contents. -->
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you deconstruct a digital, archival or refrigerated storage unit. By default, they are destroyed.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <!-- Translators: Checkbox. With it, a digital, archival or refrigerated storage unit starts to put its contents
+       on the ground as soon as the player orders to deconstruct or pack it. -->
+  <PRF.Settings.TurnOffDsuDestroy.Label>Unload storage units before deconstruction</PRF.Settings.TurnOffDsuDestroy.Label>
+  <!-- Translators: Tooltip of the checkbox above. Without this option, the order waits until the storage unit is
+       empty, and a card above the building offers a choice. -->
+  <PRF.Settings.TurnOffDsuDestroy.Desc>When you order a digital, archival or refrigerated storage unit to be deconstructed or packed, its contents go to the ground around it little by little. When this is off, the storage unit waits and asks what to do with them.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <!-- Translators: Checkbox enabling an override slider for DSU storage limits on the right side of the UI. -->
   <PRF.Settings.DsuLimit.Label>Override DSU storage limit</PRF.Settings.DsuLimit.Label>
@@ -584,11 +584,6 @@
   <!-- Translators: Tooltip reiterating that natural coal production will be turned off. -->
   <PRF.Settings.TurnOffCoalGen.Desc>Disable natural coal generation.</PRF.Settings.TurnOffCoalGen.Desc>
 
-  <!-- Translators: Checkbox for including cold storage contents in colony wealth calculation; appears in
-       settings panel. -->
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Include cold storage in the colony wealth calculation</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <!-- Translators: Tooltip describing that enabling the checkbox adds cold‑stored items to wealth totals. -->
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Enable to include items kept in cold storage when the game calculates colony wealth.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <!-- Translators: Machine group manager window and contextual menus. Group means a named settings-sharing set.
        Device/machine is a physical building. Profile is a saved set of settings. Use concise labels. -->
@@ -1446,4 +1441,17 @@
   <!-- Translators: Generic waiting notice that items are being collected, no specific colonist or quantity
        specified. -->
   <RFE.Pickup.Wait.Unknown>Waiting for the items to be picked up.</RFE.Pickup.Wait.Unknown>
+  <!-- Translators: Checkbox in the mod options. Items on conveyor belts count as stock. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountBeltCargo>Count items on belts</RFE_CountBeltCargo>
+  <!-- Translators: Tooltip of "Count items on belts". "Bills that stop at a target amount" are vanilla
+       "Do until you have X" bills. The resource readout is the vanilla list in the top left corner. A machine
+       limit is the "Activate limit" option with "No zone". Reference: ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountBeltCargoTip>Bills that stop at a target amount count items on belts as stock. The resource readout and machine limits that count all items include them too. Bills that count a single storage area do not.</RFE_CountBeltCargoTip>
+  <!-- Translators: Checkbox in the mod options. The archive is the archival storage unit. Reference:
+       ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountArchive>Count archived items</RFE_CountArchive>
+  <!-- Translators: Tooltip of "Count archived items". "Bills with a target amount" are vanilla "Do until you have X"
+       bills. The resource readout is the vanilla list in the top left corner. Reference: ProjectRimFactory_ModSettings.cs. -->
+  <RFE_CountArchiveTip>Items in archival storage count as colony stock. The resource readout, bills with a target amount and machine limits that count all items include them. When this is off, only bills count them.</RFE_CountArchiveTip>
 </LanguageData>

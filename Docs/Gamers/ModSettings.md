@@ -9,11 +9,12 @@ Open **Options**, then **Mod options**, and choose RimFactory Evolved. Changes t
 | PRF Lite Mode | Disables machines and keeps logistics and storage |
 | Toggle the Advanced IO CanReach Patch | Lets colonists use stored items through an [advanced I/O port](Devices/Storage/Ports/PRF_IOPort_II.md) even when the way to the storage unit is blocked. It is off by default |
 | Fuzzy item search | Shows similar names when no item matches the search exactly |
-| Include cold storage in the colony wealth calculation | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as colony wealth |
 | Auto place cable with conveyor belt | Places a cable while you build surface belts |
+| Count items on belts | Counts items on [belts](Devices/Logistics/Conveyors/README.md) as stock in **Do until you have X** bills, in the resource list and in machine limits without a zone. Bills that count a single storage area ignore belts. It is on by default |
+| Count archived items | Counts items in the [archival storage unit](Devices/Storage/PRF_ColdStorageUnit_I.md) as stock in the resource list and in machine limits without a zone. **Do until you have X** bills count them in any case. It is on by default |
 | Device warnings | Chooses how each kind of problem is shown |
 
-More wealth makes raids stronger. Keep that in mind before you exclude or include archived items.
+Archived items always count as colony wealth, and more wealth makes raids stronger. No setting changes that.
 
 ## Options that need a restart
 
@@ -25,7 +26,7 @@ More wealth makes raids stronger. Keep that in mind before you exclude or includ
 | Disable audiovisual effects for recipes | Turns off sounds and small effects of recipes |
 | Override recipe range | Changes the recipe range of the [portable recipe database](Devices/Production/PRF_RecipeDatabase.md) and the assemblers |
 | Disable default storage settings | Lets new storage accept every item by default |
-| Keep items when deconstructing storage units | Drops the contents of a [digital](Devices/Storage/PRF_DigitalStorageUnit_I.md), [archival](Devices/Storage/PRF_ColdStorageUnit_I.md) or [refrigerated](Devices/Storage/PRFCoolDSU.md) storage unit instead of destroying them |
+| Unload storage units before deconstruction | Starts to put the contents on the ground as soon as you order to deconstruct or pack a [digital](Devices/Storage/PRF_DigitalStorageUnit_I.md), [archival](Devices/Storage/PRF_ColdStorageUnit_I.md) or [refrigerated](Devices/Storage/PRFCoolDSU.md) storage unit. Without it, the unit waits for [your choice](Devices/Storage/README.md#before-you-deconstruct-storage) |
 | Override DSU storage limit | Changes the number of stacks in a digital storage unit |
 | Disable infestation for T1/T2 miners | Stops the first two drills from attracting insects |
 | Miners can mine all ore types | Removes the ore limits of all drills |

@@ -32,7 +32,7 @@ public partial class ITab_Items : ITab
     public ITab_Items() => labelKey = "PRFItemsTab";
 
     private ILinkableStorageParent Target => SelThing is Building_StorageUnitIOBase port
-        ? port.BoundStorageUnit : SelThing as ILinkableStorageParent;
+        ? port.ReachableStorage : SelThing as ILinkableStorageParent;
 
     public override bool IsVisible => SelThing is Building_StorageUnitIOBase
         ? Target?.CanReceiveIO == true : Target != null;

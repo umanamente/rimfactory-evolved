@@ -39,13 +39,13 @@ namespace ProjectRimFactory.AutoMachineTool
             var target = zone.AllContainedThings
                 .Where(t => t.def.category == ThingCategory.Item)
                 .Where(t => !t.IsForbidden(Faction.OfPlayer) || TakeForbiddenItems)
-                .Where(t => settings.AllowedToAccept(t)).FirstOrDefault(t => !IsLimit(t) && pickupWait.Available(ref scan, t));
+                .Where(t => settings.AllowedToAccept(t))
+                .FirstOrDefault(t => !IsLimit(t) && Portion(t) > 0 && pickupWait.Available(ref scan, t));
 
             if (target is null || StockReservations.Busy(Map, target)) return null;
             harvestSource = target.Position;
-            if (takeSingleItems) return target.SplitOff(1);
             // SplitOff ensures any item-removal effects happen:
-            return target.SplitOff(target.stackCount);
+            return target.SplitOff(Portion(target));
         }
 
         protected override void ScheduleFinish(int ticks)

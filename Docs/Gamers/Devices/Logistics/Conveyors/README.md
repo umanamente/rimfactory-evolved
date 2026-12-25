@@ -8,6 +8,22 @@ Choose a belt and hold the left mouse button. Drag along the route. Go back over
 
 The arrow shows the direction of travel. A belt can lead into the side or back of another belt. Two belts facing each other cannot exchange items.
 
+### Walls and obstacles
+
+Keep dragging when a wall or a machine is in the way:
+
+- Inside a wall the line uses [wall belts](PRF_Conveyor_Wall_I.md).
+- Machines and other buildings are passed in a tunnel. The last free cell in front becomes the [entrance](PRF_Conveyor_Connector_To_UG.md) and the first free cell behind becomes the [exit](PRF_Conveyor_Connector_To_Floor.md).
+- If you stop on another belt, the line joins it. If you drag across it, the line goes under it.
+
+The tunnel is built only if you reach a free cell behind the obstacle. If you release the button earlier, the line ends in front of it.
+
+Natural rock has to be mined first. The line ends in front of it.
+
+A tunnel does not carry electricity. Connect the line behind it to the grid.
+
+### Power
+
 Surface belts carry electricity along the line. A conduit is needed only to connect the first section to the grid.
 
 ## The end of a line
@@ -15,6 +31,25 @@ Surface belts carry electricity along the line. A conduit is needed only to conn
 The last belt puts items into the cell in front of it. That cell may contain storage, a machine or an empty floor. If the receiver cannot accept a stack, the line waits. It continues on its own when space becomes free.
 
 Turn on **Holding belt** when a transfer arm or machine should take the item. The last section then keeps the stack instead of dropping it.
+
+## Collect items on a belt
+
+A belt can hold its stack until more items join it. Select one belt of the line and open **Batch**.
+
+| Mode | What it does |
+|---|---|
+| **Pass through** | Every stack moves on at once |
+| **Collect an amount** | Sends the stack when it has at least the chosen number of items |
+| **Fill a stack** | Sends the stack when it is full |
+
+While the belt collects, it shows the progress below the stack, for example 12 / 20. Zoom in to see it. The rest of the line waits behind it.
+
+An incomplete stack leaves early in two cases:
+
+- **Send anyway** is on and no new item arrived for the chosen time. This is on by default with 10 seconds.
+- A different item is waiting behind the belt. Different items cannot share a stack.
+
+If the item has smaller stacks than the chosen number, a full stack is enough. One collecting belt per line does the job. Turntables and tunnels cannot collect.
 
 ## Choose a belt
 
@@ -32,7 +67,7 @@ A stack gets smaller as it falls from a belt or a turntable into a crate. A stac
 
 ## Tunnels
 
-Place an [entrance](PRF_Conveyor_Connector_To_UG.md) where a surface belt goes down and an [exit](PRF_Conveyor_Connector_To_Floor.md) where it returns. **Connect tunnel** plans the sections between them. The underground overlay in the lower right corner shows all tunnels.
+Dragging a surface belt across an obstacle plans a tunnel for you. To choose the ends yourself, place an [entrance](PRF_Conveyor_Connector_To_UG.md) where a surface belt goes down and an [exit](PRF_Conveyor_Connector_To_Floor.md) where it returns. **Connect tunnel** plans the sections between them. The underground overlay in the lower right corner shows all tunnels.
 
 ## Join and sort
 

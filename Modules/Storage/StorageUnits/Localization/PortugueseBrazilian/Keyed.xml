@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Restaurar</RFE_DisplayReset>
   <RFE_DisplayCopied>Aparência do depósito copiada.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Cola as cores e os efeitos de um depósito do mesmo tipo. Os filtros e o conteúdo não mudam.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>ainda há {0} pilhas dentro</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Desmontagem em espera. {0} pilhas dentro.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Embalagem em espera. {0} pilhas dentro.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Esperar até esvaziar</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>Não aceita mais itens. As portas podem retirar o resto.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Esvaziar ao redor</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Coloca os itens no chão aos poucos.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Procurando espaços livres…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Cobre cerca de {0} espaços ao redor</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} sob um telhado</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} ao ar livre, podem se deteriorar</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Sem espaço para {0} pilhas. Elas ficam dentro.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Destruir o conteúdo</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Pede confirmação.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Destruir {0} pilhas? Não é possível desfazer.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Destruir tudo</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Depois o depósito é desmontado.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Depois o depósito é embalado.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Voltar</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Nada muda.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Cancelar a desmontagem</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Cancelar a embalagem</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Mantém o depósito e o conteúdo.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Esvaziando ao redor</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>Restam {0} pilhas</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Parar de esvaziar</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>O que já está fora continua lá.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Destruindo o conteúdo</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Parar de destruir</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>O que restou continua dentro.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Depósito não vazio: {0} pilhas</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Depósito sendo esvaziado: {0} pilhas</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Estes depósitos devem ser desmontados ou embalados, mas ainda têm itens dentro. Clique para escolher o que fazer com eles.</RFE_Clearing_AlertDesc>
 </LanguageData>

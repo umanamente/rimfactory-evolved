@@ -15,7 +15,7 @@ Sow and harvest a field without colonists and bring crops to storage.
 2. Create a growing zone inside its marked area and choose rice.
 3. Place the growzone puller at the edge. Its white cell must lie on the zone.
 4. Choose a belt as its output and allow rice.
-5. Turn on **Operation**.
+5. Open **Arm settings** and press **On**.
 6. Lead the belt to a freezer.
 
 ## Check the result

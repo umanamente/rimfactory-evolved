@@ -26,7 +26,8 @@
   <RFE_Belt_Clash>Поверніть цей відрізок. Стрічки зіткнуться лоб у лоб і не зможуть нічого передати одна одній.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Затисніть ліву кнопку на «+» і тягніть, щоб подовжити стрічку. Поверніться назад, щоб укоротити. Відпустіть, щоб розмістити проєкти; Esc — скасувати.</RFE_Belt_Drag>
   <RFE_Belt_Count>Відрізки стрічки ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Шлях перекрито. Поверніться до останньої вільної клітинки.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Шлях перекрито. Стрічка закінчиться тут.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Доведіть стрічку до вільної клітинки за перешкодою, інакше тунель не буде збудовано.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Скасувати прокладання</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Скасовує проєкти останнього прокладання: {0} (Ctrl+Z).</RFE_Belt_UndoTip>
 
@@ -68,4 +69,24 @@
   <RFE_Tunnel_LinkName>Розрив тунелю</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>З'єднати тунель</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Планує підземні відрізки, яких бракує, і повертає наявні в бік виходу. За потреби повертає також вхід або вихід.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Партія</RFE_Batch_Title>
+  <RFE_Batch_Tip>Виділені стрічки зберуть предмети в один стос і лише потім відправлять його далі. Зміни діють одразу.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Пропускати</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Набрати кількість</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Повний стос</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Кожен стос одразу їде далі.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Відправляти від {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Разом поїде щонайменше стільки предметів. Якщо предмет складається в менші стоси, поїде повний стос. Якщо за стрічкою чекає інший предмет, стос поїде одразу.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Відправляє повний стос, хоч якого він розміру.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Відправити, якщо {0} сек. нічого нового</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>У стрічок різні режими. Виберіть один для всіх {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Стоси проходять без зупинки.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Чекає на предмети.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Зібрано {0} з {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Зібрано {0} з {1}. Якщо нових немає, відправить через {2} сек.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Відправляє {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Тримає {0}. Далі немає місця.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Предмети триматимуть усі стрічки ({0}). Досить однієї на лінію.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Збирають зараз: {0} з {1}</RFE_Batch_SomeCollect>
 </LanguageData>

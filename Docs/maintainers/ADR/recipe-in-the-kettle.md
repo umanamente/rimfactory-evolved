@@ -1,5 +1,7 @@
 # What to put in the food processor’s kettle
 
+<!-- summary: What the food processor shows in its kettle: hops boiling into wort for beer, also when the power fails in the middle of an order. -->
+
 Before choosing a design for the food processor, we checked which recipes it could actually run. The industrial cooker and the larger auto-cookers already prepared meals. On a test map without extra cooking mods the food processor had just one recipe. It boiled hops to make wort.
 
 One order used 25 hops and produced five units of wort. We had to run it twice to supply the smallest batch in the [fermenting tank](fermenter-window.md). That gave us a complete process to illustrate. The processor turned 50 hops into ten units of wort, and the tank turned the wort into ten bottles of beer.

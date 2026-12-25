@@ -2,7 +2,7 @@
 
 ## Before changing files
 
-1. Read the task and check `git status --short`. Keep changes that you did not make.
+1. Read the task and check `git status --short`. Keep changes that you did not make. Start a new branch from the latest `develop`.
 2. Find the owning module with the [repository map](RepositoryMap.md).
 3. Read the implementation, its Defs and its tests. Look for an accepted [decision record](../maintainers/ADR/README.md).
 4. For a bug, reproduce it in a test or name the exact code path that causes it.
@@ -39,7 +39,8 @@ Game scenarios need Windows, RimWorld 1.7 and Harmony. If you cannot run them, s
 - Stage explicit paths. Review `git diff --cached --name-status` and the diff.
 - Use a Conventional Commit message in English, such as `fix(storage): keep reserved stacks in place`. Common types are `feat`, `fix`, `perf`, `refactor`, `docs`, `test`, `build` and `chore`.
 - Keep unrelated changes in separate commits.
-- Commit or push only when the task calls for it. Never rewrite shared history.
+- Commit or push only when the task calls for it. Rewrite shared history only in `develop` and only when the owner asks for it.
+- Open pull requests against `develop`, not `main`. See [branches and releases](../maintainers/Releases/README.md#branches).
 
 ## Report
 

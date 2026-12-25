@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Poistaa käytöstä työäänet ja tehosteet, kuten ruoanlaiton hiukkaset koneiden yläpuolella.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Poista varastojen oletussuodattimet käytöstä</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Laatikot ja muut varastorakennukset hyväksyvät oletuksena kaikki tavarat.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Säilytä tavarat varastoa purettaessa</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Kun tämä on päällä, digitaalisen, arkisto- tai jäähdytetyn varaston tavarat putoavat maahan, kun varasto puretaan. Muuten ne tuhoutuvat.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Tyhjennä varastot ennen purkamista</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Kun määräät digitaalisen, arkisto- tai jäähdytetyn varaston purettavaksi tai pakattavaksi, sen sisältö siirretään vähitellen ympärille. Kun asetus on pois päältä, varasto odottaa ja kysyy, mitä sisällölle tehdään.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Muuta digitaalisen varaston kapasiteettia</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Valitse ruutu, niin voit säätää kapasiteettia oikealla olevalla liukusäätimellä.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Muuta reseptien kantamaa</PRF.Settings.recipeDB.Label>
@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Teollisuusuuni toimii pelkällä sähköllä.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Poista luonnon hiiliesiintymät käytöstä</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Hiiltä ei enää synny uusille kartoille.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Laske arkistovarastot varallisuuteen</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Arkistovarastoissa olevat tavarat lasketaan yhdyskunnan varallisuuteen.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Koneryhmät</RFE_Group_Title>
   <RFE_Group_Type>Koneen tyyppi</RFE_Group_Type>
@@ -494,4 +492,8 @@
   <RFE.Pickup.Wait.Single>Odotetaan, että {0} hakee esineen.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Odotetaan, että {0} saa työnsä valmiiksi.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Odotetaan, että esineet haetaan.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Laske hihnoilla olevat esineet</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Tavoitemäärään pysähtyvät työtilaukset laskevat hihnoilla olevat esineet varastoon. Myös resurssiluettelo ja kaikki esineet laskevat koneiden rajat sisältävät ne. Vain yhden varaston laskevat työtilaukset eivät huomioi niitä.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Laske arkistoidut esineet</RFE_CountArchive>
+  <RFE_CountArchiveTip>Arkistovaraston esineet lasketaan yhdyskunnan varastoon. Resurssiluettelo, tavoitemäärälliset työtilaukset ja kaikki esineet laskevat koneiden rajat sisältävät ne. Kun asetus on pois päältä, vain työtilaukset laskevat ne.</RFE_CountArchiveTip>
 </LanguageData>

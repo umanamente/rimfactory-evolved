@@ -1,5 +1,7 @@
 # From Thornsworth’s Pegasus to five sculptures and three steles
 
+<!-- summary: The memorial to Thornsworth, an artist and developer of the earlier mod: five sculptures that the art machine can print and three steles that anyone can build. -->
+
 The art machine in Project RimFactory Revived had a sculpture of its own. We found the drawing, its title and the dedication in the mod. We then tried to get the machine to produce it.
 
 We ran 2,500 large sculpture orders through the production code, skipping the time it took to work on each piece. Fifty came out as Masterworks. None of them showed the Pegasus.

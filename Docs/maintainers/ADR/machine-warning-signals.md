@@ -1,5 +1,7 @@
 # Setting the warning lights on production machines
 
+<!-- summary: The pulsing lights on production machines: which symbol means missing ingredients, which means a full output, and how to turn one off. -->
+
 After we removed some of the text above the machines, it became difficult to tell why an assembler had stopped. It could be waiting for ingredients, or it could have a finished product that it was unable to put down. The first case called for a delivery. In the second, we needed to clear a space at the output.
 
 We drew a separate symbol for each condition. Our first tests used a small sign above the machine. That gave us room for the symbol, but in a row of machines the sign could cover part of the building behind it. We compared moving the sign inside the building with placing it across the top edge.

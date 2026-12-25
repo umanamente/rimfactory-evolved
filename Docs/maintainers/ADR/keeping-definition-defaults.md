@@ -1,5 +1,7 @@
 # Why two settings produced the same key
 
+<!-- summary: How a mix-up of saved default values was found when switching between the full factory and Lite mode. For programmers. -->
+
 When we switched from the full factory to Lite mode, the game changed the costs of sixteen definitions in our test. Switching back meant putting the original lists of ingredients back. The settings code also needed to remember research requirements and the facilities each project used.
 
 The class that kept these values was called `DefChangeTracker`. We had decided to replace it during the [licence review](checking-the-licenses.md). Before changing it we wrote five tests against the existing assembly. Three passed. The other two failed with names short enough to check by hand.

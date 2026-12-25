@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>把連接埠連接到儲存單元，選擇存入倉庫或從倉庫取出，然後按需設定物品篩選和輸出上限。</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>用法與 I/O 連接埠相同。\n與 RimFridge 搭配時可能表現異常。如果連接埠不工作，請檢查設定，並在輸入和輸出模式之間切換。可能需要多試幾次。</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>用法與 I/O 連接埠相同。\n通電時會冷藏其格子上的物品。</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>輸出設定……</PRFIOOutputSettings>
   <PRFIOMode>I/O 模式</PRFIOMode>
   <PRFIOInput>輸入</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>推送器</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>冷藏連接埠</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>正在等待倉庫建成</RFE_Ports_Waiting>
+  <RFE_Ports_Far>倉庫太遠，連接埠無法連接到它。</RFE_Ports_Far>
+  <RFE_Ports_FarShort>倉庫太遠</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>連接埠會在建成後連接</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>按需</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>殖民者存放和機器取用</RFE_Ports_Smart>

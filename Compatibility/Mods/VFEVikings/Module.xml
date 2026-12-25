@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module Schema="1" Id="Compat.Mods.VFEVikings">
-  <Load Version="v1.7" Ordinal="17" Folder="Compatibility/VFEVikings" IfModActive="OskarPotocki.VFE.Vikings" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
+  <Load Version="v1.7" Ordinal="16" Folder="Compatibility/VFEVikings" IfModActive="OskarPotocki.VFE.Vikings" IfModNotActive="spdskatr.projectrimfactory,zymex.prf.lite" />
 </Module>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Linkitä portti varastoon, valitse "Varastoon" tai "Varastosta" ja aseta tarvittaessa lähdön suodattimet ja rajat.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nYhteistyö RimFridgen kanssa oikuttelee joskus. Jos portti ei toimi, tarkista asetukset ja vaihda kerran tulosta lähtöön ja takaisin.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Toimii kuten tulo-/lähtöportti.\nPitää ruudussaan olevan tavaran kylmänä, kun sähköä on.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Lähtöasetukset…</PRFIOOutputSettings>
   <PRFIOMode>Tulo-/lähtötila</PRFIOMode>
   <PRFIOInput>Tulo</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Työntöportti</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Jäähdytetty portti</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Odottaa varaston valmistumista</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Varasto on liian kaukana. Portti ei ulotu siihen.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Varasto on liian kaukana</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Portit linkitetään rakentamisen jälkeen</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Tarpeen mukaan</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Yhdyskuntalaisten toimitukset ja koneiden pääsy</RFE_Ports_Smart>

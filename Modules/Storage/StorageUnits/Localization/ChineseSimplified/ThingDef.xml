@@ -6,6 +6,9 @@
   <PRF_DigitalStorageUnit_I.description>可存放 {capacity} 堆，每堆耗电 {powerPerStack} 瓦。容量可以在模组设置中更改。断电时已存物品是安全的。</PRF_DigitalStorageUnit_I.description>
 
 
+  <PRFCoolDSU.label>冷藏数字存储单元</PRFCoolDSU.label>
+  <PRFCoolDSU.description>用于存放食物的冷藏数字存储单元。最多可存放 {capacity} 堆，每堆耗电 {powerPerStack} 瓦。断电时已存物品仍留在单元内，但会慢慢升温。</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>归档存储单元</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>最多可存放 {capacity} 堆，每堆耗电 {powerPerStack} 瓦。断电时已存物品是安全的。殖民者通过 I/O 端口存取归档中的物品。</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>I/O 推送器</PRF_IOPPusher_I.label>

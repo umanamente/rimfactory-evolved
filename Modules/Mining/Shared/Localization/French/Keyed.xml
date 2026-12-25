@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_BillTypeMiner_I_HelpText>La foreuse à plasma de niveau 3 extrait précisément les ressources voulues. Choisissez-les dans l'onglet « Tâches ». Elle ne provoque pas d'infestation.</PRF_BillTypeMiner_I_HelpText></LanguageData>
+  <PRF_BillTypeMiner_I_HelpText>La foreuse à plasma de niveau 3 extrait précisément les ressources voulues. Choisissez-les dans l'onglet « Tâches ». Elle ne provoque pas d'infestation.</PRF_BillTypeMiner_I_HelpText>
+  <RFE_DrillHaulChunks>Transporter les blocs</RFE_DrillHaulChunks>
+  <RFE_DrillHaulChunksDesc>Marque les nouveaux blocs extraits par cette foreuse pour le transport, comme l'ordre « Transporter ». Les colons les portent vers un stockage qui accepte les blocs. Ceux qui sont déjà au sol ne sont pas marqués.</RFE_DrillHaulChunksDesc>
+</LanguageData>

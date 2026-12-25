@@ -25,11 +25,11 @@ See the [device catalog](../../README.md) for size, cost and power.
 ## Configuration
 
 - **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital storage.
+- **Links** connects a compatible wagon to digital or archival storage.
 - **Drones** controls installed construction drones.
 - **Upgrades** queues modules.
 
-Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Automatic dispatch** lets the caravan choose sites by itself. **Links** supplies it from digital storage.
+Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Automatic dispatch** lets the caravan choose sites by itself. **Links** supplies it from digital or archival storage.
 
 ## Example
 

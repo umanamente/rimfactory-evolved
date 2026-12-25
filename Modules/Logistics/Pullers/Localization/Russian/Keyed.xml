@@ -18,20 +18,34 @@
   <PRF_SimplePuller_II_Wall_HelpText>Поворотная рука Mk.II, встроенная в стену.</PRF_SimplePuller_II_Wall_HelpText>
   <PRF_SimplePuller_II_Side_HelpText>Поворачивает поток предметов на 90 градусов. В остальном работает как обычная рука. Белая клетка — приём, жёлтая — выгрузка. После установки можно изменить направление.</PRF_SimplePuller_II_Side_HelpText>
   <PRF_PlaceWorker_GrowZonePuller>Клетка приёма должна примыкать к зоне выращивания.</PRF_PlaceWorker_GrowZonePuller>
-  <RFE_Extraction_Title>Извлечение</RFE_Extraction_Title>
-  <RFE_Extraction_Tip>Открыть настройки извлечения. Выберите, забирать ли предметы, сколько брать за раз и брать ли запрещённые. Изменения сразу применяются к выделенным рукам.</RFE_Extraction_Tip>
-  <RFE_Extraction_Work>Работа</RFE_Extraction_Work>
-  <RFE_Extraction_Portion>За один раз</RFE_Extraction_Portion>
-  <RFE_Extraction_Forbidden>Запрещённые</RFE_Extraction_Forbidden>
-  <RFE_Extraction_Off>Выкл.</RFE_Extraction_Off>
-  <RFE_Extraction_On>Вкл.</RFE_Extraction_On>
-  <RFE_Extraction_Single>1 предмет</RFE_Extraction_Single>
-  <RFE_Extraction_Stack>Вся стопка</RFE_Extraction_Stack>
-  <RFE_Extraction_Skip>Пропускать</RFE_Extraction_Skip>
-  <RFE_Extraction_Take>Забирать</RFE_Extraction_Take>
-  <RFE_Extraction_Mixed>Разные</RFE_Extraction_Mixed>
-  <RFE_Extraction_MixedWork>{0} из {1} вкл.</RFE_Extraction_MixedWork>
-  <RFE_Extraction_Unforbid>При выдаче запрет с предметов снимается.</RFE_Extraction_Unforbid>
+  <RFE_ArmSettings_Title>Настройки руки</RFE_ArmSettings_Title>
+  <RFE_ArmSettings_Tip>Выберите работу для выделенных рук: переносить всё, держать запас на выходе или переносить партиями. Здесь же руки включаются и выключаются. Изменения действуют сразу.</RFE_ArmSettings_Tip>
+  <RFE_ArmSettings_Off>Выкл.</RFE_ArmSettings_Off>
+  <RFE_ArmSettings_On>Вкл.</RFE_ArmSettings_On>
+  <RFE_ArmSettings_Everything>Переносить всё</RFE_ArmSettings_Everything>
+  <RFE_ArmSettings_Keep>Держать запас</RFE_ArmSettings_Keep>
+  <RFE_ArmSettings_Batches>Партиями</RFE_ArmSettings_Batches>
+  <RFE_ArmSettings_EverythingNote>Забирает целые стопки, пока на выходе есть место.</RFE_ArmSettings_EverythingNote>
+  <RFE_ArmSettings_KeepText>Держать на выходе по {0} каждого предмета</RFE_ArmSettings_KeepText>
+  <RFE_ArmSettings_ExactText>Переносить ровно по {0} за раз</RFE_ArmSettings_ExactText>
+  <RFE_ArmSettings_UpToText>Переносить до {0} за раз</RFE_ArmSettings_UpToText>
+  <RFE_ArmSettings_Smaller>И стопки меньше</RFE_ArmSettings_Smaller>
+  <RFE_ArmSettings_KeepTip>Каждый вид предметов рука считает отдельно. Если ей разрешено заполнять весь склад, она считает весь склад.</RFE_ArmSettings_KeepTip>
+  <RFE_ArmSettings_BatchesTip>Рука ждёт, пока стопка станет достаточно большой. Если предмет складывается в стопки меньшего размера, хватит полной стопки.</RFE_ArmSettings_BatchesTip>
+  <RFE_ArmSettings_Mixed>У рук разная работа. Выберите одну, и её получат все {0}.</RFE_ArmSettings_Mixed>
+  <RFE_ArmSettings_Forbidden>Брать запрещённые предметы</RFE_ArmSettings_Forbidden>
+  <RFE_ArmSettings_Unforbid>Запрет с них снимается.</RFE_ArmSettings_Unforbid>
+  <RFE_ArmSettings_SomeOn>Включено {0} из {1}</RFE_ArmSettings_SomeOn>
+  <RFE_ArmSettings_New>Выключена. Задайте маршрут и фильтр, затем включите.</RFE_ArmSettings_New>
+  <RFE_ArmSettings_Idle>Выключена. Рука ничего не берёт.</RFE_ArmSettings_Idle>
+  <RFE_ArmSettings_NoPower>Нет питания.</RFE_ArmSettings_NoPower>
+  <RFE_ArmSettings_NoFilter>Фильтр пуст. Выберите, что брать.</RFE_ArmSettings_NoFilter>
+  <RFE_ArmSettings_Blocked>Держит {0}. На выходе нет места.</RFE_ArmSettings_Blocked>
+  <RFE_ArmSettings_Moving>Несёт на выход {0}.</RFE_ArmSettings_Moving>
+  <RFE_ArmSettings_Waiting>Ждёт предметы.</RFE_ArmSettings_Waiting>
+  <RFE_ArmSettings_WaitingStack>Ждёт стопку от {0} шт.</RFE_ArmSettings_WaitingStack>
+  <RFE_ArmSettings_Stocked>Запас есть: {0} из {1} на выходе.</RFE_ArmSettings_Stocked>
+  <RFE_ArmSettings_Refill>{0} из {1} на выходе. Возьмёт ещё {2}.</RFE_ArmSettings_Refill>
 
   <RFE_Route_Title>Маршрут</RFE_Route_Title>
   <RFE_Route_MixedTitle>Руки</RFE_Route_MixedTitle>

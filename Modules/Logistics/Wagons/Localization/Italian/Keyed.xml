@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Carica nel vano di carico un modulo drone non riservato per sostituire un drone perso.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Rifornimento in rete</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Rifornisce dai depositi collegati</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>Il deposito d'archivio fornisce soltanto. Non riprende nulla.</RFE_WagonSupplyOnly>
 </LanguageData>

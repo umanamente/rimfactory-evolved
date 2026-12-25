@@ -11,6 +11,7 @@
   <SetPaperclipProductionPerSecond_Desc>초당 생산하는 EMC의 양을 바꿉니다.</SetPaperclipProductionPerSecond_Desc>
   <PRFPaperclipDuplicatorTab>복제기</PRFPaperclipDuplicatorTab>
   <PaperclipsInDuplicator>복제기 내 EMC: {0}</PaperclipsInDuplicator>
+  <RFE_Duplicator_Far>저장고가 너무 멀리 있습니다. 복제기가 연결할 수 없습니다.</RFE_Duplicator_Far>
   <PRFNotEnoughPaperclips>EMC가 부족합니다.</PRFNotEnoughPaperclips>
   <SuccessfullyDepositedPaperclips>{0} EMC를 넣었습니다.</SuccessfullyDepositedPaperclips>
   <SuccessfullyWithdrawnPaperclips>{0} EMC를 꺼냈습니다.</SuccessfullyWithdrawnPaperclips></LanguageData>

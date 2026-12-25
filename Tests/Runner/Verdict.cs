@@ -9,13 +9,35 @@ namespace RimFactory.MachineTests;
 
 internal static class Verdict
 {
+    public const int Timing = 5, Gravship = 6, ClearingTiming = 10;
+
     public static readonly Dictionary<int, (string Name, int Checks, int Ticks)> Cases = new()
     {
         [938] = ("S.A.L. stonecutting", 10, 6500),
         [953] = ("Recipe import in both build orders", 20, 13200),
         [935] = ("Auger fuel consumption", 8, 83250),
+        [215] = ("Drill chunks marked for hauling", 12, 120),
+        [183] = ("Belts drawn through walls and under obstacles", 10, 1500),
+        [729] = ("Belt cargo in bills with a target count", 16, 816),
+        [464] = ("Slaughterhouse with colony rules", 14, 1800),
+        [740] = ("Batches of transfer arms and belts", 24, 9600),
+        [890] = ("Deep drill taken away from a S.A.L. miner", 54, 81000),
+        [895] = ("Refrigerated storage without a fridge mod", 28, 123000),
         // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
-        [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431)
+        [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431),
+        // The archival storage unit. Not a reported issue either.
+        [2] = ("Archive: delivery, capacity, trade and bills", 40, 1260),
+        [3] = ("Ports and a storage unit on different maps", 97, 1980),
+        [4] = ("Archive: contents live as in any container", 51, 17390),
+        [7] = ("Archive in the colony stock", 38, 0),
+        [8] = ("Construction wagons supplied by the archive", 20, 16820),
+        [9] = ("Storage units: taking one apart with contents", 85, 23861),
+        [11] = ("Drones whose job came from a removed mod", 18, 6000),
+        // Only on request: it measures and has nothing to compare with.
+        [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720),
+        // Only on request: it needs the Odyssey expansion.
+        [Gravship] = ("Storage units and ports on a gravship", 30, 640),
+        [ClearingTiming] = ("Storage units: timing of a removal with 10,000 stacks", 9, 8350)
     };
 
     public static GameResult Read(string profile, RunRequest request, int pid)

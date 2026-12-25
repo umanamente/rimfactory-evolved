@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Deaktiviert Arbeitsgeräusche und Effekte wie die Essenspartikel über den Maschinen.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Standardfilter für Lager deaktivieren</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Kisten und andere Lagergebäude nehmen standardmäßig alle Gegenstände an.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Gegenstände beim Abbau von Lagern behalten</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Wenn aktiviert, fallen die gelagerten Gegenstände beim Abbau eines Digital-, Archiv- oder gekühlten Lagers auf den Boden. Standardmäßig werden sie zerstört.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Lager vor dem Abbau ausräumen</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Wenn ein Digital-, Archiv- oder gekühltes Lager abgebaut oder verpackt werden soll, wird sein Inhalt nach und nach rundherum abgelegt. Ist die Option aus, wartet das Lager und fragt, was damit geschehen soll.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Kapazität des Digitallagers ändern</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Aktivieren, um die Kapazität mit dem Schieberegler rechts festzulegen.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Rezeptreichweite ändern</PRF.Settings.recipeDB.Label>
@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Der Industrieofen läuft allein mit Strom.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Natürliche Kohlevorkommen deaktivieren</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Auf neuen Karten entsteht keine Kohle mehr.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Archivlager beim Kolonievermögen berücksichtigen</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Gegenstände in Archivlagern zählen zum Vermögen der Kolonie.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Maschinengruppen</RFE_Group_Title>
   <RFE_Group_Type>Maschinentyp</RFE_Group_Type>
@@ -494,4 +492,8 @@
   <RFE.Pickup.Wait.Single>Wartet, bis {0} den Gegenstand abgeholt hat.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Wartet, bis {0} fertig ist.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Wartet, bis die Gegenstände abgeholt sind.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Gegenstände auf Förderbändern mitzählen</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Aufträge, die bei einer Zielmenge anhalten, zählen Gegenstände auf Förderbändern zum Vorrat. Auch die Ressourcenliste und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Aufträge, die nur ein Lager zählen, berücksichtigen sie nicht.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Gegenstände im Archivlager mitzählen</RFE_CountArchive>
+  <RFE_CountArchiveTip>Gegenstände im Archivlager zählen zum Vorrat der Kolonie. Die Ressourcenliste, Aufträge mit einer Zielmenge und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Ist die Option aus, zählen nur Aufträge sie mit.</RFE_CountArchiveTip>
 </LanguageData>

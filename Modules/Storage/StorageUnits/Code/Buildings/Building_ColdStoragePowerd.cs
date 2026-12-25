@@ -1,7 +1,6 @@
 using ProjectRimFactory.Storage.Editables;
 using RimWorld;
 using System.Collections.Generic;
-using System.Linq;
 using Verse;
 
 namespace ProjectRimFactory.Storage
@@ -13,9 +12,9 @@ namespace ProjectRimFactory.Storage
 
         public override bool Powered => compPowerTrader?.PowerOn ?? false;
 
-        protected override bool CanStoreMoreItems => (Powered) && Spawned &&
-                                                     (ModExtensionCrate == null || StoredItemsCount < MaxNumberItemsInternal);
         public override bool CanReceiveIO => base.CanReceiveIO && Powered && Spawned;
+
+        public override bool HaulDestinationEnabled => base.HaulDestinationEnabled && pawnAccess;
 
         private bool pawnAccess = true;
         internal bool? PortPanelAccess
@@ -45,7 +44,6 @@ namespace ProjectRimFactory.Storage
             {
                 UpdatePowerConsumption();
             }
-            // Verse.Thing.DoTick ticks the contents through IThingHolder after this method.
         }
 
         public override void PostMapInit()
@@ -73,18 +71,6 @@ namespace ProjectRimFactory.Storage
             {
                 yield return new UI.PawnAccessCommand(() => pawnAccess, () => pawnAccess = !pawnAccess);
             }
-        }
-
-        public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
-        {
-            if (mode == DestroyMode.Deconstruct)
-            {
-                if (def.GetModExtension<DefModExtension_Crate>()?.destroyContainsItems ?? false)
-                {
-                    StoredItems.Where(t => !t.Destroyed).ToList().ForEach(x => x.Destroy());
-                }
-            }
-            base.DeSpawn(mode);
         }
 
         protected virtual IEnumerable<FloatMenuOption> DebugActions()

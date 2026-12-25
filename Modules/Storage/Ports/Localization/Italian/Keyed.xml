@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Collega la porta a un'unità di deposito, scegli «Al deposito» o «Dal deposito» e, se serve, imposta filtri e limiti di uscita.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funziona come una porta I/O.\nL'intesa con RimFridge a volte è capricciosa. Se la porta non lavora, controlla le impostazioni e passa una volta da ingresso a uscita e viceversa.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funziona come una porta I/O.\nTiene al freddo l'oggetto sulla sua casella finché è alimentata.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Impostazioni di uscita…</PRFIOOutputSettings>
   <PRFIOMode>Modalità I/O</PRFIOMode>
   <PRFIOInput>Ingresso</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Spintore</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Porta refrigerata</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>In attesa che il deposito venga costruito</RFE_Ports_Waiting>
+  <RFE_Ports_Far>Il deposito è troppo lontano. La porta non può raggiungerlo.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>Il deposito è troppo lontano</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>Le porte verranno collegate dopo la costruzione</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Su richiesta</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Consegne dei coloni e accesso delle macchine</RFE_Ports_Smart>

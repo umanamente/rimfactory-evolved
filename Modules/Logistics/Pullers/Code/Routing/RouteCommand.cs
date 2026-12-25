@@ -59,7 +59,7 @@ internal sealed class RouteCommand : Command
             .Select(ArmTarget.For).Where(a => a != null)
             .OrderByDescending(a => a.Owner.Position.z).ThenBy(a => a.Owner.Position.x).ToList();
         if (!list.Any(a => a.Owner == owner)) return;
-        Find.WindowStack.WindowOfType<ExtractionWindow>()?.Close(false);
+        Find.WindowStack.WindowOfType<ArmSettingsWindow>()?.Close(false);
         base.ProcessInput(ev);
         Find.WindowStack.Add(new RouteWindow(list, anchor));
     }

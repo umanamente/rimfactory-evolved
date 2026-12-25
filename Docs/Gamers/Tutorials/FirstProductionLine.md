@@ -16,7 +16,7 @@ Connect a furnace to storage so that steel leaves the workshop by itself.
 3. Choose a free yellow output cell with **Output**.
 4. Place the arm with its input on that cell and its output on the first belt.
 5. Lead the belt to a stockpile that allows steel.
-6. Allow steel on the arm and turn on **Operation** in **Extraction**.
+6. Allow steel on the arm. Open **Arm settings** and press **On**.
 
 ## Check the result
 

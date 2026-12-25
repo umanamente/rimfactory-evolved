@@ -1,5 +1,7 @@
 # Pricing construction wagons and their upgrades
 
+<!-- summary: What construction wagons and their upgrades cost, and why upgrades are a good use for a rich colony's surplus. -->
+
 We wanted a colony to be able to build its first construction wagon while hauling materials by hand was still a significant part of the work. A basic wagon can take supplies to a building site without any upgrades. We set the cost of the first standard wagon at **100 steel and two components**.
 
 Later in the game, a colony can accumulate tens of thousands of units of steel and several hundred thousand silver. By then it may have very few construction projects left that need those quantities. We wanted players to have a practical use for the surplus, either by expanding the fleet or by improving a wagon they already used.

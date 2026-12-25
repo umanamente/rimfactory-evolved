@@ -94,8 +94,12 @@ public sealed partial class MachineTests
 
         private void Refrigerate()
         {
+            // Revived has no such port, so a map that it saved arrives without one. A lost port on a ship map is an error.
+            if (probe.loaded && !Has(Odyssey) && P(12, 10).GetThingList(Map).All(t => t.def.defName != "PRF_IOPort_IFridge")) return;
             var port = Building<Building>("PRF_IOPort_IFridge", 12, 10);
-            Check(port.AllComps.Any(c => c.GetType().Namespace == "RimFridge"), "RimFridge component on port");
+            // Exactly one side cools, so a fridge mod and our own cooler never work against each other.
+            bool theirs = port.AllComps.Any(c => c.GetType().Namespace == "RimFridge"), ours = port.AllComps.Any(c => c is CompTempControl);
+            Check(theirs == Has(Fridge) && ours != theirs, $"Cooler of the port: RimFridge={theirs}, own={ours}");
             Thing Meal(IntVec3 pos) => probe.loaded ? pos.GetThingList(Map).Single(t => t.def.defName == "MealSimple") :
                 Item("MealSimple", 1, pos);
             cold = Meal(port.Position);
@@ -141,13 +145,14 @@ public sealed partial class MachineTests
                 Cargo();
                 var ship = GravshipUtility.GenerateGravship(engine);
                 Require(!store.Spawned && ship.Things.Contains(store), "DSU aboard");
-                GravshipPlacementUtility.PlaceGravshipInMap(ship, P(14, 15), Map, out var spawned);
+                // The ship crushes what stands under it. This place is free of the ports at z=10.
+                GravshipPlacementUtility.PlaceGravshipInMap(ship, P(14, 18), Map, out var spawned);
                 foreach (var t in spawned.Where(t => t != null && !t.Destroyed)) t.PostSwapMap();
                 Current.Game.Gravship = null;
             }
             expected["Gold"] = 8;
             expected["Silver"] = 13;
-            Require(store.Spawned && store.Position == P(18, 15), "DSU at landing site " + store.Position);
+            Require(store.Spawned && store.Position == P(18, 18), "DSU at landing site " + store.Position);
             Cargo();
         }
 

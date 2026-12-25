@@ -238,4 +238,7 @@
   <!-- Translators: Tooltip text for the durability bar of an item, showing hit points over maximum. Reference:
        StockActions.cs. -->
   <RFE_Stock_Durability>Hit points</RFE_Stock_Durability>
+  <!-- Translators: Second tooltip of an item in the vanilla resource list. {0} is the number of units inside archival
+       storage units. They are part of the number in the list. A port is the I/O port. Reference: ArchiveStockPatches.cs. -->
+  <RFE_InArchive>In archival storage: {0}. Colonists cannot use these items until a port hands them out.</RFE_InArchive>
 </LanguageData>

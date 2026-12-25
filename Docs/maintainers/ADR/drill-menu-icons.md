@@ -1,5 +1,7 @@
 # Choosing icons for the drill menu
 
+<!-- summary: The construction menu shows whole drills on the main button and only their tools in the list, so that the four models are easy to tell apart. -->
+
 The construction menu shows each drill at two sizes. The main button has room for a picture of the building. In the dropdown, the same picture has to fit beside a single line of text.
 
 We initially used a reduced image of each drill in both places. The four models have a similar frame around a circular opening. At the size of the dropdown icons, we could still see the frame, but it was difficult to tell which tool was inside it. The two pulse drills were particularly easy to confuse.

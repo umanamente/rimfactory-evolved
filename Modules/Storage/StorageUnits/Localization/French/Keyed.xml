@@ -29,4 +29,37 @@
   <RFE_DisplayReset>Réinitialiser</RFE_DisplayReset>
   <RFE_DisplayCopied>Apparence du stockage copiée.</RFE_DisplayCopied>
   <RFE_DisplayPasteTip>Colle les couleurs et les effets d'un stockage du même type. Les filtres et le contenu ne changent pas.</RFE_DisplayPasteTip>
+  <RFE_Clearing_NotEmpty>il reste {0} piles à l'intérieur</RFE_Clearing_NotEmpty>
+  <RFE_Clearing_Hold>Démontage en attente. {0} piles à l'intérieur.</RFE_Clearing_Hold>
+  <RFE_Clearing_HoldPack>Emballage en attente. {0} piles à l'intérieur.</RFE_Clearing_HoldPack>
+  <RFE_Clearing_Wait>Attendre qu'il soit vide</RFE_Clearing_Wait>
+  <RFE_Clearing_WaitDesc>N'accepte plus rien. Les ports peuvent sortir le reste.</RFE_Clearing_WaitDesc>
+  <RFE_Clearing_Unload>Vider autour</RFE_Clearing_Unload>
+  <RFE_Clearing_UnloadDesc>Pose les objets au sol peu à peu.</RFE_Clearing_UnloadDesc>
+  <RFE_Clearing_Searching>Recherche de cases libres…</RFE_Clearing_Searching>
+  <RFE_Clearing_Radius>Couvre environ {0} cases autour</RFE_Clearing_Radius>
+  <RFE_Clearing_Roofed>{0} sous un toit</RFE_Clearing_Roofed>
+  <RFE_Clearing_Outdoors>{0} en plein air, peuvent se dégrader</RFE_Clearing_Outdoors>
+  <RFE_Clearing_NoRoom>Pas de place pour {0} piles. Elles restent à l'intérieur.</RFE_Clearing_NoRoom>
+  <RFE_Clearing_Destroy>Détruire le contenu</RFE_Clearing_Destroy>
+  <RFE_Clearing_DestroyDesc>Demande une confirmation.</RFE_Clearing_DestroyDesc>
+  <RFE_Clearing_DestroyAsk>Détruire {0} piles ? C'est irréversible.</RFE_Clearing_DestroyAsk>
+  <RFE_Clearing_DestroyYes>Tout détruire</RFE_Clearing_DestroyYes>
+  <RFE_Clearing_DestroyYesDesc>Le stockage sera ensuite démonté.</RFE_Clearing_DestroyYesDesc>
+  <RFE_Clearing_DestroyYesDescPack>Le stockage sera ensuite emballé.</RFE_Clearing_DestroyYesDescPack>
+  <RFE_Clearing_Back>Retour</RFE_Clearing_Back>
+  <RFE_Clearing_BackDesc>Rien ne change.</RFE_Clearing_BackDesc>
+  <RFE_Clearing_Cancel>Annuler le démontage</RFE_Clearing_Cancel>
+  <RFE_Clearing_CancelPack>Annuler l'emballage</RFE_Clearing_CancelPack>
+  <RFE_Clearing_CancelDesc>Garde le stockage et son contenu.</RFE_Clearing_CancelDesc>
+  <RFE_Clearing_Unloading>Vidage en cours</RFE_Clearing_Unloading>
+  <RFE_Clearing_Left>{0} piles restantes</RFE_Clearing_Left>
+  <RFE_Clearing_Stop>Arrêter le vidage</RFE_Clearing_Stop>
+  <RFE_Clearing_StopDesc>Les objets déjà sortis restent dehors.</RFE_Clearing_StopDesc>
+  <RFE_Clearing_Destroying>Destruction du contenu</RFE_Clearing_Destroying>
+  <RFE_Clearing_StopDestroy>Arrêter la destruction</RFE_Clearing_StopDestroy>
+  <RFE_Clearing_StopDestroyDesc>Les objets restants sont conservés.</RFE_Clearing_StopDestroyDesc>
+  <RFE_Clearing_Alert>Stockage non vide : {0} piles</RFE_Clearing_Alert>
+  <RFE_Clearing_AlertUnload>Stockage en cours de vidage : {0} piles</RFE_Clearing_AlertUnload>
+  <RFE_Clearing_AlertDesc>Ces stockages doivent être démontés ou emballés, mais ils contiennent encore des objets. Cliquez pour choisir quoi en faire.</RFE_Clearing_AlertDesc>
 </LanguageData>

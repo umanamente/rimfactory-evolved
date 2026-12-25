@@ -169,8 +169,8 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Вимикає звуки роботи й ефекти, як-от частинки готування над машинами.</PRF.Settings.TurnOffDoEffect.Desc>
   <PRF.Settings.TurnOffStorageDefault.Label>Вимкнути типові фільтри сховищ</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Ящики й інші сховища типово приймають усі предмети.</PRF.Settings.TurnOffStorageDefault.Desc>
-  <PRF.Settings.TurnOffDsuDestroy.Label>Зберігати предмети під час розбирання сховищ</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Якщо ввімкнено, під час розбирання цифрового, архівного чи охолоджуваного сховища предмети випадають на підлогу. Інакше вони знищуються.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Звільняти сховища перед розбиранням</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Якщо наказати розібрати чи запакувати цифрове, архівне або охолоджуване сховище, предмети з нього поступово викладуть навколо. Якщо вимкнути, сховище зачекає й запитає, що з ними робити.</PRF.Settings.TurnOffDsuDestroy.Desc>
   <PRF.Settings.DsuLimit.Label>Змінити місткість цифрового сховища</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Позначте, щоб задати місткість повзунком праворуч.</PRF.Settings.DsuLimit.Desc>
   <PRF.Settings.recipeDB.Label>Змінити радіус рецептів</PRF.Settings.recipeDB.Label>
@@ -185,8 +185,6 @@
   <PRF.Settings.TurnOffFurnacefuel.Desc>Промислова піч працює лише на електриці.</PRF.Settings.TurnOffFurnacefuel.Desc>
   <PRF.Settings.TurnOffCoalGen.Label>Вимкнути природні поклади вугілля</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Вугілля більше не з'являється на нових картах.</PRF.Settings.TurnOffCoalGen.Desc>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Враховувати архіви предметів у багатстві</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Предмети в архівах предметів враховуються в багатстві колонії.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Групи машин</RFE_Group_Title>
   <RFE_Group_Type>Тип машини</RFE_Group_Type>
@@ -494,4 +492,8 @@
   <RFE.Pickup.Wait.Single>{0} має взяти предмет. Очікування.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>{0} ще користується предметом. Очікування.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Очікування, доки предмети заберуть.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Враховувати предмети на стрічках</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>Замовлення, які зупиняються за потрібної кількості, вважають предмети на стрічках частиною запасу. Вони також входять до списку ресурсів і до лімітів машин, які рахують усі предмети. Замовлення, які рахують лише один склад, їх не враховують.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Враховувати предмети в архіві</RFE_CountArchive>
+  <RFE_CountArchiveTip>Предмети в архівному сховищі входять до запасів поселення. Їх враховують список ресурсів, замовлення з потрібною кількістю та ліміти машин, які рахують усі предмети. Якщо вимкнути, їх враховуватимуть лише замовлення.</RFE_CountArchiveTip>
 </LanguageData>

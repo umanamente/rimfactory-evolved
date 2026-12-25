@@ -1,5 +1,7 @@
 # What a discovery letter should remember
 
+<!-- summary: The letter about a found memorial sculpture and the Collection gallery that shows which ones are still missing. -->
+
 We used a gold Pegasus as the third discovery in a collection of five. The machine had packed it for delivery. The player could get a letter about a Legendary work before seeing the sculpture itself on the map.
 
 We wanted the letter to show what had just been made, how many pieces were left and the story that went with the Pegasus. We tried three windows on the same saved game.

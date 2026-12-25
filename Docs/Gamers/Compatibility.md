@@ -10,7 +10,6 @@ Project RimFactory Revived and Project RimFactory Lite contain the same devices.
 
 | Installed mod | Devices |
 |---|---|
-| Simple Utilities: Fridge or RimFridge | [refrigerated digital storage unit](Devices/Storage/PRFCoolDSU.md) and [fridge I/O port](Devices/Storage/Ports/PRF_IOPort_IFridge.md) |
 | Dubs Rimatomics | [mini RimAtomic station](Devices/Drones/PRF_MiniHelperAtomic.md) |
 | Vanilla Fishing Expanded | [mini fishing station](Devices/Drones/PRF_MiniHelperFishing.md) |
 | A supported fishing mod or Odyssey | [freshwater fish farm](Devices/AnimalHandling/PRF_T1_Aquaculture.md) and [saltwater fish farm](Devices/AnimalHandling/PRF_T2_Aquaculture.md) |
@@ -23,6 +22,10 @@ The catalog lists the exact mod for each device.
 Many machines import recipes from ordinary workbenches. Recipes that another mod adds to those benches usually appear without a patch. [Assemblers](Devices/Production/Assemblers/PRF_TypeOneAssembler_I.md) can learn recipes through a [portable recipe database](Devices/Production/PRF_RecipeDatabase.md).
 
 The mod also contains adjustments for selected stone, seed, cooking and brewing mods. They load only when the other mod is active.
+
+With Simple Utilities: Fridge or RimFridge, the fridge mod cools the [refrigerated digital storage unit](Devices/Storage/PRFCoolDSU.md) and the [fridge I/O port](Devices/Storage/Ports/PRF_IOPort_IFridge.md). Without them, both devices cool by themselves.
+
+With Vanilla Nutrient Paste Expanded, the paste grinder takes food from a [smart hopper](Devices/Logistics/Hoppers/PRF_SmartHopper.md) and from an [I/O port](Devices/Storage/Ports/PRF_IOPort_I.md) in output mode. The [fridge I/O port](Devices/Storage/Ports/PRF_IOPort_IFridge.md) works too. Put them next to the grinder. An advanced I/O port does not feed it.
 
 ## Add-ons for Revived
 

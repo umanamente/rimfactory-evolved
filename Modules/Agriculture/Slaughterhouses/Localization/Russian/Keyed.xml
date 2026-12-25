@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Разрешить забой животных, привязанных к колонистам?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
-  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Выберите животных, которых машина может отправлять на забой.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Разрешить машине забивать животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Сколько животных оставить без забоя: {0}, {1}.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
   <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Разрешить забой беременных животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
@@ -27,4 +26,16 @@
   <RFE.Slaughter.DropsTip>Могут выпасть дополнительные предметы с вероятностью, заданной модом.</RFE.Slaughter.DropsTip>
   <RFE.Slaughter.SplitsTip>При гибели животного могут появиться новые существа.</RFE.Slaughter.SplitsTip>
   <RFE.Slaughter.NoBodyTip>Этот эффект может уничтожить тело. Бойня может не выдать тушу.</RFE.Slaughter.NoBodyTip>
+  <RFE.Slaughter.ColonyRules>Правила автозабоя колонии</RFE.Slaughter.ColonyRules>
+  <RFE.Slaughter.OwnRules>Свои правила машины</RFE.Slaughter.OwnRules>
+  <RFE.Slaughter.ColonyNote>Лимиты берутся со вкладки «Животные». Обученных животных они не защищают.</RFE.Slaughter.ColonyNote>
+  <RFE.Slaughter.OwnNote>Укажите, сколько животных каждого вида оставить. Лишних заберёт машина.</RFE.Slaughter.OwnNote>
+  <RFE.Slaughter.EditColony>Изменить правила колонии</RFE.Slaughter.EditColony>
+  <RFE.Slaughter.ViewOnly>Здесь эти правила можно только смотреть. Чтобы изменить их, нажмите «{0}».</RFE.Slaughter.ViewOnly>
+  <RFE.Slaughter.Total>Всего</RFE.Slaughter.Total>
+  <RFE.Slaughter.Now>сейчас</RFE.Slaughter.Now>
+  <RFE.Slaughter.NowMax>есть / макс.</RFE.Slaughter.NowMax>
+  <RFE.Slaughter.NowKeep>есть / нужно</RFE.Slaughter.NowKeep>
+  <RFE.Slaughter.ColonyState>Правила забоя: колония</RFE.Slaughter.ColonyState>
+  <RFE.Slaughter.OwnState>Правила забоя: свои</RFE.Slaughter.OwnState>
 </LanguageData>

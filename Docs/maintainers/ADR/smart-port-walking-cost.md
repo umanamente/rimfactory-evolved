@@ -1,5 +1,7 @@
 # The last step into a digital store
 
+<!-- summary: How the game picks the storage port with the shortest whole trip for a colonist, including the walk to the building site. -->
+
 After the [portal experiment](portal-experiment.md) we tried moving the steel to a convenient pickup point. We put a builder in the middle of a test map and a wall blueprint 18 cells to the east. We connected four smart ports to one digital store and timed a delivery through each. With the way clear, the builder finished the delivery through port B1 in 270 ticks. The other three routes took 318, 420 and 458.
 
 <!-- decision-figure: walk-IO_Advanced.png -->

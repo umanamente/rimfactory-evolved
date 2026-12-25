@@ -18,7 +18,7 @@ Connects one cell to a digital or archival storage unit anywhere on the map. It 
 
 Open the **Industrial** menu and choose the device from its group. It requires **Thornsworth holographic storage** research.
 
-The linked unit must be on the same map.
+The linked unit must be on the same map. If one of them moves to another map, the port stops and shows the link sign. It works again by itself when both are on the same map.
 
 See the [device catalog](../../README.md) for size, cost and power. The object can be uninstalled and moved.
 

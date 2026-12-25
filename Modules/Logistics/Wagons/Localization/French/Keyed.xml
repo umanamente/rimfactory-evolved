@@ -115,4 +115,5 @@
   <RFE_WagonDroneModuleNeeded>Chargez un module de drone non réservé dans la soute pour remplacer un drone perdu.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Ravitaillement réseau</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonEffectNetworkRefuel>Fait le plein depuis les stockages liés</RFE_WagonEffectNetworkRefuel>
+  <RFE_WagonSupplyOnly>L'unité d'archivage fournit seulement. Elle ne reprend rien.</RFE_WagonSupplyOnly>
 </LanguageData>

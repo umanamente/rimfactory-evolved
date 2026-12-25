@@ -1,5 +1,7 @@
 # Deliveries and withdrawals through one smart port
 
+<!-- summary: One smart port can bring items out for colonists and machines and take deliveries in at the same time. -->
+
 We first used the smart port to shorten a colonist’s walk to storage. If a colonist needed an ingredient, the port could bring it out near the workbench. We then needed a way for a stationary machine beside the same port to get its ingredients.
 
 A colonist has to walk to the pickup point and collect a real stack. An assembler already has a defined area from which it can take materials. We considered putting each request on the port’s tray and letting the assembler pick it up on its next check. That would occupy the tray between the two operations. Another machine could also see the stack during that interval.

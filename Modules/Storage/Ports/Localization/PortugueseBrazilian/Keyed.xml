@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PRF_IOPort_I_HelpText>Vincule a porta a uma unidade de armazenamento, escolha "Para o depósito" ou "Do depósito" e, se precisar, configure os filtros e os limites de saída.</PRF_IOPort_I_HelpText>
-  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta E/S.\nA compatibilidade com o RimFridge às vezes é caprichosa. Se a porta não trabalhar, confira os ajustes e troque uma vez de entrada para saída e de volta.</PRF_IOPort_IFridge_HelpText>
+  <PRF_IOPort_IFridge_HelpText>Funciona como uma porta E/S.\nMantém frio o item na sua célula enquanto há energia.</PRF_IOPort_IFridge_HelpText>
   <PRFIOOutputSettings>Ajustes de saída…</PRFIOOutputSettings>
   <PRFIOMode>Modo E/S</PRFIOMode>
   <PRFIOInput>Entrada</PRFIOInput>
@@ -66,6 +66,8 @@
   <RFE_Ports_Pusher>Empurrador</RFE_Ports_Pusher>
   <RFE_Ports_CooledPort>Porta refrigerada</RFE_Ports_CooledPort>
   <RFE_Ports_Waiting>Aguardando a construção do depósito</RFE_Ports_Waiting>
+  <RFE_Ports_Far>O depósito está longe demais. A porta não consegue alcançá-lo.</RFE_Ports_Far>
+  <RFE_Ports_FarShort>O depósito está longe demais</RFE_Ports_FarShort>
   <RFE_Ports_PendingLinks>As portas serão vinculadas depois da construção</RFE_Ports_PendingLinks>
   <RFE_Ports_OnDemand>Sob demanda</RFE_Ports_OnDemand>
   <RFE_Ports_Smart>Entregas dos colonos e acesso das máquinas</RFE_Ports_Smart>

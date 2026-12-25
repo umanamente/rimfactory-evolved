@@ -290,4 +290,7 @@
   <RFE_WagonModuleNetworkRefuel>Network refueling</RFE_WagonModuleNetworkRefuel>
   <!-- Translators: Short upgrade effect label. Reference: WagonCommands.cs, WagonRefueling.cs. -->
   <RFE_WagonEffectNetworkRefuel>Refuels from linked storage</RFE_WagonEffectNetworkRefuel>
+  <!-- Translators: Line under a linked archival storage unit in the wagon Links tab, in place of the direction
+       button. The wagon receives items from the archive and cannot send any to it. Reference: WagonCommands.cs. -->
+  <RFE_WagonSupplyOnly>The archive only supplies. It takes nothing back.</RFE_WagonSupplyOnly>
 </LanguageData>

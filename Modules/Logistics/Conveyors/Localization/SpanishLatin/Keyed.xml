@@ -26,7 +26,8 @@
   <RFE_Belt_Clash>Gira este tramo. Las cintas chocarán de frente y no podrán pasarse nada.</RFE_Belt_Clash>
   <RFE_Belt_Drag>Mantén presionado el botón izquierdo sobre el «+» y arrastra para alargar la cinta. Retrocede para acortarla. Suelta para colocar los planos; Esc para cancelar.</RFE_Belt_Drag>
   <RFE_Belt_Count>Tramos de cinta ×{0}</RFE_Belt_Count>
-  <RFE_Belt_Blocked>Recorrido bloqueado. Vuelve a la última celda libre.</RFE_Belt_Blocked>
+  <RFE_Belt_Blocked>Recorrido bloqueado. La cinta terminará aquí.</RFE_Belt_Blocked>
+  <RFE_Belt_Unfinished>Lleva la cinta hasta una celda libre al otro lado del obstáculo. Si no, el túnel no se construirá.</RFE_Belt_Unfinished>
   <RFE_Belt_Undo>Deshacer el trazado</RFE_Belt_Undo>
   <RFE_Belt_UndoTip>Deshace los {0} planos del último trazado (Ctrl+Z).</RFE_Belt_UndoTip>
 
@@ -68,4 +69,24 @@
   <RFE_Tunnel_LinkName>Túnel interrumpido</RFE_Tunnel_LinkName>
   <RFE_Tunnel_Connect>Conectar túnel</RFE_Tunnel_Connect>
   <RFE_Tunnel_ConnectDesc>Planifica los tramos subterráneos que faltan y gira los existentes hacia la salida. Si hace falta, gira también la entrada o la salida.</RFE_Tunnel_ConnectDesc>
+
+  <RFE_Batch_Title>Lote</RFE_Batch_Title>
+  <RFE_Batch_Tip>Las cintas seleccionadas reúnen objetos en una pila antes de enviarla. Los cambios valen de inmediato.</RFE_Batch_Tip>
+  <RFE_Batch_Pass>Dejar pasar</RFE_Batch_Pass>
+  <RFE_Batch_Collect>Reunir cantidad</RFE_Batch_Collect>
+  <RFE_Batch_Fill>Llenar una pila</RFE_Batch_Fill>
+  <RFE_Batch_PassNote>Cada pila sigue su camino enseguida.</RFE_Batch_PassNote>
+  <RFE_Batch_SendAt>Enviar desde {0}</RFE_Batch_SendAt>
+  <RFE_Batch_CollectTip>Salen juntos al menos estos objetos. Si el objeto tiene pilas más pequeñas, sale una pila completa. Si detrás espera un objeto distinto, la pila sale enseguida.</RFE_Batch_CollectTip>
+  <RFE_Batch_FillNote>Envía una pila completa del objeto, sea cual sea su tamaño.</RFE_Batch_FillNote>
+  <RFE_Batch_Timer>Enviar igualmente tras {0} s sin objetos nuevos</RFE_Batch_Timer>
+  <RFE_Batch_Mixed>Las cintas tienen modos distintos. Elige uno para las {0}.</RFE_Batch_Mixed>
+  <RFE_Batch_Passing>Las pilas pasan sin parar.</RFE_Batch_Passing>
+  <RFE_Batch_Waiting>Espera objetos.</RFE_Batch_Waiting>
+  <RFE_Batch_Collecting>Reúne: {0} de {1}.</RFE_Batch_Collecting>
+  <RFE_Batch_CollectingTimed>Reúne: {0} de {1}. Envía en {2} s si no llega nada.</RFE_Batch_CollectingTimed>
+  <RFE_Batch_Sending>Envía {0}.</RFE_Batch_Sending>
+  <RFE_Batch_Blocked>Sujeta {0}. El camino está bloqueado.</RFE_Batch_Blocked>
+  <RFE_Batch_SameLine>Las {0} cintas retendrán objetos. Basta una por línea.</RFE_Batch_SameLine>
+  <RFE_Batch_SomeCollect>Reuniendo ahora: {0} de {1}</RFE_Batch_SomeCollect>
 </LanguageData>

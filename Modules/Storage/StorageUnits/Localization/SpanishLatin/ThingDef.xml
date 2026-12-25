@@ -2,6 +2,9 @@
 <LanguageData>
   <PRF_DigitalStorageUnit_I.label>almacén digital</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Almacena {capacity} pilas y consume {powerPerStack} W por pila almacenada. La capacidad se puede cambiar en los ajustes del mod. Los objetos almacenados también están a salvo durante un apagón.</PRF_DigitalStorageUnit_I.description>
+  <PRFCoolDSU.label>almacén digital refrigerado</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Un almacén digital refrigerado para comida. Guarda hasta {capacity} pilas y consume {powerPerStack} W por pila. Durante un apagón los objetos siguen adentro, pero se calientan de a poco.</PRFCoolDSU.description>
+
   <PRF_ColdStorageUnit_I.label>almacén de archivo</PRF_ColdStorageUnit_I.label>
   <PRF_ColdStorageUnit_I.description>Almacena hasta {capacity} pilas y consume {powerPerStack} W por pila almacenada. Los objetos almacenados están a salvo durante un apagón. Los colonos acceden a los objetos del archivo mediante los puertos E/S.</PRF_ColdStorageUnit_I.description>
   <PRF_IOPPusher_I.label>empujador E/S</PRF_IOPPusher_I.label>

@@ -3,13 +3,17 @@
 
     release.py plan [--bump auto|patch|minor|major]   next version and notes, nothing is written to git
     release.py stamp <version>                        writes the version to About.xml and Manifest.xml
-    release.py steam <package> <notes> <item.vdf>     describes the Workshop update for steamcmd
+    release.py steam <package> <notes> <item.vdf> --version X
+                                                      describes the Workshop update for steamcmd. The notes are the
+                                                      Markdown text of the GitHub release
 """
 import argparse
 import os
 import re
 import subprocess
 from pathlib import Path
+
+from steam_text import change_note
 
 ROOT = Path(__file__).resolve().parents[2]
 ABOUT = ROOT / "Build/Package/About"
@@ -41,7 +45,7 @@ def classify(message):
 
 
 def bump(version, level):
-    major, minor, patch = map(int, version.split("."))
+    major, minor, patch = number(version)
     if level == "major":
         return f"{major + 1}.0.0"
     if level == "minor":
@@ -64,7 +68,7 @@ def plan(version, messages, forced="auto"):
     for heading, name in GROUPS:
         texts = [text for kind, text in changes if kind == name]
         if texts:
-            notes.append("\n".join([heading + ":"] + [f"- {t[0].upper()}{t[1:]}" for t in texts]))
+            notes.append(f"### {heading}\n\n" + "\n".join(f"- {t[0].upper()}{t[1:]}" for t in texts))
     return bump(version, level), "\n\n".join(notes) or "Maintenance update."
 
 
@@ -72,9 +76,20 @@ def git(*args):
     return subprocess.run(["git", "-C", str(ROOT), *args], check=True, capture_output=True, text=True, encoding="utf-8").stdout
 
 
-def last_version():
-    tags = [t[1:] for t in git("tag", "--merged", "HEAD").split() if t[0] == "v" and VERSION.fullmatch(t[1:])]
-    return max(tags, key=lambda t: tuple(map(int, t.split("."))), default=None)
+def number(version):
+    return tuple(map(int, version.split(".")))
+
+
+def versions():
+    """All released versions, the last one at the end. Their tags stand on main, so develop may not contain them."""
+    return sorted((t[1:] for t in git("tag").split() if t[0] == "v" and VERSION.fullmatch(t[1:])), key=number)
+
+
+def next_version(forced="auto"):
+    """Returns (last version, next version or None, notes)."""
+    last = (versions() or [None])[-1]
+    messages = git("log", "--reverse", "-z", "--format=%B", f"v{last}..HEAD" if last else "HEAD").split("\0")
+    return last, *plan(last or "0.0.0", messages, forced)
 
 
 def replace_once(path, pattern, value):
@@ -94,7 +109,8 @@ def stamp(version, folder=ABOUT):
 
 def steam(package, notes):
     """Only the files and the change note are sent. Steam keeps the title, texts, pictures and visibility of the page."""
-    quote = lambda s: '"' + s.replace("\\", "/").replace('"', "'") + '"'
+    # A straight quotation mark ends a value of this format.
+    quote = lambda s: '"' + re.sub(r'"([^"\n]*)"', r"“\1”", s).replace("\\", "/").replace('"', "'") + '"'
     fields = {"appid": APP_ID, "publishedfileid": ITEM_ID, "contentfolder": str(package), "changenote": notes[:NOTE_LIMIT]}
     return '"workshopitem"\n{\n' + "".join(f"  {quote(k)} {quote(v)}\n" for k, v in fields.items()) + "}\n"
 
@@ -107,6 +123,7 @@ def main():
     item = commands.add_parser("steam")
     for name in ("package", "notes", "item"):
         item.add_argument(name, type=Path)
+    item.add_argument("--version", required=True)
     args = parser.parse_args()
 
     if args.command == "stamp":
@@ -115,11 +132,9 @@ def main():
         package = args.package.resolve(strict=True)
         # The game uses this file to recognize the Workshop copy of the mod.
         (package / "About/PublishedFileId.txt").write_text(ITEM_ID, encoding="ascii")
-        args.item.write_text(steam(package, args.notes.read_text(encoding="utf-8").strip()), encoding="utf-8")
+        args.item.write_text(steam(package, change_note(args.version, args.notes.read_text(encoding="utf-8"))), encoding="utf-8")
     else:
-        last = last_version()
-        messages = git("log", "--reverse", "-z", "--format=%B", f"v{last}..HEAD" if last else "HEAD").split("\0")
-        version, notes = plan(last or "0.0.0", messages, args.bump)
+        last, version, notes = next_version(args.bump)
         print(f"Last version: {last or 'none'}\nNext version: {version or 'no release'}\n\n{notes}")
         if "GITHUB_OUTPUT" in os.environ:
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:

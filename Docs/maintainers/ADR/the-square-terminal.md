@@ -1,5 +1,7 @@
 # Four working positions for the research terminal
 
+<!-- summary: The research terminal shows a different side in each of its four rotations, and its screen draws a live graph while research is running. -->
+
 We kept the research terminal at its original size of 2 × 2 cells. The first design used a single view. Rotating a square building leaves its footprint unchanged, so we initially planned to use the same drawing in every orientation.
 
 We compared four designs at several zoom levels. The first retained the general layout of the original terminal, with a keyboard and a wide screen. The other three used a sample scanner, a holographic display and two smaller monitors.

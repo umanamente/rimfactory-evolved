@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRFCoolDSU.label>冷藏數位儲存單元</PRFCoolDSU.label>
-  <PRFCoolDSU.description>冷藏的數位儲存單元（DSU），最多可存放 {capacity} 堆食物。每堆耗電 {powerPerStack} 瓦。斷電時已存物品是安全的，但不再接收新物品。</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>冷藏 I/O 連接埠</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>用於數位儲存單元的進階連接埠。可從地圖上任意數位儲存單元接收或取出物品。此版本適用於相容的冰箱。</PRF_IOPort_IFridge.description>
-</LanguageData>

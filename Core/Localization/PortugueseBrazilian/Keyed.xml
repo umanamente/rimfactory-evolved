@@ -188,8 +188,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>Desativar os filtros de armazenamento padrão</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Caixotes e outros edifícios de armazenamento aceitam todos os itens por padrão.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>Conservar os itens ao desmontar depósitos</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Se ativado, ao desmontar um armazenamento digital, de arquivo ou refrigerado, os itens caem no chão. Caso contrário, são destruídos.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Esvaziar os depósitos antes de desmontar</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Quando você manda desmontar ou embalar um armazenamento digital, de arquivo ou refrigerado, o conteúdo é colocado aos poucos ao redor. Com a opção desativada, o depósito espera e pergunta o que fazer com ele.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>Mudar a capacidade do armazenamento digital</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Marque para definir a capacidade com o controle deslizante à direita.</PRF.Settings.DsuLimit.Desc>
@@ -225,8 +225,6 @@
   <PRF_Settings_GeneralOptions_Header>Opções gerais</PRF_Settings_GeneralOptions_Header>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable>Colocar cabo elétrico junto com a esteira</PRF_Settings_GeneralOptions_PlaceConveyorCable>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Coloca automaticamente um cabo elétrico ao construir uma esteira.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Contar os arquivos de itens na riqueza</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
-  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Os itens nos arquivos de itens contam na riqueza da colônia.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 
   <RFE_Group_Title>Grupos de máquinas</RFE_Group_Title>
   <RFE_Group_Type>Tipo de máquina</RFE_Group_Type>
@@ -534,4 +532,8 @@
   <RFE.Pickup.Wait.Single>Aguardando {0} pegar o item.</RFE.Pickup.Wait.Single>
   <RFE.Pickup.Wait.InUse>Aguardando {0} terminar.</RFE.Pickup.Wait.InUse>
   <RFE.Pickup.Wait.Unknown>Aguardando a retirada dos itens.</RFE.Pickup.Wait.Unknown>
+  <RFE_CountBeltCargo>Contar os itens nas esteiras</RFE_CountBeltCargo>
+  <RFE_CountBeltCargoTip>As tarefas que param ao atingir uma quantidade contam os itens nas esteiras como estoque. A lista de recursos e os limites das máquinas que contam todos os itens também os incluem. As tarefas que contam um único armazenamento não os incluem.</RFE_CountBeltCargoTip>
+  <RFE_CountArchive>Contar os itens arquivados</RFE_CountArchive>
+  <RFE_CountArchiveTip>Os itens no depósito de arquivo contam como estoque da colônia. A lista de recursos, as tarefas com uma quantidade desejada e os limites das máquinas que contam todos os itens os incluem. Com a opção desativada, só as tarefas os contam.</RFE_CountArchiveTip>
 </LanguageData>
