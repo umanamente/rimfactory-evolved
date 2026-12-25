@@ -41,6 +41,7 @@ internal static class Verdict
         [16] = ("Construction wagons charging from linked storage", 17, 4620),
         [17] = ("Construction wagons choosing routes along conduits", 14, 20000),
         [18] = ("Wagon drones cutting trees on building sites", 13, 16500),
+        [20] = ("Restart of machines after a power failure", 55, 0),
         // Only on request: it measures and has nothing to compare with.
         [Timing] = ("Archive: timing with 10,000 stacks", 1, 35720),
         // Only on request: it needs the Odyssey expansion.
