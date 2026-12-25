@@ -143,7 +143,7 @@ class Branches(unittest.TestCase):
         self.refresh()
         body = self.open[0]["body"]
         self.assertTrue(body.startswith("Before\n<!--") and body.endswith("-->\nAfter"))
-        self.assertIn("| Build and tests | [Passed](https://run) |", body)
+        self.assertIn("| Build and tests | ✅ [Passed](https://run) |", body)
 
     def test_the_buttons_come_from_the_commit_that_changed_them(self):
         self.commit("develop", "ci: draw buttons", ".github/buttons/run-checks.svg", push=True)
@@ -159,15 +159,15 @@ class Branches(unittest.TestCase):
         release_pr.sync()
         folder = Folder("1.1.0", self.root / "Docs/ReleaseNotes")
         see = lambda: release_pr.notes_state("1.1.0", "v1.0.0", "HEAD", folder)
-        self.assertEqual(see(), ("Not written yet", "Waiting for the English text", ""))
+        self.assertEqual(see(), ("⏳ Not written yet", "⏳ Waiting for the English text", ""))
         player_notes.update(folder, "v1.0.0", "HEAD", lambda changes, earlier: (GOOD, {"profile": "big", "model": "big-model", "date": "2027-01-02", "cost": 0}))
         folder.write("translations/german.md", f"<!-- English text {fingerprint(folder.notes())}. Warning: Achtung -->\nText")
         place = "https://github.com/umanamente/rimfactory-evolved/%s/develop/Docs/ReleaseNotes/1.1.0/%s"
-        self.assertEqual(see(), (f"Up to date, written by big-model · [Read]({place % ('blob', 'notes.md')})",
-                                 f"1 of 29 up to date · [Read]({place % ('tree', 'translations')})", player_notes.table(folder, "v1.0.0", "HEAD")))
+        self.assertEqual(see(), (f"✅ Up to date, written by big-model · [Read]({place % ('blob', 'notes.md')})",
+                                 f"⚠️ 1 of 29 up to date · [Read]({place % ('tree', 'translations')})", player_notes.table(folder, "v1.0.0", "HEAD")))
         self.commit("develop", "fix(arms): keep a stack", "D.cs")
-        self.assertRegex(see()[0], r"^\*\*Out of date\*\*: \[1 commit behind\]\(\S+/commit/\w+\), written by big-model · \[Read\]")
-        self.assertIn(f"| ✓ [big]({place % ('blob', 'drafts/big.md')}), **in use** | [1 commit behind](", release_pr.summary(*see(), "Passed", "checks"))
+        self.assertRegex(see()[0], r"^⚠️ \*\*Out of date\*\*: \[1 commit behind\]\(\S+/commit/\w+\), written by big-model · \[Read\]")
+        self.assertIn(f"| ⭐ [big]({place % ('blob', 'drafts/big.md')}), **in&nbsp;use** | ⚠️ [1 commit behind](", release_pr.summary(*see(), "✅ [Passed](run)", "run"))
         folder.write("commits.md", "The text knows the commits from v1.0.0 to 0123456789.")
         self.assertIn("does not match the history", see()[0])
         folder.write("notes.md", "Only words")
@@ -181,11 +181,11 @@ class Build(unittest.TestCase):
     def test_a_run_started_by_hand_does_not_count(self):
         run = lambda event, status, conclusion: {"event": event, "status": status, "conclusion": conclusion, "html_url": "run"}
         see = lambda *runs: release_pr.build_state(runs, "checks")
-        self.assertEqual(see(), ("Not started for the last commit", "checks"))
-        self.assertEqual(see(run("workflow_dispatch", "completed", "success")), ("Not started for the last commit", "checks"))
-        self.assertEqual(see(run("pull_request", "completed", "action_required")), ("**Waiting for your approval**", "run"))
-        self.assertEqual(see(run("pull_request", "in_progress", None), run("pull_request", "completed", "failure")), ("Running", "run"))
-        self.assertEqual(see(run("pull_request", "completed", "failure")), ("**Failed**", "run"))
+        self.assertEqual(see(), ("⏳ [Not started for the last commit](checks)", "checks"))
+        self.assertEqual(see(run("workflow_dispatch", "completed", "success")), ("⏳ [Not started for the last commit](checks)", "checks"))
+        self.assertEqual(see(run("pull_request", "completed", "action_required")), ("⏳ [**Waiting for your approval**](run)", "run"))
+        self.assertEqual(see(run("pull_request", "in_progress", None), run("pull_request", "completed", "failure")), ("⏳ [Running](run)", "run"))
+        self.assertEqual(see(run("pull_request", "completed", "failure")), ("❌ [**Failed**](run)", "run"))
 
 
 if __name__ == "__main__":

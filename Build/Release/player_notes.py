@@ -43,6 +43,7 @@ from steam_text import change_note, steam_text
 
 SETTINGS = Path(__file__).with_name("note_writers.json")
 PAGE = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'umanamente/rimfactory-evolved')}"
+GOOD, OLD, WAITING, BAD, USED = "✅", "⚠️", "⏳", "❌", "⭐"  # The marks in the summary of the release and in the table of the drafts.
 SCOUT_LIMIT = 150_000  # Characters in one request. The small model costs more above 100,000 tokens.
 PACKET_LIMIT = 700_000  # Characters. Later files are only listed, and the model opens them with a tool.
 TOOL_LIMIT = 30_000  # Characters in one answer of a tool.
@@ -626,22 +627,23 @@ def table(folder, start, end, version=None):
     for profile in sorted(drafts, key=lambda name: (name != used, [*profiles, name].index(name))):
         origin, about = drafts[profile], profiles.get(profile, {"name": profile, "pays": "no charge"})
         if not contains(end, origin["commit"]):
-            state = "Older than the present history"
+            state = f"{OLD} Older than the present history"
         else:
-            state = behind(origin["commit"], new) if (new := later(start, end, origin["commit"])) else "Up to date"
+            state = f"{OLD} {behind(origin['commit'], new)}" if (new := later(start, end, origin["commit"])) else f"{GOOD} Up to date"
         size, changed = "", ""
         try:
             notes = folder.draft(profile)
-            found, size = wrong_texts(notes, changes, 2 * NOTES_LIMIT), f"{length(notes):,} characters"
+            found, size = wrong_texts(notes, changes, 2 * NOTES_LIMIT), f"{length(notes):,}&nbsp;characters"
+            more = [f"{len(found) - 3} more problems"] if len(found) > 4 else found[3:]
+            state += "".join(f"<br>{OLD} {problem}" for problem in [*found[:3], *more])
             changed = ", changed since" if profile == used and markdown(notes) != folder.read("notes.md") else ""
         except ValueError as error:
-            found = [f"Cannot be used, {error}"]
-        more = [f"{len(found) - 3} more problems"] if len(found) > 4 else found[3:]
-        state += "".join(f"<br>⚠ {problem}" for problem in [*found[:3], *more]).replace("|", "\\|")
+            state = f"{BAD} Cannot be used, {error}"
+        state = state.replace("|", "\\|")
         name = f"[{about['name']}]({PAGE}/blob/develop/Docs/ReleaseNotes/{version or folder.version}/drafts/{profile}.md)"
         date = datetime.date.fromisoformat(origin["date"])
-        cost = f"${origin['cost']:.2f}" if origin["cost"] else about["pays"]
-        rows.append(f"| {f'✓ {name}, **in use**{changed}' if profile == used else name} | {state} | {cost} | {size} | {date:%b} {date.day} |")
+        cost = f"${origin['cost']:.2f}" if origin["cost"] else about["pays"].replace(" ", "&nbsp;")
+        rows.append(f"| {f'{USED} {name}, **in&nbsp;use**{changed}' if profile == used else name} | {state} | {cost} | {size} | {date:%b}&nbsp;{date.day} |")
     return "\n".join(rows)
 
 

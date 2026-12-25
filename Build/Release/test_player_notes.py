@@ -436,7 +436,7 @@ class Saved(unittest.TestCase):
         self.assertEqual(list(self.asked), ["three"])
         self.assertEqual(self.draft(one=GOOD, again=True), {"one": "written"})
         self.commit("fix(arms): keep a stack")
-        self.assertEqual(self.table().count("| [1 commit behind]("), 3)
+        self.assertEqual(self.table().count("| ⚠️ [1 commit behind]("), 3)
         self.assertEqual(self.draft(two=changed(title="More arms")), {"two": "completed"})
         self.assertEqual((self.asked["two"][1]["title"], self.folder.drafts()["two"]["cost"]), ("Other arms", 3.0))
 
@@ -450,21 +450,21 @@ class Saved(unittest.TestCase):
         player_notes.take(self.folder, "v1.0.0", "HEAD", "glm")
         place = "https://github.com/umanamente/rimfactory-evolved/blob/develop/Docs/ReleaseNotes/1.1.0/drafts"
         first, second = self.table().splitlines()[2:]
-        self.assertTrue(first.startswith(f"| ✓ [GLM 5.3]({place}/glm.md), **in use** | Up to date"))
-        self.assertRegex(first, r" \| free \| \d+ characters \| Jan 2 \|$")
-        self.assertTrue(second.startswith(f"| [OpenAI GPT-6.3 Astra]({place}/openai.md) | Up to date<br>"))
-        self.assertIn("⚠ Only plain text is allowed: Arms do `more`.", second)
+        self.assertTrue(first.startswith(f"| ⭐ [GLM 5.3]({place}/glm.md), **in&nbsp;use** | ✅ Up to date"))
+        self.assertRegex(first, r" \| free \| \d+&nbsp;characters \| Jan&nbsp;2 \|$")
+        self.assertTrue(second.startswith(f"| [OpenAI GPT-6.3 Astra]({place}/openai.md) | ✅ Up to date<br>"))
+        self.assertIn("⚠️ Only plain text is allowed: Arms do `more`.", second)
         self.assertIn(" | $1.50 | ", second)
         self.folder.write("notes.md", self.folder.read("notes.md").replace("Arms do more.", "Arms do what I say."))
         self.folder.write("drafts/openai.md", self.folder.read("drafts/openai.md").replace("### Highlights", "### Magic | tricks"))
         self.commit("fix(arms): keep a stack")
         self.commit("feat(arms): add a crane")
         first, second = self.table().splitlines()[2:]
-        self.assertIn("**in use**, changed since | [2 commits behind](https://github.com/umanamente/rimfactory-evolved/compare/", first)
-        self.assertIn("⚠ Cannot be used, line ", second)
-        self.assertIn("### Magic \\| tricks | $1.50 |  | Jan 2 |", second)
+        self.assertIn("**in&nbsp;use**, changed since | ⚠️ [2 commits behind](https://github.com/umanamente/rimfactory-evolved/compare/", first)
+        self.assertIn("| ❌ Cannot be used, line ", second)
+        self.assertIn("### Magic \\| tricks | $1.50 |  | Jan&nbsp;2 |", second)
         self.folder.save_draft("openai", ORIGIN | {"commit": "0123456789"}, GOOD)
-        self.assertIn("| Older than the present history", self.table())
+        self.assertIn("| ⚠️ Older than the present history", self.table())
 
     def test_a_draft_becomes_the_text(self):
         self.update()

@@ -18,7 +18,7 @@ import sys
 import player_notes
 import release
 from note_files import AUTHOR, Folder
-from player_notes import PAGE
+from player_notes import BAD, GOOD, OLD, PAGE, WAITING
 
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "umanamente/rimfactory-evolved")
 # raw.githubusercontent.com sometimes answers 503, and the page then shows a broken picture. This mirror of public
@@ -27,8 +27,8 @@ BUTTONS = f"https://cdn.jsdelivr.net/gh/{REPOSITORY}@{{commit}}/.github/buttons"
 BOT = ("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com")
 START, END = "<!-- release summary: start -->", "<!-- release summary: end -->"
 WRITTEN = re.compile(r"<!-- release title: (\w+) -->")  # The last title of this script. Any other was written by a person and stays.
-RESULTS = {"success": "Passed", "failure": "Failed", "timed_out": "Failed", "startup_failure": "Failed",
-           "action_required": "Waiting for your approval", "cancelled": "Cancelled"}
+APPROVAL, FAILED = f"{WAITING} [**Waiting for your approval**]", f"{BAD} [**Failed**]"
+RESULTS = {"success": f"{GOOD} [Passed]", "failure": FAILED, "timed_out": FAILED, "startup_failure": FAILED, "action_required": APPROVAL, "cancelled": f"{OLD} [**Cancelled**]"}
 
 
 def succeeds(*args):
@@ -80,20 +80,20 @@ def notes_state(version, start, end, folder=None):
     try:
         state = player_notes.status(folder, start, end)
     except ValueError as error:
-        return f"**Cannot be published**: `notes.md`, {error}{text_page}", "Waiting for the English text", ""
+        return f"{BAD} **Cannot be published**: `notes.md`, {error}{text_page}", f"{WAITING} Waiting for the English text", ""
     drafts = player_notes.table(folder, start, end, old)
     if state["text"] == "missing":
-        return "Not written yet", "Waiting for the English text", drafts
+        return f"{WAITING} Not written yet", f"{WAITING} Waiting for the English text", drafts
     if state["new_commits"]:
-        text = "**Out of date**: " + player_notes.behind(state["known"], state["new_commits"])
+        text = f"{OLD} **Out of date**: " + player_notes.behind(state["known"], state["new_commits"])
     elif folder.known() and not player_notes.known_commit(folder, start, end):
-        text = "**Check by hand**: the text does not match the history of develop"
+        text = f"{OLD} **Check by hand**: the text does not match the history of develop"
     else:
-        text = "Up to date"
+        text = f"{GOOD} Up to date"
     if authors := folder.authors():
         text += f", written by {AUTHOR.match(authors[0])[1]}"
     counts = {name: len(codes) for name, codes in state["translations"].items()}
-    ready = f"{counts['finished']} of {sum(counts.values())} up to date"
+    ready = f"{GOOD if counts['finished'] == sum(counts.values()) else OLD} {counts['finished']} of {sum(counts.values())} up to date"
     return text + text_page, ready + (translations_page if counts["finished"] or counts["outdated"] else ""), drafts
 
 
@@ -113,13 +113,16 @@ def mark(title):
 
 
 def build_state(runs, checks):
-    """Takes the runs of "Build and release" for the last commit, the newest first. Returns the text and the page of the run."""
+    """Takes the runs of "Build and release" for the last commit, the newest first. Returns the row of the table and the page of the run."""
     # GitHub does not accept a run that was started by hand for the protection of main.
     run = next((r for r in runs if r["event"] in ("pull_request", "push")), None)
     if not run:
-        return "Not started for the last commit", checks
-    result = RESULTS.get(run["conclusion"], run["conclusion"]) if run["status"] == "completed" else "Waiting for your approval" if run["status"] == "action_required" else "Running"
-    return result if result in ("Passed", "Running") else f"**{result}**", run["html_url"]
+        return f"{WAITING} [Not started for the last commit]({checks})", checks
+    if run["status"] == "completed":
+        result = RESULTS.get(run["conclusion"], f"{OLD} [**{run['conclusion']}**]")
+    else:
+        result = APPROVAL if run["status"] == "action_required" else f"{WAITING} [Running]"
+    return f"{result}({run['html_url']})", run["html_url"]
 
 
 def summary(notes, translations, drafts, build, build_page, lacks=0, reason=None):
@@ -129,7 +132,7 @@ def summary(notes, translations, drafts, build, build_page, lacks=0, reason=None
     parts = [START]
     if lacks:
         parts.append(f"> [!WARNING]\n> develop lacks {lacks} commit{'s' if lacks > 1 else ''} of main and could not be updated: {reason or 'the workflow has not run yet'}. Merge main into develop by hand.")
-    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | [{build}]({build_page}) |")
+    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | {build} |")
     if drafts:
         parts.append(f"**Drafts of the release notes**\n\n{drafts}")
         parts.append('Only commits that players notice are counted. To use another draft, press **Generate release notes** and select "Use the draft of this model".')
