@@ -94,6 +94,21 @@ namespace ProjectRimFactory.AutoMachineTool
                 return;
             }
             DrawTransportComps(drawLoc, flip);
+            if (MachineView.Replaces(this)) MachineView.Renderer.DrawArm(this, View());
+        }
+
+        private ArmView View()
+        {
+            TransitDisplay.PublishClock();
+            var motion = ArmMotion(Find.TickManager.TicksGame);
+            float progress = Mathf.Clamp01(motion.y + motion.z * Mathf.Max(0, TransitDisplay.Elapsed(motion)));
+            var cargo = ArmCargo;
+            var (angle, reach, grip) = TransitMotion.Arm(IntakeSide.AsInt, DeliverySide.AsInt, progress, cargo != null);
+            return new()
+            {
+                Intake = IntakeSide, Delivery = DeliverySide, Powered = ArmPowered, Cargo = cargo,
+                Progress = progress, Angle = angle, Reach = reach, Grip = grip
+            };
         }
 
         internal Thing ArmCargo => State == WorkingState.Working ? Working :

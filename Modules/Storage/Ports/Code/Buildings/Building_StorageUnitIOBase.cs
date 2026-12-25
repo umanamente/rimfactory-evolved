@@ -229,6 +229,12 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         // The stack stays in its slot group with its normal labels and interactions.
         var item = Position.GetFirstItem(Map);
         var transfer = display.Prepare(IOMode, PowerTrader.PowerOn, item, out var sprite);
+        if (display.CanBeReplaced && MachineView.Replaces(this))
+        {
+            base.DrawAt(drawLoc, flip);
+            MachineView.Renderer.DrawPort(this, display.View(transfer, item, ReachableStorage as Building));
+            return;
+        }
         if (transfer.CoversItem(sprite.Material != null))
             drawLoc.y = AltitudeLayer.ItemImportant.AltitudeFor(1);
         base.DrawAt(drawLoc, flip);
@@ -246,7 +252,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         RefreshInput();
         refusedInput = item is { Spawned: true } && item.Position == Position ? item : null;
         if (item != null && (!item.Spawned || item.Position != Position || item.stackCount < count))
-            display?.Receive(sprite);
+            display?.Receive(sprite, item);
     }
 
     protected void ShowDelivery() => display?.Deliver();

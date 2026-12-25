@@ -53,6 +53,21 @@ internal static class TransitMotion
         return ((MathF.Sin(angle) - 1) * .5f, (1 - MathF.Cos(angle)) * .5f);
     }
 
+    /// <summary>
+    /// The whole pose of a second-level arm. Matches the arm modes of RFE_TransitSprite.vert.glsl.
+    /// An empty arm goes back from 1 to 0 and waits there with a shorter reach.
+    /// </summary>
+    internal static (float Angle, float Radius, float Grip) Arm(int from, int to, float t, bool carrying)
+    {
+        t = Math.Clamp(t, 0, 1);
+        int delta = Turn(from, to);
+        float f = Ease(carrying ? (t - .16f) / .76f : t);
+        float radius = 1 - (Math.Abs(delta) == 2 ? .245f : .115f) * MathF.Sin(f * MathF.PI);
+        float stroke = carrying ? Ease(t / .08f) : f;
+        return ((from + delta * f) * 90, radius * (.79f + .21f * stroke),
+            carrying ? Ease((t - .05f) / .11f) * (1 - Ease((t - .92f) / .08f)) : 0);
+    }
+
     internal static (float Angle, float Radius) Reach(int from, int to, float t)
     {
         int delta = Turn(from, to);

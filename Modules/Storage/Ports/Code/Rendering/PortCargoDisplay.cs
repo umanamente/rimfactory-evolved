@@ -124,23 +124,14 @@ internal sealed class PortCargoDisplay(PortCooling cooling = null)
 
     internal void Draw(Vector3 center, PortTransfer transfer, Thing item, PortSprite sprite)
     {
-        var (age, intake, powered, occupied, _) = transfer;
-        bool moving = transfer.Moving;
-        int frame = moving ? PortMotion.Frame(age, intake) : -1;
-        bool chest = cooling != null;
-        if (!chest || powered)
-            DrawLamp(chest ? ChestLight : intake ? Intake : Outlet, center, powered && !occupied, frame);
+        bool powered = transfer.Powered, chest = cooling != null;
+        int frame = Frame(transfer);
+        var lamp = center;
         center.y += 2 * Altitudes.AltInc;
-        Graphics.DrawMesh(MeshPool.plane10, center, Quaternion.identity, chest ? Glass : intake ? InMark : OutMark, 0);
-        if (chest && powered && cooling.Mist)
-        {
-            if (transfer.MatchesMode)
-                PortCoolingDisplay.DrawMist(cooling, center, age, intake);
-            PortCoolingDisplay.DrawRestingMist(center, cooling, transfer);
-        }
+        DrawLights(lamp, center, transfer);
 
         // At rest RimWorld draws the real stack. Only the optional frost needs a quad.
-        bool resting = frame < 0 && occupied && powered && cooling?.Frost == true;
+        bool resting = frame < 0 && transfer.Occupied && powered && cooling?.Frost == true;
         if (resting)
         {
             DrawRestingFrost(center, PortSprite.Capture(item));
@@ -183,6 +174,20 @@ internal sealed class PortCargoDisplay(PortCooling cooling = null)
                 Graphics.DrawMesh(mesh, Matrix4x4.TRS(center, Quaternion.identity, Vector3.one), frost, 0, null, 0, Lamp);
             }
         }
+    }
+
+    private static int Frame(PortTransfer transfer) => transfer.Moving ? PortMotion.Frame(transfer.Age, transfer.Intake) : -1;
+
+    internal void DrawLights(Vector3 opening, Vector3 rim, PortTransfer transfer)
+    {
+        var (age, intake, powered, occupied, _) = transfer;
+        bool chest = cooling != null;
+        if (!chest || powered)
+            DrawLamp(chest ? ChestLight : intake ? Intake : Outlet, opening, powered && !occupied, Frame(transfer));
+        Graphics.DrawMesh(MeshPool.plane10, rim, Quaternion.identity, chest ? Glass : intake ? InMark : OutMark, 0);
+        if (!chest || !powered || !cooling.Mist) return;
+        if (transfer.MatchesMode) PortCoolingDisplay.DrawMist(cooling, rim, age, intake);
+        PortCoolingDisplay.DrawRestingMist(rim, cooling, transfer);
     }
 
     // At rest the aperture is completely open. All ports can share the eight UV orientations.

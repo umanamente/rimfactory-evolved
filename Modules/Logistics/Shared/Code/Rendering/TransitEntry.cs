@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.Storage;
 using RimWorld;
 using UnityEngine;
@@ -337,8 +338,23 @@ internal sealed class TransitEntry
         return true;
     }
 
+    // Another mod draws this arm. The next change after that builds every part again.
+    private void HideArm()
+    {
+        cargo.Remove();
+        item = null;
+        SetNative(false);
+        if (parts != null) foreach (var slot in parts) slot.Remove();
+        lastStatus = -1;
+    }
+
     private void Arm(Building_ItemPuller arm, int tick)
     {
+        if (MachineView.Replaces(arm))
+        {
+            HideArm();
+            return;
+        }
         int from = arm.IntakeSide.AsInt, to = arm.DeliverySide.AsInt;
         bool first = arm.def.uiIconPath == "Transit/Arm1";
         int turn = TransitMotion.Turn(from, to);

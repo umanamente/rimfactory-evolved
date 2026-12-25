@@ -252,6 +252,35 @@ public sealed class TransitTests
     }
 
     [Fact]
+    public void ArmPoseFollowsTheStackAndWaitsWithdrawn()
+    {
+        for (int from = 0; from < 4; ++from)
+        for (int to = 0; to < 4; ++to)
+        {
+            if (from == to) continue;
+            // From the end of the first stroke the claw is exactly where the shader puts the stack.
+            for (int n = 8; n <= 100; ++n)
+            {
+                var stack = TransitMotion.Reach(from, to, n * .01f);
+                var arm = TransitMotion.Arm(from, to, n * .01f, true);
+                Assert.Equal(stack.Angle, arm.Angle, .001f);
+                Assert.Equal(stack.Radius, arm.Radius, .0001f);
+            }
+            var taking = TransitMotion.Arm(from, to, 0, true);
+            var waiting = TransitMotion.Arm(from, to, 0, false);
+            Assert.Equal((taking.Angle, taking.Radius, taking.Grip), (waiting.Angle, waiting.Radius, waiting.Grip));
+            Assert.Equal(.79f, waiting.Radius, .0001f);
+            Assert.Equal(1f, TransitMotion.Arm(from, to, .5f, true).Grip);
+            // The empty arm starts its way back where the stack was put down.
+            var placed = TransitMotion.Arm(from, to, 1, true);
+            var leaving = TransitMotion.Arm(from, to, 1, false);
+            Assert.Equal(placed.Angle, leaving.Angle, .001f);
+            Assert.Equal(placed.Radius, leaving.Radius, .0001f);
+            Assert.Equal(0f, placed.Grip, .0001f);
+        }
+    }
+
+    [Fact]
     public void ConstructionFacingAndBendPreserveAllArmRoutes()
     {
         for (int facing = 0; facing < 4; facing++)

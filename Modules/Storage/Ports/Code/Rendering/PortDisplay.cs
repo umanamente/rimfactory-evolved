@@ -1,3 +1,4 @@
+using ProjectRimFactory.Common;
 using UnityEngine;
 using Verse;
 
@@ -8,7 +9,7 @@ namespace ProjectRimFactory.Storage;
 internal sealed class PortDisplay
 {
     private static readonly Material Pusher = CreatePusher();
-    private static readonly Mesh Piston = Common.PartMesh.Layers("Pusher port", 3, 3);
+    private static readonly Mesh Piston = PartMesh.Layers("Pusher port", 3, 3);
     private static readonly int Drive = Shader.PropertyToID("_Drive");
     private static readonly MaterialPropertyBlock Stroke = new();
 
@@ -46,6 +47,8 @@ internal sealed class PortDisplay
     private int start = -PortMotion.Duration;
     // A transfer can be an intake even when the item has no standalone sprite.
     private PortSprite? incoming;
+    // Only for a renderer that draws the stack itself. The stack may be gone.
+    private Thing taken;
 
     internal void Release() => cargo?.Release();
 
@@ -57,8 +60,9 @@ internal sealed class PortDisplay
         return transfer;
     }
 
-    internal void Receive(PortSprite sprite)
+    internal void Receive(PortSprite sprite, Thing item)
     {
+        taken = MachineView.Renderer == null ? null : item;
         incoming = sprite;
         start = Find.TickManager.TicksGame;
     }
@@ -66,6 +70,7 @@ internal sealed class PortDisplay
     internal void Deliver()
     {
         incoming = null;
+        taken = null;
         start = Find.TickManager.TicksGame;
     }
 
@@ -84,11 +89,29 @@ internal sealed class PortDisplay
         cargo.Draw(center, transfer, item, sprite);
     }
 
+    // The piston of the pusher has no state to hand over yet.
+    internal bool CanBeReplaced => cargo != null;
+
+    internal PortView View(PortTransfer transfer, Thing item, Building storage)
+    {
+        int frame = transfer.Moving ? PortMotion.Frame(transfer.Age, transfer.Intake) : PortMotion.Duration;
+        return new()
+        {
+            Display = this, Transfer = transfer, Frame = frame,
+            Item = transfer.Moving && transfer.Intake ? taken : item,
+            Band = refrigerated ? null : BandColor(storage)
+        };
+    }
+
+    internal void DrawLights(Vector3 opening, Vector3 rim, PortTransfer transfer) => cargo.DrawLights(opening, rim, transfer);
+
+    // Read live cosmetic data so palette changes, pastes and re-linking work on pause.
+    private static Color BandColor(Building storage) =>
+        StorageDisplay.Unpack(storage?.GetComp<CompStorageDisplay>()?.Appearance?.PortColor ?? 0x565E60);
+
     private void DrawBand(Vector3 center, Building storage)
     {
-        // Read live cosmetic data so palette changes, pastes and re-linking work on pause.
-        var look = storage?.GetComp<CompStorageDisplay>()?.Appearance;
-        BandProperties.SetColor(Tint, StorageDisplay.Unpack(look?.PortColor ?? 0x565E60));
+        BandProperties.SetColor(Tint, BandColor(storage));
         center.y += Altitudes.AltInc;
         Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(center, Quaternion.identity, Vector3.one),
             advanced ? SplitBand : Band, 0, null, 0, BandProperties);

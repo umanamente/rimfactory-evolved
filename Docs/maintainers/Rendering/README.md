@@ -32,6 +32,14 @@ The simulation finishes a belt's job, waits one tick and only then hands the sta
 
 An item texture that needs its own renderer falls back to ordinary drawing. Buffers rotate through several slots, because the GPU can still be reading the previous one. An empty item batch goes to a [TransitPool](../../../Modules/Logistics/Shared/Code/Logic/TransitPool.cs) with a byte budget and waits before another texture can reuse it.
 
+## Drawing by another mod
+
+A separate mod can draw arms and ports itself, such as with 3D models. [MachineView](../../../Compatibility/Shared/MachineView/Code/MachineView.cs) is the only place it should use. It assigns a `MachineRenderer`, which says which machines it replaces and receives their pose in every frame: angle, reach and grip of an arm, or the frame of a port transfer, the stack and the color band. `PortView.DrawLights` draws the usual light and mist at another height.
+
+The rest of the code can change freely. In `MachineView`, add members and raise `Version`, but do not rename or remove a member. A new method of `MachineRenderer` must be virtual and do nothing, so that an older mod still loads. Without a renderer the check costs one comparison.
+
+`TransitMotion.Arm` repeats the arm movement of [RFE_TransitSprite.vert.glsl](../../../Modules/Logistics/Shared/Graphics/Shaders/Map/RFE_TransitSprite.vert.glsl). Change both together.
+
 ## Shaders
 
 A `ShaderDef` names the GLSL stages. A `ShaderTypeDef` with the path `Map/<name>` exposes the shader to materials. The engine compiles GLSL 450 for its own renderer. These are not OpenGL programs, and the camera and lighting blocks come from the engine.
