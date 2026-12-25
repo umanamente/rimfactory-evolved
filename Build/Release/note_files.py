@@ -25,7 +25,7 @@ PARTS = {"warning": 1, "highlights": 3, "also_new": 20, "fixed": 20, "good_to_kn
 HEADINGS = {"highlights": "Highlights", "also_new": "Also new", "fixed": "Fixed", "good_to_know": "Good to know"}
 WORDS = {"warning": "Warning", **HEADINGS}
 KNOWN = "The text knows the commits from {start} to {end}."
-AUTHOR = re.compile(r"(?m)^(?:Written|Completed) by (\S+), .+$")  # Lines in commits.md.
+AUTHOR = re.compile(r"(?m)^(?:Written|Completed) by (?P<model>\S+), profile (?P<profile>\S+), .+$")  # Lines in commits.md.
 ORIGIN = re.compile(r"<!-- draft (\{.+\}) -->\n")  # The first line of a draft.
 FOR_TRANSLATORS = "\n### For translators\n\n"  # Only drafts have this part. Otherwise it is a file of its own.
 

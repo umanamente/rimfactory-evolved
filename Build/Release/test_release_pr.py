@@ -6,6 +6,7 @@ from unittest import mock
 import player_notes
 import release
 import release_pr
+import site_pages
 from note_files import Folder, fingerprint
 from test_player_notes import GOOD
 
@@ -151,7 +152,9 @@ class Branches(unittest.TestCase):
         self.refresh()
         self.assertIn(f"@{drawn}/.github/buttons/run-checks.svg", self.open[0]["body"])
 
-    def test_the_rows_of_the_texts(self):
+    @mock.patch.object(site_pages, "download", side_effect=OSError("503"))
+    def test_the_rows_of_the_texts(self, _):
+        self.commit("develop", "# Arms", "Docs/Gamers/Arms.md", push=True)
         self.commit("develop", "feat(arms): add settings", "C.cs", push=True)
         release_pr.sync()
         folder = Folder("1.1.0", self.root / "Docs/ReleaseNotes")
@@ -161,10 +164,10 @@ class Branches(unittest.TestCase):
         folder.write("translations/german.md", f"<!-- English text {fingerprint(folder.notes())}. Warning: Achtung -->\nText")
         place = "https://github.com/umanamente/rimfactory-evolved/%s/develop/Docs/ReleaseNotes/1.1.0/%s"
         self.assertEqual(see(), (f"Up to date, written by big-model · [Read]({place % ('blob', 'notes.md')})",
-                                 f"1 of 29 up to date · [Read]({place % ('tree', 'translations')})", f"[big]({place % ('blob', 'drafts/big.md')})"))
+                                 f"1 of 29 up to date · [Read]({place % ('tree', 'translations')})", player_notes.table(folder, "v1.0.0", "HEAD")))
         self.commit("develop", "fix(arms): keep a stack", "D.cs")
-        self.assertTrue(see()[0].startswith("**Out of date**: 1 new change, written by big-model · [Read]"))
-        self.assertTrue(see()[2].endswith(" (out of date)"))
+        self.assertRegex(see()[0], r"^\*\*Out of date\*\*: \[1 commit behind\]\(\S+/commit/\w+\), written by big-model · \[Read\]")
+        self.assertIn(f"| ✓ [big]({place % ('blob', 'drafts/big.md')}), **in use** | [1 commit behind](", release_pr.summary(*see(), "Passed", "checks"))
         folder.write("commits.md", "The text knows the commits from v1.0.0 to 0123456789.")
         self.assertIn("does not match the history", see()[0])
         folder.write("notes.md", "Only words")

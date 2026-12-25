@@ -38,10 +38,11 @@ from pathlib import Path
 import note_backends
 import release
 import site_pages
-from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown, price
+from note_files import AUTHOR, FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
 from steam_text import change_note, steam_text
 
 SETTINGS = Path(__file__).with_name("note_writers.json")
+PAGE = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'umanamente/rimfactory-evolved')}"
 SCOUT_LIMIT = 150_000  # Characters in one request. The small model costs more above 100,000 tokens.
 PACKET_LIMIT = 700_000  # Characters. Later files are only listed, and the model opens them with a tool.
 TOOL_LIMIT = 30_000  # Characters in one answer of a tool.
@@ -54,6 +55,7 @@ STEAM_LIMIT = 8000  # Bytes. Steam counts a line break twice.
 
 SKIPPED = re.compile(r"(^|/)Tests/|/(Localization|Languages)/(?!English/)|^\.github/|^Build/(?!Package/)|^Docs/(maintainers|ReleaseNotes)/")
 TEXT = (".md", ".xml", ".cs")
+PLACES = ("*.md", "*.xml", "*.cs", ":(exclude)Tests", ":(exclude,glob)**/Tests/**")
 ALWAYS = re.compile(r"^Docs/Gamers/|/English/")  # The scout cannot drop these.
 ORDER = (re.compile(r"^Docs/Gamers/"), re.compile(r"/English/"), re.compile(r"\.xml$"), re.compile(r"\.cs$"), re.compile(r""))
 
@@ -230,11 +232,23 @@ class Changes:
             return "Cannot read it. Check the path with search, or the name in the list of pages.", True
         return (text if len(text) <= TOOL_LIMIT else text[:TOOL_LIMIT] + "\n[cut here]"), False
 
+    def unknown(self, words):
+        """The words that neither this nor the previous release contains. One search for all is fast, but a word can hide in a longer one."""
+        for version in (self.end, self.start):
+            if words:
+                patterns = [part for word in sorted(words) for part in ("-e", word)]
+                try:
+                    lines = [line[len(version) + 1:].split(":") for line in self.git("grep", "-o", "-i", "-F", *patterns, version, "--", *PLACES).splitlines()]
+                except subprocess.CalledProcessError:
+                    lines = []
+                found = {line[-1].lower() for line in lines if not SKIPPED.search(line[0])}
+                words = {word for word in words if word.lower() not in found}
+        return {word for word in words if not self.search(word) and not self.search(word, self.start)}
+
     def search(self, text, version=None):
         version = version or self.end
-        places = ("*.md", "*.xml", "*.cs", ":(exclude)Tests", ":(exclude,glob)**/Tests/**")
         try:
-            lines = self.git("grep", "-n", "-i", "-F", "-e", text, version, "--", *places).splitlines()
+            lines = self.git("grep", "-n", "-i", "-F", "-e", text, version, "--", *PLACES).splitlines()
         except subprocess.CalledProcessError:  # git answers with an error when nothing is found.
             return ""
         lines = [line[len(version) + 1:] for line in lines]
@@ -291,11 +305,11 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
     for_players = [text for text, _ in texts]
     if len(notes["internal"]) > INTERNAL_ENTRIES:
         found.append(f"internal may have at most {INTERNAL_ENTRIES} entries")
+    words = set()
     for text in [e["developers"] for e in entries(notes)] + [e["text"] for e in notes["internal"]]:
         texts.append((re.sub(r"`[^`\n]+`", lambda code: "x" * len(code[0]), text), DEVELOPER_LIMIT))
-        for word in {w for code in re.findall(r"`([^`]+)`", text) for w in re.findall(r"[^\W\d]\w+", code)}:
-            if not changes.search(word) and not changes.search(word, changes.start):
-                found.append(f"The code does not contain the name `{word}`")
+        words.update(w for code in re.findall(r"`([^`]+)`", text) for w in re.findall(r"[^\W\d]\w+", code))
+    found += [f"The code does not contain the name `{word}`" for word in sorted(changes.unknown(words))]
     if len(notes["for_translators"]) > HINTS:
         found.append(f"for_translators may have at most {HINTS} hints")
     for hint in notes["for_translators"]:
@@ -313,9 +327,14 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
                 found.append(f'The game and the guides do not contain the name "{name}"')
         if len(text) > limit:
             found.append(f"Shorten it to {limit - 20} characters, it has {len(text)}: {text}")
-    if len(re.sub(r"\[img\].*?\[/img\]|\[[^\]]*\]", "", steam_text(markdown(notes)))) > longest:  # Tags and links are no text to read.
+    if length(notes) > longest:
         found.append(f"The notes must be shorter than {longest} characters without the parts for developers")
     return found
+
+
+def length(notes):
+    """How much players read in Steam. Tags and links are no text."""
+    return len(re.sub(r"\[img\].*?\[/img\]|\[[^\]]*\]", "", steam_text(markdown(notes))))
 
 
 def steam_size(version, text):
@@ -514,8 +533,7 @@ def status(folder, start, end):
     new = later(start, end, known) if notes and known else []
     old = [code for code in LANGUAGES if notes and folder.outdated(code, notes)]
     missing = [code for code in LANGUAGES if not folder.translation(code)]
-    drafts = {profile: origin | {"outdated": not contains(end, origin["commit"]) or bool(later(start, end, origin["commit"]))} for profile, origin in folder.drafts().items()}
-    return {"version": folder.version, "text": "missing" if not notes else "outdated" if new else "finished", "new_commits": new, "drafts": drafts,
+    return {"version": folder.version, "text": "missing" if not notes else "outdated" if new else "finished", "known": known, "new_commits": new,
             "translations": {"finished": [c for c in LANGUAGES if notes and c not in old], "outdated": [c for c in old if c not in missing], "missing": missing}}
 
 
@@ -574,16 +592,52 @@ def take(folder, start, end, profile):
     folder.save_commits(start, origin["commit"], Changes(start, origin["commit"]).commits, [signature("written", origin | {"profile": profile})])
 
 
-def compared(folder, done, reports):
+def behind(known, new):
+    """Counts the commits that a text lacks, with a link to them."""
+    return f"[{len(new)} commit{'s' if len(new) > 1 else ''} behind]({PAGE}/{f'commit/{new[0]}' if len(new) == 1 else f'compare/{known}...develop'})"
+
+
+def table(folder, start, end, version=None):
+    """The drafts as Markdown, the one in use first, or nothing. The version names the folder in develop when it differs."""
+    drafts, profiles = folder.drafts(), json.loads(SETTINGS.read_text(encoding="utf-8"))["profiles"]
+    if not drafts:
+        return ""
+    author = AUTHOR.search(folder.read("commits.md"))
+    used, changes = author and folder.read("notes.md") and author["profile"], Changes(start, end)
+    rows = ["| Draft | Status | Cost | Length | Written |", "|---|---|---|---|---|"]
+    for profile in sorted(drafts, key=lambda name: (name != used, [*profiles, name].index(name))):
+        origin, about = drafts[profile], profiles.get(profile, {"name": profile, "pays": "no charge"})
+        if not contains(end, origin["commit"]):
+            state = "Older than the present history"
+        else:
+            state = behind(origin["commit"], new) if (new := later(start, end, origin["commit"])) else "Up to date"
+        size, changed = "", ""
+        try:
+            notes = folder.draft(profile)
+            found, size = wrong_texts(notes, changes), f"{length(notes):,} characters"
+            changed = ", changed since" if profile == used and markdown(notes) != folder.read("notes.md") else ""
+        except ValueError as error:
+            found = [f"Cannot be used, {error}"]
+        more = [f"{len(found) - 3} more problems"] if len(found) > 4 else found[3:]
+        state += "".join(f"<br>⚠ {problem}" for problem in [*found[:3], *more]).replace("|", "\\|")
+        name = f"[{about['name']}]({PAGE}/blob/develop/Docs/ReleaseNotes/{version or folder.version}/drafts/{profile}.md)"
+        date = datetime.date.fromisoformat(origin["date"])
+        cost = f"${origin['cost']:.2f}" if origin["cost"] else about["pays"]
+        rows.append(f"| {f'✓ {name}, **in use**{changed}' if profile == used else name} | {state} | {cost} | {size} | {date:%b} {date.day} |")
+    return "\n".join(rows)
+
+
+def compared(folder, start, end, done, reports):
     """The drafts for the page of the run on GitHub."""
-    rows, texts = [], []
-    for profile, origin in folder.drafts().items():
-        notes = folder.draft(profile)
-        rows.append(f"| {profile} | {origin['model']} | {origin['date']} | {price(origin)} | {done.get(profile, 'not in this run')} |")
+    texts = [table(folder, start, end), "This run: " + ", ".join(f"{profile} {result}" for profile, result in done.items()) + "."]
+    for profile in folder.drafts():
+        try:
+            notes = folder.draft(profile)
+        except ValueError:  # The table names the mistake.
+            continue
         how = f"\n\n<details><summary>How it was made</summary>\n\n{reports[profile]}\n</details>" if profile in reports else ""
         texts.append(f"<details><summary><b>{profile}</b>: {notes['title']}</summary>\n\n{markdown(notes)}{how}\n</details>")
-    failed = [f"| {profile} | | | | failed, see the log |" for profile, result in done.items() if result == "failed" and profile not in folder.drafts()]
-    return "\n".join(["| Draft | Model | Date | Cost | This run |", "|---|---|---|---|---|", *rows, *failed]) + "\n\n" + "\n\n".join(texts) + "\n"
+    return "\n\n".join(text for text in texts if text) + "\n"
 
 
 def main():
@@ -662,7 +716,7 @@ def main():
 
             done = write_drafts(folder, start, end, names if args.use == "all" else names[:1], write_draft, args.again)
             print("\n".join(f"The draft of {profile}: {result}" for profile, result in done.items()))
-            note_backends.summary(compared(folder, done, reports))
+            note_backends.summary(compared(folder, start, end, done, reports))
             return sys.exit("No drafts") if set(done.values()) == {"failed"} else None
     except ValueError as error:
         sys.exit(f"{'::error title=Release notes::' if 'GITHUB_ACTIONS' in os.environ else ''}{error}")

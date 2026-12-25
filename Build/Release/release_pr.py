@@ -18,9 +18,9 @@ import sys
 import player_notes
 import release
 from note_files import AUTHOR, Folder
+from player_notes import PAGE
 
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "umanamente/rimfactory-evolved")
-PAGE = f"https://github.com/{REPOSITORY}"
 # raw.githubusercontent.com sometimes answers 503, and the page then shows a broken picture. This mirror of public
 # repositories keeps every file of a commit for good.
 BUTTONS = f"https://cdn.jsdelivr.net/gh/{REPOSITORY}@{{commit}}/.github/buttons"
@@ -70,7 +70,7 @@ def behind():
 
 
 def notes_state(version, start, end, folder=None):
-    """Returns the texts for the rows of the release notes, of the translations and of the drafts."""
+    """Returns the texts for the rows of the release notes and of the translations, and the table of the drafts."""
     if not version:
         return "Not needed, nothing changes for players", "Not needed", ""
     folder = folder or Folder(version)
@@ -81,12 +81,11 @@ def notes_state(version, start, end, folder=None):
         state = player_notes.status(folder, start, end)
     except ValueError as error:
         return f"**Cannot be published**: `notes.md`, {error}{text_page}", "Waiting for the English text", ""
-    drafts = " · ".join(f"[{name}]({saved % 'blob'}/drafts/{name}.md){' (out of date)' if draft['outdated'] else ''}" for name, draft in state["drafts"].items())
+    drafts = player_notes.table(folder, start, end, old)
     if state["text"] == "missing":
         return "Not written yet", "Waiting for the English text", drafts
-    count = len(state["new_commits"])
-    if count:
-        text = f"**Out of date**: {count} new change{'s' if count > 1 else ''}"
+    if state["new_commits"]:
+        text = "**Out of date**: " + player_notes.behind(state["known"], state["new_commits"])
     elif folder.known() and not player_notes.known_commit(folder, start, end):
         text = "**Check by hand**: the text does not match the history of develop"
     else:
@@ -130,8 +129,10 @@ def summary(notes, translations, drafts, build, build_page, lacks=0, reason=None
     parts = [START]
     if lacks:
         parts.append(f"> [!WARNING]\n> develop lacks {lacks} commit{'s' if lacks > 1 else ''} of main and could not be updated: {reason or 'the workflow has not run yet'}. Merge main into develop by hand.")
-    rows = {"Release notes": notes, "Drafts to compare": drafts, "Translations": translations, "Build and tests": f"[{build}]({build_page})"}
-    parts.append("| | |\n|---|---|\n" + "\n".join(f"| {name} | {text} |" for name, text in rows.items() if text))
+    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | [{build}]({build_page}) |")
+    if drafts:
+        parts.append(f"**Drafts of the release notes**\n\n{drafts}")
+        parts.append('Only commits that players notice are counted. To use another draft, press **Generate release notes** and select "Use the draft of this model".')
     parts.append(" ".join([button("release-notes", "Generate release notes", texts), button("translations", "Translate", texts), button("run-checks", "Run checks", build_page)]))
     parts.append("Each button opens a page where you choose options and confirm. Nothing starts from here.")
     return "\n\n".join([*parts, END])

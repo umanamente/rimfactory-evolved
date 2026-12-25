@@ -401,9 +401,35 @@ class Saved(unittest.TestCase):
         self.assertEqual(list(self.asked), ["three"])
         self.assertEqual(self.draft(one=GOOD, again=True), {"one": "written"})
         self.commit("fix(arms): keep a stack")
-        self.assertEqual({name: draft["outdated"] for name, draft in player_notes.status(self.folder, "v1.0.0", "HEAD")["drafts"].items()}, {"one": True, "three": True, "two": True})
+        self.assertEqual(self.table().count("| [1 commit behind]("), 3)
         self.assertEqual(self.draft(two=changed(title="More arms")), {"two": "completed"})
         self.assertEqual((self.asked["two"][1]["title"], self.folder.drafts()["two"]["cost"]), ("Other arms", 3.0))
+
+    def table(self):
+        return player_notes.table(self.folder, "v1.0.0", "HEAD")
+
+    def test_the_table_compares_the_drafts(self):
+        self.assertEqual(self.table(), "")
+        self.draft(glm=changed(title="Other arms"), openai=changed(summary="Arms do `more`."))
+        self.folder.save_draft("glm", self.folder.drafts()["glm"] | {"cost": 0}, self.folder.draft("glm"))
+        player_notes.take(self.folder, "v1.0.0", "HEAD", "glm")
+        place = "https://github.com/umanamente/rimfactory-evolved/blob/develop/Docs/ReleaseNotes/1.1.0/drafts"
+        first, second = self.table().splitlines()[2:]
+        self.assertTrue(first.startswith(f"| ✓ [GLM 5.3]({place}/glm.md), **in use** | Up to date"))
+        self.assertRegex(first, r" \| free \| \d+ characters \| Jan 2 \|$")
+        self.assertTrue(second.startswith(f"| [OpenAI GPT-6.3 Astra]({place}/openai.md) | Up to date<br>"))
+        self.assertIn("⚠ Only plain text is allowed: Arms do `more`.", second)
+        self.assertIn(" | $1.50 | ", second)
+        self.folder.write("notes.md", self.folder.read("notes.md").replace("Arms do more.", "Arms do what I say."))
+        self.folder.write("drafts/openai.md", self.folder.read("drafts/openai.md").replace("### Highlights", "### Magic | tricks"))
+        self.commit("fix(arms): keep a stack")
+        self.commit("feat(arms): add a crane")
+        first, second = self.table().splitlines()[2:]
+        self.assertIn("**in use**, changed since | [2 commits behind](https://github.com/umanamente/rimfactory-evolved/compare/", first)
+        self.assertIn("⚠ Cannot be used, line ", second)
+        self.assertIn("### Magic \\| tricks | $1.50 |  | Jan 2 |", second)
+        self.folder.save_draft("openai", ORIGIN | {"commit": "0123456789"}, GOOD)
+        self.assertIn("| Older than the present history", self.table())
 
     def test_a_draft_becomes_the_text(self):
         self.update()
@@ -420,8 +446,8 @@ class Saved(unittest.TestCase):
 
     def test_the_page_of_the_run_compares_the_drafts(self):
         done = self.draft(one=GOOD, two=None)
-        page = player_notes.compared(self.folder, done, {"one": "Two requests"})
-        self.assertIn("| one | big-one | 2027-01-02 | $1.50 | written |\n| two | | | | failed, see the log |\n", page)
+        page = player_notes.compared(self.folder, "v1.0.0", "HEAD", done, {"one": "Two requests"})
+        self.assertIn("\n\nThis run: one written, two failed.\n\n", page)
         self.assertIn("<b>one</b>: Better arms</summary>\n\n## Better arms\n", page)
 
     def test_an_unknown_history_does_not_hurt(self):
@@ -514,6 +540,9 @@ class Profiles(unittest.TestCase):
         self.assertNotIn(first, modes)
         self.assertEqual({label for label, mode in modes.items() if mode == "all"}, {"All of them, only for drafts"})
         self.assertLessEqual(set(modes.values()) - {"all"}, set(settings["modes"]))
+        for label, mode in modes.items():
+            if mode != "all":  # The table of the drafts has the same names.
+                self.assertEqual(label, "{name}, {pays}".format_map(settings["profiles"][mode]))
         for provider in settings["providers"].values():
             self.assertEqual(form.count(f"          {provider['key']}: ${{{{ secrets.{provider['key']} }}}}\n"), 3)
 
