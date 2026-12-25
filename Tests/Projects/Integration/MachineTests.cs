@@ -136,7 +136,8 @@ public sealed partial class MachineTests : GameComponent
             // An earlier case can leave a zone or a blueprint. Both would change how the next case hauls.
             map.zoneManager.ZoneAt(cell)?.RemoveCell(cell);
             foreach (var thing in cell.GetThingList(map).ToArray())
-                if (thing is Blueprint || thing.def.category is ThingCategory.Item or ThingCategory.Building or ThingCategory.Filth or ThingCategory.Plant)
+                // Removing one blueprint can take another one of the same cell with it.
+                if (thing.Spawned && (thing is Blueprint || thing.def.category is ThingCategory.Item or ThingCategory.Building or ThingCategory.Filth or ThingCategory.Plant))
                     thing.DeSpawn();
             if (terrain != null && cell.GetTerrain(map).layerable) map.terrainGrid.RemoveTopLayer(cell, false);
             map.terrainGrid.SetTerrain(cell, terrain ?? TerrainDefOf.Concrete);

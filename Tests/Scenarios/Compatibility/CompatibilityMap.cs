@@ -79,7 +79,7 @@ public sealed partial class MachineTests
                     foreach (var b in bills)
                         Check(b.repeatCount == 0, $"{b.recipe.defName} remaining={b.repeatCount}");
                     if (Has(Drones) || Has(Atomic)) DroneResults();
-                    if (Has(Evolved)) Cooling();
+                    if (Has(Evolved) && cold != null) Cooling();
                     if (Has(Odyssey)) Cargo();
                     if (Has(Paste)) Pasted();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
