@@ -71,6 +71,7 @@ namespace ProjectRimFactory.Common
             LoadLightsOutSupport();
             LoadDubsSupport();
             LoadAdaptiveSupport();
+            LoadIsoRimSupport();
             LoadVSIESupport();
             if (ModLister.HasActiveModWithName("RimFridge: Now with Shelves!"))
             {
