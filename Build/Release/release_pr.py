@@ -119,13 +119,13 @@ def build_state(runs, checks):
 
 def summary(notes, translations, build, build_page, lacks=0, reason=None):
     pictures = BUTTONS.format(commit=release.git("log", "-1", "--format=%H", "--", ".github/buttons").strip() or "develop")
-    button = lambda name, text, page: f'<a href="{page}"><img src="{pictures}/{name}.svg" alt="{text}" height="50"></a>'
+    button = lambda name, text, page: f'<a href="{page}"><img src="{pictures}/{name}.svg" alt="{text}" height="56"></a>'
     texts = f"{PAGE}/actions/workflows/release-notes.yml"
     parts = [START]
     if lacks:
         parts.append(f"> [!WARNING]\n> develop lacks {lacks} commit{'s' if lacks > 1 else ''} of main and could not be updated: {reason or 'the workflow has not run yet'}. Merge main into develop by hand.")
     parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | [{build}]({build_page}) |")
-    parts.append(" ".join([button("release-notes", "Release notes", texts), button("translations", "Translations", texts), button("run-checks", "Run checks", build_page)]))
+    parts.append(" ".join([button("release-notes", "Generate release notes", texts), button("translations", "Translate", texts), button("run-checks", "Run checks", build_page)]))
     parts.append("Each button opens a page where you choose options and confirm. Nothing starts from here.")
     return "\n\n".join([*parts, END])
 
