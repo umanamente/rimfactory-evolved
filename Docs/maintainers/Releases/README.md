@@ -100,7 +100,7 @@ These steps are optional. The release writes whatever is missing and saves it in
 | The next version got another number | The folder of the draft is renamed |
 | The English text changed after the translation | Every translation holds a fingerprint of its English text. The outdated ones are made again, with the earlier translation as a base |
 | Only notes for developers changed | The translations stay |
-| You want a completely new text | Select "Write the text or the drafts from the beginning". Your corrections are lost |
+| You want a completely new text | Select "Write anew". Your corrections are lost |
 | You want to choose between texts | Let several models write [drafts](#drafts-of-several-models) |
 | A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". The website follows within about an hour. Correct the change note on Steam by hand |
 
@@ -129,7 +129,7 @@ Each model can write its own text, and you choose the best one:
 The file of a draft is named after its profile in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. Whoever writes `notes.md` itself leaves a draft too, and `commits.md` names the models that wrote and completed the text.
 
 - No other model steps in for a draft. When one fails, the others are saved. Run the task again, and only the missing drafts are written.
-- A draft that lacks new commits is completed by the same model. "From the beginning" writes it anew.
+- A draft that lacks new commits is completed by the same model. "Write anew" starts from the beginning.
 - Nothing is published or translated from `drafts`. Without `notes.md`, the release writes a new text and does not choose a draft. All drafts stay in the repository.
 - All drafts of a large release cost about $7 of the OpenAI credits and some of the limits of the Claude subscription.
 
@@ -149,7 +149,7 @@ The form of the **Release notes** workflow has the field for the model. [note_wr
 
 "Default order" and every release use `claude-subscription`. The repository variable `NOTE_WRITERS` can name another mode for them. The page of the run says which model wrote each text.
 
-A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write the text or the drafts from the beginning".
+A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write anew".
 
 The free models allow only a few requests a day, Gemini about 20 and OpenRouter 50 for GLM and INTELLECT together. They are often busy, so the program waits and tries again for several minutes, and a text can take half an hour. The requests are enough for the English text, but not for all translations. Run the translation again on the next day, and it adds the missing languages. The providers may use the texts for training, which does no harm here, because this repository is public.
 
