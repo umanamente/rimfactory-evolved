@@ -40,7 +40,7 @@ internal sealed partial class CompatibilityRunner
 
     internal async Task<int> Run(DateTime start, string zip)
     {
-        var selected = Matrix.Rows.Where(r => !options.Profiles.Any() || options.Profiles.Contains(r.Name)).ToArray();
+        var selected = Matrix.Rows.Where(r => options.Profiles.Count == 0 || options.Profiles.Contains(r.Name)).ToArray();
         await Prepare(selected);
         if (zip != null && Hash(options.Package) != zip) throw new IOException("Package changed during staging.");
         Console.WriteLine($"RimWorld {request.Version}, DLL {request.DllSha256}");

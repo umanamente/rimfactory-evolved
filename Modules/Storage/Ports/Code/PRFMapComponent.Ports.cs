@@ -18,11 +18,7 @@ namespace ProjectRimFactory.Common
 
         public void DeRegisteradvancedIOLocations(IntVec3 pos)
         {
-            if (GetAdvancedIOLocations.ContainsKey(pos))
-            {
-                GetAdvancedIOLocations.Remove(pos);
-            }
-
+            GetAdvancedIOLocations.Remove(pos);
         }
     }
 }

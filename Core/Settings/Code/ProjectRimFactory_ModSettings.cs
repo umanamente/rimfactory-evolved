@@ -182,7 +182,7 @@ namespace ProjectRimFactory.Common
             list.Begin(viewRect);
 #if DEBUG
             list.Label("Debug Symbols:");
-            foreach (var f in (Debug.Flag [])Enum.GetValues(typeof(Debug.Flag))) {
+            foreach (var f in Enum.GetValues<Debug.Flag>()) {
                 bool ischecked = (f & Debug.activeFlags) > 0;
                 list.CheckboxLabeled(f.ToString(), ref ischecked, f.ToString());// use Desc to force list to highlight
                 if (!ischecked == (f & Debug.activeFlags) > 0) {
@@ -757,7 +757,7 @@ namespace ProjectRimFactory.Common
         {
             if (!base.Initialize())
                 return false;
-            if (enumType == null || this.enumType.GetEnumValues().Cast<object>().Count() == 0)
+            if (enumType == null || this.enumType.GetEnumValues().Length == 0)
             {
                 Log.Error("invalid enumType on Settings.xml");
                 return false;

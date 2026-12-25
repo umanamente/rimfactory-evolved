@@ -421,7 +421,7 @@ internal sealed class CatalogAudit
                     if (from == to) row.SameAsEnglish.Add(key);
                     if (Parameters(from) != Parameters(to))
                         Errors.Add($"{scope}/{row.Language}/{key} arguments: [{Parameters(from)}] vs [{Parameters(to)}]");
-                    if (Rich.Matches(from).Count != Rich.Matches(to).Count) Review.Add($"{scope}/{row.Language}/{key} markup changed");
+                    if (Rich.Count(from) != Rich.Count(to)) Review.Add($"{scope}/{row.Language}/{key} markup changed");
                 }
             }
         }

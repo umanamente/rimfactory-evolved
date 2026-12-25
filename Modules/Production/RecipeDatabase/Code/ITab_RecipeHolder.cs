@@ -86,7 +86,7 @@ namespace ProjectRimFactory.SAL3.Things
             if (!showLearnable && recipes[recipe] == Enum_RecipeStatus.Learnable) return false;
             if (!showQueued && recipes[recipe] == Enum_RecipeStatus.Queued) return false;
             if (!showSaved && recipes[recipe] == Enum_RecipeStatus.Saved) return false;
-            if (search != string.Empty && !recipe.label.ToLower().Contains(search.ToLower())) return false;
+            if (search != string.Empty && !recipe.label.Contains(search, StringComparison.CurrentCultureIgnoreCase)) return false;
 
             //The item is above the view (including a safety margin of one item)
             if (curY + RowHeight - scrollY < 0)
@@ -200,10 +200,7 @@ namespace ProjectRimFactory.SAL3.Things
             {
                 if (Widgets.ButtonText(rect, "PRF_RecipeTab_Button_Cancel".Translate()))
                 {
-                    if (ParrentDB.QueuedRecipes.Contains(recipe))
-                    {
-                        ParrentDB.QueuedRecipes.Remove(recipe);
-                    }
+                    ParrentDB.QueuedRecipes.Remove(recipe);
 
                 }
 

@@ -136,7 +136,7 @@ namespace ProjectRimFactory.Common
 #if DEBUG
                 name = methodName;
 #endif
-                var checkSpecial = methodName.ToLower();
+                var checkSpecial = methodName.ToLowerInvariant();
                 if (specialNames.TryGetValue(checkSpecial, out ProductChangerDel d))
                 {
                     del = d;
@@ -485,7 +485,8 @@ namespace ProjectRimFactory.Common
         {
             if (xmlRoot.Attributes["Chance"] != null)
             {
-                float.TryParse(xmlRoot.Attributes["Chance"].Value, out chance);
+                if (!float.TryParse(xmlRoot.Attributes["Chance"].Value, out chance))
+                    Log.Error($"Invalid Chance in {xmlRoot.OuterXml}");
             }
             bonuses = xmlRoot.ChildNodes.Cast<XmlNode>().Where(n => n.NodeType == XmlNodeType.Element)
                     .Select(n => n as XmlElement)
@@ -552,15 +553,18 @@ namespace ProjectRimFactory.Common
             DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "def", xmlRoot.Name, null, null);
             if (xmlRoot.Attributes["Weight"] != null)
             {
-                float.TryParse(xmlRoot.Attributes["Weight"].Value, out weight);
+                if (!float.TryParse(xmlRoot.Attributes["Weight"].Value, out weight))
+                    Log.Error($"Invalid Weight in {xmlRoot.OuterXml}");
             }
             if (xmlRoot.Attributes["Count"] != null)
             {
-                int.TryParse(xmlRoot.Attributes["Count"].Value, out count);
+                if (!int.TryParse(xmlRoot.Attributes["Count"].Value, out count))
+                    Log.Error($"Invalid Count in {xmlRoot.OuterXml}");
             }
             if (xmlRoot.Attributes["Quality"] != null)
             {
-                int.TryParse(xmlRoot.Attributes["Quality"].Value, out quality);
+                if (!int.TryParse(xmlRoot.Attributes["Quality"].Value, out quality))
+                    Log.Error($"Invalid Quality in {xmlRoot.OuterXml}");
             }
             if (xmlRoot.Attributes["MaterialDef"] != null)
             {
