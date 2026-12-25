@@ -88,6 +88,7 @@ jobs:
     if: needs.build.outputs.version != '' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     permissions:
       contents: write
+      statuses: write
     uses: ./.github/workflows/release-notes.yml
     with:
       task: Write the English text
@@ -145,6 +146,7 @@ jobs:
     if: ${{ !cancelled() && needs.release.result == 'success' && needs.notes.outputs.written }}
     permissions:
       contents: write
+      statuses: write
     uses: ./.github/workflows/release-notes.yml
     with:
       task: Translate the English text

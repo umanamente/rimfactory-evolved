@@ -1,4 +1,6 @@
+import contextlib
 import copy
+import io
 import json
 import os
 import re
@@ -100,8 +102,8 @@ class FakeBackend:
         return self.chats[-1]
 
 
-BEST = {"writer": "big", "max_cost": 2.0}
-ECONOMY = {"writer": "big", "scout": "small", "max_cost": 2.0}
+BEST = {"name": "Big", "writer": "big", "max_cost": 2.0}
+ECONOMY = {"name": "Small", "writer": "big", "scout": "small", "max_cost": 2.0}
 
 
 def setUpModule():
@@ -655,28 +657,43 @@ class OpenAi(unittest.TestCase):
 
 
 class Free(unittest.TestCase):
-    def write(self, *answers):
-        busy = type("RateLimitError", (ConnectionError,), {})
-        package = mock.Mock(OpenAIError=ConnectionError, RateLimitError=busy)
+    def write(self, *answers, names=("glm",)):
+        busy, overloaded = (type(name, (ConnectionError,), {}) for name in ("RateLimitError", "InternalServerError"))
+        silent = type("APIConnectionError", (ConnectionError,), {})
+        package = mock.Mock(OpenAIError=ConnectionError, RateLimitError=busy, InternalServerError=overloaded, APIConnectionError=silent)
         notes = mock.Mock(finish_reason="stop", message=mock.Mock(content=json.dumps(GOOD), tool_calls=None))
-        package.OpenAI.return_value.chat.completions.create.side_effect = [busy(a) if isinstance(a, str) else mock.Mock(choices=[notes], usage=mock.Mock(prompt_tokens=9, completion_tokens=9)) for a in answers]
+        package.OpenAI.return_value.chat.completions.create.side_effect = [{"503": overloaded, "silent": silent}.get(a, busy)(a) if isinstance(a, str) else mock.Mock(choices=[notes], usage=mock.Mock(prompt_tokens=9, completion_tokens=9)) for a in answers]
         settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
         self.create = package.OpenAI.return_value.chat.completions.create
-        with mock.patch.dict("sys.modules", openai=package), mock.patch.object(note_backends.time, "sleep") as self.sleep:
-            return write_with_first(settings, ["glm"], {"OPENROUTER_API_KEY": "key"}, Changes("old", "new", git), "1.1.0")
+        self.waited = 0
+
+        def sleep(seconds):
+            self.waited += seconds
+
+        with mock.patch.dict("sys.modules", openai=package), mock.patch("time.sleep", sleep), mock.patch("time.monotonic", lambda: self.waited), \
+                contextlib.redirect_stderr(io.StringIO()) as self.log:
+            return write_with_first(settings, names, {"OPENROUTER_API_KEY": "key"}, Changes("old", "new", git), "1.1.0", patience=3600)
 
     def test_it_waits_for_a_busy_model(self):
-        self.assertEqual(self.write("busy", "busy", GOOD, GOOD)[2], GOOD)
-        self.assertEqual(self.sleep.call_count, 2)
-        self.assertIsNone(self.write(*["busy"] * 5)[2])
+        self.assertEqual(self.write("busy", "503", "silent", GOOD, GOOD)[2], GOOD)
+        self.assertEqual(self.waited, 30 + 60 + 120)
+        self.assertIn("GLM 5.3 is busy, retry in 30 s, 60 min left\nGLM 5.3 writes the text\n", self.log.getvalue())
+        self.assertIn("GLM 5.3 does not answer, retry in 2 min, 58 min left\nGLM 5.3 does not answer, retry in 1 min", self.log.getvalue())
+
+    def test_it_waits_longer_when_nobody_steps_in(self):
+        self.assertIsNone(self.write(*["busy"] * 99)[2])
+        self.assertEqual(self.waited, 3600)
+        self.assertIsNone(self.write(*["busy"] * 99, names=["glm", "intellect"])[2])
+        self.assertEqual(self.waited, 450 + 3600)
 
     def test_it_thinks_as_long_as_the_provider_is_told(self):
         self.write(GOOD, GOOD)
         self.assertEqual(self.create.call_args.kwargs["reasoning_effort"], "high")
 
     def test_it_does_not_wait_for_the_next_day(self):
-        self.assertIn("per-day", self.write("free-models-per-day")[3][0])
-        self.sleep.assert_not_called()
+        for limit in "free-models-per-day", "GenerateRequestsPerDayPerProjectPerModel-FreeTier":
+            self.assertIn(limit, self.write(limit)[3][0])
+            self.assertEqual(self.waited, 0)
 
 
 class Subscription(unittest.TestCase):
