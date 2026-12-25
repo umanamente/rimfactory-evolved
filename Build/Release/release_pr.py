@@ -74,11 +74,13 @@ def notes_state(version, start, end, folder=None):
     if not version:
         return "Not needed, nothing changes for players", "Not needed"
     folder = folder or Folder(version)
-    folder.rename_draft(release.versions())  # "Release notes" does the same before it writes.
+    old = folder.rename_draft(release.versions())  # "Release notes" does the same before it writes.
+    saved = f"{PAGE}/%s/develop/Docs/ReleaseNotes/{old or version}"  # develop still has the folder with the old name.
+    text_page, translations_page = f" · [Read]({saved % 'blob'}/notes.md)", f" · [Read]({saved % 'tree'}/translations)"
     try:
         state = player_notes.status(folder, start, end)
     except ValueError as error:
-        return f"**Cannot be published**: `notes.md`, {error}", "Waiting for the English text"
+        return f"**Cannot be published**: `notes.md`, {error}{text_page}", "Waiting for the English text"
     if state["text"] == "missing":
         return "Not written yet", "Waiting for the English text"
     count = len(state["new_commits"])
@@ -88,8 +90,9 @@ def notes_state(version, start, end, folder=None):
         text = "**Check by hand**: the text does not match the history of develop"
     else:
         text = "Up to date"
-    done = len(state["translations"]["finished"])
-    return text, f"{done} of {done + len(state['translations']['outdated']) + len(state['translations']['missing'])} up to date"
+    counts = {name: len(codes) for name, codes in state["translations"].items()}
+    ready = f"{counts['finished']} of {sum(counts.values())} up to date"
+    return text + text_page, ready + (translations_page if counts["finished"] or counts["outdated"] else "")
 
 
 def headline(version, folder=None):

@@ -64,7 +64,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 - **Brings `main` into `develop`.** This is a fast-forward when `develop` has no commits of its own, and a merge commit otherwise. It never forces a push. When both branches changed the same lines, `develop` stays as it is, the run fails, and the summary names the files. Merge `main` into `develop` by hand then.
 - **Opens a draft from `develop` to `main`** as soon as `develop` has a change to release. Saved release notes alone open nothing. A pull request that was closed without a merge is opened again after the next change.
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
-- **Renews the summary**: the state of the release notes, the translations and the build. Text above or below the summary stays.
+- **Renews the summary**: the state of the release notes and the translations with links to the files, and the build. Text above or below the summary stays.
 
 The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 

@@ -159,13 +159,16 @@ class Branches(unittest.TestCase):
         self.assertEqual(see(), ("Not written yet", "Waiting for the English text"))
         player_notes.update(folder, "v1.0.0", "HEAD", lambda changes, earlier: GOOD)
         folder.write("translations/german.md", f"<!-- English text {fingerprint(folder.notes())}. Warning: Achtung -->\nText")
-        self.assertEqual(see(), ("Up to date", "1 of 29 up to date"))
+        place = "https://github.com/umanamente/rimfactory-evolved/%s/develop/Docs/ReleaseNotes/1.1.0/%s"
+        self.assertEqual(see(), (f"Up to date · [Read]({place % ('blob', 'notes.md')})", f"1 of 29 up to date · [Read]({place % ('tree', 'translations')})"))
         self.commit("develop", "fix(arms): keep a stack", "D.cs")
-        self.assertEqual(see()[0], "**Out of date**: 1 new change")
+        self.assertTrue(see()[0].startswith("**Out of date**: 1 new change · [Read]"))
         folder.write("commits.md", "The text knows the commits from v1.0.0 to 0123456789.")
         self.assertIn("does not match the history", see()[0])
         folder.write("notes.md", "Only words")
         self.assertIn("Cannot be published", see()[0])
+        renamed = Folder("2.0.0", folder.path.parent)
+        self.assertIn("/1.1.0/notes.md", release_pr.notes_state("2.0.0", "v1.0.0", "HEAD", renamed)[0])
         self.assertEqual(release_pr.notes_state(None, "v1.0.0", "HEAD")[1], "Not needed")
 
 
