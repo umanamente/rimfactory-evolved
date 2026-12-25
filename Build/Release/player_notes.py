@@ -38,7 +38,7 @@ from pathlib import Path
 import note_backends
 import release
 import site_pages
-from note_files import AUTHOR, FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
+from note_files import AUTHOR, FOLDER, FOR_TRANSLATORS, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
 from steam_text import change_note, steam_text
 
 SETTINGS = Path(__file__).with_name("note_writers.json")
@@ -49,7 +49,7 @@ TOOL_LIMIT = 30_000  # Characters in one answer of a tool.
 NOTES_LIMIT = 3300
 ENTRY_LIMIT, HIGHLIGHT_LIMIT, SUMMARY_LIMIT = 200, 350, 300
 DEVELOPER_LIMIT, INTERNAL_ENTRIES = 320, 8
-HINT_LIMIT, HINTS = 220, 15
+HINT_LIMIT, HINTS = 220, 50  # More hints only give a warning.
 LINKS = {"warning": 0, "highlights": 2}  # The most links in an entry, otherwise one.
 STEAM_LIMIT = 8000  # Bytes. Steam counts a line break twice.
 
@@ -74,7 +74,7 @@ RULES = """You write the release notes of RimFactory Evolved, a factory automati
 - A highlight has at most 330 characters, every other entry at most 180.
 - "developers" is a note for programmers about the same change, at most 300 characters. Only GitHub shows it, under the entry. Leave it empty when there is nothing to add. The entry itself must be complete without it.
 - "internal" holds what no player can notice but programmers should know. Only GitHub shows it, at the end. An entry has at most 300 characters, and there are at most 8.
-- "for_translators" is never published. Translators see only the parts for players and these hints, not the files. Explain a phrase only when they could get it wrong: a word with several meanings, a device and what it does, who does what, which thing "it" means, what a number counts. Copy "phrase" exactly from the text for players and explain it in one or two sentences, at most 200 characters. Leave out what is already clear, and leave the list empty if all is clear. A program adds the names of buttons in every language.
+- "for_translators" is never published. Translators see only the parts for players and these hints, not the files. Explain a phrase only when they could get it wrong: a word with several meanings, a device and what it does, who does what, which thing "it" means, what a number counts. Copy "phrase" exactly from the text for players and explain it in one or two sentences, at most 200 characters. Leave out what is already clear, and leave the list empty if all is clear. Even a large release needs no more than 50 hints. A program adds the names of buttons in every language.
 - "pages" names pages from "Pages of the website", exactly as in its first column. The program makes links of them. A highlight may have two, a live demo and a story from decisions/, every other entry one. A warning has none.
 - In "sources" list the short commit ids and the paths of changed files that prove the entry.
 - Put every feature, fix and speed commit either into the sources of an entry for players or into "left_out" with the reason. "internal" does not count here.
@@ -310,8 +310,6 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
         texts.append((re.sub(r"`[^`\n]+`", lambda code: "x" * len(code[0]), text), DEVELOPER_LIMIT))
         words.update(w for code in re.findall(r"`([^`]+)`", text) for w in re.findall(r"[^\W\d]\w+", code))
     found += [f"The code does not contain the name `{word}`" for word in sorted(changes.unknown(words))]
-    if len(notes["for_translators"]) > HINTS:
-        found.append(f"for_translators may have at most {HINTS} hints")
     for hint in notes["for_translators"]:
         if not hint["phrase"] or not any(hint["phrase"] in text for text in for_players):
             found.append(f"The text for players does not contain the phrase: {hint['phrase']}")
@@ -327,8 +325,8 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
                 found.append(f'The game and the guides do not contain the name "{name}"')
         if len(text) > limit:
             found.append(f"Shorten it to {limit - 20} characters, it has {len(text)}: {text}")
-    if length(notes) > longest:
-        found.append(f"The notes must be shorter than {longest} characters without the parts for developers")
+    if (size := length(notes)) > longest:
+        found.append(f"The parts for players have {size} characters, {size - longest} more than allowed")
     return found
 
 
@@ -359,9 +357,10 @@ def with_pictures(notes, pages, earlier=None):
 
 
 class Writer:
-    def __init__(self, backend, changes, profile, reporter=None):
+    def __init__(self, backend, changes, profile, reporter=None, attempts=None):
         self.backend, self.changes, self.profile, self.reporter = backend, changes, profile, reporter
         self.packet, self.draft, self.opened = None, None, []
+        self.attempts, self.kept = attempts, 0  # The beginning of the names of files, such as folder/glm.
 
     def scout(self):
         """Lets a small model sort the source files. A file that it forgets or does not know stays with the writer."""
@@ -392,32 +391,42 @@ class Writer:
                 results.append((number, *self.changes.tool(name, values)))
             chat.reply(results)
 
-    def checked(self, task):
-        return self.corrected(self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, task))
+    def checked(self, step, task):
+        return self.corrected(step, self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, task))
 
-    def corrected(self, chat, earlier=None):
-        notes = self.ask(chat, earlier)
-        found = problems(notes, self.changes, earlier)
-        for _ in range(2):
-            if not found:
-                break
-            print("Sent back:\n- " + "\n- ".join(found), file=sys.stderr)
-            chat.say("Correct these problems and return the complete notes:\n- " + "\n- ".join(found))
+    def corrected(self, step, chat, earlier=None):
+        for left in 2, 1, 0:
             notes = self.ask(chat, earlier)
             found = problems(notes, self.changes, earlier)
-        if found:
-            raise RuntimeError("The notes are still wrong:\n- " + "\n- ".join(found))
-        return notes
+            mistakes = "\n- ".join(["", *found])
+            self.keep(step, notes, f"{'Sent back' if left else 'Given up'} because of these mistakes:\n{mistakes}" if found else "Accepted.")
+            if not found:
+                return notes
+            if left:
+                print(f"Sent back:{mistakes}", file=sys.stderr)
+                chat.say(f"Correct these problems and return the complete notes:{mistakes}")
+        raise RuntimeError(f"The notes are still wrong:{mistakes}")
+
+    def keep(self, step, notes, result):
+        """Saves an answer for the archive of the run, so that its text is not lost when the run fails."""
+        if not self.attempts:
+            return
+        self.kept += 1
+        self.attempts.parent.mkdir(parents=True, exist_ok=True)
+        head = f"*Attempt {self.kept} of {self.profile['writer']}, {step}, {datetime.datetime.now(datetime.UTC):%H:%M} UTC, {length(notes):,} characters for players.*"
+        parts = [head, result, "---", markdown(notes), FOR_TRANSLATORS.strip(), hints(notes) or "- none"]
+        self.attempts.with_name(f"{self.attempts.name}-{self.kept}-{step}.md").write_text("\n\n".join(parts), encoding="utf-8")
 
     def complete(self, version, earlier):
         """Adds the new commits to a finished text. What a person wrote stays, unless the model insists."""
         chat = self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, COMPLETE.format(version=version, draft=draft(earlier)))
         self.draft = self.ask(chat)
+        self.keep("addition", self.draft, "Sent back to check that the finished texts stay as they were.")
         now = {text for e in entries(self.draft) + self.draft["internal"] for text in (e["text"], e.get("developers"))}
         lost = [text for e in entries(earlier) + earlier["internal"] for text in (e["text"], e.get("developers")) if text and text not in now]
         changed = "You changed these finished texts. Put them back letter by letter, except where the new commits make them wrong:\n- " + "\n- ".join(lost)
         chat.say(CONFIRM.format(changed=changed if lost else "Leave the finished entries as they are."))
-        return self.corrected(chat, earlier)
+        return self.corrected("addition", chat, earlier)
 
     def write(self, version, earlier=None):
         self.changes.minor, self.changes.told = {}, {}
@@ -435,14 +444,14 @@ class Writer:
             raise RuntimeError(f"The release is too large: reading it costs ${price:.2f}")
         if earlier:
             return self.complete(version, earlier)
-        self.draft = self.checked(WRITE.format(version=version))
-        return self.checked(REVIEW.format(version=version, draft=draft(self.draft)))
+        self.draft = self.checked("text", WRITE.format(version=version))
+        return self.checked("review", REVIEW.format(version=version, draft=draft(self.draft)))
 
 
 ANSWER_ERRORS = (RuntimeError, ValueError, KeyError, StopIteration)
 
 
-def write_with_first(settings, names, keys, changes, version, connect=note_backends.connect, earlier=None):
+def write_with_first(settings, names, keys, changes, version, connect=note_backends.connect, earlier=None, attempts=None):
     """Tries the profiles in order. Returns (name, writer, notes, reasons why earlier ones failed)."""
     failed = []
     for name in names:
@@ -453,7 +462,7 @@ def write_with_first(settings, names, keys, changes, version, connect=note_backe
         profile = settings["profiles"][name]
         helper = profile.get("report") and connect(settings, profile["report"], keys, settings["prices"])
         reporter = (helper, settings["profiles"][profile["report"]]["writer"]) if helper else None
-        writer = Writer(backend, changes, profile, reporter)
+        writer = Writer(backend, changes, profile, reporter, attempts and attempts / name)
         try:
             return name, writer, writer.write(version, earlier), failed
         except (*backend.errors, *ANSWER_ERRORS) as error:
@@ -488,6 +497,12 @@ def span(version=""):
     return version or planned, f"v{last}", "HEAD"
 
 
+def many_hints(notes, warn):
+    """Every translation reads all hints, but too many of them are no reason to write the text again."""
+    if (count := len(notes["for_translators"])) > HINTS:
+        warn(f"There are {count} hints for translators, more than the usual {HINTS}. All of them are used")
+
+
 def check(folder, start, end, warn):
     """Only a text that cannot be published is an error. The rest is the decision of the person who edits it."""
     notes = folder.notes()
@@ -497,6 +512,7 @@ def check(folder, start, end, warn):
         raise ValueError(f"Steam takes less than {STEAM_LIMIT} bytes, the text has {size}")
     for problem in wrong_texts(notes, Changes(start, end)):
         warn(problem)
+    many_hints(notes, warn)
     # A draft in develop need not know every new commit, a release must.
     if os.environ.get("GITHUB_BASE_REF", "main") in ("main", "") and (known := known_commit(folder, start, end)):
         for sha in Changes(start, end, known=known).must_mention():
@@ -549,8 +565,10 @@ def update(folder, start, end, write, again=False):
     done = "completed" if earlier else "written"
     folder.save(notes)
     folder.save_commits(start, end, changes.commits, [*(folder.authors() if earlier else ()), signature(done, origin)])
-    if not earlier:
-        folder.save_draft(origin["profile"], origin | {"commit": end}, notes)
+    # The draft of the same model follows its text, unless a person has changed the text since.
+    before = folder.drafts().get(origin["profile"]) if earlier and markdown(earlier) in folder.read(f"drafts/{origin['profile']}.md") else None
+    if before or not earlier:
+        folder.save_draft(origin["profile"], origin | {"cost": origin["cost"] + (before["cost"] if before else 0), "commit": end}, notes)
     return done
 
 
@@ -614,7 +632,7 @@ def table(folder, start, end, version=None):
         size, changed = "", ""
         try:
             notes = folder.draft(profile)
-            found, size = wrong_texts(notes, changes), f"{length(notes):,} characters"
+            found, size = wrong_texts(notes, changes, 2 * NOTES_LIMIT), f"{length(notes):,} characters"
             changed = ", changed since" if profile == used and markdown(notes) != folder.read("notes.md") else ""
         except ValueError as error:
             found = [f"Cannot be used, {error}"]
@@ -651,6 +669,7 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--folder", type=Path, default=FOLDER, help="another place for the texts, for a trial")
     parser.add_argument("--report", type=Path, help="also writes how the text was made")
+    parser.add_argument("--attempts", type=Path, help="folder for every answer of a model with the mistakes that were found in it")
     parser.add_argument("--use", default="", help="a mode or a profile from note_writers.json")
     parser.add_argument("--keys", type=Path, help="folder with files such as ANTHROPIC_API_KEY.txt, otherwise the environment is used")
     args = parser.parse_args()
@@ -682,11 +701,12 @@ def main():
 
     def write(names, changes, earlier):
         """Returns the notes, their origin and the report, or None."""
-        name, writer, notes, failed = write_with_first(settings, names, keys, changes, version, earlier=earlier)
+        name, writer, notes, failed = write_with_first(settings, names, keys, changes, version, earlier=earlier, attempts=args.attempts)
         for reason in failed:
             warn(reason)
         if not notes:
             return None
+        many_hints(notes, warn)
         origin = {"profile": name, "model": settings["profiles"][name]["writer"], "date": f"{datetime.date.today()}", "cost": round(writer.backend.meter.cost, 2)}
         print(f"Written by {origin['model']}, profile {name}, for ${origin['cost']:.2f}")
         return notes, origin, report(name, writer, notes, failed)

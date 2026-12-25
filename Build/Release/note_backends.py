@@ -92,6 +92,8 @@ class ClaudeChat:
 class OpenAiStyle:
     """Gemini, OpenRouter, a local Ollama and other services with the older chat format of OpenAI. Only the address differs."""
 
+    effort = None  # How much the model thinks. Without it the service decides.
+
     def __init__(self, key, meter, url=None):
         import openai
         self.client = openai.OpenAI(api_key=key, base_url=url, timeout=TIMEOUT, max_retries=3)
@@ -110,6 +112,8 @@ class OpenAiChat:
         self.messages = [{"role": "system", "content": system}, {"role": "user", "content": f"{files}\n\n{task}"}]
         self.request = {"model": model, "response_format": {
             "type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": schema}}}
+        if backend.effort:
+            self.request["reasoning_effort"] = backend.effort
         if tools:
             self.request["tools"] = [{"type": "function", "function": {"name": n, "description": d, "parameters": s}} for n, d, s in tools]
 
@@ -311,4 +315,7 @@ def connect(settings, name, keys, prices):
         return None
     kind = KINDS.get(profile["provider"], OpenAiStyle)
     # Without a cost limit nothing is paid, also when the same model has a price in the API.
-    return kind(key, Meter(prices if profile["max_cost"] else {}, profile["max_cost"]), provider.get("url"))
+    backend = kind(key, Meter(prices if profile["max_cost"] else {}, profile["max_cost"]), provider.get("url"))
+    if "effort" in provider:
+        backend.effort = provider["effort"]
+    return backend

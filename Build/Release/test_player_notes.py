@@ -191,7 +191,13 @@ class Checks(unittest.TestCase):
     def test_hints_belong_to_the_text(self):
         self.check("does not contain the phrase", for_translators=[{"phrase": "a belt", "meaning": "A machine."}])
         self.check("A hint must have", for_translators=[{"phrase": "a stack", "meaning": ""}])
-        self.check("at most 15", for_translators=GOOD["for_translators"] * 16)
+
+    def test_many_hints_are_kept_with_a_warning(self):
+        notes, heard = changed(for_translators=GOOD["for_translators"] * 51), []
+        self.assertEqual(problems(notes, Changes("old", "new", git)), [])
+        player_notes.many_hints(notes, heard.append)
+        player_notes.many_hints(GOOD, heard.append)
+        self.assertEqual(heard, ["There are 51 hints for translators, more than the usual 50. All of them are used"])
 
     def test_shouting_is_refused(self):
         self.check("exclamation", summary="Arms do more!")
@@ -272,6 +278,24 @@ class Scenario(unittest.TestCase):
         self.assertIn("def5678", backend.chats[0].heard[0])
         with self.assertRaises(RuntimeError):
             write(FakeBackend(changed(fixed=[]), changed(fixed=[]), changed(fixed=[])))
+
+    def test_every_answer_is_kept_with_its_mistakes(self):
+        with tempfile.TemporaryDirectory() as place:
+            folder = Path(place) / "attempts"
+            backend = FakeBackend(changed(fixed=[]), GOOD, *[changed(title="Worse", fixed=[])] * 3)
+            with self.assertRaises(RuntimeError):
+                Writer(backend, Changes("old", "new", git), BEST, attempts=folder / "glm").write("1.1.0")
+            files = {path.name: path.read_text(encoding="utf-8") for path in folder.iterdir()}
+        self.assertEqual(sorted(files), ["glm-1-text.md", "glm-2-text.md", "glm-3-review.md", "glm-4-review.md", "glm-5-review.md"])
+        self.assertIn("Sent back because of these mistakes:\n\n- Commit def5678 is neither used nor left out\n", files["glm-1-text.md"])
+        self.assertIn("Accepted.\n\n---\n\n## Better arms\n", files["glm-2-text.md"])
+        self.assertIn('- "a stack": Items of one kind in one cell.', files["glm-2-text.md"])
+        self.assertIn("Given up because", files["glm-5-review.md"])
+        self.assertIn("## Worse", files["glm-5-review.md"])
+
+    def test_the_model_learns_how_much_is_too_long(self):
+        size = player_notes.length(GOOD)
+        self.assertIn(f"The parts for players have {size} characters, 7 more than allowed", player_notes.wrong_texts(GOOD, Changes("old", "new", git), size - 7)[0])
 
 
 def later(*args):
@@ -364,6 +388,17 @@ class Saved(unittest.TestCase):
         self.assertEqual((len(changes.commits), len(changes.must_mention()), earlier["title"]), (2, 1, "Better arms"))
         self.assertIn("### Fixed and improved\n\n- Keep a stack", self.folder.read("commits.md"))
         self.assertEqual(self.update(), "kept")
+
+    def test_the_draft_follows_the_text_until_a_person_corrects_it(self):
+        self.update()
+        self.commit("fix(arms): keep a stack")
+        self.update(changed(title="Safer arms"))
+        origin = self.folder.drafts()["big"]
+        self.assertEqual((self.folder.draft("big")["title"], origin["commit"], origin["cost"]), ("Safer arms", self.folder.known(), 3.0))
+        self.folder.save(changed(title="My arms"))
+        self.commit("fix(arms): keep two stacks")
+        self.assertEqual(self.update(changed(title="Other arms")), "completed")
+        self.assertEqual(self.folder.draft("big")["title"], "Safer arms")
 
     def test_the_status_costs_nothing(self):
         see = lambda: player_notes.status(self.folder, "v1.0.0", "HEAD")
@@ -626,6 +661,7 @@ class Free(unittest.TestCase):
         notes = mock.Mock(finish_reason="stop", message=mock.Mock(content=json.dumps(GOOD), tool_calls=None))
         package.OpenAI.return_value.chat.completions.create.side_effect = [busy(a) if isinstance(a, str) else mock.Mock(choices=[notes], usage=mock.Mock(prompt_tokens=9, completion_tokens=9)) for a in answers]
         settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        self.create = package.OpenAI.return_value.chat.completions.create
         with mock.patch.dict("sys.modules", openai=package), mock.patch.object(note_backends.time, "sleep") as self.sleep:
             return write_with_first(settings, ["glm"], {"OPENROUTER_API_KEY": "key"}, Changes("old", "new", git), "1.1.0")
 
@@ -633,6 +669,10 @@ class Free(unittest.TestCase):
         self.assertEqual(self.write("busy", "busy", GOOD, GOOD)[2], GOOD)
         self.assertEqual(self.sleep.call_count, 2)
         self.assertIsNone(self.write(*["busy"] * 5)[2])
+
+    def test_it_thinks_as_long_as_the_provider_is_told(self):
+        self.write(GOOD, GOOD)
+        self.assertEqual(self.create.call_args.kwargs["reasoning_effort"], "high")
 
     def test_it_does_not_wait_for_the_next_day(self):
         self.assertIn("per-day", self.write("free-models-per-day")[3][0])
