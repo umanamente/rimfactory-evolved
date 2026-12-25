@@ -1,5 +1,7 @@
 # Drawing a conveyor with the mouse
 
+<!-- summary: Drawing a belt with the mouse, turning it with arrows, and dragging it through walls and under machines and other belts. -->
+
 To turn a short line around a machine, we had to set the direction of several individual belts. We started with the simplest part of that problem. If a belt is already on the map and points the wrong way, how many actions should it take to turn it?
 
 We tried a rotation button, arrows on the map and a tool for drawing several sections in one gesture. There was also a proposal to select the two ends of a line and let the tool suggest a connection. We combined the controls in one prototype to see how much of the route the player still needed to specify.

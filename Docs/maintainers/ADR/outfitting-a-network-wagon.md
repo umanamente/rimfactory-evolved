@@ -1,5 +1,7 @@
 # Clearing a road, returning spare steel and refuelling
 
+<!-- summary: Extra equipment of construction wagons: a cutter for trees in the way, returning unused materials, and refueling from storage. -->
+
 Once we had [stopped wagons from driving through trees](parking-on-blueprints.md), a single oak could close the only passage to a building site. Out in the open we could usually go round it. In a narrow passage the alternatives were to wait for a colonist to cut it down or to give the wagon a cutter of its own.
 
 We made the road cutter an optional part on all three chassis. It starts switched off. With it switched on, we include the time needed to fell the tree in the cost of a route. That gave us a useful check on the design. On open ground the wagon took the quicker detour and left the oak standing.

@@ -13,6 +13,8 @@ import re
 from pathlib import Path
 
 import release
+import site_pages
+from site_pages import SITE
 from steam_text import INTERNAL, LEGEND, STAMP
 
 FOLDER = release.ROOT / "Docs/ReleaseNotes"
@@ -20,8 +22,7 @@ FOLDER = release.ROOT / "Docs/ReleaseNotes"
 LANGUAGES = json.loads(Path(__file__).with_name("steam_languages.json").read_text(encoding="utf-8"))
 PARTS = {"warning": 1, "highlights": 3, "also_new": 20, "fixed": 20, "good_to_know": 4}  # The most entries in each part.
 HEADINGS = {"highlights": "Highlights", "also_new": "Also new", "fixed": "Fixed", "good_to_know": "Good to know"}
-WORDS = {"warning": "Warning", "more": "Read more", **HEADINGS}
-PAGES = "https://github.com/umanamente/rimfactory-evolved/blob/v{version}/{path}"
+WORDS = {"warning": "Warning", **HEADINGS}
 KNOWN = "The text knows the commits from {start} to {end}."
 
 
@@ -33,8 +34,14 @@ def commits(entry):
     return ", ".join(s for s in entry["sources"] if re.fullmatch(r"[0-9a-f]{7,40}", s))  # GitHub makes links of them.
 
 
-def markdown(notes, version="0.0.0", words={}):
-    """The text for GitHub. steam_text() takes the parts for developers out of it. The words replace the headings in a translation.
+def linked(entry, words):
+    """The links stand at the end, because Steam adds the address of the site to each of them."""
+    links = " · ".join(f"[{(site_pages.WORDS | words)[site_pages.kind(page)]}]({SITE}{page}/)" for page in entry["pages"])
+    return f" {links}" if links else ""
+
+
+def markdown(notes, words={}):
+    """The text for GitHub. steam_text() takes the parts for developers out of it. The words replace the headings and links in a translation.
 
     The backslash after the title of a highlight keeps the line break. Without it, GitHub joins both lines when it shows the file.
     """
@@ -49,11 +56,12 @@ def markdown(notes, version="0.0.0", words={}):
         lines = []
         for entry in notes[part]:
             if part == "highlights":
-                more = f" [{words.get('more', 'Read more')}]({PAGES.format(version=version, path=entry['guide'])})" if entry["guide"] else ""
-                lines.append(f"**{entry['name'].rstrip('.')}**\\\n{entry['text']}{more}{note(entry)}")
+                name = entry["name"].rstrip(".")
+                picture = f"![{name}]({SITE}{entry['picture']})\\\n" if entry["picture"] else ""
+                lines.append(f"**{name}**\\\n{picture}{entry['text']}{linked(entry, words)}{note(entry)}")
             else:
                 name = entry["name"]
-                lines.append(f"- {f'**{name}**' if name else ''}{entry['text'][len(name):]}{note(entry, '  ')}")
+                lines.append(f"- {f'**{name}**' if name else ''}{entry['text'][len(name):]}{linked(entry, words)}{note(entry, '  ')}")
         if lines:
             parts.append(f"### {words.get(part, heading)}\n\n" + "\n\n".join(lines))
     if notes["internal"]:
@@ -68,7 +76,7 @@ def parse(text):
     part, place = None, None  # The place takes the next lines.
 
     def add(part, name="", text=""):
-        notes[part].append({"name": name, "text": text, "developers": "", "guide": "", "sources": []})
+        notes[part].append({"name": name, "text": text, "developers": "", "pages": [], "picture": "", "sources": []})
         return notes[part][-1], "text"
 
     for number, line in enumerate(text.lstrip("\ufeff").splitlines(), 1):
@@ -88,6 +96,8 @@ def parse(text):
                 raise ValueError(f"line {number}: a note for developers must stand below an entry")
             place = notes[part][-1], "developers"
             place[0]["developers"] += " " + line[1:].strip()
+        elif part == "highlights" and notes[part] and (picture := re.fullmatch(r"!\[[^\]]*\]\(" + re.escape(SITE) + r"([^)\s]+)\)\\?", line)):
+            notes[part][-1]["picture"] = picture[1]
         elif part == "highlights" and (name := re.fullmatch(r"\*\*([^*]+)\*\*\\?", line)):
             place = add(part, name[1])
         elif part and part != "highlights" and line.startswith("- "):
@@ -100,15 +110,16 @@ def parse(text):
     notes["summary"] = notes["summary"].strip()
     if not notes["title"] or not notes["summary"]:
         raise ValueError("the text must begin with a title and a summary")
-    more = re.compile(r" \[Read more\]\(" + re.escape(PAGES).replace(r"\{version\}", r"[\d.]+").replace(r"\{path\}", r"([^)]+)") + r"\)$")
+    link = r"\[[^\]]+\]\(" + re.escape(SITE) + r"([\w/-]+)/\)"
+    links = re.compile(rf" {link}(?: · {link})*$")
     for entry in entries(notes) + notes["internal"]:
         entry["text"] = entry["text"].strip()
         field = "text" if entry in notes["internal"] else "developers"
         if found := re.search(r"(?:^| )([0-9a-f]{7,40}(?:, [0-9a-f]{7,40})*)$", entry[field]):
             entry["sources"], entry[field] = found[1].split(", "), entry[field][:found.start()]
         entry["developers"] = entry["developers"].strip()
-        if found := more.search(entry["text"]):
-            entry["guide"], entry["text"] = found[1], entry["text"][:found.start()]
+        if found := links.search(entry["text"]):
+            entry["pages"], entry["text"] = re.findall(link, found[0]), entry["text"][:found.start()]
     notes["internal"] = [{"text": e["text"], "sources": e["sources"]} for e in notes["internal"]]
     return notes
 
@@ -126,7 +137,7 @@ def texts(notes):
             if part == "highlights":
                 found[f"{part}.{i}.name"] = name
             found[f"{part}.{i}"] = f"**{name}**{entry['text'][len(name):]}" if name and part != "highlights" else entry["text"]
-    used = {"warning": notes["warning"], "more": any(e["guide"] for e in entries(notes)), **{part: notes[part] for part in HEADINGS}}
+    used = {"warning": notes["warning"], **{part: notes[part] for part in HEADINGS}}
     return found | {f"word.{key}": word for key, word in WORDS.items() if used[key]}
 
 
@@ -162,7 +173,7 @@ class Folder:
         return parse(text) | {"for_translators": [{"phrase": phrase, "meaning": meaning.strip()} for phrase, meaning in found]}
 
     def save(self, notes):
-        self.write("notes.md", markdown(notes, self.version))
+        self.write("notes.md", markdown(notes))
         self.write("for-translators.md", hints(notes))
 
     def known(self):
@@ -195,7 +206,8 @@ class Folder:
                 path.rename(self.path)
                 for file in self.path.rglob("*.md"):
                     text = file.read_text(encoding="utf-8")
-                    changed = text.replace(f"/blob/v{old}/", f"/blob/v{self.version}/").replace(f"\nRimFactory Evolved {old}\n", f"\nRimFactory Evolved {self.version}\n")
-                    file.write_text(changed, encoding="utf-8", newline="\n")
+                    for place in ("\nRimFactory Evolved {}\n", SITE + "releases/{}/"):
+                        text = text.replace(place.format(old), place.format(self.version))
+                    file.write_text(text, encoding="utf-8", newline="\n")
                 return old
         return None

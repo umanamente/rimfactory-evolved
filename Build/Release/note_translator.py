@@ -19,18 +19,20 @@ from xml.etree import ElementTree
 
 import note_backends
 import release
-from note_files import FOLDER, LANGUAGES, PARTS, Folder, fingerprint, hints, markdown, texts
-from player_notes import ANSWER_ERRORS, SETTINGS, STEAM_LIMIT, STRINGS, record, span, steam_size
+from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, fingerprint, hints, markdown, parse, texts
+from player_notes import ANSWER_ERRORS, SETTINGS, STRINGS, record, span
+from site_pages import SITE
+from steam_text import STAMP
 
 QUOTED = re.compile(r'["“«„]([^"”“»«„]+)["”“»]')
 DATA = Path(__file__).parent
 FORMATTING = re.compile(r"[\[\]_`<>\n]|https?:|(?<!\*)\*(?!\*)")
 GAME = json.loads((DATA / "game_terms.json").read_text(encoding="utf-8"))  # Words of the official translations of RimWorld.
 DEVICES = json.loads((DATA / "device_words.json").read_text(encoding="utf-8"))  # For languages that the mod does not have.
-ENGLISH_PAGE = "https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english"
+ENGLISH_PAGE = SITE + "releases/{version}/"
 RELATED = 60  # The most texts of the mod that only show how it speaks.
 
-SYSTEM = """You translate the release notes of RimFactory Evolved, a factory automation mod for RimWorld, from English into {language}. Players read them in Steam.
+SYSTEM = """You translate the release notes of RimFactory Evolved, a factory automation mod for RimWorld, from English into {language}. Players read them on the website of the mod.
 
 - The translation reads as if a player wrote it in {language}. Carry over the meaning, not the sentence structure. Change the order and split or join sentences where the language needs it.
 - Keep the plain and friendly tone: short sentences, no advertising, no jokes, no exclamation marks. Add no facts and lose none.
@@ -212,9 +214,23 @@ def translate(backend, model, notes, names, earlier=""):
 
 def page(notes, words, language, version, english):
     """The whole text. It begins with a note that leads to the English version."""
-    first = "*" + re.sub(r"\[(.+)\]", rf"[\1]({ENGLISH_PAGE})", language["note"]) + "*"
+    first = "*" + re.sub(r"\[(.+)\]", rf"[\1]({ENGLISH_PAGE.format(version=version)})", language["note"]) + "*"
     stamp = f"<!-- English text {fingerprint(english)}. Warning: {words.get('warning', '')} -->"
-    return f"{stamp}\n{first}\n\nRimFactory Evolved {version}\n\n{markdown(notes, version, words)}"
+    return f"{stamp}\n{first}\n\nRimFactory Evolved {version}\n\n{markdown(notes, words | language["links"])}"
+
+
+def renewed(text, language, version, english):
+    """The same translation with the links and pictures of the English text, which may change without a new translation."""
+    stamp, body = STAMP.match(text), text[text.index("\n## ") + 1:]
+    parts = [part for part in HEADINGS if english[part]]
+    words = {"warning": stamp["warning"]} | dict(zip(parts, re.findall(r"(?m)^### (.+)$", body), strict=True))
+    for part in parts:
+        body = body.replace(f"\n### {words[part]}\n", f"\n### {HEADINGS[part]}\n", 1)
+    notes = parse(body)
+    for part in PARTS:
+        for entry, original in zip(notes[part], english[part], strict=True):
+            entry |= {"pages": original["pages"], "picture": original["picture"]}
+    return page(notes, words, language, version, english)
 
 
 def translate_with_first(settings, use, model, keys, notes, names, version, earlier):
@@ -230,7 +246,7 @@ def translate_with_first(settings, use, model, keys, notes, names, version, earl
             print(f"{code}, {name}: {error}", file=sys.stderr)
             continue
         text = page(result, words, names.language, version, notes)
-        print("\n- ".join([f"{code}: done with {name} for ${backend.meter.cost:.2f}, {steam_size(version, text)} of {STEAM_LIMIT} bytes in Steam", *corrections]))
+        print("\n- ".join([f"{code}: done with {name} for ${backend.meter.cost:.2f}", *corrections]))
         return text
     return None
 
@@ -263,6 +279,12 @@ def main():
 
     with ThreadPoolExecutor(args.jobs) as pool:
         list(pool.map(work, wanted or [code for code in LANGUAGES if folder.outdated(code, notes)]))
+    for code in LANGUAGES:
+        if (text := folder.translation(code)) and not folder.outdated(code, notes):
+            try:
+                folder.write(f"translations/{code}.md", renewed(text, LANGUAGES[code], version, notes))
+            except (TypeError, ValueError) as error:  # A person has changed the layout.
+                print(f"{code}: the links stay as they are, {error}", file=sys.stderr)
     if missing := [code for code in wanted or LANGUAGES if folder.outdated(code, notes)]:
         sys.exit(f"No translation: {', '.join(missing)}")
 

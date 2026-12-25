@@ -1,5 +1,7 @@
 # A construction job beside the wagon
 
+<!-- summary: Upgrades of a construction wagon are built like any other construction job: haulers bring the materials, a skilled builder does the work. -->
+
 The Courier had been waiting for a larger cargo bed. The steel, silver, components, plasteel and gold were already beside it. The work counter still read zero out of 14,000. Even when we selected a builder and tried to assign the job directly, the game offered no way to start.
 
 We had chosen to install upgrades through RimWorld’s construction system. An upgrade could call for thousands of units of material. The colony already knew how to divide a delivery between haulers and how to send a qualified builder once everything had arrived. Our other construction wagons could help supply the job too.

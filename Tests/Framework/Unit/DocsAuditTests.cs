@@ -128,6 +128,18 @@ public sealed class DocsAuditTests : IDisposable
         Assert.Equal(["Docs/Orphan.md", "Docs/ReleaseNotes/Orphan.md"], Errors().Where(e => e.Contains("not reachable")).Select(e => e.Split(':')[0]));
     }
 
+    [Theory]
+    [InlineData("# Belts\n\n<!-- summary: How belts pass through walls. -->\n\nText", 0)]
+    [InlineData("# Belts\n\nText", 1)]
+    [InlineData("# Belts\n\n<!-- summary: Short. -->\n\nText", 1)]
+    [InlineData("# Belts\n\nText\n\n<!-- summary: How belts pass through walls. -->\n", 1)]
+    public void DecisionNeedsASummaryBelowItsTitle(string text, int expected)
+    {
+        Write("Docs/maintainers/ADR/README.md", "# Index");
+        Write("Docs/maintainers/ADR/belts.md", text);
+        Assert.Equal(expected, Errors().Count(e => e.Contains("summary", StringComparison.Ordinal)));
+    }
+
     private List<string> Errors() => DocsAudit.Check(root, DeviceCatalog.Read(root));
 
     private void Write(string path, string text)

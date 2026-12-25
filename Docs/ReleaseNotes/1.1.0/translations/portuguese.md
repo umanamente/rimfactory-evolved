@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Aviso -->
-*Traduzido do inglês. Se algo não estiver claro, consulta a [versão em inglês](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Aviso -->
+*Traduzido do inglês. Se algo não estiver claro, consulta a [versão em inglês](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Os braços podem manter uma máquina abastecida e os tapetes podem atravessar um
 ### Destaques
 
 **Stock junto a uma máquina**\
-Um braço de transferência (transfer arm) pode repor na saída a quantidade que escolheres de cada item e depois parar. Por exemplo, mantém 20 unidades de um ingrediente junto a uma máquina. Escolhe «Keep stocked» em «Arm settings», ou «Batches» para mover a quantidade que quiseres de cada vez. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Stock junto a uma máquina](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Um braço de transferência (transfer arm) pode repor na saída a quantidade que escolheres de cada item e depois parar. Por exemplo, mantém 20 unidades de um ingrediente junto a uma máquina. Escolhe «Keep stocked» em «Arm settings», ou «Batches» para mover a quantidade que quiseres de cada vez. [Demonstração interativa](https://umanamente.github.io/rfe/guide/pullers/) · [Nos bastidores](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Tapetes que passam obstáculos**\
-Arrasta um tapete rolante (conveyor belt) através de uma parede, ou por baixo de uma máquina ou de outro tapete, até uma célula livre. O jogo planeia o tapete de parede ou o túnel. Se houver rocha natural, escava-a primeiro. Depois de um túnel, liga a continuação da linha à energia. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Tapetes que passam obstáculos](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Arrasta um tapete rolante (conveyor belt) através de uma parede, ou por baixo de uma máquina ou de outro tapete, até uma célula livre. O jogo planeia o tapete de parede ou o túnel. Se houver rocha natural, escava-a primeiro. Depois de um túnel, liga a continuação da linha à energia. [Demonstração interativa](https://umanamente.github.io/rfe/guide/belts/) · [Nos bastidores](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **O armazém espera pela tua escolha**\
-Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver vazio. Aponta para o sinal de pausa por cima dele e escolhe entre esperar, descarregar os itens à volta ou destruí-los. [Ler mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver vazio. Aponta para o sinal de pausa por cima dele e escolhe entre esperar, descarregar os itens à volta ou destruí-los. [Ler mais](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Outras novidades
 
-- **O armazém digital refrigerado** (refrigerated digital storage unit) e a porta E/S refrigerada (fridge I/O port) agora refrigeram os itens sem precisarem de um mod de frigoríficos.
+- **O armazém digital refrigerado** (refrigerated digital storage unit) e a porta E/S refrigerada (fridge I/O port) agora refrigeram os itens sem precisarem de um mod de frigoríficos. [Ler mais](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Os tapetes** podem juntar uma quantidade à tua escolha ou uma pilha completa com «Batch». Por predefinição, uma pilha incompleta segue caminho ao fim de 10 segundos sem itens novos.
 
-- **Os matadouros** (slaughterhouse) mostram quantos animais tens e podem seguir os limites de abate automático da colónia. Faz a tua escolha no separador «Slaughter».
+- **Os matadouros** (slaughterhouse) mostram quantos animais tens e podem seguir os limites de abate automático da colónia. Faz a tua escolha no separador «Slaughter». [Demonstração interativa](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Os estafetas e as caravanas de construção** (construction courier e construction caravan) podem ir buscar materiais a um armazém de arquivo (archival storage unit). Liga-o no separador «Links».
+- **Os estafetas e as caravanas de construção** (construction courier e construction caravan) podem ir buscar materiais a um armazém de arquivo (archival storage unit). Liga-o no separador «Links». [Ler mais](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Os itens nos tapetes e nos armazéns de arquivo** agora contam para a lista de recursos. As tarefas «fazer até teres X» também contam o que está nos tapetes. Os colonos continuam a precisar de uma porta para chegar aos itens dos armazéns de arquivo.
 
@@ -59,7 +61,7 @@ Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver 
 
 ### Convém saber
 
-- **Os braços e as máquinas com limite** e sem zona podem parar mais cedo, porque os itens nos tapetes e nos armazéns de arquivo agora contam. Podes desativar isto nas definições do mod.
+- **Os braços e as máquinas com limite** e sem zona podem parar mais cedo, porque os itens nos tapetes e nos armazéns de arquivo agora contam. Podes desativar isto nas definições do mod. [Ler mais](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Ativa «Unload storage units before deconstruction» nas definições do mod para não teres de escolher. Esta opção substitui a antiga, que conservava os itens.
 

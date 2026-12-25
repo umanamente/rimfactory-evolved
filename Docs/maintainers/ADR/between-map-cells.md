@@ -1,5 +1,7 @@
 # Keeping a wagon moving between map cells
 
+<!-- summary: Construction wagons drive smooth curves, also diagonally, and can be sent to a place with a right click. -->
+
 The first wagons slowed down as they reached a corner, turned, then hesitated again before pulling away. On an open patch of concrete we could see the problem particularly clearly. A wagon that needed to move a little to one side would turn through a right angle, drive across and turn back.
 
 We wanted to let it steer towards the new line of travel as soon as there was room. Our first change was to add diagonals. That immediately raised a question about speed. If it took the same time to cross a square from corner to corner as it did to follow one edge, the wagon would travel about 41 per cent faster on a diagonal.

@@ -1,5 +1,7 @@
 # Repairing a workbench while S.A.L. is using it
 
+<!-- summary: A colonist can repair a broken workbench while a S.A.L. is using it. The unfinished job and its materials are kept. -->
+
 A workbench in the home area had broken down. Colonists could reach it, but nobody came to repair it. Selecting a colonist and giving a direct order failed as well. We tried all 18 colonists in a copy of the colony. None could start the repair.
 
 There was a S.A.L. Mk. II on the cell where a colonist would normally stand to operate the bench. While an assembler is working there, it reserves the bench. That prevents a colonist from starting another job at the same bench. The reservation was still in place after the breakdown.

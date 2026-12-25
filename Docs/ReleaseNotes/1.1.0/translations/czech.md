@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Upozornění -->
-*Přeloženo z angličtiny. Pokud je něco nejasné, podívejte se na [anglickou verzi](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Upozornění -->
+*Přeloženo z angličtiny. Pokud je něco nejasné, podívejte se na [anglickou verzi](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Ramena umí udržovat zásobu u stroje a pásy projdou i hotovou základnou. Roz
 ### Hlavní novinky
 
 **Zásoba u stroje**\
-Přenosové rameno (transfer arm) umí na svém výstupu doplnit každý předmět do zvoleného počtu a pak se zastaví. U stroje tak třeba udrží 20 kusů některé suroviny. V „Arm settings“ zvolte „Keep stocked“. Pokud má rameno přenášet vždy zvolený počet kusů najednou, zvolte „Batches“. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Zásoba u stroje](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Přenosové rameno (transfer arm) umí na svém výstupu doplnit každý předmět do zvoleného počtu a pak se zastaví. U stroje tak třeba udrží 20 kusů některé suroviny. V „Arm settings“ zvolte „Keep stocked“. Pokud má rameno přenášet vždy zvolený počet kusů najednou, zvolte „Batches“. [Interaktivní ukázka](https://umanamente.github.io/rfe/guide/pullers/) · [Ze zákulisí](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Pásy přes překážky**\
-Táhněte pás (conveyor belt) skrz zeď nebo pod strojem či jiným pásem až na volné políčko. Hra sama naplánuje pás ve zdi (wall belt) nebo podzemní pás (underground belt). Přírodní skálu nejdřív vytěžte a úsek za podzemním pásem připojte k elektřině. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Pásy přes překážky](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Táhněte pás (conveyor belt) skrz zeď nebo pod strojem či jiným pásem až na volné políčko. Hra sama naplánuje pás ve zdi (wall belt) nebo podzemní pás (underground belt). Přírodní skálu nejdřív vytěžte a úsek za podzemním pásem připojte k elektřině. [Interaktivní ukázka](https://umanamente.github.io/rfe/guide/belts/) · [Ze zákulisí](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Sklad čeká na vaši volbu**\
-Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný. Najeďte myší na značku pauzy nad ním a vyberte, jestli chcete počkat, předměty vyložit kolem skladu, nebo je zničit. [Číst dál](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný. Najeďte myší na značku pauzy nad ním a vyberte, jestli chcete počkat, předměty vyložit kolem skladu, nebo je zničit. [Číst dál](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Další novinky
 
-- **Chlazený digitální sklad** (refrigerated digital storage unit) a chlazený vstupně-výstupní port (fridge I/O port) teď chladí uložené předměty i bez módu na ledničky.
+- **Chlazený digitální sklad** (refrigerated digital storage unit) a chlazený vstupně-výstupní port (fridge I/O port) teď chladí uložené předměty i bez módu na ledničky. [Číst dál](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Pásům** můžete tlačítkem „Batch“ nastavit, aby nasbíraly zvolený počet kusů nebo celou hromádku. Neúplná hromádka ve výchozím nastavení odjede, když 10 sekund nepřibude žádný další předmět.
 
-- **Jatka** (slaughterhouse) ukazují, kolik máte zvířat, a mohou se řídit limity automatické porážky, které platí pro kolonii. Nastavíte to na kartě „Slaughter“.
+- **Jatka** (slaughterhouse) ukazují, kolik máte zvířat, a mohou se řídit limity automatické porážky, které platí pro kolonii. Nastavíte to na kartě „Slaughter“. [Interaktivní ukázka](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Stavební kurýři a stavební karavany** (construction courier, construction caravan) mohou brát materiál z archivního skladu (archival storage unit). Propojíte je s ním na kartě „Links“.
+- **Stavební kurýři a stavební karavany** (construction courier, construction caravan) mohou brát materiál z archivního skladu (archival storage unit). Propojíte je s ním na kartě „Links“. [Číst dál](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Předměty na pásech a v archivních skladech** se teď počítají do přehledu surovin. Úkoly „provádět do x kusů“ započítávají i předměty na pásech. K věcem v archivních skladech se kolonisté pořád dostanou jen přes port.
 
@@ -59,7 +61,7 @@ Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný
 
 ### Dobré vědět
 
-- **Ramena a stroje s limitem**, ale bez vybrané zóny, se teď mohou zastavit dřív, protože se počítají i předměty na pásech a v archivních skladech. Dá se to vypnout v nastavení módu.
+- **Ramena a stroje s limitem**, ale bez vybrané zóny, se teď mohou zastavit dřív, protože se počítají i předměty na pásech a v archivních skladech. Dá se to vypnout v nastavení módu. [Číst dál](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Pokud nechcete u skladů pokaždé vybírat, zapněte v nastavení módu „Unload storage units before deconstruction“. Tato volba nahrazuje dřívější možnost předměty zachovat.
 

@@ -1,5 +1,7 @@
 # Matching a storage unit to its ports by colour
 
+<!-- summary: The colored strip of an I/O port matches its storage unit. How digital, archival and refrigerated storage show how full they are. -->
+
 We started by working out how to show the fill level of three storage units. A digital unit had four horizontal cassettes and a counter. We considered using cassettes on the other two as well, but that would have made the three buildings difficult to distinguish when they were full.
 
 For the archive, we wanted to show that the contents had been digitised. We replaced the cassettes with a grid of pixels that lights up as the archive fills. For refrigerated storage we used eight blocks behind glass. We added frost, icicles and a light around the edge so that an empty unit would still look refrigerated.

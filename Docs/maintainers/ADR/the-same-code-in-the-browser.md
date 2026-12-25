@@ -1,5 +1,7 @@
 # Running the slaughterhouse in a web page
 
+<!-- summary: How the live scenes on the website run the real code of the mod in a browser. -->
+
 We already had the mod’s shaders running on its website. They could draw a hose or a moving belt in the browser as they do in the game. A shader doesn’t know which cow is next, though, or whether there is room for another carcass on the belt. Something had to tell it where the claw was.
 
 The guide needed more than a loop. We wanted animals walking around a pen, a slaughterhouse picking them up and a belt taking the carcasses away. A visitor should be able to cut the power or block the output and see what the machine does.

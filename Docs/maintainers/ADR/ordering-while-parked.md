@@ -1,5 +1,7 @@
 # Ordering materials while the wagon stays put
 
+<!-- summary: A parked construction wagon orders the materials for the buildings around it. What "Automatic dispatch" and "Auto-fill free slots" do. -->
+
 We wanted to be able to park the first wagon between two rooms under construction and leave it there. As work moved from the walls to the furniture, the list of materials would change several times. There was little reason to make the player edit that list every time a builder finished a wall.
 
 At first we had described the two levels of wagon as manual and automatic. That left a fairly important question open. If the player drove the basic wagon, who would decide what went in the back?

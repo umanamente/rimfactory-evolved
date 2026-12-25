@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Figyelem -->
-*Angolból fordítva. Ha valami nem érthető, nézd meg az [angol változatot](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Figyelem -->
+*Angolból fordítva. Ha valami nem érthető, nézd meg az [angol változatot](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ A karok készletet tarthatnak egy gép mellett, a szalagok pedig egy kész bázi
 ### Fő újdonságok
 
 **Készlet a gép mellett**\
-Az átrakókar (transfer arm) minden tárgyból a megadott darabszámig tudja feltölteni a kimenetét, aztán megáll. Például 20 darabot tart egy alapanyagból a gépnél. Ehhez válaszd az „Arm settings” ablakban a „Keep stocked” módot. Ha inkább azt szeretnéd, hogy egyszerre mindig megadott darabszámot vigyen, válaszd a „Batches” módot. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Készlet a gép mellett](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Az átrakókar (transfer arm) minden tárgyból a megadott darabszámig tudja feltölteni a kimenetét, aztán megáll. Például 20 darabot tart egy alapanyagból a gépnél. Ehhez válaszd az „Arm settings” ablakban a „Keep stocked” módot. Ha inkább azt szeretnéd, hogy egyszerre mindig megadott darabszámot vigyen, válaszd a „Batches” módot. [Interaktív bemutató](https://umanamente.github.io/rfe/guide/pullers/) · [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Szalagok az akadályokon át**\
-Húzd a szalagot egy falon át, vagy egy gép, illetve egy másik szalag alatt egy szabad mezőig. A játék megtervezi a fali szalagot vagy az alagutat. A természetes sziklát előbb bányászd ki, az alagút utáni szakaszt pedig kösd rá az áramra. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Szalagok az akadályokon át](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Húzd a szalagot egy falon át, vagy egy gép, illetve egy másik szalag alatt egy szabad mezőig. A játék megtervezi a fali szalagot vagy az alagutat. A természetes sziklát előbb bányászd ki, az alagút utáni szakaszt pedig kösd rá az áramra. [Interaktív bemutató](https://umanamente.github.io/rfe/guide/belts/) · [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **A raktár megvárja a döntésed**\
-Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól megvárja, hogy a raktár kiürüljön. Vidd az egeret a raktár fölötti szünetjelre, és döntsd el, hogy vársz, kipakolod a tárgyakat a raktár köré, vagy megsemmisíted őket. [Bővebben](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól megvárja, hogy a raktár kiürüljön. Vidd az egeret a raktár fölötti szünetjelre, és döntsd el, hogy vársz, kipakolod a tárgyakat a raktár köré, vagy megsemmisíted őket. [Bővebben](https://umanamente.github.io/rfe/devices/storage/)
 
 ### További újdonságok
 
-- **A hűtött digitális raktár** (refrigerated digital storage unit) és a hűtött I/O port (fridge I/O port) már külön hűtős mod nélkül is hűti a benne lévő tárgyakat.
+- **A hűtött digitális raktár** (refrigerated digital storage unit) és a hűtött I/O port (fridge I/O port) már külön hűtős mod nélkül is hűti a benne lévő tárgyakat. [Bővebben](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **A szalagok** össze tudnak gyűjteni egy megadott mennyiséget vagy egy teljes köteget. Ezt a „Batch” gombbal állíthatod be. A hiányos köteg alapból akkor indul tovább, ha 10 másodpercig nem érkezik új tárgy.
 
-- **A vágóhidak** (slaughterhouse) mutatják, hány állatod van, és követni tudják a kolónia automatikus vágási korlátait. Ezt a „Slaughter” fülön választhatod ki.
+- **A vágóhidak** (slaughterhouse) mutatják, hány állatod van, és követni tudják a kolónia automatikus vágási korlátait. Ezt a „Slaughter” fülön választhatod ki. [Interaktív bemutató](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Az építőfutárok és az építőkaravánok** (construction courier, construction caravan) archív raktárból (archival storage unit) is vihetnek anyagot. A raktárat a „Links” fülön kösd hozzájuk.
+- **Az építőfutárok és az építőkaravánok** (construction courier, construction caravan) archív raktárból (archival storage unit) is vihetnek anyagot. A raktárat a „Links” fülön kösd hozzájuk. [Bővebben](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **A szalagokon és az archív raktárakban lévő tárgyak** mostantól beleszámítanak a nyersanyaglistába. Az „addig, amíg nincs meg X” típusú rendelések a szalagokon lévő tárgyakat is számolják. Az archív raktárban lévő tárgyakhoz a gyarmatosoknak továbbra is port kell.
 
@@ -59,7 +61,7 @@ Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól
 
 ### Jó tudni
 
-- **A korláttal beállított karok és gépek** hamarabb leállhatnak, ha nincs hozzájuk zóna megadva, mert a szalagokon és az archív raktárakban lévő tárgyak is beleszámítanak. Ezt a mod beállításaiban kikapcsolhatod.
+- **A korláttal beállított karok és gépek** hamarabb leállhatnak, ha nincs hozzájuk zóna megadva, mert a szalagokon és az archív raktárakban lévő tárgyak is beleszámítanak. Ezt a mod beállításaiban kikapcsolhatod. [Bővebben](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Ha nem szeretnél minden alkalommal dönteni, kapcsold be a mod beállításaiban az „Unload storage units before deconstruction” opciót. Ez váltja fel a régi opciót, amely megtartotta a tárgyakat.
 

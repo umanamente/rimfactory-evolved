@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Atenție -->
-*Tradus din engleză. Dacă ceva nu este clar, consultă [versiunea în engleză](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Atenție -->
+*Tradus din engleză. Dacă ceva nu este clar, consultă [versiunea în engleză](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Brațele pot ține o mașină aprovizionată, iar benzile pot traversa o bază d
 ### Principalele noutăți
 
 **Stoc lângă mașină**\
-Un braț de transfer (transfer arm) poate completa stocul din locul unde depune obiectele până la un număr ales din fiecare, apoi se oprește. De exemplu, ține 20 de bucăți dintr-un ingredient lângă o mașină. În „Arm settings”, alegeți „Keep stocked” sau, ca să mute de fiecare dată un număr ales de obiecte, „Batches”. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Stoc lângă mașină](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Un braț de transfer (transfer arm) poate completa stocul din locul unde depune obiectele până la un număr ales din fiecare, apoi se oprește. De exemplu, ține 20 de bucăți dintr-un ingredient lângă o mașină. În „Arm settings”, alegeți „Keep stocked” sau, ca să mute de fiecare dată un număr ales de obiecte, „Batches”. [Demo interactiv](https://umanamente.github.io/rfe/guide/pullers/) · [Din culise](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Benzi care trec de obstacole**\
-Trageți o bandă printr-un perete sau pe sub o mașină ori o altă bandă, până la o celulă liberă. Jocul planifică banda în perete sau tunelul. Săpați mai întâi roca naturală și conectați la curent linia de după tunel. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Benzi care trec de obstacole](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Trageți o bandă printr-un perete sau pe sub o mașină ori o altă bandă, până la o celulă liberă. Jocul planifică banda în perete sau tunelul. Săpați mai întâi roca naturală și conectați la curent linia de după tunel. [Demo interactiv](https://umanamente.github.io/rfe/guide/belts/) · [Din culise](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Depozitul așteaptă să alegeți**\
-Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă acum până când acesta se golește. Țineți cursorul pe semnul de pauză de deasupra lui și alegeți dacă așteptați, descărcați obiectele în jurul lui sau le distrugeți. [Citiți mai mult](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă acum până când acesta se golește. Țineți cursorul pe semnul de pauză de deasupra lui și alegeți dacă așteptați, descărcați obiectele în jurul lui sau le distrugeți. [Citește mai mult](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Alte noutăți
 
-- **Depozitul digital frigorific** (refrigerated digital storage unit) și portul I/O frigorific (fridge I/O port) nu mai au nevoie de un mod pentru frigidere ca să își răcească obiectele.
+- **Depozitul digital frigorific** (refrigerated digital storage unit) și portul I/O frigorific (fridge I/O port) nu mai au nevoie de un mod pentru frigidere ca să își răcească obiectele. [Citește mai mult](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Benzile** pot strânge o cantitate aleasă sau o stivă plină cu „Batch”. Implicit, o stivă incompletă pleacă după 10 secunde fără obiecte noi.
 
-- **Abatoarele** (slaughterhouse) arată câte animale aveți și pot respecta limitele de sacrificare automată ale coloniei. Opțiunea se alege în „Slaughter”.
+- **Abatoarele** (slaughterhouse) arată câte animale aveți și pot respecta limitele de sacrificare automată ale coloniei. Opțiunea se alege în „Slaughter”. [Demo interactiv](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Curierii și caravanele de construcții** (construction courier, construction caravan) pot lua materiale dintr-un depozit de arhivă (archival storage unit). Conectați-l în „Links”.
+- **Curierii și caravanele de construcții** (construction courier, construction caravan) pot lua materiale dintr-un depozit de arhivă (archival storage unit). Conectați-l în „Links”. [Citește mai mult](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Obiectele de pe benzi și din depozitele de arhivă** se numără acum în lista de resurse. Sarcinile „fă până aveți X” țin cont și de benzi. Coloniștii au în continuare nevoie de un port ca să ia obiecte din depozitele de arhivă.
 
@@ -59,7 +61,7 @@ Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă 
 
 ### Bine de știut
 
-- **Brațele și mașinile cu limită**, dar fără zonă, se pot opri mai devreme, fiindcă acum se numără și obiectele de pe benzi și din depozitele de arhivă. Puteți dezactiva asta din setările modului.
+- **Brațele și mașinile cu limită**, dar fără zonă, se pot opri mai devreme, fiindcă acum se numără și obiectele de pe benzi și din depozitele de arhivă. Puteți dezactiva asta din setările modului. [Citește mai mult](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Activați „Unload storage units before deconstruction” în setările modului ca să săriți peste alegere. Această opțiune o înlocuiește pe cea veche, care păstra obiectele.
 

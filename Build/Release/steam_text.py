@@ -1,7 +1,10 @@
 """Turns the release notes from Markdown into the markup of Steam."""
 import re
 
-# GitHub shows these parts, Steam does not.
+# The program cannot send translations to Steam, so the first line of every change note leads to them. The site opens the version after the #.
+LANGUAGES = "[url=https://umanamente.github.io/rfe/releases/#{version}]Deutsch · Français · Español · Português · Русский · 简体中文 · 日本語 · 한국어 · and 21 more languages[/url]"
+# GitHub and the website show these parts, Steam does not.
+PICTURE = re.compile(r"!\[[^\]]*\]\(https://[^)]+\)\n?")
 LEGEND = "*The notes with a line on the left are for developers.*"
 INTERNAL = "### Only for developers"
 # The first line of a translation: the fingerprint of the English text and the word for a warning, which GitHub shows itself.
@@ -9,12 +12,13 @@ STAMP = re.compile(r"<!-- English text (?P<english>\w+)\. Warning: (?P<warning>.
 
 
 def steam_text(markdown):
-    """Knows only what note_files.py writes: headings, bold names, lists, links, a warning and notes for developers."""
+    """Knows only what note_files.py writes: headings, bold names, lists, links, pictures, a warning and notes for developers."""
     text = markdown.replace("\r\n", "\n")
     stamp = STAMP.match(text)
     text = text[stamp.end() if stamp else 0:].split("\n" + INTERNAL)[0].replace(LEGEND, "")
     text = text.replace("> [!WARNING]\n> ", f"**{stamp['warning'] if stamp else 'Warning'}**\n")
     text = re.sub(r"(?m)^ *> .*$", "", text).replace("\\\n", "\n")  # The backslash keeps a line break on GitHub.
+    text = PICTURE.sub("", text)
     result, in_list = [], False
     for block in re.split(r"\n\s*\n", text.strip()):
         item = block.startswith("- ")
@@ -33,3 +37,8 @@ def steam_text(markdown):
             result.append("[list]\n" + block if item else block)
         in_list = item
     return "\n\n".join(result) + ("\n[/list]" if in_list else "") + "\n"
+
+
+def change_note(version, markdown):
+    """The whole text of a version in Steam."""
+    return f"RimFactory Evolved {version}\n{LANGUAGES.format(version=version)}\n\n{steam_text(markdown)}".strip()

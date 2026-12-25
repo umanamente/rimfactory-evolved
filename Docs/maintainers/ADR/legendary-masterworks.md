@@ -1,5 +1,7 @@
 # How often should the art machine make a Legendary sculpture?
 
+<!-- summary: The chance that Thornsworth's art machine prints one of the five Legendary memorial sculptures, and how it was tested. -->
+
 The first working version of the [five memorials](thornsworth-prints.md) kept the quality of the original sculpture. In that test the printer made all five designs as Masterworks. We wanted each of the five to be Legendary. Before changing the rule we checked what that would give a colony with several printers.
 
 We started with the quality that came out of the machine. Thornsworth’s art machine worked at skill level 14. In the test setup it had neither a creative inspiration nor a production specialist’s bonus. We finished 1,500 orders for large wooden sculptures. We got 409 Excellent sculptures, 33 Masterworks and no Legendary ones.

@@ -13,7 +13,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from steam_text import steam_text
+from steam_text import change_note
 
 ROOT = Path(__file__).resolve().parents[2]
 ABOUT = ROOT / "Build/Package/About"
@@ -132,8 +132,7 @@ def main():
         package = args.package.resolve(strict=True)
         # The game uses this file to recognize the Workshop copy of the mod.
         (package / "About/PublishedFileId.txt").write_text(ITEM_ID, encoding="ascii")
-        notes = f"RimFactory Evolved {args.version}\n\n{steam_text(args.notes.read_text(encoding='utf-8'))}".strip()
-        args.item.write_text(steam(package, notes), encoding="utf-8")
+        args.item.write_text(steam(package, change_note(args.version, args.notes.read_text(encoding="utf-8"))), encoding="utf-8")
     else:
         last, version, notes = next_version(args.bump)
         print(f"Last version: {last or 'none'}\nNext version: {version or 'no release'}\n\n{notes}")

@@ -1,5 +1,7 @@
 # Why two levels of automation gave us three wagons
 
+<!-- summary: Why there are three construction wagons: a wide platform and two narrow models, the Courier and the Caravan. What each is good for. -->
+
 The first division was about who did the work. On the basic wagon the player would choose a destination and colonists would load the bed. The next level would add a receiver for digital storage and the option to send the wagon out automatically.
 
 We drew the first wagon as a square platform. Two cells by two gave us four places to put cargo. In the drawing each stack had its own recess, with a yellow protective frame around the outside. A player looking down at a full wagon could still see the limits of the vehicle.

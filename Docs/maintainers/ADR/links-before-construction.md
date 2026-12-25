@@ -1,5 +1,7 @@
 # Linking a port to a store that is still on the plan
 
+<!-- summary: An I/O port can be linked to a storage unit that is not built yet. The link stays until both are finished. -->
+
 Once we could [set a storage filter during construction](storage-under-construction.md), we tried laying out the ports at the same time. We placed a digital storage unit and an archival unit on the map. Both were still blueprints. We wanted to choose which store a port would serve before deciding which building the colonists should finish first.
 
 A port normally keeps a reference to the building it serves. A blueprint has a position and a size, but it has no inventory and cannot accept anything. Waiting for a working building before we allowed the choice would have forced the player to come back to each port later.

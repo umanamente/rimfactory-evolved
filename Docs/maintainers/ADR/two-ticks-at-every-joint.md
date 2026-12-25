@@ -1,5 +1,7 @@
 # Two ticks at every joint
 
+<!-- summary: Items on belts now move evenly from cell to cell and turn in a curve on turntables. They used to stop for a moment at every joint. -->
+
 We had already made the [belts cheap to draw](drawing-five-thousand-belts.md) and the [chevrons readable at high speed](conveyor-animation-speed.md). The goods still did not move evenly. When we followed one stack along the fastest conveyor, it stopped for a moment at the end of each tile and set off again.
 
 We built a test track in the game and saved the drawn position of each load on every tick. On a Mk.III belt a stack takes 13 ticks to cross one cell. The picture moved it by 0.09 cells per tick, so it was there after a little more than eleven. For the last two ticks it had nowhere to go.

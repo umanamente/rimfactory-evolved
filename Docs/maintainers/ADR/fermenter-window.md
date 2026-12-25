@@ -1,5 +1,7 @@
 # Keeping the beer visible in the fermenting tank
 
+<!-- summary: The fermenting tank shows its beer through a window on top. Bubbles, a hatch and a tap tell a running batch from one that waits for collection. -->
+
 Our first four drawings of the fermenting tank were all side views. We had used the same materials and colours as on the cookers and the meat grinder. The copper tank had a domed lid and a pressure gauge. The steel one had a small display. On the last version nearly the entire front was glass.
 
 <!-- decision-figure: vat-side-A-idle.svg -->

@@ -1,5 +1,7 @@
 # Running the wagon planner without a map
 
+<!-- summary: Tests of how fast the supply planning of construction wagons is, and why it does not run in the background. For programmers. -->
+
 One of our test sites needed five units of material. The only wagon was 140 cells away. The question was whether a trip would save enough walking to justify sending it. We could answer that with a few numbers, which made it a useful case for trying the calculation outside the game.
 
 The question of a separate thread came up while we were planning [how several wagons would share the work](sharing-the-hauling.md). Each extra wagon gave us more possible stops to compare. We wanted the option of doing a large calculation in the background. We still needed to find out how much time the comparison itself would take.

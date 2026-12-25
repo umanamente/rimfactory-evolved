@@ -10,18 +10,22 @@ from unittest import mock
 import note_backends
 import player_notes
 import release
+import site_pages
 from note_backends import Meter
 from note_files import Folder, fingerprint, hints, markdown, parse
 from player_notes import Changes, Writer, problems, update, write_with_first
-from steam_text import steam_text
+from steam_text import change_note, steam_text
 
 FILES = {
     "Docs/Gamers/Arms.md": "Open **Arm settings** and press On.",
+    "Docs/maintainers/ADR/ArmJobs.md": "How arms learned new jobs",
     "Modules/Arms/Code/Arm.cs": "class Arm {}",
     "Modules/Arms/Localization/English/Keyed.xml": "<A>Arm settings</A>",
     "Modules/Arms/Localization/German/Keyed.xml": "<A>Armeinstellungen</A>",
     "Tests/Arm.cs": "class ArmTest {}",
 }
+SITE = [{"page": "guide/arms", "title": "Arms", "about": "Try the arms.", "picture": "live/scenes/arms.webp", "source": "guide/arms.md"},
+        {"page": "decisions/arm-jobs", "title": "Old title", "about": "Old", "picture": "library/covers/arm-jobs.webp", "source": "Docs/maintainers/ADR/ArmJobs.md"}]
 LOG = "abc1234\nfeat(arms): add settings\n\nBody\n\nCo-Authored-By: X <x@y>\n\0def5678\nfix(arms): keep a stack\0fed8765\ndocs: words"
 
 
@@ -35,12 +39,16 @@ def git(*args):
         if path not in FILES:
             raise subprocess.CalledProcessError(128, "git")
         return FILES[path]
+    if "-E" in args:
+        return ("new:Docs/Gamers/Arms.md:# Transfer **arms**\nnew:Docs/Gamers/Arms.md:Arms move [items](Items.md). They are fast.\n"
+                "new:Docs/maintainers/ADR/ArmJobs.md:# New jobs\nnew:Docs/maintainers/ADR/ArmJobs.md:<!-- summary: Why arms count: a short story. -->\n"
+                "new:Docs/maintainers/ADR/ArmJobs.md:In 2020 nobody counted.\nnew:Docs/maintainers/ADR/README.md:# Decisions")
     text = args[args.index("-e") + 1].lower()
     return "\n".join(f"new:{path}:1:{body}" for path, body in FILES.items() if text in body.lower())
 
 
-def entry(text, *sources, name="", guide="", developers=""):
-    return {"name": name, "text": text, "developers": developers, "guide": guide, "sources": list(sources)}
+def entry(text, *sources, name="", pages=(), picture="", developers=""):
+    return {"name": name, "text": text, "developers": developers, "pages": list(pages), "picture": picture, "sources": list(sources)}
 
 
 def internal(text, *sources):
@@ -49,7 +57,7 @@ def internal(text, *sources):
 
 GOOD = {
     "title": "Better arms", "summary": "Arms do more.", "warning": [],
-    "highlights": [entry('Open "Arm settings" to choose a job.', "abc1234", "Docs/Gamers/Arms.md", name="Arm settings", guide="Docs/Gamers/Arms.md")],
+    "highlights": [entry('Open "Arm settings" to choose a job.', "abc1234", "Docs/Gamers/Arms.md", name="Arm settings", pages=["guide/arms", "decisions/arm-jobs"], picture="live/scenes/arms.webp")],
     "also_new": [], "fixed": [entry("Arms no longer lose a stack.", "def5678", name="Arms", developers="`Arm` forgot it.")], "good_to_know": [],
     "internal": [internal("Tests are faster.", "fed8765")], "left_out": [], "corrections": [],
     "for_translators": [{"phrase": "a stack", "meaning": "Items of one kind in one cell."}],
@@ -93,6 +101,12 @@ class FakeBackend:
 
 BEST = {"writer": "big", "max_cost": 2.0}
 ECONOMY = {"writer": "big", "scout": "small", "max_cost": 2.0}
+
+
+def setUpModule():
+    offline = mock.patch.object(site_pages, "download", lambda name: {"pages.json": json.dumps(SITE), "guide/arms.md": "# Arms\n\nOpen the panel."}[name])
+    offline.start()
+    unittest.addModuleCleanup(offline.stop)
 
 
 def write(backend, profile=BEST, changes=None):
@@ -145,11 +159,20 @@ class Checks(unittest.TestCase):
         self.check("at most 4", good_to_know=[entry("Arms move.", "abc1234")] * 5)
         self.check("at most 1", warning=[entry("Arms move.", "abc1234")] * 2)
 
-    def test_names_and_guides_are_checked(self):
+    def test_names_and_pages_are_checked(self):
         self.check("must begin with its name", fixed=[entry("Arms move.", "def5678", name="Belts")])
         self.check("needs a name", highlights=[entry("Arms move.", "abc1234")])
-        for guide in ("Docs/Gamers/No.md", "Tests/Arm.cs", "Docs/Gamers/../../x.md"):
-            self.check("must be a page", highlights=[entry("Arms move.", "abc1234", name="Arms", guide=guide)])
+        for page in ("guide/belts", "Docs/Gamers/Arms.md", "https://x.y/z"):
+            self.check("Not in the list of pages", highlights=[entry("Arms move.", "abc1234", name="Arms", pages=[page])])
+        self.check("at most 0 pages", warning=[entry("Arms move.", "abc1234", pages=["help/arms"])])
+        self.check("at most 1 pages", also_new=[entry("Arms move.", "abc1234", pages=["help/arms", "guide/arms"])])
+        self.check("only once: guide/arms", also_new=[entry("Arms move.", "abc1234", pages=["guide/arms"])])
+
+    def test_a_site_that_does_not_answer_breaks_nothing(self):
+        with mock.patch.object(site_pages, "download", side_effect=OSError("503")):
+            changes = Changes("old", "new", git)
+            self.assertEqual(problems(GOOD, changes), [])
+            self.assertEqual(sorted(changes.pages), ["decisions/arm-jobs", "help/arms"])
 
     def test_the_notes_for_developers_are_checked(self):
         for text, expected in (("Uses `Magic`.", "name `Magic`"), ("See #12", "plain text"), ("A **bold** word", "plain text"), ("word " * 70, "Shorten it to 300")):
@@ -196,6 +219,22 @@ class Scenario(unittest.TestCase):
         changes = Changes("old", "new", lambda *args: asked.append(args) or git(*args).replace("new:", f"{args[6]}:") if args[0] == "grep" else git(*args))
         self.assertEqual(changes.tool("search_before", {"text": "arm settings"})[0].splitlines()[0], "Docs/Gamers/Arms.md:1:Open **Arm settings** and press On.")
         self.assertIn("old", asked[0])
+
+    def test_the_model_chooses_pages_and_the_program_adds_the_picture(self):
+        answer = changed(highlights=[{k: v for k, v in GOOD["highlights"][0].items() if k != "picture"} | {"pages": ["/guide/arms/", "decisions/arm-jobs"]}])
+        backend = FakeBackend(("read_page", {"page": "guide/arms"}), ("read_page", {"page": "help/arms"}), ("read_page", {"page": "x"}), answer, answer)
+        self.assertEqual(write(backend), GOOD)
+        self.assertIn("help/arms | Transfer arms | Arms move items. They are fast.\ndecisions/arm-jobs | New jobs | Why arms count: a short story.\n", backend.chats[0].files)
+        self.assertEqual([(heard[0][1][:20], heard[0][2]) for heard in backend.chats[0].heard], [("# Arms\n\nOpen the pan", False), ("Open **Arm settings*", False), ("Cannot read it. Chec", True)])
+        self.assertNotIn("picture", backend.chats[1].task)
+
+    def test_only_a_live_demo_gives_its_picture(self):
+        notes = changed(highlights=[GOOD["highlights"][0] | {"pages": ["decisions/arm-jobs"]}])
+        self.assertEqual(player_notes.with_pictures(notes, Changes("old", "new", git).pages)["highlights"][0]["picture"], "")
+
+    def test_a_picture_that_a_person_removed_does_not_return(self):
+        earlier = changed(highlights=[GOOD["highlights"][0] | {"picture": ""}])
+        self.assertEqual(player_notes.with_pictures(copy.deepcopy(GOOD), Changes("old", "new", git).pages, earlier)["highlights"][0]["picture"], "")
 
     def test_the_scout_puts_aside_only_files_it_was_given(self):
         seen = lambda path, noticeable: {"path": path, "change": "Renamed", "noticeable": noticeable}
@@ -281,6 +320,8 @@ class Saved(unittest.TestCase):
         release.git("init", "-q", "-b", "main")
         for key, value in (("user.name", "x"), ("user.email", "x@y"), ("commit.gpgsign", "false")):
             release.git("config", key, value)
+        (self.root / "Docs/Gamers").mkdir(parents=True)
+        (self.root / "Docs/Gamers/Arms.md").write_text("# Arms\n")
         self.commit("feat: begin")
         release.git("tag", "v1.0.0")
         self.commit("feat(arms): add settings")
@@ -527,7 +568,7 @@ class Text(unittest.TestCase):
     FULL = changed(warning=[entry("Check the limits.", "abc1234")], also_new=[entry("One.", "abc1234"), entry("Two.", "abc1234")])
 
     def test_markdown(self):
-        self.assertEqual(markdown(self.FULL, "1.1.0"), """## Better arms
+        self.assertEqual(markdown(self.FULL), """## Better arms
 
 Arms do more.
 
@@ -539,7 +580,8 @@ Arms do more.
 ### Highlights
 
 **Arm settings**\\
-Open "Arm settings" to choose a job. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md)
+![Arm settings](https://umanamente.github.io/rfe/live/scenes/arms.webp)\\
+Open "Arm settings" to choose a job. [Live demo](https://umanamente.github.io/rfe/guide/arms/) · [Behind the scenes](https://umanamente.github.io/rfe/decisions/arm-jobs/)
 
 ### Also new
 
@@ -559,7 +601,7 @@ Open "Arm settings" to choose a job. [Read more](https://github.com/umanamente/r
 """)
 
     def test_steam_has_no_notes_for_developers(self):
-        self.assertEqual(steam_text(markdown(self.FULL, "1.1.0")), """[h1]Better arms[/h1]
+        self.assertEqual(steam_text(markdown(self.FULL)), """[h1]Better arms[/h1]
 
 Arms do more.
 
@@ -569,7 +611,7 @@ Check the limits.
 [h2]Highlights[/h2]
 
 [b]Arm settings[/b]
-Open "Arm settings" to choose a job. [url=https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md]Read more[/url]
+Open "Arm settings" to choose a job. [url=https://umanamente.github.io/rfe/guide/arms/]Live demo[/url] · [url=https://umanamente.github.io/rfe/decisions/arm-jobs/]Behind the scenes[/url]
 
 [h2]Also new[/h2]
 
@@ -584,6 +626,11 @@ Open "Arm settings" to choose a job. [url=https://github.com/umanamente/rimfacto
 [*][b]Arms[/b] no longer lose a stack.
 [/list]
 """)
+
+    def test_the_change_note_leads_to_the_translations(self):
+        note = change_note("1.1.0", markdown(GOOD))
+        self.assertTrue(note.startswith("RimFactory Evolved 1.1.0\n[url=https://umanamente.github.io/rfe/releases/#1.1.0]Deutsch · "), note)
+        self.assertIn("\n\n[h1]Better arms[/h1]", note)
 
     def test_hints_are_not_published(self):
         self.assertNotIn("one cell", markdown(GOOD))

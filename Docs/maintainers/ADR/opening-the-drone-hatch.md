@@ -1,5 +1,7 @@
 # Opening the hatch before a drone lands
 
+<!-- summary: Drone stations open the hatch before a drone arrives, and several returning drones can land without waiting in line. -->
+
 When we animated the four small drone stations, we started with the landing queue used by the farm drones. Each station occupies one cell. Letting the drones land one at a time made it easier to show how each one fitted through the opening.
 
 <!-- decision-figure: bays.gif -->

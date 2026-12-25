@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Amaran -->
-*Diterjemahkan daripada bahasa Inggeris. Jika ada yang kurang jelas, lihat [versi bahasa Inggeris](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Amaran -->
+*Diterjemahkan daripada bahasa Inggeris. Jika ada yang kurang jelas, lihat [versi bahasa Inggeris](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Lengan boleh memastikan stok di mesin sentiasa cukup, dan tali sawat boleh meren
 ### Sorotan
 
 **Stok di sebelah mesin**\
-Lengan pemindah (transfer arm) boleh mengisi semula tempat outputnya sehingga cukup bilangan yang anda pilih bagi setiap item, kemudian berhenti. Contohnya, lengan boleh memastikan sentiasa ada 20 unit bahan tertentu di mesin. Pilih “Keep stocked” dalam “Arm settings”, atau “Batches” untuk memindahkan bilangan yang anda pilih setiap kali. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Stok di sebelah mesin](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Lengan pemindah (transfer arm) boleh mengisi semula tempat outputnya sehingga cukup bilangan yang anda pilih bagi setiap item, kemudian berhenti. Contohnya, lengan boleh memastikan sentiasa ada 20 unit bahan tertentu di mesin. Pilih “Keep stocked” dalam “Arm settings”, atau “Batches” untuk memindahkan bilangan yang anda pilih setiap kali. [Demo interaktif](https://umanamente.github.io/rfe/guide/pullers/) · [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Tali sawat melepasi halangan**\
-Seret tali sawat (conveyor belt) menembusi dinding, atau di bawah mesin atau tali sawat lain, hingga ke petak kosong. Permainan akan merancang tali sawat dinding (wall belt) atau terowong. Korek batu semula jadi dahulu, dan sambungkan laluan selepas terowong kepada bekalan kuasa. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Tali sawat melepasi halangan](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Seret tali sawat (conveyor belt) menembusi dinding, atau di bawah mesin atau tali sawat lain, hingga ke petak kosong. Permainan akan merancang tali sawat dinding (wall belt) atau terowong. Korek batu semula jadi dahulu, dan sambungkan laluan selepas terowong kepada bekalan kuasa. [Demo interaktif](https://umanamente.github.io/rfe/guide/belts/) · [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Storan menunggu pilihan anda**\
-Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini menunggu sehingga unit tersebut kosong. Halakan kursor pada tanda jeda di atasnya, kemudian pilih sama ada mahu menunggu, mengeluarkan item ke sekelilingnya atau memusnahkan item itu. [Baca selanjutnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini menunggu sehingga unit tersebut kosong. Halakan kursor pada tanda jeda di atasnya, kemudian pilih sama ada mahu menunggu, mengeluarkan item ke sekelilingnya atau memusnahkan item itu. [Baca selanjutnya](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Lain-lain yang baharu
 
-- **Unit storan digital sejuk** (refrigerated digital storage unit) dan port I/O sejuk (fridge I/O port) kini menyejukkan item di dalamnya tanpa mod peti sejuk.
+- **Unit storan digital sejuk** (refrigerated digital storage unit) dan port I/O sejuk (fridge I/O port) kini menyejukkan item di dalamnya tanpa mod peti sejuk. [Baca selanjutnya](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Tali sawat** boleh mengumpulkan jumlah yang anda pilih atau satu tindanan penuh dengan “Batch”. Secara lalai, tindanan yang belum penuh akan bergerak selepas 10 saat tanpa item baharu.
 
-- **Rumah sembelih** (slaughterhouse) menunjukkan bilangan haiwan anda dan boleh mengikut had sembelihan automatik koloni. Buat pilihan dalam “Slaughter”.
+- **Rumah sembelih** (slaughterhouse) menunjukkan bilangan haiwan anda dan boleh mengikut had sembelihan automatik koloni. Buat pilihan dalam “Slaughter”. [Demo interaktif](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Wagon kurier dan wagon pembinaan besar** (construction courier dan construction caravan) boleh mengambil bahan dari unit storan arkib (archival storage unit). Sambungkan unit itu dalam “Links”.
+- **Wagon kurier dan wagon pembinaan besar** (construction courier dan construction caravan) boleh mengambil bahan dari unit storan arkib (archival storage unit). Sambungkan unit itu dalam “Links”. [Baca selanjutnya](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Item di atas tali sawat dan dalam storan arkib** kini dikira dalam senarai sumber. Bil “Do until you have X” juga mengira item di atas tali sawat. Kolonis masih memerlukan port untuk mendapatkan item dalam storan arkib.
 
@@ -59,7 +61,7 @@ Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini
 
 ### Elok diketahui
 
-- **Lengan dan mesin yang ada had** tetapi tiada zon mungkin berhenti lebih awal, kerana item di atas tali sawat dan dalam storan arkib kini turut dikira. Anda boleh mematikan kiraan ini dalam tetapan mod.
+- **Lengan dan mesin yang ada had** tetapi tiada zon mungkin berhenti lebih awal, kerana item di atas tali sawat dan dalam storan arkib kini turut dikira. Anda boleh mematikan kiraan ini dalam tetapan mod. [Baca selanjutnya](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Hidupkan “Unload storage units before deconstruction” dalam tetapan mod supaya anda tidak perlu memilih setiap kali. Tetapan ini menggantikan tetapan lama untuk mengekalkan item.
 

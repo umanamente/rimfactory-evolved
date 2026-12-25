@@ -16,6 +16,10 @@ Each buildable device has an article in `Docs/Gamers/Devices`. The metadata and 
 
 Stats such as cost, power and size live in the generated [device data](../maintainers/Documentation/DeviceArticles.md#generated-data). Do not type these numbers into the article. Regenerate the data after changing Defs.
 
+## Decision records
+
+A new article in `Docs/maintainers/ADR` needs a row in the [index](../maintainers/ADR/README.md) and a hidden [summary](../maintainers/Documentation/README.md#summaries-of-decision-records) below its title.
+
 ## Write from evidence
 
 - Check the code, Defs and tests before describing behavior. Mark a behavior that needs a game check instead of guessing.

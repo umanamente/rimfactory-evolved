@@ -1,5 +1,7 @@
 # Why we dropped service zones for construction wagons
 
+<!-- summary: Why construction wagons have a delivery radius around them instead of service zones on the map. -->
+
 We had three wagons, two stores and a bridge. On the far bank of the river we were building a wall and a workshop. On the near bank we needed wood for a barracks. We used this little map to try out a way of telling each wagon which part of the colony to supply.
 
 In the zone editor we drew two service areas. The northern one covered the wall. The southern one covered both the workshop and the barracks, with the river running through the middle. Wagon 01 served the north, 03 served the south and 02 could go anywhere.

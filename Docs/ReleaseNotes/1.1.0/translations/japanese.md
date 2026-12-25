@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: 注意 -->
-*英語から翻訳した文章です。わかりにくい箇所があれば、[英語版](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english)をご覧ください。*
+<!-- English text 926f4f95bcb8. Warning: 注意 -->
+*英語から翻訳した文章です。わかりにくい箇所があれば、[英語版](https://umanamente.github.io/rfe/releases/1.1.0/)をご覧ください。*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ RimFactory Evolved 1.1.0
 ### 主な変更点
 
 **機械のそばに在庫を**\
-搬送アーム（transfer arm）が、出力先のアイテムをそれぞれ指定した数まで補充し、そこで止まるようになりました。たとえば、機械のそばに材料を常に20個置いておけます。「Arm settings」で「Keep stocked」を選んでください。指定した数ずつ運ばせたいときは「Batches」を選びます。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![機械のそばに在庫を](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+搬送アーム（transfer arm）が、出力先のアイテムをそれぞれ指定した数まで補充し、そこで止まるようになりました。たとえば、機械のそばに材料を常に20個置いておけます。「Arm settings」で「Keep stocked」を選んでください。指定した数ずつ運ばせたいときは「Batches」を選びます。 [インタラクティブデモ](https://umanamente.github.io/rfe/guide/pullers/) · [開発の裏側](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **障害物を越えるベルト**\
-壁の中や、機械や別のベルトの下を通して、空いているマスまでベルトをドラッグできます。壁内ベルト（wall belt）や地下ベルト（underground belt）は自動で計画されます。天然の岩は先に採掘してください。地下ベルトの先に続くラインは、電力につないでください。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![障害物を越えるベルト](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+壁の中や、機械や別のベルトの下を通して、空いているマスまでベルトをドラッグできます。壁内ベルト（wall belt）や地下ベルト（underground belt）は自動で計画されます。天然の岩は先に採掘してください。地下ベルトの先に続くラインは、電力につないでください。 [インタラクティブデモ](https://umanamente.github.io/rfe/guide/belts/) · [開発の裏側](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **選択を待つ倉庫**\
-倉庫の解体、梱包、移動は、倉庫が空になるまで待つようになりました。倉庫の上に出る一時停止マークにカーソルを合わせると、そのまま待つか、中身を周囲に出すか、破棄するかを選べます。 [続きを読む](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+倉庫の解体、梱包、移動は、倉庫が空になるまで待つようになりました。倉庫の上に出る一時停止マークにカーソルを合わせると、そのまま待つか、中身を周囲に出すか、破棄するかを選べます。 [続きを読む](https://umanamente.github.io/rfe/devices/storage/)
 
 ### その他の新要素
 
-- **冷蔵デジタル倉庫**（refrigerated digital storage unit）と冷蔵入出力ポート（fridge I/O port）は、冷蔵庫MODがなくても中のアイテムを冷やすようになりました。
+- **冷蔵デジタル倉庫**（refrigerated digital storage unit）と冷蔵入出力ポート（fridge I/O port）は、冷蔵庫MODがなくても中のアイテムを冷やすようになりました。 [続きを読む](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **コンベアベルト**（conveyor belt）は、「Batch」を使うと、指定した数になるか、スタックが満杯になるまでアイテムをためてから流せます。初期設定では、指定した数や満杯に達していなくても、新しいアイテムが10秒間来なければ流れます。
 
-- **屠畜場**（slaughterhouse）に、飼っている動物の数が表示されるようになりました。コロニーの自動屠畜の上限に従わせることもできます。「Slaughter」で選んでください。
+- **屠畜場**（slaughterhouse）に、飼っている動物の数が表示されるようになりました。コロニーの自動屠畜の上限に従わせることもできます。「Slaughter」で選んでください。 [インタラクティブデモ](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **建設クーリエと建設キャラバン**（construction courier、construction caravan）が、アーカイブ倉庫（archival storage unit）から資材を取り出せるようになりました。「Links」で接続してください。
+- **建設クーリエと建設キャラバン**（construction courier、construction caravan）が、アーカイブ倉庫（archival storage unit）から資材を取り出せるようになりました。「Links」で接続してください。 [続きを読む](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **ベルト上とアーカイブ倉庫内のアイテム**も、資源一覧に数えられるようになりました。「在庫 X 個まで繰り返す」の加工でも、ベルト上の分を数えます。アーカイブ倉庫内のアイテムを入植者が使うには、これまでどおりポートが必要です。
 
@@ -59,7 +61,7 @@ RimFactory Evolved 1.1.0
 
 ### 知っておきたいこと
 
-- **上限を設定し、ゾーンを指定していないアームや機械**は、これまでより早く止まることがあります。ベルト上とアーカイブ倉庫内のアイテムも数えるようになったためです。この数え方はMOD設定でオフにできます。
+- **上限を設定し、ゾーンを指定していないアームや機械**は、これまでより早く止まることがあります。ベルト上とアーカイブ倉庫内のアイテムも数えるようになったためです。この数え方はMOD設定でオフにできます。 [続きを読む](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - 選択を省きたいときは、MOD設定で「Unload storage units before deconstruction」をオンにしてください。アイテムを残すための以前の設定は、これに置き換わりました。
 

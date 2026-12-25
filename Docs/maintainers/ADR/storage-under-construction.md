@@ -1,5 +1,7 @@
 # Keeping the Storage tab open through construction
 
+<!-- summary: Storage settings can be changed and copied while a storage building is still a blueprint or under construction. -->
+
 A wooden crate could already be configured before anyone built it. We selected its blueprint, opened Storage and set it to accept steel. A colonist arrived with wood for the crate. The Storage tab disappeared.
 
 The filter had survived. We checked the object under construction and found the same single allowed item and the same Preferred priority. What we had lost was the way to change them. The commands for copying and pasting storage settings had gone as well.

@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Advertencia -->
-*Traducido del inglés. Si algo no queda claro, consulta la [versión en inglés](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Advertencia -->
+*Traducido del inglés. Si algo no queda claro, consulta la [versión en inglés](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Los brazos pueden mantener abastecida una máquina y las cintas pueden atravesar
 ### Lo más destacado
 
 **Reserva junto a una máquina**\
-Un brazo de transferencia puede llenar su salida hasta la cantidad que elijas de cada objeto y luego detenerse. Por ejemplo, mantiene 20 unidades de un ingrediente junto a una máquina. Elige “Mantener reserva” en “Ajustes del brazo”, o “Por lotes” para mover la cantidad que quieras cada vez. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Reserva junto a una máquina](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Un brazo de transferencia puede llenar su salida hasta la cantidad que elijas de cada objeto y luego detenerse. Por ejemplo, mantiene 20 unidades de un ingrediente junto a una máquina. Elige “Mantener reserva” en “Ajustes del brazo”, o “Por lotes” para mover la cantidad que quieras cada vez. [Demo interactiva](https://umanamente.github.io/rfe/guide/pullers/) · [Cómo se hizo](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Cintas que superan obstáculos**\
-Arrastra una cinta a través de una pared, o por debajo de una máquina o de otra cinta, hasta una casilla libre. El juego planifica la cinta de pared o el túnel. Si hay roca natural, mínala primero. Conecta a la red eléctrica las cintas que siguen después de un túnel. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Cintas que superan obstáculos](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Arrastra una cinta a través de una pared, o por debajo de una máquina o de otra cinta, hasta una casilla libre. El juego planifica la cinta de pared o el túnel. Si hay roca natural, mínala primero. Conecta a la red eléctrica las cintas que siguen después de un túnel. [Demo interactiva](https://umanamente.github.io/rfe/guide/belts/) · [Cómo se hizo](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Los almacenes esperan tu decisión**\
-Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que esté vacío. Apunta a la señal de pausa que aparece encima para elegir entre esperar, dejar los objetos alrededor o destruirlos. [Leer más](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que esté vacío. Apunta a la señal de pausa que aparece encima para elegir entre esperar, dejar los objetos alrededor o destruirlos. [Leer más](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Más novedades
 
-- **El almacén digital refrigerado** y el puerto E/S refrigerado ahora enfrían sus objetos sin necesidad de un mod de refrigeradores.
+- **El almacén digital refrigerado** y el puerto E/S refrigerado ahora enfrían sus objetos sin necesidad de un mod de refrigeradores. [Leer más](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Las cintas** pueden reunir una cantidad elegida o una pila completa con “Lote”. Por defecto, una pila incompleta sale tras 10 segundos sin objetos nuevos.
 
-- **Los mataderos** muestran cuántos animales tienes y pueden seguir los límites de sacrificio automático de la colonia. Elígelo en “Sacrificio”.
+- **Los mataderos** muestran cuántos animales tienes y pueden seguir los límites de sacrificio automático de la colonia. Elígelo en “Sacrificio”. [Demo interactiva](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Los mensajeros y las caravanas de construcción** pueden tomar materiales de un almacén de archivo. Conéctalo en “Red”.
+- **Los mensajeros y las caravanas de construcción** pueden tomar materiales de un almacén de archivo. Conéctalo en “Red”. [Leer más](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Los objetos en cintas y en almacenes de archivo** ahora cuentan en la lista de recursos. Los proyectos de “hacer hasta tener X” también cuentan lo que hay en las cintas. Los colonos siguen necesitando un puerto para los objetos de un almacén de archivo.
 
@@ -59,7 +61,7 @@ Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que
 
 ### Conviene saber
 
-- **Los brazos y las máquinas con límite** pero sin zona pueden detenerse antes, porque ahora también cuentan los objetos en cintas y en almacenes de archivo. Puedes desactivarlo en los ajustes del mod.
+- **Los brazos y las máquinas con límite** pero sin zona pueden detenerse antes, porque ahora también cuentan los objetos en cintas y en almacenes de archivo. Puedes desactivarlo en los ajustes del mod. [Leer más](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Activa “Vaciar los almacenes antes de desmontarlos” en los ajustes del mod para saltarte la elección. Esta opción reemplaza a la antigua, que conservaba los objetos.
 

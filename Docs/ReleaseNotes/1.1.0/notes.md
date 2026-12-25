@@ -10,23 +10,25 @@ Arms can keep a machine stocked, and belts can cross a finished base. Deconstruc
 ### Highlights
 
 **Stock beside a machine**\
-A transfer arm can refill its output to a chosen number of each item and stop. For example, it keeps 20 of an ingredient at a machine. Choose "Keep stocked" in "Arm settings", or "Batches" to move a chosen number at a time. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Stock beside a machine](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+A transfer arm can refill its output to a chosen number of each item and stop. For example, it keeps 20 of an ingredient at a machine. Choose "Keep stocked" in "Arm settings", or "Batches" to move a chosen number at a time. [Live demo](https://umanamente.github.io/rfe/guide/pullers/) · [Behind the scenes](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 > `ArmRule` holds the job and is saved as `rfeArmJob`, `rfeArmKeep`, `rfeArmBatch` and `rfeArmSmaller`. `takeSingleItems` is still written, and an old save with it loads as a batch of one. `TakeSingleItems` stays public. An idle arm now refuses loads in `AcceptsThing`. d48ab12
 
 **Belts past obstacles**\
-Drag a belt through a wall or under a machine or another belt to a free cell. The game plans the wall belt or tunnel. Mine natural rock first, and connect the line behind a tunnel to power. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Belts past obstacles](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Drag a belt through a wall or under a machine or another belt to a free cell. The game plans the wall belt or tunnel. Mine natural rock first, and connect the line behind a tunnel to power. [Live demo](https://umanamente.github.io/rfe/guide/belts/) · [Behind the scenes](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 > `BeltStroke` keeps the cheapest way to each cell on the surface and underground, so a tunnel appears only where the surface is impassable. A tunnel without an exit is left out, with everything after it. 6b77d67
 
 **Storage waits for your choice**\
-Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://umanamente.github.io/rfe/devices/storage/)
 
 > `StorageClearing` holds the choice. Patches on `WorkGiver_RemoveBuilding.HasJobOnThing` and `WorkGiver_ConstructDeliverResources.InstallJob` hold the work back. A unit with an order takes nothing new. If a unit is destroyed, the map saves its contents in `rfeClearingPiles`. a0839ae
 
 ### Also new
 
-- **The refrigerated storage unit** and the fridge I/O port now cool their items without a fridge mod.
+- **The refrigerated storage unit** and the fridge I/O port now cool their items without a fridge mod. [Read more](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
   > `PRFCoolDSU` and `PRF_IOPort_IFridge` are now ordinary definitions with `CompProperties_StorageCooler`. RimFridge and Simple Utilities: Fridge replace it with their own cooling. A postfix on `Thing.AmbientTemperature` gives the items their temperature. The port now has `isHopper`. 53f0013
 
@@ -34,11 +36,11 @@ Deconstructing, packing or moving a storage unit now waits until it is empty. Po
 
   > `BeltBatch` holds the rule, saved as `rfeBatch` and related keys. An incomplete stack leaves at once when a different item waits behind it. Tunnels and turntables cannot collect. Copied settings include the rule. d48ab12
 
-- **Slaughterhouses** show how many animals you have and can follow the auto-slaughter limits of the colony. Choose in "Slaughter".
+- **Slaughterhouses** show how many animals you have and can follow the auto-slaughter limits of the colony. Choose in "Slaughter". [Live demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
   > The choice is saved as `rfeColonyRules` and is off by default, also in old saves. `ISlaughterhouse` has the new property `UseColonyRules`. The machine takes its targets from the `autoSlaughterManager` of the map. 409295c
 
-- **Construction couriers and caravans** can take materials from an archival storage unit. Connect it in "Links".
+- **Construction couriers and caravans** can take materials from an archival storage unit. Connect it in "Links". [Read more](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
   > The type of `SupplyLink.Store` is now `Building` instead of `Building_MassStorageUnit`. Old links still load. An archive only supplies: it also gives chemfuel for network refueling, but takes nothing back. ffff07a
 
@@ -94,7 +96,7 @@ Deconstructing, packing or moving a storage unit now waits until it is empty. Po
 
 ### Good to know
 
-- **Arms and machines with a limit** but no zone may stop earlier, because items on belts and in archives now count. The mod settings can turn this off.
+- **Arms and machines with a limit** but no zone may stop earlier, because items on belts and in archives now count. The mod settings can turn this off. [Read more](https://umanamente.github.io/rfe/help/mod-settings/)
 
   > The settings are `CountBeltCargo` and `CountArchive`, both on by default. They are saved as `RFE_CountBeltCargo` and `RFE_CountArchive`. Without `CountArchive`, only bills count archived items. 26c5b10, ffff07a
 

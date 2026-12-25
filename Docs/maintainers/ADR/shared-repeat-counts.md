@@ -1,5 +1,7 @@
 # Counting repeats across a group of assemblers
 
+<!-- summary: Assemblers of one type can form a group that shares one production queue. A repeat count is divided between them, and a running job stays with its machine. -->
+
 We wanted to be able to edit a production queue from any assembler in a workshop. Copying the settings from one machine to the others saved time when setting up the line. After that, changing the order of two recipes meant making the same edit on every machine or copying the queue again.
 
 We added groups for machines of the same type. A change to the queue on any member applies to the whole group. The player chooses which machines to include, so a second line using the same model of assembler can keep its own orders.

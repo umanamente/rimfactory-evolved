@@ -3,7 +3,7 @@ import re
 import unittest
 
 from note_files import LANGUAGES, texts
-from note_translator import DEVICES, GAME, Names, numbers, page, problems, translate
+from note_translator import DEVICES, GAME, Names, numbers, page, problems, renewed, translate
 from steam_text import steam_text
 
 FILES = {
@@ -24,20 +24,20 @@ def git(*args):
     return "<Arm1.label>рука Mk.I</Arm1.label>\n<Rock.label>пила</Rock.label>"
 
 
-def entry(text, name="", guide=""):
-    return {"name": name, "text": text, "developers": "`Arm` is new.", "guide": guide, "sources": ["abc1234"]}
+def entry(text, name="", pages=(), picture=""):
+    return {"name": name, "text": text, "developers": "`Arm` is new.", "pages": list(pages), "picture": picture, "sources": ["abc1234"]}
 
 
 NOTES = {
     "title": "Better arms", "summary": "Arms do more.", "warning": [entry("Check 2 limits.")],
-    "highlights": [entry('Open "Arm settings".', "New jobs", "Docs/Gamers/Arms.md")], "also_new": [],
+    "highlights": [entry('Open "Arm settings".', "New jobs", ["guide/arms", "decisions/arm-jobs"], "live/scenes/arms.webp")], "also_new": [],
     "fixed": [entry("Arms no longer drop items.", "Arms")], "good_to_know": [], "internal": [{"text": "Faster.", "sources": []}],
     "for_translators": [{"phrase": "Arms", "meaning": "Machines."}], "left_out": [], "corrections": [],
 }
 RUSSIAN = {
     "title": "Руки стали лучше", "summary": "Руки умеют больше.", "warning.0": "Проверьте 2 лимита.", "highlights.0.name": "Новая работа",
     "highlights.0": "Откройте «Настройки руки».", "fixed.0": "**Руки** больше не роняют предметы.",
-    "word.warning": "Внимание", "word.more": "Подробнее", "word.highlights": "Главное", "word.fixed": "Исправлено",
+    "word.warning": "Внимание", "word.highlights": "Главное", "word.fixed": "Исправлено",
 }
 
 
@@ -72,7 +72,7 @@ class Translation(unittest.TestCase):
         self.assertEqual(corrections, ["Shorter"])
         text = page(notes, words, self.names.language, "1.1.0", NOTES)
         self.assertNotIn("> `Arm`", text)
-        self.assertEqual(steam_text(text), """[i]Переведено с английского. Если что-то непонятно, посмотрите [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english]английскую версию[/url].[/i]
+        self.assertEqual(steam_text(text), """[i]Переведено с английского. Если что-то непонятно, посмотрите [url=https://umanamente.github.io/rfe/releases/1.1.0/]английскую версию[/url].[/i]
 
 RimFactory Evolved 1.1.0
 
@@ -86,7 +86,7 @@ RimFactory Evolved 1.1.0
 [h2]Главное[/h2]
 
 [b]Новая работа[/b]
-Откройте «Настройки руки». [url=https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Arms.md]Подробнее[/url]
+Откройте «Настройки руки». [url=https://umanamente.github.io/rfe/guide/arms/]Живая демонстрация[/url] · [url=https://umanamente.github.io/rfe/decisions/arm-jobs/]Как это сделано[/url]
 
 [h2]Исправлено[/h2]
 
@@ -94,6 +94,18 @@ RimFactory Evolved 1.1.0
 [*][b]Руки[/b] больше не роняют предметы.
 [/list]
 """)
+
+    def test_new_links_need_no_new_translation(self):
+        notes, words, _ = translate(FakeBackend(RUSSIAN, RUSSIAN), "small", NOTES, self.names)
+        old = page(notes, words, self.names.language, "1.1.0", NOTES).replace("умеют", "теперь умеют")
+        self.assertEqual(renewed(old, self.names.language, "1.1.0", NOTES), old)
+        english = copy.deepcopy(NOTES)
+        english["highlights"][0] |= {"pages": [], "picture": ""}
+        english["fixed"][0]["pages"] = ["help/arms"]
+        new = renewed(old, self.names.language, "1.1.0", english)
+        self.assertIn("**Новая работа**\\\nОткройте «Настройки руки».\n", new)
+        self.assertIn("- **Руки** больше не роняют предметы. [Подробнее](https://umanamente.github.io/rfe/help/arms/)", new)
+        self.assertIn("Руки теперь умеют больше.", new)
 
     def test_the_model_gets_the_names_and_hints(self):
         packet = self.names.packet(texts(NOTES))

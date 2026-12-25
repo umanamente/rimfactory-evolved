@@ -1,5 +1,7 @@
 # A drone bay for the construction wagon
 
+<!-- summary: A drone bay lets a parked construction wagon deliver materials straight to walls and frames. The wagon waits until its drones are back. -->
+
 We set three steel wall frames in a line, 10, 16 and 22 cells from a parked construction wagon. Each needed five steel. The wagon had three stacks of 75. We wanted to see which frames it could supply and how much work would still be left for the builder.
 
 A wagon had already shortened the long trip from the store. On a large site there could still be a considerable amount of walking between the wagon and individual walls. We considered fitting a small drone station to the vehicle. A general hauling drone could easily find another job nearby and be away from the wagon when we needed it to leave.

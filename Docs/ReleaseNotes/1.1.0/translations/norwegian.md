@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Advarsel -->
-*Oversatt fra engelsk. Hvis noe er uklart, kan du se den [engelske versjonen](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Advarsel -->
+*Oversatt fra engelsk. Hvis noe er uklart, kan du se den [engelske versjonen](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Armer kan holde en maskin forsynt, og bånd kan gå tvers gjennom en ferdig base
 ### Høydepunkter
 
 **Fast beholdning ved maskinen**\
-En overføringsarm (transfer arm) kan etterfylle stedet der den legger fra seg gjenstander, opp til et valgt antall av hver type, og så stoppe. Den kan for eksempel holde 20 av en ingrediens klare ved en maskin. Velg «Keep stocked» i «Arm settings», eller «Batches» for å flytte et valgt antall om gangen. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Fast beholdning ved maskinen](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+En overføringsarm (transfer arm) kan etterfylle stedet der den legger fra seg gjenstander, opp til et valgt antall av hver type, og så stoppe. Den kan for eksempel holde 20 av en ingrediens klare ved en maskin. Velg «Keep stocked» i «Arm settings», eller «Batches» for å flytte et valgt antall om gangen. [Interaktiv demo](https://umanamente.github.io/rfe/guide/pullers/) · [Bak kulissene](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Bånd forbi hindringer**\
-Dra et bånd gjennom en vegg, eller under en maskin eller et annet bånd, til en ledig rute. Spillet planlegger veggbåndet eller tunnelen. Hugg ut naturlig stein først, og koble båndene etter en tunnel til strøm. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Bånd forbi hindringer](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Dra et bånd gjennom en vegg, eller under en maskin eller et annet bånd, til en ledig rute. Spillet planlegger veggbåndet eller tunnelen. Hugg ut naturlig stein først, og koble båndene etter en tunnel til strøm. [Interaktiv demo](https://umanamente.github.io/rfe/guide/belts/) · [Bak kulissene](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lageret venter på valget ditt**\
-Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lageret er tomt. Pek på pauseskiltet over det for å velge om du vil vente, legge ut gjenstandene rundt lageret eller ødelegge dem. [Les mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lageret er tomt. Pek på pauseskiltet over det for å velge om du vil vente, legge ut gjenstandene rundt lageret eller ødelegge dem. [Les mer](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Også nytt
 
-- **Det digitale kjølelageret** (refrigerated digital storage unit) og den kjølte I/O-porten (fridge I/O port) kjøler nå gjenstandene sine uten en kjøleskapsmod.
+- **Det digitale kjølelageret** (refrigerated digital storage unit) og den kjølte I/O-porten (fridge I/O port) kjøler nå gjenstandene sine uten en kjøleskapsmod. [Les mer](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Transportbånd** kan samle opp et valgt antall eller en full stabel med «Batch». Som standard går en ufullstendig stabel videre etter 10 sekunder uten nye gjenstander.
 
-- **Slakterier** (slaughterhouse) viser hvor mange dyr du har, og kan følge koloniens grenser for automatisk slakting. Det velger du under «Slaughter».
+- **Slakterier** (slaughterhouse) viser hvor mange dyr du har, og kan følge koloniens grenser for automatisk slakting. Det velger du under «Slaughter». [Interaktiv demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Byggekurerer og byggekaravaner** (construction courier og construction caravan) kan hente materialer fra et arkivlager (archival storage unit). Koble det til under «Links».
+- **Byggekurerer og byggekaravaner** (construction courier og construction caravan) kan hente materialer fra et arkivlager (archival storage unit). Koble det til under «Links». [Les mer](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Gjenstander på bånd og i arkivlagre** telles nå med i ressurslisten. Oppgaver med «gjør til du har X» teller også med det som ligger på bånd. Kolonistene trenger fortsatt en port for å få tak i gjenstander i arkivlagre.
 
@@ -59,7 +61,7 @@ Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lag
 
 ### Greit å vite
 
-- **Armer og maskiner med en grense**, men uten sone, kan stoppe tidligere enn før, fordi gjenstander på bånd og i arkivlagre nå telles med. Du kan slå av dette i modinnstillingene.
+- **Armer og maskiner med en grense**, men uten sone, kan stoppe tidligere enn før, fordi gjenstander på bånd og i arkivlagre nå telles med. Du kan slå av dette i modinnstillingene. [Les mer](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Slå på «Unload storage units before deconstruction» i modinnstillingene hvis du vil slippe å velge. Innstillingen erstatter det gamle alternativet for å beholde gjenstander.
 
