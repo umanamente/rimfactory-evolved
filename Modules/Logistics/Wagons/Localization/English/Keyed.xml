@@ -61,14 +61,14 @@
        the wagon. Reference: WagonFleet.cs. -->
   <RFE_WagonServiceSpace>Free an adjacent cell for installation</RFE_WagonServiceSpace>
   <!-- Translators: Switch in the supplies settings: the wagon orders materials. -->
-  <RFE_WagonEnabled>Restock</RFE_WagonEnabled>
+  <RFE_WagonEnabled>Keep this wagon stocked</RFE_WagonEnabled>
   <!-- Translators: Switch in the supplies settings: free cargo slots are filled with what nearby building
        sites need. -->
   <RFE_WagonAutomatic>Auto-fill free slots</RFE_WagonAutomatic>
   <!-- Translators: Switch in the supplies settings: supply blueprints. -->
-  <RFE_WagonPlans>Blueprints</RFE_WagonPlans>
+  <RFE_WagonPlans>Supply blueprints</RFE_WagonPlans>
   <!-- Translators: Switch in the supplies settings: supply construction frames. -->
-  <RFE_WagonFrames>Frames</RFE_WagonFrames>
+  <RFE_WagonFrames>Supply started buildings</RFE_WagonFrames>
   <!-- Translators: Hint in the empty search field above the list of materials. -->
   <RFE_WagonSearch>Search</RFE_WagonSearch>
   <!-- Translators: Button next to a forbidden material. It allows the material again. -->
@@ -182,7 +182,7 @@
   <!-- Translators: Switch of one link: only chosen items go to this storage. -->
   <RFE_WagonLimitSend>Restrict sending</RFE_WagonLimitSend>
   <!-- Translators: Upgrade module name. An onboard dock/hangar for small cargo drones that deliver construction materials, not a stationary drone station or a drone module item. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonModuleDroneBay>Construction drone bay</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Drone bay</RFE_WagonModuleDroneBay>
   <!-- Translators: Inspection tab label on a wagon with a drone bay. Use a short plural noun for its flying construction drones. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <!-- Translators: 220-pixel checkbox in the drone tab enabling construction-supply drones. They transport materials to building sites rather than constructing the structures themselves. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
@@ -219,7 +219,7 @@
   <RFE_WagonOpenDesc>Upgrades, supplies, storages and power of this wagon, and a table of all wagons on the map.</RFE_WagonOpenDesc>
   <!-- Translators: First tile of the wagon window. It shows a table of all wagons on the map. Keep it to one
        short word. -->
-  <RFE_WagonFleet>Fleet</RFE_WagonFleet>
+  <RFE_WagonFleet>All wagons</RFE_WagonFleet>
   <!-- Translators: Tiny text on the same tile. {0} is the number of wagons. -->
   <RFE_WagonFleetAll>All wagons: {0}</RFE_WagonFleetAll>
   <!-- Translators: Tiny text above the table. The three numbers count wagons, parked wagons and queued
@@ -435,13 +435,13 @@
   <!-- Translators: Header above the usual storage priority of the game. -->
   <RFE_WagonHaulPriority>Priority for haulers</RFE_WagonHaulPriority>
   <!-- Translators: Explains the order of the linked storages. -->
-  <RFE_WagonAskOrder>The wagon asks them from top to bottom.</RFE_WagonAskOrder>
+  <RFE_WagonAskOrder>Asked in this order</RFE_WagonAskOrder>
   <!-- Translators: The wagon takes materials from this storage. -->
   <RFE_WagonMaterials>Materials</RFE_WagonMaterials>
   <!-- Translators: The storage gives neither materials nor power. -->
   <RFE_WagonNotUsed>Not used</RFE_WagonNotUsed>
   <!-- Translators: Label before a number. The storage keeps this many units of every material. -->
-  <RFE_WagonLeaveInStorage>Leave in storage</RFE_WagonLeaveInStorage>
+  <RFE_WagonLeaveInStorage>Leave there</RFE_WagonLeaveInStorage>
   <!-- Translators: Removes the link to a storage. -->
   <RFE_WagonUnlink>Unlink</RFE_WagonUnlink>
   <!-- Translators: Header above the storages that are not linked. -->
@@ -488,4 +488,24 @@
   <RFE_WagonDronesFlying>Flying</RFE_WagonDronesFlying>
   <!-- Translators: Line before the number of lost drones. -->
   <RFE_WagonDronesLost>Lost</RFE_WagonDronesLost>
+  <!-- Translators: Button that adds the chosen upgrade to the queue of the wagon. -->
+  <RFE_WagonUpgrade>Upgrade</RFE_WagonUpgrade>
+  <!-- Translators: Heading over small pictures of the upgrades that wait. -->
+  <RFE_WagonQueueTitle>Upgrades in the queue</RFE_WagonQueueTitle>
+  <!-- Translators: Switch in the settings. The wagon chooses building sites and drives to them. -->
+  <RFE_WagonDriveSites>Drive to building sites</RFE_WagonDriveSites>
+  <!-- Translators: Shown when no material is always on board. -->
+  <RFE_WagonOnlyNearby>Only what nearby sites need</RFE_WagonOnlyNearby>
+  <!-- Translators: Shown when a wagon has no linked storage. -->
+  <RFE_WagonNoneLinked>None linked</RFE_WagonNoneLinked>
+  <!-- Translators: Tooltip of an arrow that moves a line one place up. -->
+  <RFE_WagonMoveUp>Move up</RFE_WagonMoveUp>
+  <!-- Translators: Switch. The wagon also loads what construction sites near it need. -->
+  <RFE_WagonBringNearby>Also bring what nearby sites need</RFE_WagonBringNearby>
+  <!-- Translators: Button that opens a list of storages. -->
+  <RFE_WagonLinkStorage>Link storage</RFE_WagonLinkStorage>
+  <!-- Translators: Button that opens a filter. -->
+  <RFE_WagonChoose>Choose</RFE_WagonChoose>
+  <!-- Translators: Button that moves extra cargo out. -->
+  <RFE_WagonRelease>Release</RFE_WagonRelease>
 </LanguageData>

@@ -19,10 +19,10 @@
   <RFE_WagonNoRoad>Нет свободного пути или места для стоянки</RFE_WagonNoRoad>
   <RFE_WagonFitting>Установка модуля</RFE_WagonFitting>
   <RFE_WagonServiceSpace>Освободите соседнюю клетку для монтажа</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>Пополнять</RFE_WagonEnabled>
+  <RFE_WagonEnabled>Пополнять запас вагончика</RFE_WagonEnabled>
   <RFE_WagonAutomatic>Автоподбор</RFE_WagonAutomatic>
-  <RFE_WagonPlans>Чертежи</RFE_WagonPlans>
-  <RFE_WagonFrames>Каркасы</RFE_WagonFrames>
+  <RFE_WagonPlans>Снабжать чертежи</RFE_WagonPlans>
+  <RFE_WagonFrames>Снабжать начатые постройки</RFE_WagonFrames>
   <RFE_WagonSearch>Поиск</RFE_WagonSearch>
   <RFE_WagonAllow>Разрешить</RFE_WagonAllow>
   <RFE_WagonPolicy0>Экономия ходок</RFE_WagonPolicy0>
@@ -73,7 +73,7 @@
   <RFE_WagonDirectionSend>Отправлять</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Оба</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>Ограничить отправку</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>Дрон-станция</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Ангар дронов</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Дроны</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Строительные дроны</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>Дроны доставляют материалы из кузова к ближайшим стройкам. Перед выездом они завершают доставку и возвращаются.</RFE_WagonDronesHelp>
@@ -90,7 +90,7 @@
   <RFE_WagonWindow>Строительные вагончики</RFE_WagonWindow>
   <RFE_WagonOpen>Окно вагончика</RFE_WagonOpen>
   <RFE_WagonOpenDesc>Модули, снабжение, хранилища и питание этого вагончика, а также таблица всех вагончиков на карте.</RFE_WagonOpenDesc>
-  <RFE_WagonFleet>Парк</RFE_WagonFleet>
+  <RFE_WagonFleet>Все вагончики</RFE_WagonFleet>
   <RFE_WagonFleetAll>Вагончиков: {0}</RFE_WagonFleetAll>
   <RFE_WagonFleetSummary>Вагончиков: {0} · на стоянке: {1} · модулей в очередях: {2}</RFE_WagonFleetSummary>
   <RFE_WagonName1>Вагончик {0}</RFE_WagonName1>
@@ -194,10 +194,10 @@
   <RFE_WagonMore>Ещё настройки</RFE_WagonMore>
   <RFE_WagonChooseSites>Как выбирать стройки</RFE_WagonChooseSites>
   <RFE_WagonHaulPriority>Приоритет для носильщиков</RFE_WagonHaulPriority>
-  <RFE_WagonAskOrder>Вагончик обращается к ним сверху вниз.</RFE_WagonAskOrder>
+  <RFE_WagonAskOrder>Опрашиваются по порядку</RFE_WagonAskOrder>
   <RFE_WagonMaterials>Материалы</RFE_WagonMaterials>
   <RFE_WagonNotUsed>Не используется</RFE_WagonNotUsed>
-  <RFE_WagonLeaveInStorage>Оставлять запас</RFE_WagonLeaveInStorage>
+  <RFE_WagonLeaveInStorage>Оставлять</RFE_WagonLeaveInStorage>
   <RFE_WagonUnlink>Отключить</RFE_WagonUnlink>
   <RFE_WagonOtherStorages>Другие хранилища</RFE_WagonOtherStorages>
   <RFE_WagonLinksFull>Все подключения заняты. Модуль «Контроллер» добавит новые.</RFE_WagonLinksFull>
@@ -222,4 +222,14 @@
   <RFE_WagonDronesFlying>В полёте</RFE_WagonDronesFlying>
   <RFE_WagonDronesLost>Потеряно</RFE_WagonDronesLost>
   <RFE_WagonFuelName>Химтопливо</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>Улучшить</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>Улучшения в очереди</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>Ездить к стройкам</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>Только нужное ближайшим стройкам</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>Ничего не подключено</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>Выше</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>Привозить и то, что нужно ближайшим стройкам</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>Подключить хранилище</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>Выбрать</RFE_WagonChoose>
+  <RFE_WagonRelease>Освободить</RFE_WagonRelease>
 </LanguageData>

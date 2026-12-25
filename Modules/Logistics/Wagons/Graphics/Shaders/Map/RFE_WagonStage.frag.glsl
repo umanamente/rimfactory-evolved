@@ -8,8 +8,8 @@ layout(set = 2, binding = 0) uniform MaterialUniforms {
     vec4 _Light; // @default = vec4(0.36, 0.82, 0.96, 1.0)
 } stage;
 // The backdrop of the wagon window. A plate turns with the wagon. The ring around it stands still
-// and shows how full the battery is. It starts at the top and runs clockwise.
-//   _Frame: width and height in cells, height of the plate centre, cells per pixel
+// and shows how full the battery is. It is there only while the wagon charges.
+//   _Frame: width and height in cells, height of the plate centre
 //   _Plate: radius, angle, share of the charge, charging
 //   _Body: half width and half length of the wagon, time
 const float pitchSin=.6594,pitchCos=.7518,turn=6.2831853;
@@ -18,8 +18,7 @@ float band(float x,float a,float b,float e){return smoothstep(a-e,a+e,x)*(1.-smo
 float mark(float angle,float n,float r){return abs(fract(angle/turn*n+.5)-.5)*turn/n*r;}
 void main(){
     vec2 at=(place-.5)*stage._Frame.xy+vec2(0.,stage._Frame.z);
-    vec2 px=abs(fract(at/stage._Frame.w/26.+.5)-.5)*26.;
-    vec3 color=mix(vec3(.067,.106,.129),vec3(.090,.141,.169),1.-smoothstep(.3,.9,min(px.x,px.y)));
+    vec3 color=vec3(.067,.106,.129);
     float R=stage._Plate.x;
     // The camera looks down at an angle, so the plate is an ellipse on the picture.
     vec2 q=vec2(at.x,at.y/pitchSin)/R;
@@ -30,11 +29,11 @@ void main(){
     vec3 light=stage._Light.rgb;
 
     float w=fract((turn*.25-a)/turn),n=72.,f=abs(fract(w*n)-.5)*2.,level=stage._Plate.z;
-    float cell=band(r,1.12,1.2,e)*(1.-smoothstep(.5,.62,f));
+    float cell=stage._Plate.w*band(r,1.12,1.2,e)*(1.-smoothstep(.5,.62,f));
     float on=step((floor(w*n)+.5)/n,level);
     float run=stage._Plate.w*exp(-fract(stage._Body.z*.45-w/max(level,.05))*7.)*on;
     color=mix(color,mix(vec3(.17,.24,.27),light*(.8+.5*run),on),cell);
-    color+=light*on*exp(-pow((r-1.16)*13.,2.))*(.13+.3*run)*(1.-cell);
+    color+=stage._Plate.w*light*on*exp(-pow((r-1.16)*13.,2.))*(.13+.3*run)*(1.-cell);
 
     // The front edge of the plate.
     if(abs(at.x)<R){

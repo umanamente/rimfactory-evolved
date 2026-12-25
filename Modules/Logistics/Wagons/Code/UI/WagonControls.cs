@@ -16,6 +16,11 @@ internal static class WagonTextures
         .ToDictionary(m => m, m => ContentFinder<Texture2D>.Get("Wagons/Module" + m));
     internal static Texture2D Of(Module module) => modules[module];
 
+    internal static readonly Texture2D UpgradesTab = ContentFinder<Texture2D>.Get("Wagons/TabUpgrades"), SettingsTab = ContentFinder<Texture2D>.Get("Wagons/TabSettings");
+
+    private static Texture2D Sign(string name) => ContentFinder<Texture2D>.Get("Wagons/Mark" + name);
+    internal static readonly Texture2D Next = Sign("Next"), Up = Sign("Up"), Check = Sign("Check"), Add = Sign("Add"), CrossMark = Sign("Cross"), Arrow = Sign("Arrow");
+
     private static readonly Dictionary<int, Texture2D> discs = [];
     /// <summary>A white disc with a smooth edge. Its quarters are the round corners of the boxes.</summary>
     internal static Texture2D Disc(int radius)
@@ -38,7 +43,7 @@ internal static class WagonTextures
 internal sealed partial class WagonWindow : ITypingWindow
 {
     private static Color Tone(int value) => new((value >> 16) / 255f, ((value >> 8) & 255) / 255f, (value & 255) / 255f);
-    private static readonly Color Deep = Tone(0x111B21), Well = Tone(0x17232A), Pane = Tone(0x22313A), Line = Tone(0x3D515C),
+    private static readonly Color Deep = Tone(0x111B21), Well = Tone(0x17232A), Pane = Tone(0x24343D), Card = Tone(0x1A272F), Ink = Tone(0x10191E), Fog = Tone(0x20282C), Line = Tone(0x3D515C),
         Edge = Tone(0x5A717C), Key = Tone(0x2A3C46), KeyHot = Tone(0x345061), Paper = Tone(0xEBF1F2), Soft = Tone(0xA9BBC3),
         Mint = Tone(0x62DCC2), Amber = Tone(0xFFC061), Volt = Tone(0x5BD0F5), Fuel = Tone(0xF0894C), Red = Tone(0xFF9585), Dark = Tone(0x0B1216);
 
@@ -124,8 +129,6 @@ internal sealed partial class WagonWindow : ITypingWindow
         return Text.CalcSize(text).x;
     }
 
-    private static Color Shade(WagonMood mood) => mood switch { WagonMood.Good => Mint, WagonMood.Warning => Amber, _ => Soft };
-
     private bool Press(Rect rect)
     {
         if (!Widgets.ButtonInvisible(rect)) return false;
@@ -136,32 +139,26 @@ internal sealed partial class WagonWindow : ITypingWindow
         return true;
     }
 
-    private bool Button(Rect rect, string label, bool enabled = true, bool main = false, string tip = null, bool chosen = false)
+    private bool Button(Rect rect, string label, bool enabled = true, bool main = false, string tip = null)
     {
         bool hot = enabled && Mouse.IsOver(rect);
         if (main && enabled) Box(rect, hot ? Tone(0xFFCF86) : Amber);
-        else Box(rect, chosen ? Tone(0x1F5A50) : hot ? KeyHot : enabled ? Key : Pane, chosen ? Mint : enabled ? Edge : Line);
+        else Box(rect, hot ? KeyHot : enabled ? Key : Pane, enabled ? Edge : Line);
         Label(new Rect(rect.x + 5, rect.y, rect.width - 10, rect.height), label, !enabled ? Tone(0x7D919B) : main ? Tone(0x221604) : Paper, TextAnchor.MiddleCenter);
         if (tip != null) TooltipHandler.TipRegion(rect, tip);
         return enabled && Press(rect);
     }
 
-    private bool Arrow(Rect rect, bool up, bool enabled)
+    private static void Mark(Texture picture, Vector2 center, float size, Color color)
     {
-        bool hot = enabled && Mouse.IsOver(rect);
-        Box(rect, hot ? KeyHot : enabled ? Key : Pane, enabled ? Edge : Line);
-        var c = rect.center;
-        float d = up ? 3 : -3;
-        var color = enabled ? Paper : Edge;
-        Widgets.DrawLine(new Vector2(c.x - 6, c.y + d), new Vector2(c.x, c.y - d), color, 2);
-        Widgets.DrawLine(new Vector2(c.x, c.y - d), new Vector2(c.x + 6, c.y + d), color, 2);
-        return enabled && Press(rect);
+        GUI.color = color;
+        GUI.DrawTexture(new Rect(center.x - size / 2, center.y - size / 2, size, size), picture);
+        GUI.color = Color.white;
     }
 
     private static void Cross(Vector2 c, float r, Color color)
     {
-        Widgets.DrawLine(new Vector2(c.x - r, c.y - r), new Vector2(c.x + r, c.y + r), color, 1.6f);
-        Widgets.DrawLine(new Vector2(c.x - r, c.y + r), new Vector2(c.x + r, c.y - r), color, 1.6f);
+        Mark(WagonTextures.CrossMark, c, 3.4f * r, color);
     }
 
     private static void Pill(Rect rect, bool on, bool enabled)
@@ -171,18 +168,35 @@ internal sealed partial class WagonWindow : ITypingWindow
         Box(new Rect(on ? rect.xMax - r - 4 : rect.x + 4, rect.y + 4, r, r), !enabled ? Edge : on ? Tone(0xEAFFF9) : Tone(0xC8D5DA), null, r / 2);
     }
 
-    /// <summary>A line of the settings with a switch at its end.</summary>
-    /// <param name="need">Why the switch does not work yet.</param>
-    private bool Switch(string label, bool on, string tip = null, string need = null)
+    // A line of the settings with a thin line above it.
+    private Rect Option(string label)
     {
-        var row = Next(need == null ? 32 : 46);
-        bool enabled = need == null;
-        if (enabled && Mouse.IsOver(row)) Box(row.ExpandedBy(6, 0), new Color(1, 1, 1, .035f));
-        Label(new Rect(row.x, row.y, row.width - 58, enabled ? row.height : 26), label, enabled ? Paper : Soft);
-        if (!enabled) Label(new Rect(row.x, row.y + 24, row.width - 58, 20), need, Soft, font: GameFont.Tiny);
-        Pill(new Rect(row.xMax - 46, row.center.y - 12, 46, 24), on && enabled, enabled);
+        var row = Next(44, 0);
+        Widgets.DrawBoxSolid(new Rect(row.x, row.y, row.width, 1), Tone(0x34464F));
+        float width = Mathf.Clamp(row.width - Width(label) - 20, 110, 230);
+        Label(new Rect(row.x, row.y, row.width - width - 12, row.height), label, Paper);
+        return new Rect(row.xMax - width, row.y + 6, width, 32);
+    }
+
+    private bool Switch(string label, bool on, string tip = null)
+    {
+        var row = Next(44, 0);
+        if (Mouse.IsOver(row)) Box(row, new Color(1, 1, 1, .035f));
+        Widgets.DrawBoxSolid(new Rect(row.x, row.y, row.width, 1), Tone(0x34464F));
+        Label(new Rect(row.x, row.y, row.width - 58, row.height), label, Paper);
+        Pill(new Rect(row.xMax - 46, row.center.y - 12, 46, 24), on, true);
         if (tip != null) TooltipHandler.TipRegion(row, tip);
-        return enabled && Press(row);
+        return Press(row);
+    }
+
+    private bool Check(Vector2 center, bool on, string tip)
+    {
+        var rect = new Rect(center.x - 13, center.y - 13, 26, 26);
+        bool hot = Mouse.IsOver(rect);
+        Box(rect, on ? Tone(0x1F7A69) : hot ? Key : Deep, on ? Mint : Tone(0x6A808B), 4);
+        if (on) Mark(WagonTextures.Check, center, 20, Tone(0xEAFFF9));
+        TooltipHandler.TipRegion(rect, tip);
+        return Press(rect);
     }
 
     private static void Bar(Rect rect, float share, Color color)
@@ -191,14 +205,15 @@ internal sealed partial class WagonWindow : ITypingWindow
         if (share > 0) Box(new Rect(rect.x, rect.y, Mathf.Max(3, Mathf.Round(rect.width * Mathf.Clamp01(share))), rect.height), share < .15f ? Tone(0xFF7A66) : color, null, 2);
     }
 
-    /// <summary>A number with a button on each side.</summary>
+    /// <summary>A number that can be typed.</summary>
+    /// <param name="keys">Whether it has a button on each side.</param>
     /// <returns>The new number, or the old one.</returns>
-    private int Number(string id, Rect rect, int value, int min, int max)
+    private int Number(string id, Rect rect, int value, int min, int max, bool keys = true)
     {
-        const float key = 30;
+        float key = keys ? 30 : -3;
         int step = GenUI.CurrentAdjustmentMultiplier(), next = value;
-        if (Button(new Rect(rect.x, rect.y, key, rect.height), "−", value > min)) next = value - step;
-        if (Button(new Rect(rect.xMax - key, rect.y, key, rect.height), "+", value < max)) next = value + step;
+        if (keys && Button(new Rect(rect.x, rect.y, key, rect.height), "−", value > min)) next = value - step;
+        if (keys && Button(new Rect(rect.xMax - key, rect.y, key, rect.height), "+", value < max)) next = value + step;
         var box = new Rect(rect.x + key + 3, rect.y, rect.width - 2 * key - 6, rect.height);
         bool focused = GUI.GetNameOfFocusedControl() == id;
         Box(box, Dark, focused ? Amber : Edge);
@@ -238,7 +253,7 @@ internal sealed partial class WagonWindow : ITypingWindow
         return result;
     }
 
-    // The right pane is a column. Every line asks for its height.
+    // A page of the settings is a column. Every line asks for its height.
     private float column, line;
     private Rect Next(float height, float gap = 8)
     {
@@ -255,29 +270,5 @@ internal sealed partial class WagonWindow : ITypingWindow
         GUI.color = color ?? Soft;
         Widgets.Label(rect, text);
         GUI.color = Color.white;
-    }
-
-    private void Header(string text, string value = null, Color? color = null)
-    {
-        var row = Next(22, 6);
-        float right = value == null ? 0 : Mathf.Min(Width(value) + 2, row.width * .62f);
-        Label(new Rect(row.x, row.y, row.width - right - 8, row.height), text, Soft);
-        if (value != null) Label(new Rect(row.xMax - right, row.y, right, row.height), value, color ?? Soft, TextAnchor.MiddleRight);
-    }
-
-    private void Pair(string text, string value, Color? color = null)
-    {
-        var row = Next(30, 0);
-        float right = Mathf.Min(Width(value) + 2, row.width * .55f);
-        Label(new Rect(row.x, row.y, row.width - right - 8, row.height), text, Paper);
-        Label(new Rect(row.xMax - right, row.y, right, row.height), value, color ?? Paper, TextAnchor.MiddleRight);
-        Widgets.DrawBoxSolid(new Rect(row.x, row.yMax - 1, row.width, 1), Tone(0x34464F));
-    }
-
-    private int NumberRow(string text, string id, int value, int min, int max, float indent = 0)
-    {
-        var row = Next(32, 6);
-        Label(new Rect(row.x + indent, row.y, row.width - 146 - 2 * indent, row.height), text, Paper);
-        return Number(id, new Rect(row.xMax - 138 - indent, row.y, 138, row.height), value, min, max);
     }
 }

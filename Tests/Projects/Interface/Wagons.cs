@@ -1,3 +1,4 @@
+using System;
 using ProjectRimFactory.Storage;
 using ProjectRimFactory.Wagons;
 using RimWorld;
@@ -96,15 +97,15 @@ public sealed partial class InterfaceProbe
             yield return 6;
         }
 
-        foreach (int i in Press(W("AddToQueue", courier.Title))) yield return i;
+        foreach (int i in Press(W("Upgrade"))) yield return i;
         foreach (int i in Press(W("ModuleHold"))) yield return i;
-        foreach (int i in Press(W("AddToQueue", courier.Title))) yield return i;
-        Check("wagon-queue", courier.Queue.SequenceEqual([Module.Engine, Module.Hold]), string.Join(", ", courier.Queue));
+        foreach (int i in Press(W("Upgrade"))) yield return i;
+        Check("wagon-queue", courier.Queue.SequenceEqual([Module.Engine, Module.Hold]) && Shown(W("QueueTitle")), string.Join(", ", courier.Queue));
         Shot("wagon-queue", area);
         yield return 5;
 
         foreach (int i in Press(W("SettingsTab"))) yield return i;
-        foreach (int i in Press(ThingDefOf.ComponentIndustrial.LabelCap)) yield return i;
+        foreach (int i in Press(W("Materials"))) yield return i;
         Check("wagon-supplies", Shown(W("RefillBelow")) && courier.Targets.ContainsKey(ThingDefOf.WoodLog), string.Join(", ", courier.Targets.Select(t => t.Key + " " + t.Value)));
         Shot("wagon-supplies", area);
         yield return 5;
@@ -113,21 +114,23 @@ public sealed partial class InterfaceProbe
         Shot("wagon-picker", area);
         yield return 5;
 
+        // The words of the tab are also on the button that leads back.
         foreach (int i in Press(caravan.Title)) yield return i;
+        foreach (int i in Press(W("SettingsTab"))) yield return i;
+        Check("wagon-settings", Shown(W("DriveSites")) && Shown(W("CutTrees")) && Shown(W("More")), W("DriveSites"));
+        Shot("wagon-settings", area);
+        yield return 5;
+        foreach (int i in Press(W("DriveSites"))) yield return i;
+        Check("wagon-automatic", caravan.Drive, $"{caravan.Drive}");
         foreach (int i in Press(W("Storages"))) yield return i;
-        foreach (int i in Press(names[0])) yield return i;
         Check("wagon-links", caravan.Links.Count == 3 && Shown(W("LeaveInStorage")), $"{caravan.Links.Count} links");
         Shot("wagon-links", area);
         yield return 5;
-        foreach (var (section, shot) in new[] { ("Power", "wagon-power"), ("Driving", "wagon-driving"), ("Drones", "wagon-drones") })
-        {
-            Places.Clear();
-            yield return 2;
-            foreach (int i in Press(W(section))) yield return i;
-            Check(shot, Shown(W(section)), section);
-            Shot(shot, area);
-            yield return 5;
-        }
+        foreach (int i in Press(W("SettingsTab"))) yield return i;
+        foreach (int i in Press(W("More"))) yield return i;
+        Check("wagon-more", Shown(W("HaulPriority")), W("HaulPriority"));
+        Shot("wagon-more", area);
+        yield return 5;
         foreach (int i in Press(W("Upgrades"))) yield return i;
         foreach (int i in Press(W("ModuleDroneBay"))) yield return i;
         Shot("wagon-research", area);
@@ -137,10 +140,36 @@ public sealed partial class InterfaceProbe
         Shot("wagon-platform", area);
         yield return 5;
         foreach (int i in Press(W("Fleet"))) yield return i;
-        foreach (int i in Press(W("TurnOn"))) yield return i;
-        Check("wagon-fleet", all.All(w => w.Drive == w.Network), $"{all.Count(w => w.Drive)} automatic");
+        yield return 60;
+        Check("wagon-fleet", all.All(w => Shown(w.State.Text)), string.Join(", ", all.Select(w => w.State.Text)));
         Shot("wagon-fleet", area);
         yield return 5;
+
+        // The map may not cost a visible part of a frame.
+        using (var map = new WagonMap())
+        {
+            var clock = System.Diagnostics.Stopwatch.StartNew();
+            double worst = 0, first = 0;
+            int frames = 0;
+            for (; frames < 400; frames++)
+            {
+                double start = clock.Elapsed.TotalMilliseconds;
+                map.Update(Map);
+                double spent = clock.Elapsed.TotalMilliseconds - start;
+                first += spent;
+                worst = Math.Max(worst, spent);
+                if (map.Complete) break;
+            }
+            double later = clock.Elapsed.TotalMilliseconds, peak = 0;
+            for (int i = 0; i < 1000; i++)
+            {
+                double start = clock.Elapsed.TotalMilliseconds;
+                map.Update(Map);
+                peak = Math.Max(peak, clock.Elapsed.TotalMilliseconds - start);
+            }
+            later = (clock.Elapsed.TotalMilliseconds - later) / 1000;
+            Check("wagon-map", map.Complete && later < .5, $"{Map.Size}: first picture {first:F1} ms in {frames + 1} frames, worst {worst:F2} ms; later {later:F3} ms a frame, worst {peak:F2} ms");
+        }
         window.Close(false);
         for (int i = 0; i < 3; i++) stores[i].RenamableLabel = $"Store {i:D2}";
         foreach (var w in all)
