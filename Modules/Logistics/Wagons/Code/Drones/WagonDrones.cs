@@ -16,7 +16,7 @@ public sealed partial class Wagon
     private List<Pawn_Drone> launchedDrones = [];
     private int lostDrones, nextDroneSearch;
     internal int DroneCapacity => Level(Module.DroneBay);
-    internal int DroneRadius => DroneCapacity == 0 ? 0 : 6 + DroneCapacity * 6;
+    internal int DroneRadius => Gain.DroneRadius(DroneCapacity);
     internal int DronesAway => launchedDrones.Count;
     internal int DronesDocked => Math.Max(0, DroneCapacity - DronesAway - lostDrones);
     internal int DronesLost => lostDrones;

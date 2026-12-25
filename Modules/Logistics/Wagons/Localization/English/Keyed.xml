@@ -3,15 +3,10 @@
   <!-- Translators: Mobile construction supply vehicles. Wagon means a self-propelled wheeled cargo vehicle, not
        a railcar or animal cart. Dispatch means moving to supply construction sites; parking/route/cargo slots
        and upgrade modules are distinct. Short labels fit cargo/setup tabs and gizmos. -->
-  <!-- Translators: Tab showing current cargo load and status of a construction wagon. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Settings card and title of its page in the wagon window: which materials the wagon keeps
+       on board. -->
   <RFE_WagonSupply>Supplies</RFE_WagonSupply>
-  <!-- Translators: Inspection tab for a wagon’s connected logistics sources and delivery network. A link refers
-       to a storage/source connection, not a railway link. Use a short tab label. Reference: WagonCommands.cs,
-       ResearchProjects_Wagons.xml. -->
-  <RFE_WagonNetwork>Links</RFE_WagonNetwork>
-  <!-- Translators: Tab allowing upgrades to a wagon’s chassis, cargo bed, steering, drives, or other modules.
-       Reference: WagonCommands.cs, ResearchProjects_Wagons.xml. -->
+  <!-- Translators: Name of the first view of a wagon in its window, next to Settings. Also a table column. -->
   <RFE_WagonUpgrades>Upgrades</RFE_WagonUpgrades>
   <!-- Translators: Compact cargo tab counter and inspect line. {0} is occupied cargo slots (held stacks/things),
        {1} is the maximum number of cargo slots, not the number of individual material units or kg. Reference:
@@ -65,52 +60,18 @@
   <!-- Translators: Message prompting the player to free an adjacent cell so that a module can be installed on
        the wagon. Reference: WagonFleet.cs. -->
   <RFE_WagonServiceSpace>Free an adjacent cell for installation</RFE_WagonServiceSpace>
-  <!-- Translators: Checkbox label for enabling restocking of the wagon’s cargo slots automatically. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Switch in the supplies settings: the wagon orders materials. -->
   <RFE_WagonEnabled>Restock</RFE_WagonEnabled>
-  <!-- Translators: Checkbox label for auto‑filling any empty cargo slots with available materials. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Switch in the supplies settings: free cargo slots are filled with what nearby building
+       sites need. -->
   <RFE_WagonAutomatic>Auto-fill free slots</RFE_WagonAutomatic>
-  <!-- Translators: Checkbox label indicating advanced configuration options are enabled for the wagon.
-       Reference: WagonCommands.cs. -->
-  <RFE_WagonAdvanced>Advanced</RFE_WagonAdvanced>
-  <!-- Translators: Checkbox label to enable or disable blueprint (plan) usage by the wagon when dispatching.
-       Reference: WagonCommands.cs. -->
+  <!-- Translators: Switch in the supplies settings: supply blueprints. -->
   <RFE_WagonPlans>Blueprints</RFE_WagonPlans>
-  <!-- Translators: Checkbox label to enable or disable frame (construction frame) usage by the wagon. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Switch in the supplies settings: supply construction frames. -->
   <RFE_WagonFrames>Frames</RFE_WagonFrames>
-  <!-- Translators: Label for the radius slider that sets how far from a target the wagon will search for parking
-       spots. Reference: WagonCommands.cs. -->
-  <RFE_WagonRadius>Radius</RFE_WagonRadius>
-  <!-- Translators: Label for the text field where players can enter a search query to filter cargo items in the
-       wagon’s UI. Reference: WagonCommands.cs. -->
+  <!-- Translators: Hint in the empty search field above the list of materials. -->
   <RFE_WagonSearch>Search</RFE_WagonSearch>
-  <!-- Translators: Header label for the material column in the wagon command panel. Reference: WagonCommands.cs. -->
-  <RFE_WagonMaterial>Material</RFE_WagonMaterial>
-  <!-- Translators: Header label for the target location column in the wagon command panel. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonTarget>Target</RFE_WagonTarget>
-  <!-- Translators: Header label indicating the minimum quantity of a material to request. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonMin>Min</RFE_WagonMin>
-  <!-- Translators: Header label indicating the maximum quantity of a material to request. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonMax>Max</RFE_WagonMax>
-  <!-- Translators: Header label for the priority or order field used when sorting delivery requests. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonOrder>Priority</RFE_WagonOrder>
-  <!-- Translators: Button text that removes a pinned location from the wagon’s pin list. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonUnpin>Unpin</RFE_WagonUnpin>
-  <!-- Translators: Button text that pins a selected location so the wagon will prioritize it. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonPin>Pin</RFE_WagonPin>
-  <!-- Translators: Toggle button text that excludes a material from the wagon’s hauling list; shows "Allow" when
-       currently excluded. Reference: WagonCommands.cs. -->
-  <RFE_WagonExclude>Exclude</RFE_WagonExclude>
-  <!-- Translators: Toggle button text that allows a previously excluded material to be hauled again. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Button next to a forbidden material. It allows the material again. -->
   <RFE_WagonAllow>Allow</RFE_WagonAllow>
   <!-- Translators: "Hauling saved" – policy name meaning the wagon will keep requested items in storage. -->
   <RFE_WagonPolicy0>Hauling saved</RFE_WagonPolicy0>
@@ -119,41 +80,16 @@
   <!-- Translators: "Small jobs" – policy name meaning the wagon prefers to handle small hauling tasks before
        larger ones. -->
   <RFE_WagonPolicy2>Small jobs</RFE_WagonPolicy2>
-  <!-- Translators: Checkbox label for enabling wireless delivery mode on a wagon. Reference: WagonCommands.cs. -->
+  <!-- Translators: Switch in the storages settings: materials come straight from linked storages. -->
   <RFE_WagonWireless>Wireless delivery</RFE_WagonWireless>
-  <!-- Translators: Tooltip explaining how source priority and reservation work in the network panel. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonNetworkHelp>Sources are tried in order. Reserve keeps this many units of each material in storage.</RFE_WagonNetworkHelp>
-  <!-- Translators: Column header indicating a storage building that can supply materials. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonSource>Storage</RFE_WagonSource>
-  <!-- Translators: Column header indicating how many units of each material should be reserved in storage.
-       Reference: WagonCommands.cs. -->
-  <RFE_WagonReserve>Reserve</RFE_WagonReserve>
-  <!-- Translators: Message shown when no compatible storage buildings are found on the map. Reference:
-       WagonCommands.cs. -->
+  <!-- Translators: Shown in the storages settings when the map has no storage that can be linked. -->
   <RFE_WagonNoSources>No compatible storage on this map.</RFE_WagonNoSources>
-  <!-- Translators: "Connect" button text used to add a new supply link between the wagon and a storage building.
-       Reference: WagonCommands.cs. -->
+  <!-- Translators: Button next to a storage that is not linked yet. -->
   <RFE_WagonLink>Connect</RFE_WagonLink>
-  <!-- Translators: "Online" status label for an active, valid supply link. Reference: WagonCommands.cs. -->
-  <RFE_WagonOnline>Online</RFE_WagonOnline>
-  <!-- Translators: "Offline" status label for a disabled or invalid supply link. Reference: WagonCommands.cs. -->
+  <!-- Translators: State of a linked storage that has no power or cannot be reached. -->
   <RFE_WagonOffline>Offline</RFE_WagonOffline>
-  <!-- Translators: "Off" status label shown when a link is explicitly turned off. Reference: WagonCommands.cs. -->
+  <!-- Translators: Short state on a settings card: supplies or drones are switched off. -->
   <RFE_WagonOff>Off</RFE_WagonOff>
-  <!-- Translators: Line showing upgrade status where {0} is the number of installed upgrades
-       and {1} is the number queued for installation. Reference: WagonCommands.cs. -->
-  <RFE_WagonSlots>Installed {0} · Queued {1}</RFE_WagonSlots>
-  <!-- Translators: Message indicating that modernization research must be completed before upgrades can be
-       installed. Reference: WagonCommands.cs. -->
-  <RFE_WagonResearch>Requires wagon modernization research.</RFE_WagonResearch>
-  <!-- Translators: "Queue" button text used to add an upgrade to the wagon’s installation queue. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonInstall>Queue</RFE_WagonInstall>
-  <!-- Translators: Button in the cargo setup tab that cancels a queued module fitting operation. Reference:
-       WagonCommands.cs. -->
-  <RFE_WagonCancel>Cancel queue</RFE_WagonCancel>
   <!-- Translators: Label for the cargo bed module, indicating storage capacity on the wagon. -->
   <RFE_WagonModuleHold>Cargo bed</RFE_WagonModuleHold>
   <!-- Translators: Label for the engine module, representing power source and speed enhancement. -->
@@ -170,20 +106,6 @@
   <RFE_WagonModuleController>Controller</RFE_WagonModuleController>
   <!-- Translators: Label for a steering module, influencing turning capability. -->
   <RFE_WagonModuleSteering>Steering</RFE_WagonModuleSteering>
-  <!-- Translators: Effect description: adds extra cargo slots to the wagon’s capacity. -->
-  <RFE_WagonEffectHold>Extra cargo slots</RFE_WagonEffectHold>
-  <!-- Translators: Effect description: increases driving speed due to engine upgrade. -->
-  <RFE_WagonEffectEngine>Faster driving</RFE_WagonEffectEngine>
-  <!-- Translators: Effect description: speeds up deployment of hydraulic jacks during unloading. -->
-  <RFE_WagonEffectJacks>Faster deployment</RFE_WagonEffectJacks>
-  <!-- Translators: Effect description: provides more fuel cells per unit of fuel consumed. -->
-  <RFE_WagonEffectTank>More cells per unit of fuel</RFE_WagonEffectTank>
-  <!-- Translators: Effect description: lowers terrain penalty when traversing rough ground. -->
-  <RFE_WagonEffectTyres>Lower terrain penalty</RFE_WagonEffectTyres>
-  <!-- Translators: Effect description: shortens the interval between cargo transfers. -->
-  <RFE_WagonEffectReceiver>Shorter transfer interval</RFE_WagonEffectReceiver>
-  <!-- Translators: Effect description: allows one additional connection to other wagons or modules. -->
-  <RFE_WagonEffectController>One additional connection</RFE_WagonEffectController>
   <!-- Translators: Turn option: sets steering angle to 45°, used for moderate turns. -->
   <RFE_WagonTurn1>Steering angle 45°</RFE_WagonTurn1>
   <!-- Translators: Turn option: adds counter‑steering axles for tighter maneuvering. -->
@@ -218,11 +140,7 @@
        movable cargo vehicle in transit; the player can assign another destination or clear the route. Reference:
        WagonRoad.cs. -->
   <RFE_WagonStoppedInTransit>Stopped in transit. Choose a new destination or clear the route.</RFE_WagonStoppedInTransit>
-  <!-- Translators: Tooltip indicating no active source linked; suggests linking a store or disabling wireless
-       delivery in the command panel. Reference: WagonCommands.cs. -->
-  <RFE_WagonNoLink>No active source. Link a store or switch off wireless delivery.</RFE_WagonNoLink>
-  <!-- Translators: Label explaining that higher priority materials occupy all remaining cargo slots; appears
-       next to pin counts in the UI. Reference: WagonCommands.cs. -->
+  <!-- Translators: Tooltip of a chosen material that does not fit into the cargo bed. -->
   <RFE_WagonFullPins>Higher priority materials occupy all remaining slots.</RFE_WagonFullPins>
   <!-- Translators: Gizmo command on a moving wagon. Select a new parking destination while in transit; this is
        rerouting rather than turning or stopping. Use a short action label. Reference: WagonRoad.cs. -->
@@ -236,40 +154,35 @@
   <RFE_WagonRetargeting>Replanning route to {0}</RFE_WagonRetargeting>
   <!-- Translators: Name of the optional wagon upgrade module that cuts eligible wild trees along a route. It is a forestry/road-clearing attachment, not a weapon or a road-construction machine. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonModuleClearing>Road cutter</RFE_WagonModuleClearing>
-  <!-- Translators: Module effect in the upgrade list; eligible wild trees may be cut to clear a planned route. Keep short. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonEffectClearing>Clears eligible trees from the route</RFE_WagonEffectClearing>
   <!-- Translators: Name of the optional logistics module enabling both receiving from and sending to linked storage. Gateway is a physical-item wireless transfer interface, not a door or Internet router. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonModuleGateway>Two-way gateway</RFE_WagonModuleGateway>
-  <!-- Translators: Upgrade list effect; the module transfers unneeded cargo from the wagon to linked storage, subject to configured limits. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonEffectGateway>Transfers excess cargo to linked storage</RFE_WagonEffectGateway>
   <!-- Translators: Toggle gizmo for the road-clearing module. It permits cutting trees while driving if useful; it does not command colonists or construct roads. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonClearRoad>Clear roads</RFE_WagonClearRoad>
   <!-- Translators: Tooltip for that gizmo. Only eligible wild trees may be cut, and only when this saves travel time. Protected, planted and reserved trees remain impassable. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonClearRoadHelp>When driving, cut eligible wild trees if clearing saves travel time. Protected, planted and reserved trees remain obstacles.</RFE_WagonClearRoadHelp>
   <!-- Translators: Inspect status while the moving wagon cuts a tree. {0} is the map cell of the tree, not its name. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonCutting>Clearing tree at {0}</RFE_WagonCutting>
-  <!-- Translators: 180-logical-pixel checkbox in the wagon Links tab. It enables sending excess physical items to connected stores. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Switch in the storages settings: extra cargo goes to linked storages. -->
   <RFE_WagonSendEnabled>Send resources</RFE_WagonSendEnabled>
-  <!-- Translators: 190-pixel global or 212-pixel per-link button opening an outbound item filter. It filters items sent from the wagon, not received items. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Button and window title: which items the wagon may send. -->
   <RFE_WagonSendFilter>Outbound item filter</RFE_WagonSendFilter>
-  <!-- Translators: Compact Links tab header. {0} is queued outgoing stacks from cargo, {1} is the configured input-queue slot allowance capped by total vehicle capacity. Count stacks, not individual units. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Line in the storages settings. {0} is the number of stacks that wait to be sent, {1} is
+       the most that may wait. -->
   <RFE_WagonSendQueue>Input queue: {0}/{1} stacks</RFE_WagonSendQueue>
-  <!-- Translators: Label beside an integer limit field in advanced Links settings (210 logical UI pixels). It configures the stack slots allowed for the input queue, not a physical separate inventory. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Label before a number: how many cargo slots may hold items that wait to be sent. -->
   <RFE_WagonInputSlots>Input queue slots</RFE_WagonInputSlots>
-  <!-- Translators: Advanced Links button. Clears the remembered protection for surplus network cargo so that eligible excess can be sent. It does not drop or destroy cargo and still respects protected stock and filters. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Button: cargo that came from linked storages and is not needed may be sent back. -->
   <RFE_WagonReleaseSurplus>Release existing surplus</RFE_WagonReleaseSurplus>
-  <!-- Translators: 135-pixel per-store direction button. Receives cargo from linked storage into the wagon. Direction is relative to the wagon. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: One of three buttons: the wagon only receives from this storage. -->
   <RFE_WagonDirectionReceive>Receive</RFE_WagonDirectionReceive>
-  <!-- Translators: 135-pixel per-store direction button. Sends eligible cargo from the wagon into linked storage; direction is relative to the wagon. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: One of three buttons: the wagon only sends to this storage. -->
   <RFE_WagonDirectionSend>Send</RFE_WagonDirectionSend>
-  <!-- Translators: 135-pixel per-store direction button. Both receiving and sending are enabled for this connection. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: One of three buttons: both ways. -->
   <RFE_WagonDirectionBoth>Both</RFE_WagonDirectionBoth>
-  <!-- Translators: 178-pixel advanced checkbox on a sending-capable link. Restricts outgoing items to a per-link filter in addition to the global filter. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Switch of one link: only chosen items go to this storage. -->
   <RFE_WagonLimitSend>Restrict sending</RFE_WagonLimitSend>
   <!-- Translators: Upgrade module name. An onboard dock/hangar for small cargo drones that deliver construction materials, not a stationary drone station or a drone module item. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonModuleDroneBay>Construction drone bay</RFE_WagonModuleDroneBay>
-  <!-- Translators: Upgrade list and drone tab capacity/range caption. {0} is the number of drones supported, {1} is operating radius in map cells. Upgrade list uses the next level; drone tab uses the current level. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonDroneLevel>{0} drones · radius {1}</RFE_WagonDroneLevel>
   <!-- Translators: Inspection tab label on a wagon with a drone bay. Use a short plural noun for its flying construction drones. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <!-- Translators: 220-pixel checkbox in the drone tab enabling construction-supply drones. They transport materials to building sites rather than constructing the structures themselves. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
@@ -286,10 +199,8 @@
   <RFE_WagonDroneWaiting>Waiting for a safe route</RFE_WagonDroneWaiting>
   <!-- Translators: Status of an individual deployed drone returning to its home wagon, not to a stationary drone station. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonDroneReturning>Returning to the wagon</RFE_WagonDroneReturning>
-  <!-- Translators: List label for a drone currently stored in the onboard bay. The tab shows a drone-module icon. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <!-- Translators: Line before the number of drones on board. -->
   <RFE_WagonDroneDocked>Docked</RFE_WagonDroneDocked>
-  <!-- Translators: List label for missing or destroyed drones; the UI appends a multiplication sign and count. It is not a name of a drone item. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonDroneLost>Lost drone</RFE_WagonDroneLost>
   <!-- Translators: Drone tab button replacing a lost drone using one unreserved drone module present in the cargo bed. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonReplaceDrone>Replace lost drone</RFE_WagonReplaceDrone>
   <!-- Translators: Rejection message after attempting replacement. The cargo bed must contain a free drone-module item, not one reserved for another pawn or job. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
@@ -297,9 +208,284 @@
   <!-- Translators: One-time upgrade for network-capable wagons. Refills the fuel tank directly
        from linked storage; the fuel is not loaded into the cargo bed. Reference: WagonRefueling.cs. -->
   <RFE_WagonModuleNetworkRefuel>Network refueling</RFE_WagonModuleNetworkRefuel>
-  <!-- Translators: Short upgrade effect label. Reference: WagonCommands.cs, WagonRefueling.cs. -->
-  <RFE_WagonEffectNetworkRefuel>Refuels from linked storage</RFE_WagonEffectNetworkRefuel>
-  <!-- Translators: Line under a linked archival storage unit in the wagon Links tab, in place of the direction
-       button. The wagon receives items from the archive and cannot send any to it. Reference: WagonCommands.cs. -->
+  <!-- Translators: Line under a linked archival storage unit. The wagon cannot send items to it. -->
   <RFE_WagonSupplyOnly>The archive only supplies. It takes nothing back.</RFE_WagonSupplyOnly>
+  <!-- Translators: The wagon window. Short texts fit best. The longest lines may take a second line in a smaller font. -->
+  <!-- Translators: Title of the wagon window and header of the first column in its table. -->
+  <RFE_WagonWindow>Construction wagons</RFE_WagonWindow>
+  <!-- Translators: Command of a selected wagon. It opens the window with upgrades and settings. -->
+  <RFE_WagonOpen>Wagon window</RFE_WagonOpen>
+  <!-- Translators: Tooltip of the same command. -->
+  <RFE_WagonOpenDesc>Upgrades, supplies, storages and power of this wagon, and a table of all wagons on the map.</RFE_WagonOpenDesc>
+  <!-- Translators: First tile of the wagon window. It shows a table of all wagons on the map. Keep it to one
+       short word. -->
+  <RFE_WagonFleet>Fleet</RFE_WagonFleet>
+  <!-- Translators: Tiny text on the same tile. {0} is the number of wagons. -->
+  <RFE_WagonFleetAll>All wagons: {0}</RFE_WagonFleetAll>
+  <!-- Translators: Tiny text above the table. The three numbers count wagons, parked wagons and queued
+       upgrades. -->
+  <RFE_WagonFleetSummary>Wagons: {0} · parked: {1} · upgrades in queues: {2}</RFE_WagonFleetSummary>
+  <!-- Translators: Usual name of the first wagon type. {0} is its number. Shown in tiles and on the map. -->
+  <RFE_WagonName1>Wagon {0}</RFE_WagonName1>
+  <!-- Translators: Usual name of a construction courier. {0} is its number. -->
+  <RFE_WagonName2>Courier {0}</RFE_WagonName2>
+  <!-- Translators: Usual name of a construction caravan. {0} is its number. -->
+  <RFE_WagonName3>Caravan {0}</RFE_WagonName3>
+  <!-- Translators: Table column with what the wagon does now. -->
+  <RFE_WagonState>State</RFE_WagonState>
+  <!-- Translators: State of a wagon in its tile, about 24 letters fit. The same holds for the next ten
+       lines. -->
+  <RFE_WagonStateDriving>Driving</RFE_WagonStateDriving>
+  <!-- Translators: The wagon drives past conduits and its battery charges. -->
+  <RFE_WagonStateDrivingCharging>Driving, charging</RFE_WagonStateDrivingCharging>
+  <!-- Translators: The wagon has stopped to cut a tree on its route. -->
+  <RFE_WagonStateCutting>Cutting a tree</RFE_WagonStateCutting>
+  <!-- Translators: The wagon cannot go on and is not parked. A warning. -->
+  <RFE_WagonStateStopped>Stopped on the way</RFE_WagonStateStopped>
+  <!-- Translators: Colonists install a module on the parked wagon. -->
+  <RFE_WagonStateFitting>Fitting an upgrade</RFE_WagonStateFitting>
+  <!-- Translators: There is no free cell next to the wagon for the building site of the upgrade. A warning. -->
+  <RFE_WagonStateNoSpace>No room for fitting</RFE_WagonStateNoSpace>
+  <!-- Translators: Battery and chemfuel are not enough for the trip. A warning. -->
+  <RFE_WagonStateNoEnergy>Too little energy</RFE_WagonStateNoEnergy>
+  <!-- Translators: The wagon found no way to its destination. A warning. -->
+  <RFE_WagonStateNoRoute>No route</RFE_WagonStateNoRoute>
+  <!-- Translators: The wagon has a destination and waits for the route, haulers or drones. -->
+  <RFE_WagonStateLeaving>Getting ready to leave</RFE_WagonStateLeaving>
+  <!-- Translators: The parked wagon takes power. -->
+  <RFE_WagonStateCharging>Parked, charging</RFE_WagonStateCharging>
+  <!-- Translators: The wagon stands and waits. -->
+  <RFE_WagonStateParked>Parked</RFE_WagonStateParked>
+  <!-- Translators: Name of the built-in battery next to its gauge. -->
+  <RFE_WagonBatteryName>Battery</RFE_WagonBatteryName>
+  <!-- Translators: Short name of chemfuel next to its gauge. About 12 letters fit. -->
+  <RFE_WagonFuelName>Chemfuel</RFE_WagonFuelName>
+  <!-- Translators: Text below the turning wagon, such as "Battery 70%". {0} is the battery or the fuel, {1}
+       is a percentage that already has its sign. -->
+  <RFE_WagonShare>{0} {1}</RFE_WagonShare>
+  <!-- Translators: Button that moves the camera to the wagon and selects it. -->
+  <RFE_WagonShowOnMap>Show on map</RFE_WagonShowOnMap>
+  <!-- Translators: Tooltip of the disabled move button. -->
+  <RFE_WagonMoveQueue>Clear the queue of upgrades to move the wagon.</RFE_WagonMoveQueue>
+  <!-- Translators: Name of the second view of a wagon, next to Upgrades. -->
+  <RFE_WagonSettingsTab>Settings</RFE_WagonSettingsTab>
+  <!-- Translators: Installed and highest level of an upgrade. -->
+  <RFE_WagonLevelOf>Level {0} of {1}</RFE_WagonLevelOf>
+  <!-- Translators: How many levels of this upgrade wait in the queue. -->
+  <RFE_WagonInQueue>{0} in the queue</RFE_WagonInQueue>
+  <!-- Translators: Caption above the present effect of an upgrade. -->
+  <RFE_WagonNow>Now</RFE_WagonNow>
+  <!-- Translators: Caption above the effect that the wagon has when its queue is done. -->
+  <RFE_WagonAfterQueue>After the queue</RFE_WagonAfterQueue>
+  <!-- Translators: Caption above the effect of the next level. -->
+  <RFE_WagonLevel>Level {0}</RFE_WagonLevel>
+  <!-- Translators: Header above the materials for the next level. -->
+  <RFE_WagonCost>Cost</RFE_WagonCost>
+  <!-- Translators: The colony has every material for the upgrade. -->
+  <RFE_WagonAllInStorage>All in storage</RFE_WagonAllInStorage>
+  <!-- Translators: {0} is how many kinds of material the colony does not have enough of. -->
+  <RFE_WagonNotEnough>Missing materials: {0}</RFE_WagonNotEnough>
+  <!-- Translators: Tooltip of one material. Both arguments are numbers. -->
+  <RFE_WagonHave>{0} in storage, {1} needed</RFE_WagonHave>
+  <!-- Translators: Main button. {0} is the name of the wagon, such as Courier 2. Reword it freely, for
+       example as "To the queue: {0}". -->
+  <RFE_WagonAddToQueue>Add to {0}'s queue</RFE_WagonAddToQueue>
+  <!-- Translators: Shown instead of the cost. -->
+  <RFE_WagonLastQueued>The last level is already in the queue.</RFE_WagonLastQueued>
+  <!-- Translators: Shown instead of the cost. -->
+  <RFE_WagonAllInstalled>All levels are installed.</RFE_WagonAllInstalled>
+  <!-- Translators: Button that replaces the main one. {0} is a research project. It opens the research tab. -->
+  <RFE_WagonNeedsResearch>Research needed: {0}</RFE_WagonNeedsResearch>
+  <!-- Translators: Tooltip of the same button. -->
+  <RFE_WagonOpenResearch>Open the research tab.</RFE_WagonOpenResearch>
+  <!-- Translators: What the numbers of the cargo bed mean. This and the next lines are captions above "Now"
+       and "Level 2". -->
+  <RFE_WagonWhatHold>Cargo slots</RFE_WagonWhatHold>
+  <!-- Translators: Speed. Also a line in the driving settings. -->
+  <RFE_WagonWhatEngine>Cells per second</RFE_WagonWhatEngine>
+  <!-- Translators: Steering. Also a line in the driving settings. -->
+  <RFE_WagonWhatSteering>How it turns</RFE_WagonWhatSteering>
+  <!-- Translators: Hydraulic jacks. Also a line in the driving settings. -->
+  <RFE_WagonWhatJacks>Time to park</RFE_WagonWhatJacks>
+  <!-- Translators: How far one unit of battery charge or chemfuel takes the wagon. -->
+  <RFE_WagonWhatTank>Cells per unit of energy</RFE_WagonWhatTank>
+  <!-- Translators: Road cutter. -->
+  <RFE_WagonWhatClearing>Trees on the way</RFE_WagonWhatClearing>
+  <!-- Translators: Receiver. -->
+  <RFE_WagonWhatReceiver>Time between deliveries</RFE_WagonWhatReceiver>
+  <!-- Translators: Controller. -->
+  <RFE_WagonWhatController>Linked storages</RFE_WagonWhatController>
+  <!-- Translators: Two-way gateway. -->
+  <RFE_WagonWhatGateway>Extra cargo</RFE_WagonWhatGateway>
+  <!-- Translators: Network refueling. -->
+  <RFE_WagonWhatNetworkRefuel>How it gets chemfuel</RFE_WagonWhatNetworkRefuel>
+  <!-- Translators: Power link. -->
+  <RFE_WagonWhatPowerLink>What charges the battery</RFE_WagonWhatPowerLink>
+  <!-- Translators: Drone bay. -->
+  <RFE_WagonWhatDroneBay>Construction drones</RFE_WagonWhatDroneBay>
+  <!-- Translators: Terrain tyres. -->
+  <RFE_WagonWhatTyres>Slowed by rough ground</RFE_WagonWhatTyres>
+  <!-- Translators: A time in seconds. Use the usual short form. -->
+  <RFE_WagonSeconds>{0} s</RFE_WagonSeconds>
+  <!-- Translators: Steering without upgrades. Only the front wheels turn. -->
+  <RFE_WagonTurn0>Front wheels only</RFE_WagonTurn0>
+  <!-- Translators: Without the road cutter the wagon drives around trees. -->
+  <RFE_WagonValueClearing0>Goes around</RFE_WagonValueClearing0>
+  <!-- Translators: With the road cutter it cuts them. -->
+  <RFE_WagonValueClearing1>Cuts them</RFE_WagonValueClearing1>
+  <!-- Translators: Without the gateway extra cargo stays on the wagon. -->
+  <RFE_WagonValueGateway0>Stays on board</RFE_WagonValueGateway0>
+  <!-- Translators: With the gateway it is sent to linked storage. -->
+  <RFE_WagonValueGateway1>Goes to storage</RFE_WagonValueGateway1>
+  <!-- Translators: Colonists bring the chemfuel. -->
+  <RFE_WagonValueNetworkRefuel0>By hand</RFE_WagonValueNetworkRefuel0>
+  <!-- Translators: The chemfuel comes from linked storage. -->
+  <RFE_WagonValueNetworkRefuel1>From storage</RFE_WagonValueNetworkRefuel1>
+  <!-- Translators: Only power conduits near the wagon charge its battery. -->
+  <RFE_WagonValuePowerLink0>Conduits nearby</RFE_WagonValuePowerLink0>
+  <!-- Translators: The power grid of a linked storage charges it too, at any distance. -->
+  <RFE_WagonValuePowerLink1>Conduits and storages</RFE_WagonValuePowerLink1>
+  <!-- Translators: No drones. Also used in the table for a wagon without a battery. -->
+  <RFE_WagonValueDroneBay0>None</RFE_WagonValueDroneBay0>
+  <!-- Translators: Answers "Slowed by rough ground". -->
+  <RFE_WagonValueTyres0>Fully</RFE_WagonValueTyres0>
+  <!-- Translators: The first level of the tyres. -->
+  <RFE_WagonValueTyres1>Less</RFE_WagonValueTyres1>
+  <!-- Translators: The last level of the tyres. -->
+  <RFE_WagonValueTyres2>Least</RFE_WagonValueTyres2>
+  <!-- Translators: {0} is a number of drones, {1} is a distance in cells. -->
+  <RFE_WagonDronesAt>{0} drones, range {1}</RFE_WagonDronesAt>
+  <!-- Translators: Name of the upgrade that charges the battery from the grid of linked storages. -->
+  <RFE_WagonModulePowerLink>Power link</RFE_WagonModulePowerLink>
+  <!-- Translators: Title of the bar with queued upgrades. {0} is the name of the wagon. Reword it freely,
+       for example as "Queue: {0}". -->
+  <RFE_WagonQueue>{0}'s queue</RFE_WagonQueue>
+  <!-- Translators: Shown in the empty bar. -->
+  <RFE_WagonQueueEmpty>Empty. Pick an upgrade to add it here.</RFE_WagonQueueEmpty>
+  <!-- Translators: Tiny text at the end of the bar. -->
+  <RFE_WagonQueueParked>The wagon stays parked until these are fitted.</RFE_WagonQueueParked>
+  <!-- Translators: The same place, while the wagon drives. -->
+  <RFE_WagonQueueDriving>Fitting starts when the wagon parks.</RFE_WagonQueueDriving>
+  <!-- Translators: Tooltip of a queued upgrade. -->
+  <RFE_WagonWaits>Waits in the queue</RFE_WagonWaits>
+  <!-- Translators: Table cell. {0} is the number of queued upgrades. -->
+  <RFE_WagonQueued>{0} queued</RFE_WagonQueued>
+  <!-- Translators: Takes an entry out of a list. -->
+  <RFE_WagonRemove>Remove</RFE_WagonRemove>
+  <!-- Translators: Text before the buttons "Turn on" and "Turn off". -->
+  <RFE_WagonAutoAll>Automatic dispatch for all</RFE_WagonAutoAll>
+  <!-- Translators: Turns automatic dispatch on for every wagon. -->
+  <RFE_WagonTurnOn>Turn on</RFE_WagonTurnOn>
+  <!-- Translators: Turns automatic dispatch off for every wagon. -->
+  <RFE_WagonTurnOff>Turn off</RFE_WagonTurnOff>
+  <!-- Translators: Table column with used and total cargo slots. -->
+  <RFE_WagonCargoColumn>Cargo</RFE_WagonCargoColumn>
+  <!-- Translators: The wagon chooses its trips by itself. Table column and short state. -->
+  <RFE_WagonDriveAuto>Automatic</RFE_WagonDriveAuto>
+  <!-- Translators: The wagon moves only when the player sends it. -->
+  <RFE_WagonDriveManual>By your order</RFE_WagonDriveManual>
+  <!-- Translators: Settings card with the linked storage units. -->
+  <RFE_WagonStorages>Storages</RFE_WagonStorages>
+  <!-- Translators: Settings card with the battery. Also a use of a linked storage. -->
+  <RFE_WagonPower>Power</RFE_WagonPower>
+  <!-- Translators: Settings card about trips. -->
+  <RFE_WagonDriving>Driving</RFE_WagonDriving>
+  <!-- Translators: Short state on the supplies card. {0} is how many materials are always kept on board. -->
+  <RFE_WagonMaterialsCount>Materials: {0}</RFE_WagonMaterialsCount>
+  <!-- Translators: {0} is the number of linked storages, {1} is the limit. -->
+  <RFE_WagonLinkedOf>{0} of {1} linked</RFE_WagonLinkedOf>
+  <!-- Translators: Short state on the power card. -->
+  <RFE_WagonCharging>Charging</RFE_WagonCharging>
+  <!-- Translators: Short state on the power card. -->
+  <RFE_WagonNotCharging>Not charging</RFE_WagonNotCharging>
+  <!-- Translators: Short state on the power card. A warning. -->
+  <RFE_WagonEmpty>Battery is empty</RFE_WagonEmpty>
+  <!-- Translators: Short state on the drones card. -->
+  <RFE_WagonNoDroneBay>No drone bay</RFE_WagonNoDroneBay>
+  <!-- Translators: {0} is the number of drones on board. -->
+  <RFE_WagonDronesReady>Ready: {0}</RFE_WagonDronesReady>
+  <!-- Translators: Used and total slots. -->
+  <RFE_WagonSlotsUsed>Cargo slots in use: {0} of {1}</RFE_WagonSlotsUsed>
+  <!-- Translators: Header above the materials that the player chose. -->
+  <RFE_WagonOnBoard>Always on board</RFE_WagonOnBoard>
+  <!-- Translators: Label before a number. A refill starts when fewer units are on board. -->
+  <RFE_WagonRefillBelow>Refill when below</RFE_WagonRefillBelow>
+  <!-- Translators: Label before a number. The refill ends at this amount. -->
+  <RFE_WagonRefillTo>Refill up to</RFE_WagonRefillTo>
+  <!-- Translators: A chosen material does not fit. A warning. -->
+  <RFE_WagonNoSlot>No free slot for it</RFE_WagonNoSlot>
+  <!-- Translators: Button and title of the list of materials. -->
+  <RFE_WagonAddMaterial>Add a material</RFE_WagonAddMaterial>
+  <!-- Translators: Shown while automatic filling has nothing to do. -->
+  <RFE_WagonNearbyNone>No site nearby needs materials now.</RFE_WagonNearbyNone>
+  <!-- Translators: Button that keeps a material on board. -->
+  <RFE_WagonAlwaysCarry>Always carry</RFE_WagonAlwaysCarry>
+  <!-- Translators: Button that forbids a material. -->
+  <RFE_WagonNeverCarry>Never carry</RFE_WagonNeverCarry>
+  <!-- Translators: State of a forbidden material. -->
+  <RFE_WagonNeverCarried>Never carried</RFE_WagonNeverCarried>
+  <!-- Translators: Caption of a slider. A distance in cells stands on the right. -->
+  <RFE_WagonSiteRadius>Supply sites within</RFE_WagonSiteRadius>
+  <!-- Translators: A distance on the map. -->
+  <RFE_WagonCells>{0} cells</RFE_WagonCells>
+  <!-- Translators: Opens rarely used settings. -->
+  <RFE_WagonMore>More settings</RFE_WagonMore>
+  <!-- Translators: Header above three ways to choose a building site. -->
+  <RFE_WagonChooseSites>How it chooses sites</RFE_WagonChooseSites>
+  <!-- Translators: Header above the usual storage priority of the game. -->
+  <RFE_WagonHaulPriority>Priority for haulers</RFE_WagonHaulPriority>
+  <!-- Translators: Explains the order of the linked storages. -->
+  <RFE_WagonAskOrder>The wagon asks them from top to bottom.</RFE_WagonAskOrder>
+  <!-- Translators: The wagon takes materials from this storage. -->
+  <RFE_WagonMaterials>Materials</RFE_WagonMaterials>
+  <!-- Translators: The storage gives neither materials nor power. -->
+  <RFE_WagonNotUsed>Not used</RFE_WagonNotUsed>
+  <!-- Translators: Label before a number. The storage keeps this many units of every material. -->
+  <RFE_WagonLeaveInStorage>Leave in storage</RFE_WagonLeaveInStorage>
+  <!-- Translators: Removes the link to a storage. -->
+  <RFE_WagonUnlink>Unlink</RFE_WagonUnlink>
+  <!-- Translators: Header above the storages that are not linked. -->
+  <RFE_WagonOtherStorages>Other storages</RFE_WagonOtherStorages>
+  <!-- Translators: Shown when no storage can be linked. Controller is the name of the upgrade. -->
+  <RFE_WagonLinksFull>All links are in use. The Controller upgrade adds more.</RFE_WagonLinksFull>
+  <!-- Translators: A line that leads to an upgrade. {0} is its name. -->
+  <RFE_WagonNeedsUpgrade>Needs {0}</RFE_WagonNeedsUpgrade>
+  <!-- Translators: Title line of the power settings. -->
+  <RFE_WagonPowerFull>The battery is full</RFE_WagonPowerFull>
+  <!-- Translators: {0} is a time from the game, such as 6 hours. -->
+  <RFE_WagonPowerIn>Charging, full in {0}</RFE_WagonPowerIn>
+  <!-- Translators: Caption above the distance that the battery allows. -->
+  <RFE_WagonOnBattery>On battery</RFE_WagonOnBattery>
+  <!-- Translators: Caption above the distance that the tank allows. -->
+  <RFE_WagonOnChemfuel>On chemfuel</RFE_WagonOnChemfuel>
+  <!-- Translators: Header above the sources of power, in their order. -->
+  <RFE_WagonChargesFrom>Charges from</RFE_WagonChargesFrom>
+  <!-- Translators: A source of power. {0} is a distance. -->
+  <RFE_WagonConduits>Conduits within {0} cells</RFE_WagonConduits>
+  <!-- Translators: The source gives power now. -->
+  <RFE_WagonInUse>In use</RFE_WagonInUse>
+  <!-- Translators: The source works and can give power. -->
+  <RFE_WagonReady>Ready</RFE_WagonReady>
+  <!-- Translators: There is no conduit near the wagon. -->
+  <RFE_WagonOutOfReach>None in reach</RFE_WagonOutOfReach>
+  <!-- Translators: A source of power that needs an upgrade. -->
+  <RFE_WagonLinkedStorages>Linked storages</RFE_WagonLinkedStorages>
+  <!-- Translators: Button to the settings of the storages. -->
+  <RFE_WagonChooseStorages>Choose storages</RFE_WagonChooseStorages>
+  <!-- Translators: Explains the order in which energy is spent. -->
+  <RFE_WagonBatteryFirst>The battery is spent first. Chemfuel is the reserve.</RFE_WagonBatteryFirst>
+  <!-- Translators: Title line of the driving settings. -->
+  <RFE_WagonGoesItself>Goes to sites by itself</RFE_WagonGoesItself>
+  <!-- Translators: Title line of the driving settings. -->
+  <RFE_WagonStaysPut>Stays until you move it</RFE_WagonStaysPut>
+  <!-- Translators: Switch of the road cutter. -->
+  <RFE_WagonCutTrees>Cut trees on the way</RFE_WagonCutTrees>
+  <!-- Translators: Shown when there is no drone bay. -->
+  <RFE_WagonDronesWork>Drones carry materials from the wagon to sites nearby.</RFE_WagonDronesWork>
+  <!-- Translators: Button to the drone bay. -->
+  <RFE_WagonSeeUpgrade>See the upgrade</RFE_WagonSeeUpgrade>
+  <!-- Translators: Line before the number of drones in the air. -->
+  <RFE_WagonDronesFlying>Flying</RFE_WagonDronesFlying>
+  <!-- Translators: Line before the number of lost drones. -->
+  <RFE_WagonDronesLost>Lost</RFE_WagonDronesLost>
 </LanguageData>

@@ -24,12 +24,16 @@ See the [device catalog](../../README.md) for size, cost and power.
 
 ## Configuration
 
-- **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital or archival storage.
-- **Drones** controls installed construction drones.
-- **Upgrades** queues modules.
+Choose **Wagon window**. [How construction wagons work](README.md#the-wagon-window) explains its parts.
 
-Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Automatic dispatch** lets the caravan choose sites by itself. **Links** supplies it from digital or archival storage.
+- **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
+- **Storages** links digital or archival storage units, their order and what they give.
+- **Power** shows the battery and its sources.
+- **Driving** holds automatic dispatch and the road cutter.
+- **Drones** controls installed construction drones.
+- **Upgrades** queues modules. It is the other view of the window, next to **Settings**.
+
+Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Automatic dispatch** lets the caravan choose sites by itself. **Storages** supplies it from digital or archival storage.
 
 ## Example
 

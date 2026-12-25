@@ -26,6 +26,12 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     private readonly WagonDriveCharging charging = new(map);
     internal void Overlay(Wagon w) => view.Draw(w);
     internal void Request() => requested = true;
+    internal IEnumerable<Wagon> Wagons => Parked.Concat(Moving.Select(t => t.Vehicle)).Where(w => w?.Faction == Faction.OfPlayer);
+    // Wagons of one kind are counted from 1. Wagons from older saves get their numbers when the map loads.
+    internal void Register(Wagon w)
+    {
+        if (w.Number == 0) w.Number = 1 + Parked.Concat(Moving.Select(t => t.Vehicle)).Where(o => o?.Model == w.Model).Max(o => o.Number);
+    }
     internal void Forget(Wagon w)
     {
         Parked.Remove(w); CancelSearch(w); failed.Remove(w);
@@ -73,7 +79,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         }
         int now = Find.TickManager.TicksGame;
         for (int i = Moving.Count - 1; i >= 0; i--) Moving[i].Advance();
-        if (now % Wagon.ChargeInterval == 0 && Moving.Count > 0) charging.Run(Moving);
+        if (now % Wagon.ChargeInterval == 0) charging.Run(Moving, Parked);
         if (now % 15 == 0 && view.Owner != null && !Find.Selector.IsSelected(view.Owner)) view.Stop();
         if (Parked.Count == 0) return;
         if (now >= due || requested && now % 15 == 0)

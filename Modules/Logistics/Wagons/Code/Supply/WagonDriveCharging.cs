@@ -5,7 +5,8 @@ using Verse;
 
 namespace ProjectRimFactory.Wagons;
 
-// Charges moving wagons. The route already names the wire beside every leg, so this only checks that one cell.
+// Charges moving wagons, and wagons that take power from the grid of a linked storage.
+// The route already names the wire beside every leg, so a trip only checks that one cell.
 internal sealed class WagonDriveCharging(Map map)
 {
     private sealed class Supply(float surplus, float stored, float storage)
@@ -16,24 +17,58 @@ internal sealed class WagonDriveCharging(Map map)
     // Wagons on the same net share what it can spare.
     private readonly Dictionary<PowerNet, Supply> supplies = [];
 
-    internal void Run(List<WagonTransit> moving)
+    internal void Run(List<WagonTransit> moving, List<Wagon> parked)
     {
         bool outage = map.gameConditionManager.ElectricityDisabled(map);
         foreach (var transit in moving)
         {
             transit.Charging = false;
-            if (outage || transit.Vehicle is not { Network: true } wagon || wagon.Faction != Faction.OfPlayer || wagon.Charge >= WagonPower.Capacity) continue;
+            if (transit.Vehicle is not { Network: true } wagon || wagon.Faction != Faction.OfPlayer) continue;
+            wagon.PowerSource = null;
+            if (outage || wagon.Charge >= WagonPower.Capacity) continue;
             var wire = transit.Wire;
-            if (!wire.IsValid || map.powerNetGrid.TransmittedPowerNetAt(wire) is not { } net) continue;
-            float taken = Take(net);
-            if (taken <= 0) continue;
-            wagon.Charge = Math.Min(WagonPower.Capacity, wagon.Charge + taken / WagonPower.WattDaysPerUnit);
-            transit.Charging = true;
+            float left = WagonPower.Watts;
+            if (wire.IsValid && map.powerNetGrid.TransmittedPowerNetAt(wire) is { } net)
+            {
+                left -= Charge(wagon, net, left);
+                transit.Charging = left < WagonPower.Watts;
+            }
+            ChargeFromLinks(wagon, left);
+        }
+        foreach (var wagon in parked)
+        {
+            wagon.PowerSource = null;
+            if (outage || !wagon.Network || !wagon.Ready || wagon.Charge >= WagonPower.Capacity) continue;
+            bool empty = !wagon.HasEnergy;
+            ChargeFromLinks(wagon, WagonPower.Watts + Math.Min(0, wagon.Socket.PowerOutput));
+            if (empty && wagon.PowerSource != null) wagon.Fleet.Request();
         }
         supplies.Clear();
     }
 
-    private float Take(PowerNet net)
+    // The conduit comes first. The links give what is missing to full power, from top to bottom.
+    private void ChargeFromLinks(Wagon wagon, float left)
+    {
+        if (wagon.Level(Module.PowerLink) == 0) return;
+        foreach (var link in wagon.Links)
+        {
+            if (left <= 0) return;
+            if (!link.Power || !wagon.Reachable(link) || link.Store.GetComp<CompPowerTrader>()?.PowerNet is not { } net) continue;
+            float watts = Charge(wagon, net, left);
+            if (watts <= 0) continue;
+            wagon.PowerSource ??= link.Store;
+            left -= watts;
+        }
+    }
+
+    private float Charge(Wagon wagon, PowerNet net, float limit)
+    {
+        float taken = Take(net, limit);
+        wagon.Charge = Math.Min(WagonPower.Capacity, wagon.Charge + taken / WagonPower.WattDaysPerUnit);
+        return taken / (CompPower.WattsToWattDaysPerTick * Wagon.ChargeInterval);
+    }
+
+    private float Take(PowerNet net, float limit)
     {
         if (!supplies.TryGetValue(net, out var supply))
         {
@@ -41,7 +76,7 @@ internal sealed class WagonDriveCharging(Map map)
             foreach (var battery in net.batteryComps) storage += battery.Props.storedEnergyMax;
             supplies[net] = supply = new(net.CurrentEnergyGainRate() / CompPower.WattsToWattDaysPerTick, net.CurrentStoredEnergy(), storage);
         }
-        float watts = WagonPower.Draw(supply.Surplus, supply.Stored, supply.Storage);
+        float watts = Math.Min(limit, WagonPower.Draw(supply.Surplus, supply.Stored, supply.Storage));
         float energy = watts * CompPower.WattsToWattDaysPerTick * Wagon.ChargeInterval;
         supply.Surplus -= watts;
         if (supply.Storage <= 0) return energy;

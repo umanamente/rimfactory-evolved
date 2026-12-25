@@ -11,7 +11,7 @@ Supply a distant building site from a mobile stockpile.
 ## Build it
 
 1. Build the wagon near the warehouse.
-2. Open **Supplies** and pin stone blocks or steel. Set the required amount.
+2. Select the wagon and open **Wagon window**. Under **Settings**, **Supplies**, add stone blocks or steel and set the required amount.
 3. Wait until haulers have loaded the wagon.
 4. Choose **Move wagon** and click a free place near the building site.
 5. Place blueprints near the wagon.

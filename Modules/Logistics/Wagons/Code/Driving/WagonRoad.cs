@@ -346,6 +346,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
     {
         base.SpawnSetup(map, respawningAfterLoad);
         map.GetComponent<WagonFleet>().Moving.Add(this);
+        if (Vehicle != null) map.GetComponent<WagonFleet>().Register(Vehicle);
         if (Continuous) RestoreDrive();
         Reclaim();
     }
@@ -570,6 +571,13 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         stopping = true;
         Vehicle.Drive = false;
         if (suspended) Vehicle.Destination = IntVec3.Invalid;
+    }
+
+    internal void ClearingChanged()
+    {
+        if (Vehicle.ClearRoad || !cuttingCell.IsValid) return;
+        ResetCut();
+        Suspend();
     }
 
     internal void ChangeDestination(IntVec3 destination)
@@ -1022,7 +1030,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         if (selected && Find.CurrentMap == map) Find.Selector.Select(w, false, false);
     }
     public override string LabelNoCount => Vehicle?.LabelNoCount ?? base.LabelNoCount;
-    public override string GetInspectString() => Vehicle is { Network: true } wagon ? State + "\n" + wagon.BatteryLine(Charging) : State;
+    public override string GetInspectString() => Vehicle is { Network: true } wagon ? State + "\n" + wagon.BatteryLine(Charging || wagon.PowerSource != null) : State;
     private string State => cuttingCell.IsValid ? "RFE_WagonCutting".Translate(cuttingCell) :
         pendingDestination.IsValid ? "RFE_WagonRetargeting".Translate(pendingDestination) :
         suspended ? "RFE_WagonStoppedInTransit".Translate() :
@@ -1031,20 +1039,14 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
     public override IEnumerable<Gizmo> GetGizmos()
     {
         if (Vehicle?.Faction != Faction.OfPlayer) yield break;
-        if (Vehicle.Level(Module.Clearing) > 0) yield return WagonCommands.ClearCommand(Vehicle, () =>
-        {
-            Vehicle.ClearRoad = !Vehicle.ClearRoad;
-            if (!Vehicle.ClearRoad && cuttingCell.IsValid) { ResetCut(); Suspend(); }
-        });
+        yield return WagonCommands.OpenCommand(Vehicle);
+        if (Vehicle.Level(Module.Clearing) > 0) yield return WagonCommands.ClearCommand(Vehicle);
         yield return new Command_Action
         {
             defaultLabel = "RFE_WagonRetarget".Translate(),
             defaultDesc = "RFE_WagonRetargetDesc".Translate(),
             icon = Vehicle.def.uiIcon,
-            action = () => Find.Targeter.BeginTargeting(new TargetingParameters
-            {
-                canTargetLocations = true, canTargetPawns = false, canTargetBuildings = false, canTargetItems = false
-            }, t => { if (Spawned && Map == Find.CurrentMap) ChangeDestination(t.Cell); })
+            action = () => WagonCommands.ChooseDestination(Vehicle)
         };
         if (stopping && !pendingDestination.IsValid) yield break;
         yield return new Command_Action

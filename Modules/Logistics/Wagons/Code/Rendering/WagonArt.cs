@@ -10,8 +10,9 @@ namespace ProjectRimFactory.Wagons;
 [StaticConstructorOnStartup]
 internal static class WagonArt
 {
-    private sealed record Part(Mesh Mesh, int Kind, Vector3 Pivot, float Radius);
+    internal sealed record Part(Mesh Mesh, int Kind, Vector3 Pivot, float Radius);
     private static readonly Part[][] Pieces = Load();
+    internal static IReadOnlyList<Part> Model(int model) => Pieces[model];
     private static readonly Material Shell = new(DefDatabase<ShaderTypeDef>.GetNamed("RFE_Wagon").Shader);
     private static readonly Material DockedDrone = MaterialPool.MatFrom("Common/DroneModule", ShaderDatabase.Cutout);
     private static readonly Vector3 Up = Vector3.up;

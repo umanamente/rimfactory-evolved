@@ -24,10 +24,12 @@ See the [device catalog](../../README.md) for size, cost and power.
 
 ## Configuration
 
+Choose **Wagon window**. [How construction wagons work](README.md#the-wagon-window) explains its parts.
+
 - **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital storage.
+- **Driving** holds the road cutter.
 - **Drones** controls installed construction drones.
-- **Upgrades** queues modules.
+- **Upgrades** queues modules. It is the other view of the window, next to **Settings**.
 
 Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off.
 

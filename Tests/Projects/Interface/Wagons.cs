@@ -1,0 +1,155 @@
+using ProjectRimFactory.Storage;
+using ProjectRimFactory.Wagons;
+using RimWorld;
+using UnityEngine;
+using Verse;
+using static RimFactory.MachineTests.Events;
+
+namespace RimFactory.MachineTests;
+
+public sealed partial class InterfaceProbe
+{
+    private static string W(string key, params NamedArgument[] values) => ("RFE_Wagon" + key).Translate(values);
+
+    private Wagon Wagon(string kind, int x, int z, float charge, float fuel, params (Module Module, int Level)[] upgrades)
+    {
+        var wagon = Place<Wagon>("RFE_Wagon" + kind, x, z);
+        foreach (var (module, level) in upgrades)
+            for (int i = 0; i < level; i++) wagon.Installed.Add(module);
+        wagon.Charge = charge;
+        wagon.Tank.Refuel(fuel);
+        wagon.LastPark = Tick - 1000;
+        return wagon;
+    }
+
+    // Every view of the wagon window. The controls are clicked by their texts.
+    private IEnumerable<int> Wagons()
+    {
+        foreach (var project in new[] { WagonDefs.RFE_WagonUpgrades, ProjectRimFactory.Wagons.Wagon.DroneResearch(1), ProjectRimFactory.Wagons.Wagon.DroneResearch(2) })
+            Find.ResearchManager.FinishProject(project, doCompletionDialog: false);
+        var names = new[] { "Central storage", "Industrial storage", "Reserve storage" };
+        for (int i = 0; i < 3; i++) stores[i].RenamableLabel = names[i];
+        for (int x = 9; x <= 26; x++) Place<Building>("PowerConduit", x, -9);
+        var traveller = Wagon("Courier", 12, -14, 11, 20, (Module.Engine, 2), (Module.Hold, 1), (Module.Steering, 1));
+        var courier = Wagon("Courier", 15, -5, 14, 20, (Module.Engine, 1), (Module.Hold, 1), (Module.Receiver, 1));
+        var caravan = Wagon("Caravan", 19, -5, 18, 17, (Module.Hold, 2), (Module.Engine, 3), (Module.Steering, 3), (Module.Tank, 2),
+            (Module.Controller, 2), (Module.PowerLink, 1), (Module.DroneBay, 2), (Module.Clearing, 1));
+        var empty = Wagon("Caravan", 23, -16, 0, 0, (Module.Hold, 2), (Module.Jacks, 1));
+        var platform = Wagon("Platform", 24, -5, 0, 16, (Module.Hold, 1), (Module.Tyres, 1));
+        var all = new[] { traveller, courier, caravan, empty, platform };
+        foreach (var w in new[] { courier, caravan })
+        {
+            w.Pins.Add(new StockPin { Material = ThingDefOf.Steel, Minimum = 20, Maximum = 75 });
+            w.Pins.Add(new StockPin { Material = ThingDefOf.ComponentIndustrial, Minimum = 4, Maximum = 12 });
+            w.Links.Add(new SupplyLink { Store = stores[0], Reserve = 40 });
+            w.Links.Add(new SupplyLink { Store = stores[1], Reserve = 5 });
+        }
+        caravan.Links.Add(new SupplyLink { Store = Map.listerBuildings.AllBuildingsColonistOfClass<Building_ColdStorage>().First() });
+        var bed = courier.AllSlotCellsList();
+        foreach (var (def, cell) in new[] { (ThingDefOf.Steel, 0), (ThingDefOf.ComponentIndustrial, 1), (ThingDefOf.WoodLog, 2) })
+        {
+            var cargo = ThingMaker.MakeThing(def);
+            cargo.stackCount = def == ThingDefOf.ComponentIndustrial ? 4 : 60;
+            GenSpawn.Spawn(cargo, bed[cell % bed.Count], Map);
+        }
+        for (int i = 0; i < 4; i++)
+            GenConstruct.PlaceBlueprintForBuild(ThingDefOf.Wall, P(12 + i, -1), Map, Rot4.North, Faction.OfPlayer, ThingDefOf.WoodLog);
+        traveller.Fleet.Order(traveller, P(12, 2));
+        for (int i = 0; i < 300 && traveller.Spawned; i++)
+        {
+            Map.powerNetManager.UpdatePowerNetsAndConnections_First();
+            Find.TickManager.DoSingleTick();
+            Thread.Sleep(2);
+        }
+        for (int i = 0; i < 130; i++)
+        {
+            Map.powerNetManager.UpdatePowerNetsAndConnections_First();
+            Find.TickManager.DoSingleTick();
+        }
+        foreach (var (def, count) in new[] { ("Steel", 31200), ("Silver", 64500), ("ComponentIndustrial", 52), ("Plasteel", 480), ("ComponentSpacer", 4), ("Gold", 310), ("WoodLog", 1460) })
+            Map.resourceCounter.AllCountedAmounts[ThingDef.Named(def)] = count;
+
+        Messages.Clear();
+        CameraJumper.TryJump(courier);
+        Find.CameraDriver.SetRootPosAndSize(P(17, -7).ToVector3Shifted(), 13);
+        Select(courier);
+        yield return 8;
+        var open = courier.GetGizmos().OfType<Command_Action>().Single(c => c.defaultLabel == W("Open"));
+        open.action();
+        yield return 10;
+        var window = Find.WindowStack.WindowOfType<WagonWindow>();
+        var area = window.windowRect;
+        bool Shown(string text) => Places.TryGetValue(text, out var r) && area.Contains(r.center);
+        Check("wagon-window", OnScreen(area) && Shown(W("ModuleEngine")) && all.All(w => Shown(w.Title)) && !traveller.Spawned,
+            $"{area}, {string.Join(", ", all.Select(w => w.Title + ": " + w.State.Text))}");
+        Shot("wagon-upgrades", area);
+        yield return 5;
+
+        IEnumerable<int> Press(string text)
+        {
+            if (Places.TryGetValue(text, out var place)) Click(place.center);
+            else result.Failures.Add("wagon window has no " + text);
+            // The mouse leaves the window, so that no control looks chosen.
+            yield return 2;
+            Events.Cursor = new Vector2(20, 160);
+            Places.Clear();
+            yield return 6;
+        }
+
+        foreach (int i in Press(W("AddToQueue", courier.Title))) yield return i;
+        foreach (int i in Press(W("ModuleHold"))) yield return i;
+        foreach (int i in Press(W("AddToQueue", courier.Title))) yield return i;
+        Check("wagon-queue", courier.Queue.SequenceEqual([Module.Engine, Module.Hold]), string.Join(", ", courier.Queue));
+        Shot("wagon-queue", area);
+        yield return 5;
+
+        foreach (int i in Press(W("SettingsTab"))) yield return i;
+        foreach (int i in Press(ThingDefOf.ComponentIndustrial.LabelCap)) yield return i;
+        Check("wagon-supplies", Shown(W("RefillBelow")) && courier.Targets.ContainsKey(ThingDefOf.WoodLog), string.Join(", ", courier.Targets.Select(t => t.Key + " " + t.Value)));
+        Shot("wagon-supplies", area);
+        yield return 5;
+        foreach (int i in Press(W("AddMaterial"))) yield return i;
+        Check("wagon-picker", Shown(W("Search")), W("Search"));
+        Shot("wagon-picker", area);
+        yield return 5;
+
+        foreach (int i in Press(caravan.Title)) yield return i;
+        foreach (int i in Press(W("Storages"))) yield return i;
+        foreach (int i in Press(names[0])) yield return i;
+        Check("wagon-links", caravan.Links.Count == 3 && Shown(W("LeaveInStorage")), $"{caravan.Links.Count} links");
+        Shot("wagon-links", area);
+        yield return 5;
+        foreach (var (section, shot) in new[] { ("Power", "wagon-power"), ("Driving", "wagon-driving"), ("Drones", "wagon-drones") })
+        {
+            Places.Clear();
+            yield return 2;
+            foreach (int i in Press(W(section))) yield return i;
+            Check(shot, Shown(W(section)), section);
+            Shot(shot, area);
+            yield return 5;
+        }
+        foreach (int i in Press(W("Upgrades"))) yield return i;
+        foreach (int i in Press(W("ModuleDroneBay"))) yield return i;
+        Shot("wagon-research", area);
+        yield return 5;
+        foreach (int i in Press(platform.Title)) yield return i;
+        foreach (int i in Press(W("ModuleTyres"))) yield return i;
+        Shot("wagon-platform", area);
+        yield return 5;
+        foreach (int i in Press(W("Fleet"))) yield return i;
+        foreach (int i in Press(W("TurnOn"))) yield return i;
+        Check("wagon-fleet", all.All(w => w.Drive == w.Network), $"{all.Count(w => w.Drive)} automatic");
+        Shot("wagon-fleet", area);
+        yield return 5;
+        window.Close(false);
+        for (int i = 0; i < 3; i++) stores[i].RenamableLabel = $"Store {i:D2}";
+        foreach (var w in all)
+        {
+            if (w.Trip is { } trip) trip.Destroy();
+            else w.Destroy();
+        }
+        Places.Clear();
+        Find.CameraDriver.SetRootPosAndSize(P(0, 0).ToVector3Shifted(), 17);
+        yield return 60;
+    }
+}

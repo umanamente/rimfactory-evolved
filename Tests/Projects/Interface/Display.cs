@@ -82,13 +82,13 @@ internal sealed class UiResult
         if (Failures.Count != 0) return;
         string[] shots = r.Input != null ? ["restored"] :
             ["day", "night", "build", "ports", "drills", "tooltip", "limits", "stores", "filter", "map-pick", "output", "group", "group-create", "work", "flight", "done", "order",
-             "arm", "arm-filter", "arm-keep", "arm-batches", "arm-group", "batch", "batch-collect", "batch-fill", "batch-map", "batch-line", "stock", "stock-tree", "wagon-links",
+             "arm", "arm-filter", "arm-keep", "arm-batches", "arm-group", "batch", "batch-collect", "batch-fill", "batch-map", "batch-line", "stock", "stock-tree", "wagon-upgrades", "wagon-queue", "wagon-research", "wagon-platform", "wagon-supplies", "wagon-picker", "wagon-links", "wagon-power", "wagon-driving", "wagon-drones", "wagon-fleet",
              "clearing-sign", "clearing-choice", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert",
              "report-button", "report-warning", "report-settings", "report-empty", "report"];
         string[] required = r.Input != null ? ["restore", "port", "language", "format", "catalog-coverage"] :
             ["language", "format", "catalog-coverage", "icons", "port", "min", "max", "speed", "scroll", "search", "link", "pick", "output",
              "context", "group", "group-create", "cancel", "drone", "meal", "order", "airborne", "tooltip",
-             "arm", "arm-number", "arm-keep", "arm-batches", "batch", "batch-collect", "batch-fill", "stock", "stock-tree", "wagon-links",
+             "arm", "arm-number", "arm-keep", "arm-batches", "batch", "batch-collect", "batch-fill", "stock", "stock-tree", "wagon-window", "wagon-queue", "wagon-supplies", "wagon-picker", "wagon-links", "wagon-fleet",
              "clearing-sign", "clearing-hover", "clearing-choice", "clearing-still", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert", "clearing-cancel",
              "report-button", "report-warning", "report-hidden", "report", "report-files", "report-names"];
         if (required.Any(k => !Checks.ContainsKey(k)) || shots.Any(s => Shots.Count(i => i.Name == s) != 1) ||

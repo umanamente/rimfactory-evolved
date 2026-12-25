@@ -30,12 +30,6 @@
         <filter />
       </defaultStorageSettings>
     </building>
-    <inspectorTabs>
-      <li>ProjectRimFactory.Wagons.Tab_WagonSupply</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonNetwork</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonDrones</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonUpgrades</li>
-    </inspectorTabs>
     <comps>
       <li Class="CompProperties_Refuelable">
         <fuelFilter><thingDefs><li>Chemfuel</li></thingDefs></fuelFilter>

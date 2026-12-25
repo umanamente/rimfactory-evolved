@@ -2,7 +2,19 @@ using System;
 
 namespace ProjectRimFactory.Wagons;
 
-internal enum Module { Hold, Engine, Jacks, Tank, Tyres, Receiver, Controller, Steering, Clearing, Gateway, DroneBay, NetworkRefuel }
+internal enum Module { Hold, Engine, Jacks, Tank, Tyres, Receiver, Controller, Steering, Clearing, Gateway, DroneBay, NetworkRefuel, PowerLink }
+
+// What a level of a module gives. The wagon and its window read the same numbers.
+internal static class Gain
+{
+    internal static int Slots(int level, bool network) => network ? 2 + level : level switch { 0 => 4, 1 => 6, 2 => 7, _ => 8 };
+    internal static float Speed(int level) => level switch { 0 => 1.5f, 1 => 1.8f, 2 => 2.1f, _ => 2.3f };
+    internal static int Setup(int level) => 180 - 30 * level;
+    internal static int Range(int level) => level switch { 0 => 30, 1 => 36, 2 => 41, _ => 45 };
+    internal static int Interval(int level) => 180 - 15 * level - (level > 0 ? 15 : 0);
+    internal static int Links(int level) => 3 + level;
+    internal static int DroneRadius(int level) => level == 0 ? 0 : 6 + level * 6;
+}
 
 internal readonly record struct Price(int Steel, int Silver, int Parts, int Plasteel, int Advanced, int Gold)
 {
@@ -24,7 +36,7 @@ internal readonly record struct Price(int Steel, int Silver, int Parts, int Plas
         Module.Tank => new(5000, 12000, 16, 125, 2, 25),
         Module.Receiver => new(10000, 25000, 32, 250, 4, 75),
         Module.Controller => new(6000, 18000, 24, 200, 3, 50),
-        Module.Clearing or Module.NetworkRefuel => new(8000, 18000, 24, 200, 3, 50),
+        Module.Clearing or Module.NetworkRefuel or Module.PowerLink => new(8000, 18000, 24, 200, 3, 50),
         Module.Gateway => new(10000, 30000, 32, 250, 5, 75),
         Module.DroneBay => new(15000, 30000, 32, 350, 5, 75),
         _ => throw new ArgumentOutOfRangeException(nameof(type))
@@ -37,7 +49,7 @@ internal readonly record struct Price(int Steel, int Silver, int Parts, int Plas
         Module.Tyres => network ? 0 : 2,
         Module.Steering => network ? 4 : 3,
         Module.Clearing => 1,
-        Module.Gateway or Module.NetworkRefuel => network ? 1 : 0,
+        Module.Gateway or Module.NetworkRefuel or Module.PowerLink => network ? 1 : 0,
         Module.DroneBay => 3,
         _ => 3
     };

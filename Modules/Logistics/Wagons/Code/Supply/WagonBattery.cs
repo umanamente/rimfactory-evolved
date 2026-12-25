@@ -10,8 +10,11 @@ public sealed partial class Wagon
     internal float Charge;
     internal float Energy => Charge + Tank.Fuel;
     internal bool HasEnergy => Charge > 0 || Tank.HasFuel;
+    // The linked storage whose grid gave power at the last check.
+    internal Building PowerSource;
     internal CompPowerTrader Socket => GetComp<CompPowerTrader>();
-    internal bool Charging => Spawned && Socket is { PowerOn: true, PowerNet: not null, PowerOutput: < 0 };
+    internal bool OnWire => Spawned && Socket is { PowerOn: true, PowerNet: not null, PowerOutput: < 0 };
+    internal bool Charging => OnWire || PowerSource != null;
 
     internal string BatteryLine(bool charging) =>
         (charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / WagonPower.Capacity).ToStringPercent("F0"));
@@ -37,7 +40,7 @@ public sealed partial class Wagon
     {
         if (!Network) return;
         var socket = Socket;
-        if (Charging && Charge < WagonPower.Capacity)
+        if (OnWire && Charge < WagonPower.Capacity)
         {
             bool empty = !HasEnergy;
             Charge = Math.Min(WagonPower.Capacity, Charge + WagonPower.Gain(-socket.PowerOutput, ChargeInterval));

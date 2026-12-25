@@ -27,6 +27,7 @@ A drone can disappear while carrying an item. Code that removes a drone must fir
 | Wagon drones | [Drones](../../../Modules/Logistics/Wagons/Code/Drones) |
 | Battery and charging | [WagonPower](../../../Modules/Logistics/Wagons/Code/Supply/WagonPower.cs), [WagonBattery](../../../Modules/Logistics/Wagons/Code/Supply/WagonBattery.cs) |
 | Charging on the move | [WagonWires](../../../Modules/Logistics/Wagons/Code/Driving/WagonWires.cs), [WagonDriveCharging](../../../Modules/Logistics/Wagons/Code/Supply/WagonDriveCharging.cs) |
+| Window | [WagonWindow](../../../Modules/Logistics/Wagons/Code/UI/WagonWindow.cs), [WagonTurntable](../../../Modules/Logistics/Wagons/Code/Rendering/WagonTurntable.cs) |
 | Purchase and upgrade prices | [WagonEconomy](../../../Modules/Logistics/Wagons/Code/Supply/WagonEconomy.cs) |
 
 The planner works on a snapshot without game objects. The map thread checks and commits the result. See [the planner article](../ADR/a-planner-without-a-map.md). Path code uses its own coordinates, and only `WagonRoad` reads the map.
@@ -34,6 +35,10 @@ The planner works on a snapshot without game objects. The map thread checks and 
 The battery charge is a separate number, not fuel in the tank, because the game drops the contents of a tank as chemfuel when a building is taken apart. Pay with `Wagon.Spend`, never with the tank directly. A trip remembers how much the battery paid, so unused charge returns to the battery and never becomes chemfuel.
 
 A moving wagon never searches for a conduit. The route thread finds the nearest one for every leg from a snapshot taken with the map, and the trip checks only that cell, once per second. A conduit built after the route was planned is used on the next trip.
+
+The Power link upgrade takes power from the grid of a linked storage, so it needs no conduit near the wagon. `WagonDriveCharging` handles it for parked and moving wagons. The conduit gives power first, then the links from top to bottom, up to 2000 W together. Wagons on one net share what it can spare.
+
+The window reads its numbers from `Gain`, the same class that the wagon uses. `Wagon.State` is the only place that decides what a wagon says about itself. The turntable renders the model of the wagon with a hidden camera, only while the window is open.
 
 A trip stores its route and travelled time. Older routes keep their original format. Do not reinterpret `poses` or `moves` when changing the newer `drivePoses` data.
 
@@ -46,5 +51,5 @@ A trip stores its route and travelled time. Older routes keep their original for
 | Flight display | [DroneFlightTests](../../../Modules/Drones/Tests/Unit/DroneFlightTests.cs) |
 | Interrupted flights and saves | [Field drone retries](../Testing/Integration.md#repair-and-field-drone-retries) |
 | Wagon planning and prices | [WagonTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonTests.cs) |
-| Battery | [WagonPowerTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonPowerTests.cs), cases #12 and #13 of the [machine regressions](../Testing/Integration.md) |
+| Battery | [WagonPowerTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonPowerTests.cs), cases #12, #13 and #14 of the [machine regressions](../Testing/Integration.md) |
 | Wagon motion | [WagonDriveTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonDriveTests.cs) |
