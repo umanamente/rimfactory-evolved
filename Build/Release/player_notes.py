@@ -12,6 +12,7 @@ release-notes-guide.md holds the rules of style and the examples. Change that fi
 note_writers.json lists the profiles: which models do the work and how much one release may cost. --use selects who pays:
     api            the credits of the Claude API. The limits of the subscription are never touched.
     subscription   the ordinary limits of the Claude subscription, through Claude Code.
+    openai         the credits of the OpenAI API.
 Without it "use" in note_writers.json decides. The profiles of a mode are tried in order, so when the first has no credits,
 no key or a wrong answer, the next one writes the notes. --use also takes the name of a single profile.
 Every changed guide, English text, definition and source file is read. In a profile with a scout a small model reads

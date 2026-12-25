@@ -1,12 +1,15 @@
 {
   "use": "api",
   "modes": {
-    "api": ["best", "economy", "free", "free-glm"],
-    "subscription": ["plan", "best", "economy", "free", "free-glm"]
+    "api": ["best", "openai", "economy", "free", "free-glm"],
+    "openai": ["openai", "plan", "best", "economy", "free", "free-glm"],
+    "subscription": ["plan", "openai", "best", "economy", "free", "free-glm"]
   },
   "profiles": {
     "best": { "provider": "claude", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 3.0 },
     "economy": { "provider": "claude", "scout": "claude-haiku-5-5", "writer": "claude-sonnet-5-6", "translator": "claude-sonnet-5-6", "max_cost": 1.0 },
+    "openai": { "provider": "openai", "writer": "gpt-6.3-astra", "translator": "gpt-6.2-sol", "max_cost": 6.0 },
+    "openai-economy": { "provider": "openai", "writer": "gpt-6.2-sol", "translator": "gpt-6.2-sol", "max_cost": 2.0 },
     "plan": { "provider": "subscription", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
     "plan-report": { "provider": "subscription", "report": "free", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
     "free": { "provider": "gemini", "writer": "gemini-3.8-flash", "translator": "gemini-3.8-flash", "max_cost": 0 },
@@ -16,12 +19,15 @@
   "providers": {
     "claude": { "key": "ANTHROPIC_API_KEY" },
     "subscription": { "key": "CLAUDE_CODE_OAUTH_TOKEN" },
+    "openai": { "key": "OPENAI_API_KEY" },
     "gemini": { "key": "GEMINI_API_KEY", "url": "https://generativelanguage.googleapis.com/v1beta/openai/" },
     "openrouter": { "key": "OPENROUTER_API_KEY", "url": "https://openrouter.ai/api/v1" }
   },
   "prices": {
     "claude-opus-5-6": { "input": 4.0, "cache_write": 5.0, "cache_read": 0.2, "output": 20.0 },
     "claude-sonnet-5-6": { "input": 2.0, "cache_write": 2.5, "cache_read": 0.1, "output": 10.0 },
-    "claude-haiku-5-5": { "input": 0.1, "cache_write": 0.125, "cache_read": 0.01, "output": 0.5 }
+    "claude-haiku-5-5": { "input": 0.1, "cache_write": 0.125, "cache_read": 0.01, "output": 0.5 },
+    "gpt-6.3-astra": { "input": 8.0, "cache_write": 10.0, "cache_read": 0.4, "output": 40.0 },
+    "gpt-6.2-sol": { "input": 2.0, "cache_write": 2.5, "cache_read": 0.1, "output": 10.0 }
   }
 }
