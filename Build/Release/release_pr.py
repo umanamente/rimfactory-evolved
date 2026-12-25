@@ -17,7 +17,7 @@ import sys
 
 import player_notes
 import release
-from note_files import Folder
+from note_files import AUTHOR, Folder
 
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "umanamente/rimfactory-evolved")
 PAGE = f"https://github.com/{REPOSITORY}"
@@ -70,9 +70,9 @@ def behind():
 
 
 def notes_state(version, start, end, folder=None):
-    """Returns the texts for the rows of the release notes and of the translations."""
+    """Returns the texts for the rows of the release notes, of the translations and of the drafts."""
     if not version:
-        return "Not needed, nothing changes for players", "Not needed"
+        return "Not needed, nothing changes for players", "Not needed", ""
     folder = folder or Folder(version)
     old = folder.rename_draft(release.versions())  # "Release notes" does the same before it writes.
     saved = f"{PAGE}/%s/develop/Docs/ReleaseNotes/{old or version}"  # develop still has the folder with the old name.
@@ -80,9 +80,10 @@ def notes_state(version, start, end, folder=None):
     try:
         state = player_notes.status(folder, start, end)
     except ValueError as error:
-        return f"**Cannot be published**: `notes.md`, {error}{text_page}", "Waiting for the English text"
+        return f"**Cannot be published**: `notes.md`, {error}{text_page}", "Waiting for the English text", ""
+    drafts = " · ".join(f"[{name}]({saved % 'blob'}/drafts/{name}.md){' (out of date)' if draft['outdated'] else ''}" for name, draft in state["drafts"].items())
     if state["text"] == "missing":
-        return "Not written yet", "Waiting for the English text"
+        return "Not written yet", "Waiting for the English text", drafts
     count = len(state["new_commits"])
     if count:
         text = f"**Out of date**: {count} new change{'s' if count > 1 else ''}"
@@ -90,9 +91,11 @@ def notes_state(version, start, end, folder=None):
         text = "**Check by hand**: the text does not match the history of develop"
     else:
         text = "Up to date"
+    if authors := folder.authors():
+        text += f", written by {AUTHOR.match(authors[0])[1]}"
     counts = {name: len(codes) for name, codes in state["translations"].items()}
     ready = f"{counts['finished']} of {sum(counts.values())} up to date"
-    return text + text_page, ready + (translations_page if counts["finished"] or counts["outdated"] else "")
+    return text + text_page, ready + (translations_page if counts["finished"] or counts["outdated"] else ""), drafts
 
 
 def headline(version, folder=None):
@@ -120,14 +123,15 @@ def build_state(runs, checks):
     return result if result in ("Passed", "Running") else f"**{result}**", run["html_url"]
 
 
-def summary(notes, translations, build, build_page, lacks=0, reason=None):
+def summary(notes, translations, drafts, build, build_page, lacks=0, reason=None):
     pictures = BUTTONS.format(commit=release.git("log", "-1", "--format=%H", "--", ".github/buttons").strip() or "develop")
     button = lambda name, text, page: f'<a href="{page}"><img src="{pictures}/{name}.svg" alt="{text}" height="56"></a>'
     texts = f"{PAGE}/actions/workflows/release-notes.yml"
     parts = [START]
     if lacks:
         parts.append(f"> [!WARNING]\n> develop lacks {lacks} commit{'s' if lacks > 1 else ''} of main and could not be updated: {reason or 'the workflow has not run yet'}. Merge main into develop by hand.")
-    parts.append(f"| | |\n|---|---|\n| Release notes | {notes} |\n| Translations | {translations} |\n| Build and tests | [{build}]({build_page}) |")
+    rows = {"Release notes": notes, "Drafts to compare": drafts, "Translations": translations, "Build and tests": f"[{build}]({build_page})"}
+    parts.append("| | |\n|---|---|\n" + "\n".join(f"| {name} | {text} |" for name, text in rows.items() if text))
     parts.append(" ".join([button("release-notes", "Generate release notes", texts), button("translations", "Translate", texts), button("run-checks", "Run checks", build_page)]))
     parts.append("Each button opens a page where you choose options and confirm. Nothing starts from here.")
     return "\n\n".join([*parts, END])

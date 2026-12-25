@@ -66,6 +66,8 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
 - **Renews the summary**: the state of the release notes and the translations with links to the files, and the build. Text above or below the summary stays.
 
+When there are [drafts](#drafts-of-several-models), the summary links them and names the ones that are out of date.
+
 The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 
 GitHub holds back the checks after a change made by a workflow, such as new release notes, until a person approves them. Marking the draft as ready also starts them.
@@ -98,7 +100,8 @@ These steps are optional. The release writes whatever is missing and saves it in
 | The next version got another number | The folder of the draft is renamed |
 | The English text changed after the translation | Every translation holds a fingerprint of its English text. The outdated ones are made again, with the earlier translation as a base |
 | Only notes for developers changed | The translations stay |
-| You want a completely new text | Select "Write the English text from the beginning". Your corrections are lost |
+| You want a completely new text | Select "Write the text or the drafts from the beginning". Your corrections are lost |
+| You want to choose between texts | Let several models write [drafts](#drafts-of-several-models) |
 | A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". The website follows within about an hour. Correct the change note on Steam by hand |
 
 The workflow writes only to `develop`, with a commit that makes no release. A squash merge into `main` would lose the list of commits, so use a merge commit.
@@ -115,15 +118,40 @@ To change a link by hand, edit `notes.md`. To remove a picture, delete its line,
 
 To change the style, edit the guide. Everything that the model must know about the mod belongs in the commit message and in the guides for players. The scripts also work on your computer, see the first lines of each file.
 
+### Drafts of several models
+
+Each model can write its own text, and you choose the best one:
+
+1. Run **Release notes** with the task "Write drafts to compare". Select one model, or "All of them, only for drafts". They work at the same time.
+2. Compare the drafts on the page of the run, or in the folder `drafts` of the version. `notes.md` stays as it is.
+3. Run the task "Use the draft of this model". It copies the draft to `notes.md` and replaces the text there.
+
+A draft is named after its model in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. Whoever writes `notes.md` itself leaves a draft too, and `commits.md` names the models that wrote and completed the text.
+
+- No other model steps in for a draft. When one fails, the others are saved. Run the task again, and only the missing drafts are written.
+- A draft that lacks new commits is completed by the same model. "From the beginning" writes it anew.
+- Nothing is published or translated from `drafts`. Without `notes.md`, the release writes a new text and does not choose a draft. All drafts stay in the repository.
+- All drafts of a large release cost about $7 of the OpenAI credits and some of the limits of the Claude subscription.
+
 ### Models and accounts
 
-[note_writers.json](../../../Build/Release/note_writers.json) lists the models and their order. The repository variable `NOTE_WRITERS` chooses one of its modes, and without it the mode is `subscription`.
+The form of the **Release notes** workflow has the field for the model. [note_writers.json](../../../Build/Release/note_writers.json) lists the models and who steps in when the first one cannot work:
 
-| Mode | Order | Secrets |
-|---|---|---|
-| `subscription` | The limits of a Claude subscription, then OpenAI, the Claude API and a free Gemini model | `CLAUDE_CODE_OAUTH_TOKEN` |
-| `openai` | The OpenAI API, then the same others | `OPENAI_API_KEY` |
-| `api` | The Claude API, then OpenAI and a free Gemini model | `ANTHROPIC_API_KEY`, `GEMINI_API_KEY` |
+| In the form | Mode and draft | Then | Secret |
+|---|---|---|---|
+| Claude, limits of the subscription | `claude-subscription` | OpenAI, the Claude API, free models | `CLAUDE_CODE_OAUTH_TOKEN` |
+| Claude, API credits | `claude-api` | OpenAI, free models | `ANTHROPIC_API_KEY` |
+| OpenAI, API credits | `openai` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
+| OpenAI, API credits, cheaper model | `openai-economy` | The Claude subscription, the Claude API, free models | `OPENAI_API_KEY` |
+| Gemini, free | `gemini` | The other free models | `GEMINI_API_KEY` |
+| GLM, free | `glm` | The other free models | `OPENROUTER_API_KEY` |
+| INTELLECT, free | `intellect` | The other free models | `OPENROUTER_API_KEY` |
+
+"Default order" and every release use `claude-subscription`. The repository variable `NOTE_WRITERS` can name another mode for them. The page of the run says which model wrote each text.
+
+A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write the text or the drafts from the beginning".
+
+The free models allow only a few requests a day, Gemini about 20 and OpenRouter 50 for GLM and INTELLECT together. They are often busy, so the program waits and tries again for several minutes, and a text can take half an hour. The requests are enough for the English text, but not for all translations. Run the translation again on the next day, and it adds the missing languages. The providers may use the texts for training, which does no harm here, because this repository is public.
 
 A model without its secret is left out. The paid ones have a limit for each release, `max_cost` in dollars. When their credits run out, the next model takes over.
 

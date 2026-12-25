@@ -4,6 +4,7 @@
     notes.md              the text for players with notes for developers. Steam and the translations are made from it
     for-translators.md    explains phrases that are easy to translate wrongly
     translations/         one file for each language of Steam
+    drafts/               the text of each model, named after its profile. Nothing publishes them
 
 People may edit notes.md, for-translators.md and the translations. Finished files are only completed, never written again.
 """
@@ -24,6 +25,9 @@ PARTS = {"warning": 1, "highlights": 3, "also_new": 20, "fixed": 20, "good_to_kn
 HEADINGS = {"highlights": "Highlights", "also_new": "Also new", "fixed": "Fixed", "good_to_know": "Good to know"}
 WORDS = {"warning": "Warning", **HEADINGS}
 KNOWN = "The text knows the commits from {start} to {end}."
+AUTHOR = re.compile(r"(?m)^(?:Written|Completed) by (\S+), .+$")  # Lines in commits.md.
+ORIGIN = re.compile(r"<!-- draft (\{.+\}) -->\n")  # The first line of a draft.
+FOR_TRANSLATORS = "\n### For translators\n\n"  # Only drafts have this part. Otherwise it is a file of its own.
 
 
 def entries(notes):
@@ -128,6 +132,10 @@ def hints(notes):
     return "".join(f"- \"{h['phrase']}\": {h['meaning']}\n" for h in notes["for_translators"])
 
 
+def parse_hints(text):
+    return [{"phrase": phrase, "meaning": meaning.strip()} for phrase, meaning in re.findall(r'(?m)^- "(.+?)": (.+)$', text)]
+
+
 def texts(notes):
     """Everything a player reads, by id."""
     found = {"title": notes["title"], "summary": notes["summary"]}
@@ -139,6 +147,10 @@ def texts(notes):
             found[f"{part}.{i}"] = f"**{name}**{entry['text'][len(name):]}" if name and part != "highlights" else entry["text"]
     used = {"warning": notes["warning"], **{part: notes[part] for part in HEADINGS}}
     return found | {f"word.{key}": word for key, word in WORDS.items() if used[key]}
+
+
+def price(origin):
+    return f"${origin['cost']:.2f}" if origin["cost"] else "no charge"
 
 
 def listed(text):
@@ -169,8 +181,7 @@ class Folder:
         """The saved text, or None. Raises ValueError when somebody broke its form."""
         if not (text := self.read("notes.md")):
             return None
-        found = re.findall(r'(?m)^- "(.+?)": (.+)$', self.read("for-translators.md"))
-        return parse(text) | {"for_translators": [{"phrase": phrase, "meaning": meaning.strip()} for phrase, meaning in found]}
+        return parse(text) | {"for_translators": parse_hints(self.read("for-translators.md"))}
 
     def save(self, notes):
         self.write("notes.md", markdown(notes))
@@ -181,9 +192,31 @@ class Folder:
         found = re.search(re.escape(KNOWN).replace(r"\{start\}", r"\S+").replace(r"\{end\}", "([0-9a-f]+)"), self.read("commits.md"))
         return found[1] if found else None
 
-    def save_commits(self, start, end, messages):
+    def drafts(self):
+        """Where each draft comes from: the model, the date, the cost in dollars and the last commit that it knows."""
+        paths = sorted((self.path / "drafts").glob("*.md"), key=lambda path: path.stem)
+        found = {path.stem: ORIGIN.match(path.read_text(encoding="utf-8")) for path in paths}
+        return {profile: json.loads(origin[1]) for profile, origin in found.items() if origin}
+
+    def draft(self, profile):
+        """The notes of a draft, or None. Raises ValueError when somebody broke its form."""
+        if not (text := self.read(f"drafts/{profile}.md")):
+            return None
+        body, _, meanings = text[text.index("\n## ") + 1:].partition(FOR_TRANSLATORS)
+        return parse(body) | {"for_translators": parse_hints(meanings)}
+
+    def save_draft(self, profile, origin, notes):
+        about = f"*A draft of {origin['model']}, {origin['date']}, {price(origin)}. It knows the commits up to {origin['commit']}.*"
+        text = f"<!-- draft {json.dumps(origin)} -->\n{about}\n\n{markdown(notes)}"
+        self.write(f"drafts/{profile}.md", text + (FOR_TRANSLATORS + hints(notes) if notes["for_translators"] else ""))
+
+    def authors(self):
+        """The lines that say which models wrote and completed the text."""
+        return [line[0] for line in AUTHOR.finditer(self.read("commits.md"))]
+
+    def save_commits(self, start, end, messages, authors=()):
         """The messages are pairs of a commit id and its text."""
-        parts = [KNOWN.format(start=start, end=end)]
+        parts = ["\n".join([KNOWN.format(start=start, end=end), *authors])]
         for heading, level in (*release.GROUPS, ("Not noticeable for players", None)):
             lines = [f"- {listed(text)} {sha}" for sha, text in messages if (release.classify(text) or [None])[0] == level]
             if lines:

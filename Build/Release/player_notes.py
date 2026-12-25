@@ -4,35 +4,41 @@
     player_notes.py                    writes the text of the next version, or adds what came after it. A finished text is kept
     player_notes.py --version 1.2.0    the same for a version with a tag
     player_notes.py --again            forgets the saved text and writes a new one
+    player_notes.py --drafts           lets models write drafts to compare. The text of the release stays
+    player_notes.py --take             makes the draft of a model the text of the release, costs nothing
     player_notes.py --check            finds mistakes in the saved text of the next version, costs nothing
     player_notes.py --status           what is missing or out of date, as JSON, costs nothing
     player_notes.py --dry-run          shows what would be sent, costs nothing
 
 release-notes-guide.md holds the rules of style and the examples. Change that file to change the texts.
 note_writers.json lists the profiles: which models do the work and how much one release may cost. --use selects who pays:
-    api            the credits of the Claude API. The limits of the subscription are never touched.
-    subscription   the ordinary limits of the Claude subscription, through Claude Code.
-    openai         the credits of the OpenAI API.
+    claude-api                the credits of the Claude API. The limits of the subscription are never touched.
+    claude-subscription       the ordinary limits of the Claude subscription, through Claude Code.
+    openai                    the credits of the OpenAI API. openai-economy takes a cheaper model.
+    gemini, glm, intellect    free models, which allow only a few requests a day. No paid model steps in for them.
+    all                       every model, only with --drafts.
 Without it "use" in note_writers.json decides. The profiles of a mode are tried in order, so when the first has no credits,
-no key or a wrong answer, the next one writes the notes. --use also takes the name of a single profile.
+no key or a wrong answer, the next one writes the notes. Nobody steps in for the author of a draft.
 Every changed guide, English text, definition and source file is read. In a profile with a scout a small model reads
 the source first, and the writer gets only the files that players can notice, with a line about each of the others.
 The writer can open any other file of the release. A second request checks the draft against the same files.
 If all profiles fail, the exit code is 1 and the release gets the plain list from release.py.
 """
 import argparse
+import datetime
 import functools
 import json
 import os
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import note_backends
 import release
 import site_pages
-from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
+from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown, price
 from steam_text import change_note, steam_text
 
 SETTINGS = Path(__file__).with_name("note_writers.json")
@@ -479,46 +485,113 @@ def check(folder, start, end, warn):
     print(f"The text for {folder.version} can be published")
 
 
+def contains(end, commit):
+    try:
+        release.git("merge-base", "--is-ancestor", commit, end)
+        return True
+    except subprocess.CalledProcessError:
+        return False
+
+
 def known_commit(folder, start, end):
     """The last commit that the text knows. After a change of the history it is found by its title."""
-    if not (known := folder.known()):
-        return None
-    try:
-        release.git("merge-base", "--is-ancestor", known, end)
+    known = folder.known()
+    if not known or contains(end, known):
         return known
-    except subprocess.CalledProcessError:
-        titles = {line[2:].rsplit(" ", 1)[0] for line in folder.read("commits.md").splitlines() if line.startswith("- ")}
-        return next((sha for sha, text in reversed(Changes(start, end).commits) if listed(text) in titles), None)
+    titles = {line[2:].rsplit(" ", 1)[0] for line in folder.read("commits.md").splitlines() if line.startswith("- ")}
+    return next((sha for sha, text in reversed(Changes(start, end).commits) if listed(text) in titles), None)
+
+
+def later(start, end, known):
+    """The commits that players notice and a text does not know."""
+    changes = Changes(start, end, known=known)
+    return changes.must_mention() if changes.files else []
 
 
 def status(folder, start, end):
     """What a run would do. new_commits are the ones that the text does not know, counted only when they matter for players."""
     notes, known = folder.notes(), known_commit(folder, start, end)
-    changes = Changes(start, end, known=known) if notes and known else None
-    new = changes.must_mention() if changes and changes.files else []
+    new = later(start, end, known) if notes and known else []
     old = [code for code in LANGUAGES if notes and folder.outdated(code, notes)]
     missing = [code for code in LANGUAGES if not folder.translation(code)]
-    return {"version": folder.version, "text": "missing" if not notes else "outdated" if new else "finished", "new_commits": new,
+    drafts = {profile: origin | {"outdated": not contains(end, origin["commit"]) or bool(later(start, end, origin["commit"]))} for profile, origin in folder.drafts().items()}
+    return {"version": folder.version, "text": "missing" if not notes else "outdated" if new else "finished", "new_commits": new, "drafts": drafts,
             "translations": {"finished": [c for c in LANGUAGES if notes and c not in old], "outdated": [c for c in old if c not in missing], "missing": missing}}
 
 
 def update(folder, start, end, write, again=False):
-    """Writes, completes or keeps the text. write(changes, earlier) returns the new notes. Returns what was done."""
+    """Writes, completes or keeps the text. write(changes, earlier) returns the new notes and their origin. Returns what was done."""
     end = release.git("rev-parse", "--short=10", f"{end}^{{commit}}").strip()
     earlier, known = None if again else folder.notes(), known_commit(folder, start, end)
     changes = Changes(start, end, known=known if earlier else None)
     if earlier and not (known and changes.files and changes.must_mention()):
         folder.save(earlier)  # Only the line breaks can change.
         return "kept"
-    folder.save(write(changes, earlier))
-    folder.save_commits(start, end, changes.commits)
-    return "completed" if earlier else "written"
+    notes, origin = write(changes, earlier)
+    done = "completed" if earlier else "written"
+    folder.save(notes)
+    folder.save_commits(start, end, changes.commits, [*(folder.authors() if earlier else ()), signature(done, origin)])
+    if not earlier:
+        folder.save_draft(origin["profile"], origin | {"commit": end}, notes)
+    return done
+
+
+def signature(done, origin):
+    return f"{done.capitalize()} by {origin['model']}, profile {origin['profile']}, {origin['date']}."
+
+
+def write_drafts(folder, start, end, profiles, write, again=False):
+    """All profiles write at the same time, each its own draft. write(profile, changes, earlier) returns the notes and their origin, or None.
+    Returns what was done with each draft. A run after a failure keeps the finished ones."""
+    end = release.git("rev-parse", "--short=10", f"{end}^{{commit}}").strip()
+    origins = folder.drafts()
+
+    def work(profile):
+        before = origins.get(profile)
+        earlier = folder.draft(profile) if before and not again and contains(end, before["commit"]) else None
+        changes = Changes(start, end, known=before["commit"] if earlier else None)
+        if earlier and not (changes.files and changes.must_mention()):
+            return "kept"
+        if not (answer := write(profile, changes, earlier)):
+            return "failed"
+        notes, origin = answer
+        cost = origin["cost"] + (before["cost"] if earlier else 0)
+        folder.save_draft(profile, origin | {"cost": cost, "commit": end}, notes)
+        return "completed" if earlier else "written"
+
+    with ThreadPoolExecutor(len(profiles)) as pool:
+        return dict(zip(profiles, pool.map(work, profiles)))
+
+
+def take(folder, start, end, profile):
+    """Makes a draft the text of the release. The next run adds the commits that came after it."""
+    drafts = folder.drafts()
+    if not (origin := drafts.get(profile)):
+        raise ValueError(f"{folder.version} has no draft of {profile}. There {'is' if len(drafts) == 1 else 'are'}: {', '.join(drafts) or 'none'}")
+    if not contains(end, origin["commit"]):
+        raise ValueError(f"The history has changed since the draft of {profile} was written. Write it again")
+    folder.save(folder.draft(profile))
+    folder.save_commits(start, origin["commit"], Changes(start, origin["commit"]).commits, [signature("written", origin | {"profile": profile})])
+
+
+def compared(folder, done, reports):
+    """The drafts for the page of the run on GitHub."""
+    rows, texts = [], []
+    for profile, origin in folder.drafts().items():
+        notes = folder.draft(profile)
+        rows.append(f"| {profile} | {origin['model']} | {origin['date']} | {price(origin)} | {done.get(profile, 'not in this run')} |")
+        how = f"\n\n<details><summary>How it was made</summary>\n\n{reports[profile]}\n</details>" if profile in reports else ""
+        texts.append(f"<details><summary><b>{profile}</b>: {notes['title']}</summary>\n\n{markdown(notes)}{how}\n</details>")
+    failed = [f"| {profile} | | | | failed, see the log |" for profile, result in done.items() if result == "failed" and profile not in folder.drafts()]
+    return "\n".join(["| Draft | Model | Date | Cost | This run |", "|---|---|---|---|---|", *rows, *failed]) + "\n\n" + "\n\n".join(texts) + "\n"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--version", default="")
     parser.add_argument("--again", action="store_true")
+    parser.add_argument("--drafts", action="store_true")
+    parser.add_argument("--take", action="store_true")
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--status", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
@@ -547,26 +620,53 @@ def main():
         print(f"{len(changes.commits)} commits, {len(changes.sent)} of {len(changes.files)} files, {len(packet)} characters")
         return print("\n".join(changes.sent))
     settings = json.loads(SETTINGS.read_text(encoding="utf-8"))
-    use = args.use or settings["use"]
-    names = settings["modes"].get(use, [use])
-    if names[0] not in settings["profiles"]:
-        parser.error(f"note_writers.json has no mode or profile {use}")
+    names = settings["drafts"] if args.drafts and args.use == "all" else note_backends.order(settings, args.use)
     keys = {f.stem: f.read_text(encoding="utf-8-sig") for f in args.keys.glob("*.txt")} if args.keys else os.environ
 
-    def write(changes, earlier):
+    def warn(text):
+        print(f"::warning title=Release notes::{text}".replace("\n", " ") if "GITHUB_ACTIONS" in os.environ else text)
+
+    def write(names, changes, earlier):
+        """Returns the notes, their origin and the report, or None."""
         name, writer, notes, failed = write_with_first(settings, names, keys, changes, version, earlier=earlier)
         for reason in failed:
-            print(f"::warning title=Release notes::{reason}".replace("\n", " ") if "GITHUB_ACTIONS" in os.environ else reason)
+            warn(reason)
         if not notes:
+            return None
+        origin = {"profile": name, "model": settings["profiles"][name]["writer"], "date": f"{datetime.date.today()}", "cost": round(writer.backend.meter.cost, 2)}
+        print(f"Written by {origin['model']}, profile {name}, for ${origin['cost']:.2f}")
+        return notes, origin, report(name, writer, notes, failed)
+
+    def write_text(changes, earlier):
+        if not (answer := write(names, changes, earlier)):
             sys.exit("No notes for players")
+        notes, origin, how = answer
         if args.report:
-            args.report.write_text(report(name, writer, notes, failed), encoding="utf-8")
-        print(f"{name} worked for ${writer.backend.meter.cost:.2f}")
-        return notes
+            args.report.write_text(how, encoding="utf-8")
+        note_backends.summary(f"*{signature('written', origin)}*\n")
+        return notes, origin
 
     if old := folder.rename_draft(release.versions()):
         print(f"The next version is now {version}, not {old}")
-    print(f"The text for {version} was {update(folder, start, end, write, args.again)}")
+    try:
+        if args.take:
+            take(folder, start, end, names[0])
+            return print(f"The text for {version} is now the draft of {names[0]}")
+        if args.drafts:
+            reports = {}
+
+            def write_draft(profile, changes, earlier):
+                if answer := write([profile], changes, earlier):
+                    reports[profile] = answer[2]
+                    return answer[:2]
+
+            done = write_drafts(folder, start, end, names if args.use == "all" else names[:1], write_draft, args.again)
+            print("\n".join(f"The draft of {profile}: {result}" for profile, result in done.items()))
+            note_backends.summary(compared(folder, done, reports))
+            return sys.exit("No drafts") if set(done.values()) == {"failed"} else None
+    except ValueError as error:
+        sys.exit(f"{'::error title=Release notes::' if 'GITHUB_ACTIONS' in os.environ else ''}{error}")
+    print(f"The text for {version} was {update(folder, start, end, write_text, args.again)}")
 
 
 if __name__ == "__main__":

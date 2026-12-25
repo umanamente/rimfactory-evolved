@@ -1,20 +1,25 @@
 {
-  "use": "api",
+  "use": "claude-api",
   "modes": {
-    "api": ["best", "openai", "economy", "free", "free-glm"],
-    "openai": ["openai", "plan", "best", "economy", "free", "free-glm"],
-    "subscription": ["plan", "openai", "best", "economy", "free", "free-glm"]
+    "claude-subscription": ["claude-subscription", "openai", "claude-api", "claude-api-economy", "gemini", "glm", "intellect"],
+    "claude-api": ["claude-api", "openai", "claude-api-economy", "gemini", "glm", "intellect"],
+    "openai": ["openai", "claude-subscription", "claude-api", "claude-api-economy", "gemini", "glm", "intellect"],
+    "openai-economy": ["openai-economy", "claude-subscription", "claude-api-economy", "gemini", "glm", "intellect"],
+    "gemini": ["gemini", "glm", "intellect"],
+    "glm": ["glm", "intellect", "gemini"],
+    "intellect": ["intellect", "glm", "gemini"]
   },
+  "drafts": ["claude-subscription", "openai", "openai-economy", "gemini", "glm", "intellect"],
   "profiles": {
-    "best": { "provider": "claude", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 3.0 },
-    "economy": { "provider": "claude", "scout": "claude-haiku-5-5", "writer": "claude-sonnet-5-6", "translator": "claude-sonnet-5-6", "max_cost": 1.0 },
+    "claude-api": { "provider": "claude", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 3.0 },
+    "claude-api-economy": { "provider": "claude", "scout": "claude-haiku-5-5", "writer": "claude-sonnet-5-6", "translator": "claude-sonnet-5-6", "max_cost": 1.0 },
     "openai": { "provider": "openai", "writer": "gpt-6.3-astra", "translator": "gpt-6.2-sol", "max_cost": 6.0 },
     "openai-economy": { "provider": "openai", "writer": "gpt-6.2-sol", "translator": "gpt-6.2-sol", "max_cost": 2.0 },
-    "plan": { "provider": "subscription", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
-    "plan-report": { "provider": "subscription", "report": "free", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
-    "free": { "provider": "gemini", "writer": "gemini-3.8-flash", "translator": "gemini-3.8-flash", "max_cost": 0 },
-    "free-glm": { "provider": "openrouter", "writer": "z-ai/glm-5.3:free", "translator": "z-ai/glm-5.3:free", "max_cost": 0 },
-    "free-intellect": { "provider": "openrouter", "writer": "prime-intellect/intellect-4:free", "translator": "prime-intellect/intellect-4:free", "max_cost": 0 }
+    "claude-subscription": { "provider": "subscription", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
+    "claude-subscription-report": { "provider": "subscription", "report": "gemini", "writer": "claude-opus-5-6", "translator": "claude-opus-5-6", "max_cost": 0 },
+    "gemini": { "provider": "gemini", "writer": "gemini-3.8-flash", "translator": "gemini-3.8-flash", "max_cost": 0 },
+    "glm": { "provider": "openrouter", "writer": "z-ai/glm-5.3:free", "translator": "z-ai/glm-5.3:free", "max_cost": 0 },
+    "intellect": { "provider": "openrouter", "writer": "prime-intellect/intellect-4:free", "translator": "prime-intellect/intellect-4:free", "max_cost": 0 }
   },
   "providers": {
     "claude": { "key": "ANTHROPIC_API_KEY" },
