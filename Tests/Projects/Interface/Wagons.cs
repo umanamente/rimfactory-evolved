@@ -194,6 +194,31 @@ public sealed partial class InterfaceProbe
             later = (clock.Elapsed.TotalMilliseconds - later) / 1000;
             Check("wagon-map", map.Complete && later < .5, $"{Map.Size}: first picture {first:F1} ms in {frames + 1} frames, worst {worst:F2} ms; later {later:F3} ms a frame, worst {peak:F2} ms");
         }
+        // A wagon with too little energy keeps the order, says why it waits, and leaves when the battery has enough.
+        foreach (int i in Press(caravan.Title)) yield return i;
+        foreach (int i in Press(W("Upgrades"))) yield return i;
+        caravan.Tank.ConsumeFuel(caravan.Tank.Fuel);
+        caravan.Charge = .1f;
+        caravan.Fleet.Order(caravan, P(30, -14));
+        void Run(Func<bool> done)
+        {
+            for (int i = 0; i < 400 && !done(); i++)
+            {
+                Map.powerNetManager.UpdatePowerNetsAndConnections_First();
+                Find.TickManager.DoSingleTick();
+                Thread.Sleep(2);
+            }
+        }
+        Run(() => caravan.TripCost > 0 || !caravan.Spawned);
+        Places.Clear();
+        yield return 8;
+        Check("wagon-waits", caravan.WaitsForEnergy && caravan.Explanation != null && Shown(caravan.State.Text),
+            $"{caravan.State.Text}, {caravan.Explanation}, trip {caravan.TripCost:F2}");
+        Shot("wagon-waits", area);
+        yield return 5;
+        caravan.Charge = 10;
+        Run(() => !caravan.Spawned);
+        Check("wagon-leaves", caravan.Trip != null, $"{caravan.State.Text}, {caravan.Status}");
         window.Close(false);
         for (int i = 0; i < 3; i++) stores[i].RenamableLabel = $"Store {i:D2}";
         foreach (var w in all)

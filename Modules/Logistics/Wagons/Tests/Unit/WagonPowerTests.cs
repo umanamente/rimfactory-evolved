@@ -7,20 +7,26 @@ namespace ProjectRimFactory.Tests;
 public class WagonPowerTests
 {
     [Theory]
-    [InlineData(5000, 0, 0, 2000)]
+    [InlineData(50000, 0, 0, 10000)]
     [InlineData(700, 0, 0, 700)]
     [InlineData(-300, 0, 0, 0)]
     [InlineData(-300, 100, 600, 0)]
-    [InlineData(-300, 121, 600, 2000)]
+    [InlineData(-300, 121, 600, 10000)]
     public void AWagonNeverTakesTheLastPowerOfTheColony(float surplus, float stored, float storage, float expected) =>
         Assert.Equal(expected, WagonPower.Draw(surplus, stored, storage));
 
     [Fact]
-    public void AnEmptyBatteryFillsInHalfADay()
-    {
-        Assert.Equal(WagonPower.Capacity, WagonPower.Gain(WagonPower.Watts, 30000), 3);
-        Assert.Equal(WagonPower.Capacity * WagonPower.WattDaysPerUnit, WagonPower.Watts / 2, 3);
-    }
+    public void TheFirstBatteryFillsInATenthOfADay() =>
+        Assert.Equal(Gain.Battery(0), WagonPower.Gain(WagonPower.Watts, 6000), 3);
+
+    // Otherwise a wagon that supplies a big building site stays empty beside a conduit.
+    [Fact]
+    public void TheFastestDeliveriesCostLessThanAConduitGives() =>
+        Assert.True(WagonPower.Gain(WagonPower.Watts, Gain.Interval(Price.Limit(Module.Receiver, true))) > 1.5f * WagonPower.Delivery);
+
+    [Fact]
+    public void EveryBatteryIsBiggerThanTheLast() =>
+        Assert.All(Enumerable.Range(0, Price.Limit(Module.Battery, true)), i => Assert.True(Gain.Battery(i + 1) > Gain.Battery(i)));
 
     [Theory]
     // amount returned, paid in all, paid by the battery, returned to the battery

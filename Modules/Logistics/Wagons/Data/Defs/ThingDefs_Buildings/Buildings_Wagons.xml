@@ -102,7 +102,7 @@
     <comps>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
-        <basePowerConsumption>2000</basePowerConsumption>
+        <basePowerConsumption>10000</basePowerConsumption>
         <idlePowerDraw>0</idlePowerDraw>
         <showPowerNeededIfOff>false</showPowerNeededIfOff>
       </li>
@@ -142,7 +142,7 @@
     <comps>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
-        <basePowerConsumption>2000</basePowerConsumption>
+        <basePowerConsumption>10000</basePowerConsumption>
         <idlePowerDraw>0</idlePowerDraw>
         <showPowerNeededIfOff>false</showPowerNeededIfOff>
       </li>

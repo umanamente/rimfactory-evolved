@@ -58,7 +58,7 @@ internal sealed partial class WagonWindow : Window
     }
 
     protected override float Margin => 0;
-    public override Vector2 InitialSize => new(Mathf.Min(1020, UI.screenWidth - 16), Mathf.Min(646, UI.screenHeight - 43));
+    public override Vector2 InitialSize => new(Mathf.Min(1020, UI.screenWidth - 16), Mathf.Min(740, UI.screenHeight - 43));
     protected override void SetInitialSizeAndPosition()
     {
         var size = InitialSize;
@@ -293,7 +293,7 @@ internal sealed partial class WagonWindow : Window
         if (w.Queue.Count > 0) y = QueueList(new Rect(r.x, r.y, r.width, y - 12 - r.y), w);
         y -= 44;
         float width = w.Network ? (r.width - 16) / 2 : r.width;
-        if (w.Network) Gauge(new Rect(r.x, y, width, 32), T("BatteryName"), w.Charge / WagonPower.Capacity, Volt, () => PowerText(w), 681400);
+        if (w.Network) Gauge(new Rect(r.x, y, width, 32), T("BatteryName"), w.Charge / w.BatteryCapacity, Volt, () => PowerText(w), 681400);
         Gauge(new Rect(r.xMax - width, y, width, 32), T("FuelName"), w.Tank.FuelPercentOfMax, Fuel, () => T("OnChemfuel") + ": " + Reach(w, w.Tank.Fuel), 681401);
 
         stageArea = new Rect(area.x, r.y + 50, area.width, y - r.y - 56);
@@ -319,7 +319,9 @@ internal sealed partial class WagonWindow : Window
         var (state, mood) = w.State;
         var under = new Rect(r.x, r.y + 28, r.width, 22);
         Label(under, state, mood == WagonMood.Warning ? Amber : Soft);
-        if (w.StateDetails is { } details) TooltipHandler.TipRegion(under, details);
+        // A trip explains itself on the map. A parked wagon has to say why it waits.
+        if (w.Spawned && w.Explanation is { } reason) Label(new Rect(r.x, under.yMax, r.width, 44), reason, Soft, TextAnchor.UpperLeft);
+        else if (w.StateDetails is { } details) TooltipHandler.TipRegion(under, details);
 
         static void Gauge(Rect rect, string label, float share, Color color, Func<string> tip, int id)
         {
@@ -339,9 +341,9 @@ internal sealed partial class WagonWindow : Window
     // How far the battery lasts and what charges it.
     private static string PowerText(Wagon w)
     {
-        bool full = w.Charge >= WagonPower.Capacity - .01f, wire = w.Trip?.Charging ?? w.OnWire;
-        // A full battery takes half a day at full power.
-        int ticks = Mathf.CeilToInt((WagonPower.Capacity - w.Charge) / WagonPower.Gain(WagonPower.Watts, 1));
+        bool full = w.Charge >= w.BatteryCapacity - .01f, wire = w.Trip?.Charging ?? w.OnWire;
+        // The first battery takes a tenth of a day at full power.
+        int ticks = Mathf.CeilToInt((w.BatteryCapacity - w.Charge) / WagonPower.Gain(WagonPower.Watts, 1));
         var lines = new List<string>
         {
             T("OnBattery") + ": " + Reach(w, w.Charge),

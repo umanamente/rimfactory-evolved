@@ -111,6 +111,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             }
             if (!w.Destination.IsValid || w.Servicing || w.Queue.Count != 0) continue;
             if (w.DronesAway > 0) { w.Status = "RFE_WagonWaitingDrones"; continue; }
+            if (w.WaitsForEnergy) continue;
             if (!searches.TryGetValue(w, out var search))
             {
                 if (launched > 0 || now < w.LastPark + w.Setup * 2 / 3) continue;
@@ -121,6 +122,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
                 {
                     failed[w] = (w.Destination, now + 2400);
                     w.Status = "RFE_WagonNoRoad"; w.Destination = IntVec3.Invalid;
+                    Refuse(w);
                     continue;
                 }
                 var cancellation = new CancellationTokenSource();
@@ -134,20 +136,34 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             {
                 if (WagonRoad.Busy(w)) { w.Status = "RFE_WagonWaiting"; continue; }
                 if (WagonTransit.Depart(w, legs)) continue;
+                if (w.WaitsForEnergy)
+                {
+                    // The route can change while the battery charges, so the wagon looks for it again.
+                    CancelSearch(w);
+                    Messages.Message("RFE_WagonWillLeave".Translate(w.Title), w, MessageTypeDefOf.NeutralEvent, historical: false);
+                    continue;
+                }
             }
             if (result == null || result.Count > 0)
             {
                 failed[w] = (w.Destination, now + 2400);
-                if (w.Status != "RFE_WagonFuel") w.Status = "RFE_WagonNoRoad";
+                if (w.Status is not ("RFE_WagonFuel" or "RFE_WagonTooFar")) w.Status = "RFE_WagonNoRoad";
+                Refuse(w);
             }
             else w.Status = "";
             CancelSearch(w); w.Destination = IntVec3.Invalid;
         }
     }
 
+    // The window closes when the player chooses a place, so the reason appears on the screen.
+    private static void Refuse(Wagon w)
+    {
+        if (!w.Drive) Messages.Message("RFE_WagonCannotLeave".Translate(w.Title, w.Explanation), w, MessageTypeDefOf.RejectInput, historical: false);
+    }
+
     internal void Order(Wagon w, IntVec3 target)
     {
-        CancelSearch(w); w.Destination = target; w.Status = "";
+        CancelSearch(w); w.Destination = target; w.Status = ""; w.TripCost = 0;
         if (target.IsValid) w.Drive = false;
         Request();
     }

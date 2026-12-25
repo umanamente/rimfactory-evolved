@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -8,6 +9,7 @@ public sealed partial class Wagon
 {
     // Kept apart from the tank. The game drops the contents of a tank as chemfuel when the wagon is taken apart.
     internal float Charge;
+    internal float BatteryCapacity => Gain.Battery(Level(Module.Battery));
     internal float Energy => Charge + Tank.Fuel;
     internal bool HasEnergy => Charge > 0 || Tank.HasFuel;
     // The linked storage whose grid gave power at the last check.
@@ -17,7 +19,21 @@ public sealed partial class Wagon
     internal bool Charging => OnWire || PowerSource != null;
 
     internal string BatteryLine(bool charging) =>
-        (charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / WagonPower.Capacity).ToStringPercent("F0"));
+        (charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / BatteryCapacity).ToStringPercent("F0"));
+
+    // The first level has no battery that would fill again, so it may use all its fuel.
+    private bool Affords(float work) => Energy - work >= (Network ? BatteryCapacity * WagonPower.RoadShare : 0);
+    /// <summary>Whether deliveries and drones wait because the rest of the energy is for driving.</summary>
+    internal bool SavesEnergy => Network && !Affords(WagonPower.Delivery) &&
+        (Wireless && (Enabled || CanSend) && Links.Any(Valid) || DroneCapacity > 0 && DronesEnabled);
+
+    // What the ordered trip costs, once its route is known.
+    internal float TripCost;
+    internal bool TooFar => TripCost > (Network ? BatteryCapacity : 0) + Tank.Props.fuelCapacity;
+    /// <summary>Whether the player has sent the wagon somewhere and it leaves as soon as it has enough energy.</summary>
+    internal bool WaitsForEnergy => Spawned && Destination.IsValid && !Drive && TripCost > Energy && !TooFar;
+    // The charge the trip needs in addition to the fuel. It can be more than the battery holds.
+    private float TripCharge => (TripCost - Tank.Fuel) / BatteryCapacity;
 
     // Returns the part that came from the battery.
     internal float Spend(float amount)
@@ -30,7 +46,7 @@ public sealed partial class Wagon
 
     internal void GiveBack(float charge, float fuel)
     {
-        Charge = Math.Min(WagonPower.Capacity, Charge + charge);
+        Charge = Math.Min(BatteryCapacity, Charge + charge);
         if (fuel > 0) Tank.Refuel(fuel / Tank.Props.FuelMultiplierCurrentDifficulty);
     }
 
@@ -40,14 +56,14 @@ public sealed partial class Wagon
     {
         if (!Network) return;
         var socket = Socket;
-        if (OnWire && Charge < WagonPower.Capacity)
+        if (OnWire && Charge < BatteryCapacity)
         {
             bool empty = !HasEnergy;
-            Charge = Math.Min(WagonPower.Capacity, Charge + WagonPower.Gain(-socket.PowerOutput, ChargeInterval));
+            Charge = Math.Min(BatteryCapacity, Charge + WagonPower.Gain(-socket.PowerOutput, ChargeInterval));
             if (empty) Fleet.Request();
         }
         float draw = 0;
-        if (Ready && Charge < WagonPower.Capacity && socket is { PowerOn: true, PowerNet: { } net } && !Map.gameConditionManager.ElectricityDisabled(Map))
+        if (Ready && Charge < BatteryCapacity && socket is { PowerOn: true, PowerNet: { } net } && !Map.gameConditionManager.ElectricityDisabled(Map))
         {
             float storage = 0;
             foreach (var battery in net.batteryComps) storage += battery.Props.storedEnergyMax;

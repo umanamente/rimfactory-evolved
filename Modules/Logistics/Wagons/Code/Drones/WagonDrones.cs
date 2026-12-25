@@ -49,7 +49,7 @@ public sealed partial class Wagon
         nextDroneSearch = now + 90;
         var cargo = Cargo.Where(item => item.Spawned && !item.IsBurning() && !item.IsForbidden(Faction) &&
             !Excluded.Contains(item.def) && !StockReservations.Busy(Map, item)).ToArray();
-        if (cargo.Length == 0 || Energy < .15f) return;
+        if (cargo.Length == 0 || !Affords(WagonPower.DroneTrip(0, Range))) return;
 
         var docks = GenAdj.CellsAdjacent8Way(this).Where(c => c.InBounds(Map) && c.Standable(Map) &&
             !c.Fogged(Map) && c.GetFirstPawn(Map) == null && !c.ContainsStaticFire(Map)).Distinct().ToArray();
@@ -61,8 +61,8 @@ public sealed partial class Wagon
                 site.Faction != Faction || !site.Spawned || site.IsBurning() || site.IsForbidden(Faction) ||
                 site is not IHaulEnroute target || GenConstruct.FirstBlockingThing(site, null) != null) continue;
             float distance = (site.Position - Position).LengthHorizontal;
-            float fuel = .15f + 2f * distance / (Range * 3f);
-            if (fuel > Energy) continue;
+            float fuel = WagonPower.DroneTrip(distance, Range);
+            if (!Affords(fuel)) continue;
             var dock = docks.OrderBy(c => c.DistanceToSquared(site.Position)).First();
             foreach (var item in cargo)
             {

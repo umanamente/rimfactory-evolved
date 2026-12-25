@@ -126,7 +126,7 @@ public sealed partial class Wagon
                 link.Depot.HandleNewItem(part);
                 if (part.Destroyed || part.Spawned && link.Depot.StoredItems.Contains(part))
                 {
-                    Spend(.25f);
+                    Spend(WagonPower.Delivery);
                     NextTransfer = now + Interval;
                     ReconcileRemoteStock();
                     return true;
@@ -139,7 +139,7 @@ public sealed partial class Wagon
                 }
                 if (returned < quantity)
                 {
-                    Spend(.25f);
+                    Spend(WagonPower.Delivery);
                     NextTransfer = now + Interval;
                     ReconcileRemoteStock();
                     return true;

@@ -277,7 +277,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem, IStorageGroupMe
 
     internal void Receive(int now)
     {
-        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || Energy < .25f) return;
+        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || !Affords(WagonPower.Delivery)) return;
         ReconcileRemoteStock();
         NextTransfer = now + 30;
         if (PreferSend && TrySend(now)) { PreferSend = false; return; }
@@ -324,7 +324,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem, IStorageGroupMe
                     if (!part.Destroyed) GenPlace.TryPlaceThing(part, link.Store.Position, Map, ThingPlaceMode.Near);
                     continue;
                 }
-                Spend(.25f);
+                Spend(WagonPower.Delivery);
                 RecordRemote(entry.Key, Math.Max(0, Count(entry.Key) - previous));
                 NextTransfer = now + Interval;
                 return true;
@@ -339,7 +339,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem, IStorageGroupMe
         if (Network) info += "  ·  " + (Drive ? "RFE_WagonDrive" : "RFE_WagonManual").Translate();
         if (Network) info += "\n" + BatteryLine(Charging);
         if (DroneCapacity > 0) info += "\n" + "RFE_WagonDroneCounts".Translate(DronesDocked, DronesAway, DronesLost);
-        if (!string.IsNullOrEmpty(Status)) info += "\n" + (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate();
+        if (Explanation is { } reason) info += "\n" + reason;
         if (Spawned && Find.Selector.SingleSelectedThing == this) info += "\n" + WagonReach.Legend(Profile);
         return info;
     }

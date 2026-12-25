@@ -25,7 +25,7 @@ internal sealed class WagonDriveCharging(Map map)
             transit.Charging = false;
             if (transit.Vehicle is not { Network: true } wagon || wagon.Faction != Faction.OfPlayer) continue;
             wagon.PowerSource = null;
-            if (outage || wagon.Charge >= WagonPower.Capacity) continue;
+            if (outage || wagon.Charge >= wagon.BatteryCapacity) continue;
             var wire = transit.Wire;
             float left = WagonPower.Watts;
             if (wire.IsValid && map.powerNetGrid.TransmittedPowerNetAt(wire) is { } net)
@@ -38,7 +38,7 @@ internal sealed class WagonDriveCharging(Map map)
         foreach (var wagon in parked)
         {
             wagon.PowerSource = null;
-            if (outage || !wagon.Network || !wagon.Ready || wagon.Charge >= WagonPower.Capacity) continue;
+            if (outage || !wagon.Network || !wagon.Ready || wagon.Charge >= wagon.BatteryCapacity) continue;
             bool empty = !wagon.HasEnergy;
             ChargeFromLinks(wagon, WagonPower.Watts + Math.Min(0, wagon.Socket.PowerOutput));
             if (empty && wagon.PowerSource != null) wagon.Fleet.Request();
@@ -64,7 +64,7 @@ internal sealed class WagonDriveCharging(Map map)
     private float Charge(Wagon wagon, PowerNet net, float limit)
     {
         float taken = Take(net, limit);
-        wagon.Charge = Math.Min(WagonPower.Capacity, wagon.Charge + taken / WagonPower.WattDaysPerUnit);
+        wagon.Charge = Math.Min(wagon.BatteryCapacity, wagon.Charge + taken / WagonPower.WattDaysPerUnit);
         return taken / (CompPower.WattsToWattDaysPerTick * Wagon.ChargeInterval);
     }
 

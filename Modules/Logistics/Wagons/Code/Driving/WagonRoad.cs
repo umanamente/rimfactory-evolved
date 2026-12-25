@@ -486,7 +486,8 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         if (!w.Ready || route.Count == 0 || w.DronesAway > 0 || WagonRoad.Busy(w) || w.Queue.Count > 0 || w.Cargo.Count() > w.Capacity) return false;
         var cost = route.Sum(x => x.Cost) / w.Range;
         if (cost > w.Energy) w.RefuelFromNetwork(Find.TickManager.TicksGame);
-        if (cost > w.Energy) { w.Status = "RFE_WagonFuel"; return false; }
+        w.TripCost = cost;
+        if (cost > w.Energy) { w.Status = w.TooFar ? "RFE_WagonTooFar" : "RFE_WagonFuel"; return false; }
         var end = route[^1].Step.To(route[^1].From);
         if (!WagonRoad.Available(map, w, end, future: true)) return false;
         var fleet = w.Fleet;
@@ -502,6 +503,7 @@ public sealed class WagonTransit : ThingWithComps, IThingHolder
         var cargo = w.Cargo.ToList();
         var cell = w.Position;
         mover.prepaid = cost;
+        w.TripCost = 0;
         mover.prepaidCharge = w.Spend(cost);
         w.Destination = WagonRoad.Root(w, end);
         // Storage that leaves the map scatters the stacks above the limit of a bare cell.

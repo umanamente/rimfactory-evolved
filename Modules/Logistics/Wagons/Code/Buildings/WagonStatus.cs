@@ -33,16 +33,24 @@ public sealed partial class Wagon
                 : TakesPower ? ("StateDrivingCharging", WagonMood.Good) : ("StateDriving", WagonMood.Good)
                 : Servicing ? ("StateFitting", WagonMood.Calm)
                 : Status == "RFE_WagonServiceSpace" ? ("StateNoSpace", WagonMood.Warning)
+                : WaitsForEnergy && TakesPower ? ("StateChargingTrip", WagonMood.Good)
+                : Status == "RFE_WagonTooFar" ? ("StateTooFar", WagonMood.Warning)
                 : !HasEnergy || Status == "RFE_WagonFuel" ? ("StateNoEnergy", WagonMood.Warning)
                 : Status == "RFE_WagonNoRoad" ? ("StateNoRoute", WagonMood.Warning)
                 : Destination.IsValid ? ("StateLeaving", WagonMood.Good)
+                : SavesEnergy ? (TakesPower ? "StateChargingFirst" : "StateLowBattery", TakesPower ? WagonMood.Good : WagonMood.Warning)
                 : TakesPower ? ("StateCharging", WagonMood.Good) : ("StateParked", WagonMood.Calm);
             return (("RFE_Wagon" + key).Translate(), mood);
         }
     }
     /// <summary>The longer explanation, if there is one.</summary>
-    internal string StateDetails => Trip is { } trip ? trip.GetInspectString() :
-        Status.NullOrEmpty() ? null : (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate();
+    internal string StateDetails => Trip is { } trip ? trip.GetInspectString() : Explanation;
+    internal string Explanation =>
+        WaitsForEnergy ? Network && TakesPower && TripCharge <= 1
+            ? "RFE_WagonWaitCharge".Translate((Mathf.Ceil(TripCharge * 100) / 100).ToStringPercent("F0"), (Mathf.Floor(Charge / BatteryCapacity * 100) / 100).ToStringPercent("F0"))
+            : (Network ? "RFE_WagonWaitEnergy" : "RFE_WagonWaitFuel").Translate()
+        : !Status.NullOrEmpty() ? (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate()
+        : SavesEnergy ? "RFE_WagonSaves".Translate(WagonPower.RoadShare.ToStringPercent("F0")) : null;
 
     internal void SetAutomatic(bool value)
     {

@@ -140,7 +140,7 @@ internal sealed class WagonTurntable : IDisposable
         float cell = Mathf.Min(plate.z / (2.44f * form.z), size.y / (2.1f * form.z));
         float width = size.x / cell, height = size.y / cell;
         var shift = new Vector2((size.x / 2 - plate.x) / cell, (plate.y - size.y / 2) / cell);
-        float share = wagon.Network ? wagon.Charge / WagonPower.Capacity : wagon.Tank.FuelPercentOfMax;
+        float share = wagon.Network ? wagon.Charge / wagon.BatteryCapacity : wagon.Tank.FuelPercentOfMax;
         stage.SetVector("_Frame", new Vector4(width, height, shift.y, 1 / cell));
         stage.SetVector("_Plate", new Vector4(form.z, angle * Mathf.Deg2Rad, share, charging ? 1 : 0));
         stage.SetVector("_Body", new Vector4(form.x, form.y, Time.realtimeSinceStartup % 1000, 0));

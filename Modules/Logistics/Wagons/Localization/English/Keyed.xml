@@ -508,4 +508,40 @@
   <RFE_WagonChoose>Choose</RFE_WagonChoose>
   <!-- Translators: Button that moves extra cargo out. -->
   <RFE_WagonRelease>Release</RFE_WagonRelease>
+  <!-- Translators: Under the upgrades of one wagon. How many upgrade levels it already has. -->
+  <RFE_WagonSumInstalled>Installed: {0}</RFE_WagonSumInstalled>
+  <!-- Translators: Under the upgrades of one wagon. How many upgrade levels wait in the queue. -->
+  <RFE_WagonSumQueued>In the queue: {0}</RFE_WagonSumQueued>
+  <!-- Translators: Under the upgrades of one wagon. How many upgrade levels it can still get. -->
+  <RFE_WagonSumLeft>Left: {0}</RFE_WagonSumLeft>
+  <!-- Translators: Under the upgrades of one wagon. How many upgrade levels there are. -->
+  <RFE_WagonSumAll>Total: {0}</RFE_WagonSumAll>
+  <!-- Translators: State of a parked wagon. It charges, and deliveries and drones wait until there is enough energy for driving too. -->
+  <RFE_WagonStateChargingFirst>Charging, deliveries wait</RFE_WagonStateChargingFirst>
+  <!-- Translators: State of a parked wagon without power. Deliveries and drones wait, the rest of the energy is for driving. A warning. -->
+  <RFE_WagonStateLowBattery>Low battery, deliveries wait</RFE_WagonStateLowBattery>
+  <!-- Translators: Name of an upgrade. A bigger battery for a wagon. -->
+  <RFE_WagonModuleBattery>Battery</RFE_WagonModuleBattery>
+  <!-- Translators: Battery. The value after it is an amount of energy. -->
+  <RFE_WagonWhatBattery>Battery capacity</RFE_WagonWhatBattery>
+  <!-- Translators: An amount of energy, in the watt-days of the game. -->
+  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <!-- Translators: State of a parked wagon. The player has sent it somewhere, and it leaves when it has enough energy. -->
+  <RFE_WagonStateChargingTrip>Charging for the trip</RFE_WagonStateChargingTrip>
+  <!-- Translators: State of a parked wagon. A full battery and a full tank are not enough for the trip. A warning. -->
+  <RFE_WagonStateTooFar>Too far</RFE_WagonStateTooFar>
+  <!-- Translators: A full battery and a full tank are not enough for the trip. -->
+  <RFE_WagonTooFar>A full battery and a full tank are not enough for this trip</RFE_WagonTooFar>
+  <!-- Translators: Why a parked wagon does not leave yet. Both numbers are percentages of the battery, the first is what the trip needs. -->
+  <RFE_WagonWaitCharge>It will leave at {0} charge. Now it has {1}.</RFE_WagonWaitCharge>
+  <!-- Translators: Why a parked wagon does not leave. -->
+  <RFE_WagonWaitEnergy>Not enough energy for the trip. Bring it chemfuel, or build a power conduit next to it.</RFE_WagonWaitEnergy>
+  <!-- Translators: Why a parked wagon without a battery does not leave. -->
+  <RFE_WagonWaitFuel>Not enough chemfuel for the trip. It will leave when colonists refuel it.</RFE_WagonWaitFuel>
+  <!-- Translators: Why a parked wagon does not take materials or send drones. The number is a percentage of the battery. -->
+  <RFE_WagonSaves>Deliveries and drones wait until the battery is above {0}. The rest is for driving.</RFE_WagonSaves>
+  <!-- Translators: Message on the screen after the player has sent a wagon somewhere. {0} is the name of the wagon. -->
+  <RFE_WagonWillLeave>{0} will leave as soon as it has enough energy.</RFE_WagonWillLeave>
+  <!-- Translators: Message on the screen after the player has sent a wagon somewhere. {0} is the name of the wagon, {1} is a sentence with the reason. -->
+  <RFE_WagonCannotLeave>{0} cannot leave. {1}.</RFE_WagonCannotLeave>
 </LanguageData>

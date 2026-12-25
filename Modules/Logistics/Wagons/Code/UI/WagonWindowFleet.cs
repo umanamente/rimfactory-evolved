@@ -52,9 +52,9 @@ internal sealed partial class WagonWindow
             var (state, mood) = w.State;
             Label(new Rect(row.x + 112, row.center.y - 23, bars - row.x - 120, 24), w.Title, Paper);
             Label(new Rect(row.x + 112, row.center.y + 1, bars - row.x - 120, 20), state, mood == WagonMood.Warning ? Amber : Soft, font: GameFont.Tiny);
-            if (w.Network) Bar(new Rect(bars, row.center.y - 11, 70, 7), w.Charge / WagonPower.Capacity, Volt);
+            if (w.Network) Bar(new Rect(bars, row.center.y - 11, 70, 7), w.Charge / w.BatteryCapacity, Volt);
             Bar(new Rect(bars, row.center.y + (w.Network ? 4 : -3), 70, 7), w.Tank.FuelPercentOfMax, Fuel);
-            TooltipHandler.TipRegion(new Rect(bars, row.y, 70, row.height), () => (w.Network ? T("Share", T("BatteryName"), (w.Charge / WagonPower.Capacity).ToStringPercent("F0")) + "\n" : "") +
+            TooltipHandler.TipRegion(new Rect(bars, row.y, 70, row.height), () => (w.Network ? T("Share", T("BatteryName"), (w.Charge / w.BatteryCapacity).ToStringPercent("F0")) + "\n" : "") +
                 T("Share", T("FuelName"), w.Tank.FuelPercentOfMax.ToStringPercent("F0")), 681500 + i);
             if (w.Network)
             {

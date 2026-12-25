@@ -85,7 +85,7 @@
   <RFE_WagonDroneDocked>На борту</RFE_WagonDroneDocked>
   <RFE_WagonReplaceDrone>Заменить дрон</RFE_WagonReplaceDrone>
   <RFE_WagonDroneModuleNeeded>Поместите незарезервированный модуль дрона в кузов для замены.</RFE_WagonDroneModuleNeeded>
-  <RFE_WagonModuleNetworkRefuel>Заправляться из сети</RFE_WagonModuleNetworkRefuel>
+  <RFE_WagonModuleNetworkRefuel>Заправка из сети</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonSupplyOnly>Архив только выдаёт предметы и ничего не принимает обратно.</RFE_WagonSupplyOnly>
   <RFE_WagonWindow>Строительные вагончики</RFE_WagonWindow>
   <RFE_WagonOpen>Окно вагончика</RFE_WagonOpen>
@@ -232,4 +232,22 @@
   <RFE_WagonLinkStorage>Подключить хранилище</RFE_WagonLinkStorage>
   <RFE_WagonChoose>Выбрать</RFE_WagonChoose>
   <RFE_WagonRelease>Освободить</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>Поставлено: {0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>В очереди: {0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>Осталось: {0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>Всего: {0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>Заряжается, доставка ждёт</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>Мало заряда, доставка ждёт</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>Аккумулятор</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>Ёмкость аккумулятора</RFE_WagonWhatBattery>
+  <RFE_WagonWattDays>{0} Вт·д</RFE_WagonWattDays>
+  <RFE_WagonStateChargingTrip>Заряжается для поездки</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>Слишком далеко</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>Для этой поездки не хватит полного аккумулятора и полного бака</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>Поедет, когда зарядится до {0}. Сейчас {1}.</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>Для поездки не хватает энергии. Принесите химтопливо или проведите рядом провод.</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>Для поездки не хватает химтоплива. Поедет, когда его заправят.</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>Доставка и дроны ждут, пока заряд не станет выше {0}. Остальное нужно для дороги.</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0} поедет, как только хватит энергии.</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0} не может поехать. {1}.</RFE_WagonCannotLeave>
 </LanguageData>

@@ -8,8 +8,8 @@ namespace ProjectRimFactory.Wagons;
 // The upgrades of one wagon and their queue.
 internal sealed partial class WagonWindow
 {
-    private static readonly Module[] networkModules = [Module.Hold, Module.Engine, Module.Steering, Module.Jacks, Module.Tank, Module.Clearing,
-        Module.Receiver, Module.Controller, Module.Gateway, Module.NetworkRefuel, Module.PowerLink, Module.DroneBay];
+    private static readonly Module[] networkModules = [Module.Hold, Module.Engine, Module.Steering, Module.Jacks, Module.Battery, Module.Tank,
+        Module.PowerLink, Module.NetworkRefuel, Module.Receiver, Module.Controller, Module.Gateway, Module.Clearing, Module.DroneBay];
     private static readonly Module[] simpleModules = [Module.Hold, Module.Engine, Module.Steering, Module.Jacks, Module.Tank, Module.Tyres, Module.Clearing, Module.DroneBay];
 
     private static string Effect(Module m, int level, bool network) => m switch
@@ -19,6 +19,7 @@ internal sealed partial class WagonWindow
         Module.Jacks => T("Seconds", (Gain.Setup(level) / 60f).ToString("0.0")),
         Module.Tank => Gain.Range(level).ToString(),
         Module.Receiver => T("Seconds", (Gain.Interval(level) / 60f).ToString("0.0#")),
+        Module.Battery => T("WattDays", (Gain.Battery(level) * WagonPower.WattDaysPerUnit).ToString("N0")),
         Module.Controller => Gain.Links(level).ToString(),
         Module.Steering => T("Turn" + level),
         Module.DroneBay when level > 0 => T("DronesAt", level, Gain.DroneRadius(level)),
@@ -27,26 +28,71 @@ internal sealed partial class WagonWindow
 
     private void UpgradePane(Rect area, Wagon w)
     {
-        const float dock = 100, gap = 8;
+        const float dock = 100, gap = 8, sum = 40;
         var modules = w.Network ? networkModules : simpleModules;
-        float width = (area.width - 3 * gap) / 4, height = Mathf.Min(98, (area.height - dock - 3 * gap) / 3);
+        int rows = (modules.Length + 3) / 4;
+        float width = (area.width - 3 * gap) / 4, height = Mathf.Min(98, (area.height - dock - sum - rows * gap) / rows);
         for (int i = 0; i < modules.Length; i++)
             ModuleCard(new Rect(area.x + i % 4 * (width + gap), area.y + i / 4 * (height + gap), width, height), modules[i], w);
+        Totals(new Rect(area.x, area.y + rows * (height + gap), area.width, sum - gap), modules, w);
         Dock(new Rect(area.x, area.yMax - dock, area.width, dock), w);
+    }
+
+    private static void Level(Rect rect, bool installed, bool queued) =>
+        Box(rect, installed ? Mint : queued ? Amber : Ink, installed || queued ? null : Tone(0x5B717C), 2);
+
+    // How much of the wagon is finished, over all upgrades.
+    private static void Totals(Rect area, Module[] modules, Wagon w)
+    {
+        int all = modules.Sum(m => Price.Limit(m, w.Network)), queued = w.Queue.Count, installed = w.Installed.Count, left = Mathf.Max(0, all - installed - queued);
+        float x = area.x;
+        foreach (var (key, count) in new[] { ("SumInstalled", installed), ("SumQueued", queued), ("SumLeft", left) })
+        {
+            Level(new Rect(x, area.y + 6, 10, 10), key == "SumInstalled", key == "SumQueued");
+            string text = T(key, count);
+            Label(new Rect(x + 16, area.y, Width(text) + 4, 22), text, Soft);
+            x += Width(text) + 38;
+        }
+        string total = T("SumAll", all);
+        if (x + Width(total) < area.xMax) Label(new Rect(x, area.y, area.xMax - x, 22), total, Soft, TextAnchor.MiddleRight);
+        var bar = new Rect(area.x, area.y + 24, area.width, 6);
+        Box(bar, Ink, null, 2);
+        float share = bar.width / Mathf.Max(1, all);
+        if (installed > 0) Box(new Rect(bar.x, bar.y, Mathf.Min(installed, all) * share, bar.height), Mint, null, 2);
+        if (queued > 0) Box(new Rect(bar.x + installed * share, bar.y, Mathf.Min(queued, all - installed) * share, bar.height), Amber, null, 2);
     }
 
     private void ModuleCard(Rect rect, Module m, Wagon w)
     {
         bool chosen = m == module;
         Box(rect, chosen ? Tone(0x33301F) : Mouse.IsOver(rect) ? Tone(0x1F3039) : Card, chosen ? Amber : null, 4, 2);
-        float icon = Mathf.Min(42, rect.height - 46);
-        float y = rect.y + (rect.height - icon - 38) / 2;
-        GUI.DrawTexture(new Rect(rect.center.x - icon / 2, y, icon, icon), WagonTextures.Of(m), ScaleMode.ScaleToFit);
-        Label(new Rect(rect.x + 4, y + icon + 1, rect.width - 8, 24), T("Module" + m), Paper, TextAnchor.MiddleCenter);
-        // One dot for every level.
+        const float cell = 25, step = 29;
         int limit = Price.Limit(m, w.Network), level = w.Level(m), queued = w.Queue.Count(q => q == m);
+        float cells = limit * step - step + cell, x = rect.center.x - cells / 2, y;
+        // On a low screen the picture stands beside the cells.
+        if (rect.height < 84)
+        {
+            float line = rect.height - 30;
+            y = rect.y + 25 + (line - 21) / 2;
+            x = Mathf.Min(rect.center.x - (cells + line + 8) / 2 + line + 8, rect.xMax - cells - 4);
+            GUI.DrawTexture(new Rect(x - line - 8, rect.y + 25, line, line), WagonTextures.Of(m), ScaleMode.ScaleToFit);
+            Label(new Rect(rect.x + 4, rect.y + 2, rect.width - 8, 22), T("Module" + m), Paper, TextAnchor.MiddleCenter);
+        }
+        else
+        {
+            float icon = Mathf.Min(40, rect.height - 52), top = rect.y + (rect.height - icon - 48) / 2;
+            y = top + icon + 26;
+            GUI.DrawTexture(new Rect(rect.center.x - icon / 2, top, icon, icon), WagonTextures.Of(m), ScaleMode.ScaleToFit);
+            Label(new Rect(rect.x + 4, top + icon + 1, rect.width - 8, 24), T("Module" + m), Paper, TextAnchor.MiddleCenter);
+        }
+        // One cell for every level. An installed level has a check mark instead of its number.
         for (int i = 0; i < limit; i++)
-            Box(new Rect(rect.center.x - limit * 5 + 2 + i * 10, y + icon + 29, 6, 6), i < level ? Mint : i < level + queued ? Amber : Tone(0x50636D), null, 3);
+        {
+            var box = new Rect(x + i * step, y, cell, 21).Rounded();
+            Level(box, i < level, i < level + queued);
+            if (i < level) Mark(WagonTextures.Check, box.center, 17, Ink);
+            else Label(box, (i + 1).ToString(), i < level + queued ? Ink : Soft, TextAnchor.MiddleCenter);
+        }
         TooltipHandler.TipRegion(rect, () => T("Module" + m) + "\n" + T("LevelOf", level, limit) +
             (queued > 0 ? "\n" + T("InQueue", queued) : ""), 681240 + (int)m);
         if (Press(rect)) module = m;

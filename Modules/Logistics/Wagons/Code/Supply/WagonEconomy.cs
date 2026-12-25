@@ -2,7 +2,7 @@ using System;
 
 namespace ProjectRimFactory.Wagons;
 
-internal enum Module { Hold, Engine, Jacks, Tank, Tyres, Receiver, Controller, Steering, Clearing, Gateway, DroneBay, NetworkRefuel, PowerLink }
+internal enum Module { Hold, Engine, Jacks, Tank, Tyres, Receiver, Controller, Steering, Clearing, Gateway, DroneBay, NetworkRefuel, PowerLink, Battery }
 
 // What a level of a module gives. The wagon and its window read the same numbers.
 internal static class Gain
@@ -12,6 +12,8 @@ internal static class Gain
     internal static int Setup(int level) => 180 - 30 * level;
     internal static int Range(int level) => level switch { 0 => 30, 1 => 36, 2 => 41, _ => 45 };
     internal static int Interval(int level) => 180 - 15 * level - (level > 0 ? 15 : 0);
+    // In units of energy, like the tank.
+    internal static int Battery(int level) => level switch { 0 => 20, 1 => 30, 2 => 45, _ => 60 };
     internal static int Links(int level) => 3 + level;
     internal static int DroneRadius(int level) => level == 0 ? 0 : 6 + level * 6;
 }
@@ -33,7 +35,7 @@ internal readonly record struct Price(int Steel, int Silver, int Parts, int Plas
         Module.Hold => new(10000, 20000, 24, 250, 3, 50),
         Module.Engine or Module.Steering => new(8000, 16000, 24, 200, 3, 50),
         Module.Jacks or Module.Tyres => new(6000, type == Module.Tyres ? 10000 : 12000, 16, 150, 2, 25),
-        Module.Tank => new(5000, 12000, 16, 125, 2, 25),
+        Module.Tank or Module.Battery => new(5000, 12000, 16, 125, 2, 25),
         Module.Receiver => new(10000, 25000, 32, 250, 4, 75),
         Module.Controller => new(6000, 18000, 24, 200, 3, 50),
         Module.Clearing or Module.NetworkRefuel or Module.PowerLink => new(8000, 18000, 24, 200, 3, 50),
@@ -51,6 +53,7 @@ internal readonly record struct Price(int Steel, int Silver, int Parts, int Plas
         Module.Clearing => 1,
         Module.Gateway or Module.NetworkRefuel or Module.PowerLink => network ? 1 : 0,
         Module.DroneBay => 3,
+        Module.Battery => network ? 3 : 0,
         _ => 3
     };
 }
