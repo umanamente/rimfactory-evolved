@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Atenție -->
+<!-- English text 6238207ae745. Warning: Atenție -->
 *Tradus din engleză. Dacă ceva nu este clar, consultă [versiunea în engleză](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,13 +21,13 @@ Un braț de transfer (transfer arm) poate completa stocul din locul unde depune 
 Trageți o bandă printr-un perete sau pe sub o mașină ori o altă bandă, până la o celulă liberă. Jocul planifică banda în perete sau tunelul. Săpați mai întâi roca naturală și conectați la curent linia de după tunel. [Demo interactiv](https://umanamente.github.io/rfe/guide/belts/) · [Din culise](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Depozitul așteaptă să alegeți**\
-Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă acum până când acesta se golește. Țineți cursorul pe semnul de pauză de deasupra lui și alegeți dacă așteptați, descărcați obiectele în jurul lui sau le distrugeți. [Citește mai mult](https://umanamente.github.io/rfe/devices/storage/)
+Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă acum până când acesta se golește. Țineți cursorul pe semnul de pauză de deasupra lui și alegeți dacă așteptați, descărcați obiectele în jurul lui sau le distrugeți. [Citește mai mult](https://umanamente.github.io/rfe/devices/storage/) · [Din culise](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Alte noutăți
 
 - **Depozitul digital frigorific** (refrigerated digital storage unit) și portul I/O frigorific (fridge I/O port) nu mai au nevoie de un mod pentru frigidere ca să își răcească obiectele. [Citește mai mult](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
-- **Benzile** pot strânge o cantitate aleasă sau o stivă plină cu „Batch”. Implicit, o stivă incompletă pleacă după 10 secunde fără obiecte noi.
+- **Benzile** pot strânge, cu „Batch”, o cantitate aleasă sau o stivă plină. Implicit, o stivă incompletă pleacă după 10 secunde fără obiecte noi.
 
 - **Abatoarele** (slaughterhouse) arată câte animale aveți și pot respecta limitele de sacrificare automată ale coloniei. Opțiunea se alege în „Slaughter”. [Demo interactiv](https://umanamente.github.io/rfe/guide/slaughter/)
 
@@ -43,9 +43,9 @@ Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă 
 
 - **Navele gravitaționale** își păstrează depozitele și încărcătura când salvați în zbor, încărcați jocul și aterizați.
 
-- **Coloniștii** nu mai rămân flămânzi din cauză că mâncarea lor așteaptă la un port I/O avansat (advanced I/O port) la care nu pot ajunge.
+- **Coloniștii** nu mai rămân flămânzi din cauză că mâncarea lor așteaptă la un port I/O avansat (advanced I/O port) la care nu pot ajunge. [Din culise](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Porturile** își păstrează legăturile cât timp depozitul lor se află pe altă hartă.
+- **Porturile** își păstrează legăturile cât timp depozitul lor se află pe altă hartă. [Din culise](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Sarcinile** pot folosi un depozit închis între pereți printr-un port I/O avansat când este activată opțiunea „Toggle the Advanced IO CanReach Patch”. Implicit, aceasta este dezactivată.
 
@@ -57,7 +57,9 @@ Când deconstruiți, împachetați sau mutați un depozit, acțiunea așteaptă 
 
 - **Porturile de ieșire** scot acum dintr-un depozit digital și clădirile împachetate.
 
-- **Depozitele de arhivă mari** încetinesc mai puțin jocul. Acesta nu mai verifică tot timpul fiecare stivă.
+- **Dronele** lucrează din nou după ce eliminați un mod care le dăduse de lucru. Își păstrează încărcătura.
+
+- **Depozitele de arhivă mari** încetinesc mai puțin jocul. Acesta nu mai verifică tot timpul fiecare stivă. [Din culise](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Bine de știut
 

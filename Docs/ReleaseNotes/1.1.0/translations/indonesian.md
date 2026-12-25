@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Peringatan -->
+<!-- English text 6238207ae745. Warning: Peringatan -->
 *Diterjemahkan dari bahasa Inggris. Jika ada yang kurang jelas, lihat [versi bahasa Inggris](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -18,10 +18,10 @@ Lengan pemindah (transfer arm) bisa mengisi ulang tempat output-nya sampai jumla
 
 **Konveyor melewati rintangan**\
 ![Konveyor melewati rintangan](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
-Tarik jalur konveyor (conveyor belt) menembus dinding atau lewat di bawah mesin dan konveyor lain, sampai ke petak kosong. Game akan merencanakan konveyor dinding atau terowongannya. Kalau ada batu alam, tambang dulu. Jalur setelah terowongan perlu disambungkan ke listrik. [Demo interaktif](https://umanamente.github.io/rfe/guide/belts/) · [Di balik layar](https://umanamente.github.io/rfe/decisions/drawing-belts/)
+Tarik jalur konveyor (conveyor belt) menembus dinding atau lewat di bawah mesin maupun konveyor lain, sampai ke petak kosong. Game akan merencanakan konveyor dinding atau terowongannya. Kalau ada batu alam, tambang dulu. Jalur setelah terowongan perlu disambungkan ke listrik. [Demo interaktif](https://umanamente.github.io/rfe/guide/belts/) · [Di balik layar](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Gudang menunggu pilihanmu**\
-Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menunggu sampai gudang itu kosong. Arahkan kursor ke tanda jeda di atasnya, lalu pilih: tunggu, keluarkan isinya ke sekitar gudang, atau hancurkan isinya. [Selengkapnya](https://umanamente.github.io/rfe/devices/storage/)
+Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menunggu sampai gudang itu kosong. Arahkan kursor ke tanda jeda di atasnya, lalu pilih: tunggu, keluarkan isinya ke sekitar gudang, atau hancurkan isinya. [Selengkapnya](https://umanamente.github.io/rfe/devices/storage/) · [Di balik layar](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Hal baru lainnya
 
@@ -43,9 +43,9 @@ Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menungg
 
 - **Gravship** tidak lagi kehilangan gudang dan muatannya kalau kamu menyimpan game saat terbang, memuatnya lagi, lalu mendarat.
 
-- **Kolonis** tidak lagi kelaparan karena makanannya menunggu di port I/O canggih (advanced I/O port) yang tidak bisa mereka jangkau.
+- **Kolonis** tidak lagi kelaparan karena makanannya menunggu di port I/O canggih (advanced I/O port) yang tidak bisa mereka jangkau. [Di balik layar](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Port** tetap tersambung ke gudangnya selama gudang itu berada di map lain.
+- **Port** tetap tersambung ke gudangnya selama gudang itu berada di map lain. [Di balik layar](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Bill** bisa memakai gudang yang terhalang dinding lewat port I/O canggih kalau “Toggle the Advanced IO CanReach Patch” aktif. Secara default, opsi ini nonaktif.
 
@@ -57,7 +57,9 @@ Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menungg
 
 - **Port output** kini bisa mengeluarkan bangunan yang sudah dikemas dari gudang digital.
 
-- **Gudang arsip yang besar** tidak lagi memperlambat game separah dulu. Game tidak lagi terus-menerus memeriksa setiap stack.
+- **Drone** kini bisa bekerja lagi setelah kamu menghapus mod yang tadinya memberinya tugas. Barang bawaannya tidak hilang.
+
+- **Gudang arsip yang besar** tidak lagi memperlambat game separah dulu. Game tidak lagi terus-menerus memeriksa setiap stack. [Di balik layar](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Perlu diketahui
 

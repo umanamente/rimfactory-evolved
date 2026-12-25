@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: 警告 -->
+<!-- English text 6238207ae745. Warning: 警告 -->
 *本文由英文翻译而来。如有不清楚的地方，请查看[英文版](https://umanamente.github.io/rfe/releases/1.1.0/)。*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ RimFactory Evolved 1.1.0
 拖动铺设传送带时，可以直接穿过墙壁，也可以从机器或其他传送带下方穿过，拖到空格子就行。游戏会自动规划壁内传送带或地下传送带。天然岩石要先挖开，地下传送带后面的线路要接上电力。 [互动演示](https://umanamente.github.io/rfe/guide/belts/) · [幕后故事](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **存储单元等你决定**\
-拆除、打包或移动存储单元时，现在会等到它清空再进行。把鼠标移到它上方的暂停标志上，可以选择继续等待、把物品卸到周围，或者销毁物品。 [查看详情](https://umanamente.github.io/rfe/devices/storage/)
+拆除、打包或移动存储单元时，现在会等到它清空再进行。把鼠标移到它上方的暂停标志上，可以选择继续等待、把物品卸到周围，或者销毁物品。 [查看详情](https://umanamente.github.io/rfe/devices/storage/) · [幕后故事](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### 其他新增
 
@@ -43,9 +43,9 @@ RimFactory Evolved 1.1.0
 
 - **逆重飞船**飞行途中存档，读档后再降落，船上的存储单元和货物现在都会保留。
 
-- **殖民者**不会再因为餐食放在自己到不了的高级 I/O 端口而挨饿。
+- **殖民者**不会再因为餐食放在自己到不了的高级 I/O 端口而挨饿。 [幕后故事](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **端口**所连的存储单元在其他地图上时，连接也会保留。
+- **端口**所连的存储单元在其他地图上时，连接也会保留。 [幕后故事](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **清单**现在可以通过高级 I/O 端口使用被墙封住的存储单元。这需要开启“高级 I/O 端口的可达性补丁”，该选项默认关闭。
 
@@ -57,7 +57,9 @@ RimFactory Evolved 1.1.0
 
 - **输出端口**现在可以送出数字存储单元里已打包的建筑。
 
-- **存放大量物品的归档存储单元**对游戏速度的影响变小了。游戏不会再一直检查每一堆物品。
+- **无人机**领了某个模组的工作后，就算你移除这个模组，它们现在也能重新开始工作，携带的物品也会保留。
+
+- **存放大量物品的归档存储单元**对游戏速度的影响变小了。游戏不会再一直检查每一堆物品。 [幕后故事](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### 小提示
 

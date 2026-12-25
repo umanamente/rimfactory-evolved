@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: 注意 -->
+<!-- English text 6238207ae745. Warning: 注意 -->
 *英語から翻訳した文章です。わかりにくい箇所があれば、[英語版](https://umanamente.github.io/rfe/releases/1.1.0/)をご覧ください。*
 
 RimFactory Evolved 1.1.0
@@ -18,10 +18,10 @@ RimFactory Evolved 1.1.0
 
 **障害物を越えるベルト**\
 ![障害物を越えるベルト](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
-壁の中や、機械や別のベルトの下を通して、空いているマスまでベルトをドラッグできます。壁内ベルト（wall belt）や地下ベルト（underground belt）は自動で計画されます。天然の岩は先に採掘してください。地下ベルトの先に続くラインは、電力につないでください。 [インタラクティブデモ](https://umanamente.github.io/rfe/guide/belts/) · [開発の裏側](https://umanamente.github.io/rfe/decisions/drawing-belts/)
+壁の中を通したり、機械や別のベルトの下をくぐらせたりして、空いているマスまでベルトをドラッグできます。壁内ベルト（wall belt）や地下ベルト（underground belt）は自動で計画されます。天然の岩は先に採掘してください。地下ベルトの先に続くラインは、電力につないでください。 [インタラクティブデモ](https://umanamente.github.io/rfe/guide/belts/) · [開発の裏側](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **選択を待つ倉庫**\
-倉庫の解体、梱包、移動は、倉庫が空になるまで待つようになりました。倉庫の上に出る一時停止マークにカーソルを合わせると、そのまま待つか、中身を周囲に出すか、破棄するかを選べます。 [続きを読む](https://umanamente.github.io/rfe/devices/storage/)
+倉庫の解体、梱包、移動は、倉庫が空になるまで待つようになりました。倉庫の上に出る一時停止マークにカーソルを合わせると、そのまま待つか、中身を周囲に出すか、破棄するかを選べます。 [続きを読む](https://umanamente.github.io/rfe/devices/storage/) · [開発の裏側](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### その他の新要素
 
@@ -43,9 +43,9 @@ RimFactory Evolved 1.1.0
 
 - **グラヴシップ**の飛行中にセーブし、そのデータをロードして着陸しても、倉庫と積荷が失われなくなりました。
 
-- **入植者**が、たどり着けない高性能入出力ポート（advanced I/O port）に食事が置かれたせいで、空腹のままになることがなくなりました。
+- **入植者**が、たどり着けない高性能入出力ポート（advanced I/O port）に食事が置かれたせいで、空腹のままになることがなくなりました。 [開発の裏側](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **ポート**のリンクが、接続先の倉庫が別のマップにある間も維持されるようになりました。
+- **ポート**のリンクは、接続先の倉庫が別のマップにある間も維持されるようになりました。 [開発の裏側](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **加工**では、「Toggle the Advanced IO CanReach Patch」をオンにすると、壁で隔てられた倉庫の中身も高性能入出力ポート経由で使えます。初期設定ではオフです。
 
@@ -53,11 +53,13 @@ RimFactory Evolved 1.1.0
 
 - **アーカイブ倉庫**は、電力があるときだけ搬入と取引ができるようになりました。搬入には、空き容量があり、入植者がたどり着けることも必要です。
 
-- **シルバー**が電力の通った倉庫にあるとき、サービスの支払いに使われるようになりました。
+- **シルバー**は、電力の通った倉庫にある分もサービスの支払いに使われるようになりました。
 
 - **出力ポート**から、デジタル倉庫（digital storage unit）にある梱包済みの建物を取り出せるようになりました。
 
-- **大きなアーカイブ倉庫**があっても、ゲームが重くなりにくくなりました。すべてのスタックを常にチェックすることはなくなりました。
+- **ドローン**は、作業を割り当てていたMODを外した後も、また働けるようになりました。運んでいるアイテムは、そのまま持ち続けます。
+
+- **大きなアーカイブ倉庫**があっても、ゲームが重くなりにくくなりました。すべてのスタックを常にチェックすることはなくなりました。 [開発の裏側](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### 知っておきたいこと
 

@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Uwaga -->
+<!-- English text 6238207ae745. Warning: Uwaga -->
 *Przetłumaczono z angielskiego. Jeśli coś jest niejasne, zajrzyj do [wersji angielskiej](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -14,20 +14,20 @@ Ramiona mogą utrzymywać zapas przy maszynie, a taśmociągi da się poprowadzi
 
 **Zapas przy maszynie**\
 ![Zapas przy maszynie](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
-Ramię przeładunkowe (transfer arm) może uzupełniać zapas w miejscu, w którym odkłada przedmioty. Gdy każdego jest tyle, ile wybierzesz, ramię się zatrzymuje. Na przykład utrzymuje przy maszynie 20 sztuk składnika. W oknie „Arm settings” wybierz „Keep stocked” albo „Batches”, jeśli ramię ma przenosić wybraną liczbę sztuk naraz. [Interaktywne demo](https://umanamente.github.io/rfe/guide/pullers/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
+Ramię przeładunkowe (transfer arm) może uzupełniać zapas w miejscu, w którym odkłada przedmioty. Gdy każdego jest tyle, ile wybierzesz, ramię się zatrzymuje. Na przykład utrzymuje przy maszynie 20 sztuk składnika. W oknie „Arm settings” wybierz „Keep stocked”. Jeśli ramię ma przenosić wybraną liczbę sztuk naraz, wybierz „Batches”. [Interaktywne demo](https://umanamente.github.io/rfe/guide/pullers/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Taśmociągi mimo przeszkód**\
 ![Taśmociągi mimo przeszkód](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
 Przeciągnij taśmociąg (conveyor belt) przez ścianę albo pod maszyną lub innym taśmociągiem aż do wolnego pola. Gra sama zaplanuje taśmociąg w ścianie lub tunel. Naturalną skałę trzeba najpierw wykopać, a linię za tunelem podłączyć do prądu. [Interaktywne demo](https://umanamente.github.io/rfe/guide/belts/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Magazyn czeka na twoją decyzję**\
-Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wtedy, gdy jest pusty. Najedź kursorem na znak pauzy nad magazynem i zdecyduj, czy chcesz poczekać, wyładować przedmioty obok niego, czy je zniszczyć. [Czytaj więcej](https://umanamente.github.io/rfe/devices/storage/)
+Rozbiórka, pakowanie i przenoszenie magazynu czekają teraz, aż będzie pusty. Najedź kursorem na znak pauzy nad magazynem i zdecyduj, czy chcesz poczekać, wyładować przedmioty obok niego, czy je zniszczyć. [Czytaj więcej](https://umanamente.github.io/rfe/devices/storage/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Inne nowości
 
 - **Chłodzony magazyn cyfrowy** (refrigerated digital storage unit) i chłodzony port we/wy (fridge I/O port) chłodzą teraz przedmioty bez moda na lodówki. [Czytaj więcej](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
-- **Taśmociągi** mogą zbierać wybraną liczbę sztuk albo pełny stos. Ustawisz to przyciskiem „Batch”. Domyślnie niepełny stos rusza dalej po 10 sekundach bez nowych przedmiotów.
+- **Taśmociągi** mogą zbierać wybraną liczbę sztuk albo pełny stos. Ustawisz to przyciskiem „Batch”. Niepełny stos domyślnie rusza dalej po 10 sekundach bez nowych przedmiotów.
 
 - **Rzeźnie** (slaughterhouse) pokazują, ile masz zwierząt, i mogą trzymać się limitów automatycznego uboju w kolonii. Wybierzesz to na karcie „Slaughter”. [Interaktywne demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
@@ -43,9 +43,9 @@ Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wted
 
 - **Grawstatki** zachowują magazyny i ładunek, gdy zapiszesz grę w locie, wczytasz ją i wylądujesz.
 
-- **Koloniści** nie chodzą już głodni przez to, że ich posiłek czeka przy zaawansowanym porcie we/wy (advanced I/O port), do którego nie mogą dojść.
+- **Koloniści** nie chodzą już głodni przez to, że ich posiłek czeka przy zaawansowanym porcie we/wy (advanced I/O port), do którego nie mogą dojść. [Kulisy powstania](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Porty** nie tracą połączenia z magazynem, gdy ten jest na innej mapie.
+- **Porty** nie tracą połączenia z magazynem, gdy ten jest na innej mapie. [Kulisy powstania](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Zlecenia** mogą przez zaawansowany port we/wy korzystać z magazynu odciętego ścianami, gdy opcja „Toggle the Advanced IO CanReach Patch” jest włączona. Domyślnie jest wyłączona.
 
@@ -57,12 +57,14 @@ Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wted
 
 - **Porty wyjściowe** wydają teraz spakowane budynki z magazynu cyfrowego (digital storage unit).
 
-- **Duże magazyny archiwalne** mniej spowalniają grę, bo nie sprawdza ona już bez przerwy każdego stosu.
+- **Drony** nie przestają już działać po usunięciu moda, z którego pochodziło ich zadanie. Zachowują to, co niosą.
+
+- **Duże magazyny archiwalne** mniej spowalniają rozgrywkę, bo gra nie sprawdza już bez przerwy każdego stosu. [Kulisy powstania](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Warto wiedzieć
 
 - **Ramiona i maszyny z limitem**, ale bez wybranej strefy, mogą zatrzymać się wcześniej, bo do limitu wliczają się teraz przedmioty na taśmociągach i w magazynach archiwalnych. Możesz to wyłączyć w ustawieniach moda. [Czytaj więcej](https://umanamente.github.io/rfe/help/mod-settings/)
 
-- Jeśli nie chcesz za każdym razem decydować, co zrobić z zawartością magazynu, włącz „Unload storage units before deconstruction” w ustawieniach moda. Ta opcja zastępuje dawną opcję zachowywania przedmiotów.
+- Jeśli nie chcesz za każdym razem decydować, co zrobić z zawartością magazynu, włącz „Unload storage units before deconstruction” w ustawieniach moda. Zastępuje to dawną opcję zachowywania przedmiotów.
 
 - Przycisk „Extraction” na ramionach przeładunkowych nazywa się teraz „Arm settings”. Ramiona w starszych zapisach zachowują dotychczasowe ustawienie.

@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Figyelem -->
+<!-- English text 6238207ae745. Warning: Figyelem -->
 *Angolból fordítva. Ha valami nem érthető, nézd meg az [angol változatot](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Az átrakókar (transfer arm) minden tárgyból a megadott darabszámig tudja fe
 Húzd a szalagot egy falon át, vagy egy gép, illetve egy másik szalag alatt egy szabad mezőig. A játék megtervezi a fali szalagot vagy az alagutat. A természetes sziklát előbb bányászd ki, az alagút utáni szakaszt pedig kösd rá az áramra. [Interaktív bemutató](https://umanamente.github.io/rfe/guide/belts/) · [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **A raktár megvárja a döntésed**\
-Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól megvárja, hogy a raktár kiürüljön. Vidd az egeret a raktár fölötti szünetjelre, és döntsd el, hogy vársz, kipakolod a tárgyakat a raktár köré, vagy megsemmisíted őket. [Bővebben](https://umanamente.github.io/rfe/devices/storage/)
+Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól megvárja, hogy a raktár kiürüljön. Vidd az egeret a raktár fölötti szünetjelre, és döntsd el, hogy vársz, kipakolod a tárgyakat a raktár köré, vagy megsemmisíted őket. [Bővebben](https://umanamente.github.io/rfe/devices/storage/) · [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### További újdonságok
 
@@ -43,9 +43,9 @@ Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól
 
 - **A gravitációs hajók** raktárai és rakománya is megmarad, ha repülés közben mentesz, betöltöd a játékot, majd leszállsz.
 
-- **A gyarmatosok** már nem éheznek amiatt, hogy az ételük egy olyan fejlett I/O portnál vár, amelyet nem érnek el.
+- **A gyarmatosok** már nem éheznek amiatt, hogy az ételük egy olyan fejlett I/O portnál vár, amelyet nem érnek el. [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **A portok** akkor is megtartják a kapcsolataikat, amikor a raktáruk egy másik térképen van.
+- **A portok** akkor is megtartják a kapcsolataikat, amikor a raktáruk egy másik térképen van. [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **A rendelések** az elfalazott raktárat is elérhetik egy fejlett I/O porton (advanced I/O port) keresztül, ha bekapcsolod a „Toggle the Advanced IO CanReach Patch” beállítást. Ez alapból ki van kapcsolva.
 
@@ -57,7 +57,9 @@ Ha lebontasz, becsomagolsz vagy áthelyezel egy raktárat, a művelet mostantól
 
 - **A kimeneti portok** mostantól a becsomagolt épületeket is kiadják a digitális raktárból.
 
-- **A nagy archív raktárak** kevésbé lassítják a játékot. A játék már nem ellenőrzi folyton az összes köteget.
+- **A drónok** mostantól akkor is tovább dolgoznak, ha eltávolítasz egy olyan modot, amelytől feladatot kaptak. Amit éppen visznek, az náluk marad.
+
+- **A nagy archív raktárak** kevésbé lassítják a játékot. A játék már nem ellenőrzi folyton az összes köteget. [A kulisszák mögött](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Jó tudni
 

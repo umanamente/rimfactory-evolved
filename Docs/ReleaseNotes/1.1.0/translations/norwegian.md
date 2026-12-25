@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Advarsel -->
+<!-- English text 6238207ae745. Warning: Advarsel -->
 *Oversatt fra engelsk. Hvis noe er uklart, kan du se den [engelske versjonen](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -18,14 +18,14 @@ En overføringsarm (transfer arm) kan etterfylle stedet der den legger fra seg g
 
 **Bånd forbi hindringer**\
 ![Bånd forbi hindringer](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
-Dra et bånd gjennom en vegg, eller under en maskin eller et annet bånd, til en ledig rute. Spillet planlegger veggbåndet eller tunnelen. Hugg ut naturlig stein først, og koble båndene etter en tunnel til strøm. [Interaktiv demo](https://umanamente.github.io/rfe/guide/belts/) · [Bak kulissene](https://umanamente.github.io/rfe/decisions/drawing-belts/)
+Dra et bånd gjennom en vegg, eller under en maskin eller et annet bånd, til en ledig rute. Spillet planlegger veggbåndet eller tunnelen. Hugg ut naturlig stein først, og koble båndene på den andre siden av tunnelen til strøm. [Interaktiv demo](https://umanamente.github.io/rfe/guide/belts/) · [Bak kulissene](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lageret venter på valget ditt**\
-Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lageret er tomt. Pek på pauseskiltet over det for å velge om du vil vente, legge ut gjenstandene rundt lageret eller ødelegge dem. [Les mer](https://umanamente.github.io/rfe/devices/storage/)
+Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lageret er tomt. Pek på pauseskiltet over det for å velge om du vil vente, legge ut gjenstandene rundt lageret eller ødelegge dem. [Les mer](https://umanamente.github.io/rfe/devices/storage/) · [Bak kulissene](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Også nytt
 
-- **Det digitale kjølelageret** (refrigerated digital storage unit) og den kjølte I/O-porten (fridge I/O port) kjøler nå gjenstandene sine uten en kjøleskapsmod. [Les mer](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
+- **Det digitale kjølelageret** (refrigerated digital storage unit) og den kjølte I/O-porten (fridge I/O port) kjøler nå gjenstandene sine uten at du trenger en kjøleskapsmod. [Les mer](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Transportbånd** kan samle opp et valgt antall eller en full stabel med «Batch». Som standard går en ufullstendig stabel videre etter 10 sekunder uten nye gjenstander.
 
@@ -41,11 +41,11 @@ Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lag
 
 ### Rettet
 
-- **Gravitasjonsskip** beholder lagrene og lasten sin når du lagrer spillet under flyging, laster det inn igjen og lander.
+- **Gravitasjonsskip** beholder lagre og last når du lagrer spillet under flyging, laster det inn igjen og lander.
 
-- **Kolonister** går ikke lenger sultne fordi måltidet deres venter ved en avansert I/O-port de ikke kan nå.
+- **Kolonister** går ikke lenger sultne fordi måltidet deres venter ved en avansert I/O-port de ikke kan nå. [Bak kulissene](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Porter** beholder koblingene sine mens lageret deres er på et annet kart.
+- **Porter** beholder koblingene sine mens lageret deres er på et annet kart. [Bak kulissene](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Oppgaver** kan bruke et innemurt lager gjennom en avansert I/O-port (advanced I/O port) når «Toggle the Advanced IO CanReach Patch» er på. Innstillingen er av som standard.
 
@@ -55,9 +55,11 @@ Når du demonterer, pakker ned eller flytter et lager, venter jobben nå til lag
 
 - **Sølv** i lagre med strøm brukes nå til å betale for tjenester.
 
-- **Utgangsporter** gir nå ut nedpakkede bygninger fra et digitalt lager.
+- **Utgangsporter** leverer nå ut nedpakkede bygninger fra et digitalt lager.
 
-- **Store arkivlagre** gjør ikke spillet like tregt som før. Spillet sjekker ikke lenger hver eneste stabel hele tiden.
+- **Droner** virker igjen etter at du har fjernet en mod som hadde gitt dem en jobb. De beholder det de bærer på.
+
+- **Store arkivlagre** gjør ikke spillet like tregt som før. Spillet sjekker ikke lenger hver eneste stabel hele tiden. [Bak kulissene](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Greit å vite
 

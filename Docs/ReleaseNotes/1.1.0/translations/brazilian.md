@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Aviso -->
+<!-- English text 6238207ae745. Warning: Aviso -->
 *Traduzido do inglês. Se algo não estiver claro, veja a [versão em inglês](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Um braço de transferência pode reabastecer a saída até a quantidade escolhid
 Arraste uma esteira até uma célula livre, atravessando uma parede ou passando por baixo de uma máquina ou de outra esteira. O jogo planeja a esteira de parede ou o túnel. Rocha natural precisa ser minerada antes, e o trecho depois de um túnel precisa ser ligado à energia. [Demonstração interativa](https://umanamente.github.io/rfe/guide/belts/) · [Bastidores](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **O depósito espera sua escolha**\
-Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio. Aponte para o sinal de pausa acima dele e escolha se quer esperar, descarregar os itens em volta ou destruí-los. [Leia mais](https://umanamente.github.io/rfe/devices/storage/)
+Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio. Aponte para o sinal de pausa acima dele e escolha se quer esperar, descarregar os itens em volta ou destruí-los. [Leia mais](https://umanamente.github.io/rfe/devices/storage/) · [Bastidores](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Outras novidades
 
@@ -43,9 +43,9 @@ Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio.
 
 - **As gravinaves** mantêm os depósitos e a carga quando você salva em voo, carrega o jogo e pousa.
 
-- **Os colonos** não ficam mais com fome por causa de uma refeição parada em uma porta E/S avançada que eles não conseguem alcançar.
+- **Os colonos** não ficam mais com fome por causa de uma refeição parada em uma porta E/S avançada que eles não conseguem alcançar. [Bastidores](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **As portas E/S** mantêm suas conexões enquanto o depósito delas está em outro mapa.
+- **As portas E/S** mantêm suas conexões enquanto o depósito delas está em outro mapa. [Bastidores](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **As tarefas** podem usar um depósito isolado por paredes através de uma porta E/S avançada quando a opção “Patch de acesso pelas portas E/S avançadas” está ativada. Ela vem desativada por padrão.
 
@@ -57,7 +57,9 @@ Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio.
 
 - **As portas E/S em modo de saída** agora entregam construções desinstaladas de um armazenamento digital.
 
-- **Os depósitos de arquivo grandes** agora pesam menos no desempenho. O jogo não verifica mais todas as pilhas o tempo todo.
+- **Os drones** voltam a funcionar depois que você remove um mod que tinha dado um trabalho a eles. O que estavam carregando não se perde.
+
+- **Os depósitos de arquivo grandes** agora pesam menos no desempenho. O jogo não verifica mais todas as pilhas o tempo todo. [Bastidores](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Bom saber
 

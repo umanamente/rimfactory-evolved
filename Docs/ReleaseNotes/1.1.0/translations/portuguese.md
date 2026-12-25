@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Aviso -->
+<!-- English text 6238207ae745. Warning: Aviso -->
 *Traduzido do inglês. Se algo não estiver claro, consulta a [versão em inglês](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Um braço de transferência (transfer arm) pode repor na saída a quantidade que
 Arrasta um tapete rolante (conveyor belt) através de uma parede, ou por baixo de uma máquina ou de outro tapete, até uma célula livre. O jogo planeia o tapete de parede ou o túnel. Se houver rocha natural, escava-a primeiro. Depois de um túnel, liga a continuação da linha à energia. [Demonstração interativa](https://umanamente.github.io/rfe/guide/belts/) · [Nos bastidores](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **O armazém espera pela tua escolha**\
-Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver vazio. Aponta para o sinal de pausa por cima dele e escolhe entre esperar, descarregar os itens à volta ou destruí-los. [Ler mais](https://umanamente.github.io/rfe/devices/storage/)
+Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver vazio. Aponta para o sinal de pausa por cima dele e escolhe entre esperar, descarregar os itens à volta ou destruí-los. [Ler mais](https://umanamente.github.io/rfe/devices/storage/) · [Nos bastidores](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Outras novidades
 
@@ -33,7 +33,7 @@ Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver 
 
 - **Os estafetas e as caravanas de construção** (construction courier e construction caravan) podem ir buscar materiais a um armazém de arquivo (archival storage unit). Liga-o no separador «Links». [Ler mais](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
-- **Os itens nos tapetes e nos armazéns de arquivo** agora contam para a lista de recursos. As tarefas «fazer até teres X» também contam o que está nos tapetes. Os colonos continuam a precisar de uma porta para chegar aos itens dos armazéns de arquivo.
+- **Os itens nos tapetes e nos armazéns de arquivo** agora contam para a lista de recursos. As tarefas «fazer até teres X» também contam o que está nos tapetes. Os colonos continuam a precisar de uma porta E/S para chegar aos itens dos armazéns de arquivo.
 
 - **As brocas** podem marcar para transporte os novos pedaços que extraem. Ativa «Haul chunks» numa broca helicoidal (auger drill), numa broca de impulsos Mk.I (pulse drill Mk.I) ou numa broca de plasma (plasma drill).
 
@@ -43,9 +43,9 @@ Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver 
 
 - **As gravinaves** mantêm os armazéns e a carga quando gravas em voo, carregas o jogo e aterras.
 
-- **Os colonos** já não passam fome por terem a refeição à espera numa porta E/S avançada (advanced I/O port) a que não conseguem chegar.
+- **Os colonos** já não passam fome por terem a refeição à espera numa porta E/S avançada (advanced I/O port) a que não conseguem chegar. [Nos bastidores](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **As portas** mantêm as ligações quando o armazém a que pertencem está noutro mapa.
+- **As portas E/S** mantêm as ligações quando o armazém a que pertencem está noutro mapa. [Nos bastidores](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **As tarefas** podem usar um armazém isolado por paredes através de uma porta E/S avançada quando a opção «Toggle the Advanced IO CanReach Patch» está ativada. Por predefinição, está desativada.
 
@@ -55,9 +55,11 @@ Desconstruir, embalar ou mover um armazém agora só avança quando ele estiver 
 
 - **A prata** guardada em armazéns com energia já serve para pagar serviços.
 
-- **As portas de saída** já entregam edifícios embalados que estejam num armazém digital.
+- **As portas E/S em modo de saída** já entregam edifícios embalados que estejam num armazém digital.
 
-- **Os armazéns de arquivo grandes** abrandam menos o jogo, que já não está sempre a verificar todas as pilhas.
+- **Os drones** voltam a funcionar depois de removeres um mod que lhes tinha atribuído um trabalho. Continuam com o que estavam a transportar.
+
+- **Os armazéns de arquivo grandes** abrandam menos o jogo, que já não está sempre a verificar todas as pilhas. [Nos bastidores](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Convém saber
 

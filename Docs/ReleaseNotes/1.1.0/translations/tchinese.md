@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: 警告 -->
+<!-- English text 6238207ae745. Warning: 警告 -->
 *本文譯自英文。如有不清楚的地方，請參閱[英文版](https://umanamente.github.io/rfe/releases/1.1.0/)。*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ RimFactory Evolved 1.1.0
 拖曳輸送帶穿過牆壁，或從機器或其他輸送帶底下穿過，拉到空格就行。遊戲會規劃好牆內輸送帶或地下輸送帶。遇到天然岩石要先挖開，地下輸送帶後面的線路也要接上電力。 [互動展示](https://umanamente.github.io/rfe/guide/belts/) · [幕後故事](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **儲存單元等你決定**\
-拆除、打包或移動儲存單元時，現在會等到它清空才進行。把滑鼠移到它上方的暫停標誌，就能選擇繼續等待、把物品卸到周圍，或是銷毀物品。 [閱讀更多](https://umanamente.github.io/rfe/devices/storage/)
+拆除、打包或移動儲存單元時，現在會等到它清空才進行。把滑鼠移到它上方的暫停標誌，就能選擇繼續等待、把物品卸到周圍，或是銷毀物品。 [閱讀更多](https://umanamente.github.io/rfe/devices/storage/) · [幕後故事](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### 其他新增內容
 
@@ -43,9 +43,9 @@ RimFactory Evolved 1.1.0
 
 - **重力船**在飛行途中存檔，讀檔後再降落，儲存單元和貨物都會保留。
 
-- **殖民者**不會再因為餐點放在他們到不了的進階 I/O 連接埠而挨餓。
+- **殖民者**不會再因為餐點放在他們到不了的進階 I/O 連接埠而挨餓。 [幕後故事](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **連接埠**在儲存單元位於另一張地圖時，仍會保留連接。
+- **連接埠**在儲存單元位於另一張地圖時，仍會保留連接。 [幕後故事](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **選單**可以透過進階 I/O 連接埠使用被牆隔開的儲存單元，但要先開啟「進階 I/O 連接埠的可達性補丁」。這個選項預設關閉。
 
@@ -57,7 +57,9 @@ RimFactory Evolved 1.1.0
 
 - **輸出連接埠**現在會送出數位儲存單元裡已打包的建築。
 
-- **存量龐大的封存儲存單元**對遊戲速度的影響變小了。遊戲不再一直檢查每一堆物品。
+- **無人機**不會再因為你移除了曾指派工作給它們的模組而停擺，攜帶的物品也會保留。
+
+- **存量龐大的封存儲存單元**對遊戲速度的影響變小了。遊戲不再一直檢查每一堆物品。 [幕後故事](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### 小提醒
 

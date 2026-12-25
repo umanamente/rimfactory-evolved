@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Amaran -->
+<!-- English text 6238207ae745. Warning: Amaran -->
 *Diterjemahkan daripada bahasa Inggeris. Jika ada yang kurang jelas, lihat [versi bahasa Inggeris](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Lengan pemindah (transfer arm) boleh mengisi semula tempat outputnya sehingga cu
 Seret tali sawat (conveyor belt) menembusi dinding, atau di bawah mesin atau tali sawat lain, hingga ke petak kosong. Permainan akan merancang tali sawat dinding (wall belt) atau terowong. Korek batu semula jadi dahulu, dan sambungkan laluan selepas terowong kepada bekalan kuasa. [Demo interaktif](https://umanamente.github.io/rfe/guide/belts/) · [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Storan menunggu pilihan anda**\
-Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini menunggu sehingga unit tersebut kosong. Halakan kursor pada tanda jeda di atasnya, kemudian pilih sama ada mahu menunggu, mengeluarkan item ke sekelilingnya atau memusnahkan item itu. [Baca selanjutnya](https://umanamente.github.io/rfe/devices/storage/)
+Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini menunggu sehingga unit tersebut kosong. Halakan kursor pada tanda jeda di atasnya, kemudian pilih sama ada mahu menunggu, mengeluarkan item ke sekelilingnya atau memusnahkan item itu. [Baca selanjutnya](https://umanamente.github.io/rfe/devices/storage/) · [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Lain-lain yang baharu
 
@@ -43,9 +43,9 @@ Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini
 
 - **Gravship** mengekalkan unit storan dan kargonya apabila anda menyimpan permainan semasa terbang, memuatkannya semula dan mendarat.
 
-- **Kolonis** tidak lagi berlapar hanya kerana makanan mereka berada di port I/O termaju (advanced I/O port) yang tidak dapat mereka capai.
+- **Kolonis** tidak lagi berlapar hanya kerana makanan mereka berada di port I/O termaju (advanced I/O port) yang tidak dapat mereka capai. [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Port** mengekalkan sambungannya semasa unit storannya berada di peta lain.
+- **Port** mengekalkan sambungannya semasa unit storannya berada di peta lain. [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Bil** boleh menggunakan unit storan yang dikelilingi dinding melalui port I/O termaju apabila “Toggle the Advanced IO CanReach Patch” dihidupkan. Tetapan ini dimatikan secara lalai.
 
@@ -57,7 +57,9 @@ Apabila anda membongkar, membungkus atau memindahkan unit storan, kerja itu kini
 
 - **Port output** kini mengeluarkan bangunan yang sudah dibungkus daripada unit storan digital (digital storage unit).
 
-- **Storan arkib yang besar** kini kurang memperlahankan permainan. Permainan tidak lagi menyemak setiap tindanan sepanjang masa.
+- **Dron** kembali bekerja selepas anda membuang mod yang pernah memberinya tugas. Item yang dibawanya kekal pada dron itu.
+
+- **Storan arkib yang besar** kini kurang memperlahankan permainan. Permainan tidak lagi menyemak setiap tindanan sepanjang masa. [Di sebalik tabir](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Elok diketahui
 

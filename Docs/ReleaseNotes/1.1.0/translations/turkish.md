@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Uyarı -->
+<!-- English text 6238207ae745. Warning: Uyarı -->
 *İngilizceden çevrilmiştir. Anlaşılmayan bir yer varsa [İngilizce sürüme](https://umanamente.github.io/rfe/releases/1.1.0/) bakın.*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Aktarma kolu (transfer arm), çıkışındaki her eşyayı seçtiğiniz sayıya 
 Bandı bir duvarın içinden, bir makinenin ya da başka bir bandın altından geçirip boş bir hücreye sürükleyin. Duvar bandını veya tüneli oyun planlar. Önce doğal kayayı kazın, tünelden sonraki hattı da elektriğe bağlayın. [Etkileşimli demo](https://umanamente.github.io/rfe/guide/belts/) · [Perde arkası](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Depolar sizin seçiminizi bekliyor**\
-Bir depoyu sökme, paketleme veya taşıma işi artık depo boşalana kadar bekliyor. Fareyle deponun üstündeki duraklatma işaretinin üzerine gelin. Beklemeyi, eşyaları deponun çevresine boşaltmayı ya da yok etmeyi seçebilirsiniz. [Devamını oku](https://umanamente.github.io/rfe/devices/storage/)
+Bir depoyu sökme, paketleme veya taşıma işi artık depo boşalana kadar bekliyor. Fareyle deponun üstündeki duraklatma işaretinin üzerine gelin. Beklemeyi, eşyaları deponun çevresine boşaltmayı ya da yok etmeyi seçebilirsiniz. [Devamını oku](https://umanamente.github.io/rfe/devices/storage/) · [Perde arkası](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Diğer yenilikler
 
@@ -43,9 +43,9 @@ Bir depoyu sökme, paketleme veya taşıma işi artık depo boşalana kadar bekl
 
 - **Gravgemiler**, uçuş sırasında kaydedip oyunu yükledikten sonra iniş yaptığınızda artık depolarını ve kargolarını koruyor.
 
-- **Koloniciler**, yemekleri ulaşamadıkları bir gelişmiş G/Ç portunda (advanced I/O port) beklediği için artık aç kalmıyor.
+- **Koloniciler** artık yemekleri ulaşamadıkları bir gelişmiş G/Ç portunda (advanced I/O port) bekliyor diye aç kalmıyor. [Perde arkası](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Portlar**, depoları başka bir haritadayken artık bağlantılarını koruyor.
+- **Portlar**, depoları başka bir haritadayken artık bağlantılarını koruyor. [Perde arkası](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Siparişler**, “Toggle the Advanced IO CanReach Patch” açıkken duvarlarla kapatılmış bir depoyu gelişmiş G/Ç portu üzerinden kullanabiliyor. Bu seçenek varsayılan olarak kapalı.
 
@@ -57,7 +57,9 @@ Bir depoyu sökme, paketleme veya taşıma işi artık depo boşalana kadar bekl
 
 - **Çıkış portları** artık dijital depodaki (digital storage unit) paketlenmiş binaları da veriyor.
 
-- **Büyük arşiv depoları** oyunu daha az yavaşlatıyor. Oyun artık her istifi sürekli kontrol etmiyor.
+- **Dronlar**, kendilerine iş veren bir modu kaldırdığınızda da artık çalışıyor. Taşıdıkları eşyalar üzerlerinde kalıyor.
+
+- **Büyük arşiv depoları** oyunu daha az yavaşlatıyor. Oyun artık her istifi sürekli kontrol etmiyor. [Perde arkası](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Bilmekte fayda var
 

@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Advarsel -->
+<!-- English text 6238207ae745. Warning: Advarsel -->
 *Oversat fra engelsk. Hvis noget er uklart, så se den [engelske version](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -14,14 +14,14 @@ Arme kan holde en maskine forsynet, og bånd kan føres gennem en færdig base. 
 
 **Fast beholdning ved maskinen**\
 ![Fast beholdning ved maskinen](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
-En overførselsarm (transfer arm) kan fylde op til et valgt antal af hver genstand dér, hvor den lægger dem, og så stoppe. Den kan for eksempel holde 20 af en ingrediens klar ved en maskine. Vælg ”Keep stocked” i ”Arm settings”, eller ”Batches”, hvis den skal flytte et bestemt antal ad gangen. [Interaktiv demo](https://umanamente.github.io/rfe/guide/pullers/) · [Bag kulisserne](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
+En overførselsarm (transfer arm) kan fylde op til et valgt antal af hver genstand dér, hvor den lægger tingene, og så stoppe. Den kan for eksempel holde 20 af en ingrediens klar ved en maskine. Vælg ”Keep stocked” i ”Arm settings”, eller ”Batches”, hvis den skal flytte et bestemt antal ad gangen. [Interaktiv demo](https://umanamente.github.io/rfe/guide/pullers/) · [Bag kulisserne](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Bånd forbi forhindringer**\
 ![Bånd forbi forhindringer](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
 Træk et transportbånd (conveyor belt) gennem en væg eller ind under en maskine eller et andet bånd og hen til et frit felt. Spillet planlægger selv vægbåndet eller tunnelen. Udgrav naturlig klippe først, og slut strøm til linjen efter en tunnel. [Interaktiv demo](https://umanamente.github.io/rfe/guide/belts/) · [Bag kulisserne](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lageret venter på dit valg**\
-Når du vil nedrive, pakke eller flytte en lagerenhed, begynder arbejdet nu først, når den er tom. Peg på pausetegnet over den, og vælg, om du vil vente, lægge genstandene ud omkring den eller ødelægge dem. [Læs mere](https://umanamente.github.io/rfe/devices/storage/)
+Når du vil nedrive, flytte eller pakke en lagerenhed ned, begynder arbejdet nu først, når den er tom. Peg på pausetegnet over den, og vælg, om du vil vente, lægge genstandene ud omkring den eller ødelægge dem. [Læs mere](https://umanamente.github.io/rfe/devices/storage/) · [Bag kulisserne](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Også nyt
 
@@ -43,9 +43,9 @@ Når du vil nedrive, pakke eller flytte en lagerenhed, begynder arbejdet nu før
 
 - **Gravships** beholder deres lagerenheder og last, når du gemmer under flyvningen, indlæser spillet og lander.
 
-- **Kolonister** kunne før komme til at sulte, fordi deres måltid lå ved en avanceret I/O-port (advanced I/O port), de ikke kunne nå. Det sker ikke længere.
+- **Kolonister** kunne før komme til at sulte, fordi deres måltid lå ved en avanceret I/O-port (advanced I/O port), de ikke kunne nå. Det sker ikke længere. [Bag kulisserne](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Porte** beholder deres forbindelser, også når deres lagerenhed er på et andet kort.
+- **Porte** beholder deres forbindelser, også når deres lagerenhed er på et andet kort. [Bag kulisserne](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Ordrer** kan bruge en lagerenhed, der er muret inde, gennem en avanceret I/O-port, når ”Toggle the Advanced IO CanReach Patch” er slået til. Indstillingen er som standard slået fra.
 
@@ -57,7 +57,9 @@ Når du vil nedrive, pakke eller flytte en lagerenhed, begynder arbejdet nu før
 
 - **Porte i output-tilstand** udleverer nu nedpakkede bygninger fra et digitalt lager (digital storage unit).
 
-- **Store arkivlagre** sløver spillet mindre end før. Spillet tjekker ikke længere hver eneste stak hele tiden.
+- **Droner** virker igen, når du har fjernet et mod, der havde givet dem en opgave. De beholder det, de bærer på.
+
+- **Store arkivlagre** sløver spillet mindre end før. Spillet tjekker ikke længere hver eneste stak hele tiden. [Bag kulisserne](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Værd at vide
 

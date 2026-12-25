@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Waarschuwing -->
+<!-- English text 6238207ae745. Warning: Waarschuwing -->
 *Vertaald uit het Engels. Is iets onduidelijk, bekijk dan de [Engelse versie](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Een overslagarm (transfer arm) kan zijn uitvoerplek aanvullen tot het aantal dat
 Sleep een transportband (conveyor belt) door een muur, of onder een machine of andere band door, naar een vrij vakje. Het spel plant de muurband of tunnel dan voor je in. Hak natuurlijke rots eerst weg en sluit de lijn achter een tunnel aan op stroom. [Interactieve demo](https://umanamente.github.io/rfe/guide/belts/) · [Achter de schermen](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Opslag wacht op je keuze**\
-Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als die leeg is. Ga met de muis naar het pauzeteken boven de eenheid en kies of je wacht, de items eromheen neerlegt of ze vernietigt. [Lees meer](https://umanamente.github.io/rfe/devices/storage/)
+Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als die leeg is. Ga met de muis naar het pauzeteken boven de eenheid en kies of je wacht, de items eromheen neerlegt of ze vernietigt. [Lees meer](https://umanamente.github.io/rfe/devices/storage/) · [Achter de schermen](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Ook nieuw
 
@@ -43,9 +43,9 @@ Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als 
 
 - **Gravschepen** behouden hun opslageenheden en lading als je tijdens de vlucht opslaat, het spel laadt en daarna landt.
 
-- Het gebeurt niet meer dat **kolonisten** honger lijden omdat hun maaltijd klaarligt bij een geavanceerde I/O-poort (advanced I/O port) die ze niet kunnen bereiken.
+- Het gebeurt niet meer dat **kolonisten** honger lijden omdat hun maaltijd klaarligt bij een geavanceerde I/O-poort (advanced I/O port) die ze niet kunnen bereiken. [Achter de schermen](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Poorten** behouden hun koppelingen als hun opslageenheid op een andere kaart staat.
+- **Poorten** behouden hun koppelingen als hun opslageenheid op een andere kaart staat. [Achter de schermen](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Opdrachten** kunnen via een geavanceerde I/O-poort een ommuurde opslageenheid gebruiken als “Toggle the Advanced IO CanReach Patch” aanstaat. Die optie staat standaard uit.
 
@@ -57,7 +57,9 @@ Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als 
 
 - **Uitvoerpoorten** geven nu ook ingepakte gebouwen uit een digitale opslag (digital storage unit) af.
 
-- **Een grote archiefopslag** vertraagt het spel minder. Het spel controleert niet meer de hele tijd elke stapel.
+- **Drones** werken weer nadat je een mod hebt verwijderd waarvan ze een taak hadden gekregen. Ze houden bij zich wat ze dragen.
+
+- **Een grote archiefopslag** vertraagt het spel minder. Het spel controleert niet meer de hele tijd elke stapel. [Achter de schermen](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Goed om te weten
 

@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Warnung -->
+<!-- English text 6238207ae745. Warning: Warnung -->
 *Aus dem Englischen übersetzt. Falls etwas unklar ist, sieh dir die [englische Fassung](https://umanamente.github.io/rfe/releases/1.1.0/) an.*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Ein Transferarm kann seine Ausgabe auffüllen, bis dort von jedem Gegenstand die
 Ziehe ein Band durch eine Wand oder unter einer Maschine oder einem anderen Band hindurch bis zu einem freien Feld. Das Spiel plant dann das Wandband oder den Tunnel. Natürlichen Fels musst du vorher abbauen. Schließe die Linie hinter einem Tunnel an den Strom an. [Live-Demo](https://umanamente.github.io/rfe/guide/belts/) · [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lager warten auf deine Entscheidung**\
-Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Zeige mit der Maus auf das Pausezeichen über dem Lager. Dort wählst du: warten, die Gegenstände rundherum ablegen oder sie zerstören. [Weiterlesen](https://umanamente.github.io/rfe/devices/storage/)
+Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Zeige mit der Maus auf das Pausezeichen über dem Lager. Dort wählst du: warten, die Gegenstände rundherum ablegen oder sie zerstören. [Weiterlesen](https://umanamente.github.io/rfe/devices/storage/) · [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Außerdem neu
 
@@ -43,9 +43,9 @@ Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Ze
 
 - **Gravschiffe** behalten ihre Lager und ihre Fracht, wenn du im Flug speicherst, den Spielstand lädst und landest.
 
-- **Kolonisten** müssen nicht mehr hungern, nur weil ihre Mahlzeit an einem fortgeschrittenen E/A-Port wartet, den sie nicht erreichen können.
+- **Kolonisten** müssen nicht mehr hungern, nur weil ihre Mahlzeit an einem fortgeschrittenen E/A-Port wartet, den sie nicht erreichen können. [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Ports** behalten ihre Verbindungen, auch wenn ihr Lager gerade auf einer anderen Karte ist.
+- **Ports** behalten ihre Verbindungen, auch wenn ihr Lager gerade auf einer anderen Karte ist. [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Aufträge** können ein eingemauertes Lager über einen fortgeschrittenen E/A-Port nutzen, wenn die Option „Patch für die Erreichbarkeit fortgeschrittener E/A-Ports“ eingeschaltet ist. Standardmäßig ist sie aus.
 
@@ -57,7 +57,9 @@ Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Ze
 
 - **Ports im Ausgabemodus** geben jetzt auch verpackte Gebäude aus einem Digitallager aus.
 
-- **Große Archivlager** bremsen das Spiel weniger aus. Es prüft nicht mehr ständig jeden Stapel.
+- **Drohnen** arbeiten wieder, wenn du eine Mod entfernt hast, die ihnen eine Aufgabe gegeben hatte. Was sie gerade tragen, behalten sie.
+
+- **Große Archivlager** bremsen das Spiel weniger aus. Es prüft nicht mehr ständig jeden Stapel. [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Gut zu wissen
 

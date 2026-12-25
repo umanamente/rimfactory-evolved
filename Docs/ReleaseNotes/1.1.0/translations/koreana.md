@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: 주의 -->
+<!-- English text 6238207ae745. Warning: 주의 -->
 *영어에서 번역한 글입니다. 이해하기 어려운 부분이 있으면 [영어 원문](https://umanamente.github.io/rfe/releases/1.1.0/)을 확인해 주세요.*
 
 RimFactory Evolved 1.1.0
@@ -21,13 +21,13 @@ RimFactory Evolved 1.1.0
 벽을 통과하거나 기계 또는 다른 벨트 밑을 지나도록 빈 칸까지 벨트를 드래그하세요. 벽 벨트나 지하 벨트는 게임이 알아서 계획해 줍니다. 자연 암석은 먼저 채굴하고, 지하 벨트 뒤로 이어지는 라인은 전력에 연결하세요. [체험 데모](https://umanamente.github.io/rfe/guide/belts/) · [개발 이야기](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **선택을 기다리는 저장 장치**\
-저장 장치의 철거, 포장, 이동은 이제 장치가 빌 때까지 미뤄집니다. 장치 위의 일시정지 표시에 마우스를 올리면 계속 기다릴지, 물품을 주변에 내려놓을지, 파괴할지 고를 수 있습니다. [더 보기](https://umanamente.github.io/rfe/devices/storage/)
+저장 장치의 철거, 포장, 이동은 이제 장치가 빌 때까지 미뤄집니다. 장치 위의 일시정지 표시에 마우스를 올리면 계속 기다릴지, 물품을 주변에 내려놓을지, 파괴할지 고를 수 있습니다. [더 보기](https://umanamente.github.io/rfe/devices/storage/) · [개발 이야기](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### 그 밖의 새 기능
 
 - **냉장 디지털 저장 장치**와 냉장 입출력 포트가 이제 냉장고 모드 없이도 물품을 차갑게 보관합니다. [더 보기](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
-- **벨트**에서 “묶음”을 쓰면 정한 수량이나 가득 찬 더미만큼 물품을 모을 수 있습니다. 기본 설정에서는 새 물품 없이 10초가 지나면 덜 찬 더미도 출발합니다.
+- **벨트**에서 “묶음”을 쓰면 정한 수량이 되거나 한 더미가 가득 찰 때까지 물품을 모을 수 있습니다. 기본 설정에서는 새 물품 없이 10초가 지나면 덜 찬 더미도 출발합니다.
 
 - **도축장**에 보유한 동물 수가 표시됩니다. 정착지의 자동 도축 제한을 따르게 할 수도 있습니다. “도축”에서 고르세요. [체험 데모](https://umanamente.github.io/rfe/guide/slaughter/)
 
@@ -43,9 +43,9 @@ RimFactory Evolved 1.1.0
 
 - **중력부양선** 비행 중에 저장한 게임을 불러와 착륙해도 저장 장치와 화물이 그대로 남습니다.
 
-- **정착민**이 갈 수 없는 고급 입출력 포트에 식사가 놓이는 바람에 굶는 일이 더는 없습니다.
+- **정착민**이 갈 수 없는 고급 입출력 포트에 식사가 놓이는 바람에 굶는 일이 더는 없습니다. [개발 이야기](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **포트**는 저장 장치가 다른 맵에 있는 동안에도 연결을 유지합니다.
+- **포트**는 저장 장치가 다른 맵에 있는 동안에도 연결을 유지합니다. [개발 이야기](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **계획서** 작업에 벽으로 막힌 저장 장치의 물품을 고급 입출력 포트로 꺼내 쓸 수 있습니다. “고급 입출력 포트 도달 가능성 패치”를 켰을 때만 적용되며, 이 설정은 기본적으로 꺼져 있습니다.
 
@@ -57,7 +57,9 @@ RimFactory Evolved 1.1.0
 
 - **출력 포트**가 이제 디지털 저장 장치에 든 포장된 건물도 내보냅니다.
 
-- **대규모 아카이브 저장 장치** 때문에 게임이 느려지는 일이 줄었습니다. 이제 게임이 모든 더미를 계속 확인하지 않습니다.
+- **드론**에 작업을 맡겼던 모드를 제거해도 이제 드론이 다시 정상적으로 작동합니다. 들고 있던 물품도 그대로 남습니다.
+
+- **대규모 아카이브 저장 장치** 때문에 게임이 느려지는 일이 줄었습니다. 이제 게임이 모든 더미를 계속 확인하지 않습니다. [개발 이야기](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### 알아 두면 좋은 점
 

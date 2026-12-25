@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Upozornění -->
+<!-- English text 6238207ae745. Warning: Upozornění -->
 *Přeloženo z angličtiny. Pokud je něco nejasné, podívejte se na [anglickou verzi](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -8,7 +8,7 @@ RimFactory Evolved 1.1.0
 Ramena umí udržovat zásobu u stroje a pásy projdou i hotovou základnou. Rozebrání skladu už ve výchozím nastavení nezničí jeho obsah.
 
 > [!WARNING]
-> Porážka podle pravidel kolonie vycvičená zvířata nechrání. Než tato pravidla na jatkách zapnete, zkontrolujte limity.
+> Pravidla kolonie pro porážku nechrání vycvičená zvířata. Než tato pravidla na jatkách zapnete, zkontrolujte limity.
 
 ### Hlavní novinky
 
@@ -21,7 +21,7 @@ Přenosové rameno (transfer arm) umí na svém výstupu doplnit každý předm�
 Táhněte pás (conveyor belt) skrz zeď nebo pod strojem či jiným pásem až na volné políčko. Hra sama naplánuje pás ve zdi (wall belt) nebo podzemní pás (underground belt). Přírodní skálu nejdřív vytěžte a úsek za podzemním pásem připojte k elektřině. [Interaktivní ukázka](https://umanamente.github.io/rfe/guide/belts/) · [Ze zákulisí](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Sklad čeká na vaši volbu**\
-Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný. Najeďte myší na značku pauzy nad ním a vyberte, jestli chcete počkat, předměty vyložit kolem skladu, nebo je zničit. [Číst dál](https://umanamente.github.io/rfe/devices/storage/)
+Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný. Najeďte myší na značku pauzy nad ním a vyberte, jestli chcete počkat, předměty vyložit kolem skladu, nebo je zničit. [Číst dál](https://umanamente.github.io/rfe/devices/storage/) · [Ze zákulisí](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Další novinky
 
@@ -43,9 +43,9 @@ Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný
 
 - **Gravilodě** nepřijdou o sklady ani o náklad, když hru uložíte za letu, načtete ji a přistanete.
 
-- **Kolonisté** už nehladoví kvůli tomu, že jejich jídlo čeká u pokročilého vstupně-výstupního portu (advanced I/O port), ke kterému se nedostanou.
+- **Kolonisté** už nehladoví kvůli tomu, že jejich jídlo čeká u pokročilého vstupně-výstupního portu (advanced I/O port), ke kterému se nedostanou. [Ze zákulisí](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Porty** zůstanou propojené, i když je jejich sklad na jiné mapě.
+- **Porty** zůstanou propojené, i když je jejich sklad na jiné mapě. [Ze zákulisí](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Úkoly** mohou přes pokročilý vstupně-výstupní port využívat i zazděný sklad, pokud je zapnutá volba „Toggle the Advanced IO CanReach Patch“. Ve výchozím nastavení je vypnutá.
 
@@ -57,7 +57,9 @@ Rozebrání, zabalení i přesun skladu teď počkají, až bude sklad prázdný
 
 - **Výstupní porty** teď vydávají i zabalené budovy z digitálního skladu (digital storage unit).
 
-- **Velké archivní sklady** hru zpomalují méně. Hra už nekontroluje každou hromádku pořád dokola.
+- **Drony** znovu fungují i po odebrání módu, který jim zadal práci. Co nesou, to jim zůstane.
+
+- **Velké archivní sklady** hru zpomalují méně. Hra už nekontroluje každou hromádku pořád dokola. [Ze zákulisí](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Dobré vědět
 

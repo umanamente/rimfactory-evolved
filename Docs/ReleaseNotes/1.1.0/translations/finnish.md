@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Varoitus -->
+<!-- English text 6238207ae745. Warning: Varoitus -->
 *Käännetty englannista. Jos jokin on epäselvää, katso [englanninkielinen versio](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Siirtovarsi voi täydentää lähtöä, kunnes siinä on valittu määrä jokais
 Vedä hihna seinän läpi tai koneen tai toisen hihnan ali vapaaseen ruutuun. Peli merkitsee seinäkuljetinhihnan tai tunnelin rakennettavaksi. Louhi luonnonkivi ensin, ja kytke tunnelin jälkeinen linja sähköverkkoon. [Interaktiivinen demo](https://umanamente.github.io/rfe/guide/belts/) · [Kulissien takana](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Varasto odottaa valintaasi**\
-Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on tyhjä. Vie osoitin varaston yllä olevan taukomerkin päälle ja valitse, haluatko odottaa, siirtää esineet varaston ympärille vai tuhota ne. [Lue lisää](https://umanamente.github.io/rfe/devices/storage/)
+Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on tyhjä. Vie osoitin varaston yllä olevan taukomerkin päälle ja valitse, haluatko odottaa, siirtää esineet varaston ympärille vai tuhota ne. [Lue lisää](https://umanamente.github.io/rfe/devices/storage/) · [Kulissien takana](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Muuta uutta
 
@@ -43,9 +43,9 @@ Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on
 
 - **Painovoima-alukset** säilyttävät varastonsa ja lastinsa, kun tallennat lennon aikana, lataat pelin ja laskeudut.
 
-- **Siirtokuntalaiset** eivät enää jää nälkäisiksi sen takia, että heidän ateriansa odottaa edistyneessä tulo-/lähtöportissa, johon he eivät pääse.
+- **Siirtokuntalaiset** eivät enää jää nälkäisiksi sen takia, että heidän ateriansa odottaa edistyneessä tulo-/lähtöportissa, johon he eivät pääse. [Kulissien takana](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Portit** säilyttävät yhteytensä, vaikka niiden varasto on toisella kartalla.
+- **Portit** säilyttävät yhteytensä, vaikka niiden varasto on toisella kartalla. [Kulissien takana](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Tilaukset** voivat käyttää seinien taakse suljettua varastoa edistyneen tulo-/lähtöportin kautta, kun ”Korjaus: pääsy edistyneiden tulo-/lähtöporttien kautta” on päällä. Oletuksena se on pois päältä.
 
@@ -57,7 +57,9 @@ Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on
 
 - **Lähtöportit** luovuttavat nyt pakattuja rakennuksia digitaalisesta varastosta.
 
-- **Suuret arkistovarastot** hidastavat peliä vähemmän. Peli ei enää tarkista jokaista pinoa koko ajan.
+- **Lennokit** eivät enää jää toimimattomiksi, kun poistat modin, joka oli antanut niille työtehtävän. Ne säilyttävät kantamansa esineet.
+
+- **Suuret arkistovarastot** hidastavat peliä vähemmän. Peli ei enää tarkista jokaista pinoa koko ajan. [Kulissien takana](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Hyvä tietää
 

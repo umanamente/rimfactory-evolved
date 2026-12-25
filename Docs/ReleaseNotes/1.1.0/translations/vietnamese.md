@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Cảnh báo -->
+<!-- English text 6238207ae745. Warning: Cảnh báo -->
 *Dịch từ tiếng Anh. Nếu có chỗ nào chưa rõ, hãy xem [bản tiếng Anh](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Với từng loại vật phẩm, tay chuyển hàng (transfer arm) có thể b�
 Kéo băng chuyền (conveyor belt) xuyên qua tường, hoặc bên dưới máy hay băng chuyền khác, đến một ô trống. Game sẽ tự đặt bản thiết kế băng chuyền trong tường (wall belt) hoặc băng chuyền ngầm (underground belt). Nếu vướng đá tự nhiên thì hãy đào trước, và nhớ nối điện cho đoạn băng chuyền phía sau đoạn ngầm. [Bản demo tương tác](https://umanamente.github.io/rfe/guide/belts/) · [Hậu trường](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Kho chờ bạn chọn**\
-Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đến khi kho trống. Trỏ chuột vào biểu tượng tạm dừng phía trên kho để chọn chờ tiếp, dỡ đồ ra xung quanh hoặc hủy đồ. [Đọc thêm](https://umanamente.github.io/rfe/devices/storage/)
+Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đến khi kho trống. Trỏ chuột vào biểu tượng tạm dừng phía trên kho để chọn chờ tiếp, dỡ đồ ra xung quanh hoặc hủy đồ. [Đọc thêm](https://umanamente.github.io/rfe/devices/storage/) · [Hậu trường](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Điểm mới khác
 
@@ -35,7 +35,7 @@ Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đ
 
 - **Đồ trên băng chuyền và trong kho kỹ thuật số siêu lớn** giờ được tính vào danh sách tài nguyên. Công việc "làm đến khi đủ X lần" cũng tính cả đồ trên băng chuyền. Cư dân vẫn cần một cổng vào/ra (I/O port) để lấy đồ trong kho siêu lớn.
 
-- **Máy khoan** có thể đánh dấu các tảng đá, tảng xỉ mới để vận chuyển. Bật "Haul chunks" trên khoan xoắn (auger drill), khoan xung Mk.I (pulse drill Mk.I) hoặc khoan plasma (plasma drill).
+- **Máy khoan** có thể đánh dấu các tảng đá và tảng xỉ thép mới để vận chuyển. Bật "Haul chunks" trên khoan xoắn (auger drill), khoan xung Mk.I (pulse drill Mk.I) hoặc khoan plasma (plasma drill).
 
 - **Máy nghiền (paste grinder)** của Vanilla Nutrient Paste Expanded lấy được thức ăn từ phễu thông minh (smart hopper) và từ cổng vào/ra ở chế độ xuất.
 
@@ -43,9 +43,9 @@ Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đ
 
 - **Phi thuyền trọng trường** giữ nguyên kho chứa và hàng hóa khi bạn lưu game lúc đang bay, tải lại rồi hạ cánh.
 
-- **Cư dân** không còn phải nhịn đói chỉ vì bữa ăn của họ nằm ở một cổng vào/ra nâng cao mà họ không đến được.
+- **Cư dân** không còn phải nhịn đói chỉ vì bữa ăn của họ nằm ở một cổng vào/ra nâng cao mà họ không đến được. [Hậu trường](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Cổng vào/ra** vẫn giữ liên kết khi kho chứa của chúng ở bản đồ khác.
+- **Cổng vào/ra** vẫn giữ liên kết khi kho chứa của chúng ở bản đồ khác. [Hậu trường](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Công việc** có thể dùng kho chứa bị tường vây kín thông qua cổng vào/ra nâng cao (advanced I/O port) khi bật "Toggle the Advanced IO CanReach Patch". Tùy chọn này mặc định tắt.
 
@@ -55,9 +55,11 @@ Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đ
 
 - **Bạc** trong kho chứa có điện giờ dùng được để trả phí dịch vụ.
 
-- **Cổng vào/ra ở chế độ xuất** giờ lấy ra được các công trình đã đóng gói trong kho kỹ thuật số.
+- **Cổng vào/ra ở chế độ xuất** giờ lấy được các công trình đã đóng gói ra từ kho kỹ thuật số.
 
-- **Kho kỹ thuật số siêu lớn chứa nhiều đồ** giờ ít làm chậm game hơn. Game không còn liên tục kiểm tra từng chồng đồ.
+- **Drone** hoạt động trở lại sau khi bạn gỡ một mod từng giao việc cho chúng. Chúng vẫn giữ đồ đang mang.
+
+- **Kho kỹ thuật số siêu lớn chứa nhiều đồ** giờ ít làm chậm game hơn. Game không còn liên tục kiểm tra từng chồng đồ. [Hậu trường](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Nên biết
 

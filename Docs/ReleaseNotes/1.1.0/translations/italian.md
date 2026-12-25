@@ -1,11 +1,11 @@
-<!-- English text 926f4f95bcb8. Warning: Attenzione -->
+<!-- English text 6238207ae745. Warning: Attenzione -->
 *Tradotto dall’inglese. Se qualcosa non è chiaro, consulta la [versione inglese](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
 ## I bracci tengono le scorte, i nastri attraversano i muri, i depositi aspettano
 
-I bracci possono tenere rifornita una macchina e i nastri possono attraversare una base già finita. Se smonti un deposito, di norma il contenuto non va più distrutto.
+I bracci possono tenere rifornita una macchina e i nastri possono attraversare una base già finita. Se smonti un deposito, di norma il contenuto non viene più distrutto.
 
 > [!WARNING]
 > Le regole di macellazione della colonia non proteggono gli animali addestrati. Controlla i limiti prima di attivarle in un macello.
@@ -21,7 +21,7 @@ Un braccio di trasferimento può rifornire l'uscita fino ad avere il numero scel
 Trascina un nastro attraverso un muro, oppure sotto una macchina o un altro nastro, fino a una casella libera. Il gioco prepara il progetto del nastro a parete o del tunnel. Se c'è roccia naturale, scavala prima. Dopo un tunnel, collega alla corrente la linea che prosegue. [Demo interattiva](https://umanamente.github.io/rfe/guide/belts/) · [Dietro le quinte](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **I depositi aspettano la tua scelta**\
-Quando smonti, impacchetti o sposti un deposito, ora il lavoro comincia solo quando il deposito è vuoto. Passa il mouse sul segnale di pausa che lo sovrasta per scegliere se aspettare, scaricare gli oggetti lì intorno o distruggerli. [Leggi tutto](https://umanamente.github.io/rfe/devices/storage/)
+Quando smonti, impacchetti o sposti un deposito, ora il lavoro comincia solo quando il deposito è vuoto. Passa il mouse sul segnale di pausa che lo sovrasta per scegliere se aspettare, scaricare lì intorno gli oggetti o distruggerli. [Leggi tutto](https://umanamente.github.io/rfe/devices/storage/) · [Dietro le quinte](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Altre novità
 
@@ -43,9 +43,9 @@ Quando smonti, impacchetti o sposti un deposito, ora il lavoro comincia solo qua
 
 - **I vascelli gravitazionali** conservano depositi e carico se salvi in volo, carichi la partita e atterri.
 
-- **I coloni** non soffrono più la fame quando il loro pasto si trova in una porta I/O avanzata che non possono raggiungere.
+- **I coloni** non soffrono più la fame quando il loro pasto si trova in una porta I/O avanzata che non possono raggiungere. [Dietro le quinte](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Le porte** mantengono i collegamenti quando il loro deposito si trova su un'altra mappa.
+- **Le porte** mantengono i collegamenti quando il loro deposito si trova su un'altra mappa. [Dietro le quinte](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Gli ordini** possono usare un deposito chiuso tra i muri tramite una porta I/O avanzata, se l'opzione «Patch per l'accesso tramite porte I/O avanzate» è attiva. Di norma è disattivata.
 
@@ -57,7 +57,9 @@ Quando smonti, impacchetti o sposti un deposito, ora il lavoro comincia solo qua
 
 - **Le porte in modalità di uscita** ora consegnano gli edifici impacchettati che si trovano in un deposito digitale.
 
-- **I grandi depositi d'archivio** rallentano meno il gioco, che non controlla più di continuo ogni pila.
+- **I droni** ora funzionano anche dopo la rimozione di una mod che aveva assegnato loro un lavoro. Conservano quello che trasportano.
+
+- **I grandi depositi d'archivio** rallentano meno il gioco, che non controlla più di continuo ogni pila. [Dietro le quinte](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Buono a sapersi
 

@@ -1,4 +1,4 @@
-<!-- English text 926f4f95bcb8. Warning: Advertencia -->
+<!-- English text 6238207ae745. Warning: Advertencia -->
 *Traducido del inglés. Si algo no queda claro, consulta la [versión en inglés](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
@@ -21,7 +21,7 @@ Un brazo de transferencia puede llenar su salida hasta la cantidad que elijas de
 Arrastra una cinta a través de una pared, o por debajo de una máquina o de otra cinta, hasta una casilla libre. El juego planifica la cinta de pared o el túnel. Si hay roca natural, mínala primero. Conecta a la red eléctrica las cintas que siguen después de un túnel. [Demo interactiva](https://umanamente.github.io/rfe/guide/belts/) · [Cómo se hizo](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Los almacenes esperan tu decisión**\
-Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que esté vacío. Apunta a la señal de pausa que aparece encima para elegir entre esperar, dejar los objetos alrededor o destruirlos. [Leer más](https://umanamente.github.io/rfe/devices/storage/)
+Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que esté vacío. Apunta a la señal de pausa que aparece encima para elegir entre esperar, dejar los objetos alrededor o destruirlos. [Leer más](https://umanamente.github.io/rfe/devices/storage/) · [Cómo se hizo](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 ### Más novedades
 
@@ -43,9 +43,9 @@ Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que
 
 - **Las gravinaves** conservan sus almacenes y su carga cuando guardas en pleno vuelo, cargas la partida y aterrizas.
 
-- **Los colonos** ya no se quedan con hambre por tener su comida en un puerto E/S avanzado al que no pueden llegar.
+- **Los colonos** ya no se quedan con hambre por tener su comida en un puerto E/S avanzado al que no pueden llegar. [Cómo se hizo](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
-- **Los puertos** conservan sus enlaces mientras su almacén está en otro mapa.
+- **Los puertos** conservan sus enlaces mientras su almacén está en otro mapa. [Cómo se hizo](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
 - **Los proyectos** pueden usar un almacén encerrado entre paredes a través de un puerto E/S avanzado si activas “Parche de acceso mediante puertos E/S avanzados”. Esta opción viene desactivada por defecto.
 
@@ -57,7 +57,9 @@ Si ordenas desmontar, empacar o mover un almacén, el trabajo ahora espera a que
 
 - **Los puertos de salida** ahora entregan los edificios empacados que hay en un almacén digital.
 
-- **Los almacenes de archivo grandes** ralentizan menos el juego, que ya no revisa todas las pilas a cada momento.
+- **Los drones** vuelven a funcionar cuando quitas un mod que les había dado un trabajo. Conservan lo que llevan.
+
+- **Los almacenes de archivo grandes** ralentizan menos el juego, que ya no revisa todas las pilas a cada momento. [Cómo se hizo](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
 ### Conviene saber
 
