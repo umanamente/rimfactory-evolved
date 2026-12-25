@@ -11,6 +11,7 @@ on:
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: { required: false }
       ANTHROPIC_API_KEY: { required: false }
+      OPENAI_API_KEY: { required: false }
       GEMINI_API_KEY: { required: false }
     outputs:
       written: { value: '${{ jobs.texts.outputs.written }}' }
@@ -43,7 +44,7 @@ jobs:
       written: ${{ steps.write.outputs.written }}
     env:
       VERSION: ${{ inputs.version }}
-      # "subscription" uses the limits of the Claude subscription, "api" the paid API. See note_writers.json.
+      # "subscription" uses the limits of the Claude subscription, "api" the Claude API, "openai" the OpenAI API. See note_writers.json.
       WRITERS: ${{ vars.NOTE_WRITERS || 'subscription' }}
     steps:
       - uses: actions/checkout@v7
@@ -82,6 +83,7 @@ jobs:
           RELEASE: ${{ inputs.commit }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if timeout 40m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --use "$WRITERS" --report "$RUNNER_TEMP/report.md" ${AGAIN:+--again}
@@ -109,6 +111,7 @@ jobs:
           LANGUAGES: ${{ inputs.languages }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/note_translator.py --version "$VERSION" --use "$WRITERS" --languages "$LANGUAGES" || {

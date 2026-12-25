@@ -409,7 +409,7 @@ class Profiles(unittest.TestCase):
             profile = settings["profiles"][name]
             self.assertIn(profile["provider"], settings["providers"])
             if profile["max_cost"]:
-                for model in filter(None, (profile["writer"], profile.get("scout"))):
+                for model in filter(None, (profile["writer"], profile["translator"], profile.get("scout"))):
                     self.assertIn(model, settings["prices"])
 
     def test_the_meter_stops_at_the_limit(self):
@@ -418,6 +418,61 @@ class Profiles(unittest.TestCase):
         meter.add("big", input=1000, output=1000, cache_read=None)
         self.assertAlmostEqual(meter.cost, 0.024)
         self.assertRaises(RuntimeError, meter.start)
+
+
+class OpenAi(unittest.TestCase):
+    """The package of OpenAI is replaced, so these tests cost nothing."""
+
+    def write(self, *answers):
+        self.requests = []
+
+        def create(**request):
+            self.requests.append(copy.deepcopy(request))
+            events = answers[len(self.requests) - 1]
+            stream = mock.MagicMock()
+            stream.__enter__.return_value = events if isinstance(events, list) else [mock.Mock(spec=["type"], type="response.output_text.delta"), events]
+            return stream
+
+        package = mock.Mock(OpenAIError=ConnectionError)
+        package.OpenAI.return_value.responses.create = create
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        with mock.patch.dict("sys.modules", openai=package):
+            return write_with_first(settings, ["openai"], {"OPENAI_API_KEY": "key\n"}, Changes("old", "new", git), "1.1.0")
+
+    @staticmethod
+    def answer(notes=None, *calls, status="completed", reason=None):
+        output = [mock.Mock(type="reasoning"), *(mock.Mock(type="function_call", call_id=f"c{i}", arguments=json.dumps(values)) for i, (_, values) in enumerate(calls))]
+        for item, (name, _) in zip(output[1:], calls):
+            item.name = name
+        for item in output:
+            item.model_dump.return_value = {"type": item.type}
+        details = mock.Mock(cached_tokens=8000, cache_write_tokens=1000)
+        response = mock.Mock(output=output, output_text=json.dumps(notes) if notes else "", status=status, incomplete_details=reason and mock.Mock(reason=reason),
+                             usage=mock.Mock(input_tokens=10000, output_tokens=500, input_tokens_details=details))
+        return mock.Mock(type=f"response.{status}", response=response)
+
+    def test_the_files_are_marked_for_the_cache_and_every_token_is_paid_once(self):
+        name, writer, notes, _ = self.write(self.answer(GOOD), self.answer(GOOD))
+        self.assertEqual((name, notes), ("openai", GOOD))
+        first, second = (request["input"][0]["content"] for request in self.requests)
+        self.assertEqual(first[0], second[0])
+        self.assertIn("class Arm {}", first[0]["text"])
+        self.assertIn("prompt_cache_breakpoint", first[0])
+        self.assertAlmostEqual(writer.backend.meter.cost, 2 * (1000 * 8 + 1000 * 10 + 8000 * 0.4 + 500 * 40) / 1e6)
+
+    def test_an_opened_file_follows_the_thoughts_of_the_model(self):
+        self.write(self.answer(None, ("read_file", {"path": "Tests/Arm.cs"})), self.answer(GOOD), self.answer(GOOD))
+        thought, call, result = self.requests[1]["input"][1:]
+        self.assertEqual([thought["type"], call["type"], result["call_id"]], ["reasoning", "function_call", "c0"])
+        self.assertIn("class ArmTest {}", result["output"])
+
+    def test_a_missing_answer_is_a_reason_to_go_on(self):
+        broken = mock.Mock(type="response.failed", response=mock.Mock(usage=None, error=mock.Mock(message="server is busy")))
+        for answer, reason in ((self.answer(status="incomplete", reason="max_output_tokens"), "max_output_tokens"), (self.answer(), "refused"), (broken, "busy"),
+                               ([], "connection ended"), ([mock.Mock(type="error", message="no credits")], "no credits")):
+            _, _, notes, failed = self.write(answer)
+            self.assertIsNone(notes)
+            self.assertIn(reason, failed[0])
 
 
 class Subscription(unittest.TestCase):

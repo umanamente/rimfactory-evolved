@@ -19,7 +19,7 @@ PLAN_TIMEOUT = 900  # Claude Code repeats failed requests itself, so one run can
 class Meter:
     """Counts dollars and requests of one profile."""
 
-    def __init__(self, prices, max_cost, max_requests=25):
+    def __init__(self, prices, max_cost, max_requests=60):
         self.prices, self.max_cost, self.max_requests = prices, max_cost, max_requests
         self.cost, self.requests, self.started = 0.0, 0, time.monotonic()
 
@@ -88,7 +88,7 @@ class ClaudeChat:
 
 
 class OpenAiStyle:
-    """Gemini, OpenAI, OpenRouter, a local Ollama and other services with the OpenAI chat format. Only the address differs."""
+    """Gemini, OpenRouter, a local Ollama and other services with the older chat format of OpenAI. Only the address differs."""
 
     def __init__(self, key, meter, url=None):
         import openai
@@ -126,6 +126,55 @@ class OpenAiChat:
 
     def reply(self, results):
         self.messages += [{"role": "tool", "tool_call_id": i, "content": text} for i, text, _ in results]
+
+    def say(self, text):
+        self.messages.append({"role": "user", "content": text})
+
+
+class OpenAi(OpenAiStyle):
+    """OpenAI itself. Its newer models use tools only in the Responses API, which the other services do not have."""
+
+    def chat(self, *args):
+        return OpenAiResponse(self, *args)
+
+
+class OpenAiResponse:
+    def __init__(self, backend, model, system, schema, tools, files, task):
+        self.backend, self.model = backend, model
+        # The mark behind the files lets the next chat read them from the cache at a twentieth of the price.
+        content = [{"type": "input_text", "text": files, "prompt_cache_breakpoint": {"mode": "explicit"}}, {"type": "input_text", "text": task}]
+        self.messages = [{"role": "user", "content": content}]
+        self.request = {"model": model, "instructions": system, "max_output_tokens": 32000, "reasoning": {"effort": "high"},
+                        "store": False, "include": ["reasoning.encrypted_content"],  # OpenAI keeps nothing, so its thoughts are sent back too.
+                        "text": {"format": {"type": "json_schema", "name": "answer", "strict": True, "schema": schema}}}
+        if tools:
+            self.request["tools"] = [{"type": "function", "name": n, "description": d, "parameters": s, "strict": True} for n, d, s in tools]
+
+    def next(self):
+        self.backend.meter.start()
+        answer = None
+        with self.backend.client.responses.create(input=self.messages, stream=True, **self.request) as stream:
+            for event in stream:
+                if event.type == "error":
+                    raise RuntimeError(f"No usable answer: {event.message}")
+                answer = getattr(event, "response", answer)  # The last event holds the whole answer.
+        if not answer or not answer.usage:
+            raise RuntimeError(f"No usable answer: {answer.error.message if answer and answer.error else 'the connection ended'}")
+        usage, details = answer.usage, answer.usage.input_tokens_details
+        written = getattr(details, "cache_write_tokens", None) or 0
+        self.backend.meter.add(self.model, input=usage.input_tokens - details.cached_tokens - written, output=usage.output_tokens,
+                               cache_write=written, cache_read=details.cached_tokens)
+        if answer.status != "completed":
+            raise RuntimeError(f"No usable answer: {answer.incomplete_details.reason if answer.incomplete_details else answer.status}")
+        self.messages += [item.model_dump(exclude_none=True) for item in answer.output]
+        if calls := [(i.call_id, i.name, json.loads(i.arguments)) for i in answer.output if i.type == "function_call"]:
+            return calls, None
+        if not answer.output_text:
+            raise RuntimeError("No usable answer: the model refused")
+        return [], json.loads(answer.output_text)
+
+    def reply(self, results):
+        self.messages += [{"type": "function_call_output", "call_id": i, "output": text} for i, text, _ in results]
 
     def say(self, text):
         self.messages.append({"role": "user", "content": text})
@@ -222,7 +271,7 @@ class ClaudeCodeChat:
         self.text = text
 
 
-KINDS = {"claude": Claude, "subscription": ClaudeCode}
+KINDS = {"claude": Claude, "subscription": ClaudeCode, "openai": OpenAi}
 
 
 def connect(settings, name, keys, prices):

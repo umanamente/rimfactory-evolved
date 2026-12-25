@@ -113,10 +113,13 @@ To change the style, edit the guide. Everything that the model must know about t
 
 | Mode | Order | Secrets |
 |---|---|---|
-| `subscription` | The limits of a Claude subscription, then the modes below | `CLAUDE_CODE_OAUTH_TOKEN` |
-| `api` | The paid Claude API with a limit for each release, then a free Gemini model | `ANTHROPIC_API_KEY`, `GEMINI_API_KEY` |
+| `subscription` | The limits of a Claude subscription, then OpenAI, the Claude API and a free Gemini model | `CLAUDE_CODE_OAUTH_TOKEN` |
+| `openai` | The OpenAI API, then the same others | `OPENAI_API_KEY` |
+| `api` | The Claude API, then OpenAI and a free Gemini model | `ANTHROPIC_API_KEY`, `GEMINI_API_KEY` |
 
-A model without its secret is left out.
+A model without its secret is left out. The paid ones have a limit for each release, `max_cost` in dollars. When their credits run out, the next model takes over.
+
+ChatGPT Pro and Business include monthly [credits for the OpenAI API](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), which end with each billing month. Keep Auto Recharge off, so nothing is charged to a card. The limits and credits of Codex itself cannot be used here.
 
 ### Translations
 
