@@ -114,7 +114,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
-          if timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --use "$WRITERS" --report "$RUNNER_TEMP/report.md" ${AGAIN:+--again}
+          if timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --use "$WRITERS" --report "$RUNNER_TEMP/report.md" --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
           then
             echo "written=true" >> "$GITHUB_OUTPUT"
             cat "Docs/ReleaseNotes/$VERSION/notes.md" >> "$GITHUB_STEP_SUMMARY"
@@ -135,7 +135,23 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" ${AGAIN:+--again}
+        run: timeout 60m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
+
+      # Every answer of a model with the mistakes found in it, also when the run failed, was cancelled or took too long. Never in the repository.
+      - name: Keep the attempts
+        id: attempts
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: attempts
+          path: ${{ runner.temp }}/attempts/
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 30
+      - name: Link the attempts
+        if: always() && steps.attempts.outputs.artifact-url
+        run: 'echo "All attempts with the mistakes found in them: [attempts.zip](${{ steps.attempts.outputs.artifact-url }}), kept for 30 days." >> "$GITHUB_STEP_SUMMARY"'
 
       - name: Use a draft
         if: contains(inputs.task, 'Use the draft')
