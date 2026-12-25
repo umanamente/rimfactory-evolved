@@ -1,5 +1,7 @@
 # Sharing field searches between drones at one station
 
+<!-- summary: Drones of one station share the search for work in a field and take the nearest cells first, so they fly much less. -->
+
 During sowing, we observed drones working up a strip of a field and then flying back to the bottom to start the next strip. In several cases the nearest unplanted cell was in the adjacent row, only one cell from the drone’s current position.
 
 We wanted each drone to continue with nearby work. Searching the whole area again after every planting would have repeated many of the same checks, particularly when several drones were flying from the same station.

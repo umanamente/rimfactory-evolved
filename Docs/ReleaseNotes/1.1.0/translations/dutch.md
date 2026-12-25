@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Waarschuwing -->
-*Vertaald uit het Engels. Is iets onduidelijk, bekijk dan de [Engelse versie](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Waarschuwing -->
+*Vertaald uit het Engels. Is iets onduidelijk, bekijk dan de [Engelse versie](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Armen kunnen de voorraad bij een machine op peil houden en banden kunnen dwars d
 ### Uitgelicht
 
 **Voorraad bij een machine**\
-Een overslagarm (transfer arm) kan zijn uitvoerplek aanvullen tot het aantal dat je per item kiest en stopt dan. Zo houdt hij bijvoorbeeld 20 stuks van een ingrediënt klaar bij een machine. Kies “Keep stocked” in “Arm settings”, of “Batches” om telkens een gekozen aantal te verplaatsen. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Voorraad bij een machine](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Een overslagarm (transfer arm) kan zijn uitvoerplek aanvullen tot het aantal dat je per item kiest en stopt dan. Zo houdt hij bijvoorbeeld 20 stuks van een ingrediënt klaar bij een machine. Kies “Keep stocked” in “Arm settings”, of “Batches” om telkens een gekozen aantal te verplaatsen. [Interactieve demo](https://umanamente.github.io/rfe/guide/pullers/) · [Achter de schermen](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Banden door en onder obstakels**\
-Sleep een transportband (conveyor belt) door een muur, of onder een machine of andere band door, naar een vrij vakje. Het spel plant de muurband of tunnel dan voor je in. Hak natuurlijke rots eerst weg en sluit de lijn achter een tunnel aan op stroom. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Banden door en onder obstakels](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Sleep een transportband (conveyor belt) door een muur, of onder een machine of andere band door, naar een vrij vakje. Het spel plant de muurband of tunnel dan voor je in. Hak natuurlijke rots eerst weg en sluit de lijn achter een tunnel aan op stroom. [Interactieve demo](https://umanamente.github.io/rfe/guide/belts/) · [Achter de schermen](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Opslag wacht op je keuze**\
-Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als die leeg is. Ga met de muis naar het pauzeteken boven de eenheid en kies of je wacht, de items eromheen neerlegt of ze vernietigt. [Lees meer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als die leeg is. Ga met de muis naar het pauzeteken boven de eenheid en kies of je wacht, de items eromheen neerlegt of ze vernietigt. [Lees meer](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Ook nieuw
 
-- **De gekoelde digitale opslag** (refrigerated digital storage unit) en de gekoelde I/O-poort (fridge I/O port) koelen hun items nu ook zonder koelkastmod.
+- **De gekoelde digitale opslag** (refrigerated digital storage unit) en de gekoelde I/O-poort (fridge I/O port) koelen hun items nu ook zonder koelkastmod. [Lees meer](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Banden** kunnen met “Batch” een gekozen aantal of een volle stapel verzamelen. Standaard vertrekt een onvolledige stapel als er 10 seconden lang geen nieuwe items bij komen.
 
-- **Slachthuizen** (slaughterhouse) laten zien hoeveel dieren je hebt en kunnen de limieten van de kolonie voor automatisch slachten volgen. Dat kies je bij “Slaughter”.
+- **Slachthuizen** (slaughterhouse) laten zien hoeveel dieren je hebt en kunnen de limieten van de kolonie voor automatisch slachten volgen. Dat kies je bij “Slaughter”. [Interactieve demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Bouwkoeriers en bouwkaravanen** (construction courier, construction caravan) kunnen materialen uit een archiefopslag (archival storage unit) halen. Koppel de opslag bij “Links”.
+- **Bouwkoeriers en bouwkaravanen** (construction courier, construction caravan) kunnen materialen uit een archiefopslag (archival storage unit) halen. Koppel de opslag bij “Links”. [Lees meer](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Items op banden en in archiefopslag** tellen nu mee in de grondstoffenlijst. Opdrachten met “doe totdat je er x hebt” tellen ook items op banden mee. Voor items in archiefopslag hebben kolonisten nog steeds een poort nodig.
 
@@ -59,7 +61,7 @@ Als je een opslageenheid afbreekt, inpakt of verplaatst, gebeurt dat nu pas als 
 
 ### Goed om te weten
 
-- **Armen en machines met een limiet** maar zonder zone stoppen misschien eerder, omdat items op banden en in archiefopslag nu meetellen. In de modinstellingen kun je dit uitzetten.
+- **Armen en machines met een limiet** maar zonder zone stoppen misschien eerder, omdat items op banden en in archiefopslag nu meetellen. In de modinstellingen kun je dit uitzetten. [Lees meer](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Wil je de keuze overslaan, zet dan “Unload storage units before deconstruction” aan in de modinstellingen. Dit vervangt de oude optie om items te behouden.
 

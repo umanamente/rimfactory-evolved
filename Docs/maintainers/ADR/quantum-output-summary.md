@@ -1,5 +1,7 @@
 # Reporting exceptional items from quantum assemblers
 
+<!-- summary: Prime quantum assemblers send one collected report about Masterwork and Legendary items instead of a letter for each of them. -->
+
 RimWorld normally sends a letter when someone makes a Masterwork or Legendary item. Once a prime quantum assembler had learned a recipe, it could turn out items of these qualities several times in quick succession. With several assemblers working, the player could receive a long series of letters for the same product.
 
 We considered switching off these letters for the prime model. We still wanted to know how many Legendary items the workshop had produced, including items that had already been sold. Counting the products left in storage would have given us a different figure.

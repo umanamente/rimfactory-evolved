@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Uwaga -->
-*Przetłumaczono z angielskiego. Jeśli coś jest niejasne, zajrzyj do [wersji angielskiej](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Uwaga -->
+*Przetłumaczono z angielskiego. Jeśli coś jest niejasne, zajrzyj do [wersji angielskiej](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Ramiona mogą utrzymywać zapas przy maszynie, a taśmociągi da się poprowadzi
 ### Najważniejsze zmiany
 
 **Zapas przy maszynie**\
-Ramię przeładunkowe (transfer arm) może uzupełniać zapas w miejscu, w którym odkłada przedmioty. Gdy każdego jest tyle, ile wybierzesz, ramię się zatrzymuje. Na przykład utrzymuje przy maszynie 20 sztuk składnika. W oknie „Arm settings” wybierz „Keep stocked” albo „Batches”, jeśli ramię ma przenosić wybraną liczbę sztuk naraz. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Zapas przy maszynie](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Ramię przeładunkowe (transfer arm) może uzupełniać zapas w miejscu, w którym odkłada przedmioty. Gdy każdego jest tyle, ile wybierzesz, ramię się zatrzymuje. Na przykład utrzymuje przy maszynie 20 sztuk składnika. W oknie „Arm settings” wybierz „Keep stocked” albo „Batches”, jeśli ramię ma przenosić wybraną liczbę sztuk naraz. [Interaktywne demo](https://umanamente.github.io/rfe/guide/pullers/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Taśmociągi mimo przeszkód**\
-Przeciągnij taśmociąg (conveyor belt) przez ścianę albo pod maszyną lub innym taśmociągiem aż do wolnego pola. Gra sama zaplanuje taśmociąg w ścianie lub tunel. Naturalną skałę trzeba najpierw wykopać, a linię za tunelem podłączyć do prądu. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Taśmociągi mimo przeszkód](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Przeciągnij taśmociąg (conveyor belt) przez ścianę albo pod maszyną lub innym taśmociągiem aż do wolnego pola. Gra sama zaplanuje taśmociąg w ścianie lub tunel. Naturalną skałę trzeba najpierw wykopać, a linię za tunelem podłączyć do prądu. [Interaktywne demo](https://umanamente.github.io/rfe/guide/belts/) · [Kulisy powstania](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Magazyn czeka na twoją decyzję**\
-Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wtedy, gdy jest pusty. Najedź kursorem na znak pauzy nad magazynem i zdecyduj, czy chcesz poczekać, wyładować przedmioty obok niego, czy je zniszczyć. [Czytaj więcej](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wtedy, gdy jest pusty. Najedź kursorem na znak pauzy nad magazynem i zdecyduj, czy chcesz poczekać, wyładować przedmioty obok niego, czy je zniszczyć. [Czytaj więcej](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Inne nowości
 
-- **Chłodzony magazyn cyfrowy** (refrigerated digital storage unit) i chłodzony port we/wy (fridge I/O port) chłodzą teraz przedmioty bez moda na lodówki.
+- **Chłodzony magazyn cyfrowy** (refrigerated digital storage unit) i chłodzony port we/wy (fridge I/O port) chłodzą teraz przedmioty bez moda na lodówki. [Czytaj więcej](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Taśmociągi** mogą zbierać wybraną liczbę sztuk albo pełny stos. Ustawisz to przyciskiem „Batch”. Domyślnie niepełny stos rusza dalej po 10 sekundach bez nowych przedmiotów.
 
-- **Rzeźnie** (slaughterhouse) pokazują, ile masz zwierząt, i mogą trzymać się limitów automatycznego uboju w kolonii. Wybierzesz to na karcie „Slaughter”.
+- **Rzeźnie** (slaughterhouse) pokazują, ile masz zwierząt, i mogą trzymać się limitów automatycznego uboju w kolonii. Wybierzesz to na karcie „Slaughter”. [Interaktywne demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Kuriery budowlane i karawany budowlane** (construction courier, construction caravan) mogą pobierać materiały z magazynu archiwalnego (archival storage unit). Podłącz go na karcie „Links”.
+- **Kuriery budowlane i karawany budowlane** (construction courier, construction caravan) mogą pobierać materiały z magazynu archiwalnego (archival storage unit). Podłącz go na karcie „Links”. [Czytaj więcej](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Przedmioty na taśmociągach i w magazynach archiwalnych** wliczają się teraz do listy zasobów. Zlecenia „rób do uzyskania X” też uwzględniają taśmociągi. Żeby wziąć coś z magazynu archiwalnego, koloniści nadal potrzebują portu.
 
@@ -59,7 +61,7 @@ Rozbiórka, pakowanie i przenoszenie magazynu zaczynają się teraz dopiero wted
 
 ### Warto wiedzieć
 
-- **Ramiona i maszyny z limitem**, ale bez wybranej strefy, mogą zatrzymać się wcześniej, bo do limitu wliczają się teraz przedmioty na taśmociągach i w magazynach archiwalnych. Możesz to wyłączyć w ustawieniach moda.
+- **Ramiona i maszyny z limitem**, ale bez wybranej strefy, mogą zatrzymać się wcześniej, bo do limitu wliczają się teraz przedmioty na taśmociągach i w magazynach archiwalnych. Możesz to wyłączyć w ustawieniach moda. [Czytaj więcej](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Jeśli nie chcesz za każdym razem decydować, co zrobić z zawartością magazynu, włącz „Unload storage units before deconstruction” w ustawieniach moda. Ta opcja zastępuje dawną opcję zachowywania przedmiotów.
 

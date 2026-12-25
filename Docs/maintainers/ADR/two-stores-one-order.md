@@ -1,5 +1,7 @@
 # Filling one order from two digital stores
 
+<!-- summary: A construction wagon with a network link takes one order from several digital storage units and leaves the reserve that you set. -->
+
 A smart port had a single source. With the networked wagons we wanted to draw materials from several stores on the same trip. A colony might keep most of its steel beside the workshops and a smaller supply in the main storeroom. An order for a new building could use some of each.
 
 Our first network panel used an order for 40 steel and four components. The central store held 55 steel. We wanted to leave 40 of those for other work, so the wagon could take 15 there. The industrial store could supply the remaining 25. We wanted to be able to see why the wagon had contacted a second store while the first still had steel.

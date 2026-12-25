@@ -1,5 +1,7 @@
 # Keeping furnace heat continuous across orders
 
+<!-- summary: Why a furnace stays hot between two orders and starts to cool only when no more work is waiting. -->
+
 We wanted the furnace to show whether it was working, how much fuel remained and when it had stopped. We started with the wood-fired blast furnace, then adapted the design for the industrial and induction models.
 
 <!-- decision-figure: kilns.png -->

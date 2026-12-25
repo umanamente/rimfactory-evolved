@@ -1,5 +1,7 @@
 # Containing explosions in the armoured slaughterhouse
 
+<!-- summary: Why the armoured slaughterhouse exists: it contains the explosions of animals such as boomalopes, and warns about effects of other mods that it does not know. -->
+
 The first automatic slaughterhouse used a gripper to pull an animal into a wooden enclosure. Two red doors closed over the opening. During the first tests the animal disappeared into the machine, but the blood appeared on the ground where it had been standing.
 
 Moving the effect to the machine raised a second question. A boomalope explodes when it dies. With the original equipment, that explosion could start a fire in the middle of the workshop. We wanted the player to be able to process these animals automatically, and we wanted a reason to build a more expensive machine for them.

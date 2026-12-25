@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Cảnh báo -->
-*Dịch từ tiếng Anh. Nếu có chỗ nào chưa rõ, hãy xem [bản tiếng Anh](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Cảnh báo -->
+*Dịch từ tiếng Anh. Nếu có chỗ nào chưa rõ, hãy xem [bản tiếng Anh](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Tay chuyển hàng có thể giữ cho máy luôn đủ hàng, còn băng chuy�
 ### Nổi bật
 
 **Luôn có sẵn hàng cạnh máy**\
-Với từng loại vật phẩm, tay chuyển hàng (transfer arm) có thể bù hàng ở đầu ra cho đủ số lượng bạn chọn rồi dừng. Ví dụ, nó giữ sẵn 20 nguyên liệu cùng loại cạnh máy. Chọn "Keep stocked" trong "Arm settings", hoặc "Batches" để mỗi lần chuyển một số lượng đã chọn. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Luôn có sẵn hàng cạnh máy](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Với từng loại vật phẩm, tay chuyển hàng (transfer arm) có thể bù hàng ở đầu ra cho đủ số lượng bạn chọn rồi dừng. Ví dụ, nó giữ sẵn 20 nguyên liệu cùng loại cạnh máy. Chọn "Keep stocked" trong "Arm settings", hoặc "Batches" để mỗi lần chuyển một số lượng đã chọn. [Bản demo tương tác](https://umanamente.github.io/rfe/guide/pullers/) · [Hậu trường](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Băng chuyền vượt vật cản**\
-Kéo băng chuyền (conveyor belt) xuyên qua tường, hoặc bên dưới máy hay băng chuyền khác, đến một ô trống. Game sẽ tự đặt bản thiết kế băng chuyền trong tường (wall belt) hoặc băng chuyền ngầm (underground belt). Nếu vướng đá tự nhiên thì hãy đào trước, và nhớ nối điện cho đoạn băng chuyền phía sau đoạn ngầm. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Băng chuyền vượt vật cản](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Kéo băng chuyền (conveyor belt) xuyên qua tường, hoặc bên dưới máy hay băng chuyền khác, đến một ô trống. Game sẽ tự đặt bản thiết kế băng chuyền trong tường (wall belt) hoặc băng chuyền ngầm (underground belt). Nếu vướng đá tự nhiên thì hãy đào trước, và nhớ nối điện cho đoạn băng chuyền phía sau đoạn ngầm. [Bản demo tương tác](https://umanamente.github.io/rfe/guide/belts/) · [Hậu trường](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Kho chờ bạn chọn**\
-Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đến khi kho trống. Trỏ chuột vào biểu tượng tạm dừng phía trên kho để chọn chờ tiếp, dỡ đồ ra xung quanh hoặc hủy đồ. [Đọc thêm](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đến khi kho trống. Trỏ chuột vào biểu tượng tạm dừng phía trên kho để chọn chờ tiếp, dỡ đồ ra xung quanh hoặc hủy đồ. [Đọc thêm](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Điểm mới khác
 
-- **Kho lạnh kỹ thuật số** (refrigerated digital storage unit) và cổng vào/ra giữ lạnh (fridge I/O port) giờ tự làm lạnh đồ mà không cần mod tủ lạnh.
+- **Kho lạnh kỹ thuật số** (refrigerated digital storage unit) và cổng vào/ra giữ lạnh (fridge I/O port) giờ tự làm lạnh đồ mà không cần mod tủ lạnh. [Đọc thêm](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Băng chuyền** có thể gom đủ số lượng đã chọn hoặc đủ một chồng nhờ "Batch". Theo mặc định, chồng chưa đủ sẽ được chuyển đi nếu 10 giây không có thêm đồ mới.
 
-- **Lò mổ** (slaughterhouse) hiển thị số động vật bạn đang có và có thể theo giới hạn giết mổ tự động của thuộc địa. Chọn trong "Slaughter".
+- **Lò mổ** (slaughterhouse) hiển thị số động vật bạn đang có và có thể theo giới hạn giết mổ tự động của thuộc địa. Chọn trong "Slaughter". [Bản demo tương tác](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Xe xây dựng cỡ vừa (construction courier) và cỡ lớn (construction caravan)** có thể lấy vật liệu từ kho kỹ thuật số siêu lớn (archival storage unit). Kết nối kho trong "Links".
+- **Xe xây dựng cỡ vừa (construction courier) và cỡ lớn (construction caravan)** có thể lấy vật liệu từ kho kỹ thuật số siêu lớn (archival storage unit). Kết nối kho trong "Links". [Đọc thêm](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Đồ trên băng chuyền và trong kho kỹ thuật số siêu lớn** giờ được tính vào danh sách tài nguyên. Công việc "làm đến khi đủ X lần" cũng tính cả đồ trên băng chuyền. Cư dân vẫn cần một cổng vào/ra (I/O port) để lấy đồ trong kho siêu lớn.
 
@@ -59,7 +61,7 @@ Lệnh tháo dỡ, đóng gói hoặc di chuyển kho chứa giờ sẽ chờ đ
 
 ### Nên biết
 
-- **Tay chuyển hàng và máy có đặt giới hạn** nhưng không chọn khu vực có thể dừng sớm hơn, vì đồ trên băng chuyền và trong kho kỹ thuật số siêu lớn giờ cũng được tính. Bạn có thể tắt điều này trong cài đặt mod.
+- **Tay chuyển hàng và máy có đặt giới hạn** nhưng không chọn khu vực có thể dừng sớm hơn, vì đồ trên băng chuyền và trong kho kỹ thuật số siêu lớn giờ cũng được tính. Bạn có thể tắt điều này trong cài đặt mod. [Đọc thêm](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Bật "Unload storage units before deconstruction" trong cài đặt mod để bỏ qua bước chọn. Tùy chọn này thay cho tùy chọn cũ dùng để giữ lại đồ.
 

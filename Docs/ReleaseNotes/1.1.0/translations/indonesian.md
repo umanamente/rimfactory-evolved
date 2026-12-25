@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Peringatan -->
-*Diterjemahkan dari bahasa Inggris. Jika ada yang kurang jelas, lihat [versi bahasa Inggris](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Peringatan -->
+*Diterjemahkan dari bahasa Inggris. Jika ada yang kurang jelas, lihat [versi bahasa Inggris](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Lengan pemindah bisa menjaga stok bahan di mesin, dan konveyor bisa melintasi ma
 ### Sorotan
 
 **Stok di samping mesin**\
-Lengan pemindah (transfer arm) bisa mengisi ulang tempat output-nya sampai jumlah yang kamu tentukan untuk tiap barang, lalu berhenti. Misalnya, lengan menjaga agar selalu ada 20 unit suatu bahan di mesin. Pilih “Keep stocked” di “Arm settings”, atau “Batches” untuk memindahkan barang dalam jumlah tertentu sekali jalan. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Stok di samping mesin](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Lengan pemindah (transfer arm) bisa mengisi ulang tempat output-nya sampai jumlah yang kamu tentukan untuk tiap barang, lalu berhenti. Misalnya, lengan menjaga agar selalu ada 20 unit suatu bahan di mesin. Pilih “Keep stocked” di “Arm settings”, atau “Batches” untuk memindahkan barang dalam jumlah tertentu sekali jalan. [Demo interaktif](https://umanamente.github.io/rfe/guide/pullers/) · [Di balik layar](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Konveyor melewati rintangan**\
-Tarik jalur konveyor (conveyor belt) menembus dinding atau lewat di bawah mesin dan konveyor lain, sampai ke petak kosong. Game akan merencanakan konveyor dinding atau terowongannya. Kalau ada batu alam, tambang dulu. Jalur setelah terowongan perlu disambungkan ke listrik. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Konveyor melewati rintangan](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Tarik jalur konveyor (conveyor belt) menembus dinding atau lewat di bawah mesin dan konveyor lain, sampai ke petak kosong. Game akan merencanakan konveyor dinding atau terowongannya. Kalau ada batu alam, tambang dulu. Jalur setelah terowongan perlu disambungkan ke listrik. [Demo interaktif](https://umanamente.github.io/rfe/guide/belts/) · [Di balik layar](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Gudang menunggu pilihanmu**\
-Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menunggu sampai gudang itu kosong. Arahkan kursor ke tanda jeda di atasnya, lalu pilih: tunggu, keluarkan isinya ke sekitar gudang, atau hancurkan isinya. [Selengkapnya](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menunggu sampai gudang itu kosong. Arahkan kursor ke tanda jeda di atasnya, lalu pilih: tunggu, keluarkan isinya ke sekitar gudang, atau hancurkan isinya. [Selengkapnya](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Hal baru lainnya
 
-- **Gudang pendingin digital** (refrigerated digital storage unit) dan port I/O pendingin (fridge I/O port) kini mendinginkan isinya tanpa perlu mod kulkas.
+- **Gudang pendingin digital** (refrigerated digital storage unit) dan port I/O pendingin (fridge I/O port) kini mendinginkan isinya tanpa perlu mod kulkas. [Selengkapnya](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Konveyor** bisa mengumpulkan barang sampai jumlah tertentu atau satu stack penuh lewat “Batch”. Secara default, stack yang belum penuh akan diberangkatkan setelah 10 detik tanpa barang baru.
 
-- **Rumah jagal** (slaughterhouse) menampilkan jumlah hewanmu dan bisa mengikuti batas auto-slaughter koloni. Pilihannya ada di “Slaughter”.
+- **Rumah jagal** (slaughterhouse) menampilkan jumlah hewanmu dan bisa mengikuti batas auto-slaughter koloni. Pilihannya ada di “Slaughter”. [Demo interaktif](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Gerobak konstruksi sedang dan besar** (construction courier dan construction caravan) bisa mengambil bahan dari gudang arsip digital (archival storage unit). Sambungkan di “Links”.
+- **Gerobak konstruksi sedang dan besar** (construction courier dan construction caravan) bisa mengambil bahan dari gudang arsip digital (archival storage unit). Sambungkan di “Links”. [Selengkapnya](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Barang di konveyor dan gudang arsip** kini ikut dihitung di daftar sumber daya. Bill “Do until you have X” juga menghitung barang di konveyor. Kolonis tetap butuh port untuk mengambil barang dari gudang arsip.
 
@@ -59,7 +61,7 @@ Kalau kamu membongkar, mengemas, atau memindahkan gudang, prosesnya kini menungg
 
 ### Perlu diketahui
 
-- **Lengan dan mesin yang punya batas** tapi tanpa zona bisa berhenti lebih awal, karena barang di konveyor dan gudang arsip kini ikut dihitung. Ini bisa dimatikan di pengaturan mod.
+- **Lengan dan mesin yang punya batas** tapi tanpa zona bisa berhenti lebih awal, karena barang di konveyor dan gudang arsip kini ikut dihitung. Ini bisa dimatikan di pengaturan mod. [Selengkapnya](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Kalau tidak mau memilih setiap kali membongkar gudang, aktifkan “Unload storage units before deconstruction” di pengaturan mod. Opsi ini menggantikan opsi lama untuk mempertahankan isi gudang.
 

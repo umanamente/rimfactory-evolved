@@ -1,5 +1,7 @@
 # Filming a game that is paused
 
+<!-- summary: How the film about the mod was made: a script builds the colony and the game runs one step for each picture. -->
+
 We wanted a film of a working colony, a little under two minutes long. The camera would start in a pasture, fly over workshops, a mine, a storage hall, fields and a building site, and rise until the whole map was visible. Every belt, machine and drone on that map had to work while we filmed it. A screen recording would have kept every moment in which the game fell behind.
 
 We took the clock away from the game instead. A script builds the base, moves the camera and lets the game calculate one step. The game pauses, we save the picture, and only then does the next step begin. A picture may take a few milliseconds or a whole second. In the film it always lasts one sixtieth.

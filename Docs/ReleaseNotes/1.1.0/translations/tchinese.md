@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: 警告 -->
-*本文譯自英文。如有不清楚的地方，請參閱[英文版](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english)。*
+<!-- English text 926f4f95bcb8. Warning: 警告 -->
+*本文譯自英文。如有不清楚的地方，請參閱[英文版](https://umanamente.github.io/rfe/releases/1.1.0/)。*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ RimFactory Evolved 1.1.0
 ### 重點
 
 **機器旁的庫存**\
-提取器可以把輸出格的每種物品補到指定數量，然後停下。例如，讓機器旁隨時備有 20 個某種原料。在「提取器設定」中選擇「保持庫存」即可。如果想每次搬運指定數量，就選「分批搬運」。 [閱讀更多](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![機器旁的庫存](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+提取器可以把輸出格的每種物品補到指定數量，然後停下。例如，讓機器旁隨時備有 20 個某種原料。在「提取器設定」中選擇「保持庫存」即可。如果想每次搬運指定數量，就選「分批搬運」。 [互動展示](https://umanamente.github.io/rfe/guide/pullers/) · [幕後故事](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **輸送帶穿越障礙**\
-拖曳輸送帶穿過牆壁，或從機器或其他輸送帶底下穿過，拉到空格就行。遊戲會規劃好牆內輸送帶或地下輸送帶。遇到天然岩石要先挖開，地下輸送帶後面的線路也要接上電力。 [閱讀更多](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![輸送帶穿越障礙](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+拖曳輸送帶穿過牆壁，或從機器或其他輸送帶底下穿過，拉到空格就行。遊戲會規劃好牆內輸送帶或地下輸送帶。遇到天然岩石要先挖開，地下輸送帶後面的線路也要接上電力。 [互動展示](https://umanamente.github.io/rfe/guide/belts/) · [幕後故事](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **儲存單元等你決定**\
-拆除、打包或移動儲存單元時，現在會等到它清空才進行。把滑鼠移到它上方的暫停標誌，就能選擇繼續等待、把物品卸到周圍，或是銷毀物品。 [閱讀更多](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+拆除、打包或移動儲存單元時，現在會等到它清空才進行。把滑鼠移到它上方的暫停標誌，就能選擇繼續等待、把物品卸到周圍，或是銷毀物品。 [閱讀更多](https://umanamente.github.io/rfe/devices/storage/)
 
 ### 其他新增內容
 
-- **冷藏數位儲存單元**和冷藏 I/O 連接埠現在不需要冰箱模組，也能冷藏裡面的物品。
+- **冷藏數位儲存單元**和冷藏 I/O 連接埠現在不需要冰箱模組，也能冷藏裡面的物品。 [閱讀更多](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **輸送帶**可以用「批次」集齊指定數量或集滿一堆再送出。預設情況下，沒集滿的物品堆如果 10 秒內沒有新物品加入，也會送出。
 
-- **屠宰場**會顯示你有多少動物，也可以依照殖民地的自動屠宰上限運作。在「屠宰」中選擇。
+- **屠宰場**會顯示你有多少動物，也可以依照殖民地的自動屠宰上限運作。在「屠宰」中選擇。 [互動展示](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **施工運輸車（信使）和施工運輸車（長途）** 可以從封存儲存單元取用材料。在「連接」中連上即可。
+- **施工運輸車（信使）和施工運輸車（長途）** 可以從封存儲存單元取用材料。在「連接」中連上即可。 [閱讀更多](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **輸送帶上和封存儲存單元裡的物品**現在會計入資源清單。「製作直到擁有x個」的選單也會計算輸送帶上的物品。殖民者仍然需要連接埠才能取用封存的物品。
 
@@ -59,7 +61,7 @@ RimFactory Evolved 1.1.0
 
 ### 小提醒
 
-- **設了上限但沒有指定儲存區的提取器和機器**可能會更早停下，因為輸送帶上和封存儲存單元裡的物品現在也會計入。可以在模組設定中關閉這種計算方式。
+- **設了上限但沒有指定儲存區的提取器和機器**可能會更早停下，因為輸送帶上和封存儲存單元裡的物品現在也會計入。可以在模組設定中關閉這種計算方式。 [閱讀更多](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - 在模組設定中開啟「拆除前先清空儲存單元」，就能跳過這個選擇。它取代了原本保留物品的選項。
 

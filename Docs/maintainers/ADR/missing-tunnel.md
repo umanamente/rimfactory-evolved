@@ -1,5 +1,7 @@
 # Why 150 units of chemfuel stopped at a tunnel entrance
 
+<!-- summary: How a belt warns about a gap in an underground tunnel, and how "Connect tunnel" repairs it. -->
+
 In one colony a conveyor was delivering chemfuel to an underground entrance. There were 150 units at the entrance and none at the exit. The two buildings were in line, three cells apart. One of the two cells between them contained a wall.
 
 We checked all four cells along the line. There was no belt under the wall. The next cell was empty underground as well. Both sections were missing in every earlier autosave we checked, so we could not tell whether they had ever been built.

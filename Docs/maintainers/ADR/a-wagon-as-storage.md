@@ -1,5 +1,7 @@
 # A stockpile that travels to the building site
 
+<!-- summary: A parked construction wagon works as a stockpile beside the building site. How to use it with builders and haulers. -->
+
 The first sketch of a construction wagon came out of the work on [smart ports](smart-port-walking-cost.md). A builder needed steel for a wall. There might be several places to collect it, and the shortest walk to a port could still leave the builder a long way from the wall. We had to consider both parts of the trip while the game was choosing a job.
 
 For a row of walls we could make that choice much simpler. We could bring a supply of steel to the site before the builder went looking for it. RimWorld already knew how to find a stack of steel in a nearby stockpile. We wanted to give it a real stack to find.

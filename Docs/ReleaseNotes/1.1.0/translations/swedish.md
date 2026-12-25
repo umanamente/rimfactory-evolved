@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Varning -->
-*Översatt från engelska. Om något är oklart kan du läsa den [engelska versionen](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Varning -->
+*Översatt från engelska. Om något är oklart kan du läsa den [engelska versionen](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Armar kan hålla ett förråd vid en maskin, och band kan dras tvärs genom en f
 ### Höjdpunkter
 
 **Förråd intill maskinen**\
-En överföringsarm (transfer arm) kan fylla på målplatsen tills där finns ett valt antal av varje föremål och sedan stanna. Den kan till exempel se till att det ligger 20 av en ingrediens vid en maskin. Välj ”Keep stocked” i ”Arm settings”, eller ”Batches” om du vill flytta ett valt antal åt gången. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Förråd intill maskinen](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+En överföringsarm (transfer arm) kan fylla på målplatsen tills där finns ett valt antal av varje föremål och sedan stanna. Den kan till exempel se till att det ligger 20 av en ingrediens vid en maskin. Välj ”Keep stocked” i ”Arm settings”, eller ”Batches” om du vill flytta ett valt antal åt gången. [Interaktiv demo](https://umanamente.github.io/rfe/guide/pullers/) · [Bakom kulisserna](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Band förbi hinder**\
-Dra ett band genom en vägg, eller under en maskin eller ett annat band, till en ledig ruta. Spelet planerar väggbandet (wall belt) eller tunnelbandet (underground belt) åt dig. Naturligt berg måste du bryta först, och banden efter en tunnel måste anslutas till ström. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Band förbi hinder](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Dra ett band genom en vägg, eller under en maskin eller ett annat band, till en ledig ruta. Spelet planerar väggbandet (wall belt) eller tunnelbandet (underground belt) åt dig. Naturligt berg måste du bryta först, och banden efter en tunnel måste anslutas till ström. [Interaktiv demo](https://umanamente.github.io/rfe/guide/belts/) · [Bakom kulisserna](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lagret väntar på ditt val**\
-Om du demonterar, packar ihop eller flyttar ett lager väntar arbetet nu tills lagret är tomt. Peka på pausskylten ovanför lagret och välj om du vill vänta, lägga ut föremålen runt det eller förstöra dem. [Läs mer](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Om du demonterar, packar ihop eller flyttar ett lager väntar arbetet nu tills lagret är tomt. Peka på pausskylten ovanför lagret och välj om du vill vänta, lägga ut föremålen runt det eller förstöra dem. [Läs mer](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Även nytt
 
-- **Det digitala kyllagret** (refrigerated digital storage unit) och den kylda I/O-porten (fridge I/O port) kyler nu sina föremål även utan kylskåpsmodd.
+- **Det digitala kyllagret** (refrigerated digital storage unit) och den kylda I/O-porten (fridge I/O port) kyler nu sina föremål även utan kylskåpsmodd. [Läs mer](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Transportband** (conveyor belt) kan samla ihop ett valt antal eller en full stapel med ”Batch”. Som standard åker en ofullständig stapel vidare efter 10 sekunder utan nya föremål.
 
-- **Slakterier** (slaughterhouse) visar hur många djur du har och kan följa kolonins gränser för automatisk slakt. Välj under ”Slaughter”.
+- **Slakterier** (slaughterhouse) visar hur många djur du har och kan följa kolonins gränser för automatisk slakt. Välj under ”Slaughter”. [Interaktiv demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Byggkurirer och byggkaravaner** (construction courier, construction caravan) kan hämta material från ett arkivlager (archival storage unit). Anslut det under ”Links”.
+- **Byggkurirer och byggkaravaner** (construction courier, construction caravan) kan hämta material från ett arkivlager (archival storage unit). Anslut det under ”Links”. [Läs mer](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Föremål på band och i arkivlager** räknas nu med i resurslistan. Beställningar med ”tillverka tills det finns X” räknar också med banden. Kolonisterna behöver fortfarande en port för att komma åt föremål i arkivlager.
 
@@ -59,7 +61,7 @@ Om du demonterar, packar ihop eller flyttar ett lager väntar arbetet nu tills l
 
 ### Bra att veta
 
-- **Armar och maskiner med en gräns** men ingen zon kan stanna tidigare, eftersom föremål på band och i arkivlager nu räknas med. Du kan stänga av det i moddinställningarna.
+- **Armar och maskiner med en gräns** men ingen zon kan stanna tidigare, eftersom föremål på band och i arkivlager nu räknas med. Du kan stänga av det i moddinställningarna. [Läs mer](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Slå på ”Unload storage units before deconstruction” i moddinställningarna om du vill slippa valet. Inställningen ersätter det gamla alternativet att behålla föremålen.
 

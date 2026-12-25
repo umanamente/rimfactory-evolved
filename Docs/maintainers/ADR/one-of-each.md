@@ -1,5 +1,7 @@
 # One copy of each design across the whole save
 
+<!-- summary: Each of the five memorial sculptures exists only once in a save, and the collection remembers it even when it is lost or sold. -->
+
 We put two art machines on the same test map and gave them orders for large sculptures. The first nine Masterworks were ordinary sculptures. On order 724 the first machine printed a marble model of itself. Forty orders later the same machine produced a jade Pegasus.
 
 The second machine had made neither of those designs. If each machine kept its own list, it could still have made another printer or another Pegasus. The same problem would arise with a new machine in a second settlement.

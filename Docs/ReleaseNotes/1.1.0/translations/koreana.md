@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: 주의 -->
-*영어에서 번역한 글입니다. 이해하기 어려운 부분이 있으면 [영어 원문](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english)을 확인해 주세요.*
+<!-- English text 926f4f95bcb8. Warning: 주의 -->
+*영어에서 번역한 글입니다. 이해하기 어려운 부분이 있으면 [영어 원문](https://umanamente.github.io/rfe/releases/1.1.0/)을 확인해 주세요.*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ RimFactory Evolved 1.1.0
 ### 주요 변경 사항
 
 **기계 옆에 재고 유지**\
-물품 이송기가 출력 칸에 물품마다 정한 개수만큼 채우고 멈출 수 있습니다. 예를 들어 기계 옆에 재료 한 종류를 20개로 유지합니다. “이송기 설정”에서 “재고 유지”를 고르세요. 한 번에 정한 개수씩 옮기려면 “묶음으로”를 고르면 됩니다. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![기계 옆에 재고 유지](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+물품 이송기가 출력 칸에 물품마다 정한 개수만큼 채우고 멈출 수 있습니다. 예를 들어 기계 옆에 재료 한 종류를 20개로 유지합니다. “이송기 설정”에서 “재고 유지”를 고르세요. 한 번에 정한 개수씩 옮기려면 “묶음으로”를 고르면 됩니다. [체험 데모](https://umanamente.github.io/rfe/guide/pullers/) · [개발 이야기](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **장애물을 지나는 벨트**\
-벽을 통과하거나 기계 또는 다른 벨트 밑을 지나도록 빈 칸까지 벨트를 드래그하세요. 벽 벨트나 지하 벨트는 게임이 알아서 계획해 줍니다. 자연 암석은 먼저 채굴하고, 지하 벨트 뒤로 이어지는 라인은 전력에 연결하세요. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![장애물을 지나는 벨트](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+벽을 통과하거나 기계 또는 다른 벨트 밑을 지나도록 빈 칸까지 벨트를 드래그하세요. 벽 벨트나 지하 벨트는 게임이 알아서 계획해 줍니다. 자연 암석은 먼저 채굴하고, 지하 벨트 뒤로 이어지는 라인은 전력에 연결하세요. [체험 데모](https://umanamente.github.io/rfe/guide/belts/) · [개발 이야기](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **선택을 기다리는 저장 장치**\
-저장 장치의 철거, 포장, 이동은 이제 장치가 빌 때까지 미뤄집니다. 장치 위의 일시정지 표시에 마우스를 올리면 계속 기다릴지, 물품을 주변에 내려놓을지, 파괴할지 고를 수 있습니다. [더 보기](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+저장 장치의 철거, 포장, 이동은 이제 장치가 빌 때까지 미뤄집니다. 장치 위의 일시정지 표시에 마우스를 올리면 계속 기다릴지, 물품을 주변에 내려놓을지, 파괴할지 고를 수 있습니다. [더 보기](https://umanamente.github.io/rfe/devices/storage/)
 
 ### 그 밖의 새 기능
 
-- **냉장 디지털 저장 장치**와 냉장 입출력 포트가 이제 냉장고 모드 없이도 물품을 차갑게 보관합니다.
+- **냉장 디지털 저장 장치**와 냉장 입출력 포트가 이제 냉장고 모드 없이도 물품을 차갑게 보관합니다. [더 보기](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **벨트**에서 “묶음”을 쓰면 정한 수량이나 가득 찬 더미만큼 물품을 모을 수 있습니다. 기본 설정에서는 새 물품 없이 10초가 지나면 덜 찬 더미도 출발합니다.
 
-- **도축장**에 보유한 동물 수가 표시됩니다. 정착지의 자동 도축 제한을 따르게 할 수도 있습니다. “도축”에서 고르세요.
+- **도축장**에 보유한 동물 수가 표시됩니다. 정착지의 자동 도축 제한을 따르게 할 수도 있습니다. “도축”에서 고르세요. [체험 데모](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **건설 수레 (전령)와 건설 수레 (캐러밴)가** 아카이브 저장 장치에서 자재를 가져올 수 있습니다. “연결”에서 저장 장치를 연결하세요.
+- **건설 수레 (전령)와 건설 수레 (캐러밴)가** 아카이브 저장 장치에서 자재를 가져올 수 있습니다. “연결”에서 저장 장치를 연결하세요. [더 보기](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **벨트 위와 아카이브 저장 장치 안의 물품**이 이제 자원 목록에 포함됩니다. “정해진 만큼 작업” 계획서는 벨트 위의 물품도 셉니다. 정착민이 아카이브 저장 장치 안의 물품을 쓰려면 여전히 포트가 필요합니다.
 
@@ -59,7 +61,7 @@ RimFactory Evolved 1.1.0
 
 ### 알아 두면 좋은 점
 
-- **제한은 있지만 구역을 정하지 않은 이송기와 기계**는 전보다 일찍 멈출 수 있습니다. 이제 벨트 위와 아카이브 저장 장치 안의 물품도 세기 때문입니다. 모드 설정에서 끌 수 있습니다.
+- **제한은 있지만 구역을 정하지 않은 이송기와 기계**는 전보다 일찍 멈출 수 있습니다. 이제 벨트 위와 아카이브 저장 장치 안의 물품도 세기 때문입니다. 모드 설정에서 끌 수 있습니다. [더 보기](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - 매번 고르고 싶지 않다면 모드 설정에서 “철거 전에 저장 장치 비우기”를 켜세요. 물품을 보존하던 예전 옵션은 이 설정으로 바뀌었습니다.
 

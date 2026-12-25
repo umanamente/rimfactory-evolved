@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Varoitus -->
-*Käännetty englannista. Jos jokin on epäselvää, katso [englanninkielinen versio](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Varoitus -->
+*Käännetty englannista. Jos jokin on epäselvää, katso [englanninkielinen versio](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Varret voivat pitää koneen varaston täynnä, ja hihnat voi vetää valmiin tu
 ### Tärkeimmät uutuudet
 
 **Varasto koneen vieressä**\
-Siirtovarsi voi täydentää lähtöä, kunnes siinä on valittu määrä jokaista esinettä, ja pysähtyä sitten. Se pitää esimerkiksi 20 kappaletta raaka-ainetta koneen vieressä. Valitse ikkunassa ”Varren asetukset” tehtäväksi ”Pidä varasto”. Jos haluat siirtää valitun määrän kerralla, valitse ”Erissä”. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Varasto koneen vieressä](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Siirtovarsi voi täydentää lähtöä, kunnes siinä on valittu määrä jokaista esinettä, ja pysähtyä sitten. Se pitää esimerkiksi 20 kappaletta raaka-ainetta koneen vieressä. Valitse ikkunassa ”Varren asetukset” tehtäväksi ”Pidä varasto”. Jos haluat siirtää valitun määrän kerralla, valitse ”Erissä”. [Interaktiivinen demo](https://umanamente.github.io/rfe/guide/pullers/) · [Kulissien takana](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Hihnat esteiden ohi**\
-Vedä hihna seinän läpi tai koneen tai toisen hihnan ali vapaaseen ruutuun. Peli merkitsee seinäkuljetinhihnan tai tunnelin rakennettavaksi. Louhi luonnonkivi ensin, ja kytke tunnelin jälkeinen linja sähköverkkoon. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Hihnat esteiden ohi](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Vedä hihna seinän läpi tai koneen tai toisen hihnan ali vapaaseen ruutuun. Peli merkitsee seinäkuljetinhihnan tai tunnelin rakennettavaksi. Louhi luonnonkivi ensin, ja kytke tunnelin jälkeinen linja sähköverkkoon. [Interaktiivinen demo](https://umanamente.github.io/rfe/guide/belts/) · [Kulissien takana](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Varasto odottaa valintaasi**\
-Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on tyhjä. Vie osoitin varaston yllä olevan taukomerkin päälle ja valitse, haluatko odottaa, siirtää esineet varaston ympärille vai tuhota ne. [Lue lisää](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on tyhjä. Vie osoitin varaston yllä olevan taukomerkin päälle ja valitse, haluatko odottaa, siirtää esineet varaston ympärille vai tuhota ne. [Lue lisää](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Muuta uutta
 
-- **Jäähdytetty digitaalinen varasto** ja jäähdytetty tulo-/lähtöportti pitävät nyt esineensä kylminä ilman jääkaappimodia.
+- **Jäähdytetty digitaalinen varasto** ja jäähdytetty tulo-/lähtöportti pitävät nyt esineensä kylminä ilman jääkaappimodia. [Lue lisää](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Hihnat** voivat kerätä valitun määrän tai täyden pinon. Tämä valitaan painikkeella ”Erä”. Oletuksena vajaa pino lähtee, kun uusia esineitä ei ole tullut 10 sekuntiin.
 
-- **Teurastamot** näyttävät, montako eläintä sinulla on, ja voivat noudattaa siirtokunnan automaattisen teurastuksen rajoja. Tee valinta välilehdellä ”Teurastus”.
+- **Teurastamot** näyttävät, montako eläintä sinulla on, ja voivat noudattaa siirtokunnan automaattisen teurastuksen rajoja. Tee valinta välilehdellä ”Teurastus”. [Interaktiivinen demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Rakennuskuriirit ja rakennuskaravaanit** voivat ottaa materiaaleja arkistovarastosta. Yhdistä varasto välilehdellä ”Verkko”.
+- **Rakennuskuriirit ja rakennuskaravaanit** voivat ottaa materiaaleja arkistovarastosta. Yhdistä varasto välilehdellä ”Verkko”. [Lue lisää](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Hihnoilla ja arkistovarastoissa olevat esineet** lasketaan nyt mukaan resurssiluetteloon. Myös tilaukset, joissa on valittu ”tee, kunnes on X”, ottavat hihnoilla olevat esineet huomioon. Arkistovaraston esineisiin siirtokuntalaiset pääsevät edelleen käsiksi vain portin kautta.
 
@@ -59,7 +61,7 @@ Varaston purkaminen, pakkaaminen tai siirtäminen odottaa nyt, kunnes varasto on
 
 ### Hyvä tietää
 
-- **Varret ja koneet, joilla on raja** mutta ei aluetta, voivat pysähtyä aiemmin kuin ennen, koska hihnoilla ja arkistovarastoissa olevat esineet lasketaan nyt mukaan. Tämän voi kytkeä pois päältä modin asetuksissa.
+- **Varret ja koneet, joilla on raja** mutta ei aluetta, voivat pysähtyä aiemmin kuin ennen, koska hihnoilla ja arkistovarastoissa olevat esineet lasketaan nyt mukaan. Tämän voi kytkeä pois päältä modin asetuksissa. [Lue lisää](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Jos haluat ohittaa valinnan, kytke modin asetuksissa päälle ”Tyhjennä varastot ennen purkamista”. Se korvaa vanhan asetuksen, joka säilytti esineet.
 

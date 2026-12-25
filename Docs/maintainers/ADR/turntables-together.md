@@ -1,5 +1,7 @@
 # Editing three turntables with different connections
 
+<!-- summary: Changing the priorities and filters of several turntables at once, even when their connections differ. -->
+
 We selected two surface turntables and an underground one. All three had a belt on the east side. The first two could send goods east. The third received goods from the east.
 
 We wanted to raise the priority of the two exits in one operation. We also wanted to go back to the second table and change its priority again without losing the selection. Our [routing rules](one-turntable.md) already dealt with the goods. We still had to decide how to show the three connections in one window.

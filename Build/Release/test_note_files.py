@@ -6,15 +6,15 @@ from pathlib import Path
 from note_files import Folder, fingerprint, hints, markdown, parse
 
 
-def entry(text, name="", developers="", guide="", sources=()):
-    return {"name": name, "text": text, "developers": developers, "guide": guide, "sources": list(sources)}
+def entry(text, name="", developers="", pages=(), picture="", sources=()):
+    return {"name": name, "text": text, "developers": developers, "pages": list(pages), "picture": picture, "sources": list(sources)}
 
 
 NOTES = {
     "title": "Better arms", "summary": "Arms do more.", "warning": [entry("Check 2 limits.")],
-    "highlights": [entry('Open "Arm settings".', "New jobs", "`Arm` is new.", "Docs/Gamers/Arms.md", ["abc1234", "def5678"]), entry("Belts turn.", "Belts")],
+    "highlights": [entry('Open "Arm settings".', "New jobs", "`Arm` is new.", ["guide/arms", "decisions/arm-jobs"], "live/scenes/arms.webp", ["abc1234", "def5678"]), entry("Belts turn.", "Belts", pages=["devices/logistics/conveyors"])],
     "also_new": [entry("Arms wait.", "Arms", "Saved as `rfeArm`."), entry("Belts wait.")],
-    "fixed": [entry("Arms no longer drop items.", "Arms")], "good_to_know": [],
+    "fixed": [entry("Arms no longer drop items.", "Arms", pages=["help/troubleshooting"])], "good_to_know": [],
     "internal": [{"text": "Faster `Arm`.", "sources": ["fed8765"]}, {"text": "Smaller.", "sources": []}],
     "for_translators": [{"phrase": 'the "Arm settings" window', "meaning": "A window: it has buttons."}], "left_out": [], "corrections": [],
 }
@@ -22,10 +22,10 @@ NOTES = {
 
 class Text(unittest.TestCase):
     def test_a_saved_text_can_be_read_again(self):
-        self.assertEqual(parse(markdown(NOTES, "1.1.0")), NOTES | {"for_translators": []})
+        self.assertEqual(parse(markdown(NOTES)), NOTES | {"for_translators": []})
 
     def test_people_may_break_lines_as_they_like(self):
-        text = markdown(NOTES, "1.1.0")
+        text = markdown(NOTES)
         for old, new in (("**\\\n", "**\n"), ("**\\\n", "**\n\n"), ("\n\n- ", "\n- "), ("\n\n  > ", "\n  > "), ("\n", "\r\n"), ("Arms do", "Arms\ndo"), ("Saved as", "Saved\n  > as"), ("## Better", "\ufeff## Better"), ("Check 2", "Check\n> 2")):
             self.assertIn(old, text)
             self.assertEqual(parse(text.replace(old, new)), NOTES | {"for_translators": []}, old)
@@ -72,12 +72,11 @@ class Files(unittest.TestCase):
 
     def test_a_draft_follows_the_number_of_the_version(self):
         self.folder.save(NOTES)
-        self.folder.write("translations/german.md", "RimFactory Evolved 1.1.0\nRimFactory Evolved 1.1.0\nText")
+        self.folder.write("translations/german.md", "*[English](https://umanamente.github.io/rfe/releases/1.1.0/)*\n\nRimFactory Evolved 1.1.0\n\nText")
         Folder("1.0.0", self.root).save(NOTES)
         following = Folder("2.0.0", self.root)
         self.assertEqual(following.rename_draft(["0.9.0", "1.0.0"]), "1.1.0")
-        self.assertIn("/blob/v2.0.0/Docs/Gamers/Arms.md", following.read("notes.md"))
-        self.assertIn("RimFactory Evolved 2.0.0\nText", following.read("translations/german.md"))
+        self.assertEqual(following.read("translations/german.md"), "*[English](https://umanamente.github.io/rfe/releases/2.0.0/)*\n\nRimFactory Evolved 2.0.0\n\nText")
         self.assertEqual(sorted(path.name for path in self.root.iterdir()), ["1.0.0", "2.0.0"])
         self.assertIsNone(following.rename_draft(["1.0.0"]))
 

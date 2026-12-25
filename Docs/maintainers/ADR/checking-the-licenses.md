@@ -1,5 +1,7 @@
 # How we checked the licences for the code and artwork
 
+<!-- summary: How the origin and licenses of the code and pictures from Project RimFactory Revived were checked. -->
+
 When we started RimFactory Evolved, we wanted to keep the machines in existing colonies working. We also wanted to know which parts of Project RimFactory Revived we could carry into a new distribution. We started with the [licence in the Revived repository](https://github.com/zymex22/Project-RimFactory-Revived/blob/ede0db655d1f97120a6b42da265716919537ccf2/LICENSE).
 
 The [MIT licence](https://opensource.org/license/mit) let us modify and redistribute the software it covered. That gave us room to keep the factory code, change how it worked and replace the artwork. We had to keep the copyright and permission notices with copies or substantial portions of that software. We kept the full notice for Revived from 2020 and the one for the original Project RimFactory from 2017.

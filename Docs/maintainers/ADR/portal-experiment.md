@@ -1,5 +1,7 @@
 # What happened when we gave a colonist two portals
 
+<!-- summary: An experiment with portals for colonists, and why the smart ports of the mod do not work that way. -->
+
 A smart port could be within a few steps of a builder while the steel in its store was on the other side of a wall. If the game ruled out the steel while looking for work, we never got a chance to offer the builder the shorter trip.
 
 We tried an experiment in a separate test mod. We put two beacons 15 cells apart and gave the trip from one beacon to the other a cost of zero. A colonist still had to walk to the first beacon and from the second one to the destination.

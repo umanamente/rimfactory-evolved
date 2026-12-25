@@ -1,5 +1,7 @@
 # When two wagons should make the same trip
 
+<!-- summary: How several construction wagons divide the building sites among themselves, one trip at a time. -->
+
 We went back to the first version of the river map to see how the wagons divided the work before we tried [service zones](temporary-building-sites.md). The wall still needed 120 steel and the workshop needed 40 steel and four components. At first the dispatch looked familiar. Two wagons took the wall order. The third went to the workshop.
 
 Then a colonist brought 30 steel. This time wagon 01 could take the wood to the barracks on its own bank. Wagon 02 had the shorter trip to the wall and could take 75 steel. That left 15 outstanding. We could see the advantage of letting the fleet reconsider all three jobs together.

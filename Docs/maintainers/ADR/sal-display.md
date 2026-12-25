@@ -1,5 +1,7 @@
 # Showing the workbench and the job on a S.A.L.
 
+<!-- summary: The screen of a S.A.L. machine shows the job, its progress and the direction of the workbench it operates. -->
+
 The original S.A.L. had three white gears on its lid and a small triangle along one edge. The same picture stayed on the machine whether it was making a component or waiting for steel.
 
 We wanted to keep the direction marker. A S.A.L. stands on the cell where a colonist would work at the bench. The player can choose a different cell for finished goods. A machine facing north can work at a bench to the north and leave its products on the floor to the east. We used the arrow for the bench and left delivery to the output controls.

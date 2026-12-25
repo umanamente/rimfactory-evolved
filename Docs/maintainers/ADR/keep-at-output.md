@@ -1,5 +1,7 @@
 # Keeping steel at the end of a line
 
+<!-- summary: With "Keep at output", colonists leave items alone that a transfer arm or belt has put down, so nobody carries them back to storage. -->
+
 In the [smart port test](two-way-smart-port.md) a transfer arm took materials from digital storage and put them on the floor. A colonist picked them up and took them back through the same port. As soon as they were back in storage, the arm could take them out again.
 
 The same loop can occur with an ordinary stockpile and a belt. A loose stack on the floor is a candidate for hauling whenever there is a better place to store it. The colonist has no way of knowing that we put the steel there for a builder.

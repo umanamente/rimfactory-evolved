@@ -1,5 +1,7 @@
 # Keeping conveyor markings readable at high speed
 
+<!-- summary: The arrows on conveyor belts stay readable at every game speed and show the direction also when the game is paused. -->
+
 We drew a different pattern for each of the three conveyor speeds. A single yellow chevron marks the slowest belt, two red chevrons mark the middle tier and three blue ones mark the fastest. We wanted players to be able to identify the tier and the direction of a line while the game was paused.
 
 <!-- decision-figure: Belt1.png -->

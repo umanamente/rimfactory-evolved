@@ -1,5 +1,7 @@
 # Reading the charge on a one-cell battery
 
+<!-- summary: How to read the charge of the batteries: a number, a bar that changes its color, and light around a battery that is full. -->
+
 We started with the blue and white of the earlier batteries. We wanted to see how much energy was left without having to select the building. The first four drawings used the longer 16k battery so we could compare them both across the screen and standing upright.
 
 <!-- decision-figure: meter-v0.png -->

@@ -21,6 +21,7 @@ The writer can open any other file of the release. A second request checks the d
 If all profiles fail, the exit code is 1 and the release gets the plain list from release.py.
 """
 import argparse
+import functools
 import json
 import os
 import re
@@ -30,8 +31,9 @@ from pathlib import Path
 
 import note_backends
 import release
+import site_pages
 from note_files import FOLDER, HEADINGS, LANGUAGES, PARTS, Folder, entries, hints, listed, markdown
-from steam_text import steam_text
+from steam_text import change_note, steam_text
 
 SETTINGS = Path(__file__).with_name("note_writers.json")
 SCOUT_LIMIT = 150_000  # Characters in one request. The small model costs more above 100,000 tokens.
@@ -41,6 +43,7 @@ NOTES_LIMIT = 3300
 ENTRY_LIMIT, HIGHLIGHT_LIMIT, SUMMARY_LIMIT = 200, 350, 300
 DEVELOPER_LIMIT, INTERNAL_ENTRIES = 320, 8
 HINT_LIMIT, HINTS = 220, 15
+LINKS = {"warning": 0, "highlights": 2}  # The most links in an entry, otherwise one.
 STEAM_LIMIT = 8000  # Bytes. Steam counts a line break twice.
 
 SKIPPED = re.compile(r"(^|/)Tests/|/(Localization|Languages)/(?!English/)|^\.github/|^Build/(?!Package/)|^Docs/(maintainers|ReleaseNotes)/")
@@ -64,7 +67,7 @@ RULES = """You write the release notes of RimFactory Evolved, a factory automati
 - "developers" is a note for programmers about the same change, at most 300 characters. Only GitHub shows it, under the entry. Leave it empty when there is nothing to add. The entry itself must be complete without it.
 - "internal" holds what no player can notice but programmers should know. Only GitHub shows it, at the end. An entry has at most 300 characters, and there are at most 8.
 - "for_translators" is never published. Translators see only the parts for players and these hints, not the files. Explain a phrase only when they could get it wrong: a word with several meanings, a device and what it does, who does what, which thing "it" means, what a number counts. Copy "phrase" exactly from the text for players and explain it in one or two sentences, at most 200 characters. Leave out what is already clear, and leave the list empty if all is clear. A program adds the names of buttons in every language.
-- "guide" is the path of the page under Docs/Gamers that explains a highlight, if there is one. Elsewhere it is empty.
+- "pages" names pages from "Pages of the website", exactly as in its first column. The program makes links of them. A highlight may have two, a live demo and a story from decisions/, every other entry one. A warning has none.
 - In "sources" list the short commit ids and the paths of changed files that prove the entry.
 - Put every feature, fix and speed commit either into the sources of an entry for players or into "left_out" with the reason. "internal" does not count here.
 
@@ -115,7 +118,7 @@ def record(**fields):
     return {"type": "object", "properties": fields, "required": list(fields), "additionalProperties": False}
 
 
-ENTRIES = {"type": "array", "items": record(name={"type": "string"}, text={"type": "string"}, developers={"type": "string"}, guide={"type": "string"}, sources=STRINGS)}
+ENTRIES = {"type": "array", "items": record(name={"type": "string"}, text={"type": "string"}, developers={"type": "string"}, pages=STRINGS, sources=STRINGS)}
 SCHEMA = record(title={"type": "string"}, summary={"type": "string"}, **{part: ENTRIES for part in PARTS},
                 internal={"type": "array", "items": record(text={"type": "string"}, sources=STRINGS)},
                 for_translators={"type": "array", "items": record(phrase={"type": "string"}, meaning={"type": "string"})},
@@ -134,6 +137,7 @@ TOOLS = [
     ("search", "Finds a text in the guides, English texts, definitions and code of this release. Upper and lower case are the same.",
      record(text={"type": "string"})),
     ("search_before", "The same search in the previous release, before the changes.", record(text={"type": "string"})),
+    ("read_page", "Opens a page of the website as Markdown.", record(page={"type": "string", "description": "Its name, such as guide/belts"})),
 ]
 
 
@@ -154,6 +158,10 @@ class Changes:
         self.files = sorted(useful, key=lambda p: (next(i for i, rule in enumerate(ORDER) if rule.search(p)), p))
         self.sent, self.minor, self.told = [], {}, {}
 
+    @functools.cached_property
+    def pages(self):
+        return site_pages.load(self.git, self.end)
+
     def must_mention(self):
         return [sha for sha, text in self.commits if sha in self.new and release.classify(text)]
 
@@ -162,6 +170,7 @@ class Changes:
 
     def packet(self):
         parts = ["# Commits"] + [f"## {sha}{' NEW' if self.known else ''}\n{text}" if sha in self.new else f"## {sha}\n{text.splitlines()[0]}" for sha, text in self.commits]
+        parts.append("# Pages of the website: name | title | what the reader learns\n" + site_pages.table(self.pages))
         parts.append("# Changed files")
         size, waiting = sum(map(len, parts)), []
         self.sent = []
@@ -205,15 +214,15 @@ class Changes:
                 text = self.git("show", f"{self.end}:{values['path']}")
             elif name == "read_diff":
                 text = self.diff(values["path"], self.start) or "This release does not change the file."
+            elif name == "read_page":
+                source = self.pages[values["page"].strip("/")].source
+                text = site_pages.download(source.removeprefix(site_pages.SITE)) if source.startswith(site_pages.SITE) else self.git("show", f"{self.end}:{source}")
             else:
                 version = self.start if name == "search_before" else self.end
                 text = self.search(values["text"], version) or "Nothing found."
-        except (subprocess.CalledProcessError, UnicodeDecodeError):
-            return "Cannot read it. Check the path with search.", True
+        except (subprocess.CalledProcessError, UnicodeDecodeError, KeyError, OSError):
+            return "Cannot read it. Check the path with search, or the name in the list of pages.", True
         return (text if len(text) <= TOOL_LIMIT else text[:TOOL_LIMIT] + "\n[cut here]"), False
-
-    def is_guide(self, path):
-        return bool(re.fullmatch(r"Docs/Gamers/[\w/.-]+\.md", path)) and not self.tool("read_file", {"path": path})[1]
 
     def search(self, text, version=None):
         version = version or self.end
@@ -257,6 +266,7 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
     if not 0 < len(notes["title"]) <= 60:
         found.append("The title must have 1 to 60 characters")
     texts = [(notes["title"], 60), (notes["summary"], SUMMARY_LIMIT)]
+    demos = any(site_pages.kind(page) == "demo" for page in changes.pages)  # The list has none when the site does not answer.
     for part, most in PARTS.items():
         if len(notes[part]) > most:
             found.append(f"{part} may have at most {most} entries")
@@ -267,8 +277,11 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
                 found.append(f"A highlight needs a name: {entry['text']}")
             if part != "highlights" and not entry["text"].startswith(entry["name"]):
                 found.append(f"The text must begin with its name, or the name must be empty: {entry['name']}")
-            if entry["guide"] and (part != "highlights" or not changes.is_guide(entry["guide"])):
-                found.append(f"Only a highlight may name a guide, and it must be a page under Docs/Gamers: {entry['guide']}")
+            if len(entry["pages"]) > LINKS.get(part, 1):
+                found.append(f"This entry may name at most {LINKS.get(part, 1)} pages: {entry['text']}")
+            found += [f"Not in the list of pages: {page}" for page in entry["pages"] if page not in changes.pages and (demos or site_pages.kind(page) != "demo")]
+    linked = [page for entry in entries(notes) for page in entry["pages"]]
+    found += [f"Name this page only once: {page}" for page in sorted(set(linked)) if linked.count(page) > 1]
     for_players = [text for text, _ in texts]
     if len(notes["internal"]) > INTERNAL_ENTRIES:
         found.append(f"internal may have at most {INTERNAL_ENTRIES} entries")
@@ -294,18 +307,30 @@ def wrong_texts(notes, changes, longest=NOTES_LIMIT):
                 found.append(f'The game and the guides do not contain the name "{name}"')
         if len(text) > limit:
             found.append(f"Shorten it to {limit - 20} characters, it has {len(text)}: {text}")
-    if len(re.sub(r"\[[^\]]*\]", "", steam_text(markdown(notes)))) > longest:  # Tags and links are no text to read.
+    if len(re.sub(r"\[img\].*?\[/img\]|\[[^\]]*\]", "", steam_text(markdown(notes)))) > longest:  # Tags and links are no text to read.
         found.append(f"The notes must be shorter than {longest} characters without the parts for developers")
     return found
 
 
 def steam_size(version, text):
-    text = f"RimFactory Evolved {version}\n\n{steam_text(text)}"
+    text = change_note(version, text)
     return len(text.encode()) + text.count("\n")
 
 
 def draft(notes):
-    return json.dumps({k: v for k, v in notes.items() if k != "corrections"}, indent=1, ensure_ascii=False)
+    shown = {k: v for k, v in notes.items() if k != "corrections"} | {part: [{k: v for k, v in e.items() if k != "picture"} for e in notes[part]] for part in PARTS}
+    return json.dumps(shown, indent=1, ensure_ascii=False)
+
+
+def with_pictures(notes, pages, earlier=None):
+    """A highlight shows the picture of its first live demo. A picture that a person chose stays with its links."""
+    chosen = {tuple(e["pages"]): e["picture"] for e in earlier["highlights"]} if earlier else {}
+    for part in PARTS:
+        for entry in notes[part]:
+            entry["pages"] = names = [page.strip("/ ") for page in entry["pages"]]
+            pictures = [pages[page].picture for page in names if page in pages and pages[page].picture]
+            entry["picture"] = chosen.get(tuple(names), pictures[0] if pictures else "") if part == "highlights" else ""
+    return notes
 
 
 class Writer:
@@ -330,12 +355,12 @@ class Writer:
             paths = {path for path, _ in batch}
             self.changes.told.update({f["path"]: (f["change"], f["check"]) for f in answer["files"] if f["path"] in paths})
 
-    def ask(self, chat):
+    def ask(self, chat, earlier=None):
         """Answers the tools until the notes arrive."""
         while True:
             calls, notes = chat.next()
             if not calls:
-                return notes
+                return with_pictures(notes, self.changes.pages, earlier)
             results = []
             for number, name, values in calls:
                 self.opened.append(f"{name}: {next(iter(values.values()), '')}")
@@ -346,14 +371,14 @@ class Writer:
         return self.corrected(self.backend.chat(self.profile["writer"], system(), SCHEMA, TOOLS, self.packet, task))
 
     def corrected(self, chat, earlier=None):
-        notes = self.ask(chat)
+        notes = self.ask(chat, earlier)
         found = problems(notes, self.changes, earlier)
         for _ in range(2):
             if not found:
                 break
             print("Sent back:\n- " + "\n- ".join(found), file=sys.stderr)
             chat.say("Correct these problems and return the complete notes:\n- " + "\n- ".join(found))
-            notes = self.ask(chat)
+            notes = self.ask(chat, earlier)
             found = problems(notes, self.changes, earlier)
         if found:
             raise RuntimeError("The notes are still wrong:\n- " + "\n- ".join(found))
@@ -443,7 +468,7 @@ def check(folder, start, end, warn):
     notes = folder.notes()
     if not notes:
         return print(f"There is no text for {folder.version} yet. The release writes it")
-    if (size := steam_size(folder.version, markdown(notes, folder.version))) >= STEAM_LIMIT:
+    if (size := steam_size(folder.version, markdown(notes))) >= STEAM_LIMIT:
         raise ValueError(f"Steam takes less than {STEAM_LIMIT} bytes, the text has {size}")
     for problem in wrong_texts(notes, Changes(start, end)):
         warn(problem)

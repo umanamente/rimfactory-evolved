@@ -1,5 +1,7 @@
 # Steering a three-cell wagon through a doorway
 
+<!-- summary: How the three construction wagons take corners and drive through doors of one cell, and what the steering upgrade changes. -->
+
 One of the first comparisons we made for the construction wagons was a one-cell door. The Courier and the Caravan are both one cell wide. Either can drive straight through the opening. Approaching the same door from a corridor along the wall gave us quite different results.
 
 <!-- decision-figure: platform.png -->

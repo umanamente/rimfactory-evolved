@@ -25,10 +25,20 @@ Update a page in the change that makes it wrong. The [agent route table](../../A
 - Separate a tested fact from an expectation based on code.
 - Leave out personal paths, private conversations and links to local reports.
 
+## Summaries of decision records
+
+Every article in [ADR](../ADR/README.md) has a hidden line below its title:
+
+```markdown
+<!-- summary: One turntable merges, splits and sorts belts. Each side has its own direction, priority and item filter. -->
+```
+
+Write it once, together with the article. In one or two sentences, up to 200 characters, name the device as the game does and say what the reader learns. Readers do not see the line. The website uses it to describe the page for search engines and for the program that chooses links for the [release notes](../Releases/README.md#release-notes).
+
 ## Checks
 
 ```powershell
 dotnet run --project Tests/Runner -c Release -- --docs
 ```
 
-The [device article guide](DeviceArticles.md) describes the checks. GitHub runs the same command for every pull request. Run it yourself before committing.
+The [device article guide](DeviceArticles.md) describes the checks. The command also reports a decision record without a summary. GitHub runs the same command for every pull request. Run it yourself before committing.

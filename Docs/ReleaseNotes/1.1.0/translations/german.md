@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Warnung -->
-*Aus dem Englischen übersetzt. Falls etwas unklar ist, sieh dir die [englische Fassung](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english) an.*
+<!-- English text 926f4f95bcb8. Warning: Warnung -->
+*Aus dem Englischen übersetzt. Falls etwas unklar ist, sieh dir die [englische Fassung](https://umanamente.github.io/rfe/releases/1.1.0/) an.*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Arme können an einer Maschine einen Vorrat halten, und Bänder lassen sich quer
 ### Highlights
 
 **Vorrat an der Maschine**\
-Ein Transferarm kann seine Ausgabe auffüllen, bis dort von jedem Gegenstand die gewählte Menge liegt. Dann hört er auf. So hält er zum Beispiel 20 Stück einer Zutat an einer Maschine bereit. Wähle dafür „Vorrat halten“ unter „Arm einstellen“. Mit „Portionen“ bewegt er jeweils eine gewählte Menge auf einmal. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Vorrat an der Maschine](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Ein Transferarm kann seine Ausgabe auffüllen, bis dort von jedem Gegenstand die gewählte Menge liegt. Dann hört er auf. So hält er zum Beispiel 20 Stück einer Zutat an einer Maschine bereit. Wähle dafür „Vorrat halten“ unter „Arm einstellen“. Mit „Portionen“ bewegt er jeweils eine gewählte Menge auf einmal. [Live-Demo](https://umanamente.github.io/rfe/guide/pullers/) · [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Bänder überwinden Hindernisse**\
-Ziehe ein Band durch eine Wand oder unter einer Maschine oder einem anderen Band hindurch bis zu einem freien Feld. Das Spiel plant dann das Wandband oder den Tunnel. Natürlichen Fels musst du vorher abbauen. Schließe die Linie hinter einem Tunnel an den Strom an. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Bänder überwinden Hindernisse](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Ziehe ein Band durch eine Wand oder unter einer Maschine oder einem anderen Band hindurch bis zu einem freien Feld. Das Spiel plant dann das Wandband oder den Tunnel. Natürlichen Fels musst du vorher abbauen. Schließe die Linie hinter einem Tunnel an den Strom an. [Live-Demo](https://umanamente.github.io/rfe/guide/belts/) · [Hinter den Kulissen](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **Lager warten auf deine Entscheidung**\
-Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Zeige mit der Maus auf das Pausezeichen über dem Lager. Dort wählst du: warten, die Gegenstände rundherum ablegen oder sie zerstören. [Weiterlesen](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Zeige mit der Maus auf das Pausezeichen über dem Lager. Dort wählst du: warten, die Gegenstände rundherum ablegen oder sie zerstören. [Weiterlesen](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Außerdem neu
 
-- **Das gekühlte Digitallager** und der gekühlte E/A-Port kühlen ihre Gegenstände jetzt auch ohne Kühlschrank-Mod.
+- **Das gekühlte Digitallager** und der gekühlte E/A-Port kühlen ihre Gegenstände jetzt auch ohne Kühlschrank-Mod. [Weiterlesen](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **Förderbänder** können mit „Portion“ eine gewählte Menge oder einen vollen Stapel sammeln. Ein unvollständiger Stapel fährt standardmäßig nach 10 Sekunden ohne Nachschub los.
 
-- **Schlachthäuser** zeigen an, wie viele Tiere du hast, und können sich nach den Grenzwerten der Kolonie für das automatische Schlachten richten. Das stellst du unter „Schlachten“ ein.
+- **Schlachthäuser** zeigen an, wie viele Tiere du hast, und können sich nach den Grenzwerten der Kolonie für das automatische Schlachten richten. Das stellst du unter „Schlachten“ ein. [Live-Demo](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **Baukuriere und Baukarawanen** können Material aus einem Archivlager holen. Verbinde es unter „Netzwerk“.
+- **Baukuriere und Baukarawanen** können Material aus einem Archivlager holen. Verbinde es unter „Netzwerk“. [Weiterlesen](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Gegenstände auf Bändern und in Archivlagern** zählen jetzt in der Ressourcenliste mit. Aufträge mit „wiederhole, bis du X hast“ zählen auch die Bänder mit. Für Gegenstände im Archivlager brauchen Kolonisten weiterhin einen Port.
 
@@ -59,7 +61,7 @@ Ein Lager wird jetzt erst abgebaut, verpackt oder versetzt, wenn es leer ist. Ze
 
 ### Gut zu wissen
 
-- **Arme und Maschinen mit einem Limit** hören eventuell früher auf, wenn keine Zone gewählt ist. Gegenstände auf Bändern und in Archivlagern zählen jetzt nämlich mit. In den Mod-Einstellungen kannst du das ausschalten.
+- **Arme und Maschinen mit einem Limit** hören eventuell früher auf, wenn keine Zone gewählt ist. Gegenstände auf Bändern und in Archivlagern zählen jetzt nämlich mit. In den Mod-Einstellungen kannst du das ausschalten. [Weiterlesen](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Wenn du die Auswahl überspringen willst, schalte in den Mod-Einstellungen „Lager vor dem Abbau ausräumen“ ein. Diese Option ersetzt die alte, mit der die Gegenstände erhalten blieben.
 

@@ -1,5 +1,7 @@
 # Showing where a cooker sends the meal
 
+<!-- summary: A finished meal slides off the screen of an auto-cooker towards the cell or port that takes it. -->
+
 While a cooker is working, its screen shows an outline of the meal on a blue grid. We used the picture of the product from the recipe so that the player could tell what was cooking. When the order finished, we wanted the same picture to slide off the screen in the direction of the output cell.
 
 <!-- decision-figure: meal-screens.gif -->

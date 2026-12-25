@@ -1,5 +1,5 @@
-<!-- English text 466247778359. Warning: Aviso -->
-*Traduzido do inglês. Se algo não estiver claro, veja a [versão em inglês](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861838116?l=english).*
+<!-- English text 926f4f95bcb8. Warning: Aviso -->
+*Traduzido do inglês. Se algo não estiver claro, veja a [versão em inglês](https://umanamente.github.io/rfe/releases/1.1.0/).*
 
 RimFactory Evolved 1.1.0
 
@@ -13,23 +13,25 @@ Os braços podem manter uma máquina abastecida, e as esteiras podem atravessar 
 ### Destaques
 
 **Reserva ao lado da máquina**\
-Um braço de transferência pode reabastecer a saída até a quantidade escolhida de cada item e parar. Por exemplo, ele mantém 20 unidades de um ingrediente junto a uma máquina. Em “Ajustes do braço”, escolha “Manter reserva”, ou “Em lotes” para mover uma quantidade escolhida por vez. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/TransferArms/README.md)
+![Reserva ao lado da máquina](https://umanamente.github.io/rfe/live/scenes/pullers.webp)\
+Um braço de transferência pode reabastecer a saída até a quantidade escolhida de cada item e parar. Por exemplo, ele mantém 20 unidades de um ingrediente junto a uma máquina. Em “Ajustes do braço”, escolha “Manter reserva”, ou “Em lotes” para mover uma quantidade escolhida por vez. [Demonstração interativa](https://umanamente.github.io/rfe/guide/pullers/) · [Bastidores](https://umanamente.github.io/rfe/decisions/extraction-and-power/)
 
 **Esteiras que passam por obstáculos**\
-Arraste uma esteira até uma célula livre, atravessando uma parede ou passando por baixo de uma máquina ou de outra esteira. O jogo planeja a esteira de parede ou o túnel. Rocha natural precisa ser minerada antes, e o trecho depois de um túnel precisa ser ligado à energia. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Logistics/Conveyors/README.md)
+![Esteiras que passam por obstáculos](https://umanamente.github.io/rfe/live/scenes/belts.webp)\
+Arraste uma esteira até uma célula livre, atravessando uma parede ou passando por baixo de uma máquina ou de outra esteira. O jogo planeja a esteira de parede ou o túnel. Rocha natural precisa ser minerada antes, e o trecho depois de um túnel precisa ser ligado à energia. [Demonstração interativa](https://umanamente.github.io/rfe/guide/belts/) · [Bastidores](https://umanamente.github.io/rfe/decisions/drawing-belts/)
 
 **O depósito espera sua escolha**\
-Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio. Aponte para o sinal de pausa acima dele e escolha se quer esperar, descarregar os itens em volta ou destruí-los. [Leia mais](https://github.com/umanamente/rimfactory-evolved/blob/v1.1.0/Docs/Gamers/Devices/Storage/README.md)
+Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio. Aponte para o sinal de pausa acima dele e escolha se quer esperar, descarregar os itens em volta ou destruí-los. [Leia mais](https://umanamente.github.io/rfe/devices/storage/)
 
 ### Outras novidades
 
-- **O armazenamento digital refrigerado** e a porta E/S refrigerada agora resfriam os itens mesmo sem um mod de geladeira.
+- **O armazenamento digital refrigerado** e a porta E/S refrigerada agora resfriam os itens mesmo sem um mod de geladeira. [Leia mais](https://umanamente.github.io/rfe/devices/storage/prfcool-dsu/)
 
 - **As esteiras** podem juntar uma quantidade escolhida ou uma pilha cheia com o botão “Lote”. Por padrão, uma pilha incompleta sai após 10 segundos sem itens novos.
 
-- **Os matadouros** mostram quantos animais você tem e podem seguir os limites de abate automático da colônia. Escolha em “Abate”.
+- **Os matadouros** mostram quantos animais você tem e podem seguir os limites de abate automático da colônia. Escolha em “Abate”. [Demonstração interativa](https://umanamente.github.io/rfe/guide/slaughter/)
 
-- **As carroças mensageiras e as caravanas de construção** podem pegar materiais de um depósito de arquivo. Conecte-o em “Rede”.
+- **As carroças mensageiras e as caravanas de construção** podem pegar materiais de um depósito de arquivo. Conecte-o em “Rede”. [Leia mais](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 - **Os itens em esteiras e em depósitos de arquivo** agora contam na lista de recursos. As tarefas “Fazer Até Ter X” também contam o que está nas esteiras. Os colonos ainda precisam de uma porta E/S para pegar os itens dos depósitos de arquivo.
 
@@ -59,7 +61,7 @@ Agora, um depósito só é desmontado, desinstalado ou movido quando fica vazio.
 
 ### Bom saber
 
-- **Braços e máquinas com limite**, mas sem área de estoque definida, podem parar mais cedo, porque os itens em esteiras e em depósitos de arquivo agora contam. Dá para desativar isso nas configurações do mod.
+- **Braços e máquinas com limite**, mas sem área de estoque definida, podem parar mais cedo, porque os itens em esteiras e em depósitos de arquivo agora contam. Dá para desativar isso nas configurações do mod. [Leia mais](https://umanamente.github.io/rfe/help/mod-settings/)
 
 - Para pular a escolha, ative “Esvaziar os depósitos antes de desmontar” nas configurações do mod. Essa opção substitui a antiga, que mantinha os itens.
 

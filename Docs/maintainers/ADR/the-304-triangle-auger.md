@@ -1,5 +1,7 @@
 # Choosing a 304‑triangle model for the auger drill
 
+<!-- summary: How the auger drill got a turning 3D auger that is simple enough to draw in large numbers. -->
+
 The first design for the Mk I drill used a flat drawing of the housing and the auger. Most of the building stays in place during operation. Only the auger needs to rotate and move vertically, so we separated it from the housing before working on the animation.
 
 <!-- decision-figure: auger-study.png -->

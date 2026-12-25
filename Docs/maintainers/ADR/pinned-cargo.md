@@ -1,5 +1,7 @@
 # Keeping supplies on board between jobs
 
+<!-- summary: The Hybrid loading of a construction wagon keeps chosen supplies on board and fills the remaining space for the current site. -->
+
 On the first loading panel we could write a list or let the wagon choose its cargo. We ran into a fairly ordinary case that needed a bit of each. We wanted to keep steel and a few components on the wagon between jobs. At a granite building site we wanted it to use the remaining space for blocks.
 
 We added a third tab called **Hybrid**. We could pin steel and components there, give each a minimum and a maximum, and see how much room was left for the building site. In the example below we had 30 steel on board and a colonist was carrying another 15. The component slot was empty. The two free slots took 150 granite blocks between them.

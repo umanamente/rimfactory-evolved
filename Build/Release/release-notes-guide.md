@@ -76,6 +76,16 @@ Write a warning when a change, or a new option, can cost the player animals, ite
 
 > The colony slaughter rules do not protect trained animals. Check the limits before you turn the rules on in a slaughterhouse.
 
+## Links to the website
+
+The website of the mod has live demos, a page for each device and stories about how a feature was made. A link helps when the reader wants to see more than the entry can say.
+
+- Link a page only when it is about exactly this change. Most entries need no link.
+- For a highlight, a live demo that shows the change comes first. Without one, take the page of the device.
+- Add a story when it tells how this feature was made or why it works this way. Many players like to read that.
+- Open a page before you link it if its description leaves a doubt. A page that still shows the old state does not help: leave it out, and name it in the corrections.
+- The text stays complete without the link. Never write "see the link", because the program adds the words.
+
 ## Merge and shorten
 
 - Put everything about one device into one entry as long as it stays clear.
@@ -149,4 +159,5 @@ The list at the end holds removed code, changed tools for other mods and larger 
 3. Is there a warning if something can be lost?
 4. Do the files of the release prove every statement?
 5. Is every name from the code in the notes for developers real?
-6. Can a word, sentence or entry go without losing meaning?
+6. Does every link lead to a page about this change?
+7. Can a word, sentence or entry go without losing meaning?

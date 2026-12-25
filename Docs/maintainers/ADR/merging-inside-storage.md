@@ -1,5 +1,7 @@
 # Merging two stacks inside a full store
 
+<!-- summary: A storage unit merges its own incomplete stacks. Colonists and drones no longer carry items from one stack to another inside it. -->
+
 We were checking whether a colonist could [repair a workbench](workbench-repairs.md) when a hauling drone started a succession of jobs in a single tick. Each job involved two industrial components. The pickup point and the destination were inside the same digital storage unit.
 
 The store had **768 stacks in 768 slots**. A stack of 47 components still had room for three more. The game could see that two stacks could be combined, so it offered the drone a hauling job.

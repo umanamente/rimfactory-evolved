@@ -1,5 +1,7 @@
 # One turntable for merging and splitting belts
 
+<!-- summary: One turntable merges, splits and sorts belts. Each side has its own direction, priority and item filter. -->
+
 We first needed a way to feed several conveyors into one line. The reverse arrangement came up at the same time. A single line carrying mixed products had to supply several destinations.
 
 We could have made a merger and a splitter as separate buildings. That left a third layout to account for. Two lines could bring goods to the same junction, with steel going out on one side and wood on another. All three arrangements fit in one cell if each side of the junction can have its own role.

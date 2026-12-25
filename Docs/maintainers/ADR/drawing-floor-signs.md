@@ -1,5 +1,7 @@
 # Drawing 21 floor signs for a single cell
 
+<!-- summary: The 21 floor signs of the mod: how their shapes were chosen so that they stay readable from far away. -->
+
 We started by putting all the floor signs on a patch of concrete and a patch of steel. The arrows had to be easy to follow along a corridor. A workshop sign had to remain recognisable on its own, even when a player zoomed out far enough to see the whole building.
 
 <!-- decision-figure: sign-style0.png -->

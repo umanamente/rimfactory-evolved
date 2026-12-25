@@ -1,5 +1,7 @@
 # Choosing one wagon upgrade at a time
 
+<!-- summary: Each part of a construction wagon is upgraded on its own, such as the engine, jacks, cargo bed or steering. -->
+
 A wagon making short trips between a store and a building site spends part of each trip getting ready to leave and settling into place again. A faster engine would save a little driving time. If the two stops were close together, we could save more time by fitting faster hydraulic jacks.
 
 That was one reason we wanted to choose the part to improve. We had considered giving the whole vehicle a level. Buying a level would improve several figures together, including some that made very little difference to the work that particular wagon did.

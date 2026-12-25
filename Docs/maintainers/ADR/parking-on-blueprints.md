@@ -1,5 +1,7 @@
 # Parking on an unfinished floor
 
+<!-- summary: Construction wagons can cross and park on hidden pipes, conduits, unfinished floors and blueprints of floors. -->
+
 The first report concerned a line of hidden ammunition pipes. Colonists walked over it. A construction wagon looking for a route treated the same cells as a wall.
 
 We tried a surface pipe and its buried counterpart on a test map. Both were buildings as far as the game was concerned. Neither filled any of the space above the ground. Our check for an obstruction stopped at the building, so both pipes closed the route. The game’s own hidden power conduit already worked.

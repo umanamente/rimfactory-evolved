@@ -1,5 +1,7 @@
 # Keeping the grinder turning between orders
 
+<!-- summary: The new look of the automatic meat grinder. Its discs keep turning between orders and coast to a stop when the work is done. -->
+
 The original meat grinder had a square housing with a blade visible through the top. We could recognise it in the construction menu, but on the workshop floor we wanted to be able to tell whether it was working. We had already redrawn the automatic cookers. We used the same colours and controls for the first set of grinder designs.
 
 <!-- decision-figure: mincer-old.png -->

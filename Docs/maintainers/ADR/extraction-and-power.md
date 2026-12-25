@@ -1,5 +1,7 @@
 # Stopping a transfer arm while it still has power
 
+<!-- summary: The Arm settings window: switching a transfer arm on and off without cutting its power, keeping stock and moving batches. Also the Batch button of belts. -->
+
 A new transfer arm has a pickup cell, a delivery cell and a power connection. It also has a switch that determines whether it should take anything. We leave that switch off at first so the player can set the [route](editing-an-arm-route.md) and the item filter before the first pickup.
 
 The old command bar had separate buttons for pulling items and taking forbidden items. The choice between one item and a stack was in a tab. The game also supplied its usual power button.

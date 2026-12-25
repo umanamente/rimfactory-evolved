@@ -99,11 +99,19 @@ These steps are optional. The release writes whatever is missing and saves it in
 | The English text changed after the translation | Every translation holds a fingerprint of its English text. The outdated ones are made again, with the earlier translation as a base |
 | Only notes for developers changed | The translations stay |
 | You want a completely new text | Select "Write the English text from the beginning". Your corrections are lost |
-| A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". Correct the change note on Steam by hand |
+| A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". The website follows within about an hour. Correct the change note on Steam by hand |
 
 The workflow writes only to `develop`, with a commit that makes no release. A squash merge into `main` would lose the list of commits, so use a merge commit.
 
 [player_notes.py](../../../Build/Release/player_notes.py) gives a language model the commits, the guides for players and the changed files since the last tag. The model follows [release-notes-guide.md](../../../Build/Release/release-notes-guide.md) and may open more files. A second pass checks every statement, and the program checks names, numbers and lengths. The GitHub release shows the whole text with notes for developers. [steam_text.py](../../../Build/Release/steam_text.py) takes them out for Steam.
+
+### Links and pictures
+
+The notes link to the [website of the mod](https://umanamente.github.io/rfe/): to live demos, device pages and [decision records](../ADR/README.md). [site_pages.py](../../../Build/Release/site_pages.py) gives the model a list of all pages with their titles and descriptions, and the model names the pages that fit a change. It can also open them as Markdown. The program refuses pages that are not in the list, writes the links and adds the picture of a live demo to its highlight. GitHub and the website show the pictures, Steam gets only the text and the links.
+
+The list of live demos and pictures comes from [pages.json](https://umanamente.github.io/rfe/pages.json), which the website writes with every build. When the website does not answer, the notes are written without them. All other pages are read from this repository, so a new guide or decision record can be linked in the release that brings it. The model leaves out a live demo that still shows the old state and names it in the report. Update that demo on the website before the release, and link it by hand.
+
+To change a link by hand, edit `notes.md`. To remove a picture, delete its line, and it does not return. The task "Translate the English text" brings the same links and pictures into the translations without translating them again.
 
 To change the style, edit the guide. Everything that the model must know about the mod belongs in the commit message and in the guides for players. The scripts also work on your computer, see the first lines of each file.
 
@@ -125,7 +133,7 @@ ChatGPT Pro and Business include monthly [credits for the OpenAI API](https://he
 
 [note_translator.py](../../../Build/Release/note_translator.py) translates the finished notes into the 29 other languages of Steam. It takes the names of buttons and devices from the language files of the mod, so they match the game. [game_terms.json](../../../Build/Release/game_terms.json) holds words from the official translations of RimWorld. Where the mod has no translation, buttons stay in English, and [device_words.json](../../../Build/Release/device_words.json) gives one word for each device, so that all releases use the same.
 
-Each translation begins with a note that it was translated from English and a link to the English version on Steam. steamcmd accepts only one text for each update, so Steam shows the English one.
+steamcmd accepts only one text for each update, so Steam shows the English one. Its first line links to the [release notes on the website](https://umanamente.github.io/rfe/releases/), where players read them in their language. The website looks for new and changed texts in `develop` every hour. Each translation begins with a note that it was translated from English and a link to the English version.
 
 If a language fails, the run turns red and the others are saved. Run the task "Translate the English text" with the version, and it adds the missing ones. Name languages in the last field to translate only them. One that is already up to date is then translated again from the beginning.
 
