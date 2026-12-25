@@ -1,4 +1,5 @@
 ﻿using Verse;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.Storage.Editables;
 using UnityEngine;
 
@@ -18,8 +19,9 @@ namespace ProjectRimFactory.Storage
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
-            if (Spawned && HasChalk)
-                CrateChalk.Draw(this, drawLoc);
+            if (!Spawned || !HasChalk) return;
+            if (MachineView.Replaces(this)) drawLoc.y = MachineView.Renderer.ChalkAltitude(this);
+            CrateChalk.Draw(this, drawLoc);
         }
 
         protected override string GetUIThingLabel()

@@ -125,6 +125,8 @@ namespace ProjectRimFactory.Drones
         internal DroneDockKind DockKind { get; private set; }
         private DroneDockDisplay dock;
         internal bool DockReady => dock?.Ready == true;
+        // Only for a renderer that draws the dock itself.
+        private int lastLaunch = -1, lastArrival = -1;
 
         internal void NotifyApproach(int tick, float stepCostLeft) => dock?.SignalApproach(tick, stepCostLeft);
 
@@ -219,8 +221,18 @@ namespace ProjectRimFactory.Drones
             if (phase != DrawPhase.Draw) return; //Crashes when drawing 2 things at the same time in some of the other phases
             if (DockKind != DroneDockKind.None)
             {
-                dock ??= new DroneDockDisplay(Map, def, DockKind);
                 bool resting = DockKind == DroneDockKind.Fishing && this is Building_WorkGiverDroneStation { IsSleeping: true };
+                if (MachineView.Replaces(this))
+                {
+                    MachineView.Renderer.DrawDock(this, new()
+                    {
+                        Docked = DronesLeft, Capacity = DefModExtensionDroneStation.maxNumDrones, Flying = SpawnedDrones,
+                        Powered = compPowerTrader?.PowerOn != false, Resting = resting,
+                        LaunchTick = lastLaunch, ArrivalTick = lastArrival
+                    });
+                    return;
+                }
+                dock ??= new DroneDockDisplay(Map, def, DockKind);
                 if (dock.Draw(this, DronesLeft, SpawnedDrones, compPowerTrader?.PowerOn != false, resting)) return;
             }
             if (DefModExtensionDroneStation.displayDormantDrones)
@@ -403,7 +415,7 @@ namespace ProjectRimFactory.Drones
             {
                 ProbeFinished(false);
                 if (DockKind != DroneDockKind.None)
-                    drone.Flight.LaunchTick = tick;
+                    drone.Flight.LaunchTick = lastLaunch = tick;
                 job.playerForced = true;
                 drone.jobs.StartJob(job);
                 return;
@@ -418,6 +430,7 @@ namespace ProjectRimFactory.Drones
         {
             if (!SpawnedDrones.Contains(drone)) return;
             SpawnedDrones.Remove(drone);
+            if (drone.Flight.Returned) lastArrival = Find.TickManager.TicksGame;
             Notify_DroneLost();
         }
 

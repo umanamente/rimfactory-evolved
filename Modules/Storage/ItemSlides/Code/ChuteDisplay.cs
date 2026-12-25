@@ -28,6 +28,15 @@ internal struct ChuteDisplay
             belt.Transit?.FromChute(item, direction, tick);
     }
 
+    internal ChuteView View(Building_Crate owner)
+    {
+        float age = tipping ? Find.TickManager.TicksGame - lastTip : 16;
+        // Matches RFE_ChuteMotion.glsl. The next stack shows as the empty tray returns.
+        float tilt = Mathf.SmoothStep(0, 1, age / 6) * (1 - Mathf.SmoothStep(0, 1, (age - 8) / 8));
+        var item = age >= 10 && owner.StoredItemsCount > 0 ? owner.StoredItems[0] : null;
+        return new() { Item = item is { Destroyed: false } ? item : null, Tilt = tilt };
+    }
+
     internal bool Draw(Building_Crate owner, Vector3 center)
     {
         var item = owner.StoredItemsCount > 0 ? owner.StoredItems[0] : null;

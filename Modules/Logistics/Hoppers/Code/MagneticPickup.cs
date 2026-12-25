@@ -1,4 +1,5 @@
 using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.Common;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -38,6 +39,16 @@ internal struct MagneticPickup
             received = null;
             field.Clear();
         }
+    }
+
+    internal MagnetView View(Building_SmartHopper hopper, Thing resting, bool powered)
+    {
+        Expire(hopper);
+        return new()
+        {
+            Item = received, Source = hopper.DrawPos + source, Resting = received != null && cover ? null : resting, Powered = powered,
+            Progress = received == null ? 1 : Mathf.Clamp01((Find.TickManager.TicksGame - start) / (float)Duration)
+        };
     }
 
     internal void Draw(Building_SmartHopper hopper, Vector3 center)

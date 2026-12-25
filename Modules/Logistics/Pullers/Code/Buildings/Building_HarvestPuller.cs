@@ -68,10 +68,21 @@ namespace ProjectRimFactory.AutoMachineTool
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
-            if (!Spawned || ArmCargo is not { Destroyed: false } cargo) return;
-
+            if (!Spawned) return;
             // On a blocked output keep showing the actual pending stack without restarting the field.
             bool stopped = !ArmPowered || PlacementFailed || (State == WorkingState.Placing && motion.z == 0);
+            if (MachineView.Replaces(this))
+            {
+                TransitDisplay.PublishClock();
+                MachineView.Renderer.DrawMagnet(this, new()
+                {
+                    Item = ArmCargo is { Destroyed: false } held ? held : null, Powered = ArmPowered, Held = stopped,
+                    Source = (harvestSource.InBounds(Map) ? harvestSource : InputCell).ToVector3Shifted(),
+                    Progress = stopped ? 1 : Mathf.Clamp01(motion.y + motion.z * Mathf.Max(0, TransitDisplay.Elapsed(motion)))
+                });
+                return;
+            }
+            if (ArmCargo is not { Destroyed: false } cargo) return;
             if (!field.Prepared || holding != stopped)
             {
                 holding = stopped;

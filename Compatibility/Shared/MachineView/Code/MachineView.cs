@@ -1,5 +1,7 @@
 using System;
+using System.Collections.Generic;
 using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.Drones;
 using ProjectRimFactory.Storage;
 using UnityEngine;
 using Verse;
@@ -26,6 +28,15 @@ public static class MachineView
         foreach (var building in map.listerThings.AllThings)
             if (building is Building_BaseMachine<Thing> machine) machine.Transit?.Changed();
     }
+
+    /// <summary>Reads the flight of a drone. False for any other pawn and for a drone that is not on a map.</summary>
+    public static bool TryGetDrone(Pawn pawn, out DroneView view)
+    {
+        view = default;
+        if (pawn is not Pawn_Drone { Spawned: true } drone) return false;
+        view = DroneFlightWorker.View(drone);
+        return true;
+    }
 }
 
 /// <summary>Draws the moving parts of machines. New machines get a new virtual method that does nothing.</summary>
@@ -40,10 +51,18 @@ public abstract class MachineRenderer
     /// The strip and the disc of a turntable stay with their own shader and are drawn there.
     /// </summary>
     public virtual float BeltAltitude(Building belt) => AltitudeLayer.Building.AltitudeFor();
-    /// <summary>Called in every frame for a visible belt that this renderer replaces. Tunnels and wall belts stay flat.</summary>
+    /// <summary>Called in every frame for a visible belt that this renderer replaces. Underground belts stay flat.</summary>
     public virtual void DrawBelt(Building belt, in BeltView view) { }
     /// <summary>Called in every frame for a visible I/O port that this renderer replaces.</summary>
     public virtual void DrawPort(Building port, in PortView view) { }
+    /// <summary>The altitude of the chalk marks on the lid of a crate that this renderer replaces.</summary>
+    public virtual float ChalkAltitude(Building crate) => AltitudeLayer.Building.AltitudeFor(1);
+    /// <summary>Called in every frame for a visible item slide that this renderer replaces.</summary>
+    public virtual void DrawChute(Building chute, in ChuteView view) { }
+    /// <summary>Called in every frame for a visible smart hopper or growing zone arm that this renderer replaces.</summary>
+    public virtual void DrawMagnet(Building magnet, in MagnetView view) { }
+    /// <summary>Called in every frame for a visible small drone station that this renderer replaces.</summary>
+    public virtual void DrawDock(Building station, in DockView view) { }
 }
 
 /// <summary>A transfer arm in the current picture. Angles are clockwise from north, distances in cells.</summary>
@@ -100,9 +119,73 @@ public readonly struct PortView
     public bool Powered => Transfer.Powered;
     /// <summary>The color of the linked storage, or null for a port without a color band.</summary>
     public Color? Band { get; internal init; }
+    /// <summary>How far the piston of a pusher is out, in cells. Always 0 for the other ports.</summary>
+    public float Stroke { get; internal init; }
 
-    /// <summary>Draws the light, the arrow, the glass and the mist of the flat port, one cell wide.</summary>
+    /// <summary>
+    /// Draws the light, the arrow, the glass and the mist of the flat port, one cell wide. A pusher has none of them.
+    /// </summary>
     /// <param name="opening">The center for the light in the opening.</param>
     /// <param name="rim">The center for everything above it.</param>
     public void DrawLights(Vector3 opening, Vector3 rim) => Display.DrawLights(opening, rim, Transfer);
+}
+
+/// <summary>An item slide in the current picture.</summary>
+public readonly struct ChuteView
+{
+    /// <summary>The stack that leaves next, or null.</summary>
+    public Thing Item { get; internal init; }
+    /// <summary>From 0 for a level tray to 1 for the end of the stroke. The stack has left the tray by then.</summary>
+    public float Tilt { get; internal init; }
+}
+
+/// <summary>A machine that pulls stacks through the air with a magnet.</summary>
+public readonly struct MagnetView
+{
+    /// <summary>The stack on its way, or null. After a merge this is the whole stack on the pad.</summary>
+    public Thing Item { get; internal init; }
+    /// <summary>Where the stack comes from on the map.</summary>
+    public Vector3 Source { get; internal init; }
+    /// <summary>From 0 for the start of the field to 1 for a stack at its target.</summary>
+    public float Progress { get; internal init; }
+    /// <summary>The stack that lies on the pad already, or null.</summary>
+    public Thing Resting { get; internal init; }
+    /// <summary>True while the stack waits on the machine, because its target is blocked or the power is off.</summary>
+    public bool Held { get; internal init; }
+    public bool Powered { get; internal init; }
+}
+
+/// <summary>A small drone station in the current picture. Ticks are those of the game, negative before the first event.</summary>
+public readonly struct DockView
+{
+    public int Docked { get; internal init; }
+    public int Capacity { get; internal init; }
+    public bool Powered { get; internal init; }
+    /// <summary>True while a fishing station waits for the next day.</summary>
+    public bool Resting { get; internal init; }
+    public int LaunchTick { get; internal init; }
+    public int ArrivalTick { get; internal init; }
+    /// <summary>The drones on their way. Read them with <see cref="MachineView.TryGetDrone"/>.</summary>
+    public IReadOnlyList<Pawn> Flying { get; internal init; }
+}
+
+/// <summary>The flight of a drone. A step is the direction to the next cell, zero while the drone hovers.</summary>
+public readonly struct DroneView
+{
+    /// <summary>The station or the wagon, or null.</summary>
+    public Thing Home { get; internal init; }
+    /// <summary>The tick of the start, or -1 when the start is over.</summary>
+    public int LaunchTick { get; internal init; }
+    public bool Returning { get; internal init; }
+    /// <summary>The way to go in cells, with parts of a cell. 0 while the drone hovers.</summary>
+    public float CellsLeft { get; internal init; }
+    /// <summary>The exact place on the path. The draw position of the pawn follows it with a delay.</summary>
+    public Vector3 Route { get; internal init; }
+    public IntVec3 Step { get; internal init; }
+    public IntVec3 StepBefore { get; internal init; }
+    public IntVec3 StepEarlier { get; internal init; }
+    /// <summary>The ticks of the last two changes of the step.</summary>
+    public int Changed { get; internal init; }
+    public int ChangedBefore { get; internal init; }
+    public Thing Cargo { get; internal init; }
 }

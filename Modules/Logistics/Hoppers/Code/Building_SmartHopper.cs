@@ -186,7 +186,10 @@ namespace ProjectRimFactory.SAL3.Things
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
-            if (Spawned) pickup.Draw(this, drawLoc);
+            if (!Spawned) return;
+            if (MachineView.Replaces(this))
+                MachineView.Renderer.DrawMagnet(this, pickup.View(this, StoredThing, GetComp<CompPowerTrader>().PowerOn));
+            else pickup.Draw(this, drawLoc);
         }
 
         protected override void Tick()

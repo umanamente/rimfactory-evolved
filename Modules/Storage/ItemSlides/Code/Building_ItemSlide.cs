@@ -55,6 +55,12 @@ namespace ProjectRimFactory.Storage
 
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
+            if (Spawned && MachineView.Replaces(this))
+            {
+                base.DrawAt(drawLoc, flip);
+                MachineView.Renderer.DrawChute(this, chute.View(this));
+                return;
+            }
             if (!Spawned || !chute.Draw(this, drawLoc))
             {
                 base.DrawAt(drawLoc, flip);

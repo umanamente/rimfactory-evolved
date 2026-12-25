@@ -27,25 +27,8 @@ public sealed class DroneFlightWorker : PawnRenderNodeWorker
         var station = drone.BaseStation;
         var path = drone.pather;
         int tick = Find.TickManager.TicksGame;
-        bool returning = drone.CurJobDef == PRFDefOf.PRFDrone_ReturnToStation || drone.CurJobDef == WagonDefs.RFE_WagonDroneReturn;
-        if (state.LastSeen != tick)
-        {
-            if (path is { MovingNow: true, curPath: { NodesLeftCount: > 0 } } && path.nextCell.IsValid)
-            {
-                var delta = path.nextCell - drone.Position;
-                var route = path.curPath;
-                state.Observe(tick, delta.x, delta.z, path.nextCell == route.LastNode, path.nextCellCostLeft);
-
-                // NodesLeftCount includes the step in progress. Follow the
-                // existing route around walls without scanning cells or drones.
-                if (returning && station is { DockKind: DroneDockKind.Cultivator, DockReady: true } &&
-                    HatchApproach.InRange(route.NodesLeftCount, path.MovePercentage) &&
-                    route.LastNode == station.Position)
-                    station.NotifyApproach(tick, path.nextCellCostLeft);
-            }
-            else
-                state.Observe(tick, 0, 0, false, 0f);
-        }
+        bool returning = Returning(drone);
+        Observe(drone, tick, returning);
 
         // The renderer clears its own property block after every submission.
         if (item != null && !parms.flags.FlagSet(PawnRenderFlags.Invisible))
@@ -104,5 +87,51 @@ public sealed class DroneFlightWorker : PawnRenderNodeWorker
         block.SetVector(Steps, new Vector4(state.Current.X, state.Current.Z, state.Previous.X, state.Previous.Z));
         block.SetVector(History, new Vector4(state.Earlier.X, state.Earlier.Z, state.Changed, state.PreviousChange));
         return block;
+    }
+
+    private static bool Returning(Pawn_Drone drone) =>
+        drone.CurJobDef == PRFDefOf.PRFDrone_ReturnToStation || drone.CurJobDef == WagonDefs.RFE_WagonDroneReturn;
+
+    private static void Observe(Pawn_Drone drone, int tick, bool returning)
+    {
+        ref var state = ref drone.Flight;
+        if (state.LastSeen == tick) return;
+        var path = drone.pather;
+        if (path is not { MovingNow: true, curPath: { NodesLeftCount: > 0 } route } || !path.nextCell.IsValid)
+        {
+            state.Observe(tick, 0, 0, false, 0f);
+            return;
+        }
+        var delta = path.nextCell - drone.Position;
+        state.Observe(tick, delta.x, delta.z, path.nextCell == route.LastNode, path.nextCellCostLeft);
+
+        // NodesLeftCount includes the step in progress. Follow the
+        // existing route around walls without scanning cells or drones.
+        if (returning && drone.BaseStation is { DockKind: DroneDockKind.Cultivator, DockReady: true } station &&
+            HatchApproach.InRange(route.NodesLeftCount, path.MovePercentage) &&
+            route.LastNode == station.Position)
+            station.NotifyApproach(tick, path.nextCellCostLeft);
+    }
+
+    /// <summary>The same facts for a renderer that takes the place of this one.</summary>
+    internal static DroneView View(Pawn_Drone drone)
+    {
+        int tick = Find.TickManager.TicksGame;
+        bool returning = Returning(drone);
+        Observe(drone, tick, returning);
+        var state = drone.Flight;
+        var path = drone.pather;
+        bool moving = path is { MovingNow: true, curPath: { NodesLeftCount: > 0 } } && path.nextCell.IsValid;
+        var cell = drone.Position.ToVector3Shifted();
+        return new()
+        {
+            Home = (Thing)drone.BaseStation ?? drone.WagonStation, LaunchTick = state.LaunchTick ?? -1, Returning = returning,
+            CellsLeft = moving ? path.curPath.NodesLeftCount - path.MovePercentage : 0,
+            Route = moving ? Vector3.Lerp(cell, path.nextCell.ToVector3Shifted(), path.MovePercentage) : cell,
+            Step = Cell(state.Current), StepBefore = Cell(state.Previous), StepEarlier = Cell(state.Earlier),
+            Changed = state.Changed, ChangedBefore = state.PreviousChange, Cargo = drone.carryTracker?.CarriedThing
+        };
+
+        static IntVec3 Cell(DroneFlight.Step step) => new(step.X, 0, step.Z);
     }
 }

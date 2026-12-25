@@ -34,9 +34,11 @@ An item texture that needs its own renderer falls back to ordinary drawing. Buff
 
 ## Drawing by another mod
 
-A separate mod can draw arms, ports and belts itself, such as with 3D models. [MachineView](../../../Compatibility/Shared/MachineView/Code/MachineView.cs) is the only place it should use. It assigns a `MachineRenderer`, which says which machines it replaces and receives their pose in every frame: angle, reach and grip of an arm, or the frame of a port transfer, the stack and the color band. `PortView.DrawLights` draws the usual light and mist at another height.
+A separate mod can draw arms, ports and belts itself, such as with 3D models. [MachineView](../../../Compatibility/Shared/MachineView/Code/MachineView.cs) is the only place it should use. It assigns a `MachineRenderer`, which says which machines it replaces and receives their pose in every frame: angle, reach and grip of an arm, the frame of a port transfer with the stack and the color band, the stroke of a pusher, the tilt of an item slide, the stack in a magnetic field, or the launch and arrival of drones at a small station. `PortView.DrawLights` draws the usual light and mist at another height.
 
-The strip of a belt and the disc of a turntable keep their shader, because it moves them without work for the CPU. The renderer only gives them another altitude and draws the body and the stack. Tunnels and wall belts stay flat.
+A drone is a pawn, so its renderer belongs to the other mod. `MachineView.TryGetDrone` gives it the path, the last steps and the cargo of the flight.
+
+The strip of a belt and the disc of a turntable keep their shader, because it moves them without work for the CPU. The renderer only gives them another altitude and draws the body and the stack. Underground belts stay flat.
 
 The rest of the code can change freely. In `MachineView`, add members and raise `Version`, but do not rename or remove a member. A new method of `MachineRenderer` must be virtual and do nothing, so that an older mod still loads. Without a renderer the check costs one comparison.
 

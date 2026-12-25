@@ -11,7 +11,7 @@ internal sealed class PortDisplay
     private static readonly Material Pusher = CreatePusher();
     private static readonly Mesh Piston = PartMesh.Layers("Pusher port", 3, 3);
     private static readonly int Drive = Shader.PropertyToID("_Drive");
-    private static readonly MaterialPropertyBlock Stroke = new();
+    private static readonly MaterialPropertyBlock PistonState = new();
 
     private static Material CreatePusher()
     {
@@ -80,17 +80,18 @@ internal sealed class PortDisplay
         if (!refrigerated) DrawBand(center, storage);
         if (pusher)
         {
-            bool active = transfer.Powered && transfer.Age is >= 0 and < Duration;
-            float time = active ? transfer.Age / (float)Duration : 1f;
-            DrawPiston(center, rotation, time, transfer.Powered, transfer.Occupied);
+            DrawPiston(center, rotation, StrokeTime(transfer), transfer.Powered, transfer.Occupied);
             return;
         }
 
         cargo.Draw(center, transfer, item, sprite);
     }
 
-    // The piston of the pusher has no state to hand over yet.
-    internal bool CanBeReplaced => cargo != null;
+    private static float StrokeTime(PortTransfer transfer) =>
+        transfer.Powered && transfer.Age is >= 0 and < Duration ? transfer.Age / (float)Duration : 1f;
+
+    // Matches RFE_Pusher.vert.glsl.
+    private static float Stroke(float time) => .86f * (Mathf.SmoothStep(0, 1, time / .38f) - Mathf.SmoothStep(0, 1, (time - .48f) / .52f));
 
     internal PortView View(PortTransfer transfer, Thing item, Building storage)
     {
@@ -99,11 +100,12 @@ internal sealed class PortDisplay
         {
             Display = this, Transfer = transfer, Frame = frame,
             Item = transfer.Moving && transfer.Intake ? taken : item,
-            Band = refrigerated ? null : BandColor(storage)
+            Band = refrigerated ? null : BandColor(storage), Stroke = pusher ? Stroke(StrokeTime(transfer)) : 0
         };
     }
 
-    internal void DrawLights(Vector3 opening, Vector3 rim, PortTransfer transfer) => cargo.DrawLights(opening, rim, transfer);
+    internal void DrawLights(Vector3 opening, Vector3 rim, PortTransfer transfer) =>
+        cargo?.DrawLights(opening, rim, transfer);
 
     // Read live cosmetic data so palette changes, pastes and re-linking work on pause.
     private static Color BandColor(Building storage) =>
@@ -124,8 +126,8 @@ internal sealed class PortDisplay
         // to the building. An occupied tray hides the direction arrow.
         float lift = !occupied && time is > 0 and < 1
             ? AltitudeLayer.ItemImportant.AltitudeFor(1) - center.y : 0;
-        Stroke.SetVector(Drive, new Vector4(time, occupied ? 2 : powered ? 1 : 0, lift, Altitudes.AltInc));
+        PistonState.SetVector(Drive, new Vector4(time, occupied ? 2 : powered ? 1 : 0, lift, Altitudes.AltInc));
         var rotationToMap = Quaternion.AngleAxis(rotation.AsAngle - 90f, Vector3.up);
-        Graphics.DrawMesh(Piston, Matrix4x4.TRS(center, rotationToMap, Vector3.one), Pusher, 0, null, 0, Stroke);
+        Graphics.DrawMesh(Piston, Matrix4x4.TRS(center, rotationToMap, Vector3.one), Pusher, 0, null, 0, PistonState);
     }
 }

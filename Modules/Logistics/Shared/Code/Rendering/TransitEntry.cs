@@ -230,7 +230,7 @@ internal sealed class TransitEntry
             mode = Mode.Table;
             int from = held != null ? belt.Shown.Disc : direction;
             route = new(from, TransitMotion.Turn(from, direction), route.z, route.w);
-            float size = wall ? .68f : 1;
+            float size = wall && !replaced ? .68f : 1;
             Part("TableBase", floor, 0, tint, size);
             for (int i = 0; i < 4; i++)
             {
@@ -253,10 +253,10 @@ internal sealed class TransitEntry
         }
         else if (status != lastStatus | Repaced(belt))
         {
-            if (wall) Part("Slit", floor, direction - 1, tint);
+            if (wall && !replaced) Part("Slit", floor, direction - 1, tint);
             if (below && turn == 0) Part("Overlay", floor + Altitudes.AltInc, direction - 1, new(1,1,1,.43f));
-            var strip = At(wall ? floor + Altitudes.AltInc : floor, Mode.Fixed, tint);
-            strip.Shape = new(tier, status, BeltPhase(tier), wall ? 1 : 0);
+            var strip = At(wall && !replaced ? floor + Altitudes.AltInc : floor, Mode.Fixed, tint);
+            strip.Shape = new(tier, status, BeltPhase(tier), wall && !replaced ? 1 : 0);
             body.Set(layer.Batch(turn == 0 ? Straight : Curve, Rubber, below), strip);
         }
         lastStatus = status;
@@ -266,7 +266,7 @@ internal sealed class TransitEntry
 
     private void CheckRenderer(Building_BeltConveyor belt)
     {
-        bool now = !below && !wall && MachineView.Replaces(belt);
+        bool now = !below && MachineView.Replaces(belt);
         if (now != replaced)
         {
             replaced = now;
