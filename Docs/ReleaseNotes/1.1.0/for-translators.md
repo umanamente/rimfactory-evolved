@@ -10,5 +10,6 @@
 - "trade only with power": Without power, the items inside cannot be sold, and the unit does not work as a trade beacon.
 - "pays for services": Services that cost silver, such as a request to a faction. Before, the silver was counted but not taken.
 - "packed buildings": Buildings that were uninstalled and can be carried and stored as an item.
+- "a mod that had given them a job": Another mod that adds its own kind of work, which a drone was doing when the game was saved. "Them" means the drones.
 - "with a limit but no zone": The machine option that stops work at a set number of items, when no single storage area is chosen for counting.
 - "skip the choice": As soon as the player orders the unit to be deconstructed or packed, its items go to the ground without a question.

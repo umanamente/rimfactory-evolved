@@ -1,5 +1,6 @@
-The text knows the commits from v1.0.0 to 53f0013f86.
+The text knows the commits from v1.0.0 to fa0208c717.
 Written by claude-opus-5-6, profile claude-subscription, 2026-12-24.
+Completed by claude-opus-5-6, profile claude-subscription, 2026-12-25.
 
 ### New
 
@@ -23,8 +24,38 @@ Written by claude-opus-5-6, profile claude-subscription, 2026-12-24.
 - Visit only the due items in the archival storage unit (#10) 81fb7b9
 - Give out packed buildings from a digital storage unit (#11) 45dfebc
 - Keep the cargo when a ship lands after loading a save (#12) d18f0fd
+- Let a drone work again after the mod that gave it a job is removed (#30) 85274e6
 
 ### Not noticeable for players
 
 - docs(release): the Workshop item is public a375107
+- docs(adr): show the finished film in the article about filming it 04ea796
 - test(production): take a deep drill away from a S.A.L. miner (#15) 484fb94
+- docs(ai): add AGENTS.md and describe the develop branch and releases (#18) 00302bf
+- docs(ai): allow the owner to have develop rewritten (#19) 6caba17
+- ci: write, translate and store release notes for players (#20) 30852f4
+- ci(release): keep a draft of the next release with a summary (#21) 2a639db
+- Merge main into develop be7732d
+- ci(release): add the release notes and release pull request workflows (#22) cf1a90e
+- Merge main into develop 2f98c90
+- ci(release): keep the titles of highlights on their own line (#24) 4e66420
+- ci(release): draw the buttons of the release pull request as SVG (#25) bf1fb6a
+- ci(release): link the notes and translations in the release pull request (#26) 867a6cd
+- docs(release): follow the new commit numbers in the notes of 1.1.0 10a5aeb
+- ci(release): let OpenAI write the release notes too (#27) 4096899
+- ci(release): link the release notes to the website (#28) 15629fc
+- test: stop four game scenarios from failing on their own setup (#29) 81ccf0a
+- docs(adr): add five articles on stores, ports and the film (#31) 6c322a3
+- ci(release): offer the choice of the model in the form of the release notes 1e93552
+- ci(release): choose the model for the release notes and compare drafts (#32) a94c385
+- ci(release): offer the choice of the model in the form of the release notes (#33) d90d78e
+- Merge main into develop d145f63
+- ci(release): name the models in the form as in the table of drafts c308d5f
+- ci(release): compare the drafts of the release notes in a table (#34) c11b9f1
+- ci(release): name the models in the form as in the table of drafts (#35) 97ecd2b
+- Merge main into develop 5748257
+- ci(release): explain the fields of the form for the release notes 3e9b499
+- ci(release): explain the fields of the form for the release notes (#36) 325f1d1
+- ci(release): explain the fields of the form for the release notes (#37) 084069f
+- Merge main into develop e01424d
+- docs(release): save the notes of 1.1.0 fa0208c

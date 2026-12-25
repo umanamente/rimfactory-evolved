@@ -22,7 +22,7 @@ Drag a belt through a wall or under a machine or another belt to a free cell. Th
 > `BeltStroke` keeps the cheapest way to each cell on the surface and underground, so a tunnel appears only where the surface is impassable. A tunnel without an exit is left out, with everything after it. 6b77d67
 
 **Storage waits for your choice**\
-Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://umanamente.github.io/rfe/devices/storage/)
+Deconstructing, packing or moving a storage unit now waits until it is empty. Point at the pause sign above it to wait, unload the items around it or destroy them. [Read more](https://umanamente.github.io/rfe/devices/storage/) · [Behind the scenes](https://umanamente.github.io/rfe/decisions/taking-apart-a-full-store/)
 
 > `StorageClearing` holds the choice. Patches on `WorkGiver_RemoveBuilding.HasJobOnThing` and `WorkGiver_ConstructDeliverResources.InstallJob` hold the work back. A unit with an order takes nothing new. If a unit is destroyed, the map saves its contents in `rfeClearingPiles`. a0839ae
 
@@ -62,11 +62,11 @@ Deconstructing, packing or moving a storage unit now waits until it is empty. Po
 
   > `CompOutputAdjustable` turned its output with the ship while `possibleOutputs` was still empty. The landing stopped with an error. The list is now filled first. d18f0fd
 
-- **Colonists** no longer go hungry because their meal waits at an advanced I/O port they cannot reach.
+- **Colonists** no longer go hungry because their meal waits at an advanced I/O port they cannot reach. [Behind the scenes](https://umanamente.github.io/rfe/decisions/the-meal-behind-the-wall/)
 
   > The food search used the closest port in a straight line. It now asks `AdvancedIO_PatchHelper.CanUse` for a port of the same storage unit that the pawn can walk to. Other jobs that use ports follow the same rule. d0226cf
 
-- **Ports** keep their links while their storage unit is on another map.
+- **Ports** keep their links while their storage unit is on another map. [Behind the scenes](https://umanamente.github.io/rfe/decisions/when-the-store-flies-away/)
 
   > `PortLinks` now owns the list of ports. A link ends only when the unit is destroyed or its map is gone. Before, spawning an archive on another map changed the list while it was being read. Archive ports and `Building_PaperclipDuplicator` no longer reach storage on another map. 22a57d2
 
@@ -90,7 +90,11 @@ Deconstructing, packing or moving a storage unit now waits until it is empty. Po
 
   > The search compared the filter with the definition of the package, which no filter lists. `MayAllow` now lets every `MinifiedThing` through to the check of the building inside. 45dfebc
 
-- **Large archives** slow the game down less. The game no longer checks every stack all the time.
+- **Drones** work again after you remove a mod that had given them a job. They keep what they carry.
+
+  > Without that mod, the save restores neither the definition nor the driver of the job. The prefix on `Pawn_JobTracker.EndCurrentJob` now drops such a job for every `Pawn_Drone` and keeps the cargo. The drone looks for work on its next tick. 85274e6
+
+- **Large archives** slow the game down less. The game no longer checks every stack all the time. [Behind the scenes](https://umanamente.github.io/rfe/decisions/ten-thousand-idle-stacks/)
 
   > `StoredContents` sorts the items by `tickerType` and visits only those that are due, such as food that can rot, at the same moments as before. Ports find stacks through an index by kind. The save format does not change. 81fb7b9
 
@@ -119,3 +123,5 @@ Deconstructing, packing or moving a storage unit now waits until it is empty. Po
 - `DevicePanel` is a new base class for small windows above the command bar. The windows for arms and belt batches use it. It also patches `WindowStack.HandleEventsHighPriority`, so typed digits do not change the game speed. d48ab12
 
 - The load folder `Compatibility/Fridges` is gone, because both refrigerated buildings are now in the main definitions. The load order numbers of the later compatibility folders moved down by one. 53f0013
+
+- Work on the mod now goes to the `develop` branch, and `main` holds what players have. Open pull requests against `develop`. The new file `AGENTS.md` holds the rules of the repository. 00302bf
