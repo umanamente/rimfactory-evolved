@@ -61,7 +61,7 @@ namespace ProjectRimFactory.Industry.UI
             curY += 28f;
             foreach (var tDef in AllAllowedThingDefsColonyCanProduce().OrderBy(d => d, thingDefComparer))
             {
-                if (searchQuery == null || tDef.label.ToLower().Contains(searchQuery))
+                if (searchQuery == null || tDef.label.Contains(searchQuery, StringComparison.CurrentCultureIgnoreCase))
                 {
                     try
                     {
