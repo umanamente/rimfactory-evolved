@@ -1,6 +1,7 @@
 import copy
 import json
 import os
+import re
 import subprocess
 import tempfile
 import unittest
@@ -309,6 +310,9 @@ class Completion(unittest.TestCase):
             self.complete(*[self.EARLIER] * 4)
 
 
+ORIGIN = {"profile": "big", "model": "big-model", "date": "2027-01-02", "cost": 1.5}
+
+
 class Saved(unittest.TestCase):
     """The folder of a version in a real repository."""
 
@@ -334,7 +338,16 @@ class Saved(unittest.TestCase):
 
     def update(self, notes=GOOD, **options):
         self.asked = []
-        return update(self.folder, "v1.0.0", "HEAD", lambda changes, earlier: self.asked.append((changes, earlier)) or notes, **options)
+        return update(self.folder, "v1.0.0", "HEAD", lambda changes, earlier: self.asked.append((changes, earlier)) or (notes, ORIGIN), **options)
+
+    def draft(self, again=False, **texts):
+        """Writes drafts. The keywords are profiles with their notes, or None when the model fails."""
+        self.asked = {}
+
+        def write(profile, changes, earlier):
+            self.asked[profile] = changes, earlier
+            return texts[profile] and (texts[profile], ORIGIN | {"profile": profile, "model": f"big-{profile}"})
+        return player_notes.write_drafts(self.folder, "v1.0.0", "HEAD", list(texts), write, again)
 
     def test_a_finished_text_is_kept(self):
         self.assertEqual(self.update(), "written")
@@ -371,6 +384,45 @@ class Saved(unittest.TestCase):
     def test_it_can_be_written_again(self):
         self.update()
         self.assertEqual((self.update(again=True), self.asked[0][1]), ("written", None))
+
+    def test_the_author_is_known(self):
+        self.update()
+        self.assertEqual(self.folder.authors(), ["Written by big-model, profile big, 2027-01-02."])
+        self.assertEqual((self.folder.draft("big"), self.folder.drafts()["big"]["model"]), (self.folder.notes(), "big-model"))
+        self.commit("fix(arms): keep a stack")
+        self.update()
+        self.assertEqual(self.folder.authors()[1:], ["Completed by big-model, profile big, 2027-01-02."])
+
+    def test_every_model_has_its_own_draft(self):
+        self.assertEqual(self.draft(one=GOOD, two=changed(title="Other arms"), three=None), {"one": "written", "two": "written", "three": "failed"})
+        self.assertEqual((self.folder.notes(), list(self.folder.drafts())), (None, ["one", "two"]))
+        self.assertIn("\n*A draft of big-two, 2027-01-02, $1.50. It knows the commits up to ", self.folder.read("drafts/two.md"))
+        self.assertEqual(self.draft(one=GOOD, three=GOOD), {"one": "kept", "three": "written"})
+        self.assertEqual(list(self.asked), ["three"])
+        self.assertEqual(self.draft(one=GOOD, again=True), {"one": "written"})
+        self.commit("fix(arms): keep a stack")
+        self.assertEqual({name: draft["outdated"] for name, draft in player_notes.status(self.folder, "v1.0.0", "HEAD")["drafts"].items()}, {"one": True, "three": True, "two": True})
+        self.assertEqual(self.draft(two=changed(title="More arms")), {"two": "completed"})
+        self.assertEqual((self.asked["two"][1]["title"], self.folder.drafts()["two"]["cost"]), ("Other arms", 3.0))
+
+    def test_a_draft_becomes_the_text(self):
+        self.update()
+        self.draft(one=changed(title="Other arms"))
+        self.commit("fix(arms): keep a stack")
+        player_notes.take(self.folder, "v1.0.0", "HEAD", "one")
+        notes = self.folder.notes()
+        self.assertEqual((notes["title"], notes["for_translators"], self.folder.authors()), ("Other arms", GOOD["for_translators"], ["Written by big-one, profile one, 2027-01-02."]))
+        self.assertEqual(len(player_notes.status(self.folder, "v1.0.0", "HEAD")["new_commits"]), 1)
+        with self.assertRaisesRegex(ValueError, "no draft of two. There are: big, one"):
+            player_notes.take(self.folder, "v1.0.0", "HEAD", "two")
+        self.folder.save_draft("one", ORIGIN | {"commit": "0123456789"}, GOOD)
+        self.assertRaisesRegex(ValueError, "history has changed", player_notes.take, self.folder, "v1.0.0", "HEAD", "one")
+
+    def test_the_page_of_the_run_compares_the_drafts(self):
+        done = self.draft(one=GOOD, two=None)
+        page = player_notes.compared(self.folder, done, {"one": "Two requests"})
+        self.assertIn("| one | big-one | 2027-01-02 | $1.50 | written |\n| two | | | | failed, see the log |\n", page)
+        self.assertIn("<b>one</b>: Better arms</summary>\n\n## Better arms\n", page)
 
     def test_an_unknown_history_does_not_hurt(self):
         self.update()
@@ -445,13 +497,35 @@ class Profiles(unittest.TestCase):
     def test_the_settings_are_complete(self):
         settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
         self.assertIn(settings["use"], settings["modes"])
-        self.assertNotIn("plan", settings["modes"]["api"])
-        for name in {n for names in settings["modes"].values() for n in names}:
+        self.assertNotIn("claude-subscription", settings["modes"]["claude-api"])
+        for name in {n for names in (*settings["modes"].values(), settings["drafts"]) for n in names}:
             profile = settings["profiles"][name]
             self.assertIn(profile["provider"], settings["providers"])
             if profile["max_cost"]:
                 for model in filter(None, (profile["writer"], profile["translator"], profile.get("scout"))):
                     self.assertIn(model, settings["prices"])
+
+    def test_the_form_offers_modes_that_exist(self):
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        form = (player_notes.SETTINGS.parents[2] / ".github/workflows/release-notes.yml").read_text(encoding="utf-8")
+        first, *options = re.findall(r"(?m)^ +- (.+)$", form.split("      writer:\n")[1].split("      version:")[0])
+        modes = json.loads(re.search(r"fromJSON\('(\{.+?\})'\)", form, re.DOTALL)[1])
+        self.assertEqual(list(modes), options)
+        self.assertNotIn(first, modes)
+        self.assertEqual({label for label, mode in modes.items() if mode == "all"}, {"All of them, only for drafts"})
+        self.assertLessEqual(set(modes.values()) - {"all"}, set(settings["modes"]))
+        for provider in settings["providers"].values():
+            self.assertEqual(form.count(f"          {provider['key']}: ${{{{ secrets.{provider['key']} }}}}\n"), 3)
+
+    def test_no_paid_model_steps_in_for_a_free_one(self):
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        free = {"gemini", "openrouter"}
+        for mode, names in settings["modes"].items():
+            self.assertEqual(note_backends.order(settings, mode)[0], mode)  # A draft is named after the first profile.
+            if settings["profiles"][mode]["provider"] in free:
+                self.assertEqual({settings["profiles"][name]["provider"] for name in names}, free)
+        self.assertEqual(note_backends.order(settings, "claude-api-economy"), ["claude-api-economy"])
+        self.assertRaises(SystemExit, note_backends.order, settings, "all")
 
     def test_the_meter_stops_at_the_limit(self):
         meter = Meter({"big": {"input": 4.0, "output": 20.0}}, max_cost=0.02)
@@ -516,6 +590,26 @@ class OpenAi(unittest.TestCase):
             self.assertIn(reason, failed[0])
 
 
+class Free(unittest.TestCase):
+    def write(self, *answers):
+        busy = type("RateLimitError", (ConnectionError,), {})
+        package = mock.Mock(OpenAIError=ConnectionError, RateLimitError=busy)
+        notes = mock.Mock(finish_reason="stop", message=mock.Mock(content=json.dumps(GOOD), tool_calls=None))
+        package.OpenAI.return_value.chat.completions.create.side_effect = [busy(a) if isinstance(a, str) else mock.Mock(choices=[notes], usage=mock.Mock(prompt_tokens=9, completion_tokens=9)) for a in answers]
+        settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
+        with mock.patch.dict("sys.modules", openai=package), mock.patch.object(note_backends.time, "sleep") as self.sleep:
+            return write_with_first(settings, ["glm"], {"OPENROUTER_API_KEY": "key"}, Changes("old", "new", git), "1.1.0")
+
+    def test_it_waits_for_a_busy_model(self):
+        self.assertEqual(self.write("busy", "busy", GOOD, GOOD)[2], GOOD)
+        self.assertEqual(self.sleep.call_count, 2)
+        self.assertIsNone(self.write(*["busy"] * 5)[2])
+
+    def test_it_does_not_wait_for_the_next_day(self):
+        self.assertIn("per-day", self.write("free-models-per-day")[3][0])
+        self.sleep.assert_not_called()
+
+
 class Subscription(unittest.TestCase):
     """Claude Code itself is replaced, so these tests use no limits."""
 
@@ -530,7 +624,7 @@ class Subscription(unittest.TestCase):
         settings = json.loads(player_notes.SETTINGS.read_text(encoding="utf-8"))
         with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "paid"}), mock.patch("shutil.which", return_value="claude"), \
                 mock.patch("subprocess.run", run):
-            return write_with_first(settings, ["plan"], {"CLAUDE_CODE_OAUTH_TOKEN": "token\n"}, Changes("old", "new", git), "1.1.0")
+            return write_with_first(settings, ["claude-subscription"], {"CLAUDE_CODE_OAUTH_TOKEN": "token\n"}, Changes("old", "new", git), "1.1.0")
 
     @staticmethod
     def answer(notes, *calls):
@@ -539,7 +633,7 @@ class Subscription(unittest.TestCase):
 
     def test_it_uses_the_token_and_never_the_paid_key(self):
         name, writer, notes, _ = self.write(self.answer(None), self.answer(GOOD), self.answer(GOOD))
-        self.assertEqual((name, notes, writer.backend.meter.cost), ("plan", GOOD, 0))
+        self.assertEqual((name, notes, writer.backend.meter.cost), ("claude-subscription", GOOD, 0))
         env = self.runs[0][1]["env"]
         self.assertEqual(env["CLAUDE_CODE_OAUTH_TOKEN"], "token")
         self.assertNotIn("ANTHROPIC_API_KEY", env)

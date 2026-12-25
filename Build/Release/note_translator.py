@@ -233,20 +233,23 @@ def renewed(text, language, version, english):
     return page(notes, words, language, version, english)
 
 
-def translate_with_first(settings, use, model, keys, notes, names, version, earlier):
+def translate_with_first(settings, profiles, model, keys, notes, names, version, earlier):
     """Tries the profiles in order. Returns the text, or None when all of them failed."""
     code = names.language["code"]
-    for name in settings["modes"].get(use, [use]):
+    for name in profiles:
         backend = note_backends.connect(settings, name, keys, settings["prices"])
         if not backend:
             continue
+        translator = model or settings["profiles"][name]["translator"]
         try:
-            result, words, corrections = translate(backend, model or settings["profiles"][name]["translator"], notes, names, earlier)
+            result, words, corrections = translate(backend, translator, notes, names, earlier)
         except (*backend.errors, *ANSWER_ERRORS) as error:
             print(f"{code}, {name}: {error}", file=sys.stderr)
             continue
         text = page(result, words, names.language, version, notes)
-        print("\n- ".join([f"{code}: done with {name} for ${backend.meter.cost:.2f}", *corrections]))
+        done = f"{code}: translated by {translator}, profile {name}, for ${backend.meter.cost:.2f}"
+        print("\n- ".join([done, *corrections]))
+        note_backends.summary(f"- {done}")
         return text
     return None
 
@@ -262,6 +265,7 @@ def main():
     parser.add_argument("--keys", type=Path)
     args = parser.parse_args()
     settings = json.loads(SETTINGS.read_text(encoding="utf-8"))
+    profiles = note_backends.order(settings, args.use)
     keys = {f.stem: f.read_text(encoding="utf-8-sig") for f in args.keys.glob("*.txt")} if args.keys else os.environ
     version, start, end = span(args.version)
     folder = Folder(version or "none", args.folder)
@@ -273,7 +277,7 @@ def main():
 
     def work(code):
         names = Names(release.git, end, LANGUAGES[code] | {"code": code}, start)
-        text = translate_with_first(settings, args.use or settings["use"], args.model, keys, notes, names, version, folder.translation(code) if folder.outdated(code, notes) else "")
+        text = translate_with_first(settings, profiles, args.model, keys, notes, names, version, folder.translation(code) if folder.outdated(code, notes) else "")
         if text:  # Saved at once, so a stopped run can go on.
             folder.write(f"translations/{code}.md", text)
 

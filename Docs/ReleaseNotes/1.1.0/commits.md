@@ -1,4 +1,5 @@
 The text knows the commits from v1.0.0 to 53f0013f86.
+Written by claude-opus-5-6, profile claude-subscription, 2026-12-24.
 
 ### New
 

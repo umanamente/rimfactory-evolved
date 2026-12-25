@@ -6,6 +6,7 @@
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -13,6 +14,7 @@ import tempfile
 import time
 
 TIMEOUT = 300  # Seconds for one request. Free services sometimes stop answering.
+WAITS = 30, 60, 120, 240  # Seconds. Many people share the free models, so they are often busy for some minutes.
 PLAN_TIMEOUT = 900  # Claude Code repeats failed requests itself, so one run can take longer.
 
 
@@ -93,7 +95,7 @@ class OpenAiStyle:
     def __init__(self, key, meter, url=None):
         import openai
         self.client = openai.OpenAI(api_key=key, base_url=url, timeout=TIMEOUT, max_retries=3)
-        self.errors, self.meter = (openai.OpenAIError,), meter
+        self.errors, self.busy, self.meter = (openai.OpenAIError,), openai.RateLimitError, meter
 
     def estimate(self, model, system, text):
         return len(system + text) / 3 * self.meter.prices.get(model, {}).get("input", 0) / 1e6
@@ -113,7 +115,7 @@ class OpenAiChat:
 
     def next(self):
         self.backend.meter.start()
-        answer = self.backend.client.chat.completions.create(messages=self.messages, **self.request)
+        answer = self.ask()
         choice, usage = answer.choices[0], answer.usage
         self.backend.meter.add(self.model, input=usage.prompt_tokens, output=usage.completion_tokens)
         # The whole message goes back, because some services add fields that they need in the next request.
@@ -126,6 +128,16 @@ class OpenAiChat:
 
     def reply(self, results):
         self.messages += [{"role": "tool", "tool_call_id": i, "content": text} for i, text, _ in results]
+
+    def ask(self):
+        for wait in (*WAITS, None):
+            try:
+                return self.backend.client.chat.completions.create(messages=self.messages, **self.request)
+            except self.backend.busy as error:
+                if not wait or re.search("per.day", str(error)):
+                    raise
+            print(f"{self.model} is busy, the next try is in {wait} s", file=sys.stderr)
+            time.sleep(wait)
 
     def say(self, text):
         self.messages.append({"role": "user", "content": text})
@@ -271,7 +283,23 @@ class ClaudeCodeChat:
         self.text = text
 
 
+def summary(text):
+    """Adds a line to the page of the run on GitHub."""
+    if path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(path, "a", encoding="utf-8") as page:
+            page.write(text + "\n")
+
+
 KINDS = {"claude": Claude, "subscription": ClaudeCode, "openai": OpenAi}
+
+
+def order(settings, use):
+    """The profiles that --use names, the first one first. A profile that is no mode has nobody who steps in."""
+    use = use or settings["use"]
+    names = settings["modes"].get(use, [use])
+    if names[0] not in settings["profiles"]:
+        sys.exit("Only drafts can be written by all models. Choose one." if use == "all" else f"note_writers.json has no mode or profile {use}")
+    return names
 
 
 def connect(settings, name, keys, prices):
