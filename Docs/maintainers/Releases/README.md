@@ -36,7 +36,9 @@ The source keeps version 0.0.0. The number is written into `About.xml`, `Manifes
 | [build.yml](../../../.github/workflows/build.yml) | Builds the package, runs the offline tests and keeps the package for 7 days. In `main` a new version gets a tag and a GitHub release with the same package |
 | [release-notes.yml](../../../.github/workflows/release-notes.yml) | Writes, translates and saves the [texts of the release](#release-notes) |
 | [release-pr.yml](../../../.github/workflows/release-pr.yml) | Keeps the [release pull request](#release-pull-request) and brings `main` into `develop` |
+| [site.yml](../../../.github/workflows/site.yml) | Builds the [website](#website-of-the-next-version) with the newest commit of `develop`. Publishes nothing |
 | [steam.yml](../../../.github/workflows/steam.yml) | Takes the package from that release and updates the Workshop item with the change note. Page texts, pictures and visibility are not touched |
+| [tell-site.yml](../../../.github/workflows/tell-site.yml) | Reports the release to the website, which then publishes itself with the new version |
 | [claude-token.yml](../../../.github/workflows/claude-token.yml) | Reminds the owner to renew the Claude token |
 
 A failed test stops the release. GitHub cannot run the tests inside the game, so run them before pushing a risky change.
@@ -47,7 +49,7 @@ Publish only when the owner asks for it.
 
 The [release pull request](#release-pull-request) shows what is missing. Keep it a draft until the owner decides to publish.
 
-1. Check that every pull request meant for this version is in `develop`, and that the summary has no warning about `main`.
+1. Check that every pull request meant for this version is in `develop`, and that the summary has no warning about `main`. The row "Website" should have a ✅, otherwise links in the release notes can lead to missing pages.
 2. Read `notes.md` of the version. Write or complete it with the button **Generate release notes** if needed.
 3. Run the offline checks and the game suites for the changed systems on `develop`. For a large version, follow [the full list](#prepare-a-major-release).
 4. Show the owner the version, the notes and the checks that did not run.
@@ -64,7 +66,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 - **Brings `main` into `develop`.** This is a fast-forward when `develop` has no commits of its own, and a merge commit otherwise. It never forces a push. When both branches changed the same lines, `develop` stays as it is, the run fails, and the summary names the files. Merge `main` into `develop` by hand then.
 - **Opens a draft from `develop` to `main`** as soon as `develop` has a change to release. Saved release notes alone open nothing. A pull request that was closed without a merge is opened again after the next change.
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
-- **Renews the summary**: the state of the release notes and the translations with links to the files, and the build. Text above or below the summary stays.
+- **Renews the summary**: the state of the release notes and the translations with links to the files, the build and the website. Text above or below the summary stays.
 
 When there are [drafts](#drafts-of-several-models), a table compares them: which one is in use, how many commits each lacks, what it cost and how long it is. Commits that players do not notice are not counted. The table shows a warning when the program finds a mistake in a draft, such as a name that the mod does not have.
 
@@ -73,6 +75,16 @@ The marks: ✅ is ready, ⚠️ is out of date or needs a look, ⏳ waits, ❌ h
 The buttons open the page of a workflow and start nothing. **Generate release notes** and **Translate** lead to the same form, where you select the task. **Run checks** opens the last build, where you can approve it or run it again. A build started with "Run workflow" does not count for the protection of `main`.
 
 GitHub holds back the checks after a change made by a workflow, such as new release notes, until a person approves them. Marking the draft as ready also starts them.
+
+### Website of the next version
+
+The [website](https://umanamente.github.io/rfe/) takes its articles from the mod, and its live scenes compile the code of the mod with stand-ins for the game. New code can need new stand-ins. The website then stays at the old version after a release, and the release notes link to pages that do not exist yet.
+
+[site.yml](../../../.github/workflows/site.yml) finds this in advance. After every change of `develop` that the website reads, it runs the whole check of the [website repository](https://github.com/umanamente/rfe) with the new code, articles and release notes. This takes about six minutes. The result stands in the row "Website" of the summary. It is a warning and does not stop a release.
+
+Repair the website in the branch `next` of its repository, as its README describes. Then open the failed run and start it again with **Re-run all jobs**. The release brings `next` to the public website.
+
+After a release, [tell-site.yml](../../../.github/workflows/tell-site.yml) pushes a tag such as `mod/v1.2.0` to the website repository. The website publishes the new version about seven minutes later. The secret `SITE_DEPLOY_KEY` is a deploy key that can write only to that repository. It does not expire. To replace it, create a new key pair, add the public part to the deploy keys of the website with write access, and store the private part in the secret.
 
 The repository setting Actions → General → "Allow GitHub Actions to create and approve pull requests" must be on.
 
