@@ -19,7 +19,8 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: What to do
+        # GitHub shows only this text above a field, as one bold paragraph.
+        description: 'What to do. The English text is what the release publishes and what is translated. Drafts are only for you to compare: nothing changes until you use one'
         type: choice
         options:
           - Write the English text
@@ -29,7 +30,7 @@ on:
           - Translate the English text
           - Update the page of the release on GitHub
       writer:
-        description: Which model. If it cannot write, another one takes over, but never a paid one for a free one. Drafts have no substitute
+        description: 'Which model writes, or whose draft to use. If it fails, another one writes the English text, but a paid one never replaces a free one. A draft has no substitute'
         type: choice
         options:
           - Default order, Claude first
@@ -41,9 +42,9 @@ on:
           - GLM 5.3, free
           - INTELLECT-4, free
           - All of them, only for drafts
-      version: { description: 'Version, such as 1.2.0. Empty: the next one, or the last one to update its page', type: string, default: '' }
-      again: { description: 'Write the text or the drafts from the beginning. Your corrections are lost', type: boolean, default: false }
-      languages: { description: 'Translate only these, such as german,schinese. Empty: all that are missing or outdated', type: string, default: '' }
+      version: { description: 'Version, such as 1.2.0. Usually empty: the program takes the next release, or the last one to update its page', type: string, default: '' }
+      again: { description: 'Write anew. Your corrections are lost. Without this mark, a finished text or draft only gets the new changes', type: boolean, default: false }
+      languages: { description: 'Only for translations: the languages, such as german,schinese. Empty: all that are missing or outdated', type: string, default: '' }
 
 permissions:
   contents: write
