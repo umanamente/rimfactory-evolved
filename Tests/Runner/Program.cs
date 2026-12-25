@@ -164,6 +164,8 @@ internal static class Program
                 "  Evaluates and verifies the current checkout's Release sources. External packages are read without rebuilding.\n" +
                 "dotnet run --project Tests/Runner -c Release -- --docs [--write]\n" +
                 "  Checks links and device articles. --write regenerates the device data and catalog.\n" +
+                "dotnet run --project Tests/Runner -c Release -- --coverage\n" +
+                "  Runs the unit and performance tests and reports the covered lines and branches of the mod.\n" +
                 "dotnet run --project Tests/Runner -c Release -- --review-regressions RUN_ID\n" +
                 "dotnet run --project Tests/Runner -c Release -- --video [--shot overview|transfer|belts|terminal|drone]...\n" +
                 "dotnet run --project Tests/Runner -c Release -- --reencode RUN_ID --shot NAME\n" +
@@ -216,6 +218,16 @@ internal static class Program
                     return code;
                 }
                 finally { CleanUp(folder, work); }
+            }
+            if (args is ["--coverage"])
+            {
+                try { return await CoverageReport.Run(root, folder, async (test, name) => (await Execute(test, folder, name, 600)).Code); }
+                finally
+                {
+                    CleanUp(folder, work);
+                    // The measured build also packages itself. Put the optimized package back.
+                    await PreparePackage(root, folder);
+                }
             }
             if (args is ["--review-regressions", var before] && Guid.TryParseExact(before, "N", out var previous))
                 return KnownRegressions.Review(Path.Combine(root, "artifacts", "machine-tests", previous.ToString("N")), folder);

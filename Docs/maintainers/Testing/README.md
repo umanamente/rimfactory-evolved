@@ -36,4 +36,6 @@ Append `-- --colony` to [build the demonstration colony](Colony.md) and take its
 
 Append `-- --promo` to [film clips for a promotional video](Promo.md).
 
+Append `-- --coverage` to [measure which code the offline tests reach](Unit.md#code-coverage). It needs no game.
+
 Append `-- --belts` to [measure ticks and frames with up to 5,000 belts](../Performance/Conveyors.md#measurements).
