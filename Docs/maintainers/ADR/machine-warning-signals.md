@@ -45,6 +45,12 @@ A failed delivery and a full machine can look similar from outside. The differen
 
 We set one complete pulse to **three seconds**. Its brightness rises gradually from 30% to 80% and falls back to 30%, so the symbol remains visible throughout the cycle. Each building starts at a different point in the cycle. Increasing the game speed leaves the pulse rate unchanged.
 
+If a belt stops at the end of a row, several machines can fill up together. Starting every pulse at that instant would make the whole row brighten at once. We use each building’s identifier to choose where its light starts in the three-second cycle. Restarting the same warning on two machines keeps the difference between them.
+
+![Three consecutive building identifiers, all showing a full store](https://github.com/umanamente/rfe/blob/278f4dad45dddbe95664fe266132fb09aeaaa477/assets/animations/comparisons/signals/three-signals.svg?raw=true)
+
+*Three consecutive building identifiers, all showing a full store. The vertical line follows one cycle. The three lights on the left show the brightness at that instant.*
+
 <!-- decision-widget: widget-1 -->
 
 The settings table lets players change one condition for a whole type of machine. Individual buildings can override a single entry. For example, a player can turn off the ingredient light on an assembler that processes occasional deliveries and still see its full-storage warning. Returning the ingredient setting to its default makes it follow the group again.
