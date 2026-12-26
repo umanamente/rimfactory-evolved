@@ -27,6 +27,8 @@ With Simple Utilities: Fridge or RimFridge, the fridge mod cools the [refrigerat
 
 With Vanilla Nutrient Paste Expanded, the paste grinder takes food from a [smart hopper](Devices/Logistics/Hoppers/PRF_SmartHopper.md) and from an [I/O port](Devices/Storage/Ports/PRF_IOPort_I.md) in output mode. The [fridge I/O port](Devices/Storage/Ports/PRF_IOPort_IFridge.md) works too. Put them next to the grinder. An advanced I/O port does not feed it.
 
+With Dubs Mint Menus or Nice Bill Tab, the bill lists of [assemblers](Devices/Production/Assemblers/PRF_TypeTwoAssembler_I.md) show the recipes that each machine has learned.
+
 ## Add-ons for Revived
 
 Many add-ons name Revived as a requirement. Evolved can satisfy that requirement when Revived is disabled. The add-on may still depend on something that changed.

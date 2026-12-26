@@ -82,6 +82,7 @@ public sealed partial class MachineTests
                     if (Has(Evolved) && cold != null) Cooling();
                     if (Has(Odyssey)) Cargo();
                     if (Has(Paste)) Pasted();
+                    if (Has(NiceBills)) BillLists();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
                 }
             }
@@ -197,6 +198,7 @@ public sealed partial class MachineTests
             if (Has(Evolved)) Refrigerate();
             if (Has(Odyssey)) Move();
             if (Has(Paste)) Grinders();
+            if (Has(NiceBills)) Learners();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
         }
 
