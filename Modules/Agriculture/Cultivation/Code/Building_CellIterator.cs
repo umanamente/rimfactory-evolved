@@ -41,7 +41,7 @@ namespace ProjectRimFactory.CultivatorTools
         public override void DrawExtraSelectionOverlays()
         {
             base.DrawExtraSelectionOverlays();
-            GenDraw.DrawFieldEdges([Current], Color.yellow);
+            CellMarker.Draw([Current], Color.yellow);
         }
 
         private void DoTickerWork()

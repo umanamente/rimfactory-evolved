@@ -771,7 +771,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
             MachineGroupOverlay.DrawSelected(this);
             if (GetComp<CompPowerWorkSetting>() == null)
             {
-                GenDraw.DrawFieldEdges(IngredientStackCells.ToList());
+                CellMarker.Draw(IngredientStackCells.ToList(), Color.white);
             }
         }
         public override void DrawGUIOverlay()

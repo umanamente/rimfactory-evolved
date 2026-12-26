@@ -25,6 +25,7 @@ internal static class Verdict
         [895] = ("Refrigerated storage without a fridge mod", 28, 123000),
         // Not a reported issue. Number 1 covers the rules for turntables and wall belts.
         [1] = ("Speed of turntables and wall belts, places behind a turntable", 18, 10431),
+        [13] = ("Markers of output cells above belts", 12, 0),
         // The archival storage unit. Not a reported issue either.
         [2] = ("Archive: delivery, capacity, trade and bills", 40, 1260),
         [3] = ("Ports and a storage unit on different maps", 97, 1980),
