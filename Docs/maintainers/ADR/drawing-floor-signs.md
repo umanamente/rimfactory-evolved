@@ -28,6 +28,10 @@ For weapons we tried a rifle, a pistol, crossed swords and a shield. We went bac
 
 We drew the final shapes as SVGs and exported each one to a transparent 128 × 128 PNG. We kept the spelling and capitalisation of the existing filenames and the names of the building definitions. That let us replace the art without changing the sign a player had already placed.
 
+The ring on the power sign is drawn twice from the same curve. We used a dark stroke 16 units wide, then a green one 9 units wide on top of it. To change the gap beside the lightning bolt we can move the end of the curve once. The dark border follows it on both sides.
+
+We made the exporter read the list of signs from the game definitions. Each texture path has to match exactly one drawing, down to the capital letters. The exporter can also render the whole set in memory and compare it with the PNGs in the mod. That catches an easy mistake to miss in a review, when the drawing has changed and the game still has the previous picture.
+
 <!-- decision-figure: mark-Power.svg -->
 
 ![The selected set of 21 editable floor signs](https://github.com/umanamente/rfe/blob/405040306748b5b3b034f01433013328c3c5412e/assets/diagrams/decisions/mark-Power.svg?raw=true)

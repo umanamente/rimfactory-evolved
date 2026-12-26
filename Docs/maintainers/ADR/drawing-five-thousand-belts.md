@@ -34,6 +34,10 @@ At 100 sections both builds were already close to 240 frames per second. At 1,00
 
 We checked what the change cost elsewhere. Mean GPU time on the large layout rose from 0.141 to 0.194 milliseconds per frame. Temporary allocations in the measured drawing routines also grew, from about 5,700 to 13,500 bytes per frame. That gave us another reason to look at how often we were preparing fresh drawing data.
 
+A gap between two loads of steel gave us one place to look. When the last stack leaves a section, the drawing group for that cargo becomes empty. A moment later the next stack may need exactly the same space. We let each map keep up to 4 MiB of these empty groups and discard the oldest ones when we need room.
+
+A matching load can continue using the group’s buffers in the same order. Before lending that memory to a different group we allow time for the graphics card to finish its earlier drawings. We tested those reuse rules separately. Measuring how much of the 13,500 bytes they save would require another run of the same drawing test.
+
 Finally we ran the simulation in groups of 240 ticks with no drawing between them. Median tick time was 0.998 milliseconds in the earlier build and 0.987 in the newer one. The difference was smaller than the variation between runs.
 
 We kept the shader. The gain we could demonstrate was in drawing a large visible factory. The frame rates here belong to a controlled scene on a laptop RTX 5090 running Vulkan. How much time a working colony spends on construction, hauling and other jobs is a separate question.
