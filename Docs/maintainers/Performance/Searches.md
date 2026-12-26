@@ -23,7 +23,7 @@ A simple search looks at every stored stack or crop cell whenever a machine beco
 
 An index is a hint. Before taking the item, code checks that it still exists, is allowed and is not reserved. When the hint is stale, the search continues with the next candidate.
 
-A field sweep also has to be fair. New work near the station must not hide a distant crop forever, so the sweep limits how much new work it accepts before it moves on. A slow periodic check covers changes made without a notification.
+A field sweep also has to be fair. New work near the station must not hide a distant crop forever, so the sweep limits how much new work it accepts before it moves on. A slow periodic check covers changes made without a notification. While it looks for ripe crops in a field that had none, drones go on sowing the empty cells they already know.
 
 ## Costs
 
