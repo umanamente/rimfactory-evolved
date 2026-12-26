@@ -24,11 +24,7 @@ namespace ProjectRimFactory.Common
 
         public void DeRegisterColdStorageBuilding(Storage.Building_ColdStorage port)
         {
-            if (ColdStorageBuildings.Contains(port))
-            {
-                ColdStorageBuildings.Remove(port);
-            }
-
+            ColdStorageBuildings.Remove(port);
         }
     }
 }

@@ -29,6 +29,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DroneTests", "Modules\Drone
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompatibilityProbe.AdaptiveStorage", "Compatibility\Mods\AdaptiveStorage\Tests\Integration\Probe\CompatibilityProbe.csproj", "{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompatibilityProbe.IsoRim", "Compatibility\Mods\IsoRim\Tests\Integration\Probe\CompatibilityProbe.csproj", "{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompatibilityProbe.DubsMintMenus", "Compatibility\Mods\DubsMintMenus\Tests\Integration\Probe\CompatibilityProbe.csproj", "{EAFE49C0-7F0A-5F88-AA31-4DBAD27F9ACF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompatibilityProbe.LightsOut", "Compatibility\Mods\LightsOut\Tests\Integration\Probe\CompatibilityProbe.csproj", "{0EEC880B-39F1-5C34-970D-05F362138F9D}"
@@ -36,6 +38,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "QualityBuilder", "QualityBuilder", "{27F2FE41-01C6-5A96-83DC-FB8EE9C46803}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AdaptiveStorage", "AdaptiveStorage", "{DF2D8706-F674-5299-A0F1-15014BF23E1A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IsoRim", "IsoRim", "{609DAD45-11C7-5E92-9C97-F8504A443F58}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DubsMintMenus", "DubsMintMenus", "{7C84E404-2AD2-5189-96EE-C2A216DAA405}"
 EndProject
@@ -160,11 +164,17 @@ Global
 		{5B3AF11F-23FD-40CD-9572-4D68D6ADE0CF}.Release|x64.ActiveCfg = Release|Any CPU
 		{5B3AF11F-23FD-40CD-9572-4D68D6ADE0CF}.Release|x86.ActiveCfg = Release|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Debug|x64.ActiveCfg = Debug|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Debug|x64.ActiveCfg = Debug|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Debug|x86.ActiveCfg = Debug|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Debug|x86.ActiveCfg = Debug|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Release|x64.ActiveCfg = Release|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Release|x64.ActiveCfg = Release|Any CPU
 			{BCA66871-2D7F-5812-B76F-0E59BDECFBDE}.Release|x86.ActiveCfg = Release|Any CPU
+			{DA8132B2-91F1-5B68-BABC-A49AE445C2BB}.Release|x86.ActiveCfg = Release|Any CPU
 			{EAFE49C0-7F0A-5F88-AA31-4DBAD27F9ACF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 			{EAFE49C0-7F0A-5F88-AA31-4DBAD27F9ACF}.Debug|x64.ActiveCfg = Debug|Any CPU
 			{EAFE49C0-7F0A-5F88-AA31-4DBAD27F9ACF}.Debug|x86.ActiveCfg = Debug|Any CPU
@@ -184,6 +194,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{08CA7FF3-7526-4789-ACB6-AEF8D3E8A97F} = {27F2FE41-01C6-5A96-83DC-FB8EE9C46803}
 		{BCA66871-2D7F-5812-B76F-0E59BDECFBDE} = {DF2D8706-F674-5299-A0F1-15014BF23E1A}
+		{DA8132B2-91F1-5B68-BABC-A49AE445C2BB} = {609DAD45-11C7-5E92-9C97-F8504A443F58}
 		{EAFE49C0-7F0A-5F88-AA31-4DBAD27F9ACF} = {7C84E404-2AD2-5189-96EE-C2A216DAA405}
 		{0EEC880B-39F1-5C34-970D-05F362138F9D} = {C517CBDB-48D6-5FC6-8E38-EA5A9DE5D1E6}
 	EndGlobalSection

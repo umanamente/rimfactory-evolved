@@ -1,0 +1,31 @@
+name: Tell the website
+
+# Reports a release to the website with a tag in its repository. The website then builds itself with the new version and is public a few
+# minutes later. The key can write only to that repository.
+on:
+  workflow_call:
+    inputs:
+      tag: { type: string, required: true }
+    secrets:
+      SITE_DEPLOY_KEY: { required: true }
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'A new name after "mod/", such as v1.2.0-again', type: string, required: true }
+
+permissions:
+  contents: read
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: umanamente/rfe
+          ssh-key: ${{ secrets.SITE_DEPLOY_KEY }}
+          filter: blob:none
+          sparse-checkout: config
+      - env:
+          TAG: ${{ inputs.tag }}
+        run: git push origin "HEAD:refs/tags/mod/$TAG"

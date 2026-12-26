@@ -30,7 +30,7 @@ dotnet run --project Tests/Runner -c Release -- --docs
 | Artwork | Package, unit tests and the [art checks](../maintainers/Modules/README.md#graphics) |
 | Behavior that depends on the game | The checks above and a [game scenario](../maintainers/Testing/Integration.md) |
 
-A Release build treats warnings as errors. Run test projects one at a time, or give each run its own `--artifacts-path`, because they share build output.
+A Release build treats warnings as errors. Every build also runs the .NET analyzers with the rules listed in `.editorconfig`, and each finding stops it. Fix the code rather than turn off the rule. Run test projects one at a time, or give each run its own `--artifacts-path`, because they share build output.
 
 Game scenarios need Windows, RimWorld 1.7 and Harmony. If you cannot run them, say so. Do not describe an offline check as a game test.
 

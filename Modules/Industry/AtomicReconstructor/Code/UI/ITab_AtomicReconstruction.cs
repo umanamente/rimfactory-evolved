@@ -19,7 +19,7 @@ namespace ProjectRimFactory.Industry.UI
 
         private Building_AtomicReconstructor SelBuilding => (Building_AtomicReconstructor)SelThing;
         private readonly Comparer<ThingDef> thingDefComparer = Comparer<ThingDef>
-            .Create((first, second) => first.LabelCap.RawText.CompareTo(second.LabelCap.RawText));
+            .Create((first, second) => string.Compare(first.LabelCap.RawText, second.LabelCap.RawText, StringComparison.CurrentCulture));
 
         private readonly string nowProducing = "AtomicReconstructionTab_NowProducing".Translate().RawText;
         private readonly string paperclipCost = "AtomicReconstructionTab_PaperclipCost".Translate().RawText;
@@ -61,7 +61,7 @@ namespace ProjectRimFactory.Industry.UI
             curY += 28f;
             foreach (var tDef in AllAllowedThingDefsColonyCanProduce().OrderBy(d => d, thingDefComparer))
             {
-                if (searchQuery == null || tDef.label.ToLower().Contains(searchQuery))
+                if (searchQuery == null || tDef.label.Contains(searchQuery, StringComparison.CurrentCultureIgnoreCase))
                 {
                     try
                     {

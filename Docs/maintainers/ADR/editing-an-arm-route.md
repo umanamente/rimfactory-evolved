@@ -4,6 +4,8 @@
 
 A transfer arm between two storage ports has two different sets of directions to describe. The output port is where the arm picks things up. The input port is where the arm puts them down. With separate controls labelled Input and Output it was easy to start at the wrong end.
 
+We also had to read routes laid out before either control existed. An old arm facing east picked up its load on the west side. A straight model delivered east. A side model had a setting that sent the load to its left or right, so the same starting cell could lead north or south. When a save has no separate delivery direction, we still use that model’s original rule. The player can then change one end of the trip without rebuilding the arm.
+
 We had already used a drawing of the cells around a machine to choose where it should put its products. We tried the same arrangement for an arm, with one **Route** button and the arm in the middle of the diagram. Both ends of the trip were visible at once.
 
 <!-- decision-figure: arm-corner.mp4 -->
@@ -28,6 +30,8 @@ We used a right click for pickup and a left click for delivery. That let us chan
 In this version the diagram could show a complete route while the arm was still using the previous one. In the test we selected the western port, then the eastern port and read back the directions stored on the arm. They still pointed south and north. Only after we pressed Apply did the machine take the new route.
 
 We removed Apply and Reset. Each valid click now changes the machine immediately. In left-click-only mode the window keeps track of which end comes next. Closing it leaves the changes in place.
+
+The difference from [editing a filter on several turntables](turntables-together.md) is what one click means. Choosing the north cell gives the arm a complete instruction. Clearing a filter may be just the first step in making a list of exceptions. Applying that first step to a whole row of exits would stop deliveries while the player was still editing.
 
 <!-- decision-figure: aim-plan.png -->
 
