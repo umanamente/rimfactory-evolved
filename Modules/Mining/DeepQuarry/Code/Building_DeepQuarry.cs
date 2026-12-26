@@ -1,4 +1,5 @@
 ﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common.HarmonyPatches;
 using RimWorld;
 using System;
 using System.Collections.Generic;
@@ -49,7 +50,8 @@ namespace ProjectRimFactory.Industry
         private void RunDrill(int ticks)
         {
             if (!Spawned || flick is { SwitchIsOn: false } || power is { PowerOn: false }
-                || fuel is { HasFuel: false } || this.IsBrokenDown()) return;
+                || fuel is { HasFuel: false } || this.IsBrokenDown()
+                || PatchStorageUtil.GetPRFMapComponent(Map).OutputBlocked(this)) return;
 
             if (fuel != null)
             {
@@ -104,10 +106,8 @@ namespace ProjectRimFactory.Industry
         protected virtual void GenerateChunk()
         {
             var product = GetChunkThingToPlace();
-            var cell = GetComp<CompOutputAdjustable>().CurrentCell;
-            if (!PlaceThingUtility.TryPlaceNear(product, cell, Map,
-                    placed: (item, _) => GetComp<CompChunkHauling>()?.Delivered(item)))
-                Map.GetComponent<PRFMapComponent>().KeepProduct(this, product, cell);
+            Map.GetComponent<PRFMapComponent>().Deliver(this, product, GetComp<CompOutputAdjustable>().CurrentCell,
+                placed: (item, _) => GetComp<CompChunkHauling>()?.Delivered(item));
             producedChunksTotal++;
         }
 
