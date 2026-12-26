@@ -124,7 +124,9 @@ namespace ProjectRimFactory.AnimalStation
             tools.Clear();
             base.TickRare();
             if (!Spawned) return;
-            if (!Powered) return;
+            var delivery = Map.GetComponent<PRFMapComponent>();
+            // The animals keep their wool and milk while the output is blocked.
+            if (!Powered || delivery.OutputBlocked(this)) return;
             foreach (var pawn in (from cell in ScannerCells
                                 where cell.InBounds(Map)
                                 from pawn in cell.GetThingList(Map).OfType<Pawn>()
@@ -144,9 +146,7 @@ namespace ProjectRimFactory.AnimalStation
                         amount -= num;
                         var thing = ThingMaker.MakeThing(resource);
                         thing.stackCount = num;
-                        var cell = OutputCell(pawn);
-                        if (!PlaceThingUtility.TryPlaceNear(thing, cell, pawn.Map))
-                            Map.GetComponent<PRFMapComponent>().KeepProduct(this, thing, cell);
+                        delivery.Deliver(this, thing, OutputCell(pawn));
                     }
                     Fullness.SetValue(comp, 0f);
                     StartTool(pawn, comp, resource);

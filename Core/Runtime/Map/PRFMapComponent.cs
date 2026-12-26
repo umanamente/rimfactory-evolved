@@ -47,7 +47,9 @@ namespace ProjectRimFactory.Common
             KeepUnplacedItem(item, destination);
         }
 
-        internal Thing PendingProduct(Building source) => pendingBySource.GetValueOrDefault(source.thingIDNumber);
+        // A belt that has no room for a moment is not a fault yet.
+        internal Thing PendingProduct(Building source) => pendingBySource.TryGetValue(source.thingIDNumber, out var item)
+            && (WaitsFor(item) == null || OutputBlocked(source)) ? item : null;
 
         private void RefreshPendingProducts()
         {
@@ -56,6 +58,7 @@ namespace ProjectRimFactory.Common
             foreach (var item in unplacedCargo)
                 if (deliverySources.TryGetValue(item.thingIDNumber, out int id))
                     pendingBySource.TryAdd(id, item);
+            if (pendingBySource.Count == 0) waitingMachines.Clear();
         }
 
         internal void KeepUnplacedDroneCargo(ThingOwner cargo, IntVec3 position)
@@ -91,7 +94,7 @@ namespace ProjectRimFactory.Common
         private void ScheduleCargoDrop()
         {
             if (unplacedCargo is { Count: > 0 })
-                map.GetComponent<MapTickManager>().AfterAction(60, RetryCargoDrop);
+                map.GetComponent<MapTickManager>().AfterAction(WaitingForBelt() ? BeltRetryTicks : 60, RetryCargoDrop);
         }
 
         // The drill may have been removed or packed while its product waited.
@@ -107,6 +110,13 @@ namespace ProjectRimFactory.Common
             for (int i = unplacedCargo.Count - 1; i >= 0; i--)
             {
                 var item = unplacedCargo[i];
+                if (RetryBelt(item) is { } onBelt)
+                {
+                    if (!onBelt) continue;
+                    deliverySources.Remove(item.thingIDNumber);
+                    unplacedCargo.RemoveAt(i);
+                    continue;
+                }
                 bool refund = pendingRefunds?.Contains(item.thingIDNumber) == true;
                 if (PlaceThingUtility.TryPlaceNear(item, item.Position, map, refund ? CanReturnIngredientAt : null,
                     (placed, _) => NotifyDelivered(item, placed)))

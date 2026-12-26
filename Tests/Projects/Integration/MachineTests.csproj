@@ -82,6 +82,7 @@
     <Compile Include="../../../Modules/Mining/Shared/Tests/Integration/ChunkHauling.cs" />
     <Compile Include="../../../Modules/Production/RecipeDatabase/Tests/Integration/RecipeImport.cs" />
     <Compile Include="../../Scenarios/Production/RecipeProducts.cs" />
+    <Compile Include="../../Scenarios/Production/ProductsOntoBelts.cs" />
     <Compile Include="../../Scenarios/Recovery/RecoveryRun.cs" />
     <Compile Include="../../Scenarios/Production/Regressions.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/RemotePortJobs.cs" />
