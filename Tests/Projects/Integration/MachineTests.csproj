@@ -22,6 +22,7 @@
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltCargoInBills.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/Batches.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/MarkersOnBelts.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/TurntablePlaces.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/CorpseEquipment.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneLostJob.cs" />

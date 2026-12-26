@@ -64,7 +64,7 @@ namespace ProjectRimFactory.Common
             base.PostDrawExtraSelectionOverlays();
             if (Visible && !Find.WindowStack.IsOpen<OutputWindow>())
             {
-                GenDraw.DrawFieldEdges([CurrentCell], Color.yellow);
+                CellMarker.Draw([CurrentCell], Color.yellow);
             }
 
         }

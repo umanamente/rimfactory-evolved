@@ -28,8 +28,8 @@ namespace ProjectRimFactory.AutoMachineTool
                 outputCell = build.GetModExtension<ModExtension_Puller>()
                     .GetOutputCell(center, rot, (thing as Building_ItemPuller)?.GetRight ?? false);
             }
-            GenDraw.DrawFieldEdges([inputCell], Common.CommonColors.InputCell);
-            GenDraw.DrawFieldEdges([outputCell], Common.CommonColors.OutputCell);
+            Common.CellMarker.Draw([inputCell], Common.CommonColors.InputCell);
+            Common.CellMarker.Draw([outputCell], Common.CommonColors.OutputCell);
         }
     }
 }
