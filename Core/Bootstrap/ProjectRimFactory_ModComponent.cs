@@ -70,6 +70,7 @@ namespace ProjectRimFactory.Common
         {
             LoadLightsOutSupport();
             LoadDubsSupport();
+            LoadNiceBillTabSupport();
             LoadAdaptiveSupport();
             LoadIsoRimSupport();
             LoadVSIESupport();
