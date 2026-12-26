@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Замовлення, які зупиняються за потрібної кількості, вважають предмети на стрічках частиною запасу. Вони також входять до списку ресурсів і до лімітів машин, які рахують усі предмети. Замовлення, які рахують лише один склад, їх не враховують.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Враховувати предмети в архіві</RFE_CountArchive>
   <RFE_CountArchiveTip>Предмети в архівному сховищі входять до запасів поселення. Їх враховують список ресурсів, замовлення з потрібною кількістю та ліміти машин, які рахують усі предмети. Якщо вимкнути, їх враховуватимуть лише замовлення.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Повідомити про проблему</RFE_Report_Title>
+  <RFE_Report_What>Що пішло не так?</RFE_Report_What>
+  <RFE_Report_Contact>Пошта або Discord (необов’язково)</RFE_Report_Contact>
+  <RFE_Report_Steam>Додати мій профіль Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Додати знімок екрана</RFE_Report_Picture>
+  <RFE_Report_Save>Додати останнє збереження ({0})</RFE_Report_Save>
+  <RFE_Report_Content>Звіт містить журнал гри, список модів, налаштування цього мода й дані вибраних машин. Імена вашого облікового запису та комп’ютера вилучаються з журналу. Нічого не надсилається, доки ви не натиснете кнопку.</RFE_Report_Content>
+  <RFE_Report_Send>Надіслати звіт</RFE_Report_Send>
+  <RFE_Report_Working>Зачекайте...</RFE_Report_Working>
+  <RFE_Report_GitHub>Повідомити на GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Показати файл звіту</RFE_Report_Files>
+  <RFE_Report_Sent>Дякуємо! Звіт {0} надіслано.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>Опис надійшов, але додані файли надіслати не вдалося.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>Збереження завелике, його надіслати не вдалося.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Звіт надіслати не вдалося. Перевірте з’єднання з інтернетом і спробуйте ще раз або повідомте на GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>Сьогодні сервер більше не приймає звіти. Спробуйте завтра або повідомте на GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Файл звіту створити не вдалося. Перевірте, чи є на диску вільне місце.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Спробувати ще раз</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Відкрилися сторінка GitHub і папка.\n\n1. Перетягніть файл rimfactory-report.zip з папки на сторінку.\n2. Натисніть на сторінці «Create».\n\nДля цього потрібен обліковий запис GitHub, і звіт побачать усі.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Файл звіту лежить тут:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Якщо розробник відповість, ви побачите відповідь у головному меню гри.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Перевірка зв’язку...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>Пряме надсилання зараз не працює. Напишіть на GitHub або в Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Повідомити в Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Відкрилася сторінка мода в Steam, текст звіту скопійовано.\n\n1. Почніть нове обговорення.\n2. Клацніть поле для тексту й натисніть Ctrl+V.\n\nЗвіт побачать усі. Файлів Steam не приймає.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Ваш звіт {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Проблему підтверджено.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Розробнику потрібна ваша відповідь.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Проблему виправлено.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Проблему виправлено у версії мода {0}.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Розробник вирішив нічого тут не змінювати.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Про цю проблему вже повідомляли.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Ваша відповідь (необов’язково)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Надіслати відповідь</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Дякуємо! Вашу відповідь надіслано.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Відповідь надіслати не вдалося. Спробуйте пізніше.</RFE_Report_AnswerFailed>
 </LanguageData>

@@ -15,6 +15,7 @@
   <Map From="Graphics/Textures/Rim.png" To="Textures/RFE/Signals/Rim.png" />
   <Map From="Graphics/Textures/Seeds.png" To="Textures/RFE/Signals/Seeds.png" />
   <Map From="Graphics/Textures/Skill.png" To="Textures/RFE/Signals/Skill.png" />
+  <Map From="Graphics/Textures/Report.png" To="Textures/PRFUi/Report.png" />
   <Map From="Graphics/Textures/StockPickup.png" To="Textures/PRFUi/StockPickup.png" />
   <Map From="Graphics/Textures/Strip.png" To="Textures/RFE/Signals/Strip.png" />
   <Map From="Graphics/Textures/Toggle.png" To="Textures/RFE/Signals/Toggle.png" />

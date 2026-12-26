@@ -28,6 +28,8 @@
     <Compile Include="../../Runner/XmlDescriptionFields.cs" Link="XmlDescriptionFields.cs" />
     <Compile Include="../../../Core/Framework/Utilities/DescriptionValues.cs" Link="DescriptionValues.cs" />
     <Compile Include="../../../Core/Framework/Utilities/MachineNumbers.cs" Link="MachineNumbers.cs" />
+    <Compile Include="../../../Core/Reports/Code/ReportStatus.cs" Link="ReportStatus.cs" />
+    <Compile Include="../../../Core/Reports/Code/ReportText.cs" Link="ReportText.cs" />
     <Compile Include="../../Runner/DocsAudit.cs" Link="DocsAudit.cs" />
     <Compile Include="../../Runner/UiRegressions.cs" Link="UiRegressions.cs" />
     <Compile Include="../Migration/Migration.cs" Link="Migration.cs" />
@@ -160,6 +162,7 @@
     <Compile Include="../../../Modules/Agriculture/AnimalHarvesters/Tests/Unit/ShearMotionTests.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Unit/SlingHistoryTests.cs" />
     <Compile Include="../../../Modules/Storage/Shared/Tests/Unit/StockLayoutTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/ReportTextTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/StockReservationTests.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageAppearanceTests.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageConstructionTests.cs" />

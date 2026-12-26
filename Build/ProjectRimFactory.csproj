@@ -46,6 +46,12 @@
     <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.11" PrivateAssets="All" />
   </ItemGroup>
 
+  <!-- Address of the server that receives problem reports. The release build reads it from a secret.
+       Without it the mod offers GitHub instead. -->
+  <ItemGroup Condition="'$(ReportServer)' != ''">
+    <AssemblyMetadata Include="ReportServer" Value="$(ReportServer)" />
+  </ItemGroup>
+
 <Import Project="Targets/Compilation.targets" />
   <Import Project="Targets/Validation.targets" />
   <Import Project="Targets/Resources.targets" />

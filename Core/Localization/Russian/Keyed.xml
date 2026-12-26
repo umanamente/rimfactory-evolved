@@ -498,4 +498,40 @@
   <RFE_CountBeltCargoTip>Заказы, которые останавливаются при нужном количестве, считают предметы на конвейерах частью запаса. Они также входят в список ресурсов и в лимиты машин, которые считают все предметы. Заказы, которые считают только один склад, их не учитывают.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Учитывать предметы в архиве</RFE_CountArchive>
   <RFE_CountArchiveTip>Предметы в архивном хранилище входят в запасы поселения. Их учитывают список ресурсов, заказы с нужным количеством и лимиты машин, которые считают все предметы. Если выключить, их будут учитывать только заказы.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Сообщить о проблеме</RFE_Report_Title>
+  <RFE_Report_What>Что пошло не так?</RFE_Report_What>
+  <RFE_Report_Contact>Почта или Discord (необязательно)</RFE_Report_Contact>
+  <RFE_Report_Steam>Приложить мой профиль Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Приложить снимок экрана</RFE_Report_Picture>
+  <RFE_Report_Save>Приложить последнее сохранение ({0})</RFE_Report_Save>
+  <RFE_Report_Content>Отчёт содержит журнал игры, список модов, настройки этого мода и данные выбранных машин. Имена вашей учётной записи и компьютера удаляются из журнала. Ничего не отправляется, пока вы не нажмёте кнопку.</RFE_Report_Content>
+  <RFE_Report_Send>Отправить отчёт</RFE_Report_Send>
+  <RFE_Report_Working>Подождите...</RFE_Report_Working>
+  <RFE_Report_GitHub>Сообщить на GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Показать файл отчёта</RFE_Report_Files>
+  <RFE_Report_Sent>Спасибо! Отчёт {0} отправлен.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>Описание дошло, но приложенные файлы отправить не удалось.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>Сохранение слишком большое, его отправить не удалось.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Отчёт отправить не удалось. Проверьте подключение к интернету и попробуйте ещё раз или сообщите на GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>Сегодня сервер больше не принимает отчёты. Попробуйте завтра или сообщите на GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Файл отчёта создать не удалось. Проверьте, есть ли на диске свободное место.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Попробовать ещё раз</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Открылись страница GitHub и папка.\n\n1. Перетащите файл rimfactory-report.zip из папки на страницу.\n2. Нажмите на странице «Create».\n\nДля этого нужна учётная запись GitHub, и отчёт увидят все.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Файл отчёта лежит здесь:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Если разработчик ответит, вы увидите ответ в главном меню игры.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Проверка связи...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>Прямая отправка сейчас не работает. Напишите на GitHub или в Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Сообщить в Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Открылась страница мода в Steam, текст отчёта скопирован.\n\n1. Начните новое обсуждение.\n2. Щёлкните поле для текста и нажмите Ctrl+V.\n\nОтчёт увидят все. Файлы Steam не принимает.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Ваш отчёт {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Проблема подтверждена.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Разработчику нужен ваш ответ.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Проблема исправлена.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Проблема исправлена в версии мода {0}.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Разработчик решил ничего здесь не менять.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Об этой проблеме уже сообщали.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Ваш ответ (необязательно)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Отправить ответ</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Спасибо! Ваш ответ отправлен.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Ответ отправить не удалось. Попробуйте позже.</RFE_Report_AnswerFailed>
 </LanguageData>
