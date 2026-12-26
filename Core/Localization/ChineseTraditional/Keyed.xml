@@ -501,4 +501,40 @@
   <RFE_CountBeltCargoTip>達到目標數量即停止的清單會把輸送帶上的物品計為庫存。資源列表以及統計全部物品的機器上限也會計入。只統計單一儲存區的清單不計入。</RFE_CountBeltCargoTip>
   <RFE_CountArchive>計入封存的物品</RFE_CountArchive>
   <RFE_CountArchiveTip>封存儲存單元中的物品計為殖民地庫存。資源列表、有目標數量的清單以及統計全部物品的機器上限都會計入。關閉後只有清單會計入。</RFE_CountArchiveTip>
+  <RFE_Report_Title>回報問題</RFE_Report_Title>
+  <RFE_Report_What>發生了什麼問題？</RFE_Report_What>
+  <RFE_Report_Contact>電子郵件或 Discord（選填）</RFE_Report_Contact>
+  <RFE_Report_Steam>附上我的 Steam 個人檔案（{0}）</RFE_Report_Steam>
+  <RFE_Report_Picture>附上螢幕截圖</RFE_Report_Picture>
+  <RFE_Report_Save>附上最近的存檔（{0}）</RFE_Report_Save>
+  <RFE_Report_Content>回報包含遊戲記錄檔、模組清單、本模組的設定以及所選機器的資料。記錄檔中的帳戶名稱和電腦名稱會被移除。在您按下按鈕之前，不會傳送任何內容。</RFE_Report_Content>
+  <RFE_Report_Send>傳送回報</RFE_Report_Send>
+  <RFE_Report_Working>請稍候……</RFE_Report_Working>
+  <RFE_Report_GitHub>在 GitHub 上回報</RFE_Report_GitHub>
+  <RFE_Report_Files>顯示回報檔案</RFE_Report_Files>
+  <RFE_Report_Sent>謝謝！回報 {0} 已傳送。</RFE_Report_Sent>
+  <RFE_Report_NoFiles>描述已送達，但附加檔案未能送達。</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>存檔過大，無法傳送。</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>回報未能傳送。請檢查網路連線後再試一次，或在 GitHub 上回報。</RFE_Report_Failed>
+  <RFE_Report_Limit>伺服器今天不再接收回報。請明天再試，或在 GitHub 上回報。</RFE_Report_Limit>
+  <RFE_Report_NotCreated>無法建立回報檔案。請檢查磁碟是否有可用空間。</RFE_Report_NotCreated>
+  <RFE_Report_Again>再試一次</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>已開啟 GitHub 頁面和一個資料夾。\n\n1. 將資料夾中的 rimfactory-report.zip 拖到頁面上。\n2. 在頁面上按「Create」。\n\n此方式需要 GitHub 帳戶，且所有人都能看到回報。</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>回報檔案位於：\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>如果開發者回覆，您會在遊戲主選單中看到。</RFE_Report_SentHint>
+  <RFE_Report_Checking>正在檢查連線……</RFE_Report_Checking>
+  <RFE_Report_Unavailable>目前無法直接傳送。請使用 GitHub 或 Steam。</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>在 Steam 上回報</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>已開啟模組的 Steam 頁面，回報文字已複製。\n\n1. 按「發起新討論」。\n2. 點選文字欄位並按 Ctrl+V。\n\n所有人都能看到回報。Steam 不接收檔案。</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>您的回報 {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>問題已確認。</RFE_Report_State_accepted>
+  <RFE_Report_State_question>開發者需要您的回覆。</RFE_Report_State_question>
+  <RFE_Report_State_fixed>問題已修正。</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>問題已在模組 {0} 版中修正。</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>開發者決定不對此作出變更。</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>此問題先前已有人回報。</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>您的回覆（選填）</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>傳送回覆</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>謝謝！您的回覆已傳送。</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>回覆未能傳送。請稍後再試。</RFE_Report_AnswerFailed>
 </LanguageData>

@@ -22,7 +22,7 @@ namespace ProjectRimFactory.Common.HarmonyPatches
             }
             else if (t.MapHeld is null)
             {
-                Log.Warning($"Report to Rimfactory with HugsLog(CTRL & F12) - TradeDeal InSellablePosition {t}.MapHeld is Null");
+                Log.Warning($"[RimFactory Evolved] {t} is offered for trade, but it is on no map. Please use \"Report a problem\" in the options of the mod.");
             }
 
 

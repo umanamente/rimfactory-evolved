@@ -536,4 +536,40 @@
   <RFE_CountBeltCargoTip>As tarefas que param ao atingir uma quantidade contam os itens nas esteiras como estoque. A lista de recursos e os limites das máquinas que contam todos os itens também os incluem. As tarefas que contam um único armazenamento não os incluem.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Contar os itens arquivados</RFE_CountArchive>
   <RFE_CountArchiveTip>Os itens no depósito de arquivo contam como estoque da colônia. A lista de recursos, as tarefas com uma quantidade desejada e os limites das máquinas que contam todos os itens os incluem. Com a opção desativada, só as tarefas os contam.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Relatar um problema</RFE_Report_Title>
+  <RFE_Report_What>O que deu errado?</RFE_Report_What>
+  <RFE_Report_Contact>E-mail ou Discord (opcional)</RFE_Report_Contact>
+  <RFE_Report_Steam>Anexar meu perfil Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Anexar uma captura de tela</RFE_Report_Picture>
+  <RFE_Report_Save>Anexar o último jogo salvo ({0})</RFE_Report_Save>
+  <RFE_Report_Content>O relato inclui o registro do jogo, a lista de mods, as configurações deste mod e os dados das máquinas selecionadas. O nome da sua conta e o do seu computador são removidos do registro. Nada é enviado até você apertar um botão.</RFE_Report_Content>
+  <RFE_Report_Send>Enviar relato</RFE_Report_Send>
+  <RFE_Report_Working>Aguarde...</RFE_Report_Working>
+  <RFE_Report_GitHub>Relatar no GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Mostrar o arquivo do relato</RFE_Report_Files>
+  <RFE_Report_Sent>Obrigado! O relato {0} foi enviado.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>A descrição chegou, mas os arquivos anexados não.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>O jogo salvo era grande demais para enviar.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Não foi possível enviar o relato. Verifique sua conexão e tente de novo, ou relate no GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>O servidor não aceita mais relatos hoje. Tente de novo amanhã ou relate no GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Não foi possível criar o arquivo do relato. Verifique se há espaço livre no disco.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Tentar de novo</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Uma página do GitHub e uma pasta foram abertas.\n\n1. Arraste o arquivo rimfactory-report.zip da pasta para a página.\n2. Aperte "Create" na página.\n\nÉ preciso ter uma conta no GitHub, e todos podem ver o relato.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>O arquivo do relato está aqui:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Se o desenvolvedor responder, você verá a resposta no menu principal do jogo.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Verificando a conexão...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>O envio direto não funciona agora. Use o GitHub ou a Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Relatar na Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>A página do mod na Steam foi aberta e o texto do seu relato foi copiado.\n\n1. Inicie uma nova discussão.\n2. Clique no campo de texto e aperte Ctrl+V.\n\nTodos podem ver o relato. A Steam não aceita arquivos.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Seu relato {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>O problema foi confirmado.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>O desenvolvedor precisa da sua resposta.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>O problema foi corrigido.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>O problema foi corrigido na versão {0} do mod.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>O desenvolvedor decidiu não mudar nada aqui.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Este problema já tinha sido relatado.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Sua resposta (opcional)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Enviar resposta</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Obrigado! Sua resposta foi enviada.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Não foi possível enviar a resposta. Tente de novo mais tarde.</RFE_Report_AnswerFailed>
 </LanguageData>

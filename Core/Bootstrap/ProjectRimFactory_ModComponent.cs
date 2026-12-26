@@ -17,6 +17,7 @@ namespace ProjectRimFactory.Common
                 ProjectRimFactory_ModSettings.LoadXml(content);
                 this.Settings = GetSettings<ProjectRimFactory_ModSettings>();
                 this.HarmonyInstance = new Harmony("com.spdskatr.projectrimfactory");
+                ReportSetup.Connect(content, HarmonyInstance.Id);
                 RegisterPatches(this.HarmonyInstance);
                 HarmonyPatches.RevivedDependencies.Refresh();
                 Log.Message($"Project RimFactory Core {typeof(ProjectRimFactory_ModComponent).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>().InformationalVersion} - Harmony patches successful");

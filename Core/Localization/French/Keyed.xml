@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Les commandes qui s'arrêtent à une quantité cible comptent les objets sur les convoyeurs dans le stock. La liste des ressources et les limites des machines qui comptent tous les objets les incluent aussi. Les commandes qui ne comptent qu'un seul stockage les ignorent.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Compter les objets archivés</RFE_CountArchive>
   <RFE_CountArchiveTip>Les objets d'une unité d'archivage comptent dans le stock de la colonie. La liste des ressources, les commandes avec une quantité cible et les limites des machines qui comptent tous les objets les incluent. Si l'option est désactivée, seules les commandes les comptent.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Signaler un problème</RFE_Report_Title>
+  <RFE_Report_What>Que s’est-il passé ?</RFE_Report_What>
+  <RFE_Report_Contact>E-mail ou Discord (facultatif)</RFE_Report_Contact>
+  <RFE_Report_Steam>Joindre mon profil Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Joindre une capture d’écran</RFE_Report_Picture>
+  <RFE_Report_Save>Joindre la dernière sauvegarde ({0})</RFE_Report_Save>
+  <RFE_Report_Content>Le rapport contient le journal du jeu, la liste des mods, les réglages de ce mod et les données des machines sélectionnées. Le nom de votre compte et celui de votre ordinateur sont retirés du journal. Rien n’est envoyé avant que vous n’appuyiez sur un bouton.</RFE_Report_Content>
+  <RFE_Report_Send>Envoyer le rapport</RFE_Report_Send>
+  <RFE_Report_Working>Veuillez patienter...</RFE_Report_Working>
+  <RFE_Report_GitHub>Signaler sur GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Afficher le fichier du rapport</RFE_Report_Files>
+  <RFE_Report_Sent>Merci ! Le rapport {0} a été envoyé.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>La description est arrivée, mais pas les fichiers joints.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>La sauvegarde était trop volumineuse pour être envoyée.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Le rapport n’a pas pu être envoyé. Vérifiez votre connexion et réessayez, ou signalez le problème sur GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>Le serveur n’accepte plus de rapports aujourd’hui. Réessayez demain ou signalez le problème sur GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Le fichier du rapport n’a pas pu être créé. Vérifiez qu’il reste de l’espace sur le disque.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Réessayer</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Une page GitHub et un dossier se sont ouverts.\n\n1. Faites glisser le fichier rimfactory-report.zip du dossier vers la page.\n2. Appuyez sur « Create » sur la page.\n\nIl faut un compte GitHub, et tout le monde peut voir le rapport.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Le fichier du rapport se trouve ici :\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Si le développeur répond, vous le verrez dans le menu principal du jeu.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Vérification de la connexion...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>L’envoi direct ne marche pas. Utilisez GitHub ou Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Signaler sur Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>La page Steam du mod s’est ouverte et le texte de votre rapport a été copié.\n\n1. Lancez une nouvelle discussion.\n2. Cliquez dans le champ de texte et appuyez sur Ctrl+V.\n\nTout le monde peut voir le rapport. Steam n’accepte pas de fichiers.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Votre rapport {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Le problème est confirmé.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Le développeur a besoin de votre réponse.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Le problème est corrigé.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Le problème est corrigé dans la version {0} du mod.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Le développeur a décidé de ne rien changer ici.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Ce problème avait déjà été signalé.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Votre réponse (facultatif)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Envoyer la réponse</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Merci ! Votre réponse a été envoyée.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>La réponse n’a pas pu être envoyée. Réessayez plus tard.</RFE_Report_AnswerFailed>
 </LanguageData>

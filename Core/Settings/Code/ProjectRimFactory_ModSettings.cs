@@ -191,6 +191,8 @@ namespace ProjectRimFactory.Common
             }
             list.GapLine();
 #endif
+            if (list.ButtonText("RFE_Report_Title".Translate(), null, .4f)) ModReports.ReportWindow.Open();
+            list.Gap();
             CSharpSettings(list);
             root.Draw(list);
             list.End();

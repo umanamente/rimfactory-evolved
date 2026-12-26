@@ -198,7 +198,7 @@ public sealed partial class InterfaceProbe : GameComponent
         yield return 4;
         SetTime(.5f);
         yield return 12;
-        foreach (var phase in new Func<IEnumerable<int>>[] { Architecture, PortControls, Output, Group, Production, ManualOrder, Batches, Archive, Clearing })
+        foreach (var phase in new Func<IEnumerable<int>>[] { Architecture, PortControls, Output, Group, Production, ManualOrder, Batches, Archive, Clearing, Reports })
         {
             using var task = phase().GetEnumerator();
             while (true)

@@ -1454,4 +1454,105 @@
   <!-- Translators: Tooltip of "Count archived items". "Bills with a target amount" are vanilla "Do until you have X"
        bills. The resource readout is the vanilla list in the top left corner. Reference: ProjectRimFactory_ModSettings.cs. -->
   <RFE_CountArchiveTip>Items in archival storage count as colony stock. The resource readout, bills with a target amount and machine limits that count all items include them. When this is off, only bills count them.</RFE_CountArchiveTip>
+  <!-- Translators: Button in the mod options and title of the window that sends a problem report to the
+       developer of the mod. Reference: Core/Reports/Code. -->
+  <RFE_Report_Title>Report a problem</RFE_Report_Title>
+  <!-- Translators: Heading above a large text field. Reference: Core/Reports/Code. -->
+  <RFE_Report_What>What went wrong?</RFE_Report_What>
+  <!-- Translators: Label of a text field where the player may leave an address for an answer. Discord is a
+       product name. Reference: Core/Reports/Code. -->
+  <RFE_Report_Contact>E-mail or Discord (optional)</RFE_Report_Contact>
+  <!-- Translators: Checkbox. {0} is the Steam name of the player. If it is on, the developer sees a link to
+       the player's Steam profile. Reference: Core/Reports/Code. -->
+  <RFE_Report_Steam>Attach my Steam profile ({0})</RFE_Report_Steam>
+  <!-- Translators: Checkbox. The picture shows the colony as it was before the window opened. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Picture>Attach a screenshot</RFE_Report_Picture>
+  <!-- Translators: Checkbox. {0} is the name of the latest saved game. Reference: Core/Reports/Code. -->
+  <RFE_Report_Save>Attach the latest saved game ({0})</RFE_Report_Save>
+  <!-- Translators: Small text above the buttons. It tells the player what the report contains. The selected
+       machines are the buildings that the player selected on the map. Reference: Core/Reports/Code. -->
+  <RFE_Report_Content>The report includes the game log, the mod list, the settings of this mod and data about the selected machines. Your account name and computer name are removed from the log. Nothing is sent until you press a button.</RFE_Report_Content>
+  <!-- Translators: Main button of the window. Reference: Core/Reports/Code. -->
+  <RFE_Report_Send>Send report</RFE_Report_Send>
+  <!-- Translators: Replaces the text of the main button while the report is prepared and sent. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Working>Please wait...</RFE_Report_Working>
+  <!-- Translators: Button. It opens the GitHub page of the mod, where the player can write a public report.
+       GitHub is a product name. Reference: Core/Reports/Code. -->
+  <RFE_Report_GitHub>Report on GitHub</RFE_Report_GitHub>
+  <!-- Translators: Button. It writes the report file and opens the folder with it. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Files>Show the report file</RFE_Report_Files>
+  <!-- Translators: Shown after the report was sent. {0} is the number of the report. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Sent>Thank you! Report {0} was sent.</RFE_Report_Sent>
+  <!-- Translators: Added after "Report was sent" if the text arrived and the attached files did not.
+       Reference: Core/Reports/Code. -->
+  <RFE_Report_NoFiles>The description arrived, but the attached files did not.</RFE_Report_NoFiles>
+  <!-- Translators: Added after "Report was sent" if everything arrived except the saved game. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_SaveTooLarge>The saved game was too large to send.</RFE_Report_SaveTooLarge>
+  <!-- Translators: Shown if the server could not be reached. Reference: Core/Reports/Code. -->
+  <RFE_Report_Failed>The report could not be sent. Check your internet connection and try again, or report on GitHub.</RFE_Report_Failed>
+  <!-- Translators: Shown if the player or all players together sent too many reports today. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Limit>The server accepts no more reports today. Try again tomorrow, or report on GitHub.</RFE_Report_Limit>
+  <!-- Translators: Shown if the report file could not be written to the disk. Reference: Core/Reports/Code.
+       -->
+  <RFE_Report_NotCreated>The report file could not be created. Check that the disk has free space.</RFE_Report_NotCreated>
+  <!-- Translators: Button after a failed attempt. It returns to the text of the report. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Again>Try again</RFE_Report_Again>
+  <!-- Translators: Shown after the button "Report on GitHub". "Create" is the name of the green button on
+       GitHub. Keep the file name. Reference: Core/Reports/Code. -->
+  <RFE_Report_GitHubSteps>A GitHub page and a folder have opened.\n\n1. Drag the file rimfactory-report.zip from the folder onto the page.\n2. Press "Create" on the page.\n\nThis needs a GitHub account, and everyone can see the report.</RFE_Report_GitHubSteps>
+  <!-- Translators: Shown after the button "Show the report file". {0} is the full path of the file.
+       Reference: Core/Reports/Code. -->
+  <RFE_Report_FileSaved>The report file is here:\n{0}</RFE_Report_FileSaved>
+  <!-- Translators: Added after "Report was sent". The answer appears in a window in the main menu. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_SentHint>If the developer answers, you will see it in the main menu of the game.</RFE_Report_SentHint>
+  <!-- Translators: Replaces the text of the main button while the game asks whether the server accepts
+       reports. Reference: Core/Reports/Code. -->
+  <RFE_Report_Checking>Checking the connection...</RFE_Report_Checking>
+  <!-- Translators: Text on the inactive main button when the server accepts no reports. Two buttons below it
+       open GitHub and Steam. Keep it short. Reference: Core/Reports/Code. -->
+  <RFE_Report_Unavailable>Direct sending does not work now. Please use GitHub or Steam.</RFE_Report_Unavailable>
+  <!-- Translators: Button. It opens the discussions on the Steam page of the mod. Steam is a product name.
+       Reference: Core/Reports/Code. -->
+  <RFE_Report_Discussions>Report on Steam</RFE_Report_Discussions>
+  <!-- Translators: Shown after the button "Report on Steam". "Start a New Discussion" is a button on the
+       Steam page, use the text of Steam in your language. The report text is in the clipboard. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_DiscussionSteps>The Steam page of the mod has opened, and the text of your report was copied.\n\n1. Press "Start a New Discussion".\n2. Click the text field and press Ctrl+V.\n\nEveryone can see the report. Steam takes no files.</RFE_Report_DiscussionSteps>
+  <!-- Translators: Title of the window with the state of a report and the answers of the developer. {0} is
+       the number of the report. Reference: Core/Reports/Code. -->
+  <RFE_Report_Reply>Your report {0}</RFE_Report_Reply>
+  <!-- Translators: State of a report in the window "Your report". The developer has checked the problem and
+       will work on it. Reference: Core/Reports/Code. -->
+  <RFE_Report_State_accepted>The problem is confirmed.</RFE_Report_State_accepted>
+  <!-- Translators: State of a report in the window "Your report". The question itself is shown below.
+       Reference: Core/Reports/Code. -->
+  <RFE_Report_State_question>The developer needs your answer.</RFE_Report_State_question>
+  <!-- Translators: State of a report in the window "Your report". Reference: Core/Reports/Code. -->
+  <RFE_Report_State_fixed>The problem is fixed.</RFE_Report_State_fixed>
+  <!-- Translators: State of a report in the window "Your report". {0} is a version number of the mod, for
+       example 1.3.0. Reference: Core/Reports/Code. -->
+  <RFE_Report_State_fixedIn>The problem is fixed in version {0} of the mod.</RFE_Report_State_fixedIn>
+  <!-- Translators: State of a report in the window "Your report". The developer will make no change for this
+       report. Reference: Core/Reports/Code. -->
+  <RFE_Report_State_declined>The developer decided to change nothing here.</RFE_Report_State_declined>
+  <!-- Translators: State of a report in the window "Your report". Reference: Core/Reports/Code. -->
+  <RFE_Report_State_duplicate>This problem was already reported.</RFE_Report_State_duplicate>
+  <!-- Translators: Heading above a text field where the player may write back to the developer. Reference:
+       Core/Reports/Code. -->
+  <RFE_Report_Answer>Your answer (optional)</RFE_Report_Answer>
+  <!-- Translators: Button that sends the text of the player to the developer. Reference: Core/Reports/Code.
+       -->
+  <RFE_Report_SendAnswer>Send answer</RFE_Report_SendAnswer>
+  <!-- Translators: Shown after the answer of the player was sent. Reference: Core/Reports/Code. -->
+  <RFE_Report_AnswerSent>Thank you! Your answer was sent.</RFE_Report_AnswerSent>
+  <!-- Translators: Shown if the answer of the player could not be sent. Reference: Core/Reports/Code. -->
+  <RFE_Report_AnswerFailed>The answer could not be sent. Please try again later.</RFE_Report_AnswerFailed>
 </LanguageData>

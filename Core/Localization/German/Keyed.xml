@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Aufträge, die bei einer Zielmenge anhalten, zählen Gegenstände auf Förderbändern zum Vorrat. Auch die Ressourcenliste und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Aufträge, die nur ein Lager zählen, berücksichtigen sie nicht.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Gegenstände im Archivlager mitzählen</RFE_CountArchive>
   <RFE_CountArchiveTip>Gegenstände im Archivlager zählen zum Vorrat der Kolonie. Die Ressourcenliste, Aufträge mit einer Zielmenge und Maschinenlimits, die alle Gegenstände zählen, schließen sie ein. Ist die Option aus, zählen nur Aufträge sie mit.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Problem melden</RFE_Report_Title>
+  <RFE_Report_What>Was ist schiefgelaufen?</RFE_Report_What>
+  <RFE_Report_Contact>E-Mail oder Discord (freiwillig)</RFE_Report_Contact>
+  <RFE_Report_Steam>Mein Steam-Profil beifügen ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Bildschirmfoto beifügen</RFE_Report_Picture>
+  <RFE_Report_Save>Letzten Spielstand beifügen ({0})</RFE_Report_Save>
+  <RFE_Report_Content>Der Bericht enthält das Spielprotokoll, die Modliste, die Einstellungen dieser Mod und Daten der ausgewählten Maschinen. Die Namen deines Kontos und deines Computers werden aus dem Protokoll entfernt. Nichts wird gesendet, bevor du eine Schaltfläche drückst.</RFE_Report_Content>
+  <RFE_Report_Send>Bericht senden</RFE_Report_Send>
+  <RFE_Report_Working>Bitte warten ...</RFE_Report_Working>
+  <RFE_Report_GitHub>Auf GitHub melden</RFE_Report_GitHub>
+  <RFE_Report_Files>Berichtsdatei anzeigen</RFE_Report_Files>
+  <RFE_Report_Sent>Danke! Bericht {0} wurde gesendet.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>Die Beschreibung ist angekommen, die beigefügten Dateien nicht.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>Der Spielstand war zu groß zum Senden.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Der Bericht konnte nicht gesendet werden. Prüfe deine Internetverbindung und versuche es erneut, oder melde das Problem auf GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>Der Server nimmt heute keine weiteren Berichte an. Versuche es morgen erneut oder melde das Problem auf GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Die Berichtsdatei konnte nicht erstellt werden. Prüfe, ob auf dem Datenträger noch Platz ist.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Erneut versuchen</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Eine GitHub-Seite und ein Ordner wurden geöffnet.\n\n1. Ziehe die Datei rimfactory-report.zip aus dem Ordner auf die Seite.\n2. Drücke auf der Seite „Create“.\n\nDafür brauchst du ein GitHub-Konto, und jeder kann den Bericht sehen.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Die Berichtsdatei liegt hier:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Wenn der Entwickler antwortet, siehst du es im Hauptmenü des Spiels.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Verbindung wird geprüft ...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>Direktes Senden geht gerade nicht. Bitte nutze GitHub oder Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Auf Steam melden</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Die Steam-Seite der Mod wurde geöffnet, und der Text deines Berichts wurde kopiert.\n\n1. Starte eine neue Diskussion.\n2. Klicke in das Textfeld und drücke Strg+V.\n\nJeder kann den Bericht sehen. Steam nimmt keine Dateien an.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Dein Bericht {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Das Problem ist bestätigt.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Der Entwickler braucht deine Antwort.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Das Problem ist behoben.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Das Problem ist in Version {0} der Mod behoben.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Der Entwickler hat entschieden, hier nichts zu ändern.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Dieses Problem wurde bereits gemeldet.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Deine Antwort (freiwillig)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Antwort senden</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Danke! Deine Antwort wurde gesendet.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Die Antwort konnte nicht gesendet werden. Bitte versuche es später erneut.</RFE_Report_AnswerFailed>
 </LanguageData>
