@@ -18,8 +18,21 @@ public sealed partial class InterfaceProbe
         var button = ReportButton.Place;
         var pane = Find.MainTabsRoot.OpenTab.TabWindow.windowRect;
         Check("report-button", ReportButton.Supports(cooker) && pane.Contains(button.min) && pane.Contains(button.max), $"{button} in {pane}");
+        Events.Cursor = button.center;
+        yield return 40;
         Shot("report-button", pane);
         yield return 4;
+        Events.Cursor = new Vector2(20, 160);
+
+        // An order without ingredients gives the machine a warning.
+        var order = new Bill_Production(DefDatabase<RecipeDef>.GetNamed("CookMealLavish")) { repeatMode = BillRepeatModeDefOf.Forever };
+        cooker.BillStack.AddBill(order);
+        Camera();
+        for (int i = 0; i < 40 && !ReportMod.Current.Warns(cooker); i++) { Advance(30); yield return 2; }
+        Check("report-warning", ReportMod.Current.Warns(cooker), cooker.GetInspectString());
+        Shot("report-warning");
+        yield return 4;
+        cooker.BillStack.Delete(order);
         Find.WindowStack.Add(new Dialog_ModSettings(LoadedModManager.GetMod<ProjectRimFactory_ModComponent>()));
         yield return 8;
         Shot("report-settings"); // The window of the game is larger than the smallest screen.
