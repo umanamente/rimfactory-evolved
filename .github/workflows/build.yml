@@ -1,7 +1,7 @@
 name: Build and release
 
 # Every commit is built and tested. In main, new features and fixes also become a version:
-# a tag, a GitHub release with the package and an update of the Steam Workshop item.
+# a tag, a GitHub release with the package and an update of the Steam Workshop item and the page on Nexus Mods.
 on:
   push:
     branches: [main]
@@ -133,6 +133,15 @@ jobs:
     secrets:
       STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
       STEAM_CONFIG_VDF: ${{ secrets.STEAM_CONFIG_VDF }}
+
+  nexus:
+    needs: [build, release]
+    if: ${{ !cancelled() && needs.release.result == 'success' }}
+    uses: ./.github/workflows/nexus.yml
+    with:
+      tag: v${{ needs.build.outputs.version }}
+    secrets:
+      NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
 
   site:
     needs: [build, release]
