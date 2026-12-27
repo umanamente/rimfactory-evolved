@@ -39,6 +39,18 @@ public sealed class JobDriver_WagonDroneDelivery : JobDriver_HaulToContainer
     }
 }
 
+// The game's own cutting, with its speed, yield and stump. It stops when the
+// building site that needs the space is cancelled.
+public sealed class JobDriver_WagonDroneClearing : JobDriver_PlantCut
+{
+    public override string GetReport() => ReportStringProcessed(JobDefOf.CutPlant.reportString);
+    protected override IEnumerable<Toil> MakeNewToils()
+    {
+        this.FailOn(() => job.targetB.Thing is not { Spawned: true });
+        foreach (var toil in base.MakeNewToils()) yield return toil;
+    }
+}
+
 public sealed class JobDriver_WagonDroneReturn : JobDriver
 {
     public override bool TryMakePreToilReservations(bool errorOnFailed) => true;

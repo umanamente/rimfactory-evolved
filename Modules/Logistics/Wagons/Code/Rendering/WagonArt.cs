@@ -10,8 +10,9 @@ namespace ProjectRimFactory.Wagons;
 [StaticConstructorOnStartup]
 internal static class WagonArt
 {
-    private sealed record Part(Mesh Mesh, int Kind, Vector3 Pivot, float Radius);
+    internal sealed record Part(Mesh Mesh, int Kind, Vector3 Pivot, float Radius);
     private static readonly Part[][] Pieces = Load();
+    internal static IReadOnlyList<Part> Model(int model) => Pieces[model];
     private static readonly Material Shell = new(DefDatabase<ShaderTypeDef>.GetNamed("RFE_Wagon").Shader);
     private static readonly Material DockedDrone = MaterialPool.MatFrom("Common/DroneModule", ShaderDatabase.Cutout);
     private static readonly Vector3 Up = Vector3.up;
@@ -181,12 +182,14 @@ internal static class WagonArt
     internal static void Parked(Wagon w, Vector3 loc)
     {
         if (!w.Spawned) return;
+        w.Glow.Draw(w, w.Map, w.Position, w.DrawPos, w.WireNearby);
         float pads = Mathf.Clamp01((Find.TickManager.TicksGame - w.LastPark) / (w.Setup * 2f / 3f));
         Draw(w, WagonRoad.Location(w), null, 0, pads, w.DisplayCargo(w.Cargo));
     }
     internal static void Moving(WagonTransit mover)
     {
         if (!mover.Spawned || mover.Vehicle == null) return;
+        mover.Vehicle.Glow.Draw(mover.Vehicle, mover.Map, mover.Position, mover.DrawPos, mover.Charging ? mover.Wire : IntVec3.Invalid);
         if (!mover.Continuous)
         {
             Draw(mover.Vehicle, mover.Here, mover.Step, mover.Progress, mover.Pads, mover.Vehicle.DisplayCargo(mover.Items));

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonSupply>物资</RFE_WagonSupply>
-  <RFE_WagonNetwork>连接</RFE_WagonNetwork>
   <RFE_WagonUpgrades>升级</RFE_WagonUpgrades>
   <RFE_WagonLoad>货位：{0}/{1}</RFE_WagonLoad>
   <RFE_WagonMove>移动车辆</RFE_WagonMove>
@@ -12,43 +11,28 @@
   <RFE_WagonManual>手动驾驶</RFE_WagonManual>
   <RFE_WagonTravelling>正在前往 {0} · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>化合燃料不足以走完路线</RFE_WagonFuel>
+  <RFE_WagonEnergy>电量和化合燃料不足以走完路线</RFE_WagonEnergy>
+  <RFE_WagonBattery>蓄电池：{0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>蓄电池：{0} · 充电中</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>正在计算路线</RFE_WagonRouting>
   <RFE_WagonWaiting>等待货物可用</RFE_WagonWaiting>
   <RFE_WagonNoRoad>没有可用的路线或停车位</RFE_WagonNoRoad>
   <RFE_WagonFitting>正在安装模块</RFE_WagonFitting>
   <RFE_WagonServiceSpace>请腾出一个相邻格子用于安装</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>补货</RFE_WagonEnabled>
+  <RFE_WagonEnabled>保持此车存货</RFE_WagonEnabled>
   <RFE_WagonAutomatic>自动填满空位</RFE_WagonAutomatic>
-  <RFE_WagonAdvanced>高级</RFE_WagonAdvanced>
-  <RFE_WagonPlans>蓝图</RFE_WagonPlans>
-  <RFE_WagonFrames>框架</RFE_WagonFrames>
-  <RFE_WagonRadius>半径</RFE_WagonRadius>
+  <RFE_WagonPlans>供应蓝图</RFE_WagonPlans>
+  <RFE_WagonFrames>供应已开工的建筑</RFE_WagonFrames>
   <RFE_WagonSearch>搜索</RFE_WagonSearch>
-  <RFE_WagonMaterial>材料</RFE_WagonMaterial>
-  <RFE_WagonTarget>目标</RFE_WagonTarget>
-  <RFE_WagonMin>最小</RFE_WagonMin>
-  <RFE_WagonMax>最大</RFE_WagonMax>
-  <RFE_WagonOrder>优先级</RFE_WagonOrder>
-  <RFE_WagonUnpin>取消固定</RFE_WagonUnpin>
-  <RFE_WagonPin>固定</RFE_WagonPin>
-  <RFE_WagonExclude>排除</RFE_WagonExclude>
   <RFE_WagonAllow>允许</RFE_WagonAllow>
   <RFE_WagonPolicy0>节省搬运</RFE_WagonPolicy0>
   <RFE_WagonPolicy1>最近优先</RFE_WagonPolicy1>
   <RFE_WagonPolicy2>小工程</RFE_WagonPolicy2>
   <RFE_WagonWireless>无线供货</RFE_WagonWireless>
-  <RFE_WagonNetworkHelp>按顺序使用各个来源。保留量是指每种材料在仓库中留下的数量。</RFE_WagonNetworkHelp>
-  <RFE_WagonSource>仓库</RFE_WagonSource>
-  <RFE_WagonReserve>保留量</RFE_WagonReserve>
   <RFE_WagonNoSources>本地图没有兼容的仓库。</RFE_WagonNoSources>
   <RFE_WagonLink>连接</RFE_WagonLink>
-  <RFE_WagonOnline>在线</RFE_WagonOnline>
   <RFE_WagonOffline>离线</RFE_WagonOffline>
   <RFE_WagonOff>关</RFE_WagonOff>
-  <RFE_WagonSlots>已安装 {0} · 排队 {1}</RFE_WagonSlots>
-  <RFE_WagonResearch>需要完成“运输车现代化”研究。</RFE_WagonResearch>
-  <RFE_WagonInstall>加入队列</RFE_WagonInstall>
-  <RFE_WagonCancel>取消队列</RFE_WagonCancel>
   <RFE_WagonModuleHold>货厢</RFE_WagonModuleHold>
   <RFE_WagonModuleEngine>发动机</RFE_WagonModuleEngine>
   <RFE_WagonModuleJacks>液压支腿</RFE_WagonModuleJacks>
@@ -57,13 +41,6 @@
   <RFE_WagonModuleReceiver>接收器</RFE_WagonModuleReceiver>
   <RFE_WagonModuleController>控制器</RFE_WagonModuleController>
   <RFE_WagonModuleSteering>转向</RFE_WagonModuleSteering>
-  <RFE_WagonEffectHold>增加货位</RFE_WagonEffectHold>
-  <RFE_WagonEffectEngine>行驶更快</RFE_WagonEffectEngine>
-  <RFE_WagonEffectJacks>展开更快</RFE_WagonEffectJacks>
-  <RFE_WagonEffectTank>每单位燃料行驶更多格</RFE_WagonEffectTank>
-  <RFE_WagonEffectTyres>减少地形减速</RFE_WagonEffectTyres>
-  <RFE_WagonEffectReceiver>传输间隔更短</RFE_WagonEffectReceiver>
-  <RFE_WagonEffectController>增加一个连接</RFE_WagonEffectController>
   <RFE_WagonTurn1>转向角度 45°</RFE_WagonTurn1>
   <RFE_WagonTurn2>前后轴反向转向</RFE_WagonTurn2>
   <RFE_WagonTurn3>原地转向</RFE_WagonTurn3>
@@ -78,15 +55,12 @@
   <RFE_WagonHaltHelp>停在下一个空闲的停车位，并保持自动调度关闭。</RFE_WagonHaltHelp>
   <RFE_WagonHalting>正在寻找安全的停车处</RFE_WagonHalting>
   <RFE_WagonStoppedInTransit>已在途中停下。请选择新的目的地或清理路线。</RFE_WagonStoppedInTransit>
-  <RFE_WagonNoLink>没有可用的来源。请连接仓库或关闭无线供货。</RFE_WagonNoLink>
   <RFE_WagonFullPins>优先级更高的材料占用了所有剩余位置。</RFE_WagonFullPins>
   <RFE_WagonRetarget>更改目的地</RFE_WagonRetarget>
   <RFE_WagonRetargetDesc>选择新的停车格。运输车会在行驶中规划新路线，并在第一个安全时机改变方向。</RFE_WagonRetargetDesc>
   <RFE_WagonRetargeting>正在重新规划前往 {0} 的路线</RFE_WagonRetargeting>
   <RFE_WagonModuleClearing>清障割刀</RFE_WagonModuleClearing>
-  <RFE_WagonEffectClearing>清除路线上符合条件的树木</RFE_WagonEffectClearing>
   <RFE_WagonModuleGateway>双向网关</RFE_WagonModuleGateway>
-  <RFE_WagonEffectGateway>把多余货物送往连接的仓库</RFE_WagonEffectGateway>
   <RFE_WagonClearRoad>清理道路</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>行驶时，如果砍伐能节省行程时间，就砍掉符合条件的野生树木。受保护、人工种植和已被预留的树木仍是障碍。</RFE_WagonClearRoadHelp>
   <RFE_WagonCutting>正在清除 {0} 处的树木</RFE_WagonCutting>
@@ -99,21 +73,150 @@
   <RFE_WagonDirectionSend>发送</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>双向</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>限制发送</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>施工无人机舱</RFE_WagonModuleDroneBay>
-  <RFE_WagonDroneLevel>{0} 架无人机 · 半径 {1}</RFE_WagonDroneLevel>
+  <RFE_WagonModuleDroneBay>无人机舱</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>无人机</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>施工无人机</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>派出无人机，用这辆运输车的物资为附近的施工供料。下达移动命令后，无人机会先完成配送并返回，然后运输车才出发。</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>无人机会砍掉妨碍附近施工的树木，并用这辆运输车的物资为施工供料。下达移动命令后，无人机会先完成工作并返回，然后运输车才出发。</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>停靠 {0} · 飞行 {1} · 损失 {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>出发前正在等待无人机返回</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>运送施工材料</RFE_WagonDroneDelivering>
   <RFE_WagonDroneWaiting>正在等待安全路线</RFE_WagonDroneWaiting>
   <RFE_WagonDroneReturning>返回运输车</RFE_WagonDroneReturning>
   <RFE_WagonDroneDocked>已停靠</RFE_WagonDroneDocked>
-  <RFE_WagonDroneLost>损失的无人机</RFE_WagonDroneLost>
   <RFE_WagonReplaceDrone>替换损失的无人机</RFE_WagonReplaceDrone>
   <RFE_WagonDroneModuleNeeded>请在货厢中放入一个未被预留的无人机模块，以补充损失的无人机。</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>网络加油</RFE_WagonModuleNetworkRefuel>
-  <RFE_WagonEffectNetworkRefuel>从已连接的仓库补充燃料</RFE_WagonEffectNetworkRefuel>
   <RFE_WagonSupplyOnly>归档存储单元只供货，不会收回物品。</RFE_WagonSupplyOnly>
+  <RFE_WagonOpen>运输车窗口</RFE_WagonOpen>
+  <RFE_WagonOpenDesc>这辆运输车的升级、物资、仓库和电力，以及地图上所有运输车的列表。</RFE_WagonOpenDesc>
+  <RFE_WagonFleet>所有车辆</RFE_WagonFleet>
+  <RFE_WagonName1>运输车 {0}</RFE_WagonName1>
+  <RFE_WagonName2>信使 {0}</RFE_WagonName2>
+  <RFE_WagonName3>长途 {0}</RFE_WagonName3>
+  <RFE_WagonStateDriving>行驶中</RFE_WagonStateDriving>
+  <RFE_WagonStateDrivingCharging>行驶中，充电中</RFE_WagonStateDrivingCharging>
+  <RFE_WagonStateCutting>正在砍树</RFE_WagonStateCutting>
+  <RFE_WagonStateStopped>途中停下</RFE_WagonStateStopped>
+  <RFE_WagonStateFitting>正在安装升级</RFE_WagonStateFitting>
+  <RFE_WagonStateNoSpace>没有安装空间</RFE_WagonStateNoSpace>
+  <RFE_WagonStateNoEnergy>能量不足</RFE_WagonStateNoEnergy>
+  <RFE_WagonStateNoRoute>没有路线</RFE_WagonStateNoRoute>
+  <RFE_WagonStateLeaving>准备出发</RFE_WagonStateLeaving>
+  <RFE_WagonStateCharging>停放，充电中</RFE_WagonStateCharging>
+  <RFE_WagonStateParked>已停放</RFE_WagonStateParked>
+  <RFE_WagonBatteryName>蓄电池</RFE_WagonBatteryName>
+  <RFE_WagonShare>{0} {1}</RFE_WagonShare>
+  <RFE_WagonShowOnMap>在地图上显示</RFE_WagonShowOnMap>
+  <RFE_WagonMoveQueue>清空升级队列后才能移动运输车。</RFE_WagonMoveQueue>
+  <RFE_WagonSettingsTab>设置</RFE_WagonSettingsTab>
+  <RFE_WagonLevelOf>等级 {0}/{1}</RFE_WagonLevelOf>
+  <RFE_WagonInQueue>队列中 {0} 个</RFE_WagonInQueue>
+  <RFE_WagonHave>库存 {0}，需要 {1}</RFE_WagonHave>
+  <RFE_WagonLastQueued>最高等级已在队列中。</RFE_WagonLastQueued>
+  <RFE_WagonAllInstalled>所有等级均已安装。</RFE_WagonAllInstalled>
+  <RFE_WagonNeedsResearch>需要研究：{0}</RFE_WagonNeedsResearch>
+  <RFE_WagonOpenResearch>打开研究页面。</RFE_WagonOpenResearch>
+  <RFE_WagonWhatHold>货物格</RFE_WagonWhatHold>
+  <RFE_WagonWhatEngine>每秒格数</RFE_WagonWhatEngine>
+  <RFE_WagonWhatSteering>转向方式</RFE_WagonWhatSteering>
+  <RFE_WagonWhatJacks>停车所需时间</RFE_WagonWhatJacks>
+  <RFE_WagonWhatTank>每单位能量行驶格数</RFE_WagonWhatTank>
+  <RFE_WagonWhatClearing>路上的树木</RFE_WagonWhatClearing>
+  <RFE_WagonWhatReceiver>送货间隔</RFE_WagonWhatReceiver>
+  <RFE_WagonWhatController>可连接的仓库</RFE_WagonWhatController>
+  <RFE_WagonWhatGateway>多余货物</RFE_WagonWhatGateway>
+  <RFE_WagonWhatNetworkRefuel>化合燃料的来源</RFE_WagonWhatNetworkRefuel>
+  <RFE_WagonWhatPowerLink>蓄电池的充电来源</RFE_WagonWhatPowerLink>
+  <RFE_WagonWhatDroneBay>施工无人机</RFE_WagonWhatDroneBay>
+  <RFE_WagonWhatTyres>崎岖地形减速</RFE_WagonWhatTyres>
+  <RFE_WagonSeconds>{0} 秒</RFE_WagonSeconds>
+  <RFE_WagonTurn0>仅前轮转向</RFE_WagonTurn0>
+  <RFE_WagonValueClearing0>绕行</RFE_WagonValueClearing0>
+  <RFE_WagonValueClearing1>砍掉</RFE_WagonValueClearing1>
+  <RFE_WagonValueGateway0>留在车上</RFE_WagonValueGateway0>
+  <RFE_WagonValueGateway1>送往仓库</RFE_WagonValueGateway1>
+  <RFE_WagonValueNetworkRefuel0>人工搬运</RFE_WagonValueNetworkRefuel0>
+  <RFE_WagonValueNetworkRefuel1>来自仓库</RFE_WagonValueNetworkRefuel1>
+  <RFE_WagonValuePowerLink0>附近的电缆</RFE_WagonValuePowerLink0>
+  <RFE_WagonValuePowerLink1>电缆和仓库</RFE_WagonValuePowerLink1>
+  <RFE_WagonValueDroneBay0>无</RFE_WagonValueDroneBay0>
+  <RFE_WagonValueTyres0>完全</RFE_WagonValueTyres0>
+  <RFE_WagonValueTyres1>较少</RFE_WagonValueTyres1>
+  <RFE_WagonValueTyres2>最少</RFE_WagonValueTyres2>
+  <RFE_WagonDronesAt>无人机 {0} 架，范围 {1}</RFE_WagonDronesAt>
+  <RFE_WagonModulePowerLink>电力连接</RFE_WagonModulePowerLink>
+  <RFE_WagonQueue>队列：{0}</RFE_WagonQueue>
+  <RFE_WagonQueueParked>安装完成前运输车保持停放。</RFE_WagonQueueParked>
+  <RFE_WagonQueueDriving>运输车停下后开始安装。</RFE_WagonQueueDriving>
+  <RFE_WagonRemove>移除</RFE_WagonRemove>
+  <RFE_WagonDriveAuto>自动</RFE_WagonDriveAuto>
+  <RFE_WagonStorages>仓库</RFE_WagonStorages>
+  <RFE_WagonPower>电力</RFE_WagonPower>
+  <RFE_WagonDriving>行驶</RFE_WagonDriving>
+  <RFE_WagonCharging>充电中</RFE_WagonCharging>
+  <RFE_WagonNotCharging>未充电</RFE_WagonNotCharging>
+  <RFE_WagonEmpty>蓄电池已空</RFE_WagonEmpty>
+  <RFE_WagonDronesReady>就绪：{0}</RFE_WagonDronesReady>
+  <RFE_WagonOnBoard>始终携带</RFE_WagonOnBoard>
+  <RFE_WagonRefillBelow>低于此数时补货</RFE_WagonRefillBelow>
+  <RFE_WagonRefillTo>补货至</RFE_WagonRefillTo>
+  <RFE_WagonNoSlot>没有空余格子</RFE_WagonNoSlot>
+  <RFE_WagonAddMaterial>添加材料</RFE_WagonAddMaterial>
+  <RFE_WagonAlwaysCarry>始终携带</RFE_WagonAlwaysCarry>
+  <RFE_WagonNeverCarry>从不携带</RFE_WagonNeverCarry>
+  <RFE_WagonNeverCarried>从不携带</RFE_WagonNeverCarried>
+  <RFE_WagonSiteRadius>供应工地的范围</RFE_WagonSiteRadius>
+  <RFE_WagonCells>{0} 格</RFE_WagonCells>
+  <RFE_WagonMore>更多设置</RFE_WagonMore>
+  <RFE_WagonChooseSites>选择工地的方式</RFE_WagonChooseSites>
+  <RFE_WagonHaulPriority>搬运优先级</RFE_WagonHaulPriority>
+  <RFE_WagonAskOrder>按此顺序取用</RFE_WagonAskOrder>
+  <RFE_WagonMaterials>材料</RFE_WagonMaterials>
+  <RFE_WagonLeaveInStorage>保留数量</RFE_WagonLeaveInStorage>
+  <RFE_WagonUnlink>断开</RFE_WagonUnlink>
+  <RFE_WagonLinksFull>连接已全部用完。“控制器”升级可增加连接。</RFE_WagonLinksFull>
+  <RFE_WagonNeedsUpgrade>需要：{0}</RFE_WagonNeedsUpgrade>
+  <RFE_WagonPowerFull>蓄电池已充满</RFE_WagonPowerFull>
+  <RFE_WagonPowerIn>充电中，{0}后充满</RFE_WagonPowerIn>
+  <RFE_WagonOnBattery>使用蓄电池</RFE_WagonOnBattery>
+  <RFE_WagonOnChemfuel>使用化合燃料</RFE_WagonOnChemfuel>
+  <RFE_WagonConduits>{0} 格内的电缆</RFE_WagonConduits>
+  <RFE_WagonInUse>使用中</RFE_WagonInUse>
+  <RFE_WagonReady>就绪</RFE_WagonReady>
+  <RFE_WagonOutOfReach>范围内没有</RFE_WagonOutOfReach>
+  <RFE_WagonLinkedStorages>已连接的仓库</RFE_WagonLinkedStorages>
+  <RFE_WagonBatteryFirst>先消耗蓄电池，化合燃料作为储备。</RFE_WagonBatteryFirst>
+  <RFE_WagonGoesItself>自动前往工地</RFE_WagonGoesItself>
+  <RFE_WagonStaysPut>停在原地，直到你移动它</RFE_WagonStaysPut>
+  <RFE_WagonCutTrees>砍掉路上的树木</RFE_WagonCutTrees>
+  <RFE_WagonDronesLost>损失</RFE_WagonDronesLost>
+  <RFE_WagonFuelName>化合燃料</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>升级模块</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>队列中的模块</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>驶向工地</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>只装附近工地所需</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>未连接</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>上移</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>也运送附近工地所需的材料</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>连接仓库</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>选择</RFE_WagonChoose>
+  <RFE_WagonRelease>释放</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>已安装：{0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>队列中：{0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>剩余：{0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>总计：{0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>充电中，供货等待</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>电量不足，供货等待</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>蓄电池</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>容量与接线距离</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd，{1} 格</RFE_WagonBatteryAt>
+  <RFE_WagonStateChargingTrip>为行程充电</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>太远</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>蓄电池和燃料箱全满也不够走完这段路</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>电量达到 {0} 时出发，目前为 {1}。</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>能量不够走完这段路。请送来化合燃料，或在旁边铺设电缆。</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>化合燃料不够走完这段路。殖民者加好燃料后就会出发。</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>蓄电池电量高于 {0} 之前，供货和无人机会等待。剩余电量留给行驶。</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0}在能量足够后会立即出发。</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0}无法出发。{1}。</RFE_WagonCannotLeave>
 </LanguageData>

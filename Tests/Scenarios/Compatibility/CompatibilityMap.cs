@@ -66,11 +66,12 @@ public sealed partial class MachineTests
                 }
                 else
                 {
-                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : 4000;
+                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : Has(Combat) ? 8000 : 4000;
                     for (int i = 0; i < ticks; i++)
                     {
                         Advance(1);
                         if (Has(Drones) || Has(Atomic)) ObserveDrones();
+                        if (Has(Combat)) ObserveReload();
                     }
                     exit = Snapshot();
                     Check(Tick - entry.Tick == ticks, $"Advanced {ticks} ticks");
@@ -83,6 +84,7 @@ public sealed partial class MachineTests
                     if (Has(Odyssey)) Cargo();
                     if (Has(Paste)) Pasted();
                     if (Has(NiceBills)) BillLists();
+                    if (Has(Combat)) Loaded();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
                 }
             }
@@ -199,6 +201,7 @@ public sealed partial class MachineTests
             if (Has(Odyssey)) Move();
             if (Has(Paste)) Grinders();
             if (Has(NiceBills)) Learners();
+            if (Has(Combat)) Ammunition();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
         }
 

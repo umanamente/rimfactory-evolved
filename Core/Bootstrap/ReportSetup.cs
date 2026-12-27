@@ -8,6 +8,9 @@ namespace ProjectRimFactory.Common;
 /// <summary>Connects the problem reports to this mod. This is the only link between both.</summary>
 internal static class ReportSetup
 {
+    /// <summary>This mod reports problems of all mods and has its own bug icon. It reads About/TellTheModder.xml of this mod.</summary>
+    private const string TellTheModder = "umanamente.tellthemodder";
+
     internal static void Connect(ModContentPack content, string harmonyId)
     {
         var assembly = typeof(ReportSetup).Assembly;
@@ -27,8 +30,12 @@ internal static class ReportSetup
             Statuses = "https://raw.githubusercontent.com/umanamente/rfe/reports/reports.json",
             Issues = "https://github.com/umanamente/rimfactory-evolved/issues/new",
             Discussions = "https://steamcommunity.com/sharedfiles/filedetails/discussions/3861838116",
+            HasButtons = ModLister.GetActiveModWithIdentifier(TellTheModder, ignorePostfix: true) == null,
             Warns = MachineOverlay.Warns,
-            Facts = () => $"Lite mode: {ProjectRimFactory_ModSettings.PRF_LiteMode}"
+            Facts = Facts
         };
     }
+
+    // About/TellTheModder.xml names this method and MachineOverlay.Warns.
+    private static string Facts() => $"Lite mode: {ProjectRimFactory_ModSettings.PRF_LiteMode}";
 }

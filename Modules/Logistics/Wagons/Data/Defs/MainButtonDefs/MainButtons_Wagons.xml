@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>RFE_Wagons</defName>
+    <!-- Translators: Name of a button in the bottom bar of the game. It opens the window with all construction wagons. The button shows an icon, the name is in its tooltip. -->
+    <label>wagons</label>
+    <!-- Translators: Tooltip of the button in the bottom bar that opens the window with all construction wagons. -->
+    <description>Show all construction wagons of this map: where they are, what they do and what they need.</description>
+    <workerClass>ProjectRimFactory.Wagons.MainButtonWorker_Wagons</workerClass>
+    <order>95</order>
+    <minimized>True</minimized>
+    <iconPath>Wagons/BarIcon</iconPath>
+    <closesWorldView>True</closesWorldView>
+  </MainButtonDef>
+  <!-- The game makes a key only for buttons with a default key. This one starts without a key. -->
+  <KeyBindingDef>
+    <defName>RFE_WagonsKey</defName>
+    <category>MainTabs</category>
+    <!-- Translators: Name of an action in the list of keys in the game options. The key opens or closes the window with all construction wagons. -->
+    <label>toggle wagon window</label>
+  </KeyBindingDef>
+</Defs>

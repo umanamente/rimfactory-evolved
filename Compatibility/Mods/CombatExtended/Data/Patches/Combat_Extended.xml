@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Combat Extended -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!-- Ammunition is a kind of weapon there. The smelter of the game skips it too. -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/RecipeDef[defName="PRF_Recycle_Weapon"]/fixedIngredientFilter</xpath>
+					<value>
+						<disallowedCategories>
+							<li>Ammo</li>
+							<li>WeaponsTurrets</li>
+						</disallowedCategories>
+					</value>
+				</li>
+
+				<!-- Armor is measured in millimeters of steel and in megapascals. The values are those of other light drones. -->
+				<li Class="PatchOperationAddModExtension">
+					<xpath>/Defs/ThingDef[defName="PRFDrone"]</xpath>
+					<value>
+						<li Class="CombatExtended.RacePropertiesExtensionCE">
+							<bodyShape>QuadrupedLow</bodyShape>
+						</li>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>/Defs/ThingDef[defName="PRFDrone"]/statBases/ArmorRating_Blunt</xpath>
+					<value>
+						<ArmorRating_Blunt>3</ArmorRating_Blunt>
+						<MeleeDodgeChance>0.1</MeleeDodgeChance>
+						<MeleeCritChance>0.04</MeleeCritChance>
+						<MeleeParryChance>0.04</MeleeParryChance>
+						<SmokeSensitivity>0</SmokeSensitivity>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>/Defs/ThingDef[defName="PRFDrone"]/statBases/ArmorRating_Sharp</xpath>
+					<value>
+						<ArmorRating_Sharp>2</ArmorRating_Sharp>
+					</value>
+				</li>
+				<li Class="PatchOperationAttributeSet">
+					<xpath>/Defs/ThingDef[defName="PRFDrone"]/tools/li</xpath>
+					<attribute>Class</attribute>
+					<value>CombatExtended.ToolCE</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRFDrone"]/tools/li</xpath>
+					<value>
+						<armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/BodyDef[defName="PRFDrone"]//li[def][not(depth="Inside")]/groups</xpath>
+					<value>
+						<li>CoveredByNaturalArmor</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/BodyDef[defName="PRFDrone"]//*[def][not(depth="Inside")][not(groups)]</xpath>
+					<value>
+						<groups>
+							<li>CoveredByNaturalArmor</li>
+						</groups>
+					</value>
+				</li>
+
+				<!-- Room in a backpack. Every other part keeps the usual value of 1. -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_MachineFrame_I"]/statBases</xpath>
+					<value>
+						<Bulk>10</Bulk>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_MachineFrame_II"]/statBases</xpath>
+					<value>
+						<Bulk>20</Bulk>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_MachineFrame_III"]/statBases</xpath>
+					<value>
+						<Bulk>40</Bulk>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_RoboticArm" or defName="PRF_DroneModule"]/statBases</xpath>
+					<value>
+						<Bulk>3</Bulk>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+
+</Patch>

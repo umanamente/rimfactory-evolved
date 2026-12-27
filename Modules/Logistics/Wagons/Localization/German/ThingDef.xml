@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>Bauwagen</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>Ein fahrbares Lager. Wähle Parkplatz und Material selbst oder lasse den Wagen Material für nahe Baustellen auswählen. Kolonisten beladen ihn.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>Baukurier</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Ein kompakter vernetzter Bauwagen, der Lieferungen aus mehreren Digitallagern empfängt. Kann Baustellen automatisch anfahren.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Ein kompakter vernetzter Bauwagen, der Lieferungen aus mehreren Digitallagern empfängt. Kann Baustellen automatisch anfahren. Die eingebaute Batterie lädt über nahe Stromleitungen.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>Baukarawane</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Ein langer vernetzter Bauwagen, der mit einem zweiten Gelenk aufgerüstet werden kann. Unterstützt automatische Fahrten und drahtlose Lieferungen.</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>Ein langer vernetzter Bauwagen, der mit einem zweiten Gelenk aufgerüstet werden kann. Unterstützt automatische Fahrten und drahtlose Lieferungen. Die eingebaute Batterie lädt über nahe Stromleitungen.</RFE_WagonCaravan.description>
   <RFE_WagonService.label>Wagenmodernisierung</RFE_WagonService.label>
   <RFE_WagonService.description>Liefere hier die Teile ab, um das gewählte Modul in einen geparkten Wagen einzubauen.</RFE_WagonService.description>
   <RFE_WagonTransit.label>Wagen unterwegs</RFE_WagonTransit.label>

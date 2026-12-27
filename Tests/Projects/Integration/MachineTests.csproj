@@ -26,6 +26,7 @@
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/TurntablePlaces.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/CorpseEquipment.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneLostJob.cs" />
+    <Compile Include="../../../Modules/Drones/Tests/Integration/DronesOverTraps.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneZones.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/DsuLimits.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/ArchiveStorage.cs" />
@@ -34,6 +35,11 @@
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearing.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearingState.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonsFromArchive.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonBattery.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonDriveCharging.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonPowerLink.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonConduitRoutes.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonDronesClearing.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/PortsOnAnotherMap.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/StorageOnGravship.cs" />
     <Compile Include="../../../Modules/Agriculture/Slaughterhouses/Tests/Integration/SlaughterRules.cs" />
@@ -103,6 +109,7 @@
     <Compile Include="../../../Modules/Storage/Shared/Tests/Integration/ColdFood.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaNutrientPasteExpanded/Tests/Integration/Grinders.cs" />
     <Compile Include="../../../Compatibility/Mods/NiceBillTab/Tests/Integration/BillLists.cs" />
+    <Compile Include="../../../Compatibility/Mods/CombatExtended/Tests/Integration/Ammunition.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaCookingExpandedSushi/Tests/Integration/SushiRecipes.cs" />
   </ItemGroup>
 </Project>

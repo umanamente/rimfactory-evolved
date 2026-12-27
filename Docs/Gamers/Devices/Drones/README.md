@@ -1,6 +1,6 @@
 # How drone stations work
 
-Drone stations send small workers to do simple jobs. Drones do not eat, sleep or need equipment.
+Drone stations send small workers to do simple jobs. Drones do not eat, sleep or need equipment. They fly over traps without setting them off.
 
 ## Choose a station
 

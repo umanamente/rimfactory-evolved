@@ -98,7 +98,13 @@ public sealed partial class MachineTests
                     case 8: WagonsFromArchive(); break;
                     case 9: StorageClearing(); break;
                     case 11: DroneLostJob(); break;
+                    case 14: DronesOverTraps(); break;
                     case 12: ProductsOntoBelts(); break;
+                    case 19: WagonBattery(); break;
+                    case 15: WagonDriveCharging(); break;
+                    case 16: WagonPowerLink(); break;
+                    case 17: WagonConduitRoutes(); break;
+                    case 18: WagonDronesClearing(); break;
                     case 10: StorageClearingTiming(); break;
                     case 1:
                         BeltSpeeds();

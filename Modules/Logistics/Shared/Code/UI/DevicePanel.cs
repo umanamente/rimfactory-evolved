@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using HarmonyLib;
 using RimWorld;
 using RimWorld.Planet;
 using UnityEngine;
@@ -14,7 +13,7 @@ namespace ProjectRimFactory.AutoMachineTool;
 /// A small window above the command bar that changes the selected machines at once. It holds a row of tiles
 /// with pictures, the settings of the chosen tile and one line that says what the machine does now.
 /// </summary>
-internal abstract class DevicePanel : Window
+internal abstract class DevicePanel : Window, ITypingWindow
 {
     private static Color Tone(int value) => new((value >> 16) / 255f, ((value >> 8) & 255) / 255f, (value & 255) / 255f);
     protected static readonly Color Paper = Tone(0xF0F5F7), Muted = Tone(0xB3C9D6), Mint = Tone(0x73E8CA),
@@ -42,6 +41,7 @@ internal abstract class DevicePanel : Window
         soundAppear = null;
     }
 
+    string ITypingWindow.TypingField => typing;
     protected override float Margin => 0f;
     protected virtual float FooterHeight => 0f;
 
@@ -70,31 +70,6 @@ internal abstract class DevicePanel : Window
     {
         if (typing != null) UI.UnfocusCurrentControl();
         base.PostClose();
-    }
-
-    // The game reads its hotkeys before it draws the windows. A digit would also change the speed of time.
-    [HarmonyPatch(typeof(WindowStack), nameof(WindowStack.HandleEventsHighPriority))]
-    private static class TypingKeys
-    {
-        private static void Prefix(WindowStack __instance)
-        {
-            var ev = Event.current;
-            if (ev.type != EventType.KeyDown || __instance.WindowOfType<DevicePanel>() is not { typing: { } field } panel ||
-                GUI.GetNameOfFocusedControl() != field || !__instance.GetsInput(panel)) return;
-            switch (ev.keyCode)
-            {
-                case KeyCode.None or KeyCode.Escape or KeyCode.Backspace or KeyCode.Delete or
-                    KeyCode.LeftArrow or KeyCode.RightArrow or KeyCode.Home or KeyCode.End:
-                    return;
-                case KeyCode.Return or KeyCode.KeypadEnter:
-                    UI.UnfocusCurrentControl();
-                    ev.Use();
-                    return;
-            }
-            // The character usually comes in an event of its own.
-            if (ev.character == '\0') ev.Use();
-            else ev.keyCode = KeyCode.None;
-        }
     }
 
     protected abstract string Title { get; }

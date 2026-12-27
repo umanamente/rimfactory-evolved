@@ -24,12 +24,15 @@ See the [device catalog](../../README.md) for size, cost and power.
 
 ## Configuration
 
-- **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital or archival storage.
-- **Drones** controls installed construction drones.
-- **Upgrades** queues modules.
+Choose **Wagon window**. [How construction wagons work](README.md#the-wagon-window) explains its parts.
 
-Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Automatic dispatch** lets the caravan choose sites by itself. **Links** supplies it from digital or archival storage.
+- **Materials** sets target amounts and whether the wagon also brings what nearby sites need.
+- **Storages** links digital or archival storage units, their order and what they give.
+- **Drive to building sites** turns on automatic dispatch.
+- **Drones** controls installed construction drones.
+- The **Upgrades** tab queues modules. The other settings are on the **Settings** tab.
+
+Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off. **Drive to building sites** lets the caravan choose sites by itself. **Storages** supplies it from digital or archival storage.
 
 ## Example
 
@@ -49,9 +52,11 @@ Use a caravan for a large outdoor project and a courier for narrow factory corri
 
 | Symptom | What to check |
 |---|---|
-| The wagon does not leave | Check chemfuel, cargo reservations and whether all drones have returned |
+| The wagon does not leave | Check the battery and chemfuel, cargo reservations and whether all drones have returned |
+| Deliveries and drones wait | The last 20% of the battery is for driving. Wait until it charges, or add the **Battery** upgrade |
+| The battery does not charge | Park within six cells of a power conduit, or further with the **Battery** upgrade, and check that the colony has power to spare |
 | No available route or parking space | The complete wagon must fit along the route and at the destination |
-| Wrong materials arrive | Check pinned materials, excluded materials and automatic filling on **Supplies** |
+| Wrong materials arrive | Check pinned materials, excluded materials and automatic filling under **Materials** |
 | It cannot turn into a corridor | Widen the corner, choose another parking cell or upgrade **Steering** |
 
 ## Related devices

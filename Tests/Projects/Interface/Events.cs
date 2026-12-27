@@ -41,6 +41,8 @@ internal static class Events
         h.Patch(AccessTools.Method(panel, "LabelAt"), prefix: Hook(nameof(Label)));
         var device = AccessTools.TypeByName("ProjectRimFactory.AutoMachineTool.DevicePanel");
         h.Patch(AccessTools.Method(device, "Label"), prefix: Hook(nameof(DeviceLabel)));
+        var wagons = AccessTools.TypeByName("ProjectRimFactory.Wagons.WagonWindow");
+        h.Patch(AccessTools.Method(wagons, "Label"), prefix: Hook(nameof(DeviceLabel)), postfix: Hook(nameof(Place)));
     }
 
     private static void Seed() => Rand.PushState(172031);
@@ -65,6 +67,16 @@ internal static class Events
             if (width > r.width + 1 && !Result.Warnings.Contains(warning)) Result.Warnings.Add(warning);
         }
         finally { Text.Font = old; }
+    }
+
+    // Where the wagon window drew its texts in the last frame. A test clicks a control by its name.
+    internal static readonly Dictionary<string, Rect> Places = [];
+    private static void Place(Rect rect, string text)
+    {
+        if (Event.current.type != EventType.Repaint || string.IsNullOrEmpty(text)) return;
+        var place = UI.GUIToScreenRect(rect);
+        // The cards on the left win over the same words in the right pane.
+        if (!Places.TryGetValue(text, out var old) || place.x <= old.x) Places[text] = place;
     }
 
     // This label turns to the tiny font and then to a second line before it is cut off.

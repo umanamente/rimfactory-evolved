@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RFE_Wagons.label>运输车</RFE_Wagons.label>
+  <RFE_Wagons.description>显示这张地图上的所有施工运输车：在哪里、在做什么、缺少什么。</RFE_Wagons.description>
+</LanguageData>

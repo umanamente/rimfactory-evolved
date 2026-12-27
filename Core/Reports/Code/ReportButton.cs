@@ -21,6 +21,8 @@ internal static class ReportButton
     internal static bool Supports(Thing thing) =>
         thing is Building and not Frame && thing.def.modContentPack == ReportMod.Current.Content;
 
+    private static bool Prepare() => ReportMod.Current.HasButtons;
+
     private static void Postfix(MainTabWindow_Inspect __instance, Rect rect, ref float lineEndWidth)
     {
         if (Find.Selector.SingleSelectedThing is not { } thing || !Supports(thing)) return;

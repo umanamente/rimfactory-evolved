@@ -39,6 +39,8 @@ public sealed class SupplyLink : IExposable
     // An archive takes nothing back. It is always a source, whatever the direction says.
     internal bool SupplyOnly => Store is Building_ColdStorage;
     public bool Enabled = true;
+    // With a power link, the wagon may charge from the grid of this storage.
+    internal bool Power = true;
     public int Reserve;
     internal LinkDirection Direction;
     internal bool LimitSend;
@@ -49,6 +51,7 @@ public sealed class SupplyLink : IExposable
     {
         Scribe_References.Look(ref Store, "store");
         Scribe_Values.Look(ref Enabled, "enabled", true);
+        Scribe_Values.Look(ref Power, "power", true);
         Scribe_Values.Look(ref Reserve, "reserve");
         Scribe_Values.Look(ref Direction, "direction", LinkDirection.Receive);
         Scribe_Values.Look(ref LimitSend, "limitSend");
@@ -57,7 +60,7 @@ public sealed class SupplyLink : IExposable
     }
 }
 
-public sealed partial class Wagon : Building_Storage, IHideItem
+public sealed partial class Wagon : Building_Storage, IHideItem, IStorageGroupMember, IRenameable
 {
     internal int Model => def == WagonDefs.RFE_WagonPlatform ? 1 : def == WagonDefs.RFE_WagonCourier ? 2 : 3;
     internal bool Network => Model != 1;
@@ -76,12 +79,12 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     internal string Status = "";
     internal int Level(Module m) => Installed.Count(x => x == m);
     internal Chassis Profile => new(Model, Level(Module.Steering), Level(Module.Tyres));
-    internal int Capacity => Network ? 2 + Level(Module.Hold) : Level(Module.Hold) switch { 0 => 4, 1 => 6, 2 => 7, _ => 8 };
-    internal int LinkLimit => 3 + Level(Module.Controller);
-    internal int Interval => 180 - 15 * Level(Module.Receiver) - (Level(Module.Receiver) > 0 ? 15 : 0);
-    internal int Setup => 180 - 30 * Level(Module.Jacks);
-    internal int Range => Level(Module.Tank) switch { 0 => 30, 1 => 36, 2 => 41, _ => 45 };
-    internal float Speed => Level(Module.Engine) switch { 0 => 1.5f, 1 => 1.8f, 2 => 2.1f, _ => 2.3f };
+    internal int Capacity => Gain.Slots(Level(Module.Hold), Network);
+    internal int LinkLimit => Gain.Links(Level(Module.Controller));
+    internal int Interval => Gain.Interval(Level(Module.Receiver));
+    internal int Setup => Gain.Setup(Level(Module.Jacks));
+    internal int Range => Gain.Range(Level(Module.Tank));
+    internal float Speed => Gain.Speed(Level(Module.Engine));
     internal CompRefuelable Tank => GetComp<CompRefuelable>();
     internal bool Ready => Spawned && Faction == Faction.OfPlayer && !this.IsBurning();
     internal WagonFleet Fleet => Map.GetComponent<WagonFleet>();
@@ -122,12 +125,14 @@ public sealed partial class Wagon : Building_Storage, IHideItem
         Scribe_Values.Look(ref LastPark, "lastPark");
         Scribe_Values.Look(ref NextTransfer, "nextTransfer");
         Scribe_Values.Look(ref Servicing, "service");
+        Scribe_Values.Look(ref Charge, "charge");
         Scribe_Collections.Look(ref Links, "sources", LookMode.Deep);
         Scribe_Collections.Look(ref Pins, "pins", LookMode.Deep);
         Scribe_Collections.Look(ref Excluded, "excluded", LookMode.Def);
         Scribe_Collections.Look(ref Installed, "installed", LookMode.Value);
         Scribe_Collections.Look(ref Queue, "queue", LookMode.Value);
         Scribe_Collections.Look(ref Targets, "wagonStock", LookMode.Def, LookMode.Value, ref keys, ref values);
+        Scribe_Values.Look(ref Number, "wagonNumber");
         ExposeGateway();
         ExposeDrones();
         Scribe_Values.Look(ref ClearRoad, "clearRoad");
@@ -143,6 +148,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     {
         base.SpawnSetup(map, respawningAfterLoad);
         Fleet.Parked.Add(this);
+        Fleet.Register(this);
         Fleet.EnsureStorageHooks();
         foreach (var cell in this.OccupiedRect()) map.GetComponent<PRFMapComponent>().RegisterIHideItemPos(cell, this);
         if (!respawningAfterLoad) { LastPark = Find.TickManager.TicksGame; Fleet.Request(); }
@@ -163,14 +169,28 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     }
     internal void CancelService()
     {
+        StopService();
+        Queue.Clear();
+        Status = "";
+        Changed();
+    }
+
+    // The first module in the queue may already be a building site next to the wagon.
+    internal void Dequeue(int index)
+    {
+        if (index == 0 && Servicing) StopService();
+        Queue.RemoveAt(index);
+        if (Queue.Count == 0) Status = "";
+        Changed();
+    }
+
+    private void StopService()
+    {
         foreach (var f in Map.listerThings.ThingsInGroup(ThingRequestGroup.BuildingFrame).OfType<WagonFrame>().Where(f => f.Target == this).ToArray())
             f.Destroy(DestroyMode.Cancel);
         foreach (var bp in Map.listerThings.ThingsInGroup(ThingRequestGroup.Blueprint).OfType<WagonBlueprint>().Where(b => b.Target == this).ToArray())
             bp.Destroy(DestroyMode.Cancel);
         Servicing = false;
-        Queue.Clear();
-        Status = "";
-        Changed();
     }
 
     internal void Changed()
@@ -235,7 +255,8 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     // An archive serves wagons although colonists cannot use it through an advanced port.
     internal static bool Supplies(Building store) => store is ILinkableStorageParent { CanUseIOPort: true } unit &&
         (unit.AdvancedIOAllowed || store is Building_ColdStorage);
-    internal bool Valid(SupplyLink link) => link.Enabled && Supplies(link.Store) &&
+    internal bool Valid(SupplyLink link) => link.Enabled && Reachable(link);
+    internal bool Reachable(SupplyLink link) => Supplies(link.Store) &&
         link.Depot is { Powered: true, CanReceiveIO: true } && link.Store is { Spawned: true } store
         && store.Map == MapHeld && store.Faction == Faction && !store.IsBurning();
     internal IEnumerable<Thing> SourceItems(SupplyLink link, ThingDef material = null)
@@ -256,7 +277,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
 
     internal void Receive(int now)
     {
-        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || Tank.Fuel < .25f) return;
+        if ((!Enabled && !CanSend) || !Network || !Wireless || !Ready || Destination.IsValid || now < NextTransfer || now < LastPark + Setup * 2 / 3 || !Affords(WagonPower.Delivery)) return;
         ReconcileRemoteStock();
         NextTransfer = now + 30;
         if (PreferSend && TrySend(now)) { PreferSend = false; return; }
@@ -303,7 +324,7 @@ public sealed partial class Wagon : Building_Storage, IHideItem
                     if (!part.Destroyed) GenPlace.TryPlaceThing(part, link.Store.Position, Map, ThingPlaceMode.Near);
                     continue;
                 }
-                Tank.ConsumeFuel(.25f);
+                Spend(WagonPower.Delivery);
                 RecordRemote(entry.Key, Math.Max(0, Count(entry.Key) - previous));
                 NextTransfer = now + Interval;
                 return true;
@@ -316,8 +337,9 @@ public sealed partial class Wagon : Building_Storage, IHideItem
     {
         string info = base.GetInspectString() + "\n" + "RFE_WagonLoad".Translate(slotGroup.HeldThingsCount, Capacity);
         if (Network) info += "  ·  " + (Drive ? "RFE_WagonDrive" : "RFE_WagonManual").Translate();
+        if (Network) info += "\n" + BatteryLine(Charging);
         if (DroneCapacity > 0) info += "\n" + "RFE_WagonDroneCounts".Translate(DronesDocked, DronesAway, DronesLost);
-        if (!string.IsNullOrEmpty(Status)) info += "\n" + Status.Translate();
+        if (Explanation is { } reason) info += "\n" + reason;
         if (Spawned && Find.Selector.SingleSelectedThing == this) info += "\n" + WagonReach.Legend(Profile);
         return info;
     }

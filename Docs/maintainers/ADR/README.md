@@ -1,12 +1,14 @@
 # Architecture decision records
 
-The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 75 reviewed articles.
+The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 90 reviewed articles.
 
 [Project history](../History/README.md) · [Illustrated website source](https://github.com/umanamente/rfe)
 
 ## Browse by subject
 
 [Machines, production and research](#machines-production-and-research) · [Mining and power](#mining-and-power) · [Drones and field work](#drones-and-field-work) · [Storage and smart ports](#storage-and-smart-ports) · [Conveyors and transfer arms](#conveyors-and-transfer-arms) · [Memorials and collections](#memorials-and-collections) · [Construction wagons](#construction-wagons) · [Artwork, interface and licensing](#artwork-interface-and-licensing)
+
+[Project and architecture](#project-and-architecture) · [Saves and compatibility](#saves-and-compatibility) · [Machine controls and automation](#machine-controls-and-automation) · [Testing in RimWorld](#testing-in-rimworld) · [Language, website and releases](#language-website-and-releases)
 
 ### Machines, production and research
 
@@ -122,3 +124,43 @@ The illustrated articles record the decisions made during the development of Rim
 | 69 | [A licence with a year in it](a-licence-with-a-year-in-it.md) | 22 December |
 | 73 | [Why the film stuttered on one phone](why-the-film-stuttered-on-one-phone.md) | 23 December |
 | 75 | [Release notes that a player can read](notes-a-player-can-read.md) | 24–25 December |
+
+### Project and architecture
+
+| Article | Decision | Date (2026) |
+| ---: | --- | --- |
+| 76 | [Why we started RimFactory Evolved](why-we-started.md) | 25 December |
+| 77 | [How we reorganised the factory without breaking existing saves](reorganising-the-factory.md) | 25 December |
+
+### Saves and compatibility
+
+| Article | Decision | Date (2026) |
+| ---: | --- | --- |
+| 78 | [The first delivery after switching from Revived](first-delivery-after-revived.md) | 25 December |
+| 79 | [When two factories are enabled together](two-factories-enabled.md) | 25 December |
+| 80 | [What happens when an add-on still asks for Revived](add-ons-that-require-revived.md) | 25 December |
+
+### Machine controls and automation
+
+| Article | Decision | Date (2026) |
+| ---: | --- | --- |
+| 81 | [When a farm station should send out a drone](sending-out-farm-drones.md) | 25 December |
+| 82 | [Moving a workbench with its S.A.L. attached](moving-a-bench-with-sal.md) | 25 December |
+| 83 | [Copying an order once or sharing it with a whole row](copying-and-sharing-orders.md) | 25 December |
+| 84 | [Choosing the middle of a machine with two outputs](choosing-the-middle-output.md) | 25 December |
+
+### Testing in RimWorld
+
+| Article | Decision | Date (2026) |
+| ---: | --- | --- |
+| 85 | [How we checked that a colonist chose the delivery](checking-a-delivery.md) | 25 December |
+| 86 | [Counting the blocks after a stonecutting order](counting-stone-blocks.md) | 25 December |
+| 87 | [Which old reports still needed a change?](reviewing-old-reports.md) | 25 December |
+
+### Language, website and releases
+
+| Article | Decision | Date (2026) |
+| ---: | --- | --- |
+| 88 | [What a translator needs to know about one line](translating-one-line.md) | 25 December |
+| 89 | [From a stopped conveyor to a page on the website](from-conveyor-to-website.md) | 25 December |
+| 90 | [How a reviewed change reaches the Steam Workshop](from-review-to-workshop.md) | 25 December |

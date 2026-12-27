@@ -1,0 +1,17 @@
+- "Couriers and caravans": Two types of self-driving construction wagon in this mod, the construction courier and the construction caravan. Not people, and not the trading caravans of RimWorld.
+- "Drones of a parked wagon": Small flying machines that belong to the wagon and start from it. They are not the drones of a drone station.
+- "stops beside one to charge": "One" is a power conduit. The wagon stops next to it and fills its battery.
+- "one stays free for deliveries": One drone does not cut trees, so that it can bring materials to the building site.
+- "A button with a concrete mixer in the bottom bar": The concrete mixer is the picture on a new button in the bar at the bottom of the screen. It is not a building.
+- "opens this view": The view "All wagons" with the list and the small map.
+- "reaches up to 12 cells": The distance between the wagon and a power conduit that can still charge it. It is not the driving distance.
+- "through linked storages": Storage units that the player has connected to the wagon in its settings. The wagon takes electricity from the power grid of these units.
+- "Fueling dispensers": A small machine that puts fuel or shells into the building next to it.
+- "automatic loaders": Buildings of the mod Combat Extended that load turrets with ammunition.
+- "they unload the old rounds": "They" are the fueling dispensers. They take the old ammunition out of the turret before they load the new kind.
+- "Smart recyclers": A machine that takes weapons, clothing and dead mechanoids apart and gives back a part of the materials.
+- "Wagons on the road": Wagons that are driving at the moment. No road is needed.
+- "They can drain your batteries to 20%": "They" are the couriers and caravans. The batteries are those of the colony's power grid, not the ones in the wagons.
+- "only spare power": Power that is produced but that no other device in the colony uses.
+- "Tell the Modder": The name of another mod, which sends problem reports to mod authors. Do not translate it.
+- "bug icon": A small picture of an insect on a button that reports a problem with the mod.

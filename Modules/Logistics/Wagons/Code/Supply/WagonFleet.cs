@@ -15,7 +15,6 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
 {
     internal readonly List<Wagon> Parked = [];
     internal readonly List<WagonTransit> Moving = [];
-    internal int Count => Parked.Count(w => w.Faction == Faction.OfPlayer) + Moving.Count(w => w.Vehicle?.Faction == Faction.OfPlayer);
     private sealed record RouteWork(CancellationTokenSource Cancellation, Task<List<DriveLeg>> Task);
     private readonly Dictionary<Wagon, RouteWork> searches = [];
     private readonly SemaphoreSlim routeWorkers = new(2, 2);
@@ -23,14 +22,47 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     private int due;
     private bool requested;
     private readonly WagonReach view = new();
+    private readonly WagonDriveCharging charging = new(map);
     internal void Overlay(Wagon w) => view.Draw(w);
     internal void Request() => requested = true;
+    // The bottom bar asks this several times a frame.
+    internal int Count
+    {
+        get
+        {
+            int count = 0;
+            foreach (var w in Parked) if (w.Faction == Faction.OfPlayer) count++;
+            foreach (var t in Moving) if (t.Vehicle?.Faction == Faction.OfPlayer) count++;
+            return count;
+        }
+    }
+    internal IEnumerable<Wagon> Wagons => Parked.Concat(Moving.Select(t => t.Vehicle)).Where(w => w?.Faction == Faction.OfPlayer);
+    // Wagons of one kind are counted from 1. Wagons from older saves get their numbers when the map loads.
+    internal void Register(Wagon w)
+    {
+        if (w.Number == 0) w.Number = 1 + Parked.Concat(Moving.Select(t => t.Vehicle)).Where(o => o?.Model == w.Model).Max(o => o.Number);
+    }
     internal void Forget(Wagon w)
     {
         Parked.Remove(w); CancelSearch(w); failed.Remove(w);
         if (view.Owner == w) view.Stop();
         Request();
     }
+    /// <summary>The map in the wagon window. It stays when the window closes, so it is there at once the next time.</summary>
+    internal readonly WagonMap Picture = new();
+    public override void FinalizeInit()
+    {
+        base.FinalizeInit();
+        // A save is loaded on another thread, but only the main thread may read pictures.
+        if (Count > 0) LongEventHandler.ExecuteWhenFinished(() => WagonMap.Prepare(map));
+    }
+    // Once per frame, also while the game is paused.
+    public override void MapComponentUpdate()
+    {
+        base.MapComponentUpdate();
+        if (Parked.Count + Moving.Count > 0 && Find.CurrentMap == map && !Find.WindowStack.IsOpen<WagonWindow>()) Picture.Upkeep(map);
+    }
+
     private bool hooks;
     internal void EnsureStorageHooks()
     {
@@ -41,6 +73,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     public void Dispose()
     {
         view.Stop();
+        Picture.Dispose();
         foreach (var wagon in searches.Keys.ToArray()) CancelSearch(wagon);
         foreach (var transit in Moving) transit.CancelRouteWorker();
         if (!hooks) return;
@@ -72,6 +105,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         }
         int now = Find.TickManager.TicksGame;
         for (int i = Moving.Count - 1; i >= 0; i--) Moving[i].Advance();
+        if (now % Wagon.ChargeInterval == 0) charging.Run(Moving, Parked);
         if (now % 15 == 0 && view.Owner != null && !Find.Selector.IsSelected(view.Owner)) view.Stop();
         if (Parked.Count == 0) return;
         if (now >= due || requested && now % 15 == 0)
@@ -83,6 +117,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         for (int i = Parked.Count - 1; i >= 0; i--)
         {
             Wagon w = Parked[i];
+            if (now % Wagon.ChargeInterval == 0) w.ChargeFromGrid();
             if (!w.Ready) continue;
             if (now % 60 == 0) w.RefuelFromNetwork(now);
             if (now % 15 == 0)
@@ -92,16 +127,18 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             }
             if (!w.Destination.IsValid || w.Servicing || w.Queue.Count != 0) continue;
             if (w.DronesAway > 0) { w.Status = "RFE_WagonWaitingDrones"; continue; }
+            if (w.WaitsForEnergy) continue;
             if (!searches.TryGetValue(w, out var search))
             {
                 if (launched > 0 || now < w.LastPark + w.Setup * 2 / 3) continue;
-                if (!w.Tank.HasFuel) { w.Status = "RFE_WagonFuel"; continue; }
+                if (!w.HasEnergy) { w.Status = "RFE_WagonFuel"; continue; }
                 launched++;
                 var request = WagonRoad.Request(map, w, WagonFreeDrive.At(WagonRoad.Location(w), w.Profile), w.Destination, w.Drive);
                 if (request == null)
                 {
                     failed[w] = (w.Destination, now + 2400);
                     w.Status = "RFE_WagonNoRoad"; w.Destination = IntVec3.Invalid;
+                    Refuse(w);
                     continue;
                 }
                 var cancellation = new CancellationTokenSource();
@@ -115,20 +152,34 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
             {
                 if (WagonRoad.Busy(w)) { w.Status = "RFE_WagonWaiting"; continue; }
                 if (WagonTransit.Depart(w, legs)) continue;
+                if (w.WaitsForEnergy)
+                {
+                    // The route can change while the battery charges, so the wagon looks for it again.
+                    CancelSearch(w);
+                    Messages.Message("RFE_WagonWillLeave".Translate(w.Title), w, MessageTypeDefOf.NeutralEvent, historical: false);
+                    continue;
+                }
             }
             if (result == null || result.Count > 0)
             {
                 failed[w] = (w.Destination, now + 2400);
-                if (w.Status != "RFE_WagonFuel") w.Status = "RFE_WagonNoRoad";
+                if (w.Status is not ("RFE_WagonFuel" or "RFE_WagonTooFar")) w.Status = "RFE_WagonNoRoad";
+                Refuse(w);
             }
             else w.Status = "";
             CancelSearch(w); w.Destination = IntVec3.Invalid;
         }
     }
 
+    // The window closes when the player chooses a place, so the reason appears on the screen.
+    private static void Refuse(Wagon w)
+    {
+        if (!w.Drive) Messages.Message("RFE_WagonCannotLeave".Translate(w.Title, w.Explanation), w, MessageTypeDefOf.RejectInput, historical: false);
+    }
+
     internal void Order(Wagon w, IntVec3 target)
     {
-        CancelSearch(w); w.Destination = target; w.Status = "";
+        CancelSearch(w); w.Destination = target; w.Status = ""; w.TripCost = 0;
         if (target.IsValid) w.Drive = false;
         Request();
     }
@@ -226,7 +277,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         foreach (var w in Parked)
         {
             if (!w.Ready || !w.Enabled || w.Destination.IsValid) continue;
-            bool mobile = w.Network && w.Drive && w.Queue.Count == 0 && w.Tank.HasFuel && now >= w.LastPark + Math.Max(600, w.Setup);
+            bool mobile = w.Network && w.Drive && w.Queue.Count == 0 && w.HasEnergy && now >= w.LastPark + Math.Max(600, w.Setup);
             var pins = w.Pins.Select(p => p.Snapshot(w.Count(p.Material))).ToArray();
             var depots = Sources(w);
             var cargo = new Dictionary<int, int>();

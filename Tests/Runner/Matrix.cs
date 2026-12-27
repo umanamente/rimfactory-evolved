@@ -45,6 +45,7 @@ internal static class Matrix
         new("fridge-pickup", "logistics", Fridge, Pickup),
         new("rimatomics", "map", Atomic), new("rtfuse", "map", Fuse),
         new("nutrient-paste", "map", ExpandedFramework, Paste), new("bill-tab", "map", NiceBills),
+        new("combat-extended", "map", Combat),
         new("haul-guard", "logistics", "local.rimworld.haulloopguard"),
         new("construction", "logistics", "dhultgren.smarterconstruction"),
         new("construction-fridge", "logistics", "dhultgren.smarterconstruction", Fridge),

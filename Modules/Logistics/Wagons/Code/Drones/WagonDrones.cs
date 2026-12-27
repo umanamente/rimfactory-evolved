@@ -14,9 +14,9 @@ public sealed partial class Wagon
 {
     internal bool DronesEnabled = true;
     private List<Pawn_Drone> launchedDrones = [];
-    private int lostDrones, nextDroneSearch;
+    private int lostDrones, nextDroneSearch, nextClearing;
     internal int DroneCapacity => Level(Module.DroneBay);
-    internal int DroneRadius => DroneCapacity == 0 ? 0 : 6 + DroneCapacity * 6;
+    internal int DroneRadius => Gain.DroneRadius(DroneCapacity);
     internal int DronesAway => launchedDrones.Count;
     internal int DronesDocked => Math.Max(0, DroneCapacity - DronesAway - lostDrones);
     internal int DronesLost => lostDrones;
@@ -41,29 +41,37 @@ public sealed partial class Wagon
     }
 
     private sealed record Delivery(Thing Source, Thing Site, IntVec3 Dock, int Amount, float Score, float Fuel);
+    private sealed record Clearing(Thing Target, Thing Site, IntVec3 Dock, float Distance, float Fuel);
 
     internal void TickDrones(int now)
     {
         if (DroneCapacity == 0 || !DronesEnabled || !Ready || Destination.IsValid || DronesDocked == 0 ||
             now < nextDroneSearch || now < LastPark + Setup * 2 / 3) return;
         nextDroneSearch = now + 90;
-        var cargo = Cargo.Where(item => item.Spawned && !item.IsBurning() && !item.IsForbidden(Faction) &&
-            !Excluded.Contains(item.def) && !StockReservations.Busy(Map, item)).ToArray();
-        if (cargo.Length == 0 || Tank.Fuel < .15f) return;
+        if (!Affords(WagonPower.DroneTrip(0, Range)) || !AnySite()) return;
 
         var docks = GenAdj.CellsAdjacent8Way(this).Where(c => c.InBounds(Map) && c.Standable(Map) &&
             !c.Fogged(Map) && c.GetFirstPawn(Map) == null && !c.ContainsStaticFire(Map)).Distinct().ToArray();
         if (docks.Length == 0) return;
+        var cargo = Cargo.Where(item => item.Spawned && !item.IsBurning() && !item.IsForbidden(Faction) &&
+            !Excluded.Contains(item.def) && !StockReservations.Busy(Map, item)).ToArray();
         var available = new List<Delivery>();
+        var blocked = new Dictionary<Thing, Clearing>();
         foreach (var site in GenRadial.RadialDistinctThingsAround(Position, Map, DroneRadius, true))
         {
-            if (!(site is Blueprint_Build && UsePlans || site is Frame && UseFrames) ||
-                site.Faction != Faction || !site.Spawned || site.IsBurning() || site.IsForbidden(Faction) ||
-                site is not IHaulEnroute target || GenConstruct.FirstBlockingThing(site, null) != null) continue;
+            if (!(site is Blueprint && UsePlans || site is Frame && UseFrames) ||
+                site.Faction != Faction || !site.Spawned || site.IsBurning() || site.IsForbidden(Faction)) continue;
             float distance = (site.Position - Position).LengthHorizontal;
-            float fuel = .15f + 2f * distance / (Range * 3f);
-            if (fuel > Tank.Fuel) continue;
+            float fuel = WagonPower.DroneTrip(distance, Range);
+            if (!Affords(fuel)) continue;
             var dock = docks.OrderBy(c => c.DistanceToSquared(site.Position)).First();
+            if (GenConstruct.FirstBlockingThing(site, null) != null)
+            {
+                foreach (var thing in BlockersOn(site))
+                    if (thing is not Plant || now >= nextClearing) blocked.TryAdd(thing, new(thing, site, dock, distance, fuel));
+                continue;
+            }
+            if (site is Blueprint_Install || site is not IHaulEnroute target) continue;
             foreach (var item in cargo)
             {
                 int count = Math.Min(item.stackCount, target.GetSpaceRemainingWithEnroute(item.def));
@@ -73,17 +81,103 @@ public sealed partial class Wagon
             }
         }
 
+        // Trees come first, because nothing can be built under them. Cutting is
+        // slow, so one of several drones stays free while there is something to deliver.
+        int clearing = launchedDrones.Count(d => d.CurJobDef == WagonDefs.RFE_WagonDroneClear);
+        bool clearFirst = available.Count == 0 || clearing < Math.Max(1, DronesDocked + DronesAway - 1);
+        if (clearFirst && SendToClear(blocked.Values, now)) return;
+        if (SendToDeliver(available, now)) return;
+        if (!clearFirst) SendToClear(blocked.Values, now);
+    }
+
+    private bool AnySite() => UsePlans && Map.listerThings.ThingsInGroup(ThingRequestGroup.Blueprint).Count > 0 ||
+        UseFrames && Map.listerThings.ThingsInGroup(ThingRequestGroup.BuildingFrame).Count > 0;
+
+    // The same plants and items that a builder has to remove before the work can
+    // begin. The wood of a tree often lands on the blueprint beside it.
+    private IEnumerable<Thing> BlockersOn(Thing site)
+    {
+        foreach (var cell in site.OccupiedRect())
+        {
+            if (!cell.InBounds(Map)) continue;
+            foreach (var thing in cell.GetThingList(Map))
+                if ((thing is Plant || thing.def.category == ThingCategory.Item && thing.def.EverHaulable) &&
+                    GenConstruct.BlocksConstruction(site, thing) && !thing.IsForbidden(Faction) &&
+                    !thing.IsBurning() && !StockReservations.Busy(Map, thing) &&
+                    (thing is not Plant || !PlantUtility.TreeMarkedForExtraction(thing) &&
+                        thing.TryGetComp<CompPlantPreventCutting>() is not { PreventCutting: true }))
+                    yield return thing;
+        }
+    }
+
+    private Pawn_Drone Launch(IntVec3 dock, int now)
+    {
+        var drone = Pawn_Drone.CreateForWagon(this);
+        launchedDrones.Add(drone);
+        GenSpawn.Spawn(drone, dock, Map);
+        drone.Flight.LaunchTick = now;
+        return drone;
+    }
+
+    private bool Begin(Pawn_Drone drone, Job job, float fuel, int now)
+    {
+        drone.jobs.StartJob(job, JobCondition.InterruptForced);
+        if (drone.CurJob == job)
+        {
+            Spend(fuel);
+            nextDroneSearch = now + 30;
+            return true;
+        }
+        if (drone.Spawned) DockDrone(drone);
+        return false;
+    }
+
+    // True ends the search of this tick: a drone has left, or has to wait for its turn.
+    private bool Queued(int now)
+    {
+        int slot = Current.Game.GetComponent<PRFGameComponent>().DroneLaunches.Reserve(now);
+        if (slot <= now) return false;
+        nextDroneSearch = slot;
+        return true;
+    }
+
+    private bool SendToClear(IEnumerable<Clearing> blocked, int now)
+    {
+        foreach (var order in blocked.OrderBy(o => o.Target is Plant).ThenBy(o => o.Distance).Take(24))
+        {
+            if (!Map.reachability.CanReach(order.Dock, order.Target, PathEndMode.Touch, TraverseParms.For(TraverseMode.PassDoors))) continue;
+            if (Queued(now)) return true;
+            var drone = Launch(order.Dock, now);
+            if (order.Target is Plant && !PlantUtility.PawnWillingToCutPlant_Job(order.Target, drone))
+            {
+                // The beliefs of the colony forbid it. Do not ask again at every search.
+                DockDrone(drone);
+                nextClearing = now + 600;
+                return false;
+            }
+            Job job = null;
+            if (order.Target is not Plant) job = HaulAIUtility.HaulAsideJobFor(drone, order.Target);
+            else if (drone.CanReserveAndReach(order.Target, PathEndMode.Touch, Danger.Some))
+                job = JobMaker.MakeJob(WagonDefs.RFE_WagonDroneClear, order.Target, order.Site);
+            if (job == null)
+            {
+                DockDrone(drone);
+                continue;
+            }
+            if (Begin(drone, job, order.Fuel, now)) return true;
+        }
+        return false;
+    }
+
+    private bool SendToDeliver(List<Delivery> available, int now)
+    {
         // Use the map's region reachability before creating a pawn. The pawn
         // itself then confirms ordinary reservations and the live work target.
         foreach (var order in available.OrderByDescending(o => o.Score).Take(24))
         {
             if (!Map.reachability.CanReach(order.Dock, order.Site, PathEndMode.Touch, TraverseParms.For(TraverseMode.PassDoors))) continue;
-            int slot = Current.Game.GetComponent<PRFGameComponent>().DroneLaunches.Reserve(now);
-            if (slot > now) { nextDroneSearch = slot; return; }
-            var drone = Pawn_Drone.CreateForWagon(this);
-            launchedDrones.Add(drone);
-            GenSpawn.Spawn(drone, order.Dock, Map);
-            drone.Flight.LaunchTick = now;
+            if (Queued(now)) return true;
+            var drone = Launch(order.Dock, now);
             int quantity = Math.Min(order.Amount, drone.carryTracker.MaxStackSpaceEver(order.Source.def));
             if (quantity <= 0 || !drone.CanReserveAndReach(order.Source, PathEndMode.ClosestTouch, Danger.Some) ||
                 !drone.CanReach(order.Site, PathEndMode.Touch, Danger.Some) ||
@@ -96,15 +190,9 @@ public sealed partial class Wagon
             job.targetC = order.Site;
             job.count = quantity;
             job.haulMode = HaulMode.ToContainer;
-            drone.jobs.StartJob(job, JobCondition.InterruptForced);
-            if (drone.CurJob == job)
-            {
-                Tank.ConsumeFuel(order.Fuel);
-                nextDroneSearch = now + 30;
-                return;
-            }
-            if (drone.Spawned) DockDrone(drone);
+            if (Begin(drone, job, order.Fuel, now)) return true;
         }
+        return false;
     }
 
     internal Job DroneReturnJob(Pawn_Drone drone)

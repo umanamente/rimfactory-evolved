@@ -54,6 +54,6 @@ Place the yellow cell on a wood-fired generator and bring logs with a belt.
 
 ## Technical details
 
-It also supports some fuel systems added by other mods.
+It also supports some fuel systems added by other mods, and [turrets of Combat Extended](../../Compatibility.md#combat-extended).
 
 The definition is in [Buildings_Logistics.xml](../../../../Modules/Industry/Fueling/Data/Defs/ThingDefs_Buildings/Buildings_Logistics.xml). Developers can read about [machine systems](../../../maintainers/GameSystems/Machines.md).
