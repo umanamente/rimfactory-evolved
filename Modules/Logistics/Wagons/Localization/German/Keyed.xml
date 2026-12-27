@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Drohnen-Hangar</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Drohnen</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Baudrohnen</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Setze die Drohnen ein, um nahe Baustellen von diesem Wagen aus zu versorgen. Bei einem Fahrbefehl schließen die Drohnen ihre Lieferungen ab und kehren vor der Abfahrt zurück.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Die Drohnen fällen Bäume, die nahen Baustellen im Weg stehen, und versorgen die Baustellen von diesem Wagen aus. Bei einem Fahrbefehl schließen die Drohnen ihre Arbeit ab und kehren vor der Abfahrt zurück.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>An Bord {0} · Im Flug {1} · Verloren {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Wartet vor der Abfahrt auf die Drohnen</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Liefert Baumaterial</RFE_WagonDroneDelivering>

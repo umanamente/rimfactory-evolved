@@ -187,8 +187,8 @@
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <!-- Translators: 220-pixel checkbox in the drone tab enabling construction-supply drones. They transport materials to building sites rather than constructing the structures themselves. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonDronesEnabled>Construction drones</RFE_WagonDronesEnabled>
-  <!-- Translators: Drone tab help text. The drones deliver construction materials to nearby sites. When given a movement order, they complete deliveries and return to the wagon before the wagon can depart. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
-  <RFE_WagonDronesHelp>Deploy drones to supply nearby construction from this wagon. When movement is ordered, drones finish their deliveries and return before departure.</RFE_WagonDronesHelp>
+  <!-- Translators: Drone tab help text. The drones cut trees that stand on nearby building sites and deliver construction materials there. When given a movement order, they complete their work and return to the wagon before the wagon can depart. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
+  <RFE_WagonDronesHelp>Drones cut the trees that stand in the way of nearby construction and supply it from this wagon. When movement is ordered, drones finish their work and return before departure.</RFE_WagonDronesHelp>
   <!-- Translators: Inspect line and drone tab status line. {0} is the number docked onboard, {1} the number deployed away from the wagon, {2} the number lost and needing replacement. Keep compact. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->
   <RFE_WagonDroneCounts>Docked {0} · Flying {1} · Lost {2}</RFE_WagonDroneCounts>
   <!-- Translators: Drone tab and wagon status while a move is pending. The wagon waits for deployed drones to return before it starts driving. Reference: WagonCommands.cs, WagonGateway.cs or WagonDrones.cs. -->

@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Відсік дронів</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Дрони</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Будівельні дрони</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Доставляє матеріали з візка на сусідні будови. Перед від'їздом візка дрони завершують доставку й повертаються.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Дрони зрубують дерева, що заважають сусіднім будовам, і доставляють туди матеріали з візка. Перед від'їздом візка вони завершують роботу й повертаються.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>На борту {0} · У польоті {1} · Втрачено {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Чекає повернення дронів перед від'їздом</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Доставляє будівельні матеріали</RFE_WagonDroneDelivering>

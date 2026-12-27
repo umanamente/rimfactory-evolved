@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>無人機艙</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>無人機</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>施工無人機</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>派出無人機，用這輛運輸車的物資為附近的施工供料。下達移動命令後，無人機會先完成配送並返回，然後運輸車才出發。</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>無人機會砍掉妨礙附近施工的樹木，並用這輛運輸車的物資為施工供料。下達移動命令後，無人機會先完成工作並返回，然後運輸車才出發。</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>停靠 {0} · 飛行 {1} · 損失 {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>出發前正在等待無人機返回</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>運送施工材料</RFE_WagonDroneDelivering>

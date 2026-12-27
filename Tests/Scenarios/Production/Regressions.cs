@@ -104,6 +104,7 @@ public sealed partial class MachineTests
                     case 15: WagonDriveCharging(); break;
                     case 16: WagonPowerLink(); break;
                     case 17: WagonConduitRoutes(); break;
+                    case 18: WagonDronesClearing(); break;
                     case 10: StorageClearingTiming(); break;
                     case 1:
                         BeltSpeeds();

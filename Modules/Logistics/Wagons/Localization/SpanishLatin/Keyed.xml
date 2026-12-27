@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Módulo de drones</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Drones de construcción</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Despliega drones para abastecer las construcciones cercanas desde este carro. Cuando se ordena un desplazamiento, los drones terminan sus entregas y regresan antes de la partida.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Los drones talan los árboles que estorban en las construcciones cercanas y las abastecen desde este carro. Cuando se ordena un desplazamiento, los drones terminan su trabajo y regresan antes de la partida.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>A bordo {0} · En vuelo {1} · Perdidos {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Esperando el regreso de los drones antes de partir</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Entregando materiales de construcción</RFE_WagonDroneDelivering>

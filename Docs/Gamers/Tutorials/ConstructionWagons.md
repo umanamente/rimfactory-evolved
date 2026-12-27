@@ -26,6 +26,7 @@ Builders take materials from the wagon instead of walking to the warehouse.
 | Problem | Solution |
 |---|---|
 | No parking space is available | The complete wagon must fit. Clear plants and rocks |
+| Trees stand on the blueprints | Builders cut them first. The **Drone bay** upgrade lets the drones of the wagon do it |
 | The wagon does not leave | Wait until colonists have finished with its cargo and check chemfuel |
 | Builders walk to the warehouse | Move the wagon closer to the site and check whether it contains the required material |
 

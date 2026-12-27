@@ -10,6 +10,12 @@
     <carryThingAfterJob>true</carryThingAfterJob>
     <dropThingBeforeJob>false</dropThingBeforeJob>
   </JobDef>
+  <!-- The driver shows the game's own text for cutting a plant. -->
+  <JobDef>
+    <defName>RFE_WagonDroneClear</defName>
+    <driverClass>ProjectRimFactory.Wagons.JobDriver_WagonDroneClearing</driverClass>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
   <JobDef>
     <defName>RFE_WagonDroneReturn</defName>
     <driverClass>ProjectRimFactory.Wagons.JobDriver_WagonDroneReturn</driverClass>

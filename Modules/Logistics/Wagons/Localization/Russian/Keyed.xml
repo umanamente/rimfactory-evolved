@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Ангар дронов</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Дроны</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Строительные дроны</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Дроны доставляют материалы из кузова к ближайшим стройкам. Перед выездом они завершают доставку и возвращаются.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Дроны рубят деревья, которые мешают ближайшим стройкам, и доставляют туда материалы из кузова. Перед выездом они завершают работу и возвращаются.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>На борту {0} · В полёте {1} · Потеряно {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Ожидание возвращения дронов перед выездом</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Доставка стройматериалов</RFE_WagonDroneDelivering>

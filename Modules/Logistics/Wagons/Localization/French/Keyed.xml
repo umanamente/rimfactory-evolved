@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Baie de drones</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Drones de chantier</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Déployez les drones pour ravitailler les chantiers proches depuis ce chariot. Lorsqu'un déplacement est ordonné, les drones terminent leurs livraisons et rentrent avant le départ.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Les drones coupent les arbres qui gênent les chantiers proches et les ravitaillent depuis ce chariot. Lorsqu'un déplacement est ordonné, les drones terminent leur travail et rentrent avant le départ.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>À bord {0} · En vol {1} · Perdus {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Attend le retour des drones avant de partir</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Livre des matériaux de construction</RFE_WagonDroneDelivering>

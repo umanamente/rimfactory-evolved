@@ -13,7 +13,7 @@ public static class WagonDefs
 {
     public static ThingDef RFE_WagonPlatform, RFE_WagonCourier, RFE_WagonCaravan, RFE_WagonTransit, RFE_WagonService;
     public static ResearchProjectDef RFE_WagonUpgrades;
-    public static JobDef RFE_WagonDroneDeliver, RFE_WagonDroneReturn, RFE_WagonDroneWait;
+    public static JobDef RFE_WagonDroneDeliver, RFE_WagonDroneClear, RFE_WagonDroneReturn, RFE_WagonDroneWait;
     public static MainButtonDef RFE_Wagons;
     public static KeyBindingDef RFE_WagonsKey;
     static WagonDefs() => DefOfHelper.EnsureInitializedInCtor(typeof(WagonDefs));

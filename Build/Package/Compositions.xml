@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Compositions>
   <Part Package="Defs/JobDefs/JobDefs_Drones.xml" Order="1" Source="Modules/Drones/Data/Defs/JobDefs/JobDefs_Drones.xml" Start="1" Count="2" />
-  <Part Package="Defs/JobDefs/JobDefs_Drones.xml" Order="2" Source="Modules/Logistics/Wagons/Data/Defs/JobDefs/JobDefs_Drones.xml" Start="1" Count="3" />
+  <Part Package="Defs/JobDefs/JobDefs_Drones.xml" Order="2" Source="Modules/Logistics/Wagons/Data/Defs/JobDefs/JobDefs_Drones.xml" Start="1" Count="4" />
   <Part Package="Defs/RecipeDefs/Recipes_Production.xml" Order="1" Source="Modules/Industry/Furnaces/Data/Defs/RecipeDefs/Recipes_Production.xml" Start="1" Count="1" />
   <Part Package="Defs/RecipeDefs/Recipes_Production.xml" Order="2" Source="Modules/Industry/StoneWorks/Data/Defs/RecipeDefs/Recipes_Production.xml" Start="1" Count="6" />
   <Part Package="Defs/ResearchProjectDefs/ResearchProjects_Agriculture.xml" Order="1" Source="Modules/Agriculture/Cultivation/Data/Defs/ResearchProjectDefs/ResearchProjects_Agriculture.xml" Start="1" Count="1" />
