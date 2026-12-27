@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module Schema="1" Id="Compat.Mods.CombatExtended">
+  <Requires Module="Industry.Fueling" />
+  <Requires Module="Industry.Recycler" />
+  <Requires Module="Drones" />
+  <Requires Module="Components" />
+</Module>
