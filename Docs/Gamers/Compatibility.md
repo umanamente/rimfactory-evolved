@@ -29,6 +29,16 @@ With Vanilla Nutrient Paste Expanded, the paste grinder takes food from a [smart
 
 With Dubs Mint Menus or Nice Bill Tab, the bill lists of [assemblers](Devices/Production/Assemblers/PRF_TypeTwoAssembler_I.md) show the recipes that each machine has learned.
 
+## Combat Extended
+
+The mod works with Combat Extended for RimWorld 1.7.
+
+- The [fueling dispenser](Devices/Industry/PRF_FuelingMachine.md) loads turrets, mortars and automatic loaders. It takes the ammunition that is selected on the turret, and unloads the old rounds if you select another kind. A mortar can be loaded while a colonist mans it.
+- [S.A.L.](Devices/Production/SAL/PRF_AutoCrafter.md) works at the ammunition bench. [Assemblers](Devices/Production/Assemblers/PRF_TypeOneAssembler_I.md) can learn its recipes through a [portable recipe database](Devices/Production/PRF_RecipeDatabase.md).
+- Drones that haul also reload turrets.
+- Colonists take the ammunition of their loadout from a [digital storage unit](Devices/Storage/PRF_DigitalStorageUnit_I.md).
+- The [recycler](Devices/Industry/PRF_Recycler.md) does not take ammunition.
+
 ## Add-ons for Revived
 
 Many add-ons name Revived as a requirement. Evolved can satisfy that requirement when Revived is disabled. The add-on may still depend on something that changed.

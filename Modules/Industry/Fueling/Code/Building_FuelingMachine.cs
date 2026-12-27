@@ -83,7 +83,7 @@ namespace ProjectRimFactory.Industry
 
             foreach (var tmpThing in clonedThingsOnRefuelCell)
             {
-                if (StockReservations.Busy(Map, tmpThing)) continue;
+                if (Claimed(tmpThing)) continue;
                 if (tmpThing is Building building)
                 {
                     refuelableComp = building.GetComp<CompRefuelable>();
@@ -137,6 +137,16 @@ namespace ProjectRimFactory.Industry
                     }
                 }
             } // end loop checking for things that need fuel
+        }
+
+        // A colonist who fires a turret holds a claim on it all the time. It can be loaded while they stay in place.
+        private bool Claimed(Thing thing)
+        {
+            var gunner = thing.TryGetComp<CompMannable>() is { MannedNow: true } post ? post.ManningPawn : null;
+            if (gunner == null) return StockReservations.Busy(Map, thing);
+            foreach (var claim in Map.reservationManager.ReservationsReadOnly)
+                if (claim.Target.Thing == thing && claim.Claimant != gunner) return true;
+            return false;
         }
 
         private Thing FindFuel(ThingFilter filter, MachineStock stock)
