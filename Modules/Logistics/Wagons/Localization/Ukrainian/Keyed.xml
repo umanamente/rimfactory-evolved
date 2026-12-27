@@ -19,10 +19,10 @@
   <RFE_WagonNoRoad>Немає вільного шляху або стоянки</RFE_WagonNoRoad>
   <RFE_WagonFitting>Встановлення модуля</RFE_WagonFitting>
   <RFE_WagonServiceSpace>Звільніть сусідню клітинку для встановлення</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>Поповнювати</RFE_WagonEnabled>
+  <RFE_WagonEnabled>Поповнювати запас візка</RFE_WagonEnabled>
   <RFE_WagonAutomatic>Автоматичний вибір</RFE_WagonAutomatic>
-  <RFE_WagonPlans>Проєкти</RFE_WagonPlans>
-  <RFE_WagonFrames>Каркаси</RFE_WagonFrames>
+  <RFE_WagonPlans>Постачати проєкти</RFE_WagonPlans>
+  <RFE_WagonFrames>Постачати розпочаті споруди</RFE_WagonFrames>
   <RFE_WagonSearch>Пошук</RFE_WagonSearch>
   <RFE_WagonAllow>Дозволити</RFE_WagonAllow>
   <RFE_WagonPolicy0>Менше ходок</RFE_WagonPolicy0>
@@ -73,7 +73,7 @@
   <RFE_WagonDirectionSend>Відправлення</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>В обидва боки</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>Обмежити відправлення</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>Відсік будівельних дронів</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Відсік дронів</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Дрони</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Будівельні дрони</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>Доставляє матеріали з візка на сусідні будови. Перед від'їздом візка дрони завершують доставку й повертаються.</RFE_WagonDronesHelp>
@@ -87,16 +87,12 @@
   <RFE_WagonDroneModuleNeeded>Завантажте незарезервований модуль дрона, щоб замінити втрачений дрон.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Заправлення з мережі</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonSupplyOnly>Архів лише видає предмети й нічого не приймає назад.</RFE_WagonSupplyOnly>
-  <RFE_WagonWindow>Будівельні візки</RFE_WagonWindow>
   <RFE_WagonOpen>Вікно візка</RFE_WagonOpen>
   <RFE_WagonOpenDesc>Модулі, вантаж, сховища та живлення цього візка, а також таблиця всіх візків на карті.</RFE_WagonOpenDesc>
-  <RFE_WagonFleet>Парк</RFE_WagonFleet>
-  <RFE_WagonFleetAll>Візків: {0}</RFE_WagonFleetAll>
-  <RFE_WagonFleetSummary>Візків: {0} · на стоянці: {1} · модулів у чергах: {2}</RFE_WagonFleetSummary>
+  <RFE_WagonFleet>Усі візки</RFE_WagonFleet>
   <RFE_WagonName1>Візок {0}</RFE_WagonName1>
   <RFE_WagonName2>Кур'єр {0}</RFE_WagonName2>
   <RFE_WagonName3>Караван {0}</RFE_WagonName3>
-  <RFE_WagonState>Стан</RFE_WagonState>
   <RFE_WagonStateDriving>Їде</RFE_WagonStateDriving>
   <RFE_WagonStateDrivingCharging>Їде, заряджається</RFE_WagonStateDrivingCharging>
   <RFE_WagonStateCutting>Зрубує дерево</RFE_WagonStateCutting>
@@ -115,14 +111,7 @@
   <RFE_WagonSettingsTab>Налаштування</RFE_WagonSettingsTab>
   <RFE_WagonLevelOf>Рівень {0} з {1}</RFE_WagonLevelOf>
   <RFE_WagonInQueue>у черзі: {0}</RFE_WagonInQueue>
-  <RFE_WagonNow>Зараз</RFE_WagonNow>
-  <RFE_WagonAfterQueue>Після черги</RFE_WagonAfterQueue>
-  <RFE_WagonLevel>Рівень {0}</RFE_WagonLevel>
-  <RFE_WagonCost>Вартість</RFE_WagonCost>
-  <RFE_WagonAllInStorage>Усе є на складі</RFE_WagonAllInStorage>
-  <RFE_WagonNotEnough>Бракує матеріалів: {0}</RFE_WagonNotEnough>
   <RFE_WagonHave>На складі {0}, потрібно {1}</RFE_WagonHave>
-  <RFE_WagonAddToQueue>До черги: {0}</RFE_WagonAddToQueue>
   <RFE_WagonLastQueued>Останній рівень уже в черзі.</RFE_WagonLastQueued>
   <RFE_WagonAllInstalled>Усі рівні встановлено.</RFE_WagonAllInstalled>
   <RFE_WagonNeedsResearch>Потрібне дослідження: {0}</RFE_WagonNeedsResearch>
@@ -157,35 +146,22 @@
   <RFE_WagonDronesAt>Дронів: {0}, радіус {1}</RFE_WagonDronesAt>
   <RFE_WagonModulePowerLink>Енергозв'язок</RFE_WagonModulePowerLink>
   <RFE_WagonQueue>Черга: {0}</RFE_WagonQueue>
-  <RFE_WagonQueueEmpty>Порожньо. Виберіть модуль, щоб додати його сюди.</RFE_WagonQueueEmpty>
   <RFE_WagonQueueParked>Візок стоїть, доки їх не встановлять.</RFE_WagonQueueParked>
   <RFE_WagonQueueDriving>Встановлення почнеться на стоянці.</RFE_WagonQueueDriving>
-  <RFE_WagonWaits>Чекає в черзі</RFE_WagonWaits>
-  <RFE_WagonQueued>У черзі: {0}</RFE_WagonQueued>
   <RFE_WagonRemove>Прибрати</RFE_WagonRemove>
-  <RFE_WagonAutoAll>Автоматичний рух для всіх</RFE_WagonAutoAll>
-  <RFE_WagonTurnOn>Увімкнути</RFE_WagonTurnOn>
-  <RFE_WagonTurnOff>Вимкнути</RFE_WagonTurnOff>
-  <RFE_WagonCargoColumn>Вантаж</RFE_WagonCargoColumn>
   <RFE_WagonDriveAuto>Автоматично</RFE_WagonDriveAuto>
-  <RFE_WagonDriveManual>За наказом</RFE_WagonDriveManual>
   <RFE_WagonStorages>Сховища</RFE_WagonStorages>
   <RFE_WagonPower>Живлення</RFE_WagonPower>
   <RFE_WagonDriving>Рух</RFE_WagonDriving>
-  <RFE_WagonMaterialsCount>Матеріалів: {0}</RFE_WagonMaterialsCount>
-  <RFE_WagonLinkedOf>Під'єднано {0} з {1}</RFE_WagonLinkedOf>
   <RFE_WagonCharging>Заряджається</RFE_WagonCharging>
   <RFE_WagonNotCharging>Не заряджається</RFE_WagonNotCharging>
   <RFE_WagonEmpty>Акумулятор порожній</RFE_WagonEmpty>
-  <RFE_WagonNoDroneBay>Немає відсіку дронів</RFE_WagonNoDroneBay>
   <RFE_WagonDronesReady>Готові: {0}</RFE_WagonDronesReady>
-  <RFE_WagonSlotsUsed>Зайнято місць: {0} з {1}</RFE_WagonSlotsUsed>
   <RFE_WagonOnBoard>Завжди на борту</RFE_WagonOnBoard>
   <RFE_WagonRefillBelow>Поповнювати, якщо менше</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Поповнювати до</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>Немає вільного місця</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Додати матеріал</RFE_WagonAddMaterial>
-  <RFE_WagonNearbyNone>Будовам поблизу зараз не потрібні матеріали.</RFE_WagonNearbyNone>
   <RFE_WagonAlwaysCarry>Завжди возити</RFE_WagonAlwaysCarry>
   <RFE_WagonNeverCarry>Не возити</RFE_WagonNeverCarry>
   <RFE_WagonNeverCarried>Не перевозиться</RFE_WagonNeverCarried>
@@ -194,32 +170,53 @@
   <RFE_WagonMore>Більше налаштувань</RFE_WagonMore>
   <RFE_WagonChooseSites>Як вибирати будови</RFE_WagonChooseSites>
   <RFE_WagonHaulPriority>Пріоритет для носіїв</RFE_WagonHaulPriority>
-  <RFE_WagonAskOrder>Візок звертається до них згори вниз.</RFE_WagonAskOrder>
+  <RFE_WagonAskOrder>Опитуються в цьому порядку</RFE_WagonAskOrder>
   <RFE_WagonMaterials>Матеріали</RFE_WagonMaterials>
-  <RFE_WagonNotUsed>Не використовується</RFE_WagonNotUsed>
-  <RFE_WagonLeaveInStorage>Залишати у сховищі</RFE_WagonLeaveInStorage>
+  <RFE_WagonLeaveInStorage>Залишати там</RFE_WagonLeaveInStorage>
   <RFE_WagonUnlink>Від'єднати</RFE_WagonUnlink>
-  <RFE_WagonOtherStorages>Інші сховища</RFE_WagonOtherStorages>
   <RFE_WagonLinksFull>Усі з'єднання зайняті. Модуль «Контролер» додасть нові.</RFE_WagonLinksFull>
   <RFE_WagonNeedsUpgrade>Потрібен модуль: {0}</RFE_WagonNeedsUpgrade>
   <RFE_WagonPowerFull>Акумулятор заряджений</RFE_WagonPowerFull>
   <RFE_WagonPowerIn>Заряджається, до повного {0}</RFE_WagonPowerIn>
   <RFE_WagonOnBattery>На акумуляторі</RFE_WagonOnBattery>
   <RFE_WagonOnChemfuel>На хімпаливі</RFE_WagonOnChemfuel>
-  <RFE_WagonChargesFrom>Джерела заряджання</RFE_WagonChargesFrom>
   <RFE_WagonConduits>Дроти в радіусі {0} клітинок</RFE_WagonConduits>
   <RFE_WagonInUse>Працює</RFE_WagonInUse>
   <RFE_WagonReady>Готово</RFE_WagonReady>
   <RFE_WagonOutOfReach>Немає поруч</RFE_WagonOutOfReach>
   <RFE_WagonLinkedStorages>Під'єднані сховища</RFE_WagonLinkedStorages>
-  <RFE_WagonChooseStorages>Вибрати сховища</RFE_WagonChooseStorages>
   <RFE_WagonBatteryFirst>Спершу витрачається акумулятор. Хімпаливо лишається в запасі.</RFE_WagonBatteryFirst>
   <RFE_WagonGoesItself>Сам їде до будов</RFE_WagonGoesItself>
   <RFE_WagonStaysPut>Стоїть, доки ви його не перемістите</RFE_WagonStaysPut>
   <RFE_WagonCutTrees>Рубати дерева на шляху</RFE_WagonCutTrees>
-  <RFE_WagonDronesWork>Дрони носять матеріали з візка до найближчих будов.</RFE_WagonDronesWork>
-  <RFE_WagonSeeUpgrade>Показати модуль</RFE_WagonSeeUpgrade>
-  <RFE_WagonDronesFlying>У польоті</RFE_WagonDronesFlying>
   <RFE_WagonDronesLost>Втрачено</RFE_WagonDronesLost>
   <RFE_WagonFuelName>Хімпаливо</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>Поліпшити</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>Модулі в черзі</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>Їздити до будов</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>Лише те, що потрібно будовам поблизу</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>Нічого не під'єднано</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>Вище</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>Привозити й те, що потрібно будовам поблизу</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>Під'єднати сховище</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>Вибрати</RFE_WagonChoose>
+  <RFE_WagonRelease>Звільнити</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>Встановлено: {0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>У черзі: {0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>Залишилося: {0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>Усього: {0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>Заряджається, доставка чекає</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>Малий заряд, доставка чекає</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>Акумулятор</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>Ємність акумулятора</RFE_WagonWhatBattery>
+  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonStateChargingTrip>Заряджається для поїздки</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>Занадто далеко</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>Повного акумулятора й повного бака не вистачить для цієї поїздки</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>Поїде, коли зарядиться до {0}. Зараз {1}.</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>Для поїздки бракує енергії. Принесіть хімпаливо або прокладіть поруч дріт.</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>Для поїздки бракує хімпалива. Поїде, коли колоністи його заправлять.</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>Доставка й дрони чекають, доки заряд не перевищить {0}. Решта потрібна для дороги.</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0} поїде, щойно вистачить енергії.</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0} не може поїхати. {1}.</RFE_WagonCannotLeave>
 </LanguageData>

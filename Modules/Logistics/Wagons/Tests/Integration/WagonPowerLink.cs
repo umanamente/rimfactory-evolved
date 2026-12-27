@@ -50,7 +50,7 @@ public sealed partial class MachineTests
         Record(Charge(wagon) == 0, "Parked: a link without the upgrade gives no power");
         Install(wagon);
         float taken = Taken(battery, store, () => AdvanceGrid(600)), gained = Charge(wagon);
-        Record(gained is > .35f and < .41f && wagon.PowerSource == store, $"Parked: the wagon charges at full power ({gained:F2})");
+        Record(gained is > 1.75f and < 2.01f && wagon.PowerSource == store, $"Parked: the wagon charges at full power ({gained:F2})");
         Record(Math.Abs(taken - gained * 50) < 1.5f, $"Parked: the grid of the storage pays for it ({taken:F1} Wd for {gained * 50:F1})");
         link.Power = false;
         AdvanceGrid(60);
@@ -84,7 +84,7 @@ public sealed partial class MachineTests
         Record(Math.Abs(a) < 1 && b > 8 && wagon.PowerSource == second, $"Order: the second one helps when the first runs low ({a:F1} and {b:F1} Wd)");
         // A wire beside the wagon comes before both.
         var near = Grid(1, 0, 6, -10);
-        AdvanceGrid(120);
+        AdvanceGrid(240);
         float charge = Charge(wagon);
         Run();
         Record(Math.Abs(b) < 1 && Charge(wagon) > charge && wagon.PowerSource == null, $"Order: a wire nearby comes first ({b:F1} Wd from the storage)");

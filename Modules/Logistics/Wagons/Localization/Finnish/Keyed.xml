@@ -19,10 +19,10 @@
   <RFE_WagonNoRoad>Ei vapaata tietä tai pysäköintipaikkaa</RFE_WagonNoRoad>
   <RFE_WagonFitting>Sovitetaan moduuli</RFE_WagonFitting>
   <RFE_WagonServiceSpace>Vapauta viereinen ruutu asennusta varten</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>Täydennä</RFE_WagonEnabled>
+  <RFE_WagonEnabled>Pidä vaunun varasto täynnä</RFE_WagonEnabled>
   <RFE_WagonAutomatic>Automaattinen valinta</RFE_WagonAutomatic>
-  <RFE_WagonPlans>Suunnitelmat</RFE_WagonPlans>
-  <RFE_WagonFrames>Rungot</RFE_WagonFrames>
+  <RFE_WagonPlans>Toimita suunnitelmiin</RFE_WagonPlans>
+  <RFE_WagonFrames>Toimita aloitettuihin rakennuksiin</RFE_WagonFrames>
   <RFE_WagonSearch>Haku</RFE_WagonSearch>
   <RFE_WagonAllow>Salli</RFE_WagonAllow>
   <RFE_WagonPolicy0>Vähemmän matkoja</RFE_WagonPolicy0>
@@ -73,7 +73,7 @@
   <RFE_WagonDirectionSend>Lähetä</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Molemmat</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>Rajoita lähetystä</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>Rakennuslennokkien telakka</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Lennokkitelakka</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Lennokit</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Rakennuslennokit</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>Lähetä lennokit toimittamaan tältä vaunulta tarvikkeita lähistön rakennustöihin. Kun vaunu saa siirtokäskyn, lennokit hoitavat toimituksensa loppuun ja palaavat ennen lähtöä.</RFE_WagonDronesHelp>
@@ -87,16 +87,12 @@
   <RFE_WagonDroneModuleNeeded>Lataa vaunun kuormatilaan varaamaton lennokkimoduuli korvataksesi menetetyn lennokin.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Verkkotankkaus</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonSupplyOnly>Arkistovarasto vain luovuttaa. Se ei ota mitään takaisin.</RFE_WagonSupplyOnly>
-  <RFE_WagonWindow>Rakennusvaunut</RFE_WagonWindow>
   <RFE_WagonOpen>Vaunun ikkuna</RFE_WagonOpen>
   <RFE_WagonOpenDesc>Tämän vaunun moduulit, kuorma, varastot ja virta sekä taulukko kaikista kartan vaunuista.</RFE_WagonOpenDesc>
-  <RFE_WagonFleet>Kalusto</RFE_WagonFleet>
-  <RFE_WagonFleetAll>Vaunuja: {0}</RFE_WagonFleetAll>
-  <RFE_WagonFleetSummary>Vaunuja: {0} · pysäköitynä: {1} · moduuleja jonoissa: {2}</RFE_WagonFleetSummary>
+  <RFE_WagonFleet>Kaikki vaunut</RFE_WagonFleet>
   <RFE_WagonName1>Vaunu {0}</RFE_WagonName1>
   <RFE_WagonName2>Kuriiri {0}</RFE_WagonName2>
   <RFE_WagonName3>Karavaani {0}</RFE_WagonName3>
-  <RFE_WagonState>Tila</RFE_WagonState>
   <RFE_WagonStateDriving>Ajaa</RFE_WagonStateDriving>
   <RFE_WagonStateDrivingCharging>Ajaa, latautuu</RFE_WagonStateDrivingCharging>
   <RFE_WagonStateCutting>Kaataa puuta</RFE_WagonStateCutting>
@@ -115,14 +111,7 @@
   <RFE_WagonSettingsTab>Asetukset</RFE_WagonSettingsTab>
   <RFE_WagonLevelOf>Taso {0}/{1}</RFE_WagonLevelOf>
   <RFE_WagonInQueue>jonossa: {0}</RFE_WagonInQueue>
-  <RFE_WagonNow>Nyt</RFE_WagonNow>
-  <RFE_WagonAfterQueue>Jonon jälkeen</RFE_WagonAfterQueue>
-  <RFE_WagonLevel>Taso {0}</RFE_WagonLevel>
-  <RFE_WagonCost>Hinta</RFE_WagonCost>
-  <RFE_WagonAllInStorage>Kaikki varastossa</RFE_WagonAllInStorage>
-  <RFE_WagonNotEnough>Puuttuvia materiaaleja: {0}</RFE_WagonNotEnough>
   <RFE_WagonHave>Varastossa {0}, tarvitaan {1}</RFE_WagonHave>
-  <RFE_WagonAddToQueue>Lisää jonoon: {0}</RFE_WagonAddToQueue>
   <RFE_WagonLastQueued>Viimeinen taso on jo jonossa.</RFE_WagonLastQueued>
   <RFE_WagonAllInstalled>Kaikki tasot on asennettu.</RFE_WagonAllInstalled>
   <RFE_WagonNeedsResearch>Vaatii tutkimuksen: {0}</RFE_WagonNeedsResearch>
@@ -157,35 +146,22 @@
   <RFE_WagonDronesAt>Lennokkeja {0}, säde {1}</RFE_WagonDronesAt>
   <RFE_WagonModulePowerLink>Virtayhteys</RFE_WagonModulePowerLink>
   <RFE_WagonQueue>Jono: {0}</RFE_WagonQueue>
-  <RFE_WagonQueueEmpty>Tyhjä. Lisää tähän valitsemalla moduuli.</RFE_WagonQueueEmpty>
   <RFE_WagonQueueParked>Vaunu pysyy paikallaan, kunnes nämä on asennettu.</RFE_WagonQueueParked>
   <RFE_WagonQueueDriving>Asennus alkaa, kun vaunu pysäköi.</RFE_WagonQueueDriving>
-  <RFE_WagonWaits>Odottaa jonossa</RFE_WagonWaits>
-  <RFE_WagonQueued>Jonossa: {0}</RFE_WagonQueued>
   <RFE_WagonRemove>Poista</RFE_WagonRemove>
-  <RFE_WagonAutoAll>Automaattiajo kaikille</RFE_WagonAutoAll>
-  <RFE_WagonTurnOn>Käynnistä</RFE_WagonTurnOn>
-  <RFE_WagonTurnOff>Sammuta</RFE_WagonTurnOff>
-  <RFE_WagonCargoColumn>Lasti</RFE_WagonCargoColumn>
   <RFE_WagonDriveAuto>Automaattinen</RFE_WagonDriveAuto>
-  <RFE_WagonDriveManual>Käskystäsi</RFE_WagonDriveManual>
   <RFE_WagonStorages>Varastot</RFE_WagonStorages>
   <RFE_WagonPower>Virta</RFE_WagonPower>
   <RFE_WagonDriving>Ajaminen</RFE_WagonDriving>
-  <RFE_WagonMaterialsCount>Materiaaleja: {0}</RFE_WagonMaterialsCount>
-  <RFE_WagonLinkedOf>Yhdistetty {0}/{1}</RFE_WagonLinkedOf>
   <RFE_WagonCharging>Latautuu</RFE_WagonCharging>
   <RFE_WagonNotCharging>Ei lataudu</RFE_WagonNotCharging>
   <RFE_WagonEmpty>Akku on tyhjä</RFE_WagonEmpty>
-  <RFE_WagonNoDroneBay>Ei lennokkitelakkaa</RFE_WagonNoDroneBay>
   <RFE_WagonDronesReady>Valmiina: {0}</RFE_WagonDronesReady>
-  <RFE_WagonSlotsUsed>Lastipaikkoja käytössä: {0}/{1}</RFE_WagonSlotsUsed>
   <RFE_WagonOnBoard>Aina kyydissä</RFE_WagonOnBoard>
   <RFE_WagonRefillBelow>Täydennä, kun alle</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Täydennä määrään</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>Ei vapaata paikkaa</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Lisää materiaali</RFE_WagonAddMaterial>
-  <RFE_WagonNearbyNone>Mikään lähityömaa ei tarvitse nyt materiaaleja.</RFE_WagonNearbyNone>
   <RFE_WagonAlwaysCarry>Kuljeta aina</RFE_WagonAlwaysCarry>
   <RFE_WagonNeverCarry>Älä kuljeta</RFE_WagonNeverCarry>
   <RFE_WagonNeverCarried>Ei kuljeteta</RFE_WagonNeverCarried>
@@ -194,32 +170,53 @@
   <RFE_WagonMore>Lisää asetuksia</RFE_WagonMore>
   <RFE_WagonChooseSites>Työmaiden valinta</RFE_WagonChooseSites>
   <RFE_WagonHaulPriority>Prioriteetti kantajille</RFE_WagonHaulPriority>
-  <RFE_WagonAskOrder>Vaunu kysyy niiltä ylhäältä alas.</RFE_WagonAskOrder>
+  <RFE_WagonAskOrder>Kysytään tässä järjestyksessä</RFE_WagonAskOrder>
   <RFE_WagonMaterials>Materiaalit</RFE_WagonMaterials>
-  <RFE_WagonNotUsed>Ei käytössä</RFE_WagonNotUsed>
-  <RFE_WagonLeaveInStorage>Jätä varastoon</RFE_WagonLeaveInStorage>
+  <RFE_WagonLeaveInStorage>Jätä sinne</RFE_WagonLeaveInStorage>
   <RFE_WagonUnlink>Katkaise</RFE_WagonUnlink>
-  <RFE_WagonOtherStorages>Muut varastot</RFE_WagonOtherStorages>
   <RFE_WagonLinksFull>Kaikki yhteydet ovat käytössä. Ohjain-moduuli lisää niitä.</RFE_WagonLinksFull>
   <RFE_WagonNeedsUpgrade>Vaatii moduulin: {0}</RFE_WagonNeedsUpgrade>
   <RFE_WagonPowerFull>Akku on täynnä</RFE_WagonPowerFull>
   <RFE_WagonPowerIn>Latautuu, täynnä: {0}</RFE_WagonPowerIn>
   <RFE_WagonOnBattery>Akulla</RFE_WagonOnBattery>
   <RFE_WagonOnChemfuel>Biopolttoaineella</RFE_WagonOnChemfuel>
-  <RFE_WagonChargesFrom>Latauslähteet</RFE_WagonChargesFrom>
   <RFE_WagonConduits>Johdot {0} ruudun säteellä</RFE_WagonConduits>
   <RFE_WagonInUse>Käytössä</RFE_WagonInUse>
   <RFE_WagonReady>Valmis</RFE_WagonReady>
   <RFE_WagonOutOfReach>Ei ulottuvilla</RFE_WagonOutOfReach>
   <RFE_WagonLinkedStorages>Yhdistetyt varastot</RFE_WagonLinkedStorages>
-  <RFE_WagonChooseStorages>Valitse varastot</RFE_WagonChooseStorages>
   <RFE_WagonBatteryFirst>Akku kulutetaan ensin. Biopolttoaine on varalla.</RFE_WagonBatteryFirst>
   <RFE_WagonGoesItself>Ajaa työmaille itse</RFE_WagonGoesItself>
   <RFE_WagonStaysPut>Pysyy paikallaan, kunnes siirrät sen</RFE_WagonStaysPut>
   <RFE_WagonCutTrees>Kaada puut reitiltä</RFE_WagonCutTrees>
-  <RFE_WagonDronesWork>Lennokit kantavat materiaaleja vaunusta lähityömaille.</RFE_WagonDronesWork>
-  <RFE_WagonSeeUpgrade>Näytä moduuli</RFE_WagonSeeUpgrade>
-  <RFE_WagonDronesFlying>Lennossa</RFE_WagonDronesFlying>
   <RFE_WagonDronesLost>Menetetty</RFE_WagonDronesLost>
   <RFE_WagonFuelName>Biopolttoaine</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>Päivitä</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>Moduulit jonossa</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>Aja työmaille</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>Vain mitä lähityömaat tarvitsevat</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>Ei yhdistetty</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>Siirrä ylös</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>Tuo myös se, mitä lähityömaat tarvitsevat</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>Yhdistä varasto</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>Valitse</RFE_WagonChoose>
+  <RFE_WagonRelease>Vapauta</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>Asennettu: {0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>Jonossa: {0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>Jäljellä: {0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>Yhteensä: {0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>Latautuu, toimitukset odottavat</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>Akku vähissä, toimitukset odottavat</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>Akku</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>Akun kapasiteetti</RFE_WagonWhatBattery>
+  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonStateChargingTrip>Latautuu matkaa varten</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>Liian kaukana</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>Täysi akku ja täysi säiliö eivät riitä tälle matkalle</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>Lähtee, kun lataus on {0}. Nyt se on {1}.</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>Energia ei riitä matkaan. Tuokaa sille biopolttoainetta tai rakentakaa virtajohto sen viereen.</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>Biopolttoaine ei riitä matkaan. Vaunu lähtee, kun siirtolaiset tankkaavat sen.</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>Toimitukset ja lennokit odottavat, kunnes akussa on yli {0}. Loput on ajamista varten.</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0} lähtee heti, kun energiaa on tarpeeksi.</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0} ei voi lähteä. {1}.</RFE_WagonCannotLeave>
 </LanguageData>

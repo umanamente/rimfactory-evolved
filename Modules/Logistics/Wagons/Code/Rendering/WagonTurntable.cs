@@ -9,6 +9,7 @@ namespace ProjectRimFactory.Wagons;
 /// Draws the model of a wagon into a texture for the wagon window. The wagon stands on a plate that turns.
 /// The mesh is the one on the map, but the map shader flattens it, so the window has its own.
 /// </summary>
+[StaticConstructorOnStartup]
 internal sealed class WagonTurntable : IDisposable
 {
     private const float Pitch = 41.25f, Distance = 20, Idle = 18, Sharpness = 2;

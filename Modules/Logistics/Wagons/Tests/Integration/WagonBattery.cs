@@ -64,17 +64,24 @@ public sealed partial class MachineTests
         var platform = Park("RFE_WagonPlatform", At(4, -3));
         AdvanceGrid(1500);
         float gained = Charge(near) + Charge(caravan), used = before - store.StoredEnergy;
-        Record(Charge(near) is > .6f and < 1.01f && Charge(caravan) is > .6f and < 1.01f, $"Charging: both wagons near a wire charge ({Charge(near):F2} and {Charge(caravan):F2})");
-        Record(Math.Abs(used - gained * 50) < 4, $"Charging: the colony pays for it ({used:F1} Wd for {gained * 50:F1})");
+        Record(Charge(near) is > 4 and < 5.01f && Charge(caravan) is > 4 and < 5.01f, $"Charging: both wagons near a wire charge ({Charge(near):F2} and {Charge(caravan):F2})");
+        // A wagon counts what it has drawn once per second, so each of the two can be 10 Wd behind.
+        Record(used - gained * 50 is > -4 and < 24, $"Charging: the colony pays for it ({used:F1} Wd for {gained * 50:F1})");
         Record(Charge(far) == 0, "Charging: a wagon eight cells away does not charge");
         Record(platform.GetComp<CompPowerTrader>() == null, "Charging: the simple wagon has no plug");
+        // Two wagons have almost emptied the battery of the colony.
+        store.SetStoredEnergyPct(1);
         WagonSet(near, "Charge", 20f);
         AdvanceGrid(120);
         Record(Charge(near) == 20 && near.GetComp<CompPowerTrader>().PowerOutput == 0, "Charging: a full wagon takes nothing");
+        near.Installed.Add(ProjectRimFactory.Wagons.Module.Battery);
+        AdvanceGrid(120);
+        Record(Charge(near) > 20, $"Charging: a battery upgrade holds more ({Charge(near):F2})");
+        near.Installed.Clear();
         WagonSet(near, "Charge", 1f);
         AdvanceGrid(120);
         string label = near.GetInspectString();
-        Record(label.Contains("RFE_WagonBatteryCharging".Translate("5%")), "Charging: the wagon tells that it charges");
+        Record(label.Contains("RFE_WagonBatteryCharging".Translate((Charge(near) / 20).ToStringPercent("F0"))), "Charging: the wagon tells that it charges");
         foreach (var cell in CellRect.FromLimits(At(-10, 0), At(0, 0)))
             foreach (var wire in cell.GetThingList(map).Where(t => t.def.defName == "PowerConduit").ToArray()) wire.Destroy();
         AdvanceGrid(120);
@@ -179,8 +186,11 @@ public sealed partial class MachineTests
         Keep(wagon, ThingDefOf.Gold, 60);
         Power(archive, true);
         Advance(900);
+        Record(Loaded(wagon, ThingDefOf.Gold) == 0 && Charge(wagon) == 3, "Supply: the last fifth of the battery is kept for driving");
+        WagonSet(wagon, "Charge", 8f);
+        Advance(900);
         int loaded = Loaded(wagon, ThingDefOf.Gold);
-        Record(loaded == 60 && Math.Abs(Charge(wagon) - 2.5f) < .01f, $"Supply: deliveries run on the battery alone ({loaded} of 60, {Charge(wagon):F2} left)");
+        Record(loaded == 60 && Math.Abs(Charge(wagon) - 7.5f) < .01f, $"Supply: deliveries run on the battery alone ({loaded} of 60, {Charge(wagon):F2} left)");
         wagon.Destroy();
         Remove(archive);
     }

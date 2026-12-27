@@ -87,7 +87,7 @@ public sealed class LocalizationCompletenessTests
             // Other English text left verbatim requires review.
             string[] neutral =
             [
-                "RFE_WagonShare", "RFE_WagonSeconds", "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
+                "RFE_WagonShare", "RFE_WagonSeconds", "RFE_WagonWattDays", "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
                 "PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append", "PRF.AutoMachineTool.SupplyPower.BreakDownLine_End",
                 "PRF.ThornyAuthor", "ProjectRimFactoryModName", "PRFViewOrdo", "PRF_UTD_ModExtension_Skills_Base",
                 "PRF_UTD_DefModExtension_DroneStation_UnlimitedRange",
@@ -99,7 +99,7 @@ public sealed class LocalizationCompletenessTests
                 "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRFDroneName", "PRF_Magenta",
                 "PRF_ModifyProduct_Percent", "RFE.Quantum.Item", "RFE.Quantum.Total", "RFE.Slaughter.Total", "RFE_DisplayCoral",
                 "RFE_DisplayPixels", "RFE_DroneControl_Title", "RFE_OutputNormal", "RFE_Stock_Material",
-                "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial"
+                "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial", "RFE_WagonSumAll"
             ];
             string[] localizedCognates = language switch
             {
@@ -140,7 +140,7 @@ public sealed class LocalizationCompletenessTests
                 [
                     "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRF_ChangeColorGizmo",
                     "PRF_Magenta", "RFE.Quantum.Total", "RFE.Slaughter.Total", "RFE_DisplayCoral", "RFE_DroneControl_Title",
-                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial",
+                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial", "RFE_WagonSumAll",
                     "PRF.AutoMachineTool.SupplyPower.TabName", "RFE_OutputNormal"
                 ],
                 _ => []

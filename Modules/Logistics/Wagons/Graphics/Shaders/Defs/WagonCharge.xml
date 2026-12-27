@@ -1,0 +1,19 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_WagonCharge</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_WagonCharge.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_WagonCharge.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>false</depthWrite>
+      <!-- After the darkness of the night, and under the wagon because of its depth. -->
+      <renderQueue>3150</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_WagonCharge</defName>
+    <shaderPath>Map/RFE_WagonCharge</shaderPath>
+  </ShaderTypeDef>
+</Defs>

@@ -53,7 +53,7 @@ public sealed partial class MachineTests
             store?.parent.Destroy();
         }
         float cost = 10 - left[0], gained = left[1] - left[0];
-        Record(gained > cost * .5f && gained < cost * 1.2f, $"Along a wire: the trip is mostly paid back ({gained:F2} of {cost:F2})");
+        Record(gained > cost * 3 && gained < 6, $"Along a wire: the wagon gains more than the trip costs ({gained:F2} of {cost:F2})");
         Record(Math.Abs(stored[1] - gained * 50) < 3, $"Along a wire: the colony pays for it ({stored[1]:F1} Wd for {gained * 50:F1})");
     }
 

@@ -14,17 +14,19 @@ The basic wagon runs on chemfuel. Couriers and caravans also have a battery. Eac
 
 ## The wagon window
 
-Select a wagon and choose **Wagon window**. The strip of pictures at the top switches between all wagons on the map, so you do not have to look for them. The first tile, **Fleet**, shows them in one table and turns automatic dispatch on or off for all of them.
+Select a wagon and choose **Wagon window**, or click the concrete mixer in the bottom bar. The number beside the mixer is the number of your wagons on the map. The button appears with the first wagon. You can give it a key in the keyboard settings of the game.
 
-Below the strip is the chosen wagon. **Upgrades** shows its modules, and **Settings** shows its supplies, storages, power, trips and drones. Click a card to open it on the right. The bar at the bottom holds the queue of upgrades. Drag the turntable to turn the wagon.
+The strip of pictures at the top switches between the wagons. **All wagons** shows them in one list and on a small map of the colony.
+
+Below the strip is the chosen wagon. The **Upgrades** tab shows its modules. The numbered cells on a card are its levels, and the line below the cards counts the levels that are installed, queued and left. The **Settings** tab shows supplies, storages, trips and drones. Drag the turntable to turn the wagon.
 
 Every wagon has a name and a number. Click the pencil next to the name to change it.
 
 ## Battery
 
-Couriers and caravans have a built-in battery. It needs no upgrade and holds as much energy as a full tank of chemfuel.
+Couriers and caravans have a built-in battery. It needs no upgrade and holds 1000 Wd, as much energy as a full tank of chemfuel. The **Battery** upgrade raises this to 1500, 2250 and 3000 Wd.
 
-Park the wagon within six cells of a power conduit. It connects by itself, like any other device, and draws up to 2000 W until the battery is full. An empty battery takes half a day and 1000 Wd.
+Park the wagon within six cells of a power conduit. It connects by itself, like any other device, and draws up to 10,000 W until the battery is full. An empty battery takes 1000 Wd and is full in about 2.5 hours of game time. Light on the conduit shows which one feeds the wagon.
 
 The battery also charges on the move, with the same power, wherever the route passes within six cells of a conduit. Conduits along the usual roads give a wagon power for the whole trip.
 
@@ -32,11 +34,13 @@ The **Power link** upgrade charges the battery from the power grid of linked sto
 
 Trips, wireless deliveries and drones use the battery first. Chemfuel is the reserve for places without power. When the batteries of the colony fall to 20%, the wagon takes only power that nothing else needs.
 
-The inspect panel shows the charge. **Power** in the settings of the wagon also names the source that charges it now.
+A parked wagon keeps the last 20% of its battery for driving. Deliveries and drones wait until the charge is higher. If you send a wagon further than its energy allows, it keeps the order, charges, and leaves when it has enough. Its window says what it waits for.
+
+The inspect panel shows the charge. The wagon window also names the source that charges it now.
 
 ## Load materials
 
-Open **Supplies**. **Auto-fill free slots** watches blueprints and frames inside the delivery radius and orders the missing materials. Choose **Add a material** to keep a material always on board, and set when to refill it and up to which amount. It stays on board even when no project needs it.
+Open **Materials** on the **Settings** tab. **Also bring what nearby sites need** watches blueprints and frames inside the delivery radius and orders the missing materials. Choose **Add a material** to keep a material always on board, and set when to refill it and up to which amount. It stays on board even when no project needs it.
 
 ## Automatic trips
 
@@ -48,7 +52,7 @@ The wagon waits when a colonist or drone still uses its cargo. All drones return
 
 1. Open **Storages** and link a powered digital or [archival](../../Storage/PRF_ColdStorageUnit_I.md) storage unit.
 2. If you link several units, put them in order. The wagon asks them from top to bottom.
-3. Set **Leave in storage** to keep a reserve there.
+3. Set **Leave there** to keep a reserve there.
 4. Turn on **Wireless delivery**.
 
 An archival storage unit only supplies. A wagon with a two-way gateway returns extra cargo to digital storage, never to an archive.
@@ -72,5 +76,6 @@ Open **Upgrades** and queue a module. Keep the wagon parked. Haulers bring compo
 | Drone bay | Construction drones on board |
 | Network refueling | Chemfuel from linked storage |
 | Power link | Battery power from the grid of linked storage |
+| Battery | More energy for trips without power nearby |
 
 The available modules and their maximum levels depend on the chassis. Every module improves independently.

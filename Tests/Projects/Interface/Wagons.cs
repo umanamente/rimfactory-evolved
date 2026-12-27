@@ -73,6 +73,10 @@ public sealed partial class InterfaceProbe
         Messages.Clear();
         CameraJumper.TryJump(courier);
         Find.CameraDriver.SetRootPosAndSize(P(17, -7).ToVector3Shifted(), 13);
+        yield return 8;
+        // The light on the conduits, for two parked wagons and one that drives past.
+        Shot("wagon-glow", new Rect(0, 0, UI.screenWidth, UI.screenHeight));
+        yield return 5;
         Select(courier);
         yield return 8;
         // The button in the bottom bar, for a player who does not see a wagon.

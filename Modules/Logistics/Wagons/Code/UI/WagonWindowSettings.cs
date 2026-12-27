@@ -214,7 +214,7 @@ internal sealed partial class WagonWindow
         if (text != search) { search = text; paneScroll = default; }
         materials ??= DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.category == ThingCategory.Item && d.stackLimit > 0 && d.EverStorable(false)
             && (d.IsStuff || d.thingCategories?.Any(c => c.defName is "ResourcesRaw" or "Manufactured" or "StoneBlocks" or "Components") == true
-            || d.defName.StartsWith("PRF_"))).OrderBy(d => d.label).ToArray();
+            || d.defName.StartsWith("PRF_", StringComparison.Ordinal))).OrderBy(d => d.label).ToArray();
         Scroll(new Rect(area.x, area.y + 44, area.width, area.height - 44), () =>
         {
             foreach (var def in materials)

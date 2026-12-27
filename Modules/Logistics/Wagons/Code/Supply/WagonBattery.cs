@@ -14,6 +14,32 @@ public sealed partial class Wagon
     internal bool HasEnergy => Charge > 0 || Tank.HasFuel;
     // The linked storage whose grid gave power at the last check.
     internal Building PowerSource;
+    internal readonly WagonGlow Glow = new();
+    private IntVec3 wireNearby, wireSeenFrom;
+    /// <summary>The nearest conduit of the net that charges the parked wagon. The game itself connects to any conduit in reach.</summary>
+    internal IntVec3 WireNearby
+    {
+        get
+        {
+            if (!OnWire) return IntVec3.Invalid;
+            var net = Socket.PowerNet;
+            var grid = Map.powerNetGrid;
+            if (wireSeenFrom == Position && wireNearby.InBounds(Map) && grid.TransmittedPowerNetAt(wireNearby) == net) return wireNearby;
+            var centre = DrawPos;
+            float least = float.MaxValue;
+            wireSeenFrom = Position;
+            wireNearby = Socket.connectParent?.parent.Position ?? IntVec3.Invalid;
+            foreach (var cell in CellRect.CenteredOn(Position, WagonWires.Reach).ClipInsideMap(Map))
+            {
+                if (grid.TransmittedPowerNetAt(cell) != net) continue;
+                float distance = (cell.ToVector3Shifted() - centre).MagnitudeHorizontalSquared();
+                if (distance >= least) continue;
+                least = distance;
+                wireNearby = cell;
+            }
+            return wireNearby;
+        }
+    }
     internal CompPowerTrader Socket => GetComp<CompPowerTrader>();
     internal bool OnWire => Spawned && Socket is { PowerOn: true, PowerNet: not null, PowerOutput: < 0 };
     internal bool Charging => OnWire || PowerSource != null;

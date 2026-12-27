@@ -19,10 +19,10 @@
   <RFE_WagonNoRoad>Kein freier Weg oder Parkplatz</RFE_WagonNoRoad>
   <RFE_WagonFitting>Modul wird eingebaut</RFE_WagonFitting>
   <RFE_WagonServiceSpace>Mache eine Nachbarzelle für den Einbau frei</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>Auffüllen</RFE_WagonEnabled>
+  <RFE_WagonEnabled>Vorrat im Wagen auffüllen</RFE_WagonEnabled>
   <RFE_WagonAutomatic>Automatische Auswahl</RFE_WagonAutomatic>
-  <RFE_WagonPlans>Baupläne</RFE_WagonPlans>
-  <RFE_WagonFrames>Rahmen</RFE_WagonFrames>
+  <RFE_WagonPlans>Baupläne beliefern</RFE_WagonPlans>
+  <RFE_WagonFrames>Begonnene Bauten beliefern</RFE_WagonFrames>
   <RFE_WagonSearch>Suchen</RFE_WagonSearch>
   <RFE_WagonAllow>Erlauben</RFE_WagonAllow>
   <RFE_WagonPolicy0>Wege sparen</RFE_WagonPolicy0>
@@ -73,7 +73,7 @@
   <RFE_WagonDirectionSend>Senden</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Beides</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>Versand begrenzen</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>Baudrohnen-Hangar</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Drohnen-Hangar</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Drohnen</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Baudrohnen</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>Setze die Drohnen ein, um nahe Baustellen von diesem Wagen aus zu versorgen. Bei einem Fahrbefehl schließen die Drohnen ihre Lieferungen ab und kehren vor der Abfahrt zurück.</RFE_WagonDronesHelp>
@@ -87,16 +87,12 @@
   <RFE_WagonDroneModuleNeeded>Lade ein nicht reserviertes Drohnenmodul auf die Ladefläche, um eine verlorene Drohne zu ersetzen.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>Netzwerkbetankung</RFE_WagonModuleNetworkRefuel>
   <RFE_WagonSupplyOnly>Das Archivlager liefert nur. Es nimmt nichts zurück.</RFE_WagonSupplyOnly>
-  <RFE_WagonWindow>Bauwagen</RFE_WagonWindow>
   <RFE_WagonOpen>Wagenfenster</RFE_WagonOpen>
   <RFE_WagonOpenDesc>Module, Ladung, Lager und Strom dieses Wagens sowie eine Tabelle aller Wagen auf der Karte.</RFE_WagonOpenDesc>
-  <RFE_WagonFleet>Fuhrpark</RFE_WagonFleet>
-  <RFE_WagonFleetAll>Alle Wagen: {0}</RFE_WagonFleetAll>
-  <RFE_WagonFleetSummary>Wagen: {0} · geparkt: {1} · Module in Warteschlangen: {2}</RFE_WagonFleetSummary>
+  <RFE_WagonFleet>Alle Wagen</RFE_WagonFleet>
   <RFE_WagonName1>Wagen {0}</RFE_WagonName1>
   <RFE_WagonName2>Kurier {0}</RFE_WagonName2>
   <RFE_WagonName3>Karawane {0}</RFE_WagonName3>
-  <RFE_WagonState>Zustand</RFE_WagonState>
   <RFE_WagonStateDriving>Fährt</RFE_WagonStateDriving>
   <RFE_WagonStateDrivingCharging>Fährt, lädt</RFE_WagonStateDrivingCharging>
   <RFE_WagonStateCutting>Fällt einen Baum</RFE_WagonStateCutting>
@@ -115,14 +111,7 @@
   <RFE_WagonSettingsTab>Einstellungen</RFE_WagonSettingsTab>
   <RFE_WagonLevelOf>Stufe {0} von {1}</RFE_WagonLevelOf>
   <RFE_WagonInQueue>{0} in der Warteschlange</RFE_WagonInQueue>
-  <RFE_WagonNow>Jetzt</RFE_WagonNow>
-  <RFE_WagonAfterQueue>Nach der Warteschlange</RFE_WagonAfterQueue>
-  <RFE_WagonLevel>Stufe {0}</RFE_WagonLevel>
-  <RFE_WagonCost>Kosten</RFE_WagonCost>
-  <RFE_WagonAllInStorage>Alles im Lager</RFE_WagonAllInStorage>
-  <RFE_WagonNotEnough>Fehlende Materialien: {0}</RFE_WagonNotEnough>
   <RFE_WagonHave>{0} im Lager, {1} benötigt</RFE_WagonHave>
-  <RFE_WagonAddToQueue>In die Warteschlange: {0}</RFE_WagonAddToQueue>
   <RFE_WagonLastQueued>Die letzte Stufe ist schon in der Warteschlange.</RFE_WagonLastQueued>
   <RFE_WagonAllInstalled>Alle Stufen sind eingebaut.</RFE_WagonAllInstalled>
   <RFE_WagonNeedsResearch>Forschung nötig: {0}</RFE_WagonNeedsResearch>
@@ -157,35 +146,22 @@
   <RFE_WagonDronesAt>{0} Drohnen, Radius {1}</RFE_WagonDronesAt>
   <RFE_WagonModulePowerLink>Stromverbindung</RFE_WagonModulePowerLink>
   <RFE_WagonQueue>Warteschlange: {0}</RFE_WagonQueue>
-  <RFE_WagonQueueEmpty>Leer. Wähle ein Modul, um es hier hinzuzufügen.</RFE_WagonQueueEmpty>
   <RFE_WagonQueueParked>Der Wagen bleibt stehen, bis alles eingebaut ist.</RFE_WagonQueueParked>
   <RFE_WagonQueueDriving>Der Einbau beginnt, sobald der Wagen parkt.</RFE_WagonQueueDriving>
-  <RFE_WagonWaits>Wartet in der Warteschlange</RFE_WagonWaits>
-  <RFE_WagonQueued>{0} wartend</RFE_WagonQueued>
   <RFE_WagonRemove>Entfernen</RFE_WagonRemove>
-  <RFE_WagonAutoAll>Automatische Fahrt für alle</RFE_WagonAutoAll>
-  <RFE_WagonTurnOn>Einschalten</RFE_WagonTurnOn>
-  <RFE_WagonTurnOff>Ausschalten</RFE_WagonTurnOff>
-  <RFE_WagonCargoColumn>Ladung</RFE_WagonCargoColumn>
   <RFE_WagonDriveAuto>Automatisch</RFE_WagonDriveAuto>
-  <RFE_WagonDriveManual>Auf Befehl</RFE_WagonDriveManual>
   <RFE_WagonStorages>Lager</RFE_WagonStorages>
   <RFE_WagonPower>Strom</RFE_WagonPower>
   <RFE_WagonDriving>Fahren</RFE_WagonDriving>
-  <RFE_WagonMaterialsCount>Materialien: {0}</RFE_WagonMaterialsCount>
-  <RFE_WagonLinkedOf>{0} von {1} verbunden</RFE_WagonLinkedOf>
   <RFE_WagonCharging>Lädt</RFE_WagonCharging>
   <RFE_WagonNotCharging>Lädt nicht</RFE_WagonNotCharging>
   <RFE_WagonEmpty>Batterie ist leer</RFE_WagonEmpty>
-  <RFE_WagonNoDroneBay>Kein Drohnenhangar</RFE_WagonNoDroneBay>
   <RFE_WagonDronesReady>Bereit: {0}</RFE_WagonDronesReady>
-  <RFE_WagonSlotsUsed>Belegte Ladeplätze: {0} von {1}</RFE_WagonSlotsUsed>
   <RFE_WagonOnBoard>Immer an Bord</RFE_WagonOnBoard>
   <RFE_WagonRefillBelow>Auffüllen unter</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Auffüllen bis</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>Kein freier Platz dafür</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Material hinzufügen</RFE_WagonAddMaterial>
-  <RFE_WagonNearbyNone>Keine Baustelle in der Nähe braucht gerade Material.</RFE_WagonNearbyNone>
   <RFE_WagonAlwaysCarry>Immer mitführen</RFE_WagonAlwaysCarry>
   <RFE_WagonNeverCarry>Nie mitführen</RFE_WagonNeverCarry>
   <RFE_WagonNeverCarried>Wird nie mitgeführt</RFE_WagonNeverCarried>
@@ -194,32 +170,53 @@
   <RFE_WagonMore>Weitere Einstellungen</RFE_WagonMore>
   <RFE_WagonChooseSites>Auswahl der Baustellen</RFE_WagonChooseSites>
   <RFE_WagonHaulPriority>Priorität für Träger</RFE_WagonHaulPriority>
-  <RFE_WagonAskOrder>Der Wagen fragt sie von oben nach unten ab.</RFE_WagonAskOrder>
+  <RFE_WagonAskOrder>Abfrage in dieser Reihenfolge</RFE_WagonAskOrder>
   <RFE_WagonMaterials>Materialien</RFE_WagonMaterials>
-  <RFE_WagonNotUsed>Nicht genutzt</RFE_WagonNotUsed>
-  <RFE_WagonLeaveInStorage>Im Lager lassen</RFE_WagonLeaveInStorage>
+  <RFE_WagonLeaveInStorage>Dort lassen</RFE_WagonLeaveInStorage>
   <RFE_WagonUnlink>Trennen</RFE_WagonUnlink>
-  <RFE_WagonOtherStorages>Andere Lager</RFE_WagonOtherStorages>
   <RFE_WagonLinksFull>Alle Verbindungen sind belegt. Das Modul „Steuerung“ schafft weitere.</RFE_WagonLinksFull>
   <RFE_WagonNeedsUpgrade>Benötigt: {0}</RFE_WagonNeedsUpgrade>
   <RFE_WagonPowerFull>Die Batterie ist voll</RFE_WagonPowerFull>
   <RFE_WagonPowerIn>Lädt, voll in {0}</RFE_WagonPowerIn>
   <RFE_WagonOnBattery>Mit Batterie</RFE_WagonOnBattery>
   <RFE_WagonOnChemfuel>Mit Sprit</RFE_WagonOnChemfuel>
-  <RFE_WagonChargesFrom>Lädt von</RFE_WagonChargesFrom>
   <RFE_WagonConduits>Leitungen im Umkreis von {0} Zellen</RFE_WagonConduits>
   <RFE_WagonInUse>In Betrieb</RFE_WagonInUse>
   <RFE_WagonReady>Bereit</RFE_WagonReady>
   <RFE_WagonOutOfReach>Nicht in Reichweite</RFE_WagonOutOfReach>
   <RFE_WagonLinkedStorages>Verbundene Lager</RFE_WagonLinkedStorages>
-  <RFE_WagonChooseStorages>Lager auswählen</RFE_WagonChooseStorages>
   <RFE_WagonBatteryFirst>Zuerst wird die Batterie verbraucht. Der Sprit ist die Reserve.</RFE_WagonBatteryFirst>
   <RFE_WagonGoesItself>Fährt selbst zu Baustellen</RFE_WagonGoesItself>
   <RFE_WagonStaysPut>Bleibt stehen, bis du ihn bewegst</RFE_WagonStaysPut>
   <RFE_WagonCutTrees>Bäume auf dem Weg fällen</RFE_WagonCutTrees>
-  <RFE_WagonDronesWork>Drohnen bringen Material vom Wagen zu nahen Baustellen.</RFE_WagonDronesWork>
-  <RFE_WagonSeeUpgrade>Modul ansehen</RFE_WagonSeeUpgrade>
-  <RFE_WagonDronesFlying>Im Flug</RFE_WagonDronesFlying>
   <RFE_WagonDronesLost>Verloren</RFE_WagonDronesLost>
   <RFE_WagonFuelName>Sprit</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>Aufrüsten</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>Module in der Warteschlange</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>Zu Baustellen fahren</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>Nur was nahe Baustellen brauchen</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>Nichts verbunden</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>Nach oben</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>Auch bringen, was nahe Baustellen brauchen</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>Lager verbinden</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>Auswählen</RFE_WagonChoose>
+  <RFE_WagonRelease>Freigeben</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>Eingebaut: {0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>In der Warteschlange: {0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>Noch möglich: {0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>Gesamt: {0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>Lädt, Lieferungen warten</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>Batterie schwach, Lieferungen warten</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>Batterie</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>Batteriekapazität</RFE_WagonWhatBattery>
+  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonStateChargingTrip>Lädt für die Fahrt</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>Zu weit</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>Eine volle Batterie und ein voller Tank reichen für diese Fahrt nicht aus</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>Fährt bei {0} Ladung los. Jetzt sind es {1}.</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>Die Energie reicht für die Fahrt nicht aus. Bringt Sprit oder baut eine Stromleitung daneben.</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>Der Sprit reicht für die Fahrt nicht aus. Der Wagen fährt los, sobald Kolonisten ihn auftanken.</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>Lieferungen und Drohnen warten, bis die Batterie über {0} liegt. Der Rest ist zum Fahren da.</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0} fährt los, sobald genug Energie da ist.</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0} kann nicht losfahren. {1}.</RFE_WagonCannotLeave>
 </LanguageData>
