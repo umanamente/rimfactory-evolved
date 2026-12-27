@@ -10,6 +10,7 @@ Du kannst ein Problem jetzt direkt im Spiel melden, ganz ohne Konto. Geerntete P
 ### Das Wichtigste
 
 **Berichte aus dem Spiel**\
+![Berichte aus dem Spiel](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Wenn eine Maschine nicht richtig funktioniert, klicke auf das kleine Käfersymbol in ihrem Infofenster oder nutze „Problem melden“ in den Mod-Einstellungen. Du brauchst kein Konto, und Antworten des Entwicklers siehst du im Hauptmenü. Der Bericht enthält das Spielprotokoll und die Modliste, in einer Kolonie auch ein Bildschirmfoto, das du abwählen kannst. [Weiterlesen](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Außerdem neu
@@ -18,13 +19,15 @@ Wenn eine Maschine nicht richtig funktioniert, klicke auf das kleine Käfersymbo
 
 ### Behoben
 
-- **Nano-Kultivatoren, Schnecken- und Impulsbohrer**, Schurautomaten, Melkautomaten und Tierprodukt-Sammler legen ihre Erzeugnisse jetzt auf das Förderband an ihrem Ausgabefeld. Bisher landeten die Erzeugnisse unter dem Band.
+- **Nano-Kultivatoren, Schnecken- und Impulsbohrer**, Schurautomaten, Melkautomaten und Tierprodukt-Sammler legen ihre Erzeugnisse jetzt auf das Förderband an ihrem Ausgabefeld. Bisher landeten die Erzeugnisse unter dem Band.\
+  ![Nano-Kultivatoren, Schnecken- und Impulsbohrer](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Drohnen-Kultivatoren** bepflanzen große kahle Anbauflächen schneller. Während die Station die Fläche nach reifen Pflanzen absucht, säen die Drohnen jetzt schon auf den leeren Feldern, die sie kennen.
 
 - **Lagereinheiten** stellen ihren Inhalt nicht mehr in einer langen Reihe von Stapeln quer über die Karte dar, wenn du mit der 3D-Mod IsoRim spielst.
 
-- **Ausgabefelder** von ausgewählten Maschinen bleiben jetzt auch dann sichtbar, wenn ein Förderband darauf liegt. Bisher verdeckte das Band die Markierung.
+- **Ausgabefelder** von ausgewählten Maschinen bleiben jetzt auch dann sichtbar, wenn ein Förderband darauf liegt. Bisher verdeckte das Band die Markierung.\
+  ![Ausgabefelder](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Der atomare Rekonstruktor** aus der Erweiterung Insanity findet Gegenstände jetzt auch, wenn du in der Suche Großbuchstaben eingibst.
 

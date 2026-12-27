@@ -10,6 +10,7 @@ Problem możesz zgłosić bezpośrednio w grze, bez zakładania konta. Zebrane p
 ### Najważniejsze
 
 **Zgłoszenia z poziomu gry**\
+![Zgłoszenia z poziomu gry](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Gdy maszyna nie działa tak, jak powinna, kliknij małą ikonę robaka w jej panelu albo użyj przycisku „Report a problem” w ustawieniach moda. Nie potrzebujesz konta, a odpowiedzi twórcy zobaczysz w menu głównym. Zgłoszenie zawiera log gry i listę modów, a w kolonii także zrzut ekranu (możesz go wyłączyć). [Czytaj więcej](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Inne nowości
@@ -18,13 +19,15 @@ Gdy maszyna nie działa tak, jak powinna, kliknij małą ikonę robaka w jej pan
 
 ### Poprawki
 
-- **Nanokultywatory, wiertła ślimakowe i impulsowe**, stacje strzyżenia i dojenia oraz zbieracze produktów zwierzęcych odkładają teraz produkty na taśmociąg przy swoim wyjściu. Wcześniej wszystko lądowało pod taśmociągiem.
+- **Nanokultywatory, wiertła ślimakowe i impulsowe**, stacje strzyżenia i dojenia oraz zbieracze produktów zwierzęcych odkładają teraz produkty na taśmociąg przy swoim wyjściu. Wcześniej wszystko lądowało pod taśmociągiem.\
+  ![Nanokultywatory, wiertła ślimakowe i impulsowe](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Kultywatory z dronami** szybciej obsiewają duże puste pola. Drony obsiewają teraz wolne kratki, o których już wiedzą, a stacja w tym czasie sprawdza, czy na polu są dojrzałe plony.
 
 - **Magazyny** nie pokazują już swojej zawartości jako długiego rzędu stosów ciągnącego się przez mapę, gdy grasz z modem 3D IsoRim.
 
-- **Kratki wyjściowe** zaznaczonych maszyn są widoczne także wtedy, gdy leży na nich taśmociąg. Wcześniej taśmociąg zasłaniał znacznik.
+- **Kratki wyjściowe** zaznaczonych maszyn są widoczne także wtedy, gdy leży na nich taśmociąg. Wcześniej taśmociąg zasłaniał znacznik.\
+  ![Kratki wyjściowe](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Rekonstruktor atomowy** z dodatku Insanity znajduje przedmioty także wtedy, gdy wpisujesz w wyszukiwarce wielkie litery.
 

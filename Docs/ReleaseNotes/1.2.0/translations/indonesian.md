@@ -10,6 +10,7 @@ Kamu bisa melaporkan masalah langsung dari dalam game, tanpa akun. Hasil panen, 
 ### Sorotan
 
 **Laporan dari dalam game**\
+![Laporan dari dalam game](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Kalau ada mesin yang tidak bekerja semestinya, klik ikon serangga kecil di panelnya, atau pakai “Report a problem” di pengaturan mod. Kamu tidak perlu akun, dan jawaban dari developer muncul di menu utama. Laporannya berisi log game, daftar mod, dan, kalau kamu sedang memainkan koloni, screenshot yang bisa dimatikan. [Selengkapnya](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Hal baru lainnya
@@ -18,13 +19,15 @@ Kalau ada mesin yang tidak bekerja semestinya, klik ikon serangga kecil di panel
 
 ### Perbaikan
 
-- **Mesin tani nano (nano cultivator), bor ulir, bor pulsa**, mesin cukur bulu, mesin perah susu, dan mesin panen ternak sekarang menaruh hasilnya di atas konveyor di petak output. Sebelumnya, hasilnya malah berada di bawah konveyor.
+- **Mesin tani nano (nano cultivator), bor ulir, bor pulsa**, mesin cukur bulu, mesin perah susu, dan mesin panen ternak sekarang menaruh hasilnya di atas konveyor di petak output. Sebelumnya, hasilnya malah berada di bawah konveyor.\
+  ![Mesin tani nano (nano cultivator), bor ulir, bor pulsa](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Stasiun drone tani (drone cultivator)** lebih cepat menanami ladang luas yang masih kosong. Selagi stasiun memeriksa ladang untuk mencari tanaman siap panen, drone sekarang sudah menanami petak kosong yang diketahuinya.
 
 - **Gudang digital** tidak lagi menampilkan isinya sebagai deretan tumpukan barang yang memanjang di peta saat kamu bermain dengan mod 3D IsoRim.
 
-- **Petak output** dari mesin yang dipilih tetap terlihat walaupun ada konveyor di atasnya. Dulu penandanya tertutup konveyor.
+- **Petak output** dari mesin yang dipilih tetap terlihat walaupun ada konveyor di atasnya. Dulu penandanya tertutup konveyor.\
+  ![Petak output](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Rekonstruktor atom (atomic reconstructor)** dari add-on Insanity sekarang bisa menemukan item walaupun kamu mengetik huruf besar di kolom pencariannya.
 

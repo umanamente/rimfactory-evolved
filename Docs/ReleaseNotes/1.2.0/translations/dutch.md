@@ -10,6 +10,7 @@ Je kunt een probleem nu melden vanuit het spel, zonder account. Geoogste gewasse
 ### Uitgelicht
 
 **Meldingen vanuit het spel**\
+![Meldingen vanuit het spel](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Werkt een machine niet zoals het hoort? Klik dan op het kleine bugicoontje in het infovenster van de machine, of gebruik "Report a problem" in de modinstellingen. Je hebt geen account nodig en antwoorden van de ontwikkelaar verschijnen in het hoofdmenu. Met de melding gaan het logboek van het spel en de modlijst mee. In een kolonie komt daar een schermafbeelding bij, die je kunt uitzetten. [Lees meer](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Ook nieuw
@@ -18,13 +19,15 @@ Werkt een machine niet zoals het hoort? Klik dan op het kleine bugicoontje in he
 
 ### Opgelost
 
-- **Nanocultivators, avegaarboren en pulsboren**, scheerstations, melkstations en dierproductenverzamelaars leggen hun producten nu op de band bij hun uitvoer. Eerder kwamen de producten onder de band terecht.
+- **Nanocultivators, avegaarboren en pulsboren**, scheerstations, melkstations en dierproductenverzamelaars leggen hun producten nu op de band bij hun uitvoer. Eerder kwamen de producten onder de band terecht.\
+  ![Nanocultivators, avegaarboren en pulsboren](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Dronecultivators** zaaien grote, kale velden sneller in. Terwijl het station het veld op rijpe gewassen controleert, gaan de drones nu alvast aan de slag met de lege vakjes die ze kennen.
 
 - **Opslageenheden** tonen hun inhoud niet meer als een lange rij stapels dwars over de kaart als je met de 3D-mod IsoRim speelt.
 
-- **Uitvoervakjes** van geselecteerde machines blijven zichtbaar als er een band op ligt. Eerder verdween de markering onder de band.
+- **Uitvoervakjes** van geselecteerde machines blijven zichtbaar als er een band op ligt. Eerder verdween de markering onder de band.\
+  ![Uitvoervakjes](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **De atoomreconstructor** van de add-on Insanity vindt voorwerpen nu ook als je hoofdletters typt in het zoekveld.
 

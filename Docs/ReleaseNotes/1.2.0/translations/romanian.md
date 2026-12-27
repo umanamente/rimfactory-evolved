@@ -10,6 +10,7 @@ Poți raporta o problemă direct din joc, fără cont. Recolta, bolovanii de pia
 ### Noutăți principale
 
 **Rapoarte din joc**\
+![Rapoarte din joc](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Când o mașină nu funcționează cum trebuie, dă clic pe iconița mică cu gândac din panoul ei sau folosește „Report a problem” din setările modului. Nu ai nevoie de cont, iar răspunsurile dezvoltatorului apar în meniul principal. Raportul include jurnalul jocului, lista de moduri și, dacă ești într-o colonie, o captură de ecran la care poți renunța. [Citește mai mult](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Alte noutăți
@@ -18,13 +19,15 @@ Când o mașină nu funcționează cum trebuie, dă clic pe iconița mică cu g�
 
 ### Remedieri
 
-- **Nanocultivatoarele, forezele cu melc și cele cu impulsuri**, stațiile de tuns, stațiile de muls și colectoarele de produse animale pun produsele pe banda de la ieșire. Înainte, acestea ajungeau sub bandă.
+- **Nanocultivatoarele, forezele cu melc și cele cu impulsuri**, stațiile de tuns, stațiile de muls și colectoarele de produse animale pun produsele pe banda de la ieșire. Înainte, acestea ajungeau sub bandă.\
+  ![Nanocultivatoarele, forezele cu melc și cele cu impulsuri](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Cultivatoarele cu drone** umplu mai repede câmpurile mari pe care nu crește încă nimic. Dronele seamănă acum celulele goale pe care le știu deja, în timp ce stația caută culturi coapte pe câmp.
 
 - **Depozitele** nu își mai arată conținutul ca un șir lung de stive întins pe hartă când joci cu modul 3D IsoRim.
 
-- **Celulele de ieșire** ale mașinilor selectate rămân vizibile și când peste ele trece o bandă. Până acum, banda acoperea marcajul.
+- **Celulele de ieșire** ale mașinilor selectate rămân vizibile și când peste ele trece o bandă. Până acum, banda acoperea marcajul.\
+  ![Celulele de ieșire](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Reconstructorul atomic** din add-onul Insanity găsește obiectele și când scrii cu majuscule în căutare.
 

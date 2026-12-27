@@ -3,8 +3,10 @@ import re
 
 # The program cannot send translations to Steam, so the first line of every change note leads to them. The site opens the version after the #.
 LANGUAGES = "[url=https://umanamente.github.io/rfe/releases/#{version}]Deutsch · Français · Español · Português · Русский · 简体中文 · 日本語 · 한국어 · and 21 more languages[/url]"
-# GitHub and the website show these parts, Steam does not.
+# Steam shows a picture in its full size, so it gets only the small ones that were made for the notes. GitHub and the website show all.
+SMALL = re.compile(r"!\[[^\]]*\]\((https://umanamente\.github\.io/rfe/releases/[^)\s]+\.(?:jpg|png))\)")
 PICTURE = re.compile(r"!\[[^\]]*\]\(https://[^)]+\)\n?")
+# GitHub and the website show these parts, Steam does not.
 LEGEND = "*The notes with a line on the left are for developers.*"
 INTERNAL = "### Only for developers"
 # The first line of a translation: the fingerprint of the English text and the word for a warning, which GitHub shows itself.
@@ -18,7 +20,7 @@ def steam_text(markdown):
     text = text[stamp.end() if stamp else 0:].split("\n" + INTERNAL)[0].replace(LEGEND, "")
     text = text.replace("> [!WARNING]\n> ", f"**{stamp['warning'] if stamp else 'Warning'}**\n")
     text = re.sub(r"(?m)^ *> .*$", "", text).replace("\\\n", "\n")  # The backslash keeps a line break on GitHub.
-    text = PICTURE.sub("", text)
+    text = PICTURE.sub("", SMALL.sub(r"[img]\1[/img]", text))
     result, in_list = [], False
     for block in re.split(r"\n\s*\n", text.strip()):
         item = block.startswith("- ")

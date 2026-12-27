@@ -65,7 +65,8 @@ def markdown(notes, words={}):
                 lines.append(f"**{name}**\\\n{picture}{entry['text']}{linked(entry, words)}{note(entry)}")
             else:
                 name = entry["name"]
-                lines.append(f"- {f'**{name}**' if name else ''}{entry['text'][len(name):]}{linked(entry, words)}{note(entry, '  ')}")
+                picture = f"\\\n  ![{name}]({SITE}{entry['picture']})" if entry["picture"] else ""
+                lines.append(f"- {f'**{name}**' if name else ''}{entry['text'][len(name):]}{linked(entry, words)}{picture}{note(entry, '  ')}")
         if lines:
             parts.append(f"### {words.get(part, heading)}\n\n" + "\n\n".join(lines))
     if notes["internal"]:
@@ -100,7 +101,7 @@ def parse(text):
                 raise ValueError(f"line {number}: a note for developers must stand below an entry")
             place = notes[part][-1], "developers"
             place[0]["developers"] += " " + line[1:].strip()
-        elif part == "highlights" and notes[part] and (picture := re.fullmatch(r"!\[[^\]]*\]\(" + re.escape(SITE) + r"([^)\s]+)\)\\?", line)):
+        elif part in HEADINGS and notes[part] and (picture := re.fullmatch(r"!\[[^\]]*\]\(" + re.escape(SITE) + r"([^)\s]+)\)\\?", line)):
             notes[part][-1]["picture"] = picture[1]
         elif part == "highlights" and (name := re.fullmatch(r"\*\*([^*]+)\*\*\\?", line)):
             place = add(part, name[1])
@@ -117,7 +118,7 @@ def parse(text):
     link = r"\[[^\]]+\]\(" + re.escape(SITE) + r"([\w/-]+)/\)"
     links = re.compile(rf" {link}(?: · {link})*$")
     for entry in entries(notes) + notes["internal"]:
-        entry["text"] = entry["text"].strip()
+        entry["text"] = entry["text"].strip().removesuffix("\\")  # The line break before a picture.
         field = "text" if entry in notes["internal"] else "developers"
         if found := re.search(r"(?:^| )([0-9a-f]{7,40}(?:, [0-9a-f]{7,40})*)$", entry[field]):
             entry["sources"], entry[field] = found[1].split(", "), entry[field][:found.start()]

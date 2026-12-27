@@ -10,6 +10,7 @@ Puoi segnalare un problema direttamente dal gioco, senza bisogno di un account. 
 ### In primo piano
 
 **Segnalazioni dal gioco**\
+![Segnalazioni dal gioco](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Se una macchina non funziona come dovrebbe, fai clic sulla piccola icona a forma di insetto nel suo pannello oppure usa «Segnala un problema» nelle impostazioni della mod. Non serve un account e le risposte dello sviluppatore compaiono nel menu principale. La segnalazione contiene il registro di gioco, l’elenco delle mod e, se sei in una colonia, uno screenshot che puoi scegliere di non allegare. [Leggi tutto](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Altre novità
@@ -18,13 +19,15 @@ Se una macchina non funziona come dovrebbe, fai clic sulla piccola icona a forma
 
 ### Correzioni
 
-- **Nanocoltivatori, trivelle a coclea e a impulsi**, tosatrici, mungitrici e raccoglitori animali mettono i prodotti sopra il nastro all’uscita. Prima i prodotti finivano sotto.
+- **Nanocoltivatori, trivelle a coclea e a impulsi**, tosatrici, mungitrici e raccoglitori animali mettono i prodotti sopra il nastro all’uscita. Prima i prodotti finivano sotto.\
+  ![Nanocoltivatori, trivelle a coclea e a impulsi](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **I coltivatori a droni** riempiono più in fretta i grandi campi ancora vuoti. Ora, mentre la stazione controlla se nel campo ci sono piante mature, i droni seminano nelle celle vuote che già conoscono.
 
 - **I depositi** non mostrano più il loro contenuto come una lunga fila di pile che attraversa la mappa quando giochi con la mod 3D IsoRim.
 
-- **Le celle di uscita** delle macchine selezionate restano visibili anche se sopra c’è un nastro. Prima il nastro copriva l’indicatore.
+- **Le celle di uscita** delle macchine selezionate restano visibili anche se sopra c’è un nastro. Prima il nastro copriva l’indicatore.\
+  ![Le celle di uscita](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Il ricostruttore atomico** dell’add-on Insanity trova gli oggetti anche se nella ricerca usi le maiuscole.
 
