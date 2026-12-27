@@ -78,14 +78,24 @@ public sealed partial class InterfaceProbe
         var distant = Wagon("Courier", 35, -7, 5, 20);
         var lost = Wagon("Courier", 40, -12, 5, 20);
         yield return 8;
-        // The light on the conduits, for two parked wagons and one that drives past.
+        // A parked wagon lights its conduit when it arrives and while it is selected.
+        bool resting = courier.Glow.Shown;
+        int parked = courier.LastPark;
+        courier.LastPark = Tick;
+        yield return 8;
+        bool arrived = courier.Glow.Shown;
+        courier.LastPark = parked;
+        yield return 8;
+        bool after = courier.Glow.Shown;
+        Select(courier);
+        yield return 8;
+        Check("wagon-calm-light", !resting && arrived && !after && courier.Glow.Shown && courier.Charging, $"{resting}, {arrived}, {after}, {courier.Glow.Shown}");
         Check("wagon-short-wire", distant.Glow.TooShort && !distant.Charging && !lost.Glow.TooShort && !courier.Glow.TooShort && courier.Charging,
             $"{distant.Glow.TooShort}, {lost.Glow.TooShort}, {courier.Glow.TooShort}");
         Shot("wagon-glow", new Rect(0, 0, UI.screenWidth, UI.screenHeight));
         yield return 5;
         distant.Destroy();
         lost.Destroy();
-        Select(courier);
         yield return 8;
         // The button in the bottom bar, for a player who does not see a wagon.
         Rect Bar()

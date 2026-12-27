@@ -33,7 +33,7 @@ Couriers and caravans have a built-in battery. It needs no upgrade and holds 100
 | Level 2 | 2250 Wd | 10 cells |
 | Level 3 | 3000 Wd | 12 cells |
 
-Park the wagon within reach of a power conduit, at first six cells. It connects by itself, like any other device, and draws up to 10,000 W until the battery is full. An empty battery takes 1000 Wd and is full in about 2.5 hours of game time. Light on the conduit shows which one feeds the wagon. If the nearest conduit is up to six cells too far away, the light stops where the reach ends, and red dashes show the missing part. The wagon does not charge then.
+Park the wagon within reach of a power conduit, at first six cells. It connects by itself, like any other device, and draws up to 10,000 W until the battery is full. An empty battery takes 1000 Wd and is full in about 2.5 hours of game time. Light on the conduit shows which one feeds the wagon. A parked wagon shows it for three seconds when it begins to charge, and as long as it is selected. If the nearest conduit is up to six cells too far away, the light stops where the reach ends, and red dashes show the missing part. The wagon does not charge then.
 
 The battery also charges on the move, with the same power, wherever a conduit is within reach of the route. Conduits along the usual roads give a wagon power for the whole trip.
 

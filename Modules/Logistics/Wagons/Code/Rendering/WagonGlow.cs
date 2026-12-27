@@ -7,6 +7,7 @@ namespace ProjectRimFactory.Wagons;
 
 // Light that runs along a conduit to the wagon it charges. The shader moves everything by game time.
 // The values change only when the wagon takes another wire, or starts or stops charging.
+// A parked wagon shows it only when it begins to charge and while it is selected, so that a row of wagons stays calm.
 // If the nearest conduit is a little too far, the light still ends where the reach ends, and red dashes show what is missing.
 internal sealed class WagonGlow
 {
@@ -19,6 +20,15 @@ internal sealed class WagonGlow
 
     // How many cells can be missing, and how often a visible wagon looks for such a conduit, in ticks.
     private const int LongestGap = 6, Search = 15;
+
+    // How long a parked wagon shows that it begins to charge, in ticks. A battery that is almost full begins too often for that.
+    private const int Greeting = 180;
+    private const float AlmostFull = .9f;
+
+    private int began = -Greeting;
+    private bool charged;
+    /// <summary>Whether there is any light now.</summary>
+    internal bool Shown => on;
 
     private int searched = -Search;
     private IntVec3 distant = IntVec3.Invalid, searchedFrom;
@@ -38,17 +48,21 @@ internal sealed class WagonGlow
     {
         int now = Find.TickManager.TicksGame;
         bool charges = source.IsValid;
+        // Nothing slides or fades while the wagon was out of sight.
+        bool seen = now >= drawn && now - drawn < Fade;
+        drawn = now;
+        if (charges && !charged) began = seen && owner.Charge < owner.BatteryCapacity * AlmostFull ? now : now - Greeting;
+        charged = charges;
+        if (charges && owner.Spawned && now - Mathf.Max(began, owner.LastPark) >= Greeting && !Find.Selector.IsSelected(owner)) source = IntVec3.Invalid;
         if (!charges && owner.LacksWire) source = Distant(owner, map, position, wagon, now);
         // While the light fades out, it stays as it was.
         if (source.IsValid) TooShort = !charges;
         else if (!on) TooShort = false;
-        // Nothing slides or fades while the wagon was out of sight.
-        bool seen = now >= drawn && now - drawn < Fade;
-        drawn = now;
         if (source.IsValid != on)
         {
             on = source.IsValid;
-            switched = seen ? now : now - Fade;
+            // The player can also select a wagon while the game is paused.
+            switched = seen && !Find.TickManager.Paused ? now : now - Fade;
             if (on) wire = IntVec3.Invalid;
         }
         if (on && source != wire) Connect(map, source, now, seen);
