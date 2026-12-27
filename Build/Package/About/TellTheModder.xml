@@ -3,6 +3,7 @@
 <TellTheModder>
   <statuses>https://raw.githubusercontent.com/umanamente/rfe/reports/reports.json</statuses>
   <github>https://github.com/umanamente/rimfactory-evolved</github>
+  <discussions>https://steamcommunity.com/sharedfiles/filedetails/discussions/3861838116</discussions>
   <namespaces>
     <li>ProjectRimFactory</li>
     <li>RimFactoryEvolved</li>
