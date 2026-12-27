@@ -7,16 +7,19 @@ Construction couriers and caravans now charge from power conduits, parked or on 
 ### Highlights
 
 **Wagons on electricity**\
+![Wagons on electricity](https://umanamente.github.io/rfe/releases/1.3.0/charging.jpg)\
 Couriers and caravans now have a battery and charge from a power conduit within 6 cells, parked or driving. They use chemfuel only when the battery is empty. On a low charge, a wagon follows the conduits or stops beside one to charge. [Read more](https://umanamente.github.io/rfe/devices/logistics/wagons/)
 
 > The new saved key `charge` holds the energy apart from the fuel tank. Wagons from old saves start with an empty battery. `WagonForecast` compares the energy with the route, and `paysWhileDriving` replaces the payment before the trip. 82ae20d
 
 **Drones clear the site**\
+![Drones clear the site](https://umanamente.github.io/rfe/releases/1.3.0/trees.jpg)\
 Drones of a parked wagon cut the trees on your blueprints, move wood and other items aside, and then deliver the materials. With two or three drones, one stays free for deliveries. The wagon needs the "Drone bay" upgrade.
 
 > The new job `RFE_WagonDroneClear` uses `JobDriver_WagonDroneClearing`, which extends the plant cutting of the game. It ends when the blueprint or frame is cancelled. The upgrade was called Construction drone bay before. 1d7301d
 
 **All wagons in one window**\
+![All wagons in one window](https://umanamente.github.io/rfe/releases/1.3.0/wagons.jpg)\
 Choose "Wagon window" on a wagon to see its battery, its upgrades, its settings and why it waits. "All wagons" shows a list and a small map of the colony. A button with a concrete mixer in the bottom bar opens this view.
 
 > `WagonWindow` opens from the new `MainButtonDef` `RFE_Wagons`. The button is visible only while the map has a wagon. `RFE_WagonsKey` starts without a key. 82ae20d
