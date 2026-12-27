@@ -10,6 +10,7 @@ Bạn có thể báo lỗi ngay trong game mà không cần tài khoản. Nông 
 ### Nổi bật
 
 **Báo lỗi ngay trong game**\
+![Báo lỗi ngay trong game](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Khi máy chạy không đúng, hãy bấm vào biểu tượng con bọ nhỏ trong bảng thông tin của máy, hoặc dùng “Report a problem” trong phần cài đặt mod. Bạn không cần tài khoản, còn câu trả lời của nhà phát triển sẽ hiện ở menu chính. Báo cáo gồm log của game và danh sách mod. Nếu bạn đang chơi trong một thuộc địa, báo cáo có thêm ảnh chụp màn hình, không muốn gửi thì bạn có thể tắt. [Đọc thêm](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### Điểm mới khác
@@ -18,13 +19,15 @@ Khi máy chạy không đúng, hãy bấm vào biểu tượng con bọ nhỏ tr
 
 ### Đã sửa
 
-- **Máy canh tác nano, khoan xoắn, khoan xung**, máy xén lông, máy vắt sữa và máy thu sản phẩm vật nuôi giờ đặt sản phẩm lên băng chuyền ở đầu ra. Trước đây sản phẩm rơi xuống dưới băng chuyền.
+- **Máy canh tác nano, khoan xoắn, khoan xung**, máy xén lông, máy vắt sữa và máy thu sản phẩm vật nuôi giờ đặt sản phẩm lên băng chuyền ở đầu ra. Trước đây sản phẩm rơi xuống dưới băng chuyền.\
+  ![Máy canh tác nano, khoan xoắn, khoan xung](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **Máy canh tác dùng drone** giờ gieo kín nhanh hơn những cánh đồng rộng còn trống. Drone gieo luôn vào các ô trống đã biết trong lúc trạm kiểm tra xem trên cánh đồng có cây nào chín không.
 
 - **Các kho kỹ thuật số** không còn bày đồ bên trong thành một dãy chồng vật phẩm dài trên bản đồ khi bạn chơi với mod 3D IsoRim.
 
-- **Ô đầu ra** của máy đang được chọn vẫn hiện rõ khi có băng chuyền nằm trên đó. Trước đây băng chuyền che mất dấu của ô này.
+- **Ô đầu ra** của máy đang được chọn vẫn hiện rõ khi có băng chuyền nằm trên đó. Trước đây băng chuyền che mất dấu của ô này.\
+  ![Ô đầu ra](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Máy tái tạo nguyên tử** (atomic reconstructor) của mod bổ sung Insanity giờ tìm được vật phẩm cả khi bạn gõ chữ in hoa vào ô tìm kiếm.
 

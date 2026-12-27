@@ -10,6 +10,7 @@ A hibákat már a játékból is bejelentheted, fiók nélkül. A betakarított 
 ### A legfontosabbak
 
 **Bejelentés a játékból**\
+![Bejelentés a játékból](https://umanamente.github.io/rfe/releases/1.2.0/report.jpg)\
 Ha egy gép nem úgy működik, ahogy kellene, kattints a paneljén a kis bogárikonra, vagy a mod beállításaiban a „Report a problem” gombra. Fiók nem kell hozzá, a fejlesztő válaszai pedig a főmenüben jelennek meg. A bejelentés tartalmazza a játék naplóját és a modlistát, kolóniában pedig egy képernyőképet is, amelyet kikapcsolhatsz. [Bővebben](https://umanamente.github.io/rfe/help/mod-settings/)
 
 ### További újdonságok
@@ -18,13 +19,15 @@ Ha egy gép nem úgy működik, ahogy kellene, kattints a paneljén a kis bogár
 
 ### Javítások
 
-- **A nanokultivátorok (nano cultivator), a csigafúrók és az impulzusfúrók**, valamint a nyíróállomások, a fejőállomások és az állatitermék-gyűjtők a kimenetüknél lévő szalagra teszik a termékeket. Korábban a termékek a szalag alá kerültek.
+- **A nanokultivátorok (nano cultivator), a csigafúrók és az impulzusfúrók**, valamint a nyíróállomások, a fejőállomások és az állatitermék-gyűjtők a kimenetüknél lévő szalagra teszik a termékeket. Korábban a termékek a szalag alá kerültek.\
+  ![A nanokultivátorok (nano cultivator), a csigafúrók és az impulzusfúrók](https://umanamente.github.io/rfe/releases/1.2.0/harvest.jpg)
 
 - **A drónos kultivátorok** gyorsabban bevetik a nagy, üres földeket. A drónjaik most már az ismert üres mezőkre vetnek, miközben az állomás érett növényeket keres a területen.
 
 - **A raktárak** tartalma már nem nyúlik végig hosszú kupacsorként a térképen, ha az IsoRim nevű 3D-s moddal játszol.
 
-- **A kimeneti mezők** a kiválasztott gépeknél akkor is láthatók maradnak, ha szalag van rajtuk. Korábban a szalag eltakarta a jelölést.
+- **A kimeneti mezők** a kiválasztott gépeknél akkor is láthatók maradnak, ha szalag van rajtuk. Korábban a szalag eltakarta a jelölést.\
+  ![A kimeneti mezők](https://umanamente.github.io/rfe/releases/1.2.0/marker.jpg)
 
 - **Az Insanity kiegészítő atomrekonstruktora (atomic reconstructor)** akkor is megtalálja a tárgyakat, ha nagybetűket írsz a keresőjébe.
 
