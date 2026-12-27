@@ -1,6 +1,6 @@
 # Releases
 
-GitHub Actions checks every pull request and builds every push to `main`. A commit in `main` that changes the mod also becomes a version and goes to the Steam Workshop. The Workshop item is public, so subscribers receive every version.
+GitHub Actions checks every pull request and builds every push to `main`. A commit in `main` that changes the mod also becomes a version and goes to the Steam Workshop and to [Nexus Mods](https://www.nexusmods.com/rimworld/mods/896). The Workshop item is public, so subscribers receive every version.
 
 ## Branches
 
@@ -38,6 +38,7 @@ The source keeps version 0.0.0. The number is written into `About.xml`, `Manifes
 | [release-pr.yml](../../../.github/workflows/release-pr.yml) | Keeps the [release pull request](#release-pull-request) and brings `main` into `develop` |
 | [site.yml](../../../.github/workflows/site.yml) | Builds the [website](#website-of-the-next-version) with the newest commit of `develop`. Publishes nothing |
 | [steam.yml](../../../.github/workflows/steam.yml) | Takes the package from that release and updates the Workshop item with the change note. Page texts, pictures and visibility are not touched |
+| [nexus.yml](../../../.github/workflows/nexus.yml) | Sends the same package to [Nexus Mods](#nexus-mods) and adds the changelog as plain text |
 | [tell-site.yml](../../../.github/workflows/tell-site.yml) | Reports the release to the website, which then publishes itself with the new version |
 | [claude-token.yml](../../../.github/workflows/claude-token.yml) | Reminds the owner to renew the Claude token |
 
@@ -55,7 +56,7 @@ The [release pull request](#release-pull-request) shows what is missing. Keep it
 4. Show the owner the version, the notes and the checks that did not run.
 5. Mark the pull request as ready for review. This starts **Build and release** for its last commit. Wait until it passes.
 6. Merge it with **Create a merge commit**. Never squash or rebase it. The version and the notes are read from the separate commit titles, and a squash would leave only one.
-7. Watch **Build and release** until the Steam upload finishes. Check the tag, the package in the GitHub release and the change note on Steam.
+7. Watch **Build and release** until the uploads to Steam and Nexus Mods finish. Check the tag, the package in the GitHub release, the change note on Steam and the changelog on Nexus Mods.
 
 To see the version and the change notes without GitHub, run `python -B Build/Release/release.py plan` on an up-to-date `develop`.
 
@@ -116,7 +117,7 @@ These steps are optional. The release writes whatever is missing and saves it in
 | Only notes for developers changed | The translations stay |
 | You want a completely new text | Select "Write anew". Your corrections are lost |
 | You want to choose between texts | Let several models write [drafts](#drafts-of-several-models) |
-| A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". The website follows within about an hour. Correct the change note on Steam by hand |
+| A mistake is found after the release | Correct the file in `develop`, then run the task "Update the page of the release on GitHub". The website follows within about an hour. Correct the change note on Steam and the changelog on Nexus Mods by hand |
 
 The workflow writes only to `develop`, with a commit that makes no release. A squash merge into `main` would lose the list of commits, so use a merge commit.
 
@@ -204,6 +205,16 @@ GitHub stops scheduled checks in a repository without commits for 60 days. The t
 The upload needs two repository secrets: `STEAM_USERNAME` and `STEAM_CONFIG_VDF`, the base64 text of `config/config.vdf` from a steamcmd that has signed in. This file gives access to the Steam account. Keep it out of the repository, chats and logs. Without the secrets the release is made and the upload is skipped with a warning.
 
 When Steam refuses the login, sign in with steamcmd again and replace `STEAM_CONFIG_VDF`. Then run **Send a release to Steam** with the tag that was not sent.
+
+## Nexus Mods
+
+The upload needs the repository secret `NEXUSMODS_API_KEY`, a personal key from the [API keys](https://www.nexusmods.com/settings/api-keys) of the account that owns the page. The key opens the whole account, so keep it out of the repository, chats and logs. Without the secret the upload is skipped with a warning.
+
+[nexus_text.py](../../../Build/Release/nexus_text.py) makes the changelog from the text of the GitHub release. Nexus Mods shows no markup there, so every change is one plain line. The page itself, its description and its pictures are not touched.
+
+If an upload fails, run **Send a release to Nexus Mods** with the tag. It skips the file or the changelog when that version already has it. To replace a changelog, delete it on Nexus Mods first, because the site only adds text.
+
+Mod managers cannot download the file yet, because Vortex does not find RimWorld 1.7. When it does, set `allow_mod_manager_download` in the workflow to `true`.
 
 ## Prepare a major release
 

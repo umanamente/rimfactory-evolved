@@ -1,0 +1,93 @@
+name: Send a release to Nexus Mods
+
+# Uploads the package of a GitHub release to the page on Nexus Mods and adds its changelog as plain text.
+# "Build and release" calls it for every new version. Run it by hand to repeat a failed upload.
+# What the version already has on Nexus Mods is skipped. The description and the pictures of the page stay as they are.
+on:
+  workflow_call:
+    inputs:
+      tag: { type: string, required: true }
+    secrets:
+      NEXUSMODS_API_KEY: { required: false }
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'Release, such as v1.2.0', type: string, required: true }
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TAG: ${{ inputs.tag }}
+      # Both numbers are in the window "Advanced" of the file: https://www.nexusmods.com/rimworld/mods/896?tab=files
+      MOD: '1821066134400'
+      FILE: '8698554'
+      API: https://api.nexusmods.com/v3
+    steps:
+      - name: Look for the key
+        id: key
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          if [ -n "$NEXUSMODS_API_KEY" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; exit; fi
+          echo "::warning title=Not sent to Nexus Mods::$TAG was built, but the secret NEXUSMODS_API_KEY is missing. See Docs/maintainers/Releases."
+
+      - uses: actions/checkout@v7
+        if: steps.key.outputs.ready
+        with: { persist-credentials: false }
+
+      - name: Download the release
+        if: steps.key.outputs.ready
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/item" && cd "$RUNNER_TEMP/item"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "RimFactoryEvolved-$TAG.zip"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' > notes.md
+          python3 -B "$GITHUB_WORKSPACE/Build/Release/nexus_text.py" "${TAG#v}" notes.md | tee changelog.txt
+
+      - name: Look at what Nexus Mods has
+        id: page
+        if: steps.key.outputs.ready
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          has() {
+            curl -fsS --retry 3 -H "apikey: $NEXUSMODS_API_KEY" "$API/$1" > answer.json
+            jq --arg version "${TAG#v}" 'any(.. | objects; .version? == $version)' answer.json
+          }
+          file=$(has "mod-files/$FILE/versions")
+          changelog=$(has "mods/$MOD/changelogs?page_size=100")
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+          echo "changelog=$changelog" >> "$GITHUB_OUTPUT"
+          echo "$TAG on Nexus Mods: file $file, changelog $changelog"
+
+      - name: Upload the package
+        if: steps.page.outputs.file == 'false'
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ env.FILE }}
+          filename: ${{ runner.temp }}/item/RimFactoryEvolved-${{ inputs.tag }}.zip
+          display_name: RimFactory Evolved
+          version: ${{ steps.page.outputs.version }}
+          update_mod_version: true
+          # Vortex does not find RimWorld 1.7 yet: https://github.com/Nexus-Mods/Vortex/pull/25235
+          allow_mod_manager_download: false
+
+      - name: Add the changelog
+        if: steps.page.outputs.changelog == 'false'
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          jq -n --arg version "${TAG#v}" --rawfile changelog "$RUNNER_TEMP/item/changelog.txt" '{$version, changelog: ($changelog | rtrimstr("\n"))}' |
+            curl -sS --fail-with-body -H "apikey: $NEXUSMODS_API_KEY" -H "Content-Type: application/json" --data-binary @- "$API/mods/$MOD/changelogs"
+          echo "$TAG is on Nexus Mods: https://www.nexusmods.com/rimworld/mods/896?tab=files" >> "$GITHUB_STEP_SUMMARY"
