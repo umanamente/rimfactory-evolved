@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Lennokkitelakka</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Lennokit</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Rakennuslennokit</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Lähetä lennokit toimittamaan tältä vaunulta tarvikkeita lähistön rakennustöihin. Kun vaunu saa siirtokäskyn, lennokit hoitavat toimituksensa loppuun ja palaavat ennen lähtöä.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>Lennokit kaatavat lähistön rakennustöiden tiellä olevat puut ja toimittavat työmaille tarvikkeita tältä vaunulta. Kun vaunu saa siirtokäskyn, lennokit tekevät työnsä loppuun ja palaavat ennen lähtöä.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>Telakassa {0} · Lennossa {1} · Menetetty {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>Odottaa lennokkien paluuta ennen lähtöä</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Toimittaa rakennusmateriaaleja</RFE_WagonDroneDelivering>

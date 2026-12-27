@@ -72,6 +72,18 @@ The wagon waits when a colonist or drone still uses its cargo. All drones return
 
 An archival storage unit only supplies. A wagon with a two-way gateway returns extra cargo to digital storage, never to an archive.
 
+## Drones
+
+The **Drone bay** upgrade adds drones that work around the parked wagon:
+
+- They cut the trees that stand on blueprints and frames, and other plants that a builder would have to cut first. This works with an empty wagon too.
+- They move wood and other items off the blueprints, like a builder.
+- They bring materials from the wagon to blueprints and frames.
+
+Trees come first. A wagon with two or three drones keeps one of them for deliveries. The wood stays on the ground, like after a colonist. Drones leave a tree alone if it is marked for extraction or reserved by somebody, and if the beliefs of the colony forbid cutting it. When you cancel the blueprint, the drone stops cutting.
+
+Under **Settings**, turn off **Construction drones** to keep them on board.
+
 ## Upgrades
 
 Open **Upgrades** and queue a module. Keep the wagon parked. Haulers bring components to a [service order](RFE_WagonService.md), and a builder installs the module.
@@ -88,7 +100,7 @@ Open **Upgrades** and queue a module. Keep the wagon parked. Haulers bring compo
 | Steering | Tighter turns |
 | Road cutter | Clears wild trees on the way |
 | Two-way gateway | Returns extra cargo to linked digital storage |
-| Drone bay | Construction drones on board |
+| Drone bay | Drones that clear trees from building sites and deliver materials |
 | Network refueling | Chemfuel from linked storage |
 | Power link | Battery power from the grid of linked storage |
 | Battery | More energy, and charging from conduits further away |

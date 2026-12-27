@@ -34,6 +34,8 @@ A drone can disappear while carrying an item. Code that removes a drone must fir
 
 The planner works on a snapshot without game objects. The map thread checks and commits the result. See [the planner article](../ADR/a-planner-without-a-map.md). Path code uses its own coordinates, and only `WagonRoad` reads the map.
 
+`Wagon.TickDrones` hands out the jobs of wagon drones. `RFE_WagonDroneClear` cuts a plant that blocks a blueprint or frame, by the rules of `GenConstruct.BlocksConstruction`. It is the game's own cutting, so speed, yield and the stump are the same as for a colonist, and it ends when the site is gone. Wood and other items on a blueprint are moved aside with the job that builders use. `RFE_WagonDroneDeliver` brings a material. Clearing goes first, but one of several drones stays free while there is something to deliver.
+
 The battery charge is a separate number, not fuel in the tank, because the game drops the contents of a tank as chemfuel when a building is taken apart. Pay with `Wagon.Spend`, never with the tank directly. A moving wagon pays every 15 ticks for the distance since the last payment. A trip from an older save was paid at the start, so the first tick after loading returns the unused part, and electricity never becomes chemfuel.
 
 The game connects devices only within six cells. A parked wagon with a better battery looks for a further conduit by itself, once per second, and takes power through `WagonDriveCharging` like a moving one.
@@ -62,4 +64,5 @@ A trip stores its route and travelled time. Older routes keep their original for
 | Interrupted flights and saves | [Field drone retries](../Testing/Integration.md#repair-and-field-drone-retries) |
 | Wagon planning and prices | [WagonTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonTests.cs) |
 | Battery | [WagonPowerTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonPowerTests.cs), [WagonForecastTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonForecastTests.cs), cases #14 to #17 of the [machine regressions](../Testing/Integration.md) |
+| Trees on building sites | Case #18 of the [machine regressions](../Testing/Integration.md) |
 | Wagon motion | [WagonDriveTests](../../../Modules/Logistics/Wagons/Tests/Unit/WagonDriveTests.cs) |

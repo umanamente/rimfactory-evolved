@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>Vano droni</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Droni</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Droni da costruzione</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>Invia i droni a rifornire i cantieri vicini da questo carro. Quando viene ordinato uno spostamento, i droni completano le consegne e rientrano prima della partenza.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>I droni tagliano gli alberi che ostacolano i cantieri vicini e riforniscono i cantieri da questo carro. Quando viene ordinato uno spostamento, i droni completano il lavoro e rientrano prima della partenza.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>A bordo {0} · In volo {1} · Persi {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>In attesa del rientro dei droni prima della partenza</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>Consegna materiali da costruzione</RFE_WagonDroneDelivering>

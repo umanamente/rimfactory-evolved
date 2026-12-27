@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>无人机舱</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>无人机</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>施工无人机</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>派出无人机，用这辆运输车的物资为附近的施工供料。下达移动命令后，无人机会先完成配送并返回，然后运输车才出发。</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>无人机会砍掉妨碍附近施工的树木，并用这辆运输车的物资为施工供料。下达移动命令后，无人机会先完成工作并返回，然后运输车才出发。</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>停靠 {0} · 飞行 {1} · 损失 {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>出发前正在等待无人机返回</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>运送施工材料</RFE_WagonDroneDelivering>

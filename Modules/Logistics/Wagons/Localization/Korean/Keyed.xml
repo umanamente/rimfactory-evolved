@@ -76,7 +76,7 @@
   <RFE_WagonModuleDroneBay>드론 격납고</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>드론</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>건설 드론</RFE_WagonDronesEnabled>
-  <RFE_WagonDronesHelp>드론을 내보내 이 수레의 물자를 가까운 건설 현장에 공급합니다. 이동 명령을 내리면 드론이 배송을 마치고 돌아온 뒤에 출발합니다.</RFE_WagonDronesHelp>
+  <RFE_WagonDronesHelp>드론이 가까운 건설 현장을 가로막는 나무를 베고 이 수레의 물자를 현장에 공급합니다. 이동 명령을 내리면 드론이 작업을 마치고 돌아온 뒤에 출발합니다.</RFE_WagonDronesHelp>
   <RFE_WagonDroneCounts>도킹 {0} · 비행 {1} · 손실 {2}</RFE_WagonDroneCounts>
   <RFE_WagonWaitingDrones>출발 전에 드론이 돌아오기를 기다리는 중</RFE_WagonWaitingDrones>
   <RFE_WagonDroneDelivering>건설 자재 배송 중</RFE_WagonDroneDelivering>
