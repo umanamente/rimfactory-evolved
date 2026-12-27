@@ -88,7 +88,7 @@ internal sealed class UiResult
         string[] required = r.Input != null ? ["restore", "port", "language", "format", "catalog-coverage"] :
             ["language", "format", "catalog-coverage", "icons", "port", "min", "max", "speed", "scroll", "search", "link", "pick", "output",
              "context", "group", "group-create", "cancel", "drone", "meal", "order", "airborne", "tooltip",
-             "arm", "arm-number", "arm-keep", "arm-batches", "batch", "batch-collect", "batch-fill", "stock", "stock-tree", "wagon-button", "wagon-window", "wagon-queue", "wagon-supplies", "wagon-picker", "wagon-settings", "wagon-automatic", "wagon-links", "wagon-more", "wagon-fleet", "wagon-map", "wagon-waits", "wagon-leaves",
+             "arm", "arm-number", "arm-keep", "arm-batches", "batch", "batch-collect", "batch-fill", "stock", "stock-tree", "wagon-short-wire", "wagon-button", "wagon-window", "wagon-queue", "wagon-supplies", "wagon-picker", "wagon-settings", "wagon-automatic", "wagon-links", "wagon-more", "wagon-fleet", "wagon-map", "wagon-waits", "wagon-leaves",
              "clearing-sign", "clearing-hover", "clearing-choice", "clearing-still", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert", "clearing-cancel",
              "report-button", "report-warning", "report-hidden", "report", "report-files", "report-names"];
         if (required.Any(k => !Checks.ContainsKey(k)) || shots.Any(s => Shots.Count(i => i.Name == s) != 1) ||

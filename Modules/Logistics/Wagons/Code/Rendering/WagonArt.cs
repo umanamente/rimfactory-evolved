@@ -182,14 +182,14 @@ internal static class WagonArt
     internal static void Parked(Wagon w, Vector3 loc)
     {
         if (!w.Spawned) return;
-        w.Glow.Draw(w.Map, w.DrawPos, w.WireNearby);
+        w.Glow.Draw(w, w.Map, w.Position, w.DrawPos, w.WireNearby);
         float pads = Mathf.Clamp01((Find.TickManager.TicksGame - w.LastPark) / (w.Setup * 2f / 3f));
         Draw(w, WagonRoad.Location(w), null, 0, pads, w.DisplayCargo(w.Cargo));
     }
     internal static void Moving(WagonTransit mover)
     {
         if (!mover.Spawned || mover.Vehicle == null) return;
-        mover.Vehicle.Glow.Draw(mover.Map, mover.DrawPos, mover.Charging ? mover.Wire : IntVec3.Invalid);
+        mover.Vehicle.Glow.Draw(mover.Vehicle, mover.Map, mover.Position, mover.DrawPos, mover.Charging ? mover.Wire : IntVec3.Invalid);
         if (!mover.Continuous)
         {
             Draw(mover.Vehicle, mover.Here, mover.Step, mover.Progress, mover.Pads, mover.Vehicle.DisplayCargo(mover.Items));

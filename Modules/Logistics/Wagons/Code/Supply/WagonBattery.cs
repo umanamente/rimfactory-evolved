@@ -1,6 +1,7 @@
 using System;
 using System.Linq;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace ProjectRimFactory.Wagons;
@@ -36,22 +37,26 @@ public sealed partial class Wagon
     }
 
     /// <summary>The nearest conduit in reach of the battery, of one net or of any.</summary>
-    internal IntVec3 NearestWire(PowerNet net = null)
+    internal IntVec3 NearestWire(PowerNet net = null) => NearestWire(Map, Position, DrawPos, WireReach, net);
+
+    internal static IntVec3 NearestWire(Map map, IntVec3 position, Vector3 centre, int reach, PowerNet net = null)
     {
-        var grid = Map.powerNetGrid;
-        var centre = DrawPos;
+        var grid = map.powerNetGrid;
         var best = IntVec3.Invalid;
         float least = float.MaxValue;
-        foreach (var cell in CellRect.CenteredOn(Position, WireReach).ClipInsideMap(Map))
+        foreach (var cell in CellRect.CenteredOn(position, reach).ClipInsideMap(map))
         {
             if (grid.TransmittedPowerNetAt(cell) is not { } found || net != null && found != net) continue;
             float distance = (cell.ToVector3Shifted() - centre).MagnitudeHorizontalSquared();
-            if (distance >= least || cell.GetTransmitter(Map)?.def.building is { allowWireConnection: false }) continue;
+            if (distance >= least || cell.GetTransmitter(map)?.def.building is { allowWireConnection: false }) continue;
             least = distance;
             best = cell;
         }
         return best;
     }
+
+    // The player sees a wire that is too short only while the wagon could use it.
+    internal bool LacksWire => Network && Faction == Faction.OfPlayer && PowerSource == null && Charge < BatteryCapacity - .01f;
 
     // The game connects the wagon by itself within the reach of the first battery.
     internal bool NeedsFarWire => Socket.connectParent == null && Level(Module.Battery) > 0;

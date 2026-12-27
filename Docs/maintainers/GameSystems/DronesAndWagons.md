@@ -41,7 +41,7 @@ A moving wagon never searches for a conduit. The route thread finds the nearest 
 
 The Power link upgrade takes power from the grid of a linked storage, so it needs no conduit near the wagon. `WagonDriveCharging` handles it for parked and moving wagons. The conduit gives power first, then the links from top to bottom, up to 10,000 W together. Wagons on one net share what it can spare.
 
-The light on the conduit is one rectangle per charging wagon. The shader moves it by game time. `WagonGlow` changes its values only when the wagon takes another conduit, or starts or stops charging.
+The light on the conduit is one rectangle per charging wagon. The shader moves it by game time. `WagonGlow` changes its values only when the wagon takes another conduit, or starts or stops charging. A visible wagon that needs power and has no conduit in reach also looks for one a little further away, four times per second, to show the wire as too short.
 
 The window reads its numbers from `Gain`, the same class that the wagon uses. `Wagon.State` is the only place that decides what a wagon says about itself. The turntable renders the model of the wagon with a hidden camera, only while the window is open.
 

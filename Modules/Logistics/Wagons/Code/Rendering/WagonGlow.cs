@@ -7,6 +7,7 @@ namespace ProjectRimFactory.Wagons;
 
 // Light that runs along a conduit to the wagon it charges. The shader moves everything by game time.
 // The values change only when the wagon takes another wire, or starts or stops charging.
+// If the nearest conduit is a little too far, the light still ends where the reach ends, and red dashes show what is missing.
 internal sealed class WagonGlow
 {
     // Ticks to fade in or out, and to slide from one wire to the next.
@@ -16,6 +17,14 @@ internal sealed class WagonGlow
     // A wire further away than this lights up at once instead of sliding there.
     private const float LongestSlide = 3;
 
+    // How many cells can be missing, and how often a visible wagon looks for such a conduit, in ticks.
+    private const int LongestGap = 6, Search = 15;
+
+    private int searched = -Search;
+    private IntVec3 distant = IntVec3.Invalid, searchedFrom;
+    /// <summary>Whether the wire is shown as too short.</summary>
+    internal bool TooShort { get; private set; }
+
     private IntVec3 wire = IntVec3.Invalid;
     private Vector2 from;
     private int moved = -Slide, switched = -Fade, drawn = -Fade;
@@ -24,10 +33,15 @@ internal sealed class WagonGlow
     // Made on the first draw, because a save is loaded on another thread.
     private MaterialPropertyBlock properties;
 
-    /// <summary>The light between a wagon and the conduit that charges it. No light without a conduit.</summary>
-    internal void Draw(Map map, Vector3 wagon, IntVec3 source)
+    /// <summary>The light between a wagon and the conduit that charges it, or the nearest one that is just out of reach.</summary>
+    internal void Draw(Wagon owner, Map map, IntVec3 position, Vector3 wagon, IntVec3 source)
     {
         int now = Find.TickManager.TicksGame;
+        bool charges = source.IsValid;
+        if (!charges && owner.LacksWire) source = Distant(owner, map, position, wagon, now);
+        // While the light fades out, it stays as it was.
+        if (source.IsValid) TooShort = !charges;
+        else if (!on) TooShort = false;
         // Nothing slides or fades while the wagon was out of sight.
         bool seen = now >= drawn && now - drawn < Fade;
         drawn = now;
@@ -43,7 +57,7 @@ internal sealed class WagonGlow
         float length = line.magnitude, side = Margin + (now - moved < Slide ? (contact - from).magnitude : 0);
         properties ??= new MaterialPropertyBlock();
         properties.SetVector(Effect.Contact, new Vector4(from.x, from.y, contact.x, contact.y));
-        properties.SetVector(Effect.Goal, new Vector4(goal.x, goal.y, on ? 1 : 0, 0));
+        properties.SetVector(Effect.Goal, new Vector4(goal.x, goal.y, on ? 1 : 0, TooShort ? owner.WireReach : 0));
         properties.SetVector(Effect.Times, new Vector4(moved % TransitMotion.Period, moved / TransitMotion.Period,
             switched % TransitMotion.Period, switched / TransitMotion.Period));
         properties.SetVector(Effect.Branches, branches);
@@ -51,6 +65,18 @@ internal sealed class WagonGlow
         Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(new Vector3(middle.x, AltitudeLayer.Conduits.AltitudeFor(2), middle.y),
                 Quaternion.AngleAxis(Mathf.Atan2(line.x, line.y) * Mathf.Rad2Deg, Vector3.up), new Vector3(2 * side, 1, length + 2 * side)),
             Effect.Light, 0, null, 0, properties);
+    }
+
+    // Null results are remembered too. A conduit in reach that gives no power is not too far away.
+    private IntVec3 Distant(Wagon owner, Map map, IntVec3 position, Vector3 wagon, int now)
+    {
+        if (now >= searched && now - searched < Search && position == searchedFrom) return distant;
+        searched = now;
+        searchedFrom = position;
+        distant = Wagon.NearestWire(map, position, wagon, owner.WireReach + LongestGap);
+        if (distant.IsValid && Mathf.Max(Mathf.Abs(distant.x - position.x), Mathf.Abs(distant.z - position.z)) <= owner.WireReach)
+            distant = IntVec3.Invalid;
+        return distant;
     }
 
     private void Connect(Map map, IntVec3 source, int now, bool seen)

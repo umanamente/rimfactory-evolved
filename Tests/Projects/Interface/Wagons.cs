@@ -74,10 +74,17 @@ public sealed partial class InterfaceProbe
         Messages.Clear();
         CameraJumper.TryJump(courier);
         Find.CameraDriver.SetRootPosAndSize(P(17, -7).ToVector3Shifted(), 13);
+        // The conduit ends at x = 26, and the first battery reaches six cells.
+        var distant = Wagon("Courier", 35, -7, 5, 20);
+        var lost = Wagon("Courier", 40, -12, 5, 20);
         yield return 8;
         // The light on the conduits, for two parked wagons and one that drives past.
+        Check("wagon-short-wire", distant.Glow.TooShort && !distant.Charging && !lost.Glow.TooShort && !courier.Glow.TooShort && courier.Charging,
+            $"{distant.Glow.TooShort}, {lost.Glow.TooShort}, {courier.Glow.TooShort}");
         Shot("wagon-glow", new Rect(0, 0, UI.screenWidth, UI.screenHeight));
         yield return 5;
+        distant.Destroy();
+        lost.Destroy();
         Select(courier);
         yield return 8;
         // The button in the bottom bar, for a player who does not see a wagon.
