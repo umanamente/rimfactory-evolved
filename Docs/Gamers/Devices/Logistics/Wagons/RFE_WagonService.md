@@ -18,7 +18,7 @@ Represents a queued module for a parked construction wagon. Haulers bring its co
 
 You do not place this object from the menu. Queue an upgrade on a parked wagon, and the wagon creates the order beside itself. It requires **wagon modernization** research.
 
-Keep a cell beside the wagon free. Module research is shown on the wagon's **Upgrades** tab.
+Keep a cell beside the wagon free. Module research is shown under **Upgrades** in the wagon window.
 
 See the [device catalog](../../README.md) for size, cost and power.
 

@@ -1,0 +1,34 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_WagonPreview</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_WagonPreview.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_WagonPreview.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2981</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_WagonPreview</defName>
+    <shaderPath>Map/RFE_WagonPreview</shaderPath>
+  </ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_WagonStage</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_WagonStage.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_WagonStage.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>false</depthWrite>
+      <renderQueue>2980</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_WagonStage</defName>
+    <shaderPath>Map/RFE_WagonStage</shaderPath>
+  </ShaderTypeDef>
+</Defs>

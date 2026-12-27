@@ -35,6 +35,10 @@
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearing.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Integration/StorageClearingState.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonsFromArchive.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonBattery.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonDriveCharging.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonPowerLink.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Integration/WagonConduitRoutes.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/PortsOnAnotherMap.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/StorageOnGravship.cs" />
     <Compile Include="../../../Modules/Agriculture/Slaughterhouses/Tests/Integration/SlaughterRules.cs" />

@@ -30,12 +30,6 @@
         <filter />
       </defaultStorageSettings>
     </building>
-    <inspectorTabs>
-      <li>ProjectRimFactory.Wagons.Tab_WagonSupply</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonNetwork</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonDrones</li>
-      <li>ProjectRimFactory.Wagons.Tab_WagonUpgrades</li>
-    </inspectorTabs>
     <comps>
       <li Class="CompProperties_Refuelable">
         <fuelFilter><thingDefs><li>Chemfuel</li></thingDefs></fuelFilter>
@@ -82,7 +76,7 @@
     <label>construction courier</label>
     <!-- Translators: Description for the Courier wagon, indicating its ability to automatically choose projects
          and order materials from multiple storages. -->
-    <description>A compact construction wagon that can receive supplies from several linked digital stores. Can travel to projects automatically.</description>
+    <description>A compact construction wagon that can receive supplies from several linked digital stores. Can travel to projects automatically. The built-in battery charges from nearby power conduits.</description>
     <uiIconPath>Wagons/CourierIcon</uiIconPath>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
@@ -105,6 +99,14 @@
       <PRF_ElectronicChip_II>2</PRF_ElectronicChip_II>
     </costList>
     <researchPrerequisites><li>RFE_WagonNetwork</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>10000</basePowerConsumption>
+        <idlePowerDraw>0</idlePowerDraw>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+    </comps>
     <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
   </ThingDef>
   <ThingDef ParentName="RFE_WagonBase">
@@ -114,7 +116,7 @@
     <label>construction caravan</label>
     <!-- Translators: Info‑card text describing the Caravan wagon’s longer chassis, second joint when upgraded,
          and support for auto‑dispatch and wireless supply. -->
-    <description>An extended construction wagon with a longer chassis and a second joint when upgraded. Supports automatic dispatch and wireless supply.</description>
+    <description>An extended construction wagon with a longer chassis and a second joint when upgraded. Supports automatic dispatch and wireless supply. The built-in battery charges from nearby power conduits.</description>
     <uiIconPath>Wagons/CaravanIcon</uiIconPath>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
@@ -137,6 +139,14 @@
       <PRF_ElectronicChip_II>2</PRF_ElectronicChip_II>
     </costList>
     <researchPrerequisites><li>RFE_WagonNetwork</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>10000</basePowerConsumption>
+        <idlePowerDraw>0</idlePowerDraw>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+    </comps>
     <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
   </ThingDef>
   <ThingDef ParentName="PRF_BuildingBase">

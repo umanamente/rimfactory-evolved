@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>施工運輸車</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>手動駕駛的移動倉庫。可以設定目標庫存，也可以讓運輸車為搬運者挑選附近施工所需的材料。</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>施工運輸車（信使）</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>小型施工運輸車，可從多個連接的數位儲存單元接收物資。可以自動前往工程。</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>小型施工運輸車，可從多個連接的數位儲存單元接收物資。可以自動前往工程。內建電池會透過附近的電纜充電。</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>施工運輸車（長途）</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>加長的施工運輸車，底盤更長，升級後還有第二個鉸接點。支援自動調度和無線供貨。</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>加長的施工運輸車，底盤更長，升級後還有第二個鉸接點。支援自動調度和無線供貨。內建電池會透過附近的電纜充電。</RFE_WagonCaravan.description>
   <RFE_WagonService.label>運輸車升級</RFE_WagonService.label>
   <RFE_WagonService.description>把部件送到這裡，為停放的施工運輸車安裝所選模組。</RFE_WagonService.description>
   <RFE_WagonTransit.label>行駛中的運輸車</RFE_WagonTransit.label>

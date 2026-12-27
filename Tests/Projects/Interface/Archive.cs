@@ -1,7 +1,5 @@
-using System.Collections;
 using HarmonyLib;
 using ProjectRimFactory.Storage;
-using ProjectRimFactory.Wagons;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -59,24 +57,5 @@ public sealed partial class InterfaceProbe
         }
         Prefs.ResourceReadoutCategorized = tree;
         harmony.UnpatchAll(harmony.Id);
-
-        var wagon = Place<Wagon>("RFE_WagonCourier", 17, 6);
-        var installed = (IList)AccessTools.Field(typeof(Wagon), "Installed").GetValue(wagon);
-        installed.Add(Enum.Parse(installed.GetType().GetGenericArguments()[0], "Gateway"));
-        var links = (IList)AccessTools.Field(typeof(Wagon), "Links").GetValue(wagon);
-        foreach (var store in new Building[] { archive, stores[1] }) links.Add(new SupplyLink { Store = store });
-        Select(wagon);
-        yield return 6;
-        var tab = wagon.GetInspectTabs().OfType<Tab_WagonNetwork>().Single();
-        InspectPaneUtility.OpenTab(typeof(Tab_WagonNetwork));
-        yield return 8;
-        var area = (Rect)AccessTools.Property(typeof(InspectTabBase), "TabRect").GetValue(tab);
-        string supplies = "RFE_WagonSupplyOnly".Translate();
-        Check("wagon-links", links.Count == 2 && OnScreen(area) && Text.CalcSize(supplies).x <= area.width - 86,
-            $"{area}, {Text.CalcSize(supplies).x:F0} px");
-        Shot("wagon-links", area);
-        yield return 5;
-        Find.Selector.ClearSelection();
-        yield return 4;
     }
 }

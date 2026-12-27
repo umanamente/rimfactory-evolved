@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RFE_WagonSupply>보급품</RFE_WagonSupply>
-  <RFE_WagonNetwork>연결</RFE_WagonNetwork>
   <RFE_WagonUpgrades>개조</RFE_WagonUpgrades>
   <RFE_WagonLoad>화물: {0}/{1}</RFE_WagonLoad>
   <RFE_WagonMove>수레 이동</RFE_WagonMove>
@@ -12,43 +11,28 @@
   <RFE_WagonManual>수동 운전</RFE_WagonManual>
   <RFE_WagonTravelling>{0}(으)로 이동 중 · {1}/{2}</RFE_WagonTravelling>
   <RFE_WagonFuel>경로를 완주할 화학연료 부족</RFE_WagonFuel>
+  <RFE_WagonEnergy>경로를 완주할 전력과 화학연료 부족</RFE_WagonEnergy>
+  <RFE_WagonBattery>축전지: {0}</RFE_WagonBattery>
+  <RFE_WagonBatteryCharging>축전지: {0} · 충전 중</RFE_WagonBatteryCharging>
   <RFE_WagonRouting>경로 계산 중</RFE_WagonRouting>
   <RFE_WagonWaiting>화물 이용 가능 대기</RFE_WagonWaiting>
   <RFE_WagonNoRoad>갈 수 있는 경로나 주차할 자리 없음</RFE_WagonNoRoad>
   <RFE_WagonFitting>모듈 설치 중</RFE_WagonFitting>
   <RFE_WagonServiceSpace>설치하려면 옆 칸을 하나 비우세요</RFE_WagonServiceSpace>
-  <RFE_WagonEnabled>재고 보충</RFE_WagonEnabled>
+  <RFE_WagonEnabled>이 수레의 재고 유지</RFE_WagonEnabled>
   <RFE_WagonAutomatic>빈자리 자동 채우기</RFE_WagonAutomatic>
-  <RFE_WagonAdvanced>고급</RFE_WagonAdvanced>
-  <RFE_WagonPlans>청사진</RFE_WagonPlans>
-  <RFE_WagonFrames>골조</RFE_WagonFrames>
-  <RFE_WagonRadius>반경</RFE_WagonRadius>
+  <RFE_WagonPlans>청사진에 보급</RFE_WagonPlans>
+  <RFE_WagonFrames>짓고 있는 건물에 보급</RFE_WagonFrames>
   <RFE_WagonSearch>검색</RFE_WagonSearch>
-  <RFE_WagonMaterial>재료</RFE_WagonMaterial>
-  <RFE_WagonTarget>목표</RFE_WagonTarget>
-  <RFE_WagonMin>최소</RFE_WagonMin>
-  <RFE_WagonMax>최대</RFE_WagonMax>
-  <RFE_WagonOrder>우선순위</RFE_WagonOrder>
-  <RFE_WagonUnpin>고정 해제</RFE_WagonUnpin>
-  <RFE_WagonPin>고정</RFE_WagonPin>
-  <RFE_WagonExclude>제외</RFE_WagonExclude>
   <RFE_WagonAllow>허용</RFE_WagonAllow>
   <RFE_WagonPolicy0>운반 절약</RFE_WagonPolicy0>
   <RFE_WagonPolicy1>가까운 곳 먼저</RFE_WagonPolicy1>
   <RFE_WagonPolicy2>작은 공사</RFE_WagonPolicy2>
   <RFE_WagonWireless>무선 보급</RFE_WagonWireless>
-  <RFE_WagonNetworkHelp>보급원을 순서대로 이용합니다. 예비량은 저장고에 남겨 둘 재료별 수량입니다.</RFE_WagonNetworkHelp>
-  <RFE_WagonSource>저장고</RFE_WagonSource>
-  <RFE_WagonReserve>예비량</RFE_WagonReserve>
   <RFE_WagonNoSources>이 지도에 호환되는 저장고가 없습니다.</RFE_WagonNoSources>
   <RFE_WagonLink>연결</RFE_WagonLink>
-  <RFE_WagonOnline>연결됨</RFE_WagonOnline>
   <RFE_WagonOffline>연결 끊김</RFE_WagonOffline>
   <RFE_WagonOff>끔</RFE_WagonOff>
-  <RFE_WagonSlots>설치 {0} · 대기 {1}</RFE_WagonSlots>
-  <RFE_WagonResearch>‘수레 현대화’ 연구가 필요합니다.</RFE_WagonResearch>
-  <RFE_WagonInstall>대기열에 추가</RFE_WagonInstall>
-  <RFE_WagonCancel>대기열 취소</RFE_WagonCancel>
   <RFE_WagonModuleHold>적재함</RFE_WagonModuleHold>
   <RFE_WagonModuleEngine>엔진</RFE_WagonModuleEngine>
   <RFE_WagonModuleJacks>유압 지지대</RFE_WagonModuleJacks>
@@ -57,13 +41,6 @@
   <RFE_WagonModuleReceiver>수신기</RFE_WagonModuleReceiver>
   <RFE_WagonModuleController>컨트롤러</RFE_WagonModuleController>
   <RFE_WagonModuleSteering>조향</RFE_WagonModuleSteering>
-  <RFE_WagonEffectHold>화물 칸 추가</RFE_WagonEffectHold>
-  <RFE_WagonEffectEngine>더 빠른 주행</RFE_WagonEffectEngine>
-  <RFE_WagonEffectJacks>더 빠른 전개</RFE_WagonEffectJacks>
-  <RFE_WagonEffectTank>연료 1단위당 주행 칸 증가</RFE_WagonEffectTank>
-  <RFE_WagonEffectTyres>지형으로 인한 감속 완화</RFE_WagonEffectTyres>
-  <RFE_WagonEffectReceiver>더 짧은 전송 간격</RFE_WagonEffectReceiver>
-  <RFE_WagonEffectController>연결 1개 추가</RFE_WagonEffectController>
   <RFE_WagonTurn1>조향각 45°</RFE_WagonTurn1>
   <RFE_WagonTurn2>앞뒤 차축 역조향</RFE_WagonTurn2>
   <RFE_WagonTurn3>제자리 회전</RFE_WagonTurn3>
@@ -78,15 +55,12 @@
   <RFE_WagonHaltHelp>다음 빈 주차 자리에 멈추고 자동 배차를 꺼 둡니다.</RFE_WagonHaltHelp>
   <RFE_WagonHalting>안전하게 멈출 곳을 찾는 중</RFE_WagonHalting>
   <RFE_WagonStoppedInTransit>이동 중에 멈췄습니다. 새 목적지를 고르거나 길을 치우세요.</RFE_WagonStoppedInTransit>
-  <RFE_WagonNoLink>이용할 수 있는 보급원이 없습니다. 저장고를 연결하거나 무선 보급을 끄세요.</RFE_WagonNoLink>
   <RFE_WagonFullPins>우선순위가 더 높은 재료가 남은 자리를 모두 차지했습니다.</RFE_WagonFullPins>
   <RFE_WagonRetarget>목적지 변경</RFE_WagonRetarget>
   <RFE_WagonRetargetDesc>새로 주차할 칸을 고르세요. 수레가 달리면서 새 경로를 짜고 안전해지는 대로 방향을 바꿉니다.</RFE_WagonRetargetDesc>
   <RFE_WagonRetargeting>{0}(으)로 가는 경로를 다시 짜는 중</RFE_WagonRetargeting>
   <RFE_WagonModuleClearing>도로 절단기</RFE_WagonModuleClearing>
-  <RFE_WagonEffectClearing>경로에 있는 벨 수 있는 나무를 제거</RFE_WagonEffectClearing>
   <RFE_WagonModuleGateway>양방향 게이트웨이</RFE_WagonModuleGateway>
-  <RFE_WagonEffectGateway>남는 화물을 연결된 저장고로 보냄</RFE_WagonEffectGateway>
   <RFE_WagonClearRoad>도로 정리</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>이동할 때 나무를 베는 편이 시간을 아낀다면 조건에 맞는 야생 나무를 벱니다. 보호되거나, 심었거나, 예약된 나무는 그대로 장애물로 남습니다.</RFE_WagonClearRoadHelp>
   <RFE_WagonCutting>{0}의 나무를 치우는 중</RFE_WagonCutting>
@@ -99,8 +73,7 @@
   <RFE_WagonDirectionSend>보내기</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>양방향</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>보내기 제한</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>건설 드론 격납고</RFE_WagonModuleDroneBay>
-  <RFE_WagonDroneLevel>드론 {0}대 · 반경 {1}</RFE_WagonDroneLevel>
+  <RFE_WagonModuleDroneBay>드론 격납고</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>드론</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>건설 드론</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>드론을 내보내 이 수레의 물자를 가까운 건설 현장에 공급합니다. 이동 명령을 내리면 드론이 배송을 마치고 돌아온 뒤에 출발합니다.</RFE_WagonDronesHelp>
@@ -110,10 +83,140 @@
   <RFE_WagonDroneWaiting>안전한 경로를 기다리는 중</RFE_WagonDroneWaiting>
   <RFE_WagonDroneReturning>수레로 돌아가는 중</RFE_WagonDroneReturning>
   <RFE_WagonDroneDocked>도킹됨</RFE_WagonDroneDocked>
-  <RFE_WagonDroneLost>손실된 드론</RFE_WagonDroneLost>
   <RFE_WagonReplaceDrone>손실된 드론 교체</RFE_WagonReplaceDrone>
   <RFE_WagonDroneModuleNeeded>잃은 드론을 대신하려면 예약되지 않은 드론 모듈을 적재함에 넣으세요.</RFE_WagonDroneModuleNeeded>
   <RFE_WagonModuleNetworkRefuel>네트워크 급유</RFE_WagonModuleNetworkRefuel>
-  <RFE_WagonEffectNetworkRefuel>연결된 저장소에서 연료 보충</RFE_WagonEffectNetworkRefuel>
   <RFE_WagonSupplyOnly>아카이브는 공급만 합니다. 물품을 다시 받지 않습니다.</RFE_WagonSupplyOnly>
+  <RFE_WagonOpen>수레 창</RFE_WagonOpen>
+  <RFE_WagonOpenDesc>이 수레의 개조, 보급품, 저장고, 전력과 지도에 있는 모든 수레의 목록입니다.</RFE_WagonOpenDesc>
+  <RFE_WagonFleet>모든 수레</RFE_WagonFleet>
+  <RFE_WagonName1>수레 {0}</RFE_WagonName1>
+  <RFE_WagonName2>전령 {0}</RFE_WagonName2>
+  <RFE_WagonName3>캐러밴 {0}</RFE_WagonName3>
+  <RFE_WagonStateDriving>주행 중</RFE_WagonStateDriving>
+  <RFE_WagonStateDrivingCharging>주행 중, 충전 중</RFE_WagonStateDrivingCharging>
+  <RFE_WagonStateCutting>나무 베는 중</RFE_WagonStateCutting>
+  <RFE_WagonStateStopped>도중에 멈춤</RFE_WagonStateStopped>
+  <RFE_WagonStateFitting>개조 설치 중</RFE_WagonStateFitting>
+  <RFE_WagonStateNoSpace>설치할 공간 없음</RFE_WagonStateNoSpace>
+  <RFE_WagonStateNoEnergy>에너지 부족</RFE_WagonStateNoEnergy>
+  <RFE_WagonStateNoRoute>경로 없음</RFE_WagonStateNoRoute>
+  <RFE_WagonStateLeaving>출발 준비 중</RFE_WagonStateLeaving>
+  <RFE_WagonStateCharging>주차, 충전 중</RFE_WagonStateCharging>
+  <RFE_WagonStateParked>주차됨</RFE_WagonStateParked>
+  <RFE_WagonBatteryName>축전지</RFE_WagonBatteryName>
+  <RFE_WagonShare>{0} {1}</RFE_WagonShare>
+  <RFE_WagonShowOnMap>지도에서 보기</RFE_WagonShowOnMap>
+  <RFE_WagonMoveQueue>수레를 옮기려면 개조 대기열을 비우세요.</RFE_WagonMoveQueue>
+  <RFE_WagonSettingsTab>설정</RFE_WagonSettingsTab>
+  <RFE_WagonLevelOf>{1}단계 중 {0}단계</RFE_WagonLevelOf>
+  <RFE_WagonInQueue>대기열에 {0}개</RFE_WagonInQueue>
+  <RFE_WagonHave>저장고에 {0}, 필요 {1}</RFE_WagonHave>
+  <RFE_WagonLastQueued>마지막 단계가 이미 대기열에 있습니다.</RFE_WagonLastQueued>
+  <RFE_WagonAllInstalled>모든 단계를 설치했습니다.</RFE_WagonAllInstalled>
+  <RFE_WagonNeedsResearch>필요한 연구: {0}</RFE_WagonNeedsResearch>
+  <RFE_WagonOpenResearch>연구 탭을 엽니다.</RFE_WagonOpenResearch>
+  <RFE_WagonWhatHold>적재 칸</RFE_WagonWhatHold>
+  <RFE_WagonWhatEngine>초당 이동 칸</RFE_WagonWhatEngine>
+  <RFE_WagonWhatSteering>회전 방식</RFE_WagonWhatSteering>
+  <RFE_WagonWhatJacks>주차에 걸리는 시간</RFE_WagonWhatJacks>
+  <RFE_WagonWhatTank>에너지 1당 이동 칸</RFE_WagonWhatTank>
+  <RFE_WagonWhatClearing>길 위의 나무</RFE_WagonWhatClearing>
+  <RFE_WagonWhatReceiver>배송 간격</RFE_WagonWhatReceiver>
+  <RFE_WagonWhatController>연결할 저장고</RFE_WagonWhatController>
+  <RFE_WagonWhatGateway>남는 화물</RFE_WagonWhatGateway>
+  <RFE_WagonWhatNetworkRefuel>화학연료를 얻는 방법</RFE_WagonWhatNetworkRefuel>
+  <RFE_WagonWhatPowerLink>축전지를 충전하는 것</RFE_WagonWhatPowerLink>
+  <RFE_WagonWhatDroneBay>건설 드론</RFE_WagonWhatDroneBay>
+  <RFE_WagonWhatTyres>험지에서 느려지는 정도</RFE_WagonWhatTyres>
+  <RFE_WagonSeconds>{0}초</RFE_WagonSeconds>
+  <RFE_WagonTurn0>앞바퀴만</RFE_WagonTurn0>
+  <RFE_WagonValueClearing0>돌아감</RFE_WagonValueClearing0>
+  <RFE_WagonValueClearing1>베어 냄</RFE_WagonValueClearing1>
+  <RFE_WagonValueGateway0>수레에 남음</RFE_WagonValueGateway0>
+  <RFE_WagonValueGateway1>저장고로 보냄</RFE_WagonValueGateway1>
+  <RFE_WagonValueNetworkRefuel0>직접 운반</RFE_WagonValueNetworkRefuel0>
+  <RFE_WagonValueNetworkRefuel1>저장고에서</RFE_WagonValueNetworkRefuel1>
+  <RFE_WagonValuePowerLink0>주변 전선</RFE_WagonValuePowerLink0>
+  <RFE_WagonValuePowerLink1>전선과 저장고</RFE_WagonValuePowerLink1>
+  <RFE_WagonValueDroneBay0>없음</RFE_WagonValueDroneBay0>
+  <RFE_WagonValueTyres0>그대로</RFE_WagonValueTyres0>
+  <RFE_WagonValueTyres1>덜함</RFE_WagonValueTyres1>
+  <RFE_WagonValueTyres2>가장 덜함</RFE_WagonValueTyres2>
+  <RFE_WagonDronesAt>드론 {0}대, 반경 {1}</RFE_WagonDronesAt>
+  <RFE_WagonModulePowerLink>전력 연결</RFE_WagonModulePowerLink>
+  <RFE_WagonQueue>대기열: {0}</RFE_WagonQueue>
+  <RFE_WagonQueueParked>모두 설치할 때까지 수레는 주차해 있습니다.</RFE_WagonQueueParked>
+  <RFE_WagonQueueDriving>수레가 주차하면 설치를 시작합니다.</RFE_WagonQueueDriving>
+  <RFE_WagonRemove>제거</RFE_WagonRemove>
+  <RFE_WagonDriveAuto>자동</RFE_WagonDriveAuto>
+  <RFE_WagonStorages>저장고</RFE_WagonStorages>
+  <RFE_WagonPower>전력</RFE_WagonPower>
+  <RFE_WagonDriving>주행</RFE_WagonDriving>
+  <RFE_WagonCharging>충전 중</RFE_WagonCharging>
+  <RFE_WagonNotCharging>충전 안 됨</RFE_WagonNotCharging>
+  <RFE_WagonEmpty>축전지가 비었음</RFE_WagonEmpty>
+  <RFE_WagonDronesReady>준비됨: {0}</RFE_WagonDronesReady>
+  <RFE_WagonOnBoard>항상 싣기</RFE_WagonOnBoard>
+  <RFE_WagonRefillBelow>이보다 적으면 보충</RFE_WagonRefillBelow>
+  <RFE_WagonRefillTo>보충할 수량</RFE_WagonRefillTo>
+  <RFE_WagonNoSlot>빈 칸이 없음</RFE_WagonNoSlot>
+  <RFE_WagonAddMaterial>재료 추가</RFE_WagonAddMaterial>
+  <RFE_WagonAlwaysCarry>항상 싣기</RFE_WagonAlwaysCarry>
+  <RFE_WagonNeverCarry>싣지 않기</RFE_WagonNeverCarry>
+  <RFE_WagonNeverCarried>싣지 않음</RFE_WagonNeverCarried>
+  <RFE_WagonSiteRadius>보급할 공사장 거리</RFE_WagonSiteRadius>
+  <RFE_WagonCells>{0}칸</RFE_WagonCells>
+  <RFE_WagonMore>추가 설정</RFE_WagonMore>
+  <RFE_WagonChooseSites>공사장 선택 방식</RFE_WagonChooseSites>
+  <RFE_WagonHaulPriority>운반 우선순위</RFE_WagonHaulPriority>
+  <RFE_WagonAskOrder>이 순서로 요청</RFE_WagonAskOrder>
+  <RFE_WagonMaterials>재료</RFE_WagonMaterials>
+  <RFE_WagonLeaveInStorage>남길 양</RFE_WagonLeaveInStorage>
+  <RFE_WagonUnlink>연결 해제</RFE_WagonUnlink>
+  <RFE_WagonLinksFull>연결을 모두 사용했습니다. 컨트롤러 개조로 늘릴 수 있습니다.</RFE_WagonLinksFull>
+  <RFE_WagonNeedsUpgrade>필요한 개조: {0}</RFE_WagonNeedsUpgrade>
+  <RFE_WagonPowerFull>축전지가 가득 참</RFE_WagonPowerFull>
+  <RFE_WagonPowerIn>충전 중, 완료까지 {0}</RFE_WagonPowerIn>
+  <RFE_WagonOnBattery>축전지로</RFE_WagonOnBattery>
+  <RFE_WagonOnChemfuel>화학연료로</RFE_WagonOnChemfuel>
+  <RFE_WagonConduits>{0}칸 이내의 전선</RFE_WagonConduits>
+  <RFE_WagonInUse>사용 중</RFE_WagonInUse>
+  <RFE_WagonReady>준비됨</RFE_WagonReady>
+  <RFE_WagonOutOfReach>닿지 않음</RFE_WagonOutOfReach>
+  <RFE_WagonLinkedStorages>연결된 저장고</RFE_WagonLinkedStorages>
+  <RFE_WagonBatteryFirst>축전지를 먼저 씁니다. 화학연료는 예비입니다.</RFE_WagonBatteryFirst>
+  <RFE_WagonGoesItself>스스로 공사장에 감</RFE_WagonGoesItself>
+  <RFE_WagonStaysPut>옮길 때까지 머무름</RFE_WagonStaysPut>
+  <RFE_WagonCutTrees>가는 길의 나무 베기</RFE_WagonCutTrees>
+  <RFE_WagonDronesLost>잃음</RFE_WagonDronesLost>
+  <RFE_WagonFuelName>화학연료</RFE_WagonFuelName>
+  <RFE_WagonUpgrade>개선</RFE_WagonUpgrade>
+  <RFE_WagonQueueTitle>대기 중인 모듈</RFE_WagonQueueTitle>
+  <RFE_WagonDriveSites>공사장으로 이동</RFE_WagonDriveSites>
+  <RFE_WagonOnlyNearby>주변 공사장에 필요한 것만</RFE_WagonOnlyNearby>
+  <RFE_WagonNoneLinked>연결 없음</RFE_WagonNoneLinked>
+  <RFE_WagonMoveUp>위로</RFE_WagonMoveUp>
+  <RFE_WagonBringNearby>주변 공사장에 필요한 재료도 싣기</RFE_WagonBringNearby>
+  <RFE_WagonLinkStorage>저장고 연결</RFE_WagonLinkStorage>
+  <RFE_WagonChoose>선택</RFE_WagonChoose>
+  <RFE_WagonRelease>비우기</RFE_WagonRelease>
+  <RFE_WagonSumInstalled>설치됨: {0}</RFE_WagonSumInstalled>
+  <RFE_WagonSumQueued>대기 중: {0}</RFE_WagonSumQueued>
+  <RFE_WagonSumLeft>남음: {0}</RFE_WagonSumLeft>
+  <RFE_WagonSumAll>전체: {0}</RFE_WagonSumAll>
+  <RFE_WagonStateChargingFirst>충전 중, 보급 대기</RFE_WagonStateChargingFirst>
+  <RFE_WagonStateLowBattery>축전지 부족, 보급 대기</RFE_WagonStateLowBattery>
+  <RFE_WagonModuleBattery>축전지</RFE_WagonModuleBattery>
+  <RFE_WagonWhatBattery>용량과 연결 거리</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1}칸</RFE_WagonBatteryAt>
+  <RFE_WagonStateChargingTrip>이동을 위해 충전 중</RFE_WagonStateChargingTrip>
+  <RFE_WagonStateTooFar>너무 멂</RFE_WagonStateTooFar>
+  <RFE_WagonTooFar>축전지와 연료통을 가득 채워도 이 거리를 갈 수 없습니다</RFE_WagonTooFar>
+  <RFE_WagonWaitCharge>충전량이 {0}에 이르면 출발합니다. 현재 {1}입니다.</RFE_WagonWaitCharge>
+  <RFE_WagonWaitEnergy>이동할 에너지가 부족합니다. 화학연료를 가져다 주거나 옆에 전선을 설치하세요.</RFE_WagonWaitEnergy>
+  <RFE_WagonWaitFuel>이동할 화학연료가 부족합니다. 정착민이 연료를 채우면 출발합니다.</RFE_WagonWaitFuel>
+  <RFE_WagonSaves>축전지가 {0}를 넘을 때까지 보급과 드론이 대기합니다. 나머지는 이동에 씁니다.</RFE_WagonSaves>
+  <RFE_WagonWillLeave>{0}: 에너지가 충분해지면 바로 출발합니다.</RFE_WagonWillLeave>
+  <RFE_WagonCannotLeave>{0}: 출발할 수 없습니다. {1}.</RFE_WagonCannotLeave>
 </LanguageData>

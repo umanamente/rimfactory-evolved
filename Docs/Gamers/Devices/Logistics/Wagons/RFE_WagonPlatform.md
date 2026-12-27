@@ -24,16 +24,18 @@ See the [device catalog](../../README.md) for size, cost and power.
 
 ## Configuration
 
-- **Supplies** sets target amounts and whether free slots are filled for nearby blueprints and frames.
-- **Links** connects a compatible wagon to digital storage.
+Choose **Wagon window**. [How construction wagons work](README.md#the-wagon-window) explains its parts.
+
+- **Materials** sets target amounts and whether the wagon also brings what nearby sites need.
+- **More settings** holds rare settings, such as the priority for haulers.
 - **Drones** controls installed construction drones.
-- **Upgrades** queues modules.
+- The **Upgrades** tab queues modules. The other settings are on the **Settings** tab.
 
 Choose **Move wagon** and click a destination. A manual order turns automatic dispatch off.
 
 ## Example
 
-Park the wagon near a new wall. Turn on **Auto-fill free slots**. Haulers bring the materials required by blueprints within its radius.
+Park the wagon near a new wall. Turn on **Also bring what nearby sites need**. Haulers bring the materials required by blueprints within its radius.
 
 ## Operating states
 
@@ -51,7 +53,7 @@ Park the wagon near a new wall. Turn on **Auto-fill free slots**. Haulers bring 
 |---|---|
 | The wagon does not leave | Check chemfuel, cargo reservations and whether all drones have returned |
 | No available route or parking space | The complete wagon must fit along the route and at the destination |
-| Wrong materials arrive | Check pinned materials, excluded materials and automatic filling on **Supplies** |
+| Wrong materials arrive | Check pinned materials, excluded materials and automatic filling under **Materials** |
 | Automatic dispatch is missing | This chassis is always driven manually. Use a courier or caravan for automatic trips |
 
 ## Related devices

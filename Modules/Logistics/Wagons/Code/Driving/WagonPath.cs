@@ -198,6 +198,11 @@ internal sealed class RouteGrid(int width, int height, byte[] terrain, Dictionar
     internal readonly int Width = width, Height = height;
     internal readonly byte[] Cells = terrain;
     internal bool HasTrees => clearing is { Count: > 0 };
+    // Where a wagon with little energy can charge, and how much further all other cells seem to be. Only the search sees it, not the price of a leg.
+    private bool[] charged;
+    private float toll = 1;
+    internal RouteGrid Along(bool[] cells, float factor) => new(Width, Height, Cells, clearing) { charged = cells, toll = factor };
+    internal float Toll(int x, int z) => charged == null || charged[z * Width + x] ? 1 : toll;
     internal byte At(int x, int z) => (uint)x < (uint)Width && (uint)z < (uint)Height ? Cells[z * Width + x] : Blocked;
     internal float TreeCost(int x, int z) => clearing?.GetValueOrDefault(z * Width + x) ?? 0;
     internal float TreeCost(Pose p, DriveMotion m)
@@ -213,7 +218,7 @@ internal sealed class RouteGrid(int width, int height, byte[] terrain, Dictionar
         if (!HasTrees) return this;
         var copy = (byte[])Cells.Clone();
         foreach (int index in clearing.Keys) copy[index] = Blocked;
-        return new(Width, Height, copy);
+        return new(Width, Height, copy) { charged = charged, toll = toll };
     }
     internal bool CanPark(Chassis car, Pose p)
     {

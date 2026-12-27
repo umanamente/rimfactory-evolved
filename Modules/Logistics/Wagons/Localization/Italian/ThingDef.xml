@@ -3,9 +3,9 @@
   <RFE_WagonPlatform.label>Carro da costruzione</RFE_WagonPlatform.label>
   <RFE_WagonPlatform.description>Un deposito mobile. Scegli tu parcheggio e materiali, oppure lascia che il carro scelga per i cantieri vicini. I coloni lo caricano.</RFE_WagonPlatform.description>
   <RFE_WagonCourier.label>Corriere da costruzione</RFE_WagonCourier.label>
-  <RFE_WagonCourier.description>Un carro in rete compatto che riceve consegne da più depositi digitali. Può raggiungere i cantieri automaticamente.</RFE_WagonCourier.description>
+  <RFE_WagonCourier.description>Un carro in rete compatto che riceve consegne da più depositi digitali. Può raggiungere i cantieri automaticamente. La batteria integrata si ricarica dai cavi elettrici vicini.</RFE_WagonCourier.description>
   <RFE_WagonCaravan.label>Carovana da costruzione</RFE_WagonCaravan.label>
-  <RFE_WagonCaravan.description>Un lungo carro in rete che può ricevere un secondo snodo. Supporta la guida automatica e la consegna senza fili.</RFE_WagonCaravan.description>
+  <RFE_WagonCaravan.description>Un lungo carro in rete che può ricevere un secondo snodo. Supporta la guida automatica e la consegna senza fili. La batteria integrata si ricarica dai cavi elettrici vicini.</RFE_WagonCaravan.description>
   <RFE_WagonService.label>modernizzazione del carro</RFE_WagonService.label>
   <RFE_WagonService.description>Consegna qui le parti per installare il modulo scelto in un carro parcheggiato.</RFE_WagonService.description>
   <RFE_WagonTransit.label>carro in viaggio</RFE_WagonTransit.label>

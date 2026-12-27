@@ -87,7 +87,7 @@ public sealed class LocalizationCompletenessTests
             // Other English text left verbatim requires review.
             string[] neutral =
             [
-                "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
+                "RFE_WagonShare", "RFE_WagonSeconds", "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
                 "PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append", "PRF.AutoMachineTool.SupplyPower.BreakDownLine_End",
                 "PRF.ThornyAuthor", "ProjectRimFactoryModName", "PRFViewOrdo", "PRF_UTD_ModExtension_Skills_Base",
                 "PRF_UTD_DefModExtension_DroneStation_UnlimitedRange",
@@ -99,14 +99,14 @@ public sealed class LocalizationCompletenessTests
                 "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRFDroneName", "PRF_Magenta",
                 "PRF_ModifyProduct_Percent", "RFE.Quantum.Item", "RFE.Quantum.Total", "RFE.Slaughter.Total", "RFE_DisplayCoral",
                 "RFE_DisplayPixels", "RFE_DroneControl_Title", "RFE_OutputNormal", "RFE_Stock_Material",
-                "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial"
+                "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial", "RFE_WagonSumAll"
             ];
             string[] localizedCognates = language switch
             {
                 "PortugueseBrazilian" => portuguese,
                 "Italian" =>
                 [
-                    "PRFDroneName", "PRF_Magenta", "RFE_Group_No", "RFE_WagonMax", "RFE_WagonMin",
+                    "RFE_WagonFuelName", "PRFDroneName", "PRF_Magenta", "RFE_Group_No", "RFE_WagonMax", "RFE_WagonMin",
                     "PRF.AutoMachineTool.SupplyPower.TabName", "RFE_Ports_High", "RFE_Ports_Low",
                     "RFE_WagonModuleController"
                 ],
@@ -116,7 +116,7 @@ public sealed class LocalizationCompletenessTests
                 ],
                 "French" =>
                 [
-                    "PRFDroneName", "PRF_Cyan", "PRF_DescriptionPeriodMinutes", "PRF_Magenta", "RFE.Collection.Tab", "RFE.Quantum.Total", "RFE.Slaughter.Blast", "RFE.Slaughter.Total",
+                    "RFE_WagonFuelName", "PRFDroneName", "PRF_Cyan", "PRF_DescriptionPeriodMinutes", "PRF_Magenta", "RFE.Collection.Tab", "RFE.Quantum.Total", "RFE.Slaughter.Blast", "RFE.Slaughter.Total",
                     "RFE_DisplayCassette", "RFE_DisplayPixels", "RFE_DroneControl_Title",
                     "RFE_Group_Style", "RFE_Output_Machine", "RFE_Output_Where",
                     "RFE_Ports_Count", "RFE_Ports_High", "RFE_Ports_Low", "RFE_Ports_Port",
@@ -140,7 +140,7 @@ public sealed class LocalizationCompletenessTests
                 [
                     "PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal", "PRF_ChangeColorGizmo",
                     "PRF_Magenta", "RFE.Quantum.Total", "RFE.Slaughter.Total", "RFE_DisplayCoral", "RFE_DroneControl_Title",
-                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial",
+                    "RFE_Group_No", "RFE_Stock_Material", "RFE_Stock_Total", "RFE_WagonDrones", "RFE_WagonMaterial", "RFE_WagonSumAll",
                     "PRF.AutoMachineTool.SupplyPower.TabName", "RFE_OutputNormal"
                 ],
                 _ => []
