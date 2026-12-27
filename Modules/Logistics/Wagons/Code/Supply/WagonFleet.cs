@@ -48,6 +48,21 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
         if (view.Owner == w) view.Stop();
         Request();
     }
+    /// <summary>The map in the wagon window. It stays when the window closes, so it is there at once the next time.</summary>
+    internal readonly WagonMap Picture = new();
+    public override void FinalizeInit()
+    {
+        base.FinalizeInit();
+        // A save is loaded on another thread, but only the main thread may read pictures.
+        if (Count > 0) LongEventHandler.ExecuteWhenFinished(() => WagonMap.Prepare(map));
+    }
+    // Once per frame, also while the game is paused.
+    public override void MapComponentUpdate()
+    {
+        base.MapComponentUpdate();
+        if (Parked.Count + Moving.Count > 0 && Find.CurrentMap == map && !Find.WindowStack.IsOpen<WagonWindow>()) Picture.Upkeep(map);
+    }
+
     private bool hooks;
     internal void EnsureStorageHooks()
     {
@@ -58,6 +73,7 @@ public sealed class WagonFleet(Map map) : MapComponent(map), IDisposable
     public void Dispose()
     {
         view.Stop();
+        Picture.Dispose();
         foreach (var wagon in searches.Keys.ToArray()) CancelSearch(wagon);
         foreach (var transit in Moving) transit.CancelRouteWorker();
         if (!hooks) return;

@@ -202,6 +202,7 @@ public sealed partial class InterfaceProbe
             var clock = System.Diagnostics.Stopwatch.StartNew();
             double worst = 0, first = 0;
             int frames = 0;
+            bool partial = false;
             for (; frames < 400; frames++)
             {
                 double start = clock.Elapsed.TotalMilliseconds;
@@ -210,6 +211,7 @@ public sealed partial class InterfaceProbe
                 first += spent;
                 worst = Math.Max(worst, spent);
                 if (map.Complete) break;
+                partial |= map.Picture != null;
             }
             double later = clock.Elapsed.TotalMilliseconds, peak = 0;
             for (int i = 0; i < 1000; i++)
@@ -219,7 +221,7 @@ public sealed partial class InterfaceProbe
                 peak = Math.Max(peak, clock.Elapsed.TotalMilliseconds - start);
             }
             later = (clock.Elapsed.TotalMilliseconds - later) / 1000;
-            Check("wagon-map", map.Complete && later < .5, $"{Map.Size}: first picture {first:F1} ms in {frames + 1} frames, worst {worst:F2} ms; later {later:F3} ms a frame, worst {peak:F2} ms");
+            Check("wagon-map", map.Complete && map.Picture != null && !partial && later < .5 && caravan.Fleet.Picture.Complete, $"{Map.Size}: first picture {first:F1} ms in {frames + 1} frames, worst {worst:F2} ms; later {later:F3} ms a frame, worst {peak:F2} ms");
         }
         // A wagon with too little energy keeps the order, says why it waits, and leaves when the battery has enough.
         foreach (int i in Press(caravan.Title)) yield return i;

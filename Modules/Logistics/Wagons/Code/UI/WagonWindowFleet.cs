@@ -73,9 +73,9 @@ internal sealed partial class WagonWindow
     private void MapView(Rect area, float scale, ref Wagon over)
     {
         Box(area.ExpandedBy(1), Fog, Tone(0x52666F));
-        if (map.Picture is { } picture)
+        if (map?.Picture is { } picture)
         {
-            GUI.color = new Color(.86f, .86f, .86f);
+            GUI.color = new Color(.86f, .86f, .86f, map.Opacity);
             GUI.DrawTexture(area, picture);
             GUI.color = Color.white;
         }

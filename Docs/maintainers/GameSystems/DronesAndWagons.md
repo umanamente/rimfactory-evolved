@@ -46,6 +46,8 @@ The Power link upgrade takes power from the grid of a linked storage, so it need
 
 The light on the conduit is one rectangle per charging wagon. The shader moves it by game time. `WagonGlow` changes its values only when the wagon takes another conduit, or starts or stops charging. A parked wagon that charges shows the light for 180 ticks after it arrives or begins to charge, and while it is selected. With an almost full battery it would begin after every delivery, so then only the arrival counts. A visible wagon that needs power and has no conduit in reach also looks for one a little further away, four times per second, to show the wire as too short.
 
+`WagonMap` paints the small map of the wagon window on the main thread, because the lists of things on a cell and the pictures are not safe to read elsewhere. It works before the window opens: 0.05 ms per frame while the game runs, up to 1 ms while it is paused, then a rest of one minute. The average colours of all pictures take much longer than the painting, so a save with wagons reads them behind the loading screen. The route snapshot cannot replace it, because it knows only where a wagon can drive.
+
 The window reads its numbers from `Gain`, the same class that the wagon uses. `Wagon.State` is the only place that decides what a wagon says about itself. The turntable renders the model of the wagon with a hidden camera, only while the window is open.
 
 A trip stores its route and travelled time. Older routes keep their original format. Do not reinterpret `poses` or `moves` when changing the newer `drivePoses` data.

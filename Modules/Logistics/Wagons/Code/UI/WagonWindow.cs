@@ -26,7 +26,9 @@ internal sealed partial class WagonWindow : Window
     private Vector2 paneScroll, fleetScroll;
     private readonly List<Wagon> wagons = [];
     private readonly WagonTurntable turntable = new();
-    private readonly WagonMap map = new();
+    // The picture of this map, and whether it was on the screen in the last frame.
+    private WagonMap map;
+    private bool mapShown;
     private Texture stage;
     private Rect stageArea;
     private Vector3 plate;
@@ -93,11 +95,12 @@ internal sealed partial class WagonWindow : Window
         Refresh();
         if (wagons.Count == 0) { Close(false); return; }
         if (!wagons.Contains(current)) Choose(wagons[0]);
-        if (fleet)
-        {
-            map.Update(Find.CurrentMap);
-            return;
-        }
+        map = Find.CurrentMap.GetComponent<WagonFleet>().Picture;
+        if (fleet && !mapShown) map.Refresh();
+        mapShown = fleet;
+        // The first picture is painted before the player opens the map.
+        if (fleet || !map.Complete) map.Update(Find.CurrentMap);
+        if (fleet) return;
         turntable.Turn(Time.unscaledDeltaTime, turntable.Held && Input.GetMouseButton(0) ? UI.MousePositionOnUI.x : null);
         if (stageArea.width > 1) stage = turntable.Draw(current, stageArea.size, plate, current.TakesPower);
     }
@@ -112,7 +115,6 @@ internal sealed partial class WagonWindow : Window
     {
         if (typing != null) UI.UnfocusCurrentControl();
         turntable.Dispose();
-        map.Dispose();
         base.PostClose();
     }
 
