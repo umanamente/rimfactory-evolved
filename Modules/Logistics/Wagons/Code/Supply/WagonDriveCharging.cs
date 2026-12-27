@@ -69,6 +69,21 @@ internal sealed class WagonDriveCharging(Map map)
         }
     }
 
+    // What a net can give this wagon, without what the wagon takes from it now.
+    internal static float Offer(PowerNet net, Wagon wagon)
+    {
+        float surplus = net.CurrentEnergyGainRate() / CompPower.WattsToWattDaysPerTick;
+        if (wagon.Spawned && wagon.Socket is { PowerOn: true } socket && socket.PowerNet == net) surplus -= socket.PowerOutput;
+        return WagonPower.Draw(surplus, net.CurrentStoredEnergy(), Storage(net));
+    }
+
+    private static float Storage(PowerNet net)
+    {
+        float storage = 0;
+        foreach (var battery in net.batteryComps) storage += battery.Props.storedEnergyMax;
+        return storage;
+    }
+
     private float Charge(Wagon wagon, PowerNet net, float limit)
     {
         float taken = Take(net, limit);
@@ -80,9 +95,7 @@ internal sealed class WagonDriveCharging(Map map)
     {
         if (!supplies.TryGetValue(net, out var supply))
         {
-            float storage = 0;
-            foreach (var battery in net.batteryComps) storage += battery.Props.storedEnergyMax;
-            supplies[net] = supply = new(net.CurrentEnergyGainRate() / CompPower.WattsToWattDaysPerTick, net.CurrentStoredEnergy(), storage);
+            supplies[net] = supply = new(net.CurrentEnergyGainRate() / CompPower.WattsToWattDaysPerTick, net.CurrentStoredEnergy(), Storage(net));
         }
         float watts = Math.Min(limit, WagonPower.Draw(supply.Surplus, supply.Stored, supply.Storage));
         float energy = watts * CompPower.WattsToWattDaysPerTick * Wagon.ChargeInterval;

@@ -42,10 +42,10 @@ public class WagonPowerTests
     public void EveryLegGetsItsNearestWire()
     {
         const int width = 40, height = 20;
-        var cells = new bool[width * height];
+        var cells = new float[width * height];
         // A wire along the first half of the route, and one that is a cell too far away.
-        for (int x = 0; x < 15; x++) cells[13 * width + x] = true;
-        cells[17 * width + 30] = true;
+        for (int x = 0; x < 15; x++) cells[13 * width + x] = 10000;
+        cells[17 * width + 30] = 10000;
         var forward = DriveMoves.For(new Chassis(2, 0, 0), new Pose(1, 10, 0, 0)).First(m => !m.Reverse && m.To(new Pose(1, 10, 0, 0)) == new Pose(2, 10, 0, 0));
         var route = Enumerable.Range(1, 32).Select(x => new DriveLeg(new Pose(x, 10, 0, 0), forward, 1, 1)).ToList();
         new WagonWires(width, height, cells, Gain.WireReach(0)).Connect(route);
@@ -61,7 +61,7 @@ public class WagonPowerTests
     [Fact]
     public void WiresAtTheMapEdgeAreInside()
     {
-        var wires = new WagonWires(8, 8, Enumerable.Range(0, 64).Select(i => i is 0 or 63).ToArray(), Gain.WireReach(0));
+        var wires = new WagonWires(8, 8, Enumerable.Range(0, 64).Select(i => i is 0 or 63 ? 10000f : 0).ToArray(), Gain.WireReach(0));
         Assert.Equal(1, wires.Nearest(0, 0));
         Assert.Equal(64, wires.Nearest(7, 7));
         Assert.Equal(0, wires.Nearest(0, 7));

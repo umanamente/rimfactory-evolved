@@ -215,8 +215,9 @@ public sealed partial class InterfaceProbe
         foreach (int i in Press(caravan.Title)) yield return i;
         foreach (int i in Press(W("Upgrades"))) yield return i;
         caravan.Tank.ConsumeFuel(caravan.Tank.Fuel);
-        caravan.Charge = .1f;
-        caravan.Fleet.Order(caravan, P(30, -14));
+        // The way north leaves the conduit at once, and the storages give nothing, so it has to charge first.
+        foreach (var link in caravan.Links) link.Power = false;
+        caravan.Fleet.Order(caravan, P(19, 6));
         void Run(Func<bool> done)
         {
             for (int i = 0; i < 400 && !done(); i++)
@@ -226,7 +227,12 @@ public sealed partial class InterfaceProbe
                 Thread.Sleep(2);
             }
         }
-        Run(() => caravan.TripCost > 0 || !caravan.Spawned);
+        Run(() =>
+        {
+            if (caravan.TripCost > 0 || !caravan.Spawned) return true;
+            caravan.Charge = .1f;
+            return false;
+        });
         Places.Clear();
         yield return 8;
         Check("wagon-waits", caravan.WaitsForEnergy && caravan.Explanation != null && Shown(caravan.State.Text),

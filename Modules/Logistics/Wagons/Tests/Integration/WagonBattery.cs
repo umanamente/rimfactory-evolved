@@ -14,7 +14,7 @@ public sealed partial class MachineTests
         Section("Reach", WagonReachesFurther);
         Section("Shortage", WagonLeavesPowerForTheColony);
         Section("Trip", WagonDrivesOnBattery);
-        Section("Halt", WagonGetsUnusedChargeBack);
+        Section("Halt", WagonPaysOnlyForTheWay);
         Section("Supply", WagonOrdersOnBattery);
         Section("Chemfuel", ChargeIsNoChemfuel);
         Section("Save", WagonChargeSaved);
@@ -180,21 +180,26 @@ public sealed partial class MachineTests
         wagon.Destroy();
     }
 
-    private void WagonGetsUnusedChargeBack()
+    // The energy goes in small parts, so a wagon that is stopped early has paid for nothing else.
+    private void WagonPaysOnlyForTheWay()
     {
         PrepareMap(unlimitedPower: false);
         var wagon = Park("RFE_WagonCourier", At(-14, 0), charge: 5, fuel: 5);
         var tank = wagon.GetComp<CompRefuelable>();
-        float fuel = tank.Fuel, paid = 0;
+        float fuel = tank.Fuel, last = 5, half = 0, largest = 0;
         int begun = 0;
         Drive(wagon, At(14, 0), 2400, transit =>
         {
-            if (begun++ == 0) paid = 5 - Charge((Wagon)transit.GetDirectlyHeldThings()[0]);
+            float now = Charge((Wagon)transit.GetDirectlyHeldThings()[0]);
+            largest = Math.Max(largest, last - now);
+            last = now;
+            if (++begun == 300) half = 5 - now;
             return begun == 300;
         }, At(-2, 0));
         float used = 5 - Charge(wagon);
-        Record(wagon.Spawned && used > 0 && used < paid - .1f, $"Halt: the unused charge comes back ({used:F2} of {paid:F2} used)");
-        Record(tank.Fuel == fuel, "Halt: it does not come back as chemfuel");
+        Record(largest is > 0 and < .05f, $"Halt: the battery empties in small parts (at most {largest:F3} at once)");
+        Record(wagon.Spawned && half > .05f && used > half && used < .9f, $"Halt: only the way is paid ({half:F2} at the stop, {used:F2} in all)");
+        Record(tank.Fuel == fuel, "Halt: the tank stays full");
         wagon.Destroy();
     }
 

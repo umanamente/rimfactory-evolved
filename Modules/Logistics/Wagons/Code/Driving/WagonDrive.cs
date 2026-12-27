@@ -410,7 +410,7 @@ internal static class DriveMoves
     }
 }
 
-internal readonly record struct DriveLeg(Pose From, DriveMotion Step, float Cost, float Terrain, float Clearing = 0, int Wire = 0);
+internal readonly record struct DriveLeg(Pose From, DriveMotion Step, float Cost, float Terrain, float Clearing = 0, int Wire = 0, float Watts = 0);
 
 internal sealed class DriveSearch
 {
@@ -462,7 +462,7 @@ internal sealed class DriveSearch
                 if ((uint)next.X >= (uint)grid.Width || (uint)next.Z >= (uint)grid.Height) continue;
                 float cut = grid.TreeCost(p, m);
                 float cost = (float)m.Length * ground * (m.Reverse ? 1.35f : 1f) + (m.Shunt ? 2.0f : m.Spin ? 1.5f : 0) + cut;
-                float g = n.g + cost;
+                float g = n.g + cost * grid.Toll(next.X, next.Z);
                 if (g + heuristic(next) > costLimit) continue;
                 if (visited.TryGetValue(next, out var old) && old.cost <= g) continue;
                 visited[next] = (g, new(p, m, cost, ground, cut)); open.Enqueue((next, g), g + heuristic(next));

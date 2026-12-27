@@ -30,6 +30,7 @@ public sealed partial class Wagon
             (string key, WagonMood mood) = Trip is { } trip
                 ? trip.StoppedInTransit ? ("StateStopped", WagonMood.Warning)
                 : trip.Cutting ? ("StateCutting", WagonMood.Calm)
+                : trip.WaitingFor > 0 ? (TakesPower ? "StateChargingTrip" : "StateNoEnergy", TakesPower ? WagonMood.Good : WagonMood.Warning)
                 : TakesPower ? ("StateDrivingCharging", WagonMood.Good) : ("StateDriving", WagonMood.Good)
                 : Servicing ? ("StateFitting", WagonMood.Calm)
                 : Status == "RFE_WagonServiceSpace" ? ("StateNoSpace", WagonMood.Warning)
@@ -47,10 +48,15 @@ public sealed partial class Wagon
     internal string StateDetails => Trip is { } trip ? trip.GetInspectString() : Explanation;
     internal string Explanation =>
         WaitsForEnergy ? Network && TakesPower && TripCharge <= 1
-            ? "RFE_WagonWaitCharge".Translate((Mathf.Ceil(TripCharge * 100) / 100).ToStringPercent("F0"), (Mathf.Floor(Charge / BatteryCapacity * 100) / 100).ToStringPercent("F0"))
+            ? WaitingText(TripCost)
             : (Network ? "RFE_WagonWaitEnergy" : "RFE_WagonWaitFuel").Translate()
         : !Status.NullOrEmpty() ? (Network && Status == "RFE_WagonFuel" ? "RFE_WagonEnergy" : Status).Translate()
         : SavesEnergy ? "RFE_WagonSaves".Translate(WagonPower.RoadShare.ToStringPercent("F0")) : null;
+
+    /// <summary>At what charge a wagon that needs this energy goes on.</summary>
+    internal string WaitingText(float energy) => TakesPower
+        ? "RFE_WagonWaitCharge".Translate((Mathf.Ceil((energy - Tank.Fuel) / BatteryCapacity * 100) / 100).ToStringPercent("F0"), (Mathf.Floor(Charge / BatteryCapacity * 100) / 100).ToStringPercent("F0"))
+        : "RFE_WagonWaitEnergy".Translate();
 
     internal void SetAutomatic(bool value)
     {

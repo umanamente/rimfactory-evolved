@@ -87,6 +87,8 @@
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonFreeDrive.cs" Link="WagonFreeDrive.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonPlanner.cs" Link="WagonPlanner.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonWires.cs" Link="WagonWires.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonForecast.cs" Link="WagonForecast.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Code/Driving/WagonRouteRequest.cs" Link="WagonRouteRequest.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Code/Supply/WagonPower.cs" Link="WagonPower.cs" />
   </ItemGroup>
   <Target Name="PrepareTestPackage" BeforeTargets="VSTest;CoreCompile" Condition="'$(DesignTimeBuild)' != 'true' And '$(PreparedPackage)' != 'true'">
@@ -175,6 +177,7 @@
     <Compile Include="../../Framework/Unit/VideoTests.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonDriveTests.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonPowerTests.cs" />
+    <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonForecastTests.cs" />
     <Compile Include="../../../Modules/Logistics/Wagons/Tests/Unit/WagonTests.cs" />
     <Compile Include="../../../Compatibility/RimFactory/Drones/Tests/Unit/WarDroneStationTests.cs" />
   </ItemGroup>

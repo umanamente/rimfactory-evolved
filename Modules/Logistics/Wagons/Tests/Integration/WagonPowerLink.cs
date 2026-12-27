@@ -101,7 +101,7 @@ public sealed partial class MachineTests
         Connect(wagon, store);
         Install(wagon);
         var transit = Send(wagon, At(14, -8));
-        float before = Charge(wagon), taken = Taken(battery, store, () => AdvanceGrid(300)), gained = Charge(wagon) - before;
+        float before = Charge(wagon) + Driven(wagon), taken = Taken(battery, store, () => AdvanceGrid(300)), gained = Charge(wagon) + Driven(wagon) - before;
         Record(transit != null && !wagon.Spawned && gained > .15f && !TakesPower(transit), $"Driving: the wagon charges without a wire ({gained:F2})");
         Record(Math.Abs(taken - gained * 50) < 1.5f, $"Driving: the grid of the storage pays for it ({taken:F1} Wd for {gained * 50:F1})");
         for (int i = 0; i < 1300; i++) Advance(1);

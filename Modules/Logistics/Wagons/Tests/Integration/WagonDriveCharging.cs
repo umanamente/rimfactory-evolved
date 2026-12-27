@@ -83,9 +83,9 @@ public sealed partial class MachineTests
         bool before = TakesPower(transit);
         foreach (var wire in map.listerThings.AllThings.Where(t => t.def.defName == "PowerConduit").ToArray()) wire.Destroy();
         AdvanceGrid(61);
-        float charge = Charge(wagon);
+        float charge = Charge(wagon) + Driven(wagon);
         AdvanceGrid(200);
-        Record(before && !TakesPower(transit) && Charge(wagon) == charge, "Cut wire: charging stops");
+        Record(before && !TakesPower(transit) && Math.Abs(Charge(wagon) + Driven(wagon) - charge) < .001f, "Cut wire: charging stops");
         for (int i = 0; i < 1300; i++) Advance(1);
         Record(wagon.Spawned, "Cut wire: the wagon arrives anyway");
         wagon.Destroy();
@@ -105,9 +105,9 @@ public sealed partial class MachineTests
         var fleet = map.GetComponent<WagonFleet>();
         for (int i = 0; i < 2; i++) AccessTools.Method(typeof(WagonFleet), "Order").Invoke(fleet, [wagons[i], At(14, i == 0 ? -4 : 5)]);
         for (int i = 0; i < 400; i++) { AdvanceGrid(1); if (wagons.Any(w => w.Spawned)) Thread.Sleep(2); }
-        float start = wagons.Sum(Charge);
+        float start = wagons.Sum(w => Charge(w) + Driven(w));
         AdvanceGrid(300);
-        float gained = wagons.Sum(Charge) - start, made = generator.GetComp<CompPowerTrader>().PowerOutput * 300 / 60000 / 50;
+        float gained = wagons.Sum(w => Charge(w) + Driven(w)) - start, made = generator.GetComp<CompPowerTrader>().PowerOutput * 300 / 60000 / 50;
         Record(wagons.All(w => !w.Spawned) && made > 0 && Math.Abs(gained - made) < .01f, $"Shared: both get what the generator makes ({gained:F3} of {made:F3})");
         for (int i = 0; i < 1100; i++) Advance(1);
         foreach (var wagon in wagons) wagon.Destroy();
@@ -142,9 +142,10 @@ public sealed partial class MachineTests
             File.Delete(file);
             GenSpawn.Spawn(loaded, place, map, Rot4.North, WipeMode.Vanish, respawningAfterLoad: true);
             wagon = (Wagon)loaded.GetDirectlyHeldThings()[0];
-            float before = Charge(wagon);
+            float before = Charge(wagon) + Driven(wagon);
             AdvanceGrid(240);
-            Record(old ? Charge(wagon) == before : Charge(wagon) > before, old ? "Save: a trip from an older save goes on without charging" : "Save: a loaded trip goes on charging");
+            float after = Charge(wagon) + Driven(wagon);
+            Record(old ? Math.Abs(after - before) < .001f : after > before + .1f, old ? "Save: a trip from an older save goes on without charging" : "Save: a loaded trip goes on charging");
             AdvanceGrid(1300);
             Record(wagon.Spawned, "Save: the loaded trip ends");
             wagon.Destroy();
