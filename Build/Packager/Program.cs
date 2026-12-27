@@ -23,7 +23,7 @@ try
         case "package":
             if (args.Length != 4) throw new ArgumentException("Expected both assembly paths.");
             project.VerifyAssemblies(args[2], args[3]);
-            project.Package(args[2], args[3]);
+            project.Package(args[2], args[3], Environment.GetEnvironmentVariable("ReportServer"));
             break;
         default:
             throw new ArgumentException($"Unknown command: {args[0]}");
@@ -423,7 +423,7 @@ sealed partial class ProjectLayout(string root)
             throw new InvalidDataException($"{path} is not a PNG image.");
     }
 
-    public void Package(string main, string conflict)
+    public void Package(string main, string conflict, string? reportServer = null)
     {
         Add("Languages/TRANSLATORS.md", At("Docs/maintainers/Localization/Translators.md"));
         Add("About/About.xml", At("Build/Package/About/About.xml"));
@@ -434,6 +434,10 @@ sealed partial class ProjectLayout(string root)
             CheckPreview(preview);
             Add("About/Preview.png", preview);
         }
+        // The address of the report server is not in the source.
+        var reports = Read(At("Build/Package/About/TellTheModder.xml"));
+        if (!string.IsNullOrEmpty(reportServer)) reports.Root!.AddFirst(new XElement("server", reportServer));
+        documents.Add("About/TellTheModder.xml", reports);
         foreach (var file in new[] { "LICENSE", "CREDITS.md", "THIRD_PARTY_NOTICES.md" })
             Add(file, At(file));
         foreach (var file in Files(At("LICENSES"))) Add(Relative(root, file), file);

@@ -312,6 +312,7 @@ sealed partial class ProjectLayout
         {
             "About/About.xml" => "ModMetaData",
             "About/Manifest.xml" => "Manifest",
+            "About/TellTheModder.xml" => "TellTheModder",
             "LoadFolders.xml" => "loadFolders",
             _ => parts[0] switch
             {

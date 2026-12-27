@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mod "Tell the Modder" reads this file. The release build adds the address of the report server. -->
+<TellTheModder>
+  <statuses>https://raw.githubusercontent.com/umanamente/rfe/reports/reports.json</statuses>
+  <github>https://github.com/umanamente/rimfactory-evolved</github>
+  <namespaces>
+    <li>ProjectRimFactory</li>
+    <li>RimFactoryEvolved</li>
+  </namespaces>
+  <facts>ProjectRimFactory.Common.ReportSetup:Facts</facts>
+  <warns>ProjectRimFactory.Common.MachineOverlay:Warns</warns>
+</TellTheModder>

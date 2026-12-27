@@ -10,6 +10,8 @@ The report contains the game log, the list of mods, the settings of RimFactory E
 
 If direct sending does not work, the form offers GitHub and Steam. Reports there are public.
 
+If the mod Tell the Modder is active, it shows its own bug icon and sends the report. RimFactory Evolved then hides its icon and its button in the settings.
+
 ## General
 
 | Setting | Effect |
