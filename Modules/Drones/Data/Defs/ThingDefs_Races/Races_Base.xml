@@ -166,6 +166,8 @@
     <defaultFactionType>PlayerColony</defaultFactionType>
     <aiAvoidCover>true</aiAvoidCover>
     <isFighter>false</isFighter>
+    <!-- Drones fly over traps. The flight of birds in the game ends after a time limit and with most jobs. -->
+    <immuneToTraps>true</immuneToTraps>
     <lifeStages>
       <li>
         <bodyGraphicData>
