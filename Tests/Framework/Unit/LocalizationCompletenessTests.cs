@@ -87,7 +87,7 @@ public sealed class LocalizationCompletenessTests
             // Other English text left verbatim requires review.
             string[] neutral =
             [
-                "RFE_WagonShare", "RFE_WagonSeconds", "RFE_WagonWattDays", "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
+                "RFE_WagonShare", "RFE_WagonSeconds", "PRF.AutoMachineTool.SupplyPower.PercentLabel", "PRF.AutoMachineTool.SupplyPower.wdLabel",
                 "PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append", "PRF.AutoMachineTool.SupplyPower.BreakDownLine_End",
                 "PRF.ThornyAuthor", "ProjectRimFactoryModName", "PRFViewOrdo", "PRF_UTD_ModExtension_Skills_Base",
                 "PRF_UTD_DefModExtension_DroneStation_UnlimitedRange",

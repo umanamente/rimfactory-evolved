@@ -73,7 +73,7 @@
   <RFE_WagonDirectionSend>Enviar</RFE_WagonDirectionSend>
   <RFE_WagonDirectionBoth>Ambos</RFE_WagonDirectionBoth>
   <RFE_WagonLimitSend>Limitar o envio</RFE_WagonLimitSend>
-  <RFE_WagonModuleDroneBay>Compartimento de drones</RFE_WagonModuleDroneBay>
+  <RFE_WagonModuleDroneBay>Baia de drones</RFE_WagonModuleDroneBay>
   <RFE_WagonDrones>Drones</RFE_WagonDrones>
   <RFE_WagonDronesEnabled>Drones de construção</RFE_WagonDronesEnabled>
   <RFE_WagonDronesHelp>Entrega materiais da carroça às obras próximas. Quando a carroça recebe ordem de partir, os drones terminam as entregas e voltam antes.</RFE_WagonDronesHelp>
@@ -89,7 +89,7 @@
   <RFE_WagonSupplyOnly>O depósito de arquivo só fornece. Ele não recebe nada de volta.</RFE_WagonSupplyOnly>
   <RFE_WagonOpen>Janela da carroça</RFE_WagonOpen>
   <RFE_WagonOpenDesc>Módulos, carga, depósitos e energia desta carroça, e uma tabela de todas as carroças do mapa.</RFE_WagonOpenDesc>
-  <RFE_WagonFleet>Todas as carroças</RFE_WagonFleet>
+  <RFE_WagonFleet>Todas</RFE_WagonFleet>
   <RFE_WagonName1>Carroça {0}</RFE_WagonName1>
   <RFE_WagonName2>Mensageira {0}</RFE_WagonName2>
   <RFE_WagonName3>Caravana {0}</RFE_WagonName3>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Carregando, entregas em espera</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Bateria fraca, entregas em espera</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Bateria</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Capacidade da bateria</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Capacidade e alcance</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} células</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Carregando para a viagem</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Longe demais</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Bateria e tanque cheios não bastam para esta viagem</RFE_WagonTooFar>

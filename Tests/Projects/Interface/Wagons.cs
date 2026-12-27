@@ -1,4 +1,5 @@
 using System;
+using HarmonyLib;
 using ProjectRimFactory.Storage;
 using ProjectRimFactory.Wagons;
 using RimWorld;
@@ -162,6 +163,11 @@ public sealed partial class InterfaceProbe
         foreach (int i in Press(W("Upgrades"))) yield return i;
         foreach (int i in Press(W("ModuleDroneBay"))) yield return i;
         Shot("wagon-research", area);
+        yield return 5;
+        // The gauge of the battery has the same name as the upgrade, so the card is not clicked by its text.
+        AccessTools.Field(typeof(WagonWindow), "module").SetValue(window, Module.Battery);
+        yield return 5;
+        Shot("wagon-battery", area);
         yield return 5;
         foreach (int i in Press(platform.Title)) yield return i;
         foreach (int i in Press(W("ModuleTyres"))) yield return i;

@@ -4,11 +4,9 @@ using System.Collections.Generic;
 namespace ProjectRimFactory.Wagons;
 
 // Where the power conduits were when the route was requested. Read on the route thread.
-internal sealed record WagonWires(int Width, int Height, bool[] Cells)
+// The reach is the half of a square, as when the game connects a parked device.
+internal sealed record WagonWires(int Width, int Height, bool[] Cells, int Reach)
 {
-    // The same square in which the game connects a parked device.
-    internal const int Reach = 6;
-
     internal static int Cell(int wire) => wire - 1;
 
     // Finds the nearest wire once for every leg, so that nothing is searched during the trip.

@@ -20,7 +20,7 @@ public sealed partial class Wagon
 
     internal WagonTransit Trip => ParentHolder as WagonTransit;
     internal Thing OnMap => Spawned ? this : Trip;
-    internal bool TakesPower => PowerSource != null || (Trip?.Charging ?? OnWire);
+    internal bool TakesPower => PowerSource != null || (Trip?.Charging ?? ByWire);
 
     /// <summary>What the wagon does now, in two or three words.</summary>
     internal (string Text, WagonMood Mood) State

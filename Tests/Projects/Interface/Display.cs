@@ -82,7 +82,7 @@ internal sealed class UiResult
         if (Failures.Count != 0) return;
         string[] shots = r.Input != null ? ["restored"] :
             ["day", "night", "build", "ports", "drills", "tooltip", "limits", "stores", "filter", "map-pick", "output", "group", "group-create", "work", "flight", "done", "order",
-             "arm", "arm-filter", "arm-keep", "arm-batches", "arm-group", "batch", "batch-collect", "batch-fill", "batch-map", "batch-line", "stock", "stock-tree", "wagon-glow", "wagon-button", "wagon-upgrades", "wagon-queue", "wagon-research", "wagon-platform", "wagon-supplies", "wagon-picker", "wagon-settings", "wagon-links", "wagon-more", "wagon-fleet", "wagon-waits",
+             "arm", "arm-filter", "arm-keep", "arm-batches", "arm-group", "batch", "batch-collect", "batch-fill", "batch-map", "batch-line", "stock", "stock-tree", "wagon-glow", "wagon-button", "wagon-upgrades", "wagon-queue", "wagon-research", "wagon-platform", "wagon-supplies", "wagon-picker", "wagon-settings", "wagon-links", "wagon-more", "wagon-battery", "wagon-fleet", "wagon-waits",
              "clearing-sign", "clearing-choice", "clearing-area", "clearing-ask", "clearing-unload", "clearing-alert",
              "report-button", "report-warning", "report-settings", "report-empty", "report"];
         string[] required = r.Input != null ? ["restore", "port", "language", "format", "catalog-coverage"] :

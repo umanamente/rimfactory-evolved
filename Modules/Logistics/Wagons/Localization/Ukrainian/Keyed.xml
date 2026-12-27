@@ -158,7 +158,7 @@
   <RFE_WagonEmpty>Акумулятор порожній</RFE_WagonEmpty>
   <RFE_WagonDronesReady>Готові: {0}</RFE_WagonDronesReady>
   <RFE_WagonOnBoard>Завжди на борту</RFE_WagonOnBoard>
-  <RFE_WagonRefillBelow>Поповнювати, якщо менше</RFE_WagonRefillBelow>
+  <RFE_WagonRefillBelow>Поповнювати від</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Поповнювати до</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>Немає вільного місця</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Додати матеріал</RFE_WagonAddMaterial>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Заряджається, доставка чекає</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Малий заряд, доставка чекає</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Акумулятор</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Ємність акумулятора</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Ємність і дальність</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} клітинок</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Заряджається для поїздки</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Занадто далеко</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Повного акумулятора й повного бака не вистачить для цієї поїздки</RFE_WagonTooFar>

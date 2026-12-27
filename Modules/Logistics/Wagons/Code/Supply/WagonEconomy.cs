@@ -14,6 +14,8 @@ internal static class Gain
     internal static int Interval(int level) => 180 - 15 * level - (level > 0 ? 15 : 0);
     // In units of energy, like the tank.
     internal static int Battery(int level) => level switch { 0 => 20, 1 => 30, 2 => 45, _ => 60 };
+    /// <summary>How far away a conduit can charge the wagon. The first battery reaches as far as any device in the game.</summary>
+    internal static int WireReach(int level) => 6 + 2 * level;
     internal static int Links(int level) => 3 + level;
     internal static int DroneRadius(int level) => level == 0 ? 0 : 6 + level * 6;
 }

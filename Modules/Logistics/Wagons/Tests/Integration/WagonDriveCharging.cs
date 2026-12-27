@@ -11,6 +11,7 @@ public sealed partial class MachineTests
     private void WagonDriveCharging()
     {
         Section("Along a wire", WagonChargesOnTheWay);
+        Section("Far wire", WagonDrivesPastAFarWire);
         Section("Cut wire", WagonPassesACutWire);
         Section("Shared", WagonsShareTheSurplus);
         Section("Save", WagonTripKeepsItsWires);
@@ -55,6 +56,22 @@ public sealed partial class MachineTests
         float cost = 10 - left[0], gained = left[1] - left[0];
         Record(gained > cost * 3 && gained < 6, $"Along a wire: the wagon gains more than the trip costs ({gained:F2} of {cost:F2})");
         Record(Math.Abs(stored[1] - gained * 50) < 3, $"Along a wire: the colony pays for it ({stored[1]:F1} Wd for {gained * 50:F1})");
+    }
+
+    private void WagonDrivesPastAFarWire()
+    {
+        PrepareMap(unlimitedPower: false);
+        var store = Grid(1, -16, 16, 10);
+        foreach (int level in new[] { 0, 3 })
+        {
+            var wagon = Park("RFE_WagonCourier", At(-14, 0), charge: 10);
+            for (int i = 0; i < level; i++) wagon.Installed.Add(ProjectRimFactory.Wagons.Module.Battery);
+            var transit = Send(wagon, At(14, 0));
+            Record(transit != null && TakesPower(transit) == level > 0, $"Far wire: battery {level} {(level > 0 ? "charges" : "does not charge")} ten cells away");
+            for (int i = 0; i < 1500; i++) if (!wagon.Spawned) AdvanceGrid(1); else Advance(1);
+            wagon.Destroy();
+        }
+        store.parent.Destroy();
     }
 
     private void WagonPassesACutWire()

@@ -191,7 +191,7 @@
   <RFE_WagonCutTrees>砍掉路上的樹木</RFE_WagonCutTrees>
   <RFE_WagonDronesLost>損失</RFE_WagonDronesLost>
   <RFE_WagonFuelName>化合燃料</RFE_WagonFuelName>
-  <RFE_WagonUpgrade>升級</RFE_WagonUpgrade>
+  <RFE_WagonUpgrade>升級模組</RFE_WagonUpgrade>
   <RFE_WagonQueueTitle>佇列中的模組</RFE_WagonQueueTitle>
   <RFE_WagonDriveSites>駛向工地</RFE_WagonDriveSites>
   <RFE_WagonOnlyNearby>只裝附近工地所需</RFE_WagonOnlyNearby>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>充電中，供貨等待</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>電量不足，供貨等待</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>電池</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>電池容量</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>容量與接線距離</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd，{1} 格</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>為行程充電</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>太遠</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>電池和燃料箱全滿也不夠走完這段路</RFE_WagonTooFar>

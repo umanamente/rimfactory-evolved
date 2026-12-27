@@ -334,14 +334,13 @@ internal sealed partial class WagonWindow : Window
     }
 
     // The game connects devices to conduits within this distance.
-    private const int ConduitReach = 6;
 
     private static string Reach(Wagon w, float energy) => T("Cells", Mathf.FloorToInt(energy * w.Range));
 
     // How far the battery lasts and what charges it.
     private static string PowerText(Wagon w)
     {
-        bool full = w.Charge >= w.BatteryCapacity - .01f, wire = w.Trip?.Charging ?? w.OnWire;
+        bool full = w.Charge >= w.BatteryCapacity - .01f, wire = w.Trip?.Charging ?? w.ByWire;
         // The first battery takes a tenth of a day at full power.
         int ticks = Mathf.CeilToInt((w.BatteryCapacity - w.Charge) / WagonPower.Gain(WagonPower.Watts, 1));
         var lines = new List<string>
@@ -349,7 +348,7 @@ internal sealed partial class WagonWindow : Window
             T("OnBattery") + ": " + Reach(w, w.Charge),
             full ? T("PowerFull") : w.TakesPower ? T("PowerIn", ticks.ToStringTicksToPeriod()) : T(w.Charge > 0 ? "NotCharging" : "Empty"),
             "",
-            T("Conduits", ConduitReach) + ": " + T(wire ? "InUse" : w.Spawned && w.Socket.connectParent != null ? "Ready" : "OutOfReach")
+            T("Conduits", w.WireReach) + ": " + T(wire ? "InUse" : w.Spawned && (w.Socket.connectParent != null || w.NearestWire().IsValid) ? "Ready" : "OutOfReach")
         };
         if (w.Level(Module.PowerLink) == 0) lines.Add(T("LinkedStorages") + ": " + T("NeedsUpgrade", T("ModulePowerLink")));
         else

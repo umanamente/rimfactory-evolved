@@ -60,7 +60,7 @@
   <RFE_WagonRetargetDesc>Choisissez une nouvelle case de stationnement. Le chariot recalcule son trajet en roulant et tourne dès que c'est sûr.</RFE_WagonRetargetDesc>
   <RFE_WagonRetargeting>Nouveau trajet vers {0}</RFE_WagonRetargeting>
   <RFE_WagonModuleClearing>Scie</RFE_WagonModuleClearing>
-  <RFE_WagonModuleGateway>Passerelle bidirectionnelle</RFE_WagonModuleGateway>
+  <RFE_WagonModuleGateway>Double passerelle</RFE_WagonModuleGateway>
   <RFE_WagonClearRoad>Dégager le chemin</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>En déplacement, coupe les arbres sauvages admissibles si le dégagement fait gagner du temps. Les arbres protégés, plantés et réservés restent des obstacles.</RFE_WagonClearRoadHelp>
   <RFE_WagonCutting>Coupe un arbre en {0}</RFE_WagonCutting>
@@ -158,7 +158,7 @@
   <RFE_WagonEmpty>Batterie vide</RFE_WagonEmpty>
   <RFE_WagonDronesReady>Prêts : {0}</RFE_WagonDronesReady>
   <RFE_WagonOnBoard>Toujours à bord</RFE_WagonOnBoard>
-  <RFE_WagonRefillBelow>Remplir en dessous de</RFE_WagonRefillBelow>
+  <RFE_WagonRefillBelow>Remplir sous</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Remplir jusqu'à</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>Aucun emplacement libre</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Ajouter un matériau</RFE_WagonAddMaterial>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>En charge, livraisons en attente</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Batterie faible, livraisons en attente</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Batterie</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Capacité de la batterie</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Capacité et portée</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} cases</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>En charge pour le trajet</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Trop loin</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Une batterie et un réservoir pleins ne suffisent pas pour ce trajet</RFE_WagonTooFar>

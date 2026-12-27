@@ -158,7 +158,7 @@
   <RFE_WagonEmpty>Batería vacía</RFE_WagonEmpty>
   <RFE_WagonDronesReady>Listos: {0}</RFE_WagonDronesReady>
   <RFE_WagonOnBoard>Siempre a bordo</RFE_WagonOnBoard>
-  <RFE_WagonRefillBelow>Reponer por debajo de</RFE_WagonRefillBelow>
+  <RFE_WagonRefillBelow>Si baja de</RFE_WagonRefillBelow>
   <RFE_WagonRefillTo>Reponer hasta</RFE_WagonRefillTo>
   <RFE_WagonNoSlot>No queda espacio libre</RFE_WagonNoSlot>
   <RFE_WagonAddMaterial>Añadir un material</RFE_WagonAddMaterial>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Cargando, entregas en espera</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Batería baja, entregas en espera</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Batería</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Capacidad de la batería</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Capacidad y alcance</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} celdas</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Cargando para el viaje</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Demasiado lejos</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Una batería y un depósito llenos no bastan para este viaje</RFE_WagonTooFar>

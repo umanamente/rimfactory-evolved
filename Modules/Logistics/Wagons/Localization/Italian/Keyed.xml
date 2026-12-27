@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>In carica, consegne in attesa</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Batteria scarica, consegne in attesa</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Batteria</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Capacità della batteria</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Capacità e portata</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} celle</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>In carica per il viaggio</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Troppo lontano</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Batteria e serbatoio pieni non bastano per questo viaggio</RFE_WagonTooFar>

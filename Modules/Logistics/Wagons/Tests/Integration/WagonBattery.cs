@@ -11,6 +11,7 @@ public sealed partial class MachineTests
     private void WagonBattery()
     {
         Section("Charging", WagonCharges);
+        Section("Reach", WagonReachesFurther);
         Section("Shortage", WagonLeavesPowerForTheColony);
         Section("Trip", WagonDrivesOnBattery);
         Section("Halt", WagonGetsUnusedChargeBack);
@@ -89,6 +90,30 @@ public sealed partial class MachineTests
         AdvanceGrid(300);
         Record(Charge(near) == stopped, "Charging: it stops when the wire is gone");
         foreach (var wagon in new[] { near, caravan, far, platform }) wagon.Destroy();
+        store.parent.Destroy();
+    }
+
+    // Every battery upgrade adds two cells. The game itself connects nothing that far away.
+    private void WagonReachesFurther()
+    {
+        PrepareMap(unlimitedPower: false);
+        var store = Grid(1, -10, 10, 0);
+        var first = Park("RFE_WagonCourier", At(-6, -9));
+        var better = Park("RFE_WagonCourier", At(0, -9));
+        for (int i = 0; i < 2; i++) better.Installed.Add(ProjectRimFactory.Wagons.Module.Battery);
+        float before = store.StoredEnergy;
+        AdvanceGrid(600);
+        float gained = Charge(better), used = before - store.StoredEnergy;
+        Record(Charge(first) == 0 && better.GetComp<CompPowerTrader>().connectParent == null && gained is > 1.75f and < 2.01f,
+            $"Reach: only the better battery charges from there ({Charge(first):F2} and {gained:F2})");
+        Record(used - gained * 50 is > -1 and < 4, $"Reach: the colony pays for it ({used:F1} Wd for {gained * 50:F1})");
+        better.Installed.Clear();
+        AdvanceGrid(120);
+        gained = Charge(better);
+        AdvanceGrid(120);
+        Record(Charge(better) == gained && !better.Charging, "Reach: without the upgrade it stops");
+        first.Destroy();
+        better.Destroy();
         store.parent.Destroy();
     }
 

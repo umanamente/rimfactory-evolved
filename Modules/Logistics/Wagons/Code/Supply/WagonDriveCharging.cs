@@ -5,7 +5,7 @@ using Verse;
 
 namespace ProjectRimFactory.Wagons;
 
-// Charges moving wagons, and wagons that take power from the grid of a linked storage.
+// Charges moving wagons, wagons with a far conduit, and wagons that take power from the grid of a linked storage.
 // The route already names the wire beside every leg, so a trip only checks that one cell.
 internal sealed class WagonDriveCharging(Map map)
 {
@@ -25,6 +25,7 @@ internal sealed class WagonDriveCharging(Map map)
             transit.Charging = false;
             if (transit.Vehicle is not { Network: true } wagon || wagon.Faction != Faction.OfPlayer) continue;
             wagon.PowerSource = null;
+            wagon.FarWire = IntVec3.Invalid;
             if (outage || wagon.Charge >= wagon.BatteryCapacity) continue;
             var wire = transit.Wire;
             float left = WagonPower.Watts;
@@ -38,10 +39,17 @@ internal sealed class WagonDriveCharging(Map map)
         foreach (var wagon in parked)
         {
             wagon.PowerSource = null;
+            wagon.FarWire = IntVec3.Invalid;
             if (outage || !wagon.Network || !wagon.Ready || wagon.Charge >= wagon.BatteryCapacity) continue;
             bool empty = !wagon.HasEnergy;
-            ChargeFromLinks(wagon, WagonPower.Watts + Math.Min(0, wagon.Socket.PowerOutput));
-            if (empty && wagon.PowerSource != null) wagon.Fleet.Request();
+            float left = WagonPower.Watts + Math.Min(0, wagon.Socket.PowerOutput);
+            if (wagon.NeedsFarWire && wagon.NearestWire() is { IsValid: true } wire && Charge(wagon, map.powerNetGrid.TransmittedPowerNetAt(wire), left) is > 0 and var taken)
+            {
+                wagon.FarWire = wire;
+                left -= taken;
+            }
+            ChargeFromLinks(wagon, left);
+            if (empty && (wagon.FarWire.IsValid || wagon.PowerSource != null)) wagon.Fleet.Request();
         }
         supplies.Clear();
     }

@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Заряжается, доставка ждёт</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Мало заряда, доставка ждёт</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Аккумулятор</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Ёмкость аккумулятора</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Вт·д</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Ёмкость и дальность</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Вт·д, {1} клеток</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Заряжается для поездки</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Слишком далеко</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Для этой поездки не хватит полного аккумулятора и полного бака</RFE_WagonTooFar>

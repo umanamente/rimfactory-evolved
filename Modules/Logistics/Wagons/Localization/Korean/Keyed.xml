@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>충전 중, 보급 대기</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>축전지 부족, 보급 대기</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>축전지</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>축전지 용량</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>용량과 연결 거리</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1}칸</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>이동을 위해 충전 중</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>너무 멂</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>축전지와 연료통을 가득 채워도 이 거리를 갈 수 없습니다</RFE_WagonTooFar>

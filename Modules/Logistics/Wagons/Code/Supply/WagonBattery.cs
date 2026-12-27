@@ -10,39 +10,55 @@ public sealed partial class Wagon
     // Kept apart from the tank. The game drops the contents of a tank as chemfuel when the wagon is taken apart.
     internal float Charge;
     internal float BatteryCapacity => Gain.Battery(Level(Module.Battery));
+    internal int WireReach => Gain.WireReach(Level(Module.Battery));
     internal float Energy => Charge + Tank.Fuel;
     internal bool HasEnergy => Charge > 0 || Tank.HasFuel;
     // The linked storage whose grid gave power at the last check.
     internal Building PowerSource;
     internal readonly WagonGlow Glow = new();
-    private IntVec3 wireNearby, wireSeenFrom;
+    // A conduit that charges the parked wagon from further away than the game connects devices.
+    internal IntVec3 FarWire = IntVec3.Invalid;
+    private IntVec3 wireNearby = IntVec3.Invalid, wireSeenFrom;
     /// <summary>The nearest conduit of the net that charges the parked wagon. The game itself connects to any conduit in reach.</summary>
     internal IntVec3 WireNearby
     {
         get
         {
-            if (!OnWire) return IntVec3.Invalid;
+            if (!OnWire) return Spawned ? FarWire : IntVec3.Invalid;
             var net = Socket.PowerNet;
             var grid = Map.powerNetGrid;
             if (wireSeenFrom == Position && wireNearby.InBounds(Map) && grid.TransmittedPowerNetAt(wireNearby) == net) return wireNearby;
-            var centre = DrawPos;
-            float least = float.MaxValue;
             wireSeenFrom = Position;
-            wireNearby = Socket.connectParent?.parent.Position ?? IntVec3.Invalid;
-            foreach (var cell in CellRect.CenteredOn(Position, WagonWires.Reach).ClipInsideMap(Map))
-            {
-                if (grid.TransmittedPowerNetAt(cell) != net) continue;
-                float distance = (cell.ToVector3Shifted() - centre).MagnitudeHorizontalSquared();
-                if (distance >= least) continue;
-                least = distance;
-                wireNearby = cell;
-            }
+            wireNearby = NearestWire(net);
+            if (!wireNearby.IsValid) wireNearby = Socket.connectParent?.parent.Position ?? IntVec3.Invalid;
             return wireNearby;
         }
     }
+
+    /// <summary>The nearest conduit in reach of the battery, of one net or of any.</summary>
+    internal IntVec3 NearestWire(PowerNet net = null)
+    {
+        var grid = Map.powerNetGrid;
+        var centre = DrawPos;
+        var best = IntVec3.Invalid;
+        float least = float.MaxValue;
+        foreach (var cell in CellRect.CenteredOn(Position, WireReach).ClipInsideMap(Map))
+        {
+            if (grid.TransmittedPowerNetAt(cell) is not { } found || net != null && found != net) continue;
+            float distance = (cell.ToVector3Shifted() - centre).MagnitudeHorizontalSquared();
+            if (distance >= least || cell.GetTransmitter(Map)?.def.building is { allowWireConnection: false }) continue;
+            least = distance;
+            best = cell;
+        }
+        return best;
+    }
+
+    // The game connects the wagon by itself within the reach of the first battery.
+    internal bool NeedsFarWire => Socket.connectParent == null && Level(Module.Battery) > 0;
     internal CompPowerTrader Socket => GetComp<CompPowerTrader>();
     internal bool OnWire => Spawned && Socket is { PowerOn: true, PowerNet: not null, PowerOutput: < 0 };
-    internal bool Charging => OnWire || PowerSource != null;
+    internal bool ByWire => OnWire || Spawned && FarWire.IsValid;
+    internal bool Charging => ByWire || PowerSource != null;
 
     internal string BatteryLine(bool charging) =>
         (charging ? "RFE_WagonBatteryCharging" : "RFE_WagonBattery").Translate((Charge / BatteryCapacity).ToStringPercent("F0"));

@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Lädt, Lieferungen warten</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Batterie schwach, Lieferungen warten</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Batterie</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Batteriekapazität</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Kapazität und Reichweite</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} Zellen</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Lädt für die Fahrt</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Zu weit</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Eine volle Batterie und ein voller Tank reichen für diese Fahrt nicht aus</RFE_WagonTooFar>

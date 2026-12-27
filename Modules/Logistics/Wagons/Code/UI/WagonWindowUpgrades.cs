@@ -19,7 +19,7 @@ internal sealed partial class WagonWindow
         Module.Jacks => T("Seconds", (Gain.Setup(level) / 60f).ToString("0.0")),
         Module.Tank => Gain.Range(level).ToString(),
         Module.Receiver => T("Seconds", (Gain.Interval(level) / 60f).ToString("0.0#")),
-        Module.Battery => T("WattDays", (Gain.Battery(level) * WagonPower.WattDaysPerUnit).ToString("N0")),
+        Module.Battery => T("BatteryAt", (Gain.Battery(level) * WagonPower.WattDaysPerUnit).ToString("N0"), Gain.WireReach(level)),
         Module.Controller => Gain.Links(level).ToString(),
         Module.Steering => T("Turn" + level),
         Module.DroneBay when level > 0 => T("DronesAt", level, Gain.DroneRadius(level)),

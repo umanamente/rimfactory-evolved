@@ -56,7 +56,7 @@ Connect a digital storage unit, place several wall blueprints and turn on **Driv
 |---|---|
 | The wagon does not leave | Check the battery and chemfuel, cargo reservations and whether all drones have returned |
 | Deliveries and drones wait | The last 20% of the battery is for driving. Wait until it charges, or add the **Battery** upgrade |
-| The battery does not charge | Park within six cells of a power conduit and check that the colony has power to spare. The **Power link** upgrade also uses the grid of linked storages |
+| The battery does not charge | Park within six cells of a power conduit, or further with the **Battery** upgrade, and check that the colony has power to spare. The **Power link** upgrade also uses the grid of linked storages |
 | No available route or parking space | The complete wagon must fit along the route and at the destination |
 | Wrong materials arrive | Check the materials that are always on board, the ones that are never carried and automatic filling under **Materials** |
 | No active source | Link a powered storage unit or turn off wireless delivery |

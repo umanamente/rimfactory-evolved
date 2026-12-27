@@ -458,10 +458,10 @@
   <RFE_WagonStateLowBattery>Low battery, deliveries wait</RFE_WagonStateLowBattery>
   <!-- Translators: Name of an upgrade. A bigger battery for a wagon. -->
   <RFE_WagonModuleBattery>Battery</RFE_WagonModuleBattery>
-  <!-- Translators: Battery. The value after it is an amount of energy. -->
-  <RFE_WagonWhatBattery>Battery capacity</RFE_WagonWhatBattery>
-  <!-- Translators: An amount of energy, in the watt-days of the game. -->
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <!-- Translators: Battery upgrade. The values after it are the energy it holds and the distance from which a conduit charges it. -->
+  <RFE_WagonWhatBattery>Capacity and reach</RFE_WagonWhatBattery>
+  <!-- Translators: Battery upgrade. {0} is an amount of energy in the watt-days of the game, {1} is how far away a conduit can be to charge the wagon: 6, 8, 10 or 12 cells. -->
+  <RFE_WagonBatteryAt>{0} Wd, {1} cells</RFE_WagonBatteryAt>
   <!-- Translators: State of a parked wagon. The player has sent it somewhere, and it leaves when it has enough energy. -->
   <RFE_WagonStateChargingTrip>Charging for the trip</RFE_WagonStateChargingTrip>
   <!-- Translators: State of a parked wagon. A full battery and a full tank are not enough for the trip. A warning. -->

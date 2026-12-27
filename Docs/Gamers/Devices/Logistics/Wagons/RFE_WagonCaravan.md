@@ -54,7 +54,7 @@ Use a caravan for a large outdoor project and a courier for narrow factory corri
 |---|---|
 | The wagon does not leave | Check the battery and chemfuel, cargo reservations and whether all drones have returned |
 | Deliveries and drones wait | The last 20% of the battery is for driving. Wait until it charges, or add the **Battery** upgrade |
-| The battery does not charge | Park within six cells of a power conduit and check that the colony has power to spare |
+| The battery does not charge | Park within six cells of a power conduit, or further with the **Battery** upgrade, and check that the colony has power to spare |
 | No available route or parking space | The complete wagon must fit along the route and at the destination |
 | Wrong materials arrive | Check pinned materials, excluded materials and automatic filling under **Materials** |
 | It cannot turn into a corridor | Widen the corner, choose another parking cell or upgrade **Steering** |

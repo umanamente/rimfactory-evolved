@@ -171,11 +171,11 @@ internal static class WagonRoad
                     if (DriveGeometry.CanPark(grid, car, goal)) goals.Add(goal);
                 }
             }
-        return goals.Count == 0 ? null : new(grid, car, start, goals.ToArray()) { Wires = w.Network ? Wires(map) : null };
+        return goals.Count == 0 ? null : new(grid, car, start, goals.ToArray()) { Wires = w.Network ? Wires(map, w.WireReach) : null };
     }
 
     // The game already keeps a list of the wires in every net.
-    internal static WagonWires Wires(Map map)
+    internal static WagonWires Wires(Map map, int reach)
     {
         bool[] cells = null;
         int width = map.Size.x;
@@ -186,7 +186,7 @@ internal static class WagonRoad
                 var cell = wire.parent.Position;
                 (cells ??= new bool[width * map.Size.z])[cell.z * width + cell.x] = true;
             }
-        return cells == null ? null : new(width, map.Size.z, cells);
+        return cells == null ? null : new(width, map.Size.z, cells, reach);
     }
 }
 

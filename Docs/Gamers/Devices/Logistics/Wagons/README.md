@@ -24,11 +24,18 @@ Every wagon has a name and a number. Click the pencil next to the name to change
 
 ## Battery
 
-Couriers and caravans have a built-in battery. It needs no upgrade and holds 1000 Wd, as much energy as a full tank of chemfuel. The **Battery** upgrade raises this to 1500, 2250 and 3000 Wd.
+Couriers and caravans have a built-in battery. It needs no upgrade and holds 1000 Wd, as much energy as a full tank of chemfuel. The **Battery** upgrade makes it bigger, and it can charge from conduits further away:
 
-Park the wagon within six cells of a power conduit. It connects by itself, like any other device, and draws up to 10,000 W until the battery is full. An empty battery takes 1000 Wd and is full in about 2.5 hours of game time. Light on the conduit shows which one feeds the wagon.
+| Battery | Capacity | Reach |
+|---|---|---|
+| Built in | 1000 Wd | 6 cells |
+| Level 1 | 1500 Wd | 8 cells |
+| Level 2 | 2250 Wd | 10 cells |
+| Level 3 | 3000 Wd | 12 cells |
 
-The battery also charges on the move, with the same power, wherever the route passes within six cells of a conduit. Conduits along the usual roads give a wagon power for the whole trip.
+Park the wagon within reach of a power conduit, at first six cells. It connects by itself, like any other device, and draws up to 10,000 W until the battery is full. An empty battery takes 1000 Wd and is full in about 2.5 hours of game time. Light on the conduit shows which one feeds the wagon.
+
+The battery also charges on the move, with the same power, wherever a conduit is within reach of the route. Conduits along the usual roads give a wagon power for the whole trip.
 
 The **Power link** upgrade charges the battery from the power grid of linked storages, at any distance. Under **Storages**, open a storage and choose whether it gives materials, power or both. A conduit near the wagon comes first. Then the wagon asks the storages from top to bottom.
 
@@ -76,6 +83,6 @@ Open **Upgrades** and queue a module. Keep the wagon parked. Haulers bring compo
 | Drone bay | Construction drones on board |
 | Network refueling | Chemfuel from linked storage |
 | Power link | Battery power from the grid of linked storage |
-| Battery | More energy for trips without power nearby |
+| Battery | More energy, and charging from conduits further away |
 
 The available modules and their maximum levels depend on the chassis. Every module improves independently.

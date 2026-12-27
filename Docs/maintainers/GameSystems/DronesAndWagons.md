@@ -35,6 +35,8 @@ The planner works on a snapshot without game objects. The map thread checks and 
 
 The battery charge is a separate number, not fuel in the tank, because the game drops the contents of a tank as chemfuel when a building is taken apart. Pay with `Wagon.Spend`, never with the tank directly. A trip remembers how much the battery paid, so unused charge returns to the battery and never becomes chemfuel.
 
+The game connects devices only within six cells. A parked wagon with a better battery looks for a further conduit by itself, once per second, and takes power through `WagonDriveCharging` like a moving one.
+
 A moving wagon never searches for a conduit. The route thread finds the nearest one for every leg from a snapshot taken with the map, and the trip checks only that cell, once per second. A conduit built after the route was planned is used on the next trip.
 
 The Power link upgrade takes power from the grid of a linked storage, so it needs no conduit near the wagon. `WagonDriveCharging` handles it for parked and moving wagons. The conduit gives power first, then the links from top to bottom, up to 10,000 W together. Wagons on one net share what it can spare.

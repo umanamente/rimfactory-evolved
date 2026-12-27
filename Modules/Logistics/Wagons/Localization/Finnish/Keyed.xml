@@ -60,7 +60,7 @@
   <RFE_WagonRetargetDesc>Valitse uusi pysäköintiruutu. Vaunu laskee reitin uudelleen ajon aikana ja kääntyy, kun se on turvallista.</RFE_WagonRetargetDesc>
   <RFE_WagonRetargeting>Uusi reitti: {0}</RFE_WagonRetargeting>
   <RFE_WagonModuleClearing>Saha</RFE_WagonModuleClearing>
-  <RFE_WagonModuleGateway>Kaksisuuntainen yhdyskäytävä</RFE_WagonModuleGateway>
+  <RFE_WagonModuleGateway>Kaksisuuntainen portti</RFE_WagonModuleGateway>
   <RFE_WagonClearRoad>Raivaa reitti</RFE_WagonClearRoad>
   <RFE_WagonClearRoadHelp>Kaataa ajon aikana sallittuja luonnonvaraisia puita, jos raivaaminen säästää matka-aikaa. Suojatut, istutetut ja varatut puut jäävät esteiksi.</RFE_WagonClearRoadHelp>
   <RFE_WagonCutting>Kaataa puuta: {0}</RFE_WagonCutting>
@@ -208,8 +208,8 @@
   <RFE_WagonStateChargingFirst>Latautuu, toimitukset odottavat</RFE_WagonStateChargingFirst>
   <RFE_WagonStateLowBattery>Akku vähissä, toimitukset odottavat</RFE_WagonStateLowBattery>
   <RFE_WagonModuleBattery>Akku</RFE_WagonModuleBattery>
-  <RFE_WagonWhatBattery>Akun kapasiteetti</RFE_WagonWhatBattery>
-  <RFE_WagonWattDays>{0} Wd</RFE_WagonWattDays>
+  <RFE_WagonWhatBattery>Kapasiteetti ja kantama</RFE_WagonWhatBattery>
+  <RFE_WagonBatteryAt>{0} Wd, {1} ruutua</RFE_WagonBatteryAt>
   <RFE_WagonStateChargingTrip>Latautuu matkaa varten</RFE_WagonStateChargingTrip>
   <RFE_WagonStateTooFar>Liian kaukana</RFE_WagonStateTooFar>
   <RFE_WagonTooFar>Täysi akku ja täysi säiliö eivät riitä tälle matkalle</RFE_WagonTooFar>

@@ -25,8 +25,8 @@ public class WagonPowerTests
         Assert.True(WagonPower.Gain(WagonPower.Watts, Gain.Interval(Price.Limit(Module.Receiver, true))) > 1.5f * WagonPower.Delivery);
 
     [Fact]
-    public void EveryBatteryIsBiggerThanTheLast() =>
-        Assert.All(Enumerable.Range(0, Price.Limit(Module.Battery, true)), i => Assert.True(Gain.Battery(i + 1) > Gain.Battery(i)));
+    public void EveryBatteryIsBiggerAndReachesFurther() =>
+        Assert.All(Enumerable.Range(0, Price.Limit(Module.Battery, true)), i => Assert.True(Gain.Battery(i + 1) > Gain.Battery(i) && Gain.WireReach(i + 1) > Gain.WireReach(i)));
 
     [Theory]
     // amount returned, paid in all, paid by the battery, returned to the battery
@@ -48,17 +48,20 @@ public class WagonPowerTests
         cells[17 * width + 30] = true;
         var forward = DriveMoves.For(new Chassis(2, 0, 0), new Pose(1, 10, 0, 0)).First(m => !m.Reverse && m.To(new Pose(1, 10, 0, 0)) == new Pose(2, 10, 0, 0));
         var route = Enumerable.Range(1, 32).Select(x => new DriveLeg(new Pose(x, 10, 0, 0), forward, 1, 1)).ToList();
-        new WagonWires(width, height, cells).Connect(route);
+        new WagonWires(width, height, cells, Gain.WireReach(0)).Connect(route);
         Assert.All(route.Take(12), leg => Assert.Equal(13, WagonWires.Cell(leg.Wire) / width));
         Assert.True(route.Take(12).Zip(route.Skip(1)).All(p => p.Second.Wire >= p.First.Wire));
         Assert.Equal(0, route[^5].Wire);
         Assert.Equal(-1, WagonWires.Cell(route[^5].Wire));
+        // A better battery reaches that wire too.
+        new WagonWires(width, height, cells, Gain.WireReach(1)).Connect(route);
+        Assert.Equal(17 * width + 30, WagonWires.Cell(route[^5].Wire));
     }
 
     [Fact]
     public void WiresAtTheMapEdgeAreInside()
     {
-        var wires = new WagonWires(8, 8, Enumerable.Range(0, 64).Select(i => i is 0 or 63).ToArray());
+        var wires = new WagonWires(8, 8, Enumerable.Range(0, 64).Select(i => i is 0 or 63).ToArray(), Gain.WireReach(0));
         Assert.Equal(1, wires.Nearest(0, 0));
         Assert.Equal(64, wires.Nearest(7, 7));
         Assert.Equal(0, wires.Nearest(0, 7));
