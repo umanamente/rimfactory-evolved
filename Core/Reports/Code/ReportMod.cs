@@ -33,6 +33,8 @@ internal sealed class ReportMod
     /// <summary>Address of a new issue on GitHub.</summary>
     internal required string Issues { get; init; }
     internal required string Discussions { get; init; }
+    /// <summary>False if another mod shows the buttons for reports. Answers to earlier reports still arrive.</summary>
+    internal bool HasButtons { get; init; } = true;
     /// <summary>Whether a building shows a warning now.</summary>
     internal Func<Thing, bool> Warns { get; init; } = _ => false;
     /// <summary>More facts for the report, one in each line.</summary>

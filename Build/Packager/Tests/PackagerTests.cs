@@ -23,7 +23,7 @@ public sealed class PackagerTests
 
         public void Dispose() => Directory.Delete(Root, true);
 
-        public void Package(ProjectLayout layout, string main, string conflict)
+        public void Package(ProjectLayout layout, string main, string conflict, string server = null)
         {
             // Minimal fixtures reserve the final load position for the conflict assembly.
             var path = Path.Combine(Root, "Build/Package/LoadFolders.template.xml");
@@ -38,13 +38,14 @@ public sealed class PackagerTests
                     new System.Xml.Linq.XAttribute("Ordinal", Math.Max(1, last) + 1), "Conflict"));
                 template.Save(path);
             }
-            layout.Package(main, conflict);
+            layout.Package(main, conflict, server);
         }
 
         public void PreparePackage()
         {
             Add("Build/Package/About/About.xml", "<ModMetaData/>");
             Add("Build/Package/About/Manifest.xml", "<Manifest/>");
+            Add("Build/Package/About/TellTheModder.xml", "<TellTheModder><github>https://github.com/owner/mod</github></TellTheModder>");
             Add("Build/Package/LoadFolders.template.xml", "<loadFolders><v1.7><li>/</li></v1.7></loadFolders>");
             Add("Docs/maintainers/Localization/Translators.md", "Guide");
             Add("LICENSE", "License");
@@ -122,6 +123,20 @@ public sealed class PackagerTests
             Assert.Equal(data, File.ReadAllBytes(output));
         }
         else Assert.Throws<InvalidDataException>(() => fixture.Package(Discover(), main, conflict));
+    }
+
+    [Theory]
+    [InlineData(null)]
+    [InlineData("")]
+    [InlineData("https://reports.example.dev")]
+    public void TheReportServerIsOnlyInThePackage(string server)
+    {
+        using var fixture = new Fixture();
+        fixture.PreparePackage();
+        fixture.Package(new ProjectLayout(fixture.Root), fixture.Add("main.dll", "main"), fixture.Add("conflict.dll", "conflict"), server);
+        var reports = System.Xml.Linq.XDocument.Load(Path.Combine(fixture.Root, "artifacts/package/RimFactoryEvolved/About/TellTheModder.xml")).Root!;
+        Assert.Equal(string.IsNullOrEmpty(server) ? null : server, reports.Element("server")?.Value);
+        Assert.Equal("https://github.com/owner/mod", reports.Element("github")!.Value);
     }
 
     [Fact]
