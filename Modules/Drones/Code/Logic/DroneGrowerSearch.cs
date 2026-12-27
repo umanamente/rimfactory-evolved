@@ -187,7 +187,7 @@ internal sealed class DroneGrowerSearch
     internal SearchProgress Request(bool sowing)
     {
         var pass = Pass(sowing);
-        var status = pass.Request(Find.TickManager.TicksGame);
+        var status = pass.Request(Find.TickManager.TicksGame, !sowing && sow.HasTargets);
         if (pass.NeedsWork) Queue.Enqueue(sowing ? advanceSow : advanceHarvest);
         return status;
     }

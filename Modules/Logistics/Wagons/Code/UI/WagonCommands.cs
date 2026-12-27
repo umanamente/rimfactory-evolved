@@ -165,9 +165,9 @@ public sealed class Tab_WagonSupply : WagonTab
         Label(466, y, Width - 455, T("Order"));
         materials ??= DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.category == ThingCategory.Item && d.stackLimit > 0 && d.EverStorable(false)
            && (d.IsStuff || d.thingCategories?.Any(c => c.defName is "ResourcesRaw" or "Manufactured" or "StoneBlocks" or "Components") == true
-           || d.defName.StartsWith("PRF_"))).OrderBy(d => d.label).ToArray();
+           || d.defName.StartsWith("PRF_", StringComparison.Ordinal))).OrderBy(d => d.label).ToArray();
         var rows = w.Pins.Select(p => p.Material).Concat(w.Targets.Keys).Concat(materials).Distinct()
-            .Where(d => string.IsNullOrWhiteSpace(search) || (d.label ?? d.defName).IndexOf(search, StringComparison.CurrentCultureIgnoreCase) >= 0).ToList();
+            .Where(d => string.IsNullOrWhiteSpace(search) || (d.label ?? d.defName).Contains(search, StringComparison.CurrentCultureIgnoreCase)).ToList();
         StartList(y + 32, rows.Count);
         for (int i = 0; i < rows.Count; i++)
         {

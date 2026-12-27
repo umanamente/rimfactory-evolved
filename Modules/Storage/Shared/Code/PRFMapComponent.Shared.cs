@@ -18,9 +18,9 @@ namespace ProjectRimFactory.Common
 
         public void RegisterIHideItemPos(IntVec3 pos, HarmonyPatches.IHideItem hideItem)
         {
-            if (hideItemLocations.ContainsKey(pos))
+            if (hideItemLocations.TryGetValue(pos, out var registered))
             {
-                hideItemLocations[pos].Add(hideItem);
+                registered.Add(hideItem);
             }
             else
             {
@@ -43,9 +43,9 @@ namespace ProjectRimFactory.Common
 
         public void RegisterIForbidPawnOutputItem(IntVec3 pos, HarmonyPatches.IForbidPawnOutputItem forbidPawnOutput)
         {
-            if (forbidPawnOutputItemLocations.ContainsKey(pos))
+            if (forbidPawnOutputItemLocations.TryGetValue(pos, out var registered))
             {
-                forbidPawnOutputItemLocations[pos].Add(forbidPawnOutput);
+                registered.Add(forbidPawnOutput);
             }
             else
             {

@@ -65,14 +65,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
         // Not an issue for our own setup but for full functionality that is required
         public void RecipesChanged(Building_RecipeHolder buildingRecipeHolder)
         {
-            if (subscribedBills.Keys.Contains(buildingRecipeHolder))
-            {
-                subscribedBills[buildingRecipeHolder] = buildingRecipeHolder.Recipes;
-            }
-            else
-            {
-                subscribedBills.Add(buildingRecipeHolder, buildingRecipeHolder.Recipes);
-            }
+            subscribedBills[buildingRecipeHolder] = buildingRecipeHolder.Recipes;
 
 
             UpdateBills();

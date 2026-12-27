@@ -151,7 +151,7 @@ namespace ProjectRimFactory.AutoMachineTool
         public virtual bool CanReceiveFromLevel(ConveyorLevel level) => CanSendToLevel(level);
 
         /********** IThingHolder ***********/
-        public void GetChildHolders(List<IThingHolder> outChildren) => Enumerable.Empty<IThingHolder>();
+        public void GetChildHolders(List<IThingHolder> outChildren) { }
         public ThingOwner GetDirectlyHeldThings() => thingOwnerInt;
 
         /********** Pawn Interactions ********/
@@ -864,10 +864,7 @@ namespace ProjectRimFactory.AutoMachineTool
         protected override void ForceStartWork(Thing working, float workAmount)
         {
             CalculateCarriedItemDrawHeight();
-            if (thingOwnerInt.Contains(working))
-            {
-                thingOwnerInt.Remove(working);
-            }
+            thingOwnerInt.Remove(working);
             base.ForceStartWork(working, workAmount);
             thingOwnerInt.TryAdd(working);
         }

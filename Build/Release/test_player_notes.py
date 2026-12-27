@@ -807,6 +807,19 @@ Open "Arm settings" to choose a job. [url=https://umanamente.github.io/rfe/guide
 [/list]
 """)
 
+    def test_steam_shows_only_the_small_pictures_of_a_release(self):
+        notes = copy.deepcopy(self.FULL)
+        notes["highlights"][0]["picture"], notes["fixed"][0]["picture"] = "live/scenes/arms.webp", "releases/1.1.0/arms.jpg"
+        self.assertEqual(parse(markdown(notes))["fixed"][0]["picture"], "releases/1.1.0/arms.jpg")
+        text = steam_text(markdown(notes))
+        self.assertEqual(text.count("[img]"), 1)
+        self.assertIn("lose a stack.\n  [img]https://umanamente.github.io/rfe/releases/1.1.0/arms.jpg[/img]\n[/list]", text)
+
+    def test_a_chosen_picture_stays_when_the_notes_are_completed(self):
+        earlier = copy.deepcopy(self.FULL)
+        earlier["fixed"][0]["picture"] = "releases/1.1.0/arms.jpg"
+        self.assertEqual(player_notes.with_pictures(copy.deepcopy(self.FULL), {}, earlier)["fixed"][0]["picture"], "releases/1.1.0/arms.jpg")
+
     def test_the_change_note_leads_to_the_translations(self):
         note = change_note("1.1.0", markdown(GOOD))
         self.assertTrue(note.startswith("RimFactory Evolved 1.1.0\n[url=https://umanamente.github.io/rfe/releases/#1.1.0]Deutsch · "), note)

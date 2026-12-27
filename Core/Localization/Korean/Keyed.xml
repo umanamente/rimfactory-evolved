@@ -553,4 +553,40 @@
   <RFE_CountBeltCargoTip>목표 수량에서 멈추는 작업이 컨베이어 벨트 위의 물품도 재고로 계산합니다. 자원 목록과 모든 물품을 세는 기계 제한에도 포함됩니다. 한 저장 구역만 세는 작업에는 포함되지 않습니다.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>아카이브의 물품 계산</RFE_CountArchive>
   <RFE_CountArchiveTip>아카이브 저장 장치의 물품을 정착지 재고로 계산합니다. 자원 목록, 목표 수량이 있는 작업, 모든 물품을 세는 기계 제한에 포함됩니다. 끄면 작업에서만 계산합니다.</RFE_CountArchiveTip>
+  <RFE_Report_Title>문제 신고</RFE_Report_Title>
+  <RFE_Report_What>무엇이 잘못되었나요?</RFE_Report_What>
+  <RFE_Report_Contact>이메일 또는 Discord(선택 사항)</RFE_Report_Contact>
+  <RFE_Report_Steam>내 Steam 프로필 첨부({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>스크린샷 첨부</RFE_Report_Picture>
+  <RFE_Report_Save>최근 저장 파일 첨부({0})</RFE_Report_Save>
+  <RFE_Report_Content>신고에는 게임 로그, 모드 목록, 이 모드의 설정, 선택한 기계의 정보가 포함됩니다. 로그에서 계정 이름과 컴퓨터 이름은 제거됩니다. 버튼을 누르기 전에는 아무것도 전송되지 않습니다.</RFE_Report_Content>
+  <RFE_Report_Send>신고 보내기</RFE_Report_Send>
+  <RFE_Report_Working>잠시 기다려 주세요...</RFE_Report_Working>
+  <RFE_Report_GitHub>GitHub에서 신고</RFE_Report_GitHub>
+  <RFE_Report_Files>신고 파일 보기</RFE_Report_Files>
+  <RFE_Report_Sent>감사합니다! 신고 {0}을(를) 보냈습니다.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>설명은 전달되었지만 첨부 파일은 전달되지 않았습니다.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>저장 파일이 너무 커서 보내지 못했습니다.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>신고를 보내지 못했습니다. 인터넷 연결을 확인하고 다시 시도하거나 GitHub에서 신고해 주세요.</RFE_Report_Failed>
+  <RFE_Report_Limit>오늘은 서버가 더 이상 신고를 받지 않습니다. 내일 다시 시도하거나 GitHub에서 신고해 주세요.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>신고 파일을 만들지 못했습니다. 디스크에 여유 공간이 있는지 확인해 주세요.</RFE_Report_NotCreated>
+  <RFE_Report_Again>다시 시도</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>GitHub 페이지와 폴더가 열렸습니다.\n\n1. 폴더에 있는 rimfactory-report.zip 파일을 페이지로 끌어다 놓으세요.\n2. 페이지에서 "Create"를 누르세요.\n\nGitHub 계정이 필요하며, 신고 내용은 누구나 볼 수 있습니다.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>신고 파일 위치:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>개발자가 답변하면 게임의 메인 메뉴에 표시됩니다.</RFE_Report_SentHint>
+  <RFE_Report_Checking>연결 확인 중...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>지금은 바로 보낼 수 없습니다. GitHub나 Steam을 이용해 주세요.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Steam에서 신고</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>모드의 Steam 페이지가 열렸고 신고 내용이 복사되었습니다.\n\n1. 새 토론을 시작하세요.\n2. 입력란을 클릭하고 Ctrl+V를 누르세요.\n\n신고 내용은 누구나 볼 수 있습니다. Steam에는 파일을 첨부할 수 없습니다.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>내 신고 {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>문제가 확인되었습니다.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>개발자가 답변을 기다리고 있습니다.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>문제가 해결되었습니다.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>모드 {0} 버전에서 문제가 해결되었습니다.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>개발자가 이 부분을 변경하지 않기로 했습니다.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>이미 신고된 문제입니다.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>내 답변(선택 사항)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>답변 보내기</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>감사합니다! 답변을 보냈습니다.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>답변을 보내지 못했습니다. 나중에 다시 시도해 주세요.</RFE_Report_AnswerFailed>
 </LanguageData>

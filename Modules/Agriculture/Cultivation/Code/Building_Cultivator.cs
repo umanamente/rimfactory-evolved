@@ -1,4 +1,5 @@
 ﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common.HarmonyPatches;
 using ProjectRimFactory.SAL3;
 using RimWorld;
 using System.Collections.Generic;
@@ -43,6 +44,8 @@ namespace ProjectRimFactory.CultivatorTools
 
         protected override bool DoIterationWork(IntVec3 cell)
         {
+            // Wait at this cell until the harvest leaves the machine.
+            if (PatchStorageUtil.GetPRFMapComponent(Map).OutputBlocked(this)) return false;
             var plantToGrowSettable = Utilities.GetIPlantToGrowSettable(cell, Map);
             var plantDef = plantToGrowSettable.GetPlantDefToGrow();
             foreach (var thing in cell.GetThingList(Map))
@@ -177,13 +180,11 @@ namespace ProjectRimFactory.CultivatorTools
             {
                 var thing = ThingMaker.MakeThing(p.def.plant.harvestedThingDef, null);
                 thing.stackCount = num2;
-                var cell = compOutputAdjustable.CurrentCell;
-                if (!PlaceThingUtility.TryPlaceNear(thing, cell, Map, ForbiddenCells))
-                    Map.GetComponent<PRFMapComponent>().KeepProduct(this, thing, cell);
+                Map.GetComponent<PRFMapComponent>().Deliver(this, thing, compOutputAdjustable.CurrentCell, ForbiddenCells);
             }
             if (SeedsPleaseSupportActive && p.def.blueprintDef != null)
             {
-                SeedsPleaseSupport.CreatePlantSeeds(p, compOutputAdjustable.CurrentCell,Map);
+                SeedsPleaseSupport.CreatePlantSeeds(p, this, compOutputAdjustable.CurrentCell);
             }
 
             if (PRFGameComponent.PRF_StaticPawn == null) PRFGameComponent.GenStaticPawn();

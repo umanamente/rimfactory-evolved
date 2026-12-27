@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Tavoitemäärään pysähtyvät työtilaukset laskevat hihnoilla olevat esineet varastoon. Myös resurssiluettelo ja kaikki esineet laskevat koneiden rajat sisältävät ne. Vain yhden varaston laskevat työtilaukset eivät huomioi niitä.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Laske arkistoidut esineet</RFE_CountArchive>
   <RFE_CountArchiveTip>Arkistovaraston esineet lasketaan yhdyskunnan varastoon. Resurssiluettelo, tavoitemäärälliset työtilaukset ja kaikki esineet laskevat koneiden rajat sisältävät ne. Kun asetus on pois päältä, vain työtilaukset laskevat ne.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Ilmoita ongelmasta</RFE_Report_Title>
+  <RFE_Report_What>Mikä meni vikaan?</RFE_Report_What>
+  <RFE_Report_Contact>Sähköposti tai Discord (vapaaehtoinen)</RFE_Report_Contact>
+  <RFE_Report_Steam>Liitä Steam-profiilini ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Liitä kuvakaappaus</RFE_Report_Picture>
+  <RFE_Report_Save>Liitä viimeisin tallennus ({0})</RFE_Report_Save>
+  <RFE_Report_Content>Ilmoitus sisältää pelin lokin, modiluettelon, tämän modin asetukset ja valittujen koneiden tiedot. Käyttäjätilin ja tietokoneen nimet poistetaan lokista. Mitään ei lähetetä ennen kuin painat painiketta.</RFE_Report_Content>
+  <RFE_Report_Send>Lähetä ilmoitus</RFE_Report_Send>
+  <RFE_Report_Working>Odota hetki...</RFE_Report_Working>
+  <RFE_Report_GitHub>Ilmoita GitHubissa</RFE_Report_GitHub>
+  <RFE_Report_Files>Näytä ilmoitustiedosto</RFE_Report_Files>
+  <RFE_Report_Sent>Kiitos! Ilmoitus {0} on lähetetty.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>Kuvaus saapui perille, mutta liitetiedostot eivät.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>Tallennus oli liian suuri lähetettäväksi.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Ilmoitusta ei voitu lähettää. Tarkista verkkoyhteys ja yritä uudelleen tai ilmoita GitHubissa.</RFE_Report_Failed>
+  <RFE_Report_Limit>Palvelin ei ota tänään vastaan enempää ilmoituksia. Yritä huomenna uudelleen tai ilmoita GitHubissa.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Ilmoitustiedostoa ei voitu luoda. Tarkista, että levyllä on vapaata tilaa.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Yritä uudelleen</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>GitHub-sivu ja kansio on avattu.\n\n1. Vedä tiedosto rimfactory-report.zip kansiosta sivulle.\n2. Paina sivulla ”Create”.\n\nTähän tarvitaan GitHub-tili, ja kaikki voivat nähdä ilmoituksen.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Ilmoitustiedosto on täällä:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Jos kehittäjä vastaa, näet vastauksen pelin päävalikossa.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Tarkistetaan yhteyttä...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>Suora lähetys ei toimi nyt. Käytä GitHubia tai Steamia.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Ilmoita Steamissa</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Modin Steam-sivu on avattu, ja ilmoituksen teksti on kopioitu.\n\n1. Aloita uusi keskustelu.\n2. Napsauta tekstikenttää ja paina Ctrl+V.\n\nKaikki voivat nähdä ilmoituksen. Steam ei ota vastaan tiedostoja.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Ilmoituksesi {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Ongelma on vahvistettu.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Kehittäjä tarvitsee vastauksesi.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Ongelma on korjattu.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Ongelma on korjattu modin versiossa {0}.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Kehittäjä päätti, ettei tähän tehdä muutosta.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Tästä ongelmasta on jo ilmoitettu.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Vastauksesi (vapaaehtoinen)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Lähetä vastaus</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Kiitos! Vastauksesi on lähetetty.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Vastausta ei voitu lähettää. Yritä myöhemmin uudelleen.</RFE_Report_AnswerFailed>
 </LanguageData>

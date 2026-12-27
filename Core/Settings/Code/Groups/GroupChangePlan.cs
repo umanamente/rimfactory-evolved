@@ -104,7 +104,7 @@ internal sealed class QueueInput
     {
         var result = machines.ToDictionary(m => m, _ => 0);
         foreach (var machine in running.Distinct())
-            if (count > 0 && result.ContainsKey(machine)) { result[machine]++; count--; }
+            if (count > 0 && result.TryGetValue(machine, out int assigned)) { result[machine] = assigned + 1; count--; }
         if (machines.Count == 0) return result;
         int each = count / machines.Count, remainder = count % machines.Count;
         for (int i = 0; i < machines.Count; i++) result[machines[i]] += each + (i < remainder ? 1 : 0);

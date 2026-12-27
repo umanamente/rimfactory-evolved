@@ -16,6 +16,8 @@ We checked all four cells along the line. There was no belt under the wall. The 
 
 An entrance passes a load to the next cell underground. The exit takes a load from the underground line and puts it back on the surface. In the original construction sequence, placing the two ends left the player to select the underground belt and draw the connecting sections separately. Once the underground view was closed, the two ends looked the same with or without those sections.
 
+For a quick check we can open the Industrial panel or select a belt. Both bring the underground route into view. That was enough to see the gap under the wall. Tracing a longer delivery meant selecting other buildings along the way. We kept a switch on the map so the line and its cargo could stay visible while we checked the machine at the far end. The switch only changes the drawing. A stack partway through the tunnel keeps moving on the same schedule.
+
 <!-- decision-widget: widget-1 -->
 
 We had just decided to keep [surface routes under manual control](drawing-belts.md). For a tunnel, the player already gives us a starting direction when placing the entrance. If we also know the exit cell, we can show a route that goes straight ahead or makes one right-angle turn. The player can see the entire proposed run before placing the exit.

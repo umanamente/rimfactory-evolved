@@ -24,6 +24,10 @@ In the first version both kinds of animal shared one pen. We gave each machine i
 
 When the mod draws something in the game, it hands over a mesh, a material and a few values. The stand‑in writes the same calls into one long list of numbers for each frame, and a short program in the page draws them. That program knows nothing about slaughterhouses or conveyors.
 
+The drawing instructions also need a small conversion. The game uses a version of the shader language called GLSL 450. The browser accepts GLSL ES 3.00 through WebGL 2. One difference matters when we draw many copies of a part. The game can supply a list of drawing values whose length varies. For that kind of list the website sets aside space for 960 groups of four numbers.
+
+We kept the conversion in the site build. If a shader starts using a layout the converter cannot read, the build stops and names the file. We also keep the original line numbers when we join several pieces of shader code. That lets us trace a browser error back to the line we need to change in the mod.
+
 <!-- decision-figure: live-belts.gif -->
 
 [![Steel, wood and blue goods passing through a turntable and two tunnels in a browser scene](https://github.com/umanamente/rfe/blob/405040306748b5b3b034f01433013328c3c5412e/assets/animations/website/live-belts.gif?raw=true)](https://github.com/umanamente/rfe/blob/405040306748b5b3b034f01433013328c3c5412e/assets/animations/website/live-belts.gif)

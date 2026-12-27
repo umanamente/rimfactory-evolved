@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Gli ordini che si fermano a una quantità prefissata contano gli oggetti sui nastri come scorte. Anche la lista delle risorse e i limiti delle macchine che contano tutti gli oggetti li includono. Gli ordini che contano un solo deposito li ignorano.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Conta gli oggetti archiviati</RFE_CountArchive>
   <RFE_CountArchiveTip>Gli oggetti nel deposito d'archivio contano come scorte della colonia. Li includono la lista delle risorse, gli ordini con una quantità prefissata e i limiti delle macchine che contano tutti gli oggetti. Se l'opzione è disattivata, li contano solo gli ordini.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Segnala un problema</RFE_Report_Title>
+  <RFE_Report_What>Che cosa non ha funzionato?</RFE_Report_What>
+  <RFE_Report_Contact>E-mail o Discord (facoltativo)</RFE_Report_Contact>
+  <RFE_Report_Steam>Allega il mio profilo Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Allega uno screenshot</RFE_Report_Picture>
+  <RFE_Report_Save>Allega l’ultimo salvataggio ({0})</RFE_Report_Save>
+  <RFE_Report_Content>La segnalazione contiene il registro di gioco, l’elenco delle mod, le impostazioni di questa mod e i dati delle macchine selezionate. I nomi del tuo account e del tuo computer vengono rimossi dal registro. Non viene inviato nulla finché non premi un pulsante.</RFE_Report_Content>
+  <RFE_Report_Send>Invia la segnalazione</RFE_Report_Send>
+  <RFE_Report_Working>Attendi...</RFE_Report_Working>
+  <RFE_Report_GitHub>Segnala su GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Mostra il file della segnalazione</RFE_Report_Files>
+  <RFE_Report_Sent>Grazie! La segnalazione {0} è stata inviata.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>La descrizione è arrivata, ma i file allegati no.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>Il salvataggio era troppo grande per essere inviato.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>Impossibile inviare la segnalazione. Controlla la connessione e riprova, oppure segnala su GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>Il server non accetta altre segnalazioni per oggi. Riprova domani oppure segnala su GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>Impossibile creare il file della segnalazione. Controlla che ci sia spazio libero sul disco.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Riprova</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Si sono aperte una pagina GitHub e una cartella.\n\n1. Trascina il file rimfactory-report.zip dalla cartella alla pagina.\n2. Premi "Create" sulla pagina.\n\nServe un account GitHub e tutti possono vedere la segnalazione.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>Il file della segnalazione si trova qui:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Se lo sviluppatore risponde, lo vedrai nel menu principale del gioco.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Controllo della connessione...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>L’invio diretto ora non funziona. Usa GitHub o Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Segnala su Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Si è aperta la pagina Steam della mod e il testo della segnalazione è stato copiato.\n\n1. Avvia una nuova discussione.\n2. Fai clic sul campo di testo e premi Ctrl+V.\n\nTutti possono vedere la segnalazione. Steam non accetta file.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>La tua segnalazione {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>Il problema è confermato.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>Lo sviluppatore ha bisogno della tua risposta.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>Il problema è risolto.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>Il problema è risolto nella versione {0} della mod.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>Lo sviluppatore ha deciso di non cambiare nulla.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Questo problema era già stato segnalato.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>La tua risposta (facoltativa)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Invia la risposta</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>Grazie! La tua risposta è stata inviata.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>Impossibile inviare la risposta. Riprova più tardi.</RFE_Report_AnswerFailed>
 </LanguageData>

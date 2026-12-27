@@ -1,6 +1,6 @@
 # Architecture decision records
 
-The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 74 reviewed articles.
+The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 75 reviewed articles.
 
 [Project history](../History/README.md) · [Illustrated website source](https://github.com/umanamente/rfe)
 
@@ -121,3 +121,4 @@ The illustrated articles record the decisions made during the development of Rim
 | 68 | [Filming a game that is paused](filming-a-paused-game.md) | 22 December |
 | 69 | [A licence with a year in it](a-licence-with-a-year-in-it.md) | 22 December |
 | 73 | [Why the film stuttered on one phone](why-the-film-stuttered-on-one-phone.md) | 23 December |
+| 75 | [Release notes that a player can read](notes-a-player-can-read.md) | 24–25 December |

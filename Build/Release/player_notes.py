@@ -348,13 +348,15 @@ def draft(notes):
 
 
 def with_pictures(notes, pages, earlier=None):
-    """A highlight shows the picture of its first live demo. A picture that a person chose stays with its links."""
+    """A highlight shows the picture of its first live demo. A picture that a person chose stays with its links or its name."""
     chosen = {tuple(e["pages"]): e["picture"] for e in earlier["highlights"]} if earlier else {}
+    named = {(part, e["name"]): e["picture"] for part in PARTS for e in earlier[part] if e["name"] and e["picture"]} if earlier else {}
     for part in PARTS:
         for entry in notes[part]:
             entry["pages"] = names = [page.strip("/ ") for page in entry["pages"]]
             pictures = [pages[page].picture for page in names if page in pages and pages[page].picture]
-            entry["picture"] = chosen.get(tuple(names), pictures[0] if pictures else "") if part == "highlights" else ""
+            found = chosen.get(tuple(names), pictures[0] if pictures else "") if part == "highlights" else ""
+            entry["picture"] = named.get((part, entry["name"]), found)
     return notes
 
 

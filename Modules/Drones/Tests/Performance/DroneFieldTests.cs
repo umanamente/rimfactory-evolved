@@ -86,6 +86,102 @@ public class DroneFieldTests
         Assert.Equal(SearchProgress.Pending, pass.Request(320));
     }
 
+    // Five drones on the largest field of one station, 31 by 31 cells, all bare.
+    [Fact]
+    public void RecheckingForRipeCropsDoesNotStopSowing()
+    {
+        const int width = 31, drones = 5, sowing = 80, ticks = 2700, ripe = 960, ripens = 1000;
+        var queue = new TickWorkQueue();
+        DroneFieldPass harvest = new(new DroneFieldMasks()), sow = new(new DroneFieldMasks());
+        var bare = new bool[width * width];
+        Array.Fill(bare, true);
+        bare[ripe] = false;
+        int now = 0, inspected = 0, sown = 0, idle = 0, started = -1, harvested = -1;
+        Func<int, bool> sweepHarvest = limit => harvest.Advance(now, bare.Length, limit, Position,
+            (x, z) => { inspected++; return z * width + x == ripe && now >= ripens && harvested < 0; });
+        Func<int, bool> sweepSow = limit => sow.Advance(now, bare.Length, limit, Position,
+            (x, z) => { inspected++; return bare[z * width + x]; });
+        var orders = new DroneGrowerOrder[drones];
+        var busyUntil = new int[drones];
+
+        for (; now < ticks; now++)
+        {
+            inspected = 0;
+            queue.Run(now);
+            Assert.InRange(inspected, 0, 2 * TickWorkQueue.SliceSize);
+            for (int i = 0; i < drones; i++)
+            {
+                if (now < busyUntil[i]) continue;
+                bool cellsKnown = sow.HasTargets;
+                var found = Ask(i, false);
+                if (found == SearchProgress.Exhausted) found = Ask(i, true);
+                if (found == SearchProgress.Found)
+                {
+                    bool crop = harvest.HasTargets;
+                    var pass = crop ? harvest : sow;
+                    Assert.True(pass.TrySelect(15, 15, out var cell));
+                    pass.Remove(cell.X, cell.Z, now);
+                    if (crop) harvested = now;
+                    else
+                    {
+                        bare[cell.Z * width + cell.X] = false;
+                        sown++;
+                        if (started < 0) started = now;
+                    }
+                    busyUntil[i] = now + sowing;
+                    orders[i] = default;
+                }
+                else
+                {
+                    // The first look at a field may take its time.
+                    if (started >= 0 && cellsKnown) idle++;
+                    busyUntil[i] = now + 8;
+                }
+            }
+        }
+
+        Assert.Equal(0, idle);
+        Assert.Equal(drones * ((ticks - 1 - started) / sowing + 1) - 1, sown);
+        // The ripe plant in the last cell is still found, within one interval and one sweep.
+        Assert.InRange(harvested, ripens, ripens + 360 + 2 * 61 + sowing);
+
+        SearchProgress Ask(int drone, bool sowNow)
+        {
+            if (orders[drone].Completed(sowNow)) return SearchProgress.Exhausted;
+            var pass = sowNow ? sow : harvest;
+            var status = pass.Request(now, !sowNow && sow.HasTargets);
+            if (pass.NeedsWork) queue.Enqueue(sowNow ? sweepSow : sweepHarvest);
+            return orders[drone].Observe(sowNow, status);
+        }
+
+        static (int X, int Z) Position(int index) => (index % width, index / width);
+    }
+
+    [Fact]
+    public void RecheckStillHoldsBackDronesWithoutOtherWork()
+    {
+        var pass = new DroneFieldPass(new DroneFieldMasks());
+        bool Empty(int x, int z) => false;
+        // Nothing is known before the first sweep ends, so other work has to wait.
+        Assert.Equal(SearchProgress.Pending, pass.Request(0, true));
+        pass.Advance(0, 5, 16, i => (i, 0), Empty);
+        Assert.Equal(SearchProgress.Exhausted, pass.Request(119));
+
+        Assert.Equal(SearchProgress.Pending, pass.Request(120));
+        Assert.Equal(SearchProgress.Exhausted, pass.Request(120, true));
+        Assert.True(pass.NeedsWork);
+        pass.Advance(120, 5, 16, i => (i, 0), (x, _) => x == 4);
+        Assert.Equal(SearchProgress.Found, pass.Request(121, true));
+
+        // A reported change is one short look and keeps its priority.
+        pass.Remove(4, 0, 121);
+        pass.Changed(4, 0);
+        Assert.Equal(SearchProgress.Pending, pass.Request(122, true));
+        // New coverage forgets the old answer.
+        pass.Clear();
+        Assert.Equal(SearchProgress.Pending, pass.Request(123, true));
+    }
+
     [Fact]
     public void EmptySweepsBackOffButEditsAndCoverageChangesCanWakeThePass()
     {

@@ -496,4 +496,40 @@
   <RFE_CountBeltCargoTip>Las tareas que se detienen al alcanzar una cantidad cuentan los objetos de las cintas como existencias. También los incluyen la lista de recursos y los límites de las máquinas que cuentan todos los objetos. Las tareas que cuentan un solo almacén no los incluyen.</RFE_CountBeltCargoTip>
   <RFE_CountArchive>Contar los objetos archivados</RFE_CountArchive>
   <RFE_CountArchiveTip>Los objetos del almacén de archivo cuentan como existencias de la colonia. Los incluyen la lista de recursos, las tareas con una cantidad objetivo y los límites de las máquinas que cuentan todos los objetos. Si se desactiva, solo los cuentan las tareas.</RFE_CountArchiveTip>
+  <RFE_Report_Title>Informar de un problema</RFE_Report_Title>
+  <RFE_Report_What>¿Qué ha fallado?</RFE_Report_What>
+  <RFE_Report_Contact>Correo o Discord (opcional)</RFE_Report_Contact>
+  <RFE_Report_Steam>Adjuntar mi perfil de Steam ({0})</RFE_Report_Steam>
+  <RFE_Report_Picture>Adjuntar una captura de pantalla</RFE_Report_Picture>
+  <RFE_Report_Save>Adjuntar la última partida guardada ({0})</RFE_Report_Save>
+  <RFE_Report_Content>El informe incluye el registro del juego, la lista de mods, los ajustes de este mod y los datos de las máquinas seleccionadas. El nombre de tu cuenta y el de tu ordenador se eliminan del registro. No se envía nada hasta que pulses un botón.</RFE_Report_Content>
+  <RFE_Report_Send>Enviar informe</RFE_Report_Send>
+  <RFE_Report_Working>Espera, por favor...</RFE_Report_Working>
+  <RFE_Report_GitHub>Informar en GitHub</RFE_Report_GitHub>
+  <RFE_Report_Files>Mostrar el archivo del informe</RFE_Report_Files>
+  <RFE_Report_Sent>¡Gracias! Se ha enviado el informe {0}.</RFE_Report_Sent>
+  <RFE_Report_NoFiles>La descripción ha llegado, pero los archivos adjuntos no.</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>La partida guardada era demasiado grande para enviarla.</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>No se ha podido enviar el informe. Comprueba tu conexión e inténtalo de nuevo, o informa en GitHub.</RFE_Report_Failed>
+  <RFE_Report_Limit>El servidor no acepta más informes hoy. Inténtalo de nuevo mañana o informa en GitHub.</RFE_Report_Limit>
+  <RFE_Report_NotCreated>No se ha podido crear el archivo del informe. Comprueba que haya espacio libre en el disco.</RFE_Report_NotCreated>
+  <RFE_Report_Again>Reintentar</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>Se han abierto una página de GitHub y una carpeta.\n\n1. Arrastra el archivo rimfactory-report.zip de la carpeta a la página.\n2. Pulsa «Create» en la página.\n\nSe necesita una cuenta de GitHub y cualquiera puede ver el informe.</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>El archivo del informe está aquí:\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>Si el desarrollador responde, lo verás en el menú principal del juego.</RFE_Report_SentHint>
+  <RFE_Report_Checking>Comprobando la conexión...</RFE_Report_Checking>
+  <RFE_Report_Unavailable>El envío directo no funciona ahora. Usa GitHub o Steam.</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>Informar en Steam</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>Se ha abierto la página de Steam del mod y se ha copiado el texto de tu informe.\n\n1. Inicia una nueva discusión.\n2. Haz clic en el campo de texto y pulsa Ctrl+V.\n\nCualquiera puede ver el informe. Steam no admite archivos.</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>Tu informe {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>El problema está confirmado.</RFE_Report_State_accepted>
+  <RFE_Report_State_question>El desarrollador necesita tu respuesta.</RFE_Report_State_question>
+  <RFE_Report_State_fixed>El problema está corregido.</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>El problema está corregido en la versión {0} del mod.</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>El desarrollador ha decidido no cambiar nada aquí.</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>Ya se había informado de este problema.</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>Tu respuesta (opcional)</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>Enviar respuesta</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>¡Gracias! Se ha enviado tu respuesta.</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>No se ha podido enviar la respuesta. Inténtalo más tarde.</RFE_Report_AnswerFailed>
 </LanguageData>

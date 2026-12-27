@@ -6,6 +6,8 @@ We wanted to be able to edit a production queue from any assembler in a workshop
 
 We added groups for machines of the same type. A change to the queue on any member applies to the whole group. The player chooses which machines to include, so a second line using the same model of assembler can keep its own orders.
 
+We could put the same recipe on the list twice, with different ingredients allowed each time. The name alone would give a machine two possible matches. The row number would change as soon as someone moved a bill up the list. We gave each order a number that stays with it and used that number to find the corresponding bill on each assembler.
+
 <!-- decision-figure: group-overlay.png -->
 
 ![Two selected group members connected by an outline on the workshop floor](https://github.com/umanamente/rfe/blob/405040306748b5b3b034f01433013328c3c5412e/assets/screenshots/interfaces/production/group-overlay.png?raw=true)
@@ -34,6 +36,8 @@ We count the cycles already in progress as reservations. A machine can start onl
 
 We checked the counting rule by joining two groups while their machines were working. Main had five repeats left, including two in progress. Reserve had four left, including one in progress. The component bills used the same settings. The two advanced component bills differed, so we kept those as separate entries.
 
+To decide which rows could share a counter, we compared the instructions for each bill. Two quantities can be added. Two different ingredient filters raise a question the game cannot answer for the player. Should the combined order accept a material that one workshop had ruled out? We kept both rows whenever combining them would lose such a choice.
+
 <!-- decision-figure: compare-bills.png -->
 
 ![Comparing five and four outstanding repeats and the two advanced component orders](https://github.com/umanamente/rfe/blob/405040306748b5b3b034f01433013328c3c5412e/assets/screenshots/interfaces/production/compare-bills.png?raw=true)
@@ -51,3 +55,5 @@ After saving and reloading, we moved one of the three assemblers into a new grou
 *The new group has three repeats left, including the one already running. The original group keeps six, including its two running cycles.*
 
 The total was still nine. We kept the recipe, ingredients and progress of each running cycle with the machine that had started it. Only the six unstarted repeats were available to divide between the two groups.
+
+We tried removing an order altogether while an assembler was working on it, then saved and reloaded the colony. The order was gone from the list of jobs a machine could start. The assembler still had its own record of the recipe and the materials it had taken. It finished that last cycle once.

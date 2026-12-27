@@ -26,4 +26,8 @@ The lists have to stay true. The container reports every stack that enters or le
 
 Ports and deliveries look for a kind of item, so we keep an index by kind beside the lists. Delivering a short stack went from 0.082 to 0.024 milliseconds. The ports take the same stacks as before. The trade list did not become faster, and we left it alone.
 
+The order matters when a machine will accept more than one material. Suppose the store received a stack of steel, then wood, then a second stack of steel. A request for steel alone can go straight to the first and third stacks. If the machine accepts either material, visiting all the steel first would put the last stack ahead of the wood. We check the filter once per material and use the original order whenever several kinds qualify.
+
+We also tried taking a stack out and putting a replacement in before the next tick. A second port had to see the replacement immediately. Waiting until the next tick to refresh the list would have offered it a stack that had already left.
+
 With steel at 0.0007 milliseconds we did not need the ledger. The mix with eggs only halved, and we know why. A fertilised egg has work on every tick, and every stack of them is still visited sixty times a second.

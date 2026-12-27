@@ -17,7 +17,7 @@ namespace ProjectRimFactory.Common
             get
             {
                 if (ModSupport_SOS2_MoveShipFlagGetter is null) return false;
-                return (bool)ModSupport_SOS2_MoveShipFlagGetter.Invoke(null, new object[] { });
+                return (bool)ModSupport_SOS2_MoveShipFlagGetter.Invoke(null, null);
             }
         }
 

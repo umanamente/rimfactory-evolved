@@ -106,7 +106,7 @@ namespace ProjectRimFactory.Common
                 var slotGroup = OutputCell().GetSlotGroup(Map);
                 if (slotGroup != null)
                 {
-                    GenDraw.DrawFieldEdges(slotGroup.CellsList, CommonColors.OutputZone);
+                    CellMarker.Draw(slotGroup.CellsList, CommonColors.OutputZone);
                 }
             }
         }

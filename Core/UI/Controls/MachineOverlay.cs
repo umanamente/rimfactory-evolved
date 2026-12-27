@@ -6,6 +6,12 @@ namespace ProjectRimFactory.Common;
 
 internal static class MachineOverlay
 {
+    private static Thing warned;
+    private static int warnedFrame;
+
+    /// <summary>Whether the selected machine shows a warning on the map now.</summary>
+    internal static bool Warns(Thing machine) => warned == machine && Time.frameCount - warnedFrame <= 1;
+
     internal static void DrawDelivery(Building machine, MachineIssue input = MachineIssue.None)
     {
         var product = machine.Map.GetComponent<PRFMapComponent>().PendingProduct(machine);
@@ -33,6 +39,7 @@ internal static class MachineOverlay
         if (inputMode == SignalMode.Off) input = MachineIssue.None;
         if (outputMode == SignalMode.Off) output = MachineIssue.None;
         if (input == MachineIssue.None && output == MachineIssue.None) return;
+        if (Find.Selector.SingleSelectedThing == machine) (warned, warnedFrame) = (machine, Time.frameCount);
 
         var oldColor = GUI.color;
         var panel = SignalPanel.For(machine.def.defName, machine.Rotation.AsInt);

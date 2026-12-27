@@ -22,6 +22,7 @@
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltCargoInBills.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/Batches.cs" />
+    <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/MarkersOnBelts.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/TurntablePlaces.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/CorpseEquipment.cs" />
     <Compile Include="../../../Modules/Drones/Tests/Integration/DroneLostJob.cs" />
@@ -82,6 +83,7 @@
     <Compile Include="../../../Modules/Mining/Shared/Tests/Integration/ChunkHauling.cs" />
     <Compile Include="../../../Modules/Production/RecipeDatabase/Tests/Integration/RecipeImport.cs" />
     <Compile Include="../../Scenarios/Production/RecipeProducts.cs" />
+    <Compile Include="../../Scenarios/Production/ProductsOntoBelts.cs" />
     <Compile Include="../../Scenarios/Recovery/RecoveryRun.cs" />
     <Compile Include="../../Scenarios/Production/Regressions.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Integration/RemotePortJobs.cs" />
@@ -100,6 +102,7 @@
     <Compile Include="../../../Modules/Storage/Shared/Tests/Integration/StoragePlacement.cs" />
     <Compile Include="../../../Modules/Storage/Shared/Tests/Integration/ColdFood.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaNutrientPasteExpanded/Tests/Integration/Grinders.cs" />
+    <Compile Include="../../../Compatibility/Mods/NiceBillTab/Tests/Integration/BillLists.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaCookingExpandedSushi/Tests/Integration/SushiRecipes.cs" />
   </ItemGroup>
 </Project>

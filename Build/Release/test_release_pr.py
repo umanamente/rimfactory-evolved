@@ -29,7 +29,7 @@ class Branches(unittest.TestCase):
         self.commit("main", "feat: begin", "A.cs")
         release.git("tag", "v1.0.0")
         release.git("push", "-q", "origin", "main", "main:develop", "v1.0.0")
-        self.calls, self.open, self.runs = [], [], []
+        self.calls, self.open, self.runs, self.jobs = [], [], [], []
 
     def commit(self, branch, title, file, push=False):
         if push:
@@ -54,7 +54,7 @@ class Branches(unittest.TestCase):
             return self.open[0]
         if method == "PATCH":
             self.open[0].update(fields)
-        return {"workflow_runs": self.runs} if path.startswith("actions") else self.open
+        return {"jobs": self.jobs} if path.endswith("/jobs") else {"workflow_runs": self.runs} if path.startswith("actions") else self.open
 
     def refresh(self):
         self.calls = []
@@ -139,11 +139,30 @@ class Branches(unittest.TestCase):
         self.commit("develop", "feat: new", "C.cs", push=True)
         self.refresh()
         self.open[0]["body"] = "Before\r\n" + self.open[0]["body"] + "\r\nAfter"
-        self.runs = [{"event": "push", "status": "completed", "conclusion": "success", "html_url": "https://run"}]
+        self.runs = [{"event": "push", "status": "completed", "conclusion": "success", "html_url": "https://run", "path": ".github/workflows/build.yml"}]
         self.refresh()
         body = self.open[0]["body"]
         self.assertTrue(body.startswith("Before\n<!--") and body.endswith("-->\nAfter"))
-        self.assertIn("| Build and tests | ✅ [Passed](https://run) |", body)
+        self.assertIn("| Build and tests | ✅ [Passed](https://run) |\n| Website | ⏳ [Not started](", body)
+
+    def test_the_website_is_checked_before_the_release(self):
+        self.commit("develop", "feat: new", "Core/C.cs", push=True)
+        run = lambda sha: {"id": 5, "event": "push", "status": "in_progress", "conclusion": None, "html_url": "run", "head_sha": sha, "path": release_pr.SITE}
+        build = run("0" * 40) | {"path": ".github/workflows/build.yml"}
+        job = lambda conclusion: {"name": "site / build", "status": "completed" if conclusion else "in_progress", "conclusion": conclusion}
+        row = lambda *jobs: release_pr.site_state([build, run(checked)], lambda number: [{"name": "version", "status": "completed", "conclusion": "success"}, *jobs])
+        checked = release.git("rev-parse", "HEAD").strip()
+        self.assertEqual(row(), "⏳ [Running](run)")
+        self.assertEqual(row(job(None)), "⏳ [Running](run)")
+        self.assertEqual(row(job("success")), "✅ [Ready for this version](run)")
+        self.assertEqual(row(job("failure")), "❌ [**Cannot follow this version yet**](run)")
+        self.assertEqual(row(job("cancelled")), "⚠️ [**Not checked**](run)")
+        self.commit("develop", "docs(release): save the notes", "Docs/ReleaseNotes/1.1.0/notes.md")
+        self.assertEqual(row(job("success")), "✅ [Ready for this version](run)")
+        self.commit("develop", "fix: repair", "Core/D.cs")
+        self.assertEqual(row(job("success")), "⚠️ [**Changed since the last check**](run)")
+        checked = "0123456789" * 4
+        self.assertEqual(row(job("success")), "⚠️ [**Changed since the last check**](run)")
 
     def test_the_buttons_come_from_the_commit_that_changed_them(self):
         self.commit("develop", "ci: draw buttons", ".github/buttons/run-checks.svg", push=True)
@@ -167,7 +186,7 @@ class Branches(unittest.TestCase):
                                  f"⚠️ 1 of 29 up to date · [Read]({place % ('tree', 'translations')})", player_notes.table(folder, "v1.0.0", "HEAD")))
         self.commit("develop", "fix(arms): keep a stack", "D.cs")
         self.assertRegex(see()[0], r"^⚠️ \*\*Out of date\*\*: \[1 commit behind\]\(\S+/commit/\w+\), written by big-model · \[Read\]")
-        self.assertIn(f"| ⭐ [big]({place % ('blob', 'drafts/big.md')}), **in&nbsp;use** | ⚠️ [1 commit behind](", release_pr.summary(*see(), "✅ [Passed](run)", "run"))
+        self.assertIn(f"| ⭐ [big]({place % ('blob', 'drafts/big.md')}), **in&nbsp;use** | ⚠️ [1 commit behind](", release_pr.summary(*see(), "✅ [Passed](run)", "run", "✅ [Ready for this version](run)"))
         folder.write("commits.md", "The text knows the commits from v1.0.0 to 0123456789.")
         self.assertIn("does not match the history", see()[0])
         folder.write("notes.md", "Only words")

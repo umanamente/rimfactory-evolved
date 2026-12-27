@@ -33,6 +33,8 @@ jobs:
     env:
       DOTNET_NOLOGO: 'true'
       DOTNET_CLI_TELEMETRY_OPTOUT: 'true'
+      # The mod sends problem reports to this address. MSBuild reads the variable.
+      ReportServer: ${{ secrets.REPORT_SERVER }}
     steps:
       # The version is counted from the last tag, so the whole history is needed.
       - uses: actions/checkout@v7
@@ -132,6 +134,15 @@ jobs:
       STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
       STEAM_CONFIG_VDF: ${{ secrets.STEAM_CONFIG_VDF }}
 
+  site:
+    needs: [build, release]
+    if: ${{ !cancelled() && needs.release.result == 'success' }}
+    uses: ./.github/workflows/tell-site.yml
+    with:
+      tag: v${{ needs.build.outputs.version }}
+    secrets:
+      SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+
   translations:
     needs: [build, notes, release]
     if: ${{ !cancelled() && needs.release.result == 'success' && needs.notes.outputs.written }}
@@ -149,3 +160,13 @@ jobs:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+
+  # The website reads the texts from develop, so it has to look there again.
+  site-translations:
+    needs: [build, translations]
+    if: ${{ !cancelled() && needs.translations.result == 'success' }}
+    uses: ./.github/workflows/tell-site.yml
+    with:
+      tag: v${{ needs.build.outputs.version }}-translations
+    secrets:
+      SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}

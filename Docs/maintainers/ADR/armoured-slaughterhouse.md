@@ -60,3 +60,5 @@ Animals added by other mods made it necessary to look at the effect attached to 
 *The standard machine lists Explosion for the boomalope and Toxic cloud for the toxalope. The player can check the effect before enabling either species.*
 
 We recognise several common effects, including explosions, gas releases, extra drops and the removal of the carcass. We inspect the definitions without running the effect, since running it could create an item or roll a random drop while the player is looking at the settings. If a mod supplies behaviour we cannot identify, the panel warns the player before they enable the species. The player can still proceed, but the armoured model may be unable to contain that effect.
+
+One test used a rule that could drop an item and cause an explosion in the same event. We checked the information supplied to the panel. At a chance of zero the rule contributed no warning. At 30% it reported a possible explosion. At 100% it reported a certain one. We then kept the rule’s name and removed the fields we expected to find. The result changed to “unknown”. Treating a missing number as zero would have hidden a risk from the player.

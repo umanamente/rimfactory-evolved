@@ -248,7 +248,7 @@ namespace ProjectRimFactory.Common
         public virtual void DrawRangeCells(Color color)
         {
             var _ = GetRange();
-            GenDraw.DrawFieldEdges(GetRangeCells().ToList(), color);
+            CellMarker.Draw(GetRangeCells().ToList(), color);
         }
 
 
@@ -301,7 +301,7 @@ namespace ProjectRimFactory.Common
                 .Concat(max.Select(c => new { Cell = c, Color = CommonColors.BlueprintMax }))
                 .GroupBy(a => a.Color)
                 .ToList()
-                .ForEach(g => GenDraw.DrawFieldEdges(g.Select(a => a.Cell).ToList(), g.Key));
+                .ForEach(g => CellMarker.Draw(g.Select(a => a.Cell).ToList(), g.Key));
 
             var map = Find.CurrentMap;
             map.listerThings.ThingsOfDef(thingDef).Select(t => t.TryGetComp<CompPowerWorkSetting>())

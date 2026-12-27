@@ -2,6 +2,14 @@
 
 Open **Options**, then **Mod options**, and choose RimFactory Evolved. Changes to the options in the second table need a restart.
 
+## Report a problem
+
+Every machine has a small bug icon at the top of its panel, next to the "i". It opens a short form about this machine. The icon turns amber while the machine shows a warning. For other problems use the button **Report a problem** at the top of the mod settings. Write what went wrong and press **Send report**. You need no account.
+
+The report contains the game log, the list of mods, the settings of RimFactory Evolved and data about up to three selected machines. The names of your account and computer are removed from the log. You can also attach a screenshot, the latest saved game, your Steam profile or another address. Nothing is sent until you press a button. If the developer answers, the answer appears in the main menu of the game.
+
+If direct sending does not work, the form offers GitHub and Steam. Reports there are public.
+
 ## General
 
 | Setting | Effect |

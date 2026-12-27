@@ -19,19 +19,24 @@ internal sealed class DroneFieldPass(DroneFieldIndex targets)
     private int delay;
     private int refills;
     private bool complete;
+    private bool rechecking;
 
     internal bool HasTargets => targets.Count != 0;
     private bool CanRefresh => !HasTargets || refills < MaxRefills;
     internal bool NeedsWork => targets.Count < MaxTargets && (!complete || changes.Count != 0 && CanRefresh);
 
-    internal SearchProgress Request(int tick)
+    internal SearchProgress Request(int tick, bool otherWork = false)
     {
         if (complete && !HasTargets && tick >= retryAt)
         {
             complete = false;
+            rechecking = true;
             next = 0;
         }
+        // The last full sweep found nothing here. Drones that know of other work
+        // do it while the queue looks again, instead of waiting for the answer.
         return HasTargets ? SearchProgress.Found
+            : rechecking && otherWork ? SearchProgress.Exhausted
             : NeedsWork ? SearchProgress.Pending : SearchProgress.Exhausted;
     }
 
@@ -120,6 +125,7 @@ internal sealed class DroneFieldPass(DroneFieldIndex targets)
         if (next >= count)
         {
             complete = true;
+            rechecking = false;
             // Back off only after consecutive empty sweeps. A changed cell
             // or revision is processed without waiting for this deadline.
             delay = HasTargets ? 0 : Math.Min(MaxRetryTicks, delay + RetryTicks);
@@ -134,6 +140,6 @@ internal sealed class DroneFieldPass(DroneFieldIndex targets)
         changes.Clear();
         queued.Clear();
         next = retryAt = delay = refills = 0;
-        complete = false;
+        complete = rechecking = false;
     }
 }

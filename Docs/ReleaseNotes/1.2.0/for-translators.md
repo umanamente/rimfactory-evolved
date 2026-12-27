@@ -1,0 +1,15 @@
+- "misbehaves": The machine does not work as it should, for example it stops or does the wrong thing. It does not mean a breakdown that a colonist repairs.
+- "in its panel": The information panel of the game that opens at the bottom left when the player selects a building.
+- "a screenshot that you can turn off": The option to attach a screenshot is on by default when a colony is loaded. The player can untick it before sending.
+- "stone chunks": The item of the base game that colonists cut into stone blocks. Use the name from the game.
+- "Nano cultivators": Machines that sow and harvest a field without drones and put the crops on one output cell. Drone cultivators are different machines.
+- "animal harvesters": Machines that shear and milk living animals. They do not kill them.
+- "bare fields": Fields where nothing grows yet, so the drones have to sow them.
+- "Output cells": The map cells where machines put their finished products.
+- "The belt used to cover the marker.": The marker is the colored frame around the output cell. "Used to" means it was so before this update.
+- "Nice Bill Tab": Name of another mod. Do not translate it.
+- "IsoRim": Name of another mod that shows the game in 3D. Do not translate it.
+- "the Insanity add-on": "Insanity" is the name of a separate add-on mod. Do not translate the name.
+- "atomic reconstructor": A machine that makes items from a special fuel. The player searches for the item to make in a list.
+- "Full belts can now pause": The machines stop working for a while because the belt has no room. They continue on their own when there is room.
+- "direct sending": Sending the report from the game straight to the developer with the button "Send report", without a website.

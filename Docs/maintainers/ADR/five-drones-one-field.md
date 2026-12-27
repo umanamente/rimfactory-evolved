@@ -27,7 +27,11 @@ Each station now scans the growing area in small batches. It keeps one set of ca
 
 We store the available cells in groups of 32 along each row. Each bit in a group represents one cell. This lets the station check nearby positions without reading the map again. A wider field simply uses more groups in each row.
 
+The groups line up with the map. Even a two-cell patch can cross a boundary if it starts in column 31 and ends in column 32. We keep an entry for each group that still has work. Once the last cell in it has been claimed, we can drop the entry. Two small plots far apart on the same row take up very little space that way.
+
 When a drone finishes a job, the station looks for the nearest known candidate from the drone’s current position. RimWorld still checks that the drone can use the cell and reserve it. If a job is interrupted, the station checks the affected cells again so another drone can take over.
+
+On a busy field we can often find the next job by checking just the nearest cells. We needed this shortcut to give the same answer as a search of the whole list. Suppose two empty cells are equally close to the drone. Both searches choose the lower row number first and then the lower column number. Changing the order in which the station discovered the cells can no longer break that tie.
 
 We tested the change on a separate strip of **203 cells**, seven wide and 29 long, with a station halfway along the long edge. Both runs used five drones and the same planting area. The earlier search assigned the first drone a cell fourteen rows south of the station. With the revised search, the first target was one cell east.
 

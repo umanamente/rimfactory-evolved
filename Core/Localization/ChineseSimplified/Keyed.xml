@@ -560,4 +560,40 @@
   <RFE_CountBeltCargoTip>达到目标数量即停止的清单会把传送带上的物品计为库存。资源列表以及统计全部物品的机器上限也会计入。只统计单个储存区的清单不计入。</RFE_CountBeltCargoTip>
   <RFE_CountArchive>计入归档的物品</RFE_CountArchive>
   <RFE_CountArchiveTip>归档存储单元中的物品计为殖民地库存。资源列表、有目标数量的清单以及统计全部物品的机器上限都会计入。关闭后只有清单会计入。</RFE_CountArchiveTip>
+  <RFE_Report_Title>报告问题</RFE_Report_Title>
+  <RFE_Report_What>出了什么问题？</RFE_Report_What>
+  <RFE_Report_Contact>邮箱或 Discord（可选）</RFE_Report_Contact>
+  <RFE_Report_Steam>附上我的 Steam 个人资料（{0}）</RFE_Report_Steam>
+  <RFE_Report_Picture>附上截图</RFE_Report_Picture>
+  <RFE_Report_Save>附上最近的存档（{0}）</RFE_Report_Save>
+  <RFE_Report_Content>报告包含游戏日志、模组列表、本模组的设置以及所选机器的数据。日志中的账户名和计算机名会被移除。在您按下按钮之前，不会发送任何内容。</RFE_Report_Content>
+  <RFE_Report_Send>发送报告</RFE_Report_Send>
+  <RFE_Report_Working>请稍候……</RFE_Report_Working>
+  <RFE_Report_GitHub>在 GitHub 上报告</RFE_Report_GitHub>
+  <RFE_Report_Files>显示报告文件</RFE_Report_Files>
+  <RFE_Report_Sent>谢谢！报告 {0} 已发送。</RFE_Report_Sent>
+  <RFE_Report_NoFiles>描述已送达，但附件未能送达。</RFE_Report_NoFiles>
+  <RFE_Report_SaveTooLarge>存档过大，无法发送。</RFE_Report_SaveTooLarge>
+  <RFE_Report_Failed>报告未能发送。请检查网络连接后重试，或在 GitHub 上报告。</RFE_Report_Failed>
+  <RFE_Report_Limit>服务器今天不再接收报告。请明天再试，或在 GitHub 上报告。</RFE_Report_Limit>
+  <RFE_Report_NotCreated>无法创建报告文件。请检查磁盘是否有可用空间。</RFE_Report_NotCreated>
+  <RFE_Report_Again>重试</RFE_Report_Again>
+  <RFE_Report_GitHubSteps>已打开 GitHub 页面和一个文件夹。\n\n1. 将文件夹中的 rimfactory-report.zip 拖到页面上。\n2. 在页面上按“Create”。\n\n此方式需要 GitHub 账户，且所有人都能看到报告。</RFE_Report_GitHubSteps>
+  <RFE_Report_FileSaved>报告文件位于：\n{0}</RFE_Report_FileSaved>
+  <RFE_Report_SentHint>如果开发者回复，您会在游戏主菜单中看到。</RFE_Report_SentHint>
+  <RFE_Report_Checking>正在检查连接……</RFE_Report_Checking>
+  <RFE_Report_Unavailable>目前无法直接发送。请使用 GitHub 或 Steam。</RFE_Report_Unavailable>
+  <RFE_Report_Discussions>在 Steam 上报告</RFE_Report_Discussions>
+  <RFE_Report_DiscussionSteps>已打开模组的 Steam 页面，报告文本已复制。\n\n1. 按“发起新讨论”。\n2. 点击文本框并按 Ctrl+V。\n\n所有人都能看到报告。Steam 不接收文件。</RFE_Report_DiscussionSteps>
+  <RFE_Report_Reply>您的报告 {0}</RFE_Report_Reply>
+  <RFE_Report_State_accepted>问题已确认。</RFE_Report_State_accepted>
+  <RFE_Report_State_question>开发者需要您的回复。</RFE_Report_State_question>
+  <RFE_Report_State_fixed>问题已修复。</RFE_Report_State_fixed>
+  <RFE_Report_State_fixedIn>问题已在模组 {0} 版本中修复。</RFE_Report_State_fixedIn>
+  <RFE_Report_State_declined>开发者决定不对此作出更改。</RFE_Report_State_declined>
+  <RFE_Report_State_duplicate>此问题之前已有人报告。</RFE_Report_State_duplicate>
+  <RFE_Report_Answer>您的回复（可选）</RFE_Report_Answer>
+  <RFE_Report_SendAnswer>发送回复</RFE_Report_SendAnswer>
+  <RFE_Report_AnswerSent>谢谢！您的回复已发送。</RFE_Report_AnswerSent>
+  <RFE_Report_AnswerFailed>回复未能发送。请稍后再试。</RFE_Report_AnswerFailed>
 </LanguageData>
