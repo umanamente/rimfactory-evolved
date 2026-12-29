@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Keeps the pull request of the next release: a draft from develop to main with a summary of what is still missing.
 
-    release_pr.py sync       brings the commits of main into develop, and pushes develop
+    release_pr.py sync       brings the commits of main into develop, moves the saved release notes when the next version
+                             has got another number, and pushes develop
     release_pr.py update     opens the pull request when develop has something to release, and renews the summary
     release_pr.py show       prints the summary, changes nothing
     release_pr.py tag        prints the tag of the next version, or of the last one when nothing changes for players
@@ -30,7 +31,7 @@ START, END = "<!-- release summary: start -->", "<!-- release summary: end -->"
 WRITTEN = re.compile(r"<!-- release title: (\w+) -->")  # The last title of this script. Any other was written by a person and stays.
 APPROVAL, FAILED = f"{WAITING} [**Waiting for your approval**]", f"{BAD} [**Failed**]"
 RESULTS = {"success": f"{GOOD} [Passed]", "failure": FAILED, "timed_out": FAILED, "startup_failure": FAILED, "action_required": APPROVAL, "cancelled": f"{OLD} [**Cancelled**]"}
-SITE = ".github/workflows/site.yml"
+SITE, NOTES, BUILD = ".github/workflows/site.yml", ".github/workflows/release-notes.yml", ".github/workflows/build.yml"
 SITE_FILES = ("Core", "Modules", "Compatibility", "Docs", ":!Docs/ReleaseNotes")
 
 
@@ -61,6 +62,21 @@ def sync(attempts=3):
             return None
     fetch()
     return "GitHub refused the push, see the log of the workflow"
+
+
+def move_notes(api):
+    """Moves the saved release notes to the folder of the next version, so that the links in the summary keep working.
+    Otherwise the folder moves when "Release notes" ends, and an open page of the pull request leads nowhere."""
+    version, _, _ = player_notes.span()
+    # A run that writes texts has the old folder and could not save them any more. Its end starts this script again.
+    writes = lambda run: run["path"].split("@")[0] == NOTES or run["path"].split("@")[0] == BUILD and run["head_branch"] == "main"
+    if not version or any(run["status"] != "completed" and writes(run) for run in api("actions/runs?per_page=100")["workflow_runs"]):
+        return
+    if old := Folder(version).rename_draft(release.versions()):
+        release.git("add", "-A", "Docs/ReleaseNotes")
+        release.git(*BOT, "commit", "-q", "-m", f"docs(release): move the notes of {old} to {version}")
+        if not succeeds("push", "-q", "origin", "HEAD:refs/heads/develop"):  # A newer commit starts this script again.
+            release.git("reset", "-q", "--hard", "origin/develop")
 
 
 def pending():
@@ -217,6 +233,7 @@ def main():
     command = sys.argv[1] if len(sys.argv) == 2 else ""
     if command == "sync":
         reason = sync()
+        move_notes(api)
         if reason:
             print(f"::error title=develop lacks commits of main::{reason}")
         if "GITHUB_OUTPUT" in os.environ:
