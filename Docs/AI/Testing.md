@@ -6,6 +6,7 @@
 |---|---|
 | Does an isolated algorithm work? | [Unit tests](../maintainers/Testing/Unit.md) |
 | Does an optimized algorithm give the same result with bounded work? | Performance tests |
+| Which code do the offline tests reach? | [`--coverage`](../maintainers/Testing/Unit.md#code-coverage) |
 | Are modules, Defs and the package valid? | Unit tests and the Package target |
 | Are translations and textures complete? | `--catalogs` |
 | Do articles match the devices? | `--docs` |
