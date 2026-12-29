@@ -618,8 +618,6 @@
   <RFE.Looks.FindTitle>텍스처 팩 찾기</RFE.Looks.FindTitle>
   <RFE.Looks.Create>팩 만들기</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>텍스처 팩 만들기</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>팩 목록을 불러오는 중…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>팩 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 이 창을 다시 여세요.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>아직 목록에 팩이 없습니다.</RFE.Looks.Empty>
   <RFE.Looks.By>제작자: {0}</RFE.Looks.By>
   <RFE.Looks.Machines>기계 {0}개</RFE.Looks.Machines>

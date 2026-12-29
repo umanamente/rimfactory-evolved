@@ -625,8 +625,6 @@
   <RFE.Looks.FindTitle>查找材质包</RFE.Looks.FindTitle>
   <RFE.Looks.Create>创建材质包</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>创建材质包</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>正在加载材质包列表…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>无法加载材质包列表。请检查网络连接，然后重新打开此窗口。</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>列表中还没有材质包。</RFE.Looks.Empty>
   <RFE.Looks.By>作者：{0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} 台机器</RFE.Looks.Machines>

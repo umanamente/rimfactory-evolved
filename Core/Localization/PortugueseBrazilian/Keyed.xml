@@ -601,8 +601,6 @@
   <RFE.Looks.FindTitle>Encontrar pacotes de texturas</RFE.Looks.FindTitle>
   <RFE.Looks.Create>Criar um pacote</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>Criar um pacote de texturas</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>Carregando a lista de pacotes…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>Não foi possível carregar a lista de pacotes. Verifique a conexão com a internet e abra esta janela novamente.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>Ainda não há pacotes na lista.</RFE.Looks.Empty>
   <RFE.Looks.By>de {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} máquinas</RFE.Looks.Machines>

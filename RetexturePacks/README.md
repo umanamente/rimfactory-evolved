@@ -1,6 +1,6 @@
 # Retexture packs
 
-A retexture pack is a separate mod that changes the look of machines in RimFactory Evolved. The game shows the packs of this folder in **Machine looks** > **Find packs**.
+A retexture pack is a separate mod that changes the look of machines in RimFactory Evolved. The list of packs in this folder comes with the mod, and the game shows it in **Machine looks** > **Find packs**. A new pack appears there with the next update of the mod.
 
 ## Make a pack
 
@@ -16,7 +16,7 @@ A pack may contain changed versions of our pictures and shaders. It may not cont
 
 ## Add a pack to the list
 
-Open a pull request that adds one picture to this folder and one entry to [catalog.json](catalog.json). If you do not use Git, [open an issue](https://github.com/umanamente/rimfactory-evolved/issues/new) with the link to the pack and the picture.
+The pack must be in the Steam Workshop. Open a pull request that adds one picture to this folder and one entry to [catalog.json](catalog.json). If you do not use Git, [open an issue](https://github.com/umanamente/rimfactory-evolved/issues/new) with the link to the pack and the picture.
 
 ```json
 {
@@ -26,7 +26,6 @@ Open a pull request that adds one picture to this folder and one entry to [catal
   "machines": 5,
   "packageId": "yourname.rfe.copperworks",
   "steam": "1234567890",
-  "page": "https://example.com/copper-works",
   "picture": "copper-works.jpg"
 }
 ```
@@ -37,8 +36,7 @@ Open a pull request that adds one picture to this folder and one entry to [catal
 | `description` | One sentence in English, up to 160 characters |
 | `machines` | The number that **Machine looks** shows for the pack |
 | `packageId` | The ID from `About.xml` of the pack |
-| `steam` | The number at the end of the Workshop link. Leave it out if the pack is not on Steam |
-| `page` | An HTTPS link. Required only without `steam` |
+| `steam` | The number at the end of the Workshop link. Players install the pack from there |
 | `picture` | A PNG or JPG file in this folder, about 850 × 225 pixels and up to 300 KB. It shows machines of the pack in the game |
 
 The author can ask us to remove a pack at any time.

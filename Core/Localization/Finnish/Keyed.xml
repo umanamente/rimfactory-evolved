@@ -561,8 +561,6 @@
   <RFE.Looks.FindTitle>Etsi tekstuuripaketteja</RFE.Looks.FindTitle>
   <RFE.Looks.Create>Luo paketti</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>Luo tekstuuripaketti</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>Ladataan pakettiluetteloa…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>Pakettiluetteloa ei voitu ladata. Tarkista internetyhteys ja avaa tämä ikkuna uudelleen.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>Luettelossa ei ole vielä yhtään pakettia.</RFE.Looks.Empty>
   <RFE.Looks.By>tekijä: {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} konetta</RFE.Looks.Machines>

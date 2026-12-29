@@ -1,6 +1,5 @@
-using System;
 using System.Collections.Generic;
-using System.Threading.Tasks;
+using System.IO;
 using RimWorld;
 using Steamworks;
 using UnityEngine;
@@ -13,8 +12,8 @@ namespace ProjectRimFactory.Skins;
 internal sealed class FindPacksWindow : Window
 {
     private const float Gap = 12, CardHeight = 300, PictureHeight = 112, Pad = 14;
-    private readonly Task<List<PackCatalog.Entry>> catalog = PackCatalog.Load();
-    private readonly Dictionary<PackCatalog.Entry, Task<byte[]>> downloads = new();
+    private static string Folder => LoadedModManager.GetMod<Common.ProjectRimFactory_ModComponent>().Content.RootDir;
+    private readonly List<PackCatalog.Entry> packs = PackCatalog.Load(Folder);
     private readonly Dictionary<PackCatalog.Entry, Texture2D> pictures = new();
     private readonly HashSet<ulong> subscribed = new();
     private Vector2 scroll;
@@ -40,10 +39,8 @@ internal sealed class FindPacksWindow : Window
         Widgets.Label(new Rect(0, 0, inRect.width - 40, 36), "RFE.Looks.FindTitle".Translate());
         Text.Font = GameFont.Small;
         var body = new Rect(0, 48, inRect.width, inRect.height - 48 - 50);
-        if (!catalog.IsCompleted) Message(body, "RFE.Looks.Loading".Translate());
-        else if (!catalog.IsCompletedSuccessfully) Message(body, "RFE.Looks.LoadFailed".Translate());
-        else if (catalog.Result.Count == 0) Message(body, "RFE.Looks.Empty".Translate());
-        else Packs(body, catalog.Result);
+        if (packs.Count == 0) Message(body, "RFE.Looks.Empty".Translate());
+        else Packs(body);
         string add = "RFE.Looks.AddYours".Translate();
         float width = Text.CalcSize(add).x + 28;
         if (Widgets.ButtonText(new Rect(inRect.width - width, inRect.height - 38, width, 38), add)) SteamUtility.OpenUrl(PackCatalog.Page);
@@ -62,7 +59,7 @@ internal sealed class FindPacksWindow : Window
         Text.Anchor = TextAnchor.UpperLeft;
     }
 
-    private void Packs(Rect rect, List<PackCatalog.Entry> packs)
+    private void Packs(Rect rect)
     {
         float width = rect.width - 20, card = (width - Gap) / 2;
         Widgets.BeginScrollView(rect, ref scroll, new Rect(0, 0, width, (packs.Count + 1) / 2 * (CardHeight + Gap)));
@@ -92,7 +89,7 @@ internal sealed class FindPacksWindow : Window
         Widgets.Label(new Rect(inner.x, y + 48, inner.width, 46), pack.Description);
         var button = new Rect(inner.x, inner.yMax - 36, inner.width * .5f, 36);
         bool installed = ModLister.GetModWithIdentifier(pack.PackageId, true) != null;
-        bool waits = subscribed.Contains(pack.Steam) || pack.Steam != 0 && WorkshopItems.HasItem(new PublishedFileId_t(pack.Steam));
+        bool waits = subscribed.Contains(pack.Steam) || WorkshopItems.HasItem(new PublishedFileId_t(pack.Steam));
         if (installed || waits)
         {
             Text.Anchor = TextAnchor.MiddleLeft;
@@ -101,30 +98,25 @@ internal sealed class FindPacksWindow : Window
             GUI.color = Color.white;
             Text.Anchor = TextAnchor.UpperLeft;
         }
-        else if (pack.Steam != 0 && SteamManager.Initialized && Widgets.ButtonText(button, "RFE.Looks.Install".Translate()))
+        else if (SteamManager.Initialized && Widgets.ButtonText(button, "RFE.Looks.Install".Translate()))
         {
             SteamUGC.SubscribeItem(new PublishedFileId_t(pack.Steam));
             subscribed.Add(pack.Steam);
         }
         if (Widgets.ButtonText(new Rect(inner.xMax - inner.width * .42f, button.y, inner.width * .42f, 36), "RFE.Looks.OpenPage".Translate()))
-            SteamUtility.OpenUrl(pack.Page != "" ? pack.Page : $"https://steamcommunity.com/sharedfiles/filedetails/?id={pack.Steam}");
+            SteamUtility.OpenUrl($"https://steamcommunity.com/sharedfiles/filedetails/?id={pack.Steam}");
     }
 
     private Texture2D Picture(PackCatalog.Entry pack)
     {
         if (pictures.TryGetValue(pack, out var picture)) return picture;
-        if (!downloads.TryGetValue(pack, out var download)) downloads[pack] = download = PackCatalog.Picture(pack);
-        if (!download.IsCompleted) return null;
-        if (download.IsCompletedSuccessfully)
+        picture = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+        try
         {
-            picture = new Texture2D(2, 2, TextureFormat.RGBA32, false);
-            try
-            {
-                if (picture.LoadImage(download.Result)) return pictures[pack] = picture;
-            }
-            catch (Exception e) { Log.Warning($"[RimFactory] The picture of {pack.Name} cannot be shown. {e.Message}"); }
-            UnityEngine.Object.Destroy(picture);
+            if (picture.LoadImage(PackCatalog.Picture(Folder, pack))) return pictures[pack] = picture;
         }
+        catch (IOException e) { Log.Warning($"[RimFactory] The picture of {pack.Name} cannot be shown. {e.Message}"); }
+        UnityEngine.Object.Destroy(picture);
         return pictures[pack] = null;
     }
 }

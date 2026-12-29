@@ -561,8 +561,6 @@
   <RFE.Looks.FindTitle>Trouver des packs de textures</RFE.Looks.FindTitle>
   <RFE.Looks.Create>Créer un pack</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>Créer un pack de textures</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>Chargement de la liste des packs…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>La liste des packs n’a pas pu être chargée. Vérifiez votre connexion internet et rouvrez cette fenêtre.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>La liste ne contient encore aucun pack.</RFE.Looks.Empty>
   <RFE.Looks.By>par {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} machines</RFE.Looks.Machines>

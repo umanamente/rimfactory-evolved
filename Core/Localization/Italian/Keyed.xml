@@ -561,8 +561,6 @@
   <RFE.Looks.FindTitle>Trova pacchetti di texture</RFE.Looks.FindTitle>
   <RFE.Looks.Create>Crea un pacchetto</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>Crea un pacchetto di texture</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>Caricamento dell’elenco dei pacchetti…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>Impossibile caricare l’elenco dei pacchetti. Controlla la connessione a internet e riapri questa finestra.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>L’elenco non contiene ancora pacchetti.</RFE.Looks.Empty>
   <RFE.Looks.By>di {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} macchine</RFE.Looks.Machines>

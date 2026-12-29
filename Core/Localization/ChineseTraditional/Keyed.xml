@@ -566,8 +566,6 @@
   <RFE.Looks.FindTitle>尋找材質包</RFE.Looks.FindTitle>
   <RFE.Looks.Create>建立材質包</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>建立材質包</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>正在載入材質包清單…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>無法載入材質包清單。請檢查網路連線，然後重新開啟此視窗。</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>清單中還沒有材質包。</RFE.Looks.Empty>
   <RFE.Looks.By>作者：{0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} 台機器</RFE.Looks.Machines>

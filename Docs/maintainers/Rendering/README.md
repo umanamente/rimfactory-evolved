@@ -74,7 +74,7 @@ The game does not load `Skin` itself, so a pack takes no video memory until the 
 - **Wagon pictures.** A pack that hides `model` shows the wagon as a flat picture. `RFE_WagonPicture` finds its sides in a second picture with heights. The model stays in the window of the wagon.
 - **3D models.** The subfolder `Skin/Machines/<look>/Model` is reserved for a model that mods with a 3D view can show in place of ours. Nothing reads it yet, and this mod ignores subfolders. A separate mod will draw the models and hold the code for each 3D mod, so a pack never contains code.
 - **New packs.** [PackMaker](../../../Core/Graphics/Code/Skins/PackMaker.cs) writes the mod folder. The original pictures go to a folder beside the saves, because Steam uploads everything in a mod and the license does not allow unchanged copies.
-- **Published packs.** The game reads [the catalog](../../../RetexturePacks/README.md) from the `main` branch when the player opens it. A new pack needs no release of the mod.
+- **Published packs.** [The catalog](../../../RetexturePacks/README.md) and its pictures ship with the mod. The game reads nothing from the internet, so a new pack appears with the next release.
 
 The palette button in the panel of a machine ([LookButton](../../../Core/Graphics/Code/Skins/LookButton.cs)) and the mod settings open **Machine looks**. While it is open, packs in the `Mods` folder are checked once a second, and a saved picture appears at once.
 
