@@ -150,7 +150,7 @@ internal static class Program
         if (args is ["--help"])
         {
             Console.WriteLine("Run all three headless machine tests or select one issue.\n" +
-                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|890|895|1|2|3|4|5|6 | --restart | --logistics | --recovery [R01|D01]] " +
+                "dotnet run --project Tests/Runner -c Release -- [--issue 938|953|935|215|183|729|464|740|890|895|1|2|3|4|5|6|20 | --restart | --logistics | --recovery [R01|D01]] " +
                 "[--package DIR_OR_ZIP] [--dll-sha256 HEX] [--game DIR] [--harmony DIR] [--timeout SECONDS]\n" +
                 "dotnet run --project Tests/Runner -c Release -- --pair 938 --before DIR_OR_ZIP --after DIR_OR_ZIP " +
                 "[--before-sha256 HEX] [--after-sha256 HEX] [--repeat N] [--baseline RUN_ID]\n" +
@@ -164,6 +164,8 @@ internal static class Program
                 "  Evaluates and verifies the current checkout's Release sources. External packages are read without rebuilding.\n" +
                 "dotnet run --project Tests/Runner -c Release -- --docs [--write]\n" +
                 "  Checks links and device articles. --write regenerates the device data and catalog.\n" +
+                "dotnet run --project Tests/Runner -c Release -- --coverage\n" +
+                "  Runs the unit and performance tests and reports the covered lines and branches of the mod.\n" +
                 "dotnet run --project Tests/Runner -c Release -- --review-regressions RUN_ID\n" +
                 "dotnet run --project Tests/Runner -c Release -- --video [--shot overview|transfer|belts|terminal|drone]...\n" +
                 "dotnet run --project Tests/Runner -c Release -- --reencode RUN_ID --shot NAME\n" +
@@ -216,6 +218,16 @@ internal static class Program
                     return code;
                 }
                 finally { CleanUp(folder, work); }
+            }
+            if (args is ["--coverage"])
+            {
+                try { return await CoverageReport.Run(root, folder, async (test, name) => (await Execute(test, folder, name, 600)).Code); }
+                finally
+                {
+                    CleanUp(folder, work);
+                    // The measured build also packages itself. Put the optimized package back.
+                    await PreparePackage(root, folder);
+                }
             }
             if (args is ["--review-regressions", var before] && Guid.TryParseExact(before, "N", out var previous))
                 return KnownRegressions.Review(Path.Combine(root, "artifacts", "machine-tests", previous.ToString("N")), folder);

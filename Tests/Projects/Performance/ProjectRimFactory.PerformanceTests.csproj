@@ -8,6 +8,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="coverlet.collector" Version="10.1.1" PrivateAssets="all" />
     <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="all" />
     <ProjectReference Include="../../../Build/ProjectRimFactory.csproj" />
   </ItemGroup>
@@ -39,4 +40,11 @@
     <Compile Include="../../../Core/Tests/Performance/TickWorkQueueTests.cs" />
     <Compile Include="../../../Modules/Logistics/Shared/Tests/Performance/TransitPoolTests.cs" />
   </ItemGroup>
+  <!-- Coverlet reads the signatures of the game before it can measure the mod. Tests never load these files. -->
+  <Target Name="CopyGameReferences" AfterTargets="Build" Condition="'$(MeasureCoverage)' == 'true'">
+    <ItemGroup>
+      <GameReference Include="@(ReferencePath)" Condition="'%(ReferencePath.NuGetPackageId)' == 'Krafs.Rimworld.Ref'" />
+    </ItemGroup>
+    <Copy SourceFiles="@(GameReference)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
 </Project>

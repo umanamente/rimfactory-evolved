@@ -8,6 +8,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="coverlet.collector" Version="10.1.1" PrivateAssets="all" />
     <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="all" />
     <AssemblyMetadata Include="ModRoot" Value="$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../../artifacts/package/RimFactoryEvolved'))" />
     <AssemblyMetadata Include="SourceRoot" Value="$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../..'))" />
@@ -31,6 +32,7 @@
     <Compile Include="../../../Core/Reports/Code/ReportStatus.cs" Link="ReportStatus.cs" />
     <Compile Include="../../../Core/Reports/Code/ReportText.cs" Link="ReportText.cs" />
     <Compile Include="../../Runner/DocsAudit.cs" Link="DocsAudit.cs" />
+    <Compile Include="../../Runner/CoverageReport.cs" Link="CoverageReport.cs" />
     <Compile Include="../../Runner/UiRegressions.cs" Link="UiRegressions.cs" />
     <Compile Include="../Migration/Migration.cs" Link="Migration.cs" />
     <Compile Include="../../Framework/Protocols/LogisticsProtocol.cs" Link="LogisticsProtocol.cs" />
@@ -110,6 +112,7 @@
     <Compile Include="../../../Compatibility/Mods/RTFuse/Tests/Unit/BreakerReference.cs" />
     <Compile Include="../../Framework/Unit/CommandTranslationTests.cs" />
     <Compile Include="../../Framework/Unit/DocsAuditTests.cs" />
+    <Compile Include="../../Framework/Unit/CoverageReportTests.cs" />
     <Compile Include="../../Framework/Unit/CompatibilityTests.cs" />
     <Compile Include="../../../Compatibility/RimFactory/Conflict/Tests/Unit/ConflictTests.cs" />
     <Compile Include="../../../Modules/Food/Cooking/Tests/Unit/CookerTests.cs" />
