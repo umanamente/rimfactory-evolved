@@ -165,7 +165,7 @@ The form of the **Release notes** workflow has the field for the model. [note_wr
 | GLM 5.3, free | `glm` | The other free models | `OPENROUTER_API_KEY` |
 | INTELLECT-4, free | `intellect` | The other free models | `OPENROUTER_API_KEY` |
 
-"Default order" and every release use `claude-subscription`. The repository variable `NOTE_WRITERS` can name another mode for them. The page of the run says which model wrote each text.
+"Default order" and every release use the mode in the repository variable `NOTE_WRITERS`, now `claude-api`. Without the variable it is `claude-subscription`. The page of the run says which model wrote each text.
 
 A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write anew".
 
@@ -179,6 +179,8 @@ How long the program waits for a busy model:
 While the models work, the line "Release notes" among the checks of the release pull request says what they do, such as "Gemini 3.8 Flash is busy, retry in 4 min, 52 min left". The log of the running step shows the same lines. GitHub shows the summary of a run only at its end.
 
 A model without its secret is left out. The paid ones have a limit for each release, `max_cost` in dollars. When their credits run out, the next model takes over.
+
+Claude Max includes monthly [credits for the Claude API](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans). They end with each billing month, and the limits of the subscription stay untouched. The English text of 1.3.0 cost $2.34 with them, a release with one small fix $0.36.
 
 ChatGPT Pro and Business include monthly [credits for the OpenAI API](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), which end with each billing month. Keep Auto Recharge off, so nothing is charged to a card. The limits and credits of Codex itself cannot be used here.
 
