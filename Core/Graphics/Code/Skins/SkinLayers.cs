@@ -25,6 +25,7 @@ internal sealed class SkinLayers
     private static readonly Vector2[] Corners = new Vector2[4];
 
     private readonly ThingDef machine;
+    private readonly MachineLookDef look;
     private readonly MachineLayout layout;
     private readonly Dictionary<(int Layer, int Place, int Side, Texture Product, bool Direct), Material> materials = new();
     private readonly Dictionary<string, Texture2D> pictures = new();
@@ -33,6 +34,7 @@ internal sealed class SkinLayers
     private SkinLayers(ThingDef machine, MachineLookDef look, SkinPack pack, MachineLayout layout)
     {
         this.machine = machine;
+        this.look = look;
         this.layout = layout;
         for (int i = layout.Layers.Count - 1; i >= 0; i--)
         {
@@ -57,8 +59,10 @@ internal sealed class SkinLayers
         string file = pack?.Layout(look);
         foreach (var machine in look.Present)
         {
-            if (Active.Remove(machine, out var old))
+            // The parts that several machines share are a look of their own, which must not take the layers away.
+            if (Active.TryGetValue(machine, out var old) && old.look == look)
             {
+                Active.Remove(machine);
                 changed = true;
                 foreach (var texture in old.pictures.Values.Concat(old.texts.Values.Select(t => t.Strip))) Retired.Enqueue((Time.frameCount, texture));
             }

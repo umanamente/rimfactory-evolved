@@ -2,12 +2,21 @@
 <Module Schema="1" Id="Logistics.Pullers">
   <Map From="Graphics/Textures/Arm1.png" To="Textures/Transit/Arm1.png" />
   <Map From="Graphics/Textures/Arm2.png" To="Textures/Transit/Arm2.png" />
-  <Map From="Graphics/Textures/ArmClockwise.png" To="Textures/Transit/ArmClockwise.png" />
-  <Map From="Graphics/Textures/ArmCounter.png" To="Textures/Transit/ArmCounter.png" />
+  <Map From="Graphics/Textures/ArmClockwise.png" To="Textures/Transit/Arm1Clockwise.png" />
+  <Map From="Graphics/Textures/ArmClockwise.png" To="Textures/Transit/Arm2Clockwise.png" />
+  <Map From="Graphics/Textures/ArmClockwise.png" To="Textures/Transit/ArmSideClockwise.png" />
+  <Map From="Graphics/Textures/ArmClockwise.png" To="Textures/Transit/ArmWallClockwise.png" />
+  <Map From="Graphics/Textures/ArmCounter.png" To="Textures/Transit/Arm1Counter.png" />
+  <Map From="Graphics/Textures/ArmCounter.png" To="Textures/Transit/Arm2Counter.png" />
+  <Map From="Graphics/Textures/ArmCounter.png" To="Textures/Transit/ArmSideCounter.png" />
+  <Map From="Graphics/Textures/ArmCounter.png" To="Textures/Transit/ArmWallCounter.png" />
   <Map From="Graphics/Textures/ArmHub.png" To="Textures/Transit/ArmHub.png" />
   <Map From="Graphics/Textures/ArmPlatform.png" To="Textures/Transit/ArmPlatform.png" />
   <Map From="Graphics/Textures/ArmSide.png" To="Textures/Transit/ArmSide.png" />
-  <Map From="Graphics/Textures/ArmThrough.png" To="Textures/Transit/ArmThrough.png" />
+  <Map From="Graphics/Textures/ArmThrough.png" To="Textures/Transit/Arm1Through.png" />
+  <Map From="Graphics/Textures/ArmThrough.png" To="Textures/Transit/Arm2Through.png" />
+  <Map From="Graphics/Textures/ArmThrough.png" To="Textures/Transit/ArmSideThrough.png" />
+  <Map From="Graphics/Textures/ArmThrough.png" To="Textures/Transit/ArmWallThrough.png" />
   <Map From="Graphics/Textures/ArmWall.png" To="Textures/Transit/ArmWall.png" />
   <Map From="Graphics/Textures/ClawL.png" To="Textures/Transit/ClawL.png" />
   <Map From="Graphics/Textures/ClawR.png" To="Textures/Transit/ClawR.png" />

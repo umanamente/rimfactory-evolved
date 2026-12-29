@@ -57,18 +57,19 @@ public class MachineLookTests
         {
             int at = file.IndexOf("/Graphics/Textures/", StringComparison.Ordinal);
             if (at < 0) continue;
-            string module = file[..at], local = file[(at + 1)..], target = local["Graphics/".Length..];
+            string module = file[..at], local = file[(at + 1)..];
+            string[] targets = [local["Graphics/".Length..]];
             string manifest = Path.Combine(Root, module, "Module.xml");
             if (File.Exists(manifest))
             {
-                var map = XDocument.Load(manifest).Descendants("Map")
+                var maps = XDocument.Load(manifest).Descendants("Map")
                     .Where(m => local == (string)m.Attribute("From")
                         || ((string)m.Attribute("From")).EndsWith('/') && local.StartsWith((string)m.Attribute("From")))
-                    .MaxBy(m => ((string)m.Attribute("From")).Length);
-                if (map != null) target = (string)map.Attribute("To") + local[((string)map.Attribute("From")).Length..];
+                    .GroupBy(m => (string)m.Attribute("From")).MaxBy(m => m.Key.Length);
+                if (maps != null) targets = maps.Select(m => (string)m.Attribute("To") + local[maps.Key.Length..]).ToArray();
             }
             // Some modules place their files in the folder of a game version.
-            pictures.Add(target[(target.IndexOf("Textures/", StringComparison.Ordinal) + "Textures/".Length)..^4], module);
+            foreach (string target in targets) pictures.Add(target[(target.IndexOf("Textures/", StringComparison.Ordinal) + "Textures/".Length)..^4], module);
         }
         return pictures;
     }

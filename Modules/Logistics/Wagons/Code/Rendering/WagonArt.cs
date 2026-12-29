@@ -46,7 +46,7 @@ internal static class WagonArt
         return sets;
     }
 
-    private static void DrawCargo(int k, Vector3 centre, Quaternion facing, Wagon w, IReadOnlyList<Thing> cargo)
+    private static void DrawCargo(int k, Vector3 centre, Quaternion facing, Wagon w, IReadOnlyList<Thing> cargo, float lift)
     {
         // The rear of a folding chassis carries the receiver. The remaining
         // bays can show two or four real stacks after bed upgrades.
@@ -73,7 +73,7 @@ internal static class WagonArt
                     x += size * ((j & 1) - .5f) * .8f;
                     z += size * (count == 2 ? (j - .5f) * .33f : (j / 2 - .5f) * .78f);
                 }
-                var pos = centre + facing * new Vector3(x, .09f + j * .006f, z) + new Vector3(0, 0, .19f);
+                var pos = centre + facing * new Vector3(x, .09f + j * .006f, z) + new Vector3(0, 0, lift);
                 Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(pos, Quaternion.identity, new Vector3(size, 1, size)), mat, 0);
             }
         }
@@ -90,6 +90,34 @@ internal static class WagonArt
         float supports, IReadOnlyList<Thing> cargo)
     {
         var facing = Heading(angle);
+        if (Flat(w)) Picture(w, k, centre, facing);
+        else Model(w, k, centre, facing, steer, travel, yaw, supports);
+        // The bed of the model is above the ground, and the camera sees it further back.
+        DrawCargo(k, centre, facing, w, cargo, Flat(w) ? 0 : .19f);
+        DrawDrones(w, k, centre, facing);
+    }
+
+    // A pack can hide the model. The picture of the wagon turns on the road instead.
+    private static bool Flat(Wagon w) => Skins.SkinLayers.Of(w.def)?.Hides("model") == true;
+
+    private static readonly Dictionary<(int Part, int Parts), Mesh> Slices = new();
+
+    // The picture shows the wagon from above with its front at the top. A folding wagon is cut into its sections.
+    private static void Picture(Wagon w, int k, Vector3 centre, Quaternion facing)
+    {
+        int parts = k > 3 ? w.Profile.Length : 1, part = k == 6 ? parts - 1 : k == 5 ? 1 : 0;
+        if (!Slices.TryGetValue((part, parts), out var mesh))
+        {
+            mesh = Slices[(part, parts)] = UnityEngine.Object.Instantiate(MeshPool.plane10);
+            mesh.uv = mesh.uv.Select(uv => new Vector2(uv.x, 1 - (part + 1 - uv.y) / parts)).ToArray();
+        }
+        var size = w.def.graphicData.drawSize;
+        Graphics.DrawMesh(mesh, Matrix4x4.TRS(centre, facing * Quaternion.AngleAxis(180, Up),
+            new Vector3(size.x, 1, size.y / parts)), w.def.graphic.MatSingle, 0);
+    }
+
+    private static void Model(Wagon w, int k, Vector3 centre, Quaternion facing, double steer, double travel, double yaw, float supports)
+    {
         var model = Matrix4x4.TRS(centre, facing, Vector3.one);
         var shadow = Matrix4x4.TRS(centre + new Vector3(.035f, -.023f, -.045f), facing,
             new Vector3(k > 3 ? .85f : k == 1 ? 1.99f : 1, 1, k > 3 ? .82f : k == 3 ? 2.88f : 2));
@@ -110,7 +138,21 @@ internal static class WagonArt
                 transform = model * Local(part.Pivot) * Matrix4x4.TRS(Vector3.zero, Quaternion.AngleAxis(supports * 90f, Up), Vector3.one) * Local(-part.Pivot);
             Render(part.Mesh, transform);
         }
-        DrawCargo(k, centre, facing, w, cargo);
+        if (supports <= 0) return;
+        float extend = Math.Min(1, supports * 2), lower = Math.Max(0, supports * 2 - 1);
+        for (int i = -1; i <= 1; i += 2) for (int j = -1; j <= 1; j += 2)
+        {
+            float x = i * ((k == 1 ? .96f : k > 3 ? .39f : .45f) - .1f + .27f * extend);
+            float z = j * (k == 1 ? .29f : k == 2 ? .23f : k == 3 ? .5f : .13f);
+            Render(Pieces[9][0].Mesh, model * Matrix4x4.TRS(new Vector3(x - i * .29f, .01f, z), Quaternion.AngleAxis(-90 * i, Up), new Vector3(1, 1, .68f)));
+            Render(Pieces[10][0].Mesh, model * Local(new Vector3(x, 0, z)));
+            Render(Pieces[11][0].Mesh, model * Matrix4x4.TRS(new Vector3(x, .135f - .11f * lower, z), Quaternion.identity, new Vector3(1, .114f + .12f * lower, 1)));
+            Render(Pieces[12][0].Mesh, model * Local(new Vector3(x, .117f * (1 - lower), z)));
+        }
+    }
+
+    private static void DrawDrones(Wagon w, int k, Vector3 centre, Quaternion facing)
+    {
         if (w.DroneCapacity > 0 && (k <= 3 || k == 4))
         {
             float z = k == 3 ? 1.20f : k == 4 ? .29f : .73f;
@@ -125,23 +167,19 @@ internal static class WagonArt
                         new Vector3(.22f, 1, .22f)), DockedDrone, 0);
             }
         }
-        if (supports <= 0) return;
-        float extend = Math.Min(1, supports * 2), lower = Math.Max(0, supports * 2 - 1);
-        for (int i = -1; i <= 1; i += 2) for (int j = -1; j <= 1; j += 2)
-        {
-            float x = i * ((k == 1 ? .96f : k > 3 ? .39f : .45f) - .1f + .27f * extend);
-            float z = j * (k == 1 ? .29f : k == 2 ? .23f : k == 3 ? .5f : .13f);
-            Render(Pieces[9][0].Mesh, model * Matrix4x4.TRS(new Vector3(x - i * .29f, .01f, z), Quaternion.AngleAxis(-90 * i, Up), new Vector3(1, 1, .68f)));
-            Render(Pieces[10][0].Mesh, model * Local(new Vector3(x, 0, z)));
-            Render(Pieces[11][0].Mesh, model * Matrix4x4.TRS(new Vector3(x, .135f - .11f * lower, z), Quaternion.identity, new Vector3(1, .114f + .12f * lower, 1)));
-            Render(Pieces[12][0].Mesh, model * Local(new Vector3(x, .117f * (1 - lower), z)));
-        }
     }
-    private static void Link(Vector3 a, Vector3 b)
+
+    private static void Link(Wagon w, Vector3 a, Vector3 b)
     {
         float length = (b - a).magnitude;
         if (length < .01f) return;
         var q = Heading(Math.Atan2(b.z - a.z, b.x - a.x));
+        if (Flat(w))
+        {
+            Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS((a + b) * .5f + Vector3.down * .01f, q, new Vector3(.3f, 1, length)),
+                SolidColorMaterials.SimpleSolidColorMaterial(new Color(.13f, .13f, .13f)), 0);
+            return;
+        }
         Render(Pieces[8][0].Mesh, Matrix4x4.TRS(a, q, new Vector3(1, 1, length)));
         Render(Pieces[9][0].Mesh, Matrix4x4.TRS(a, q, new Vector3(1, 1, Math.Min(1.09f, length * 1.87f))));
     }
@@ -171,8 +209,8 @@ internal static class WagonArt
                     var v = (last - corner).magnitude > span * .5f ? last : c;
                     joint = Vector3.MoveTowards(v, corner, span * .5f);
                 }
-                Link(c, joint); Link(last, joint);
-                Render(Pieces[7][0].Mesh, Local(joint));
+                Link(w, c, joint); Link(w, last, joint);
+                if (!Flat(w)) Render(Pieces[7][0].Mesh, Local(joint));
             }
             Body(w, i == 0 ? 4 : i == car.Length - 1 ? 6 : 5, c, a.Angle, 0, a.Roll, a.Angle - (i == car.Length - 1 ? p.B : p.D) * Math.PI * .5,
                 i == 0 || i == car.Length - 1 ? supports : 0, cargo);
@@ -237,7 +275,8 @@ internal static class WagonArt
                     var v = (last - corner).magnitude > span * .5f ? last : c;
                     joint = Vector3.MoveTowards(v, corner, span * .5f);
                 }
-                Link(c, joint); Link(last, joint); Render(Pieces[7][0].Mesh, Local(joint));
+                Link(w, c, joint); Link(w, last, joint);
+                if (!Flat(w)) Render(Pieces[7][0].Mesh, Local(joint));
             }
             Body(w, i == 0 ? 4 : i == car.Length - 1 ? 6 : 5, c, b.Angle, b.Steering, b.Roll, yaw, i == 0 || i == car.Length - 1 ? mover.Pads : 0, cargo);
             last = c;

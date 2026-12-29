@@ -11,14 +11,23 @@
     </machines>
     <textures>
       <li>Transit/Arm1</li>
+      <li>Transit/Arm1Clockwise</li>
+      <li>Transit/Arm1Counter</li>
+      <li>Transit/Arm1Through</li>
       <li>Transit/Arm2</li>
-      <li>Transit/ArmClockwise</li>
-      <li>Transit/ArmCounter</li>
+      <li>Transit/Arm2Clockwise</li>
+      <li>Transit/Arm2Counter</li>
+      <li>Transit/Arm2Through</li>
       <li>Transit/ArmHub</li>
       <li>Transit/ArmPlatform</li>
       <li>Transit/ArmSide</li>
-      <li>Transit/ArmThrough</li>
+      <li>Transit/ArmSideClockwise</li>
+      <li>Transit/ArmSideCounter</li>
+      <li>Transit/ArmSideThrough</li>
       <li>Transit/ArmWall</li>
+      <li>Transit/ArmWallClockwise</li>
+      <li>Transit/ArmWallCounter</li>
+      <li>Transit/ArmWallThrough</li>
       <li>Transit/ClawL</li>
       <li>Transit/ClawR</li>
       <li>Transit/Crosshead</li>
@@ -39,6 +48,9 @@
       <li>Transit/TakeHub</li>
       <li>Transit/Wrist</li>
     </textures>
+    <parts>
+      <li>arm</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

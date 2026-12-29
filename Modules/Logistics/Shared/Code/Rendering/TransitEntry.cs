@@ -185,15 +185,15 @@ internal sealed class TransitEntry
     };
 
     private void Part(string name, float height, float rotation, Vector4 tint,
-        float size = 1, Mode mode = Mode.Fixed)
+        float size = 1, Mode mode = Mode.Fixed, float width = 1, float up = 0)
     {
         parts ??= new();
         if (parts.Count <= partIndex) parts.Add(new());
         // Fixed plates and arrows have no dependency on the passing stack or its clock.
         var data = mode == Mode.Fixed
-            ? new TransitInstance { Origin = new(center.x, center.z, height, (int)mode), Tint = tint }
+            ? new TransitInstance { Origin = new(center.x, center.z + up, height, (int)mode), Tint = tint }
             : At(height, mode, tint);
-        data.Shape = new(size, size, rotation, mode == Mode.Fixed || item == null ? 0 : 1);
+        data.Shape = new(size * width, size, rotation, mode == Mode.Fixed || item == null ? 0 : 1);
         parts[partIndex++].SetPart(layer, name, below, data);
     }
 
@@ -345,16 +345,31 @@ internal sealed class TransitEntry
         var previousRoute = route;
         var previousMotion = motion;
         route = new(from, turn, first ? 0 : 1, arm.PortPickup ? 1 : 0);
-        motion = arm.ArmMotion(tick);
+        // A pack can hide the arm. A box with a sign on its lid stays, and the stack jumps from cell to cell.
+        bool box = Skins.SkinLayers.Of(arm.def)?.Hides("arm") == true;
+        motion = box ? Fixed(0) : arm.ArmMotion(tick);
         bool powered = arm.ArmPowered;
         float top = AltitudeLayer.ItemImportant.AltitudeFor(5);
         float step = Altitudes.AltInc;
-        SetLoad(arm.ArmCargo, top + 2 * step, Mode.Held, .56f);
+        SetLoad(box ? null : arm.ArmCargo, top + 2 * step, Mode.Held, .56f);
         // The cargo may have changed color or count independently of the arm pose.
         int status = (powered ? 1 : 0) | (item != null ? 2 : 0);
         if (lastStatus == status && route.Equals(previousRoute) && motion.Equals(previousMotion)) return;
         lastStatus = status;
         var tint = powered ? Vector4.one : Off;
+        // Each arm has its own signs, so that a pack can paint them in the colors of the machine.
+        string body = arm.def.uiIconPath.Substring("Transit/".Length);
+        string sign = body + (turn == 2 ? "Through" : turn == 1 ? "Clockwise" : "Counter");
+        if (box)
+        {
+            // The lid is as wide as the box and ends above its front edge.
+            const float width = .94f, depth = .79f, up = .075f;
+            bool aside = (from & 1) == 1;
+            Part(body, AltitudeLayer.BuildingOnTop.AltitudeFor(2), 0, tint);
+            Part(sign, AltitudeLayer.BuildingOnTop.AltitudeFor(2) + step, from, tint, aside ? width : depth,
+                width: aside ? depth / width : width / depth, up: up);
+            return;
+        }
         float platformSize = wall ? .78f : 1;
         Part("ArmPlatform", AltitudeLayer.BuildingOnTop.AltitudeFor(2), 0, tint, platformSize, Mode.ArmPlatform);
         if (first)
@@ -373,8 +388,7 @@ internal sealed class TransitEntry
         Part(first ? "ClawR" : "SnipR", top + 3 * step, 1, tint, size, Mode.Finger);
         if (!first) Part("Wrist", top + 4 * step, 0, tint, 1, Mode.Wrist);
         Part("ArmHub", top + 5 * step, 0, tint, platformSize, Mode.ArmPlatform);
-        Part(turn == 2 ? "ArmThrough" : turn == 1 ? "ArmClockwise" : "ArmCounter",
-            top + 6 * step, from, tint, platformSize);
+        Part(sign, top + 6 * step, from, tint, platformSize);
     }
 
     private void ShowIntake(int tick)

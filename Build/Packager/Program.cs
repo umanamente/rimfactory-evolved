@@ -210,7 +210,8 @@ sealed partial class ProjectLayout(string root)
                         string from = Required(child, "From"), to = Required(child, "To");
                         if (from.EndsWith('/') != to.EndsWith('/')) throw new InvalidDataException($"Map directory mismatch: {from} -> {to}");
                         SafePath(from, from.EndsWith('/')); SafePath(to, to.EndsWith('/'));
-                        if (!module.Maps.TryAdd(from, to)) throw new InvalidDataException($"Duplicate map {from}");
+                        // One file may serve several destinations, for example where a retexture pack can paint each of them.
+                        module.Maps.Add((from, to));
                         break;
                     case "Embed":
                         Attributes(child, "From", "LogicalName");
@@ -274,30 +275,31 @@ sealed partial class ProjectLayout(string root)
             if (RuntimeScope(target) == "Conflict" && module.Id != Conflict ||
                 module.Id == Conflict && (RuntimeScope(target) != "Conflict" || category != "Languages"))
                 throw new InvalidDataException($"{module.Id}: invalid Conflict asset {rel} -> {target}");
-            var mapping = module.Maps.Where(m => m.Key.EndsWith('/') ? rel.StartsWith(m.Key, StringComparison.Ordinal) : rel == m.Key)
-                .OrderByDescending(m => m.Key.Length).FirstOrDefault();
-            if (mapping.Key != null && composed && !mapping.Key.EndsWith('/'))
+            var mappings = module.Maps.Where(m => m.From.EndsWith('/') ? rel.StartsWith(m.From, StringComparison.Ordinal) : rel == m.From)
+                .GroupBy(m => m.From).MaxBy(m => m.Key.Length);
+            if (mappings != null && composed && !mappings.Key.EndsWith('/'))
                 throw new InvalidDataException($"{module.Id}: Map and composition both specify {rel}");
-            if (mapping.Key != null && !composed)
+            List<string> targets = [target];
+            if (mappings != null && !composed)
             {
-                string mapped = mapping.Value + rel[mapping.Key.Length..];
-                if (RuntimeCategory(mapped) != category || Path.GetExtension(mapped) != Path.GetExtension(rel) ||
-                    (RuntimeScope(mapped) == "Conflict") != (module.Id == Conflict) ||
-                    category == "Languages" && mapped[..mapped.LastIndexOf('/')] != target[..target.LastIndexOf('/')])
-                    throw new InvalidDataException($"{module.Id}: invalid runtime mapping {rel} -> {mapped}");
-                used.Add(mapping.Key);
-                target = mapped;
+                targets = mappings.Select(m => m.To + rel[m.From.Length..]).ToList();
+                foreach (var mapped in targets)
+                    if (RuntimeCategory(mapped) != category || Path.GetExtension(mapped) != Path.GetExtension(rel) ||
+                        (RuntimeScope(mapped) == "Conflict") != (module.Id == Conflict) ||
+                        category == "Languages" && mapped[..mapped.LastIndexOf('/')] != target[..target.LastIndexOf('/')])
+                        throw new InvalidDataException($"{module.Id}: invalid runtime mapping {rel} -> {mapped}");
+                used.Add(mappings.Key);
             }
-            ValidateAssetExtension(target, category);
+            foreach (var destination in targets) ValidateAssetExtension(destination, category);
             // Parts of mixed documents are produced by the composition table.
             if (composed)
             {
                 if (category != "Defs" || !compositionSources.Add(file))
                     throw new InvalidDataException($"Invalid or duplicate composition source: {file}");
             }
-            else Add(target, file);
+            else foreach (var destination in targets) Add(destination, file);
         }
-        foreach (var mapping in module.Maps.Keys)
+        foreach (var mapping in module.Maps.Select(m => m.From))
             if (!used.Contains(mapping)) throw new InvalidDataException($"{module.Id}: unused map {mapping}");
     }
 
@@ -656,6 +658,6 @@ sealed partial class ProjectLayout(string root)
     private sealed record Module(string Id, string Directory, XElement Manifest)
     {
         public List<string> Dependencies { get; } = [];
-        public Dictionary<string, string> Maps { get; } = new(StringComparer.OrdinalIgnoreCase);
+        public List<(string From, string To)> Maps { get; } = [];
     }
 }

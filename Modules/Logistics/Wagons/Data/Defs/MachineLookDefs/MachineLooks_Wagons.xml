@@ -10,6 +10,9 @@
       <li>Wagons/Courier</li>
       <li>Wagons/CourierIcon</li>
     </textures>
+    <parts>
+      <li>model</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -22,6 +25,9 @@
       <li>Wagons/Caravan</li>
       <li>Wagons/CaravanIcon</li>
     </textures>
+    <parts>
+      <li>model</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -34,6 +40,9 @@
       <li>Wagons/Platform</li>
       <li>Wagons/PlatformIcon</li>
     </textures>
+    <parts>
+      <li>model</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
