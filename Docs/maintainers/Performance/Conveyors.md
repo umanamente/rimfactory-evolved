@@ -59,7 +59,7 @@ Results of 21 December 2026, at development commit `4d48c79`, in microseconds. E
 
 **Equal work.** In each pass the stacks moved 561, 5,610 and 28,050 cells on moving belts and none in the other states. No stack was lost. The run fails if these counts differ.
 
-**What the numbers say.** On this computer 5,000 moving belts add about 0.3 ms to a tick and 1 ms to a frame at the median. A blocked line costs about the same as a moving one. A line without power costs more. In that state each belt puts its stack on the ground, and the reason for the extra time has not been studied.
+**What the numbers say.** On this computer 5,000 moving belts add about 0.3 ms to a tick and 1 ms to a frame at the median. A blocked line costs about the same as a moving one. A line without power costs more. In every tick the game asked each belt whether it is switched on and works. The rest of the extra frame time goes mainly to the power icon above each belt. The mod now [shortens this search](../../../Core/Runtime/Harmony/Patch_PowerNet_PowerNetTick.cs) without changing which machines restart. The table was measured before that change.
 
 **What they do not say.** There is no comparison with Revived or with simpler drawing. GPU time is missing, because this scenario has no timer for it. A colony also spends time on colonists, paths and storage, so these figures do not predict its frame rate. In a blocked loop a wall takes the place of one belt.
 
