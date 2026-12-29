@@ -481,6 +481,19 @@ class Saved(unittest.TestCase):
         self.folder.save_draft("one", ORIGIN | {"commit": "0123456789"}, GOOD)
         self.assertRaisesRegex(ValueError, "history has changed", player_notes.take, self.folder, "v1.0.0", "HEAD", "one")
 
+    def test_a_new_draft_can_become_the_text_at_once(self):
+        warnings = []
+        use = lambda done: player_notes.take_new(self.folder, "v1.0.0", "HEAD", done, warnings.append)
+        self.update()
+        use(self.draft(one=None))
+        self.assertEqual((self.folder.notes()["title"], warnings), ("Better arms", []))
+        use(self.draft(one=changed(title="Other arms")))
+        self.assertEqual((self.folder.notes()["title"], self.folder.authors()), ("Other arms", ["Written by big-one, profile one, 2027-01-02."]))
+        self.assertIn("**in&nbsp;use** |", self.table().splitlines()[2])
+        use(self.draft(two=changed(title="More arms"), three=changed(title="New arms")))
+        self.assertEqual(self.folder.notes()["title"], "Other arms")
+        self.assertRegex(*warnings, "none of them is used")
+
     def test_the_page_of_the_run_compares_the_drafts(self):
         done = self.draft(one=GOOD, two=None)
         page = player_notes.compared(self.folder, "v1.0.0", "HEAD", done, {"one": "Two requests"})
