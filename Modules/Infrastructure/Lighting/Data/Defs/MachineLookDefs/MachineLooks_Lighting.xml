@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FloorSpotlight</defName>
+    <machines>
+      <li>PRF_Floorspotlight</li>
+    </machines>
+    <textures>
+      <li>Misc/FloorSpotlight</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>IndustrialLamp</defName>
+    <machines>
+      <li>PRF_IndustrialLamp</li>
+    </machines>
+    <textures>
+      <li>Misc/IndustrialLamp</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>WallLight</defName>
+    <machines>
+      <li>PRF_WallLight</li>
+    </machines>
+    <textures>
+      <li>Misc/WallLight</li>
+      <li>Misc/WallLightIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SunWallLight</defName>
+    <machines>
+      <li>PRF_SunWallLight</li>
+    </machines>
+    <textures>
+      <li>Misc/SunWallLight</li>
+      <li>Misc/SunWallLightIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Courier</defName>
+    <machines>
+      <li>RFE_WagonCourier</li>
+    </machines>
+    <textures>
+      <li>Wagons/Courier</li>
+      <li>Wagons/CourierIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Caravan</defName>
+    <machines>
+      <li>RFE_WagonCaravan</li>
+    </machines>
+    <textures>
+      <li>Wagons/Caravan</li>
+      <li>Wagons/CaravanIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Platform</defName>
+    <machines>
+      <li>RFE_WagonPlatform</li>
+    </machines>
+    <textures>
+      <li>Wagons/Platform</li>
+      <li>Wagons/PlatformIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Service</defName>
+    <machines>
+      <li>RFE_WagonService</li>
+    </machines>
+    <textures>
+      <li>Wagons/Service</li>
+      <li>Wagons/ServiceIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>WagonParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>RFE_WagonCourier</li>
+      <li>RFE_WagonCaravan</li>
+      <li>RFE_WagonPlatform</li>
+      <li>RFE_WagonService</li>
+    </machines>
+    <shaders>
+      <li>RFE_Wagon</li>
+      <li>RFE_WagonCharge</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>RoboticMachining</defName>
+    <machines>
+      <li>TableRoboticMachining</li>
+    </machines>
+    <textures>
+      <li>Common/TableRoboticsIcon</li>
+      <li>Common/TableRobotics_east</li>
+      <li>Common/TableRobotics_north</li>
+      <li>Common/TableRobotics_south</li>
+      <li>Common/TableRobotics_west</li>
+    </textures>
+    <shaders>
+      <li>RFE_MachiningDisplay</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>WoodCrateSmall</defName>
+    <machines>
+      <li>PRF_WoodCrate_I</li>
+    </machines>
+    <textures>
+      <li>Storage/WoodCrateSmall</li>
+      <li>Storage/WoodCrateSmallIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>WoodCrate</defName>
+    <machines>
+      <li>PRF_WoodCrate_II</li>
+    </machines>
+    <textures>
+      <li>Storage/Wood_Crate6</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SteelCrateSmall</defName>
+    <machines>
+      <li>PRF_SteelCrate_I</li>
+    </machines>
+    <textures>
+      <li>Storage/SteelCrateSmallIcon</li>
+      <li>Storage/SteelCrateSmall_east</li>
+      <li>Storage/SteelCrateSmall_north</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SteelCrate</defName>
+    <machines>
+      <li>PRF_SteelCrate_II</li>
+    </machines>
+    <textures>
+      <li>Storage/Steel_Crate</li>
+      <li>Storage/SteelCrateIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CrateParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_WoodCrate_I</li>
+      <li>PRF_WoodCrate_II</li>
+      <li>PRF_SteelCrate_I</li>
+      <li>PRF_SteelCrate_II</li>
+    </machines>
+    <textures>
+      <li>Storage/CrateChalk</li>
+    </textures>
+    <shaders>
+      <li>RFE_CrateChalk</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

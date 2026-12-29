@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MetalRefinery</defName>
+    <machines>
+      <li>PRF_MetalRefinery</li>
+    </machines>
+    <textures>
+      <li>Industry/Machines/RefineryCycle</li>
+      <li>Industry/Machines/RefineryIcon</li>
+      <li>Industry/MetalRefinery</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -537,4 +537,12 @@
   <RFE_Report_SendAnswer>傳送回覆</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>謝謝！您的回覆已傳送。</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>回覆未能傳送。請稍後再試。</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>機器外觀</RFE.Looks.Title>
+  <RFE.Looks.All>所有機器</RFE.Looks.All>
+  <RFE.Looks.Default>與所有機器相同（{0}）</RFE.Looks.Default>
+  <RFE.Looks.Several>{0}及另外 {1} 種</RFE.Looks.Several>
+  <RFE.Looks.Shared>共用部件：{0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0}（未啟用）</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>此材質包的部分檔案有錯誤，因此改用原始外觀。遊戲日誌中列出了這些檔案。</RFE.Looks.Faulty>
+  <RFE.Looks.None>沒有啟用的材質包。將材質包加入模組清單後，即可在此選擇每台機器的外觀。</RFE.Looks.None>
 </LanguageData>

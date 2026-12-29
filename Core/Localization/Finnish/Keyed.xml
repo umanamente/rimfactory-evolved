@@ -532,4 +532,12 @@
   <RFE_Report_SendAnswer>Lähetä vastaus</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Kiitos! Vastauksesi on lähetetty.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Vastausta ei voitu lähettää. Yritä myöhemmin uudelleen.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Koneiden ulkoasu</RFE.Looks.Title>
+  <RFE.Looks.All>Kaikki koneet</RFE.Looks.All>
+  <RFE.Looks.Default>Kuten kaikki koneet ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} ja {1} muuta</RFE.Looks.Several>
+  <RFE.Looks.Shared>Yhteiset osat: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (ei käytössä)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Joissakin tämän paketin tiedostoissa on virheitä, joten niiden tilalla käytetään alkuperäistä ulkoasua. Tiedostot on nimetty pelin lokissa.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Yhtään tekstuuripakettia ei ole käytössä. Lisää paketti modiluetteloon, niin voit valita tässä kunkin koneen ulkoasun.</RFE.Looks.None>
 </LanguageData>

@@ -572,4 +572,12 @@
   <RFE_Report_SendAnswer>Enviar resposta</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Obrigado! Sua resposta foi enviada.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Não foi possível enviar a resposta. Tente de novo mais tarde.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Aparência das máquinas</RFE.Looks.Title>
+  <RFE.Looks.All>Todas as máquinas</RFE.Looks.All>
+  <RFE.Looks.Default>Como todas as máquinas ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} e mais {1}</RFE.Looks.Several>
+  <RFE.Looks.Shared>Peças compartilhadas: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (inativo)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Alguns arquivos deste pacote têm erros, por isso a aparência original é usada no lugar deles. O registro do jogo informa os arquivos.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Nenhum pacote de texturas está ativo. Adicione um pacote à lista de mods para escolher aqui a aparência de cada máquina.</RFE.Looks.None>
 </LanguageData>

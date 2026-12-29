@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Battery4k</defName>
+    <machines>
+      <li>PRF_4k_Battery</li>
+    </machines>
+    <textures>
+      <li>Industry/Battery/FieldCase/Battery4k</li>
+      <li>Industry/Battery/FieldCase/Battery4k_Broken</li>
+      <li>Industry/Battery/FieldCase/Battery4k_Meter</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Battery16k</defName>
+    <machines>
+      <li>PRF_16k_Battery</li>
+    </machines>
+    <textures>
+      <li>Industry/Battery/FieldCase/Battery16k_Broken_east</li>
+      <li>Industry/Battery/FieldCase/Battery16k_Broken_north</li>
+      <li>Industry/Battery/FieldCase/Battery16k_Meter_east</li>
+      <li>Industry/Battery/FieldCase/Battery16k_Meter_north</li>
+      <li>Industry/Battery/FieldCase/Battery16k_east</li>
+      <li>Industry/Battery/FieldCase/Battery16k_north</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Battery64k</defName>
+    <machines>
+      <li>PRF_64k_Battery</li>
+    </machines>
+    <textures>
+      <li>Industry/Battery/FieldCase/Battery64k</li>
+      <li>Industry/Battery/FieldCase/Battery64k_Broken</li>
+      <li>Industry/Battery/FieldCase/Battery64k_Meter</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Battery256k</defName>
+    <machines>
+      <li>PRF_256k_Battery</li>
+    </machines>
+    <textures>
+      <li>Industry/Battery/FieldCase/Battery256k_Meter_east</li>
+      <li>Industry/Battery/FieldCase/Battery256k_Meter_north</li>
+      <li>Industry/Battery/FieldCase/Battery256k_east</li>
+      <li>Industry/Battery/FieldCase/Battery256k_north</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>BatteryParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_4k_Battery</li>
+      <li>PRF_16k_Battery</li>
+      <li>PRF_64k_Battery</li>
+      <li>PRF_256k_Battery</li>
+    </machines>
+    <shaders>
+      <li>PRF_FieldCaseGlow</li>
+      <li>PRF_FieldCaseMeter</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -596,4 +596,12 @@
   <RFE_Report_SendAnswer>发送回复</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>谢谢！您的回复已发送。</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>回复未能发送。请稍后再试。</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>机器外观</RFE.Looks.Title>
+  <RFE.Looks.All>所有机器</RFE.Looks.All>
+  <RFE.Looks.Default>与所有机器相同（{0}）</RFE.Looks.Default>
+  <RFE.Looks.Several>{0}及另外 {1} 种</RFE.Looks.Several>
+  <RFE.Looks.Shared>共用部件：{0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0}（未启用）</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>此材质包的部分文件有错误，因此改用原始外观。游戏日志中列出了这些文件。</RFE.Looks.Faulty>
+  <RFE.Looks.None>没有启用的材质包。将材质包加入模组列表后，即可在此选择每台机器的外观。</RFE.Looks.None>
 </LanguageData>

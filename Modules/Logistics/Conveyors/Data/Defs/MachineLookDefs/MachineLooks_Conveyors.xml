@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Belts</defName>
+    <machines>
+      <li>PRF_Conveyor_Simple_I</li>
+      <li>PRF_Conveyor_Simple_II</li>
+      <li>PRF_Conveyor_Simple_III</li>
+      <li>PRF_Conveyor_Wall_I</li>
+      <li>PRF_Conveyor_UG_I</li>
+      <li>PRF_Conveyor_Connector_To_UG</li>
+      <li>PRF_Conveyor_Connector_To_Floor</li>
+      <li>PRF_Conveyor_Splitter_I</li>
+      <li>PRF_Conveyor_Splitter_UG</li>
+      <li>PRF_Conveyor_Splitter_Wall</li>
+    </machines>
+    <textures>
+      <li>Transit/Belt1</li>
+      <li>Transit/Belt2</li>
+      <li>Transit/Belt3</li>
+      <li>Transit/Entrance</li>
+      <li>Transit/EntranceBase</li>
+      <li>Transit/EntranceLid</li>
+      <li>Transit/Exit</li>
+      <li>Transit/ExitBase</li>
+      <li>Transit/ExitLid</li>
+      <li>Transit/Rotor</li>
+      <li>Transit/Table</li>
+      <li>Transit/TableBase</li>
+      <li>Transit/Tunnel</li>
+      <li>Transit/TunnelTable</li>
+      <li>Transit/Wall</li>
+      <li>Transit/WallTable</li>
+      <li>Transit/Input</li>
+      <li>Transit/Output</li>
+      <li>Transit/Overlay</li>
+      <li>Transit/Slide</li>
+      <li>Transit/Slit</li>
+    </textures>
+    <shaders>
+      <li>RFE_TransitBelt</li>
+      <li>RFE_TransitSprite</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

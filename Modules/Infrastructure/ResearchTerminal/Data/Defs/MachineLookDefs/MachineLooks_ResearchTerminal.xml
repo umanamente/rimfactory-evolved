@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>ResearchTerminal</defName>
+    <machines>
+      <li>PRF_ResearchTerminal</li>
+    </machines>
+    <textures>
+      <li>Common/TerminalIcon</li>
+      <li>Common/Terminal_east</li>
+      <li>Common/Terminal_north</li>
+      <li>Common/Terminal_south</li>
+      <li>Common/Terminal_west</li>
+    </textures>
+    <shaders>
+      <li>RFE_ResearchDisplay</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

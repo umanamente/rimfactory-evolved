@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>AquacultureI</defName>
+    <machines>
+      <li>PRF_T1_Aquaculture</li>
+    </machines>
+    <textures>
+      <li>Industry/aquaT1</li>
+      <li>Industry/AquaIcon1</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>AquacultureII</defName>
+    <machines>
+      <li>PRF_T2_Aquaculture</li>
+    </machines>
+    <textures>
+      <li>Industry/aquaT2</li>
+      <li>Industry/AquaIcon2</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>AquacultureParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_T1_Aquaculture</li>
+      <li>PRF_T2_Aquaculture</li>
+    </machines>
+    <textures>
+      <li>Industry/AquaFish</li>
+    </textures>
+    <shaders>
+      <li>RFE_Aquaculture</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

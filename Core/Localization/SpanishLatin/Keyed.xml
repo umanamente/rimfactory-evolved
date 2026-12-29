@@ -532,4 +532,12 @@
   <RFE_Report_SendAnswer>Enviar respuesta</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>¡Gracias! Se envió tu respuesta.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>No se pudo enviar la respuesta. Inténtalo más tarde.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Aspecto de las máquinas</RFE.Looks.Title>
+  <RFE.Looks.All>Todas las máquinas</RFE.Looks.All>
+  <RFE.Looks.Default>Como todas las máquinas ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} y {1} más</RFE.Looks.Several>
+  <RFE.Looks.Shared>Piezas compartidas: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (inactivo)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Algunos archivos de este paquete tienen errores, por lo que se usa el aspecto original. El registro del juego indica los archivos.</RFE.Looks.Faulty>
+  <RFE.Looks.None>No hay ningún paquete de texturas activo. Agrega un paquete a la lista de mods y podrás elegir aquí el aspecto de cada máquina.</RFE.Looks.None>
 </LanguageData>

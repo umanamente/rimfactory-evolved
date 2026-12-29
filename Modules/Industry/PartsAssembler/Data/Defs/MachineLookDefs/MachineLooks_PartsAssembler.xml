@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>PartAssembler</defName>
+    <machines>
+      <li>PRF_PartAssembler</li>
+    </machines>
+    <textures>
+      <li>Industry/Machines/PartsGear</li>
+      <li>Industry/Machines/PartsIcon</li>
+      <li>Industry/part_assembler</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

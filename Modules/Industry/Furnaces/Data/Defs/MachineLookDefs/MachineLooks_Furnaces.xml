@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FurnaceI</defName>
+    <machines>
+      <li>PRF_FurnaceI</li>
+    </machines>
+    <textures>
+      <li>Industry/smelter_t0off</li>
+      <li>Industry/smelter_t0off_m</li>
+      <li>Industry/Furnace/Icon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FurnaceII</defName>
+    <machines>
+      <li>PRF_FurnaceII</li>
+    </machines>
+    <textures>
+      <li>Industry/smelter_t1off</li>
+      <li>Industry/smelter_t1</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FurnaceIII</defName>
+    <machines>
+      <li>PRF_FurnaceIII</li>
+    </machines>
+    <textures>
+      <li>Industry/smelter_t2off</li>
+      <li>Industry/smelter_t2</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FurnaceParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_FurnaceI</li>
+      <li>PRF_FurnaceII</li>
+      <li>PRF_FurnaceIII</li>
+    </machines>
+    <textures>
+      <li>Industry/Furnace/Parts</li>
+    </textures>
+    <shaders>
+      <li>RFE_Furnace</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

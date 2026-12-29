@@ -31,21 +31,26 @@ internal static class SkinManager
     {
         if (id == null) Choices.Remove(key);
         else Choices[key] = id;
-        Refresh();
+        // A pack for every machine takes several seconds. Tell the player that the game is busy.
+        if (key == Default) LongEventHandler.QueueLongEvent(Refresh, "LoadingLongEvent", false, null);
+        else Refresh();
     }
 
     internal static void Save() =>
         LoadedModManager.GetMod<ProjectRimFactory_ModComponent>().GetSettings<ProjectRimFactory_ModSettings>().Write();
 
     // Pack of the machine, then the common pack, then the original.
-    internal static SkinPack PackFor(SkinMachine machine)
+    internal static SkinPack PackFor(MachineLookDef machine)
     {
-        string own = Choice(machine.Key);
+        string own = Choice(machine.defName);
         if (own == Original) return null;
-        return Usable(own) ?? Usable(Choice(Default));
-
-        SkinPack Usable(string id) => id == null ? null : Packs.FirstOrDefault(p => p.Id == id && p.Has(machine));
+        return Active(own, machine) ?? CommonPackFor(machine);
     }
+
+    internal static SkinPack CommonPackFor(MachineLookDef machine) => Active(Choice(Default), machine);
+
+    private static SkinPack Active(string id, MachineLookDef machine) =>
+        id == null ? null : Packs.FirstOrDefault(p => p.Id == id && p.Has(machine));
 
     internal static void Refresh()
     {
@@ -53,8 +58,9 @@ internal static class SkinManager
         foreach (var machine in SkinCatalog.Machines)
         {
             var pack = PackFor(machine);
-            if (Shown.TryGetValue(machine.Key, out var old) ? old == pack : pack == null) continue;
-            Shown[machine.Key] = pack;
+            if (Shown.TryGetValue(machine.defName, out var old) ? old == pack : pack == null) continue;
+            Shown[machine.defName] = pack;
+            Faulty.Remove(machine.defName);
             pictures |= ApplyTextures(machine, pack);
             shaders |= ApplyShaders(machine, pack);
         }
@@ -65,41 +71,42 @@ internal static class SkinManager
             map.mapDrawer.WholeMapChanged((ulong)MapMeshFlagDefOf.Things | (ulong)MapMeshFlagDefOf.Buildings);
     }
 
-    private static bool ApplyTextures(SkinMachine machine, SkinPack pack)
+    private static bool ApplyTextures(MachineLookDef machine, SkinPack pack)
     {
-        // Without a usable body the other pictures would not match the machine.
-        if (pack != null && !BodyFits(machine, pack)) pack = null;
-        foreach (string path in machine.Textures)
+        foreach (var set in LookSides.Sets(machine.textures))
         {
-            var texture = ContentFinder<Texture2D>.Get(path);
-            bool side = Array.IndexOf(machine.Body, path) >= 0;
-            if (pack?.Texture(machine, path) != null && (side || Fits(machine, pack, path))) SkinTextures.Replace(texture, pack.Texture(machine, path));
-            else SkinTextures.Restore(texture);
+            bool use = Usable(machine, pack, set);
+            foreach (string path in set)
+            {
+                var texture = ContentFinder<Texture2D>.Get(path);
+                if (use) SkinTextures.Replace(texture, pack.Texture(machine, path));
+                else SkinTextures.Restore(texture);
+            }
         }
-        return true;
+        return machine.textures.Count > 0;
     }
 
-    // A pack may leave the body as it is and change only screens or moving parts.
-    private static bool BodyFits(SkinMachine machine, SkinPack pack)
+    private static bool Usable(MachineLookDef machine, SkinPack pack, string[] set)
     {
-        var missing = machine.Body.Where(t => pack.Texture(machine, t) == null).ToArray();
-        if (missing.Length == machine.Body.Length) return true;
-        if (missing.Length == 0) return machine.Body.All(t => Fits(machine, pack, t));
-        Report(pack, machine, $"not used, the body has no picture for {string.Join(", ", missing)}");
+        if (pack == null) return false;
+        var missing = set.Where(t => pack.Texture(machine, t) == null).ToArray();
+        if (missing.Length == set.Length) return false;
+        if (missing.Length == 0) return set.All(t => Fits(machine, pack, t));
+        Report(pack, machine, $"{set.Except(missing).First()} is not used, there is no picture for {string.Join(", ", missing)}");
         return false;
     }
 
-    private static bool Fits(SkinMachine machine, SkinPack pack, string path)
+    private static bool Fits(MachineLookDef machine, SkinPack pack, string path)
     {
         string problem = SkinTextures.Problem(ContentFinder<Texture2D>.Get(path), pack.Texture(machine, path));
         if (problem != null) Report(pack, machine, $"{path} is not used, {problem}");
         return problem == null;
     }
 
-    private static bool ApplyShaders(SkinMachine machine, SkinPack pack)
+    private static bool ApplyShaders(MachineLookDef machine, SkinPack pack)
     {
         bool changed = false;
-        foreach (string name in machine.Shaders)
+        foreach (string name in machine.shaders)
         {
             var def = DefDatabase<ShaderDef>.GetNamed(name);
             string file = pack?.Shader(machine, name);
@@ -113,6 +120,12 @@ internal static class SkinManager
         return changed;
     }
 
-    private static void Report(SkinPack pack, SkinMachine machine, string text) =>
-        Log.Warning($"[RimFactory] Pack \"{pack.Name}\", {machine.Label}: {text}");
+    // Looks with a file that was not used. The table marks them.
+    internal static readonly HashSet<string> Faulty = new();
+
+    private static void Report(SkinPack pack, MachineLookDef machine, string text)
+    {
+        Faulty.Add(machine.defName);
+        Log.Warning($"[RimFactory] Pack \"{pack.Name}\", {machine.defName}: {text}");
+    }
 }

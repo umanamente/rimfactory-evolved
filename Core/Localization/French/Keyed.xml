@@ -532,4 +532,12 @@
   <RFE_Report_SendAnswer>Envoyer la réponse</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Merci ! Votre réponse a été envoyée.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>La réponse n’a pas pu être envoyée. Réessayez plus tard.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Apparence des machines</RFE.Looks.Title>
+  <RFE.Looks.All>Toutes les machines</RFE.Looks.All>
+  <RFE.Looks.Default>Comme toutes les machines ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} et {1} de plus</RFE.Looks.Several>
+  <RFE.Looks.Shared>Pièces communes : {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (inactif)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Certains fichiers de ce pack contiennent des erreurs, l’apparence d’origine est donc utilisée à leur place. Le journal du jeu indique les fichiers.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Aucun pack de textures n’est actif. Ajoutez un pack à la liste des mods pour choisir ici l’apparence de chaque machine.</RFE.Looks.None>
 </LanguageData>

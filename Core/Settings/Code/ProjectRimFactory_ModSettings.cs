@@ -93,6 +93,10 @@ namespace ProjectRimFactory.Common
                 Find.WindowStack.Add(new SignalMatrixWindow());
             list.Gap();
 
+            if (list.ButtonText("RFE.Looks.Title".Translate()))
+                Find.WindowStack.Add(new Skins.SkinWindow());
+            list.Gap();
+
             rect = list.GetRect(20);
             if (Mouse.IsOver(rect))
             {

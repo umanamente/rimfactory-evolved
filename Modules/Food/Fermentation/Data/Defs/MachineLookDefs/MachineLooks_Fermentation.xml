@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Fermenter</defName>
+    <machines>
+      <li>PRF_FermentingBarrel</li>
+    </machines>
+    <textures>
+      <li>SAL3/brewer</li>
+    </textures>
+    <shaders>
+      <li>RFE_Fermenter</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

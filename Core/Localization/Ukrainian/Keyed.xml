@@ -532,4 +532,12 @@
   <RFE_Report_SendAnswer>Надіслати відповідь</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Дякуємо! Вашу відповідь надіслано.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Відповідь надіслати не вдалося. Спробуйте пізніше.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Зовнішній вигляд машин</RFE.Looks.Title>
+  <RFE.Looks.All>Усі машини</RFE.Looks.All>
+  <RFE.Looks.Default>Як в усіх машин ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} і ще {1}</RFE.Looks.Several>
+  <RFE.Looks.Shared>Спільні деталі: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (не підключено)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Деякі файли цього набору містять помилки, замість них використовується початковий вигляд. Файли названо в журналі гри.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Немає підключених наборів текстур. Додайте набір до списку модів, і тут можна буде вибрати вигляд кожної машини.</RFE.Looks.None>
 </LanguageData>

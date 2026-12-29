@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Breaker30k</defName>
+    <machines>
+      <li>Building_RTCircuitBreaker_30k</li>
+    </machines>
+    <textures>
+      <li>Industry/Breakers/Breaker30kIcon</li>
+      <li>Industry/Breakers/Breaker30kMotion</li>
+      <li>Industry/Breakers/Breaker30k_east</li>
+      <li>Industry/Breakers/Breaker30k_north</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Breaker300k</defName>
+    <machines>
+      <li>Building_RTCircuitBreaker_300k</li>
+    </machines>
+    <textures>
+      <li>Industry/Breakers/Breaker300kIcon</li>
+      <li>Industry/Breakers/Breaker300kMotion</li>
+      <li>Industry/Breakers/Breaker300k_east</li>
+      <li>Industry/Breakers/Breaker300k_north</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>BreakerParts</defName>
+    <shared>true</shared>
+    <machines>
+      <li>Building_RTCircuitBreaker_30k</li>
+      <li>Building_RTCircuitBreaker_300k</li>
+    </machines>
+    <textures>
+      <li>Industry/Breakers/ContactSparks</li>
+    </textures>
+    <shaders>
+      <li>RFE_ContactSparks</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

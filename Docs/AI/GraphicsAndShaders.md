@@ -26,6 +26,17 @@ Check each of these views and update those that no longer match.
 
 A shared dropdown setting affects all its entries. Look at the whole menu.
 
+## Retexture packs
+
+Players can replace the pictures and shaders of a machine with a retexture pack. A `MachineLookDef` in `Data/Defs/MachineLookDefs` of the module lists what a pack may replace.
+
+- Add each new machine picture and shader to one look. A unit test fails if one is missing. Buttons, window icons and items are not part of a look and are listed in that test.
+- A look, picture or shader name is the name of a folder or file in published packs. Do not rename it. If you must, tell the owner that packs will lose it.
+- Keep the proportions of a picture and the inputs of its fragment shader. Packs are drawn for them.
+- The pack writes its pixels into the texture that the game already loaded. Do not copy the pixels of a machine picture into another texture, because the copy would keep the original look.
+
+[How replacement works](../maintainers/Rendering/README.md#retexture-packs).
+
 ## Shaders
 
 - The source is GLSL 450. A `ShaderDef` lists the program stages. A `ShaderTypeDef` makes it available to materials.

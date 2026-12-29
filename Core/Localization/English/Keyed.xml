@@ -1555,4 +1555,28 @@
   <RFE_Report_AnswerSent>Thank you! Your answer was sent.</RFE_Report_AnswerSent>
   <!-- Translators: Shown if the answer of the player could not be sent. Reference: Core/Reports/Code. -->
   <RFE_Report_AnswerFailed>The answer could not be sent. Please try again later.</RFE_Report_AnswerFailed>
+  <!-- Translators: Button in the mod settings and title of the window where the player chooses a retexture pack for each machine.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Title>Machine looks</RFE.Looks.Title>
+  <!-- Translators: First row of the table. The choice applies to every machine without a choice of its own.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.All>All machines</RFE.Looks.All>
+  <!-- Translators: Choice of a machine that follows the first row. {0} is the name of the pack.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Default>As for all machines ({0})</RFE.Looks.Default>
+  <!-- Translators: Row for several similar machines. {0} is the name of the first machine, {1} the number of the others.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Several>{0} and {1} more</RFE.Looks.Several>
+  <!-- Translators: Row for screens, lights and moving parts that several machines use together. {0} is the text of RFE.Looks.Several.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Shared>Shared parts: {0}</RFE.Looks.Shared>
+  <!-- Translators: {0} is the ID of a chosen pack that is not active in the mod list.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Missing>{0} (not active)</RFE.Looks.Missing>
+  <!-- Translators: Tooltip of a row in red.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Faulty>Some files of this pack have errors, so the original look is used instead. The game log names the files.</RFE.Looks.Faulty>
+  <!-- Translators: Shown instead of the table when no retexture pack is active.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.None>There are no active retexture packs. Add a pack to the mod list, and you can choose the look of each machine here.</RFE.Looks.None>
 </LanguageData>

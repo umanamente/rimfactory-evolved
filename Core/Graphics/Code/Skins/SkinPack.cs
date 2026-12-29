@@ -26,19 +26,28 @@ internal sealed class SkinPack
         this.folder = folder;
     }
 
-    private string Find(SkinMachine machine, string file)
+    private string Find(MachineLookDef machine, string file)
     {
-        string path = Path.Combine(folder, "Machines", machine.Key, file);
+        string path = Path.Combine(folder, "Machines", machine.defName, file);
         return File.Exists(path) ? path : null;
     }
 
-    internal string Texture(SkinMachine machine, string contentPath) =>
+    internal string Texture(MachineLookDef machine, string contentPath) =>
         Find(machine, Path.GetFileName(contentPath) + ".png");
 
-    internal string Shader(SkinMachine machine, string shader) => Find(machine, shader + ".frag.glsl");
+    internal string Shader(MachineLookDef machine, string shader) => Find(machine, shader + ".frag.glsl");
 
-    internal bool Has(SkinMachine machine) => machine.Textures.Any(t => Texture(machine, t) != null)
-        || machine.Shaders.Any(s => Shader(machine, s) != null);
+    internal bool Has(MachineLookDef machine) => machine.textures.Any(t => Texture(machine, t) != null)
+        || machine.shaders.Any(s => Shader(machine, s) != null);
+
+    private IEnumerable<string> UnknownFolders()
+    {
+        string machines = Path.Combine(folder, "Machines");
+        return Directory.Exists(machines)
+            ? Directory.GetDirectories(machines).Select(Path.GetFileName)
+                .Where(name => DefDatabase<MachineLookDef>.GetNamedSilentFail(name) == null)
+            : [];
+    }
 
     internal static List<SkinPack> FindAll()
     {
@@ -46,7 +55,13 @@ internal sealed class SkinPack
         foreach (var def in DefDatabase<SkinPackDef>.AllDefsListForReading)
         {
             if (def.modContentPack is not { } mod) continue;
-            if (def.format == Format) packs.Add(new SkinPack(mod, Path.Combine(mod.RootDir, "Skin")));
+            if (def.format == Format)
+            {
+                var pack = new SkinPack(mod, Path.Combine(mod.RootDir, "Skin"));
+                packs.Add(pack);
+                foreach (string name in pack.UnknownFolders())
+                    Log.Warning($"[RimFactory] Pack \"{mod.Name}\": there is no machine for the folder {name}");
+            }
             else Log.Warning($"[RimFactory] {mod.Name} needs pack format {def.format}. This version reads format {Format}.");
         }
         return packs;

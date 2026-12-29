@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>ItemSlide</defName>
+    <machines>
+      <li>PRF_ItemSlide</li>
+    </machines>
+    <textures>
+      <li>Storage/ChuteParts</li>
+      <li>Storage/ItemSlide</li>
+      <li>Storage/ItemSlide_east</li>
+      <li>Storage/ItemSlide_north</li>
+      <li>Storage/ItemSlide_south</li>
+      <li>Storage/ItemSlide_west</li>
+    </textures>
+    <shaders>
+      <li>RFE_Chute</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

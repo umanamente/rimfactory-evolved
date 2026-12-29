@@ -589,4 +589,12 @@
   <RFE_Report_SendAnswer>답변 보내기</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>감사합니다! 답변을 보냈습니다.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>답변을 보내지 못했습니다. 나중에 다시 시도해 주세요.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>기계 외형</RFE.Looks.Title>
+  <RFE.Looks.All>모든 기계</RFE.Looks.All>
+  <RFE.Looks.Default>모든 기계와 동일 ({0})</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} 외 {1}개</RFE.Looks.Several>
+  <RFE.Looks.Shared>공용 부품: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (비활성)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>이 팩의 일부 파일에 오류가 있어 원래 외형을 대신 사용합니다. 해당 파일은 게임 로그에 표시됩니다.</RFE.Looks.Faulty>
+  <RFE.Looks.None>활성화된 텍스처 팩이 없습니다. 모드 목록에 팩을 추가하면 여기에서 각 기계의 외형을 선택할 수 있습니다.</RFE.Looks.None>
 </LanguageData>
