@@ -8,6 +8,7 @@
   <Map From="Graphics/Textures/Ingredients.png" To="Textures/RFE/Signals/Ingredients.png" />
   <Map From="Graphics/Textures/Light.png" To="Textures/RFE/Signals/Light.png" />
   <Map From="Graphics/Textures/Link.png" To="Textures/RFE/Signals/Link.png" />
+  <Map From="Graphics/Textures/Looks.png" To="Textures/PRFUi/Looks.png" />
   <Map From="Graphics/Textures/MachineGroup.png" To="Textures/PRFUi/MachineGroup.png" />
   <Map From="Graphics/Textures/Modules.png" To="Textures/RFE/Signals/Modules.png" />
   <Map From="Graphics/Textures/Output.png" To="Textures/RFE/Signals/Output.png" />
