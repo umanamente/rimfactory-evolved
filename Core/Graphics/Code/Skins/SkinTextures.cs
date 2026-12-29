@@ -69,22 +69,37 @@ internal static class SkinTextures
     private static readonly Func<string, LoadedTextureData> Decode = AccessTools.MethodDelegate<Func<string, LoadedTextureData>>(
         AccessTools.Method(typeof(GpuTextureService), "DecodeTextureFile"));
 
+    // A picture that the mod draws itself, from white pixels with the given opacity. The caller destroys it.
+    internal static Texture2D FromAlpha(byte[] alpha, int width, int height)
+    {
+        var pixels = new byte[alpha.Length * 4];
+        Array.Fill(pixels, (byte)255);
+        for (int i = 0; i < alpha.Length; i++) pixels[i * 4 + 3] = alpha[i];
+        var texture = new Texture2D(4, 4, TextureFormat.RGBA32, true) { wrapMode = TextureWrapMode.Clamp };
+        Fill(texture, pixels, width, height);
+        return texture;
+    }
+
     private static void Load(Texture2D texture, string file)
     {
         var picture = Decode(file);
-        var core = (Waylith.Rendering.Texture2D)texture.CoreTexture;
-        core.Opaque = picture.Opaque;
-        int mips = TexturePixelData.CalculateMipCount(picture.Width, picture.Height);
-        // The same smaller copies for a distant camera as the game makes when it loads a file.
-        var levels = picture.Format == LoadedTextureFormat.Rgba32
-            ? TexturePixelData.GenerateRgba32MipChain(picture.Levels[0], picture.Width, picture.Height, mips, parallel: true)
-            : throw new InvalidDataException("The picture must have 8 bits per channel.");
-        core.ReplaceCpuData(picture.Width, picture.Height, picture.Format, levels, mips, linear: false, upload: false);
-        core.CpuData.Swizzle = default;
-        core.Apply(updateMipmaps: false);
+        if (picture.Format != LoadedTextureFormat.Rgba32) throw new InvalidDataException("The picture must have 8 bits per channel.");
+        ((Waylith.Rendering.Texture2D)texture.CoreTexture).Opaque = picture.Opaque;
+        Fill(texture, picture.Levels[0], picture.Width, picture.Height);
         // Texture2D.Compress would also store these pixels in the disk cache of the original file.
         if (Prefs.TextureCompression)
-            core.CompressInPlace(TextureCompressionSettings.Target, TextureCompressionSettings.Quality);
+            ((Waylith.Rendering.Texture2D)texture.CoreTexture).CompressInPlace(TextureCompressionSettings.Target, TextureCompressionSettings.Quality);
+    }
+
+    private static void Fill(Texture2D texture, byte[] pixels, int width, int height)
+    {
+        var core = (Waylith.Rendering.Texture2D)texture.CoreTexture;
+        int mips = TexturePixelData.CalculateMipCount(width, height);
+        // The same smaller copies for a distant camera as the game makes when it loads a file.
+        var levels = TexturePixelData.GenerateRgba32MipChain(pixels, width, height, mips, parallel: true);
+        core.ReplaceCpuData(width, height, LoadedTextureFormat.Rgba32, levels, mips, linear: false, upload: false);
+        core.CpuData.Swizzle = default;
+        core.Apply(updateMipmaps: false);
     }
 
     // Without packs the game runs its own method unchanged.

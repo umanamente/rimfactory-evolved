@@ -14,6 +14,14 @@
       <li>SAL3/Series/CrafterIIcon</li>
       <li>SAL3/Series/CrafterIPacked</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -30,6 +38,14 @@
       <li>SAL3/Series/CrafterIIIcon</li>
       <li>SAL3/Series/CrafterIIPacked</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -46,6 +62,14 @@
       <li>SAL3/Series/OverclockedIIcon</li>
       <li>SAL3/Series/OverclockedIPacked</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -62,6 +86,14 @@
       <li>SAL3/Series/OverclockedIIIcon</li>
       <li>SAL3/Series/OverclockedIIPacked</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -78,6 +110,14 @@
       <li>SAL3/Series/Prime_south</li>
       <li>SAL3/Series/Prime_west</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -93,6 +133,14 @@
       <li>SAL3/Series/Cooker_south</li>
       <li>SAL3/Series/Cooker_west</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -108,6 +156,14 @@
       <li>SAL3/Series/Miner_south</li>
       <li>SAL3/Series/Miner_west</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -123,6 +179,14 @@
       <li>SAL3/Series/ArtistI_west</li>
       <li>SAL3/Series/ArtistIIcon</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -138,6 +202,14 @@
       <li>SAL3/Series/ArtistII_west</li>
       <li>SAL3/Series/ArtistIIIcon</li>
     </textures>
+    <parts>
+      <li>screen</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

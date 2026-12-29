@@ -11,6 +11,16 @@
       <li>Industry/Battery/FieldCase/Battery4k_Broken</li>
       <li>Industry/Battery/FieldCase/Battery4k_Meter</li>
     </textures>
+    <parts>
+      <li>meter</li>
+      <li>readout</li>
+      <li>glow</li>
+    </parts>
+    <values>
+      <li>charge</li>
+      <li>stored</li>
+      <li>capacity</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -27,6 +37,16 @@
       <li>Industry/Battery/FieldCase/Battery16k_east</li>
       <li>Industry/Battery/FieldCase/Battery16k_north</li>
     </textures>
+    <parts>
+      <li>meter</li>
+      <li>readout</li>
+      <li>glow</li>
+    </parts>
+    <values>
+      <li>charge</li>
+      <li>stored</li>
+      <li>capacity</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -40,6 +60,16 @@
       <li>Industry/Battery/FieldCase/Battery64k_Broken</li>
       <li>Industry/Battery/FieldCase/Battery64k_Meter</li>
     </textures>
+    <parts>
+      <li>meter</li>
+      <li>readout</li>
+      <li>glow</li>
+    </parts>
+    <values>
+      <li>charge</li>
+      <li>stored</li>
+      <li>capacity</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -54,6 +84,16 @@
       <li>Industry/Battery/FieldCase/Battery256k_east</li>
       <li>Industry/Battery/FieldCase/Battery256k_north</li>
     </textures>
+    <parts>
+      <li>meter</li>
+      <li>readout</li>
+      <li>glow</li>
+    </parts>
+    <values>
+      <li>charge</li>
+      <li>stored</li>
+      <li>capacity</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

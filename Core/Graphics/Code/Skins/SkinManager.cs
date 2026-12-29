@@ -72,6 +72,7 @@ internal static class SkinManager
             Faulty.Remove(machine.defName);
             pictures |= ApplyTextures(machine, pack);
             shaders |= ApplyShaders(machine, pack);
+            pictures |= SkinLayers.Apply(machine, pack);
         }
         if (shaders) SkinShaders.Reload();
         if (!pictures || Current.ProgramState != ProgramState.Playing) return;
@@ -159,7 +160,7 @@ internal static class SkinManager
     // Looks with a file that was not used. The window marks them.
     internal static readonly HashSet<string> Faulty = new();
 
-    private static void Report(SkinPack pack, MachineLookDef machine, string text)
+    internal static void Report(SkinPack pack, MachineLookDef machine, string text)
     {
         Faulty.Add(machine.defName);
         Log.Warning($"[RimFactory] Pack \"{pack.Name}\", {machine.defName}: {text}");

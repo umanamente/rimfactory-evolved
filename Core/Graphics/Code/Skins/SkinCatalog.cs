@@ -20,6 +20,9 @@ public sealed class MachineLookDef : Def
     public List<string> textures = new();
     // Names of ShaderDefs. Only the fragment stage can change, because the vertex stage holds the motion.
     public List<string> shaders = new();
+    // Drawn parts that the Machine.xml of a pack can hide, and values that it can show. The code of the machine offers them.
+    public List<string> parts = new();
+    public List<string> values = new();
 
     private List<ThingDef> present;
     internal List<ThingDef> Present =>

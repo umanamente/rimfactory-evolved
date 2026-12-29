@@ -306,7 +306,7 @@ sealed partial class ProjectLayout(string root)
         if (id == "Core" && path.StartsWith("Settings/Data/Settings/")) return path[14..];
         if (path.StartsWith("Data/Defs/") || path.StartsWith("Data/Patches/") || path.StartsWith("Data/Settings/"))
             return path[5..];
-        if (path.StartsWith("Graphics/Textures/")) return path[9..];
+        if (path.StartsWith("Graphics/Textures/") || path.StartsWith("Graphics/Fonts/")) return path[9..];
         if (path.StartsWith("Graphics/Shaders/Defs/")) return "Defs/ShaderDefs/" + path[22..];
         if (path.StartsWith("Graphics/Shaders/")) return path[9..];
         if (!path.StartsWith("Localization/")) return null;

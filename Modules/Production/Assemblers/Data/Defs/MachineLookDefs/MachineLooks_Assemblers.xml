@@ -10,6 +10,15 @@
       <li>SAL3/smart_assembler</li>
       <li>SAL3/Displays/UniversalIcon</li>
     </textures>
+    <parts>
+      <li>screen</li>
+      <li>signal</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -30,6 +39,15 @@
       <li>SAL3/Displays/Network7</li>
       <li>SAL3/Displays/Network8</li>
     </textures>
+    <parts>
+      <li>screen</li>
+      <li>signal</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -50,6 +68,15 @@
       <li>SAL3/Displays/Crystal7</li>
       <li>SAL3/Displays/Crystal8</li>
     </textures>
+    <parts>
+      <li>screen</li>
+      <li>signal</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -67,6 +94,15 @@
       <li>SAL3/Displays/Speed4</li>
       <li>SAL3/Displays/Speed5</li>
     </textures>
+    <parts>
+      <li>screen</li>
+      <li>signal</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

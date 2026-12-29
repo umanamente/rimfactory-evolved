@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using ProjectRimFactory.Skins.Layout;
 using Verse;
 
 namespace ProjectRimFactory.Skins;
@@ -40,6 +41,18 @@ internal sealed class SkinPack
 
     internal string Shader(MachineLookDef machine, string shader) => Find(machine, shader + ".frag.glsl");
 
+    // The layers and hidden parts that the pack adds to the machine.
+    internal string Layout(MachineLookDef machine) => Find(machine, MachineLayout.FileName);
+
+    internal string Picture(MachineLookDef machine, string name) =>
+        Find(machine, name.EndsWith(".png", System.StringComparison.OrdinalIgnoreCase) ? name : name + ".png");
+
+    internal string Font(string name)
+    {
+        string path = Path.Combine(folder, "Fonts", name + PackFont.Extension);
+        return File.Exists(path) ? path : null;
+    }
+
     // Changes when a file of the machine is added, saved or removed.
     internal int Stamp(MachineLookDef machine)
     {
@@ -48,7 +61,7 @@ internal sealed class SkinPack
     }
 
     internal bool Has(MachineLookDef machine) => machine.textures.Any(t => Texture(machine, t) != null)
-        || machine.shaders.Any(s => Shader(machine, s) != null);
+        || machine.shaders.Any(s => Shader(machine, s) != null) || Layout(machine) != null;
 
     private IEnumerable<string> UnknownFolders()
     {
