@@ -143,6 +143,8 @@ Each model can write its own text, and you choose the best one:
 2. Compare the drafts on the page of the run, or in the folder `drafts` of the version. `notes.md` stays as it is.
 3. Run the task "Use the draft of this model". It copies the draft to `notes.md` and replaces the text there.
 
+If you want the text of one certain model, one run is enough: with "Write drafts to compare", also select "use the new draft as the English text at once". When the draft fails, `notes.md` stays as it is. With "All of them", the program uses none and leaves the choice to you.
+
 The file of a draft is named after its profile in the table below, such as `drafts/openai.md`. It says which model wrote it, when, for how much and up to which commit. A model that writes `notes.md` itself leaves a draft too and keeps it up to date until somebody corrects `notes.md` by hand. `commits.md` names the models that wrote and completed the text.
 
 - No other model steps in for a draft. When one fails, the others are saved. Run the task again, and only the missing drafts are written.

@@ -42,6 +42,7 @@ on:
           - GLM 5.3, free
           - INTELLECT-4, free
           - All of them, only for drafts
+      use: { description: 'Only for "Write drafts to compare": use the new draft as the English text at once. It replaces the present text with your corrections. "All of them" uses none', type: boolean, default: false }
       version: { description: 'Version, such as 1.2.0. Usually empty: the program takes the next release, or the last one to update its page', type: string, default: '' }
       again: { description: 'Write anew. Your corrections are lost. Without this mark, a finished text or draft only gets the new changes', type: boolean, default: false }
       languages: { description: 'Only for translations: the languages, such as german,schinese. Empty: all that are missing or outdated', type: string, default: '' }
@@ -134,13 +135,14 @@ jobs:
         if: contains(inputs.task, 'drafts')
         env:
           AGAIN: ${{ inputs.again && 'yes' || '' }}
+          USE: ${{ inputs.use && 'yes' || '' }}
           STATUS_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: timeout 120m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" --patience 60 --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again}
+        run: timeout 120m "$RUNNER_TEMP/python/bin/python" -B Build/Release/player_notes.py --version "$VERSION" --drafts --use "$WRITERS" --patience 60 --attempts "$RUNNER_TEMP/attempts" ${AGAIN:+--again} ${USE:+--take}
 
       # Every answer of a model with the mistakes found in it, also when the run failed, was cancelled or took too long. Never in the repository.
       - name: Keep the attempts
