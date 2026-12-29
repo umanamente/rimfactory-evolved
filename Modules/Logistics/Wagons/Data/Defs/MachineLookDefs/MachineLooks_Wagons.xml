@@ -8,6 +8,7 @@
     </machines>
     <textures>
       <li>Wagons/Courier</li>
+      <li>Wagons/CourierHeight</li>
       <li>Wagons/CourierIcon</li>
     </textures>
     <parts>
@@ -23,6 +24,7 @@
     </machines>
     <textures>
       <li>Wagons/Caravan</li>
+      <li>Wagons/CaravanHeight</li>
       <li>Wagons/CaravanIcon</li>
     </textures>
     <parts>
@@ -38,6 +40,7 @@
     </machines>
     <textures>
       <li>Wagons/Platform</li>
+      <li>Wagons/PlatformHeight</li>
       <li>Wagons/PlatformIcon</li>
     </textures>
     <parts>
@@ -70,6 +73,7 @@
     <shaders>
       <li>RFE_Wagon</li>
       <li>RFE_WagonCharge</li>
+      <li>RFE_WagonPicture</li>
     </shaders>
   </ProjectRimFactory.Skins.MachineLookDef>
 </Defs>

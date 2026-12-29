@@ -17,6 +17,9 @@
       <li>RFE_DrillAugerMkILights</li>
       <li>RFE_DrillAugerMkITool</li>
     </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -37,6 +40,9 @@
       <li>RFE_DrillPulseMkILights</li>
       <li>RFE_DrillPulseMkITool</li>
     </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -57,6 +63,9 @@
       <li>RFE_DrillPulseMkIILights</li>
       <li>RFE_DrillPulseMkIITool</li>
     </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -76,6 +85,9 @@
       <li>RFE_DrillPlasmaLights</li>
       <li>RFE_DrillPlasmaTool</li>
     </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

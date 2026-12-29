@@ -2,4 +2,7 @@
 <Module Schema="1" Id="Logistics.Wagons">
   <Embed From="Graphics/Models/Wagons.mesh" LogicalName="RFE.Wagons.mesh" />
   <Map From="Graphics/Textures/" To="Textures/Wagons/" />
+  <Map From="Graphics/Textures/WagonHeight.png" To="Textures/Wagons/CourierHeight.png" />
+  <Map From="Graphics/Textures/WagonHeight.png" To="Textures/Wagons/CaravanHeight.png" />
+  <Map From="Graphics/Textures/WagonHeight.png" To="Textures/Wagons/PlatformHeight.png" />
 </Module>

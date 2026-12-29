@@ -46,7 +46,7 @@ internal static class WagonArt
         return sets;
     }
 
-    private static void DrawCargo(int k, Vector3 centre, Quaternion facing, Wagon w, IReadOnlyList<Thing> cargo, float lift)
+    private static void DrawCargo(int k, Vector3 centre, Quaternion facing, Wagon w, IReadOnlyList<Thing> cargo)
     {
         // The rear of a folding chassis carries the receiver. The remaining
         // bays can show two or four real stacks after bed upgrades.
@@ -73,7 +73,7 @@ internal static class WagonArt
                     x += size * ((j & 1) - .5f) * .8f;
                     z += size * (count == 2 ? (j - .5f) * .33f : (j / 2 - .5f) * .78f);
                 }
-                var pos = centre + facing * new Vector3(x, .09f + j * .006f, z) + new Vector3(0, 0, lift);
+                var pos = centre + facing * new Vector3(x, .09f + j * .006f, z) + new Vector3(0, 0, .19f);
                 Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(pos, Quaternion.identity, new Vector3(size, 1, size)), mat, 0);
             }
         }
@@ -92,8 +92,8 @@ internal static class WagonArt
         var facing = Heading(angle);
         if (Flat(w)) Picture(w, k, centre, facing);
         else Model(w, k, centre, facing, steer, travel, yaw, supports);
-        // The bed of the model is above the ground, and the camera sees it further back.
-        DrawCargo(k, centre, facing, w, cargo, Flat(w) ? 0 : .19f);
+        // The bed is above the ground, and the camera sees it further back.
+        DrawCargo(k, centre, facing, w, cargo);
         DrawDrones(w, k, centre, facing);
     }
 
@@ -101,19 +101,34 @@ internal static class WagonArt
     private static bool Flat(Wagon w) => Skins.SkinLayers.Of(w.def)?.Hides("model") == true;
 
     private static readonly Dictionary<(int Part, int Parts), Mesh> Slices = new();
+    private static readonly Dictionary<ThingDef, Material> Pictures = new();
 
-    // The picture shows the wagon from above with its front at the top. A folding wagon is cut into its sections.
+    // The picture shows the wagon from above with its front at the top. A second one holds the heights, from which
+    // the shader makes the sides. A folding wagon is cut into its sections.
     private static void Picture(Wagon w, int k, Vector3 centre, Quaternion facing)
     {
         int parts = k > 3 ? w.Profile.Length : 1, part = k == 6 ? parts - 1 : k == 5 ? 1 : 0;
         if (!Slices.TryGetValue((part, parts), out var mesh))
         {
-            mesh = Slices[(part, parts)] = UnityEngine.Object.Instantiate(MeshPool.plane10);
-            mesh.uv = mesh.uv.Select(uv => new Vector2(uv.x, 1 - (part + 1 - uv.y) / parts)).ToArray();
+            // The shader finds the place in the picture itself, so the corners only say which section this is.
+            mesh = Slices[(part, parts)] = new Mesh { name = $"RFE wagon picture {part + 1} of {parts}" };
+            mesh.SetVertices(new Vector3[] { new(-.5f, 0, -.5f), new(-.5f, 0, .5f), new(.5f, 0, .5f), new(.5f, 0, -.5f) });
+            mesh.SetUVs(0, Enumerable.Repeat(new Vector2(part, parts), 4).ToArray());
+            mesh.SetTriangles(new[] { 0, 1, 2, 0, 2, 3 }, 0);
+        }
+        if (!Pictures.TryGetValue(w.def, out var material))
+        {
+            string path = w.def.graphicData.texPath;
+            Pictures[w.def] = material = new Material(DefDatabase<ShaderTypeDef>.GetNamed("RFE_WagonPicture").Shader)
+            {
+                mainTexture = ContentFinder<Texture2D>.Get(path)
+            };
+            material.SetTexture("_HeightTex", ContentFinder<Texture2D>.Get(path + "Height"));
         }
         var size = w.def.graphicData.drawSize;
-        Graphics.DrawMesh(mesh, Matrix4x4.TRS(centre, facing * Quaternion.AngleAxis(180, Up),
-            new Vector3(size.x, 1, size.y / parts)), w.def.graphic.MatSingle, 0);
+        // The section further south covers the one behind it.
+        Graphics.DrawMesh(mesh, Matrix4x4.TRS(centre + Vector3.down * (centre.z * .0001f), facing * Quaternion.AngleAxis(180, Up),
+            new Vector3(size.x, 1, size.y / parts)), material, 0);
     }
 
     private static void Model(Wagon w, int k, Vector3 centre, Quaternion facing, double steer, double travel, double yaw, float supports)
