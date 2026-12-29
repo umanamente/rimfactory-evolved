@@ -17,9 +17,14 @@ internal sealed record LayerProperty(string Name, LayerKind Kinds, PropertyKind 
     internal bool Required { get; init; }
 }
 
-internal enum ValueKind { Percent, Seconds, Amount, Picture }
+// A motion is a percent value that runs by itself while the machine works.
+internal enum ValueKind { Percent, Seconds, Amount, Picture, Motion }
 
-internal sealed record LayerValue(string Name, ValueKind Kind, string Help);
+internal sealed record LayerValue(string Name, ValueKind Kind, string Help)
+{
+    // A machine that offers this value offers the motion too.
+    internal string With { get; init; } = Name;
+}
 
 // The only description of the format. Reading, checking, the editor and the guide use these tables.
 internal static class LayerProperties
@@ -33,7 +38,9 @@ internal static class LayerProperties
         new("charge", ValueKind.Percent, "How full the battery is, 0 to 100."),
         new("stored", ValueKind.Amount, "Energy in the battery, in watt days."),
         new("capacity", ValueKind.Amount, "Energy that a full battery holds, in watt days."),
-        new("product", ValueKind.Picture, "The picture of the item that the machine makes.")
+        new("product", ValueKind.Picture, "The picture of the item that the machine makes."),
+        new("turn", ValueKind.Motion, "Rises from 0 to 100 in each second of work and starts again. {turn}*3.6 is one turn per second.") { With = "progress" },
+        new("swing", ValueKind.Motion, "Goes from 0 to 100 and back in each two seconds of work.") { With = "progress" }
     ];
 
     internal static readonly LayerProperty[] All =

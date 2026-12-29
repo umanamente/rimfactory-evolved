@@ -20,6 +20,10 @@ vec2 number(vec4 n, float share, float seconds) {
     return vec2(value,count);
 }
 
+vec4 follow(vec4 kind, vec3 run) {
+    return mix(mix(vec4(run.x),vec4(run.y),step(.5,kind)),vec4(run.z),step(1.5,kind));
+}
+
 void main() {
     // A moving machine brings its values. In the map mesh the four corners hold the work, the speed and the start tick,
     // so the processor has nothing to do while the job runs. A paused job holds its elapsed ticks as -1-ticks.
@@ -33,9 +37,12 @@ void main() {
         seconds = ticks/60.;
     }
 
-    vec4 area = (u._Area+u._AreaLive*share)*.01*u._Frame.xyxy;
-    vec4 look = u._Look+u._LookLive*share;
-    vec4 view = (u._Visible+u._VisibleLive*share)*.01;
+    // The job done, a turn in each second of work and a swing in each two seconds, all from 0 to 1.
+    float done = share*seconds;
+    vec3 run = vec3(share,fract(done),.5-.5*cos(6.2831853*fract(.5*done)));
+    vec4 area = (u._Area+u._AreaLive*follow(u._AreaOf,run))*.01*u._Frame.xyxy;
+    vec4 look = u._Look+u._LookLive*follow(u._LookOf,run);
+    vec4 view = (u._Visible+u._VisibleLive*follow(u._VisibleOf,run))*.01;
     window = vec4(view.xy,view.xy+view.zw);
 
     vec2 half_ = corner*vec2(1.,-1.)*.5;

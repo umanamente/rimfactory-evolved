@@ -14,7 +14,7 @@ internal static class LayerUniforms
         yield return ("_Frame", new Vector4(width, height, text != null ? 1 : 0, direct ? 1 : 0));
         var area = layer.Numbers("area");
         if (mirrored)
-            area = [new Linear(100 - area[0].Base - area[2].Base, -area[0].Factor - area[2].Factor), area[1], area[2], area[3]];
+            area = [new Linear(100 - area[0].Base - area[2].Base, -area[0].Factor - area[2].Factor, area[0].Value ?? area[2].Value), area[1], area[2], area[3]];
         foreach (var pair in Pair("_Area", area)) yield return pair;
         var color = layer.Color;
         yield return ("_Tint", new Vector4(color.R / 255f, color.G / 255f, color.B / 255f, 1));
@@ -52,10 +52,14 @@ internal static class LayerUniforms
 
     private static int DigitsOf(float number) => ((int)number).ToString(System.Globalization.CultureInfo.InvariantCulture).Length;
 
+    // Which of the running values of the shader a number follows.
+    private static float Source(Linear n) => n.Value switch { "turn" => 1, "swing" => 2, _ => 0 };
+
     // A percent value runs from 0 to 100, the shader counts from 0 to 1.
     private static IEnumerable<(string, Vector4)> Pair(string name, Linear[] n)
     {
         yield return (name, new Vector4(n[0].Base, n[1].Base, n[2].Base, n[3].Base));
         yield return (name + "Live", new Vector4(n[0].Factor, n[1].Factor, n[2].Factor, n[3].Factor) * 100);
+        yield return (name + "Of", new Vector4(Source(n[0]), Source(n[1]), Source(n[2]), Source(n[3])));
     }
 }

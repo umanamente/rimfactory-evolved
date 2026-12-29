@@ -127,17 +127,19 @@ internal sealed class MachineLayout
                         return $"<{property.Name}> needs {property.Parts.Length} numbers: {string.Join(' ', property.Parts)}";
                     foreach (var number in numbers)
                     {
-                        if (number.Value != null && Offered(number.Value, k => k == ValueKind.Percent) is { } unknown) return unknown;
+                        if (number.Value != null && Offered(number.Value, k => k is ValueKind.Percent or ValueKind.Motion) is { } unknown) return unknown;
                         if (number.Value == null && (number.Base < property.Min || number.Base > property.Max))
                             return $"<{property.Name}> must be from {property.Min} to {property.Max}";
                     }
-                    return null;
+                    // The west side mirrors the area, which adds the left edge and the width.
+                    return property.Name == "area" && numbers[0].Value != null && numbers[2].Value != null && numbers[0].Value != numbers[2].Value
+                        ? "<area> can use only one value for left and width" : null;
                 }
                 catch (FormatException e) { return $"<{property.Name}>: {e.Message}"; }
             case PropertyKind.Template:
                 var used = TextTemplate.ValuesOf(text);
                 return used.Length > TextTemplate.MaxValues ? $"a text can hold up to {TextTemplate.MaxValues} values. Use one more text layer"
-                    : used.Select(v => Offered(v, k => k != ValueKind.Picture)).FirstOrDefault(p => p != null);
+                    : used.Select(v => Offered(v, k => k is not (ValueKind.Picture or ValueKind.Motion))).FirstOrDefault(p => p != null);
             case PropertyKind.File:
                 if (text.StartsWith('{') && text.EndsWith('}') && property.Name == "source")
                     return Offered(text[1..^1], k => k == ValueKind.Picture);
@@ -155,7 +157,7 @@ internal sealed class MachineLayout
 
     private string Offered(string name, Func<ValueKind, bool> fits)
     {
-        var known = LayerProperties.Values.Where(v => values.Contains(v.Name) && fits(v.Kind)).Select(v => v.Name).ToArray();
+        var known = LayerProperties.Values.Where(v => values.Contains(v.With) && fits(v.Kind)).Select(v => v.Name).ToArray();
         return known.Contains(name) ? null : $"{{{name}}} cannot be used here{Known(known)}";
     }
 

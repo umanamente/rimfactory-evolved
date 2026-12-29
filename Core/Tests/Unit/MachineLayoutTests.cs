@@ -97,6 +97,8 @@ public class MachineLayoutTests
     [InlineData("<Machine><layers><picture><color>red</color></picture></layers></Machine>", "#ff8800", 1)]
     [InlineData("<Machine><layers><picture><when>asleep</when></picture></layers></Machine>", "cannot be \"asleep\"", 1)]
     [InlineData("<Machine><layers><text><text>{magic}</text></text></layers></Machine>", "{magic} cannot be used", 0)]
+    [InlineData("<Machine><layers><text><text>{turn}</text></text></layers></Machine>", "{turn} cannot be used", 0)]
+    [InlineData("<Machine><layers><picture><area>{swing} 0 {progress} 5</area></picture></layers></Machine>", "one value for left and width", 1)]
     [InlineData("<Machine><layers><text/></layers></Machine>", "<text> is missing", 0)]
     [InlineData("<Machine><layers>", "layers", 0)]
     public void AWrongEntryIsLeftOutWithAMessage(string xml, string message, int layers)
@@ -174,6 +176,18 @@ public class MachineLayoutTests
         var full = Read($"<Machine><layers>{Layers(10, "north")}{Layers(1, "north east")}{Layers(1, "south")}</layers></Machine>");
         Assert.Contains("up to 10 layers", Assert.Single(full.Problems));
         Assert.Equal(11, full.Layers.Count);
+    }
+
+    [Fact]
+    public void MotionsComeWithTheProgress()
+    {
+        const string xml = "<Machine><layers><picture><area>{swing}*0.5 {progress} 10 10</area><rotate>{turn}*3.6</rotate></picture></layers></Machine>";
+        var layout = Read(xml);
+        Assert.Empty(layout.Problems);
+        Assert.NotEmpty(new MachineLayout(xml, Parts, ["charge"]).Problems);
+        var values = LayerUniforms.For(layout.Layers[0], null, 1, 1, true, false, 1, 0).ToDictionary(v => v.Name, v => v.Value);
+        Assert.Equal((2, 0, -50), (values["_AreaOf"].X, values["_AreaOf"].Y, values["_AreaLive"].X));
+        Assert.Equal((1, 360), (values["_LookOf"].X, values["_LookLive"].X));
     }
 
     // A name that is only in one of the two files would silently have no effect.
