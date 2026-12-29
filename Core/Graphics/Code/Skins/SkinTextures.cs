@@ -1,8 +1,8 @@
 using System;
-using System.Buffers.Binary;
 using System.Collections.Generic;
 using System.IO;
 using HarmonyLib;
+using ProjectRimFactory.Skins.Layout;
 using UnityEngine;
 using Verse;
 using Waylith.Graphics.Textures;
@@ -23,20 +23,8 @@ internal static class SkinTextures
     internal static bool Replaced(Texture2D texture) => OutsideAtlas.Contains(texture);
 
     // Returns the reason if the picture cannot be used.
-    internal static string Problem(Texture2D texture, string file)
-    {
-        if (SourceOf(texture) == null) return "the original file cannot be found, so it could not be restored";
-        Span<byte> header = stackalloc byte[24];
-        using var stream = File.OpenRead(file);
-        if (stream.ReadAtLeast(header, 24, false) < 24 || header[1] != 'P' || header[2] != 'N' || header[3] != 'G')
-            return "it is not a PNG file";
-        int width = BinaryPrimitives.ReadInt32BigEndian(header[16..]), height = BinaryPrimitives.ReadInt32BigEndian(header[20..]);
-        using var original = File.OpenRead(SourceOf(texture));
-        if (original.ReadAtLeast(header, 24, false) < 24) return "the original file cannot be read";
-        long w = BinaryPrimitives.ReadInt32BigEndian(header[16..]), h = BinaryPrimitives.ReadInt32BigEndian(header[20..]);
-        return Math.Abs(width * h - height * w) > Math.Max(width * h, height * w) / 100
-            ? $"its size {width}x{height} has other proportions than the original {w}x{h}" : null;
-    }
+    internal static string Problem(Texture2D texture, string file) => SourceOf(texture) is { } original
+        ? PngSize.Problem(file, PngSize.Of(original)) : "the original file cannot be found, so it could not be restored";
 
     internal static void Replace(Texture2D texture, string file)
     {
