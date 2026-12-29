@@ -60,6 +60,8 @@ A pack is a separate mod with a `SkinPackDef` and this folder:
 ```text
 Skin/Machines/<look>/<picture>.png
 Skin/Machines/<look>/<ShaderDef>.frag.glsl
+Skin/Machines/<look>/Machine.xml
+Skin/Fonts/<font>.rfefont
 ```
 
 The game does not load `Skin` itself, so a pack takes no video memory until the player selects it. [SkinManager](../../../Core/Graphics/Code/Skins/SkinManager.cs) applies the choice from the mod settings. The change is visible at once, also on a running map.
@@ -68,7 +70,8 @@ The game does not load `Skin` itself, so a pack takes no video memory until the 
 - **Atlases.** The game copies small building pictures into an atlas at startup. Packs are applied after that, and a replaced picture is drawn from its own texture.
 - **Shaders.** [SkinShaders](../../../Core/Graphics/Code/Skins/SkinShaders.cs) gives the engine another fragment file and requests a shader reload. The vertex stage holds the motion and cannot change.
 - **Errors.** The sides of a machine change only together. A picture must keep its proportions, and a shader must compile and match the vertex stage. A file that fails keeps the original, and the log names the pack and the file.
-
+- **Layers.** `Machine.xml` adds pictures and texts and hides parts of the machine. [SkinLayers](../../../Core/Graphics/Code/Skins/SkinLayers.cs) sets the uniforms once, and one shader computes the bars, digits and motions from the job and the clock. [LayerProperties](../../../Core/Graphics/Code/Skins/Layout/LayerProperties.cs) is the only description of the format, and a test compares it with the [guide for authors](../../../RetexturePacks/Guide.md).
+- **Wagon pictures.** A pack that hides `model` shows the wagon as a flat picture. `RFE_WagonPicture` finds its sides in a second picture with heights. The model stays in the window of the wagon.
 - **New packs.** [PackMaker](../../../Core/Graphics/Code/Skins/PackMaker.cs) writes the mod folder. The original pictures go to a folder beside the saves, because Steam uploads everything in a mod and the license does not allow unchanged copies.
 - **Published packs.** The game reads [the catalog](../../../RetexturePacks/README.md) from the `main` branch when the player opens it. A new pack needs no release of the mod.
 

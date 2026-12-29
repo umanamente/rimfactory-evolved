@@ -132,6 +132,25 @@ public class MachineLayoutTests
         Assert.All(LayerProperties.Values, v => Assert.Matches("^[a-z]+$", v.Name));
     }
 
+    [Fact]
+    public void TheGuideDescribesTheFormat()
+    {
+        string guide = File.ReadAllText(Path.Combine(TestPaths.SourceRoot, "RetexturePacks/Guide.md"));
+        foreach (var p in LayerProperties.All)
+        {
+            string layers = p.Kinds == LayerKind.Any ? "picture, text" : p.Kinds.ToString().ToLowerInvariant();
+            Assert.Contains($"| `{p.Name}` | {layers} | {(p.Default == "" ? "" : $"`{p.Default}`")} | {p.Help} |", guide);
+        }
+        foreach (var v in LayerProperties.Values) Assert.Contains($"| `{{{v.Name}}}` | {v.Help} |", guide);
+        foreach (string state in LayerProperties.States) Assert.Contains($"`{state}`", guide);
+        Assert.Contains($"Up to {MachineLayout.MaxLayers} layers", guide);
+        var looks = Directory.EnumerateFiles(Path.Combine(TestPaths.SourceRoot, "Modules"), "MachineLooks_*.xml", SearchOption.AllDirectories);
+        foreach (string part in looks.SelectMany(f => XDocument.Load(f).Descendants("parts").Elements("li")).Select(e => e.Value).Distinct())
+            Assert.Contains($"| `{part}` |", guide);
+        var example = Regex.Match(guide, "<Machine>.*?</Machine>", RegexOptions.Singleline).Value;
+        Assert.Empty(new MachineLayout(example, ["animation"], Values).Problems);
+    }
+
     [Theory]
     [InlineData("Rubik", true)]
     [InlineData("Oswald", true)]

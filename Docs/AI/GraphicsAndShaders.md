@@ -33,6 +33,8 @@ Players can replace the pictures and shaders of a machine with a retexture pack.
 - Add each new machine picture and shader to one look. A unit test fails if one is missing. Buttons, window icons and items are not part of a look and are listed in that test.
 - A look, picture or shader name is the name of a folder or file in published packs. Do not rename it. If you must, tell the owner that packs will lose it.
 - Keep the proportions of a picture and the inputs of its fragment shader. Packs are drawn for them.
+- `<parts>` of a look lists what a pack can hide. The code that draws a part asks `SkinLayers.Of(def)?.Hides("part")`. Describe a new part, property or value in `RetexturePacks/Guide.md`. A unit test compares them.
+- Published packs use the format of `Machine.xml`. Only add to it. Do not change the name, meaning or default of a property or value.
 - The pack writes its pixels into the texture that the game already loaded. Do not copy the pixels of a machine picture into another texture, because the copy would keep the original look.
 
 [How replacement works](../maintainers/Rendering/README.md#retexture-packs).
