@@ -6,6 +6,7 @@
     player_notes.py --again            forgets the saved text and writes a new one
     player_notes.py --drafts           lets models write drafts to compare. The text of the release stays
     player_notes.py --take             makes the draft of a model the text of the release, costs nothing
+    player_notes.py --drafts --take    lets one model write a draft and makes it the text of the release
     player_notes.py --check            finds mistakes in the saved text of the next version, costs nothing
     player_notes.py --status           what is missing or out of date, as JSON, costs nothing
     player_notes.py --dry-run          shows what would be sent, costs nothing
@@ -623,6 +624,16 @@ def take(folder, start, end, profile):
     folder.save_commits(start, origin["commit"], Changes(start, origin["commit"]).commits, [signature("written", origin | {"profile": profile})])
 
 
+def take_new(folder, start, end, done, warn):
+    """Uses the draft that this run wrote. The choice between several drafts stays with a person."""
+    if len(done) > 1:
+        return warn('Several drafts were written, so none of them is used. Choose one with the task "Use the draft of this model"')
+    (profile, result), = done.items()
+    if result != "failed":
+        take(folder, start, end, profile)
+        print(f"The text for {folder.version} is now the draft of {profile}")
+
+
 def behind(known, new):
     """Counts the commits that a text lacks, with a link to them."""
     return f"[{len(new)} commit{'s' if len(new) > 1 else ''} behind]({PAGE}/{f'commit/{new[0]}' if len(new) == 1 else f'compare/{known}...develop'})"
@@ -738,7 +749,7 @@ def main():
     if old := folder.rename_draft(release.versions()):
         print(f"The next version is now {version}, not {old}")
     try:
-        if args.take:
+        if args.take and not args.drafts:
             take(folder, start, end, names[0])
             return print(f"The text for {version} is now the draft of {names[0]}")
         if args.drafts:
@@ -751,6 +762,8 @@ def main():
 
             done = write_drafts(folder, start, end, names if args.use == "all" else names[:1], write_draft, args.again)
             print("\n".join(f"The draft of {profile}: {result}" for profile, result in done.items()))
+            if args.take:
+                take_new(folder, start, end, done, warn)
             note_backends.summary(compared(folder, start, end, done, reports))
             return sys.exit("No drafts") if set(done.values()) == {"failed"} else None
     except ValueError as error:
