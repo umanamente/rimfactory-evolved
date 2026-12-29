@@ -32,7 +32,8 @@ public sealed class SectionLayer_Drills : SectionLayer_Things
     {
         if (thing is not (Building_DeepQuarry or Building_Miner)) return;
         var display = thing.TryGetComp<CompDrillDisplay>();
-        if (display == null) return;
+        // A pack can leave the drill as a still picture.
+        if (display == null || Skins.SkinLayers.Of(thing.def)?.Hides("animation") == true) return;
         batches ??= new Batch[(int)DrillModel.Plasma + 1];
         var batch = batches[(int)display.Model] ??= new Batch(DrillArt.For(display.Model));
         batch.Instances.Add(display.Instance());

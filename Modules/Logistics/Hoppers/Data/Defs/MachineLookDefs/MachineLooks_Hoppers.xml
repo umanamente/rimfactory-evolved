@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MagneticHopper</defName>
+    <group>Logistics</group>
+    <machines>
+      <li>PRF_SmartHopper</li>
+    </machines>
+    <textures>
+      <li>Storage/MagneticHopperIcon</li>
+      <li>Storage/vacuum_east</li>
+      <li>Storage/vacuum_north</li>
+      <li>Storage/vacuum_south</li>
+      <li>Storage/vacuum_west</li>
+    </textures>
+    <shaders>
+      <li>RFE_MagneticHopper</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

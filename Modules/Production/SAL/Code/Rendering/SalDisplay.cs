@@ -1,4 +1,5 @@
 using ProjectRimFactory.Common;
+using ProjectRimFactory.Skins;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -82,7 +83,12 @@ public partial class Building_AutoMachineTool
         base.Print(layer);
         if (layer is not SectionLayer_ThingsGeneral || !Spawned) return;
         bool broken = this.IsBrokenDown();
-        if (!broken && !MotorPowered) return;
+        var skin = SkinLayers.Of(def);
+        if (!broken && !MotorPowered)
+        {
+            skin?.Print(layer, this, "off");
+            return;
+        }
         var glyph = broken ? SalGlyph.Broken : DisplayGlyph();
         screenMaterial ??= MaterialPool.MatFrom(ContentFinder<Texture2D>.Get("SAL3/Series/Symbols"),
             DefDatabase<ShaderTypeDef>.GetNamed("RFE_SalDisplay").Shader, Color.white);
@@ -97,6 +103,12 @@ public partial class Building_AutoMachineTool
         float work = meter && TotalWorkAmount > 0 ? TotalWorkAmount : 1f;
         float rate = meter ? WorkAmountPerTick : 1f;
         float origin = paused ? pausedWorkTicks : meter ? Find.TickManager.TicksGame - ElapsedWorkTicks : 0;
+        if (skin != null)
+        {
+            skin.Print(layer, this, broken ? "broken" : meter && !paused ? "working" : glyph == SalGlyph.Idle ? "idle" : "problem",
+                work, meter ? rate : 0, origin, paused, (salTarget as SAL_TargetWorktable)?.ActiveProduct?.uiIcon);
+            if (skin.Hides("screen")) return;
+        }
         ScreenCorners[0] = new(-work, -rate);
         ScreenCorners[1] = new(-work, rate);
         ScreenCorners[2] = new(work, rate);

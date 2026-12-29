@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>StoneWorks</defName>
+    <group>Industry</group>
+    <machines>
+      <li>PRF_StoneWorks</li>
+    </machines>
+    <textures>
+      <li>Industry/Machines/MasonIcon</li>
+      <li>Industry/StoneCutter</li>
+      <li>Industry/Machines/whole</li>
+      <li>Industry/Machines/first</li>
+      <li>Industry/Machines/core</li>
+      <li>Industry/Machines/halfL</li>
+      <li>Industry/Machines/nw</li>
+      <li>Industry/Machines/chipL</li>
+      <li>Industry/Machines/chipR</li>
+      <li>Industry/Machines/cap</li>
+      <li>Industry/Machines/sole</li>
+      <li>Industry/Machines/Blade</li>
+      <li>Industry/Machines/Press</li>
+      <li>Industry/Machines/Blocks</li>
+    </textures>
+    <shaders>
+      <li>RFE_Stone</li>
+    </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

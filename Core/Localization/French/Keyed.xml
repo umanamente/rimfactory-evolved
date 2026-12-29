@@ -532,4 +532,60 @@
   <RFE_Report_SendAnswer>Envoyer la réponse</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Merci ! Votre réponse a été envoyée.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>La réponse n’a pas pu être envoyée. Réessayez plus tard.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Apparence des machines</RFE.Looks.Title>
+  <RFE.Looks.All>Toutes les machines</RFE.Looks.All>
+  <RFE.Looks.Default>Comme toutes les machines</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} et {1} de plus</RFE.Looks.Several>
+  <RFE.Looks.Shared>Pièces communes : {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (inactif)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Certains fichiers de ce pack contiennent des erreurs, l’apparence d’origine est donc utilisée à leur place. Le journal du jeu indique les fichiers.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Aucun pack de textures n’est actif. Ajoutez un pack à la liste des mods pour choisir ici l’apparence de chaque machine.</RFE.Looks.None>
+  <RFE.Looks.Choose>Choisir une apparence</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>Pour toutes les machines sans choix propre</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Origine</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>Utiliser partout (choix séparés : {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>{0} machines sur {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Aucune machine ne porte ce nom.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Aucun pack actif ne modifie cette machine.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Production</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Industrie</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Minage</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logistique</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Stockage</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Énergie</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Agriculture</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Nourriture</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Éclairage et recherche</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Trouver des packs</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Trouver des packs de textures</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Créer un pack</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Créer un pack de textures</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>Chargement de la liste des packs…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>La liste des packs n’a pas pu être chargée. Vérifiez votre connexion internet et rouvrez cette fenêtre.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>La liste ne contient encore aucun pack.</RFE.Looks.Empty>
+  <RFE.Looks.By>par {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} machines</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Installé</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Abonné, Steam télécharge le pack</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Installer depuis Steam</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Ouvrir la page</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Ajouter votre pack à la liste</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Quand Steam a téléchargé le pack, activez-le dans la liste des mods et redémarrez le jeu.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Nom du pack</RFE.Looks.PackName>
+  <RFE.Looks.Author>Auteur</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Machines à redessiner : {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Tout sélectionner</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Tout désélectionner</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Saisissez un nom et un auteur, et sélectionnez au moins une machine.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Le jeu crée un dossier de mod avec tout, sauf vos images.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Ce dossier existe déjà : {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Le pack n’a pas pu être créé. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Le pack {0} est prêt pour vos images.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Dessinez sur les modèles et enregistrez chaque image dans le dossier de sa machine, dans le pack. Gardez le nom du fichier. Vous pouvez omettre n’importe quelle machine.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Activez le pack dans la liste des mods et redémarrez le jeu.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Choisissez votre pack dans la fenêtre d’apparence des machines. Tant qu’elle est ouverte, chaque image enregistrée apparaît sur la carte.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Ouvrir le dossier du pack</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Ouvrir les modèles</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Les modèles sont les images d’origine. Ils restent hors du pack, car la licence ne permet pas de les publier sans modification.</RFE.Looks.SamplesNote>
 </LanguageData>

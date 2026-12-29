@@ -16,7 +16,7 @@ using Verse.Sound;
 
 namespace ProjectRimFactory.SAL3.Things.Assemblers
 {
-    public abstract class Building_ProgrammableAssembler : Building_DynamicBillGiver, IPowerSupplyMachineHolder, IAssemblerQueue
+    public abstract partial class Building_ProgrammableAssembler : Building_DynamicBillGiver, IPowerSupplyMachineHolder, IAssemblerQueue
     {
         protected internal class BillReport : IExposable
         {

@@ -589,4 +589,60 @@
   <RFE_Report_SendAnswer>답변 보내기</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>감사합니다! 답변을 보냈습니다.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>답변을 보내지 못했습니다. 나중에 다시 시도해 주세요.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>기계 외형</RFE.Looks.Title>
+  <RFE.Looks.All>모든 기계</RFE.Looks.All>
+  <RFE.Looks.Default>모든 기계와 동일</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} 외 {1}개</RFE.Looks.Several>
+  <RFE.Looks.Shared>공용 부품: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (비활성)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>이 팩의 일부 파일에 오류가 있어 원래 외형을 대신 사용합니다. 해당 파일은 게임 로그에 표시됩니다.</RFE.Looks.Faulty>
+  <RFE.Looks.None>활성화된 텍스처 팩이 없습니다. 모드 목록에 팩을 추가하면 여기에서 각 기계의 외형을 선택할 수 있습니다.</RFE.Looks.None>
+  <RFE.Looks.Choose>외형 선택</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>따로 선택하지 않은 모든 기계에 적용</RFE.Looks.AllNote>
+  <RFE.Looks.Original>원래 외형</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>모두 이 외형 사용 (개별 선택: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>기계 {1}개 중 {0}개</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>이 이름의 기계가 없습니다.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>이 기계를 바꾸는 활성 팩이 없습니다.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>생산</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>산업</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>채굴</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>물류</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>저장</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>전력</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>농업</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>음식</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>드론</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>조명 및 연구</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>팩 찾기</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>텍스처 팩 찾기</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>팩 만들기</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>텍스처 팩 만들기</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>팩 목록을 불러오는 중…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>팩 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 이 창을 다시 여세요.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>아직 목록에 팩이 없습니다.</RFE.Looks.Empty>
+  <RFE.Looks.By>제작자: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>기계 {0}개</RFE.Looks.Machines>
+  <RFE.Looks.Installed>설치됨</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>구독함, Steam에서 다운로드 중</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Steam에서 설치</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>페이지 열기</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>내 팩을 목록에 추가</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Steam에서 팩을 다운로드하면 모드 목록에서 활성화하고 게임을 다시 시작하세요.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>팩 이름</RFE.Looks.PackName>
+  <RFE.Looks.Author>제작자</RFE.Looks.Author>
+  <RFE.Looks.Redraw>다시 그릴 기계: {0}개</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>모두 선택</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>선택 해제</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>이름과 제작자를 입력하고 기계를 하나 이상 선택하세요.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>게임이 그림을 제외한 모든 것이 들어 있는 모드 폴더를 만듭니다.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>이 폴더가 이미 있습니다: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>팩을 만들지 못했습니다. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>{0} 팩에 그림을 넣을 준비가 되었습니다.</RFE.Looks.Done>
+  <RFE.Looks.Step1>샘플 위에 그림을 그리고 각 그림을 팩 안의 해당 기계 폴더에 저장하세요. 파일 이름은 그대로 두세요. 어떤 기계든 빼도 됩니다.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>모드 목록에서 팩을 활성화하고 게임을 다시 시작하세요.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>기계 외형 창에서 팩을 선택하세요. 창이 열려 있는 동안 저장한 그림이 지도에 나타납니다.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>팩 폴더 열기</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>샘플 열기</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>샘플은 원본 그림입니다. 라이선스에 따라 수정하지 않은 원본은 배포할 수 없으므로 팩 밖에 보관됩니다.</RFE.Looks.SamplesNote>
 </LanguageData>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CultivatorI</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_DroneCultivator_I</li>
+    </machines>
+    <textures>
+      <li>Farm/Cultivator</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CultivatorII</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_DroneCultivator_II</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorII</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CultivatorIISun</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_DroneCultivator_II_sun</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorWithSunLamp</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CultivatorIII</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_DroneCultivator_III</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorIII</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>NanoCultivator</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_OldTypeCultivator_I</li>
+    </machines>
+    <textures>
+      <li>Farm/Cultivator2</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>NanoCultivatorSun</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_OldTypeCultivator_Sun</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorB18</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>NanoCultivatorXL</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_OldTypeCultivator_Xl</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorXL</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SprinklerI</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Sprinkler_I</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorTools_Sprinkler</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SprinklerII</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Sprinkler_II</li>
+    </machines>
+    <textures>
+      <li>Farm/CultivatorTools_SprinklerSpacer</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

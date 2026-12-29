@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Butcher</defName>
+    <group>Food</group>
+    <machines>
+      <li>PRF_MeatGrinder</li>
+    </machines>
+    <textures>
+      <li>SAL3/smart_butcher</li>
+      <li>SAL3/smart_butcher_working</li>
+    </textures>
+    <shaders>
+      <li>RFE_Grinder</li>
+    </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Prepper</defName>
+    <group>Food</group>
+    <machines>
+      <li>PRF_SelfPrepper</li>
+    </machines>
+    <textures>
+      <li>SAL3/smart_prepper</li>
+      <li>SAL3/smart_prepper_working</li>
+    </textures>
+    <shaders>
+      <li>RFE_Prepper</li>
+    </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

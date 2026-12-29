@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Courier</defName>
+    <group>Logistics</group>
+    <machines>
+      <li>RFE_WagonCourier</li>
+    </machines>
+    <textures>
+      <li>Wagons/Courier</li>
+      <li>Wagons/CourierHeight</li>
+      <li>Wagons/CourierIcon</li>
+    </textures>
+    <parts>
+      <li>model</li>
+    </parts>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Caravan</defName>
+    <group>Logistics</group>
+    <machines>
+      <li>RFE_WagonCaravan</li>
+    </machines>
+    <textures>
+      <li>Wagons/Caravan</li>
+      <li>Wagons/CaravanHeight</li>
+      <li>Wagons/CaravanIcon</li>
+    </textures>
+    <parts>
+      <li>model</li>
+    </parts>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Platform</defName>
+    <group>Logistics</group>
+    <machines>
+      <li>RFE_WagonPlatform</li>
+    </machines>
+    <textures>
+      <li>Wagons/Platform</li>
+      <li>Wagons/PlatformHeight</li>
+      <li>Wagons/PlatformIcon</li>
+    </textures>
+    <parts>
+      <li>model</li>
+    </parts>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Service</defName>
+    <group>Logistics</group>
+    <machines>
+      <li>RFE_WagonService</li>
+    </machines>
+    <textures>
+      <li>Wagons/Service</li>
+      <li>Wagons/ServiceIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>WagonParts</defName>
+    <group>Logistics</group>
+    <shared>true</shared>
+    <machines>
+      <li>RFE_WagonCourier</li>
+      <li>RFE_WagonCaravan</li>
+      <li>RFE_WagonPlatform</li>
+      <li>RFE_WagonService</li>
+    </machines>
+    <shaders>
+      <li>RFE_Wagon</li>
+      <li>RFE_WagonCharge</li>
+      <li>RFE_WagonPicture</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

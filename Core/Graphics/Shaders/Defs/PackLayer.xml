@@ -1,0 +1,17 @@
+<Defs>
+  <ShaderDef>
+    <defName>RFE_PackLayer</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_PackLayer.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_PackLayer.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <!-- SkinLayers gives each layer its own queue from here on. -->
+      <renderQueue>3151</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_PackLayer</defName>
+    <shaderPath>Map/RFE_PackLayer</shaderPath>
+  </ShaderTypeDef>
+</Defs>

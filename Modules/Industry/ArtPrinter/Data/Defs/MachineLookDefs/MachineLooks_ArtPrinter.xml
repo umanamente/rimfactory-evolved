@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>ArtPrinter</defName>
+    <group>Industry</group>
+    <machines>
+      <li>PRF_MrTsArtMachine</li>
+    </machines>
+    <textures>
+      <li>Industry/ArtPrinter</li>
+      <li>Industry/Machines/PrinterIcon</li>
+      <li>Industry/Machines/Head</li>
+      <li>Industry/Machines/HeadOff</li>
+      <li>Industry/Machines/HeadSoft</li>
+      <li>Industry/Machines/Rail</li>
+      <li>Industry/Machines/RailSoft</li>
+      <li>Industry/Machines/Glass</li>
+      <li>Industry/Machines/Glow</li>
+      <li>Industry/Machines/Haze</li>
+    </textures>
+    <shaders>
+      <li>RFE_Carriage</li>
+    </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

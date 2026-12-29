@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Milker</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Milker</li>
+    </machines>
+    <textures>
+      <li>Farm/Milker</li>
+      <li>Farm/MilkerIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Shearer</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Shearer</li>
+    </machines>
+    <textures>
+      <li>Farm/Shearer</li>
+      <li>Farm/ShearerIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Harvester</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_GenericAnimalHarvester</li>
+    </machines>
+    <textures>
+      <li>Farm/Harvester</li>
+      <li>Farm/HarvesterIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>HarvesterII</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_GenericAnimalHarvester_II</li>
+    </machines>
+    <textures>
+      <li>Farm/HarvesterT3</li>
+      <li>Farm/HarvesterT3Icon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>HarvesterParts</defName>
+    <group>Agriculture</group>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_Milker</li>
+      <li>PRF_Shearer</li>
+      <li>PRF_GenericAnimalHarvester</li>
+      <li>PRF_GenericAnimalHarvester_II</li>
+    </machines>
+    <textures>
+      <li>Farm/Feed</li>
+      <li>Farm/MilkingCup</li>
+      <li>Farm/ShearingTools</li>
+    </textures>
+    <shaders>
+      <li>RFE_Milking</li>
+      <li>RFE_Shearing</li>
+      <li>RFE_HarvesterLights</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

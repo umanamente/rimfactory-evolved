@@ -534,4 +534,60 @@
   <RFE_Report_SendAnswer>Отправить ответ</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Спасибо! Ваш ответ отправлен.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Ответ отправить не удалось. Попробуйте позже.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Внешний вид машин</RFE.Looks.Title>
+  <RFE.Looks.All>Все машины</RFE.Looks.All>
+  <RFE.Looks.Default>Как у всех машин</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} и ещё {1}</RFE.Looks.Several>
+  <RFE.Looks.Shared>Общие детали: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (не подключён)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>В некоторых файлах этого набора есть ошибки, вместо них используется исходный вид. Файлы названы в журнале игры.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Нет подключённых наборов текстур. Добавьте набор в список модов, и здесь можно будет выбрать вид каждой машины.</RFE.Looks.None>
+  <RFE.Looks.Choose>Выберите вид</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>Для всех машин без отдельного выбора</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Исходный вид</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>Этот вид для всех (отдельно выбрано: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>Машин: {0} из {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Машин с таким названием нет.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Ни один подключённый набор не меняет эту машину.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Производство</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Промышленность</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Добыча</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Логистика</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Склады</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Энергия</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Сельское хозяйство</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Еда</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Дроны</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Освещение и исследования</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Найти наборы</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Поиск наборов текстур</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Создать набор</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Создание набора текстур</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>Загружается список наборов…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>Не удалось загрузить список наборов. Проверьте подключение к интернету и откройте это окно снова.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>В списке пока нет ни одного набора.</RFE.Looks.Empty>
+  <RFE.Looks.By>Автор: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>Машин: {0}</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Установлен</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Подписка оформлена, Steam загружает набор</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Установить из Steam</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Открыть страницу</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Добавить свой набор в список</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Когда Steam загрузит набор, включите его в списке модов и перезапустите игру.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Название набора</RFE.Looks.PackName>
+  <RFE.Looks.Author>Автор</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Машины, которые вы хотите перерисовать: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Выбрать все</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Снять выбор</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Введите название и автора и выберите хотя бы одну машину.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Игра создаст папку мода, в которой будет всё, кроме ваших картинок.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Эта папка уже существует: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Не удалось создать набор. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Набор {0} готов, осталось добавить картинки.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Рисуйте поверх образцов и сохраняйте каждую картинку в папку её машины в наборе. Имя файла не меняйте. Любую машину можно пропустить.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Включите набор в списке модов и перезапустите игру.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Выберите свой набор в окне внешнего вида машин. Пока это окно открыто, каждая сохранённая картинка появляется на карте.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Открыть папку набора</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Открыть образцы</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Образцы это исходные картинки. Они лежат отдельно от набора, потому что лицензия не разрешает публиковать их без изменений.</RFE.Looks.SamplesNote>
 </LanguageData>

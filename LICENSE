@@ -16,6 +16,8 @@ that is made available to anyone else.
 "Update" means a commit to the default branch of the official repository,
 or an official release, that changes files used by the mod in the game.
 Changes to documentation alone are not an Update.
+"Retexture Pack" means a separate mod that changes only the look of the
+official mod and requires the official mod to work.
 
 2. WHAT YOU MAY DO
 
@@ -28,7 +30,33 @@ Free of charge, you may:
     official repository;
 (f) publish add-ons, compatibility patches and translations that require
     the official mod and contain no Project code or Artwork. Translations
-    may include translated Project text.
+    may include translated Project text;
+(g) change Project textures and shaders and publish the changed versions
+    in a Retexture Pack that meets the conditions of section 2.1.
+
+2.1 RETEXTURE PACKS
+
+A Retexture Pack must:
+(a) contain no unchanged copies of Project textures or shaders. A
+    different size, file format or file name alone is not a change;
+(b) not contain the Project logo;
+(c) be free of charge;
+(d) state that it is an unofficial add-on for RimFactory Evolved and link
+    to the official mod.
+
+Except as sections 2 and 4 allow, you may not use changed Project textures
+or shaders outside a Retexture Pack.
+
+A Retexture Pack is not a Fork, and section 6 does not apply to it. You
+keep your rights in what you add. Project material that remains in a
+changed file stays under this license.
+
+If you publish a Retexture Pack, the Owner may list it in a catalog of
+packs in the official repository, on the Project website and in the mod,
+free of charge. For the catalog, the Owner may copy, resize and show the
+name, description, author name and pictures of the pack, including
+screenshots made with it. The Owner will name the author, link to the
+page of the pack, and remove the pack from the catalog if the author asks.
 
 3. WHAT YOU MAY NOT DO
 

@@ -93,6 +93,10 @@ namespace ProjectRimFactory.Common
                 Find.WindowStack.Add(new SignalMatrixWindow());
             list.Gap();
 
+            if (list.ButtonText("RFE.Looks.Title".Translate()))
+                Find.WindowStack.Add(new Skins.SkinWindow());
+            list.Gap();
+
             rect = list.GetRect(20);
             if (Mouse.IsOver(rect))
             {
@@ -150,6 +154,9 @@ namespace ProjectRimFactory.Common
         internal static bool CountBeltCargo = true;
         internal static bool CountArchive = true;
 
+        // Machine key and the package ID of its pack. SkinManager reads it.
+        internal static Dictionary<string, string> MachineLooks = new();
+
         public override void ExposeData()
         {
             base.ExposeData();
@@ -164,6 +171,8 @@ namespace ProjectRimFactory.Common
             Scribe_Values.Look(ref PRF_PlaceConveyorCable, "PRF_PlaceConveyorCable", true);
             Scribe_Values.Look(ref CountBeltCargo, "RFE_CountBeltCargo", true);
             Scribe_Values.Look(ref CountArchive, "RFE_CountArchive", true);
+            Scribe_Collections.Look(ref MachineLooks, "RFE_MachineLooks", LookMode.Value, LookMode.Value);
+            MachineLooks ??= new();
             PRF_LiteMode_last = PRF_LiteMode;
         }
 

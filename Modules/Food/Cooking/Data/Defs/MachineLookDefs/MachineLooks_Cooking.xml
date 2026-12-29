@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CookerI</defName>
+    <group>Food</group>
+    <machines>
+      <li>PRF_SelfCookerI</li>
+    </machines>
+    <textures>
+      <li>SAL3/cooker1</li>
+    </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CookerII</defName>
+    <group>Food</group>
+    <machines>
+      <li>PRF_SelfCookerII</li>
+    </machines>
+    <textures>
+      <li>SAL3/cooker2</li>
+    </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CookerIII</defName>
+    <group>Food</group>
+    <machines>
+      <li>PRF_SelfCookerIII</li>
+    </machines>
+    <textures>
+      <li>SAL3/SpacerCooker</li>
+    </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>CookerParts</defName>
+    <group>Food</group>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_SelfCookerI</li>
+      <li>PRF_SelfCookerII</li>
+      <li>PRF_SelfCookerIII</li>
+    </machines>
+    <shaders>
+      <li>RFE_CookerHeat</li>
+      <li>RFE_CookerScreen</li>
+      <li>RFE_CookerSteam</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -7,4 +7,5 @@
 Docs/ReleaseNotes/*/translations/* linguist-generated
 *.png binary
 *.PNG binary
+*.rfefont binary
 *.dll binary
