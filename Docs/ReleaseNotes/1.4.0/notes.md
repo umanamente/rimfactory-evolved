@@ -20,7 +20,7 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 
 - **Published packs** appear under "Find packs", where you can install them from Steam. The mod brings no pack of its own, and the list is still empty.
 
-  > `PackCatalog` reads `RetexturePacks/catalog.json` from GitHub, only after the player opens the window. To add a pack, open a pull request with an entry and a picture. 2fe756d
+  > The list is `RetexturePacks/catalog.json` in the mod, and the game loads nothing from the internet for it. To add a pack from the Steam Workshop, open a pull request with an entry and a picture. It appears with the next update of the mod. 2fe756d
 
 - **Packs** can also add moving pictures, bars and texts to batteries and machines with bills, for example the progress of a job.
 

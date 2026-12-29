@@ -58,26 +58,24 @@ public class RetexturePackTests
         string[] bad =
         [
             """{"name":"No link","machines":3,"picture":"a.png"}""",
-            """{"name":"Script","machines":3,"picture":"a.png","page":"javascript:alert(1)"}""",
             """{"name":"Path","machines":3,"picture":"../a.png","steam":"12"}""",
             """{"name":"Number","machines":"three","picture":"a.png","steam":"12"}""",
             """{"name":"Steam","machines":3,"picture":"a.png","steam":"twelve"}"""
         ];
-        var packs = PackCatalog.Parse($$"""{"format":1,"packs":[{{string.Join(",", bad.Append(good))}}]}""");
+        var packs = PackCatalog.Parse($$"""{"packs":[{{string.Join(",", bad.Append(good))}}]}""");
         Assert.Equal("bIce/b", Assert.Single(packs).Name);
-        Assert.Throws<NotSupportedException>(() => PackCatalog.Parse("""{"format":2,"packs":[]}"""));
     }
 
     [Fact]
     public void PublishedCatalogIsValid()
     {
-        string folder = Path.Combine(TestPaths.SourceRoot, "RetexturePacks"), json = File.ReadAllText(Path.Combine(folder, "catalog.json"));
-        var packs = PackCatalog.Parse(json);
+        string json = File.ReadAllText(Path.Combine(TestPaths.SourceRoot, "RetexturePacks", "catalog.json"));
+        var packs = PackCatalog.Load(TestPaths.SourceRoot);
         Assert.Equal(JsonDocument.Parse(json).RootElement.GetProperty("packs").GetArrayLength(), packs.Count);
         Assert.All(packs, p =>
         {
             Assert.Matches(PackageId, p.PackageId);
-            Assert.InRange(new FileInfo(Path.Combine(folder, p.Picture)).Length, 1, 300 * 1024);
+            Assert.InRange(PackCatalog.Picture(TestPaths.SourceRoot, p).Length, 1, 300 * 1024);
         });
     }
 }

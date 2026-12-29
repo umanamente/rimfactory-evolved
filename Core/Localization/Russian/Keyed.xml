@@ -563,8 +563,6 @@
   <RFE.Looks.FindTitle>Поиск наборов текстур</RFE.Looks.FindTitle>
   <RFE.Looks.Create>Создать набор</RFE.Looks.Create>
   <RFE.Looks.CreateTitle>Создание набора текстур</RFE.Looks.CreateTitle>
-  <RFE.Looks.Loading>Загружается список наборов…</RFE.Looks.Loading>
-  <RFE.Looks.LoadFailed>Не удалось загрузить список наборов. Проверьте подключение к интернету и откройте это окно снова.</RFE.Looks.LoadFailed>
   <RFE.Looks.Empty>В списке пока нет ни одного набора.</RFE.Looks.Empty>
   <RFE.Looks.By>Автор: {0}</RFE.Looks.By>
   <RFE.Looks.Machines>Машин: {0}</RFE.Looks.Machines>

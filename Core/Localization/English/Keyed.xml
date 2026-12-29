@@ -1642,12 +1642,6 @@
   <!-- Translators: Title of that form.
        Reference: NewPackWindow.cs. -->
   <RFE.Looks.CreateTitle>Create a retexture pack</RFE.Looks.CreateTitle>
-  <!-- Translators: While the list is downloaded.
-       Reference: FindPacksWindow.cs. -->
-  <RFE.Looks.Loading>Loading the list of packs…</RFE.Looks.Loading>
-  <!-- Translators: When the download fails.
-       Reference: FindPacksWindow.cs. -->
-  <RFE.Looks.LoadFailed>The list of packs could not be loaded. Check your internet connection and open this window again.</RFE.Looks.LoadFailed>
   <!-- Translators: When the list has no packs yet.
        Reference: FindPacksWindow.cs. -->
   <RFE.Looks.Empty>No pack has been added to the list yet.</RFE.Looks.Empty>

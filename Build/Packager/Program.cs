@@ -443,6 +443,8 @@ sealed partial class ProjectLayout(string root)
         foreach (var file in new[] { "LICENSE", "CREDITS.md", "THIRD_PARTY_NOTICES.md" })
             Add(file, At(file));
         foreach (var file in Files(At("LICENSES"))) Add(Relative(root, file), file);
+        // The list of published retexture packs and their pictures. The guides are for authors.
+        foreach (var file in Files(At("RetexturePacks")).Where(f => Path.GetExtension(f) != ".md")) Add(Relative(root, file), file);
         Add("Assemblies/ProjectRimFactory.dll", Path.GetFullPath(main));
         Add("Conflict/Assemblies/RimFactoryEvolved.Conflict.dll", Path.GetFullPath(conflict));
         var template = Read(At("Build/Package/LoadFolders.template.xml"));
