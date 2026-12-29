@@ -157,7 +157,9 @@ A pack can replace the fragment stage of a shader. The samples contain the origi
 
 ## Find out why a file is not used
 
-Open **Machine looks** and select the machine. While this window is open, a saved file appears on the map within a second. If a file has an error, the game keeps the original and writes the reason to the log, for example:
+The [Pack Studio](https://github.com/umanamente/rfe-pack-studio) shows your machines at work without the game and explains mistakes at once. Download it and drop the folder of your pack on `Start.cmd`. It does not show drills, belts, storage units and wagons yet.
+
+In the game, open **Machine looks** and select the machine. While this window is open, a saved file appears on the map within a second. If a file has an error, the game keeps the original and writes the reason to the log, for example:
 
 ```text
 [RimFactory] Pack "My pack", Recycler: Machine.xml, line 6: <area> needs 4 numbers: left top width height
