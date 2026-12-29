@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>ResearchTerminal</defName>
+    <group>Infrastructure</group>
     <machines>
       <li>PRF_ResearchTerminal</li>
     </machines>

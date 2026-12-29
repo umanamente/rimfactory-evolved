@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>DroneStation</defName>
+    <group>Drones</group>
     <machines>
       <li>PRF_MiniDroneColumn</li>
     </machines>
@@ -17,6 +18,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>MiniHelper</defName>
+    <group>Drones</group>
     <machines>
       <li>PRF_MiniHelper</li>
     </machines>
@@ -27,6 +29,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>MiniHelperAtomic</defName>
+    <group>Drones</group>
     <machines>
       <li>PRF_MiniHelperAtomic</li>
     </machines>
@@ -37,6 +40,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>MiniHelperFishing</defName>
+    <group>Drones</group>
     <machines>
       <li>PRF_MiniHelperFishing</li>
     </machines>
@@ -47,6 +51,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>MiniHelperParts</defName>
+    <group>Drones</group>
     <shared>true</shared>
     <machines>
       <li>PRF_MiniHelper</li>
@@ -60,6 +65,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Drone</defName>
+    <group>Drones</group>
     <machines>
       <li>PRFDrone</li>
     </machines>

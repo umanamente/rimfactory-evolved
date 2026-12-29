@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>ArtPrinter</defName>
+    <group>Industry</group>
     <machines>
       <li>PRF_MrTsArtMachine</li>
     </machines>

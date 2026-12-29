@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SlaughterhouseI</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_Slaughterhouse</li>
     </machines>
@@ -18,6 +19,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SlaughterhouseII</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_Slaughterhouse_II</li>
     </machines>
@@ -36,6 +38,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SlaughterhouseParts</defName>
+    <group>Agriculture</group>
     <shared>true</shared>
     <machines>
       <li>PRF_Slaughterhouse</li>

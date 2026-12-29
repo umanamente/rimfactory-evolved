@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>CookerI</defName>
+    <group>Food</group>
     <machines>
       <li>PRF_SelfCookerI</li>
     </machines>
@@ -12,6 +13,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>CookerII</defName>
+    <group>Food</group>
     <machines>
       <li>PRF_SelfCookerII</li>
     </machines>
@@ -22,6 +24,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>CookerIII</defName>
+    <group>Food</group>
     <machines>
       <li>PRF_SelfCookerIII</li>
     </machines>
@@ -32,6 +35,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>CookerParts</defName>
+    <group>Food</group>
     <shared>true</shared>
     <machines>
       <li>PRF_SelfCookerI</li>

@@ -534,10 +534,27 @@
   <RFE_Report_AnswerFailed>Impossibile inviare la risposta. Riprova più tardi.</RFE_Report_AnswerFailed>
   <RFE.Looks.Title>Aspetto delle macchine</RFE.Looks.Title>
   <RFE.Looks.All>Tutte le macchine</RFE.Looks.All>
-  <RFE.Looks.Default>Come tutte le macchine ({0})</RFE.Looks.Default>
+  <RFE.Looks.Default>Come tutte le macchine</RFE.Looks.Default>
   <RFE.Looks.Several>{0} e altri {1}</RFE.Looks.Several>
   <RFE.Looks.Shared>Parti comuni: {0}</RFE.Looks.Shared>
   <RFE.Looks.Missing>{0} (non attivo)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Alcuni file di questo pacchetto contengono errori, quindi al loro posto si usa l’aspetto originale. Il registro del gioco indica i file.</RFE.Looks.Faulty>
   <RFE.Looks.None>Nessun pacchetto di texture è attivo. Aggiungi un pacchetto alla lista delle mod per scegliere qui l’aspetto di ogni macchina.</RFE.Looks.None>
+  <RFE.Looks.Choose>Scegli un aspetto</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>Per tutte le macchine senza una scelta propria</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Originale</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>Usa ovunque (scelte separate: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>{0} macchine su {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Nessuna macchina ha questo nome.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Nessun pacchetto attivo modifica questa macchina.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Produzione</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Industria</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Estrazione</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logistica</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Stoccaggio</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Energia</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Agricoltura</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Cibo</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Droni</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Illuminazione e ricerca</RFE.Looks.Group.Infrastructure>
 </LanguageData>

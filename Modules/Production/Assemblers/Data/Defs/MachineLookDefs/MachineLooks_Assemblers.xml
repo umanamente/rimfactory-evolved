@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>UniversalAssembler</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TypeOneAssembler_I</li>
     </machines>
@@ -13,6 +14,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AdaptiveAssembler</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TypeTwoAssembler_I</li>
     </machines>
@@ -32,6 +34,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>ImprovedAssembler</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TypeTwoAssembler_II</li>
     </machines>
@@ -51,6 +54,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>OverclockedAssembler</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TypeTwoAssembler_III</li>
     </machines>
@@ -67,6 +71,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AssemblerParts</defName>
+    <group>Production</group>
     <shared>true</shared>
     <machines>
       <li>PRF_TypeOneAssembler_I</li>

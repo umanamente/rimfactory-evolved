@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Courier</defName>
+    <group>Logistics</group>
     <machines>
       <li>RFE_WagonCourier</li>
     </machines>
@@ -13,6 +14,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Caravan</defName>
+    <group>Logistics</group>
     <machines>
       <li>RFE_WagonCaravan</li>
     </machines>
@@ -24,6 +26,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Platform</defName>
+    <group>Logistics</group>
     <machines>
       <li>RFE_WagonPlatform</li>
     </machines>
@@ -35,6 +38,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Service</defName>
+    <group>Logistics</group>
     <machines>
       <li>RFE_WagonService</li>
     </machines>
@@ -46,6 +50,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>WagonParts</defName>
+    <group>Logistics</group>
     <shared>true</shared>
     <machines>
       <li>RFE_WagonCourier</li>

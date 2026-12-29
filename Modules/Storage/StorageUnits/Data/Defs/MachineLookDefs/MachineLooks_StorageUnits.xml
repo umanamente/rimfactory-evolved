@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>StorageUnit</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_DigitalStorageUnit_I</li>
     </machines>
@@ -15,6 +16,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>StorageArchive</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_ColdStorageUnit_I</li>
     </machines>
@@ -28,6 +30,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>StorageFridge</defName>
+    <group>Storage</group>
     <machines>
       <li>PRFCoolDSU</li>
     </machines>
@@ -41,6 +44,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>StorageParts</defName>
+    <group>Storage</group>
     <shared>true</shared>
     <machines>
       <li>PRF_DigitalStorageUnit_I</li>

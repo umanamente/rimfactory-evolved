@@ -534,10 +534,27 @@
   <RFE_Report_AnswerFailed>No se pudo enviar la respuesta. Inténtalo más tarde.</RFE_Report_AnswerFailed>
   <RFE.Looks.Title>Aspecto de las máquinas</RFE.Looks.Title>
   <RFE.Looks.All>Todas las máquinas</RFE.Looks.All>
-  <RFE.Looks.Default>Como todas las máquinas ({0})</RFE.Looks.Default>
+  <RFE.Looks.Default>Como todas las máquinas</RFE.Looks.Default>
   <RFE.Looks.Several>{0} y {1} más</RFE.Looks.Several>
   <RFE.Looks.Shared>Piezas compartidas: {0}</RFE.Looks.Shared>
   <RFE.Looks.Missing>{0} (inactivo)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Algunos archivos de este paquete tienen errores, por lo que se usa el aspecto original. El registro del juego indica los archivos.</RFE.Looks.Faulty>
   <RFE.Looks.None>No hay ningún paquete de texturas activo. Agrega un paquete a la lista de mods y podrás elegir aquí el aspecto de cada máquina.</RFE.Looks.None>
+  <RFE.Looks.Choose>Elige un aspecto</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>Para todas las máquinas sin elección propia</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Original</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>Usar en todas (elecciones propias: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>{0} de {1} máquinas</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Ninguna máquina tiene este nombre.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Ningún paquete activo cambia esta máquina.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Producción</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Industria</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Minería</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logística</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Almacenamiento</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Energía</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Agricultura</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Comida</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Iluminación e investigación</RFE.Looks.Group.Infrastructure>
 </LanguageData>

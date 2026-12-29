@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SalI</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_AutoCrafterSimple</li>
     </machines>
@@ -17,6 +18,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SalII</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_AutoCrafter</li>
     </machines>
@@ -32,6 +34,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>OverclockedI</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_OverclockedAutoAssembler</li>
     </machines>
@@ -47,6 +50,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>OverclockedII</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_OverclockedAutoAssemblerII</li>
     </machines>
@@ -62,6 +66,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Prime</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_GodlyCrafter</li>
     </machines>
@@ -77,6 +82,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Cooker</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_SALAutoCooker</li>
     </machines>
@@ -91,6 +97,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Miner</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_SALAutoMinerI</li>
     </machines>
@@ -105,6 +112,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>ArtistI</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TheArtMachine</li>
     </machines>
@@ -119,6 +127,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>ArtistII</defName>
+    <group>Production</group>
     <machines>
       <li>PRF_TheArtMaster</li>
     </machines>
@@ -133,6 +142,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SalParts</defName>
+    <group>Production</group>
     <shared>true</shared>
     <machines>
       <li>PRF_AutoCrafterSimple</li>

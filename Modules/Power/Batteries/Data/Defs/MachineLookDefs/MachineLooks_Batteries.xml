@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Battery4k</defName>
+    <group>Power</group>
     <machines>
       <li>PRF_4k_Battery</li>
     </machines>
@@ -14,6 +15,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Battery16k</defName>
+    <group>Power</group>
     <machines>
       <li>PRF_16k_Battery</li>
     </machines>
@@ -29,6 +31,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Battery64k</defName>
+    <group>Power</group>
     <machines>
       <li>PRF_64k_Battery</li>
     </machines>
@@ -41,6 +44,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Battery256k</defName>
+    <group>Power</group>
     <machines>
       <li>PRF_256k_Battery</li>
     </machines>
@@ -54,6 +58,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>BatteryParts</defName>
+    <group>Power</group>
     <shared>true</shared>
     <machines>
       <li>PRF_4k_Battery</li>

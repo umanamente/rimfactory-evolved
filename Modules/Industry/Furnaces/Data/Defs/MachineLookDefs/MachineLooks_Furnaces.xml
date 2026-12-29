@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>FurnaceI</defName>
+    <group>Industry</group>
     <machines>
       <li>PRF_FurnaceI</li>
     </machines>
@@ -14,6 +15,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>FurnaceII</defName>
+    <group>Industry</group>
     <machines>
       <li>PRF_FurnaceII</li>
     </machines>
@@ -25,6 +27,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>FurnaceIII</defName>
+    <group>Industry</group>
     <machines>
       <li>PRF_FurnaceIII</li>
     </machines>
@@ -36,6 +39,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>FurnaceParts</defName>
+    <group>Industry</group>
     <shared>true</shared>
     <machines>
       <li>PRF_FurnaceI</li>

@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Milker</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_Milker</li>
     </machines>
@@ -13,6 +14,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Shearer</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_Shearer</li>
     </machines>
@@ -24,6 +26,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Harvester</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_GenericAnimalHarvester</li>
     </machines>
@@ -35,6 +38,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>HarvesterII</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_GenericAnimalHarvester_II</li>
     </machines>
@@ -46,6 +50,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>HarvesterParts</defName>
+    <group>Agriculture</group>
     <shared>true</shared>
     <machines>
       <li>PRF_Milker</li>

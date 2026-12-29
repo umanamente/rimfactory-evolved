@@ -50,7 +50,15 @@ internal static class SkinTextures
         if (OutsideAtlas.Remove(texture)) Load(texture, SourceOf(texture));
     }
 
-    private static string SourceOf(Texture2D texture)
+    // A picture for the window only. The caller destroys it.
+    internal static Texture2D Preview(string file)
+    {
+        var texture = new Texture2D(4, 4, TextureFormat.RGBA32, true);
+        Load(texture, file);
+        return texture;
+    }
+
+    internal static string SourceOf(Texture2D texture)
     {
         string path = (texture.CoreTexture as Waylith.Rendering.Texture2D)?.SourcePath;
         return path != null && File.Exists(path) && path.EndsWith(".png", StringComparison.OrdinalIgnoreCase) ? path : null;

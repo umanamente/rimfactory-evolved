@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Recycler</defName>
+    <group>Industry</group>
     <machines>
       <li>PRF_Recycler</li>
     </machines>

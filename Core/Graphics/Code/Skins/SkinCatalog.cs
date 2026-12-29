@@ -5,10 +5,14 @@ using Verse;
 
 namespace ProjectRimFactory.Skins;
 
-// What a retexture pack may replace for one row of the player's table.
+// The groups of the player's window, in their order there.
+public enum LookGroup { Production, Industry, Mining, Logistics, Storage, Power, Agriculture, Food, Drones, Infrastructure }
+
+// What a retexture pack may replace for one machine in the player's window.
 // The defName is the folder name in the packs, so it must not change.
 public sealed class MachineLookDef : Def
 {
+    public LookGroup group;
     // Names, because some machines exist only with another mod or DLC.
     public List<string> machines = new();
     // Pictures and shaders used by several machines that have rows of their own.
@@ -31,7 +35,16 @@ public sealed class MachineLookDef : Def
         }
     }
 
-    internal Texture Icon => shared && textures.Count > 0 ? ContentFinder<Texture2D>.Get(textures[0]) : Widgets.GetIconFor(Present[0]);
+    // The picture that shows the machine in the window. By default its icon in the menu, else its front.
+    public string picture;
+    internal string Picture => picture ??= new[] { "Icon", "_south", "_north", "" }
+        .Select(end => textures.Where(t => t.EndsWith(end, System.StringComparison.Ordinal)).MinBy(t => t.Length))
+        .FirstOrDefault(t => t != null) ?? "";
+
+    // Shared parts are shown by the machines that use them.
+    private List<MachineLookDef> shownBy;
+    internal List<MachineLookDef> ShownBy => shownBy ??= !shared ? [this] : SkinCatalog.Machines
+        .Where(l => !l.shared && l.Picture != "" && l.Present.Any(Present.Contains)).Take(4).DefaultIfEmpty(this).ToList();
 }
 
 internal static class SkinCatalog

@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AquacultureI</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_T1_Aquaculture</li>
     </machines>
@@ -13,6 +14,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AquacultureII</defName>
+    <group>Agriculture</group>
     <machines>
       <li>PRF_T2_Aquaculture</li>
     </machines>
@@ -24,6 +26,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AquacultureParts</defName>
+    <group>Agriculture</group>
     <shared>true</shared>
     <machines>
       <li>PRF_T1_Aquaculture</li>

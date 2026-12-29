@@ -598,10 +598,27 @@
   <RFE_Report_AnswerFailed>回复未能发送。请稍后再试。</RFE_Report_AnswerFailed>
   <RFE.Looks.Title>机器外观</RFE.Looks.Title>
   <RFE.Looks.All>所有机器</RFE.Looks.All>
-  <RFE.Looks.Default>与所有机器相同（{0}）</RFE.Looks.Default>
+  <RFE.Looks.Default>与所有机器相同</RFE.Looks.Default>
   <RFE.Looks.Several>{0}及另外 {1} 种</RFE.Looks.Several>
   <RFE.Looks.Shared>共用部件：{0}</RFE.Looks.Shared>
   <RFE.Looks.Missing>{0}（未启用）</RFE.Looks.Missing>
   <RFE.Looks.Faulty>此材质包的部分文件有错误，因此改用原始外观。游戏日志中列出了这些文件。</RFE.Looks.Faulty>
   <RFE.Looks.None>没有启用的材质包。将材质包加入模组列表后，即可在此选择每台机器的外观。</RFE.Looks.None>
+  <RFE.Looks.Choose>选择外观</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>用于所有未单独选择的机器</RFE.Looks.AllNote>
+  <RFE.Looks.Original>原始外观</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>全部使用此外观（单独选择：{0}）</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>{1} 台机器中的 {0} 台</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>没有这个名称的机器。</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>没有启用的材质包更改此机器。</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>生产</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>工业</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>采矿</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>物流</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>存储</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>电力</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>农业</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>食物</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>无人机</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>照明与研究</RFE.Looks.Group.Infrastructure>
 </LanguageData>

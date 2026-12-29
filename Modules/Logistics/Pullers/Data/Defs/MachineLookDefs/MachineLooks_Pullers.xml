@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Arms</defName>
+    <group>Logistics</group>
     <machines>
       <li>PRF_SimplePuller_I</li>
       <li>PRF_SimplePuller_II</li>
@@ -42,6 +43,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SproutPuller</defName>
+    <group>Logistics</group>
     <machines>
       <li>PRF_GrowzonePuller_I</li>
     </machines>

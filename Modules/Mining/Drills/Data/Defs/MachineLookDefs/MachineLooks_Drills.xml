@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>AugerMkI</defName>
+    <group>Mining</group>
     <machines>
       <li>PRF_DeepQuarry_mkI</li>
     </machines>
@@ -20,6 +21,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>PulseMkI</defName>
+    <group>Mining</group>
     <machines>
       <li>PRF_DeepQuarry_mkII</li>
     </machines>
@@ -39,6 +41,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>PulseMkII</defName>
+    <group>Mining</group>
     <machines>
       <li>PRF_DeepQuarry_mkIII</li>
     </machines>
@@ -58,6 +61,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Plasma</defName>
+    <group>Mining</group>
     <machines>
       <li>PRF_BillTypeMiner_I</li>
     </machines>
@@ -76,6 +80,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>DrillLight</defName>
+    <group>Mining</group>
     <shared>true</shared>
     <machines>
       <li>PRF_DeepQuarry_mkI</li>

@@ -534,10 +534,27 @@
   <RFE_Report_AnswerFailed>Відповідь надіслати не вдалося. Спробуйте пізніше.</RFE_Report_AnswerFailed>
   <RFE.Looks.Title>Зовнішній вигляд машин</RFE.Looks.Title>
   <RFE.Looks.All>Усі машини</RFE.Looks.All>
-  <RFE.Looks.Default>Як в усіх машин ({0})</RFE.Looks.Default>
+  <RFE.Looks.Default>Як в усіх машин</RFE.Looks.Default>
   <RFE.Looks.Several>{0} і ще {1}</RFE.Looks.Several>
   <RFE.Looks.Shared>Спільні деталі: {0}</RFE.Looks.Shared>
   <RFE.Looks.Missing>{0} (не підключено)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Деякі файли цього набору містять помилки, замість них використовується початковий вигляд. Файли названо в журналі гри.</RFE.Looks.Faulty>
   <RFE.Looks.None>Немає підключених наборів текстур. Додайте набір до списку модів, і тут можна буде вибрати вигляд кожної машини.</RFE.Looks.None>
+  <RFE.Looks.Choose>Виберіть вигляд</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>Для всіх машин без окремого вибору</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Початковий вигляд</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>Цей вигляд для всіх (окремо вибрано: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>Машин: {0} з {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Машин із такою назвою немає.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Жоден підключений набір не змінює цю машину.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Виробництво</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Промисловість</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Видобуток</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Логістика</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Склади</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Енергія</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Сільське господарство</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Їжа</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Дрони</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Освітлення та дослідження</RFE.Looks.Group.Infrastructure>
 </LanguageData>

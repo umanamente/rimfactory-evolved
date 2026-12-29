@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>IndustryParts</defName>
+    <group>Industry</group>
     <shared>true</shared>
     <machines>
       <li>PRF_PartAssembler</li>

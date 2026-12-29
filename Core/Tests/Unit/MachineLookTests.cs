@@ -107,6 +107,8 @@ public class MachineLookTests
         foreach (var look in Looks)
         {
             Assert.NotEmpty(List(look, "machines"));
+            Assert.NotNull(look.Element("group"));
+            if (look.Element("picture") is { } picture) Assert.Contains(picture.Value, List(look, "textures"));
             Assert.All(List(look, "machines"), m => Assert.Contains(m, buildings));
             // All pictures of a look are in one folder of a pack.
             var names = List(look, "textures").Select(Path.GetFileName).ToArray();

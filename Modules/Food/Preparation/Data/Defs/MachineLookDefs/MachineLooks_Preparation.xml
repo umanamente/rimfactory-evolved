@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Butcher</defName>
+    <group>Food</group>
     <machines>
       <li>PRF_MeatGrinder</li>
     </machines>
@@ -16,6 +17,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Prepper</defName>
+    <group>Food</group>
     <machines>
       <li>PRF_SelfPrepper</li>
     </machines>

@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>RoboticMachining</defName>
+    <group>Production</group>
     <machines>
       <li>TableRoboticMachining</li>
     </machines>

@@ -1558,12 +1558,12 @@
   <!-- Translators: Button in the mod settings and title of the window where the player chooses a retexture pack for each machine.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Title>Machine looks</RFE.Looks.Title>
-  <!-- Translators: First row of the table. The choice applies to every machine without a choice of its own.
+  <!-- Translators: First card in the window. The choice applies to every machine without a choice of its own.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.All>All machines</RFE.Looks.All>
-  <!-- Translators: Choice of a machine that follows the first row. {0} is the name of the pack.
+  <!-- Translators: Option of a machine that has no choice of its own and follows the card All machines.
        Reference: SkinWindow.cs. -->
-  <RFE.Looks.Default>As for all machines ({0})</RFE.Looks.Default>
+  <RFE.Looks.Default>As for all machines</RFE.Looks.Default>
   <!-- Translators: Row for several similar machines. {0} is the name of the first machine, {1} the number of the others.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Several>{0} and {1} more</RFE.Looks.Several>
@@ -1573,10 +1573,61 @@
   <!-- Translators: {0} is the ID of a chosen pack that is not active in the mod list.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Missing>{0} (not active)</RFE.Looks.Missing>
-  <!-- Translators: Tooltip of a row in red.
+  <!-- Translators: Shown for a machine whose chosen pack has errors.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Faulty>Some files of this pack have errors, so the original look is used instead. The game log names the files.</RFE.Looks.Faulty>
-  <!-- Translators: Shown instead of the table when no retexture pack is active.
+  <!-- Translators: Shown beside the machines when no retexture pack is active.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.None>There are no active retexture packs. Add a pack to the mod list, and you can choose the look of each machine here.</RFE.Looks.None>
+  <!-- Translators: Above the pictures of the available looks of the selected machine.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Choose>Choose a look</RFE.Looks.Choose>
+  <!-- Translators: Under the title All machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.AllNote>For every machine without its own choice</RFE.Looks.AllNote>
+  <!-- Translators: Under the name RimFactory Evolved, which is the option without a pack.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Original>Original</RFE.Looks.Original>
+  <!-- Translators: Button that removes the choices made for single machines. {0} is their number.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Everywhere>Use this look everywhere (separate choices: {0})</RFE.Looks.Everywhere>
+  <!-- Translators: {0} is the number of machines that a pack changes, {1} the number of all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Count>{0} of {1} machines</RFE.Looks.Count>
+  <!-- Translators: Shown when the search finds nothing.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NoMatch>No machine has this name.</RFE.Looks.NoMatch>
+  <!-- Translators: Shown for a machine that no active pack changes.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NoPack>No active pack changes this machine.</RFE.Looks.NoPack>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Production>Production</RFE.Looks.Group.Production>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Industry>Industry</RFE.Looks.Group.Industry>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Mining>Mining</RFE.Looks.Group.Mining>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Logistics>Logistics</RFE.Looks.Group.Logistics>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Storage>Storage</RFE.Looks.Group.Storage>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Power>Power</RFE.Looks.Group.Power>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Agriculture>Agriculture</RFE.Looks.Group.Agriculture>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Food>Food</RFE.Looks.Group.Food>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Infrastructure>Lighting and research</RFE.Looks.Group.Infrastructure>
 </LanguageData>

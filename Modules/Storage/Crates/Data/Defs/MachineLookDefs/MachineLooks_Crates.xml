@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>WoodCrateSmall</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_WoodCrate_I</li>
     </machines>
@@ -13,6 +14,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>WoodCrate</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_WoodCrate_II</li>
     </machines>
@@ -23,6 +25,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SteelCrateSmall</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_SteelCrate_I</li>
     </machines>
@@ -35,6 +38,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SteelCrate</defName>
+    <group>Storage</group>
     <machines>
       <li>PRF_SteelCrate_II</li>
     </machines>
@@ -46,6 +50,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>CrateParts</defName>
+    <group>Storage</group>
     <shared>true</shared>
     <machines>
       <li>PRF_WoodCrate_I</li>

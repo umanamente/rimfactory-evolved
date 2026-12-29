@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Breaker30k</defName>
+    <group>Power</group>
     <machines>
       <li>Building_RTCircuitBreaker_30k</li>
     </machines>
@@ -15,6 +16,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Breaker300k</defName>
+    <group>Power</group>
     <machines>
       <li>Building_RTCircuitBreaker_300k</li>
     </machines>
@@ -28,6 +30,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>BreakerParts</defName>
+    <group>Power</group>
     <shared>true</shared>
     <machines>
       <li>Building_RTCircuitBreaker_30k</li>

@@ -27,8 +27,17 @@ internal static class SkinManager
 
     internal static string Choice(string key) => Choices.TryGetValue(key, out var id) ? id : null;
 
+    internal static int OwnChoices => Choices.Count(c => c.Key != Default);
+
+    internal static void ForgetOwnChoices()
+    {
+        Choices.RemoveAll(c => c.Key != Default);
+        LongEventHandler.QueueLongEvent(Refresh, "LoadingLongEvent", false, null);
+    }
+
     internal static void Choose(string key, string id)
     {
+        if (Choice(key) == id) return;
         if (id == null) Choices.Remove(key);
         else Choices[key] = id;
         // A pack for every machine takes several seconds. Tell the player that the game is busy.
@@ -120,7 +129,7 @@ internal static class SkinManager
         return changed;
     }
 
-    // Looks with a file that was not used. The table marks them.
+    // Looks with a file that was not used. The window marks them.
     internal static readonly HashSet<string> Faulty = new();
 
     private static void Report(SkinPack pack, MachineLookDef machine, string text)

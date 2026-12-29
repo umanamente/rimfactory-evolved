@@ -591,10 +591,27 @@
   <RFE_Report_AnswerFailed>답변을 보내지 못했습니다. 나중에 다시 시도해 주세요.</RFE_Report_AnswerFailed>
   <RFE.Looks.Title>기계 외형</RFE.Looks.Title>
   <RFE.Looks.All>모든 기계</RFE.Looks.All>
-  <RFE.Looks.Default>모든 기계와 동일 ({0})</RFE.Looks.Default>
+  <RFE.Looks.Default>모든 기계와 동일</RFE.Looks.Default>
   <RFE.Looks.Several>{0} 외 {1}개</RFE.Looks.Several>
   <RFE.Looks.Shared>공용 부품: {0}</RFE.Looks.Shared>
   <RFE.Looks.Missing>{0} (비활성)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>이 팩의 일부 파일에 오류가 있어 원래 외형을 대신 사용합니다. 해당 파일은 게임 로그에 표시됩니다.</RFE.Looks.Faulty>
   <RFE.Looks.None>활성화된 텍스처 팩이 없습니다. 모드 목록에 팩을 추가하면 여기에서 각 기계의 외형을 선택할 수 있습니다.</RFE.Looks.None>
+  <RFE.Looks.Choose>외형 선택</RFE.Looks.Choose>
+  <RFE.Looks.AllNote>따로 선택하지 않은 모든 기계에 적용</RFE.Looks.AllNote>
+  <RFE.Looks.Original>원래 외형</RFE.Looks.Original>
+  <RFE.Looks.Everywhere>모두 이 외형 사용 (개별 선택: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.Count>기계 {1}개 중 {0}개</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>이 이름의 기계가 없습니다.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>이 기계를 바꾸는 활성 팩이 없습니다.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>생산</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>산업</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>채굴</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>물류</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>저장</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>전력</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>농업</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>음식</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>드론</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>조명 및 연구</RFE.Looks.Group.Infrastructure>
 </LanguageData>

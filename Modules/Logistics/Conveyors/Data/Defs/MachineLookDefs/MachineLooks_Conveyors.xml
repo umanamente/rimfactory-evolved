@@ -2,6 +2,8 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>Belts</defName>
+    <group>Logistics</group>
+    <picture>Transit/Belt1</picture>
     <machines>
       <li>PRF_Conveyor_Simple_I</li>
       <li>PRF_Conveyor_Simple_II</li>

@@ -2,6 +2,7 @@
 <Defs>
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>FloorSpotlight</defName>
+    <group>Infrastructure</group>
     <machines>
       <li>PRF_Floorspotlight</li>
     </machines>
@@ -12,6 +13,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>IndustrialLamp</defName>
+    <group>Infrastructure</group>
     <machines>
       <li>PRF_IndustrialLamp</li>
     </machines>
@@ -22,6 +24,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>WallLight</defName>
+    <group>Infrastructure</group>
     <machines>
       <li>PRF_WallLight</li>
     </machines>
@@ -33,6 +36,7 @@
 
   <ProjectRimFactory.Skins.MachineLookDef>
     <defName>SunWallLight</defName>
+    <group>Infrastructure</group>
     <machines>
       <li>PRF_SunWallLight</li>
     </machines>
