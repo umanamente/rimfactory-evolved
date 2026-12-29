@@ -94,7 +94,7 @@ namespace ProjectRimFactory.Common
             list.Gap();
 
             if (list.ButtonText("RFE.Looks.Title".Translate()))
-                Find.WindowStack.Add(new Skins.SkinWindow());
+                Skins.SkinWindow.Open();
             list.Gap();
 
             rect = list.GetRect(20);

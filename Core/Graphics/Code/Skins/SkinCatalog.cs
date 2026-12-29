@@ -54,4 +54,11 @@ internal static class SkinCatalog
 {
     internal static readonly List<MachineLookDef> Machines =
         DefDatabase<MachineLookDef>.AllDefsListForReading.Where(l => l.Present.Count > 0).ToList();
+
+    // A machine's own look comes before the parts that it shares with others.
+    private static readonly Dictionary<ThingDef, MachineLookDef> ByMachine = Machines.OrderBy(l => l.shared)
+        .SelectMany(l => l.Present.Select(def => (def, l))).GroupBy(p => p.def, p => p.l).ToDictionary(g => g.Key, g => g.First());
+
+    // Null for a thing whose look packs cannot change.
+    internal static MachineLookDef LookOf(ThingDef def) => ByMachine.GetValueOrDefault(def);
 }

@@ -33,15 +33,38 @@ internal sealed class SkinWindow : Window
 
     public override Vector2 InitialSize => new(Mathf.Min(UI.screenWidth - 16, 1220), Mathf.Min(UI.screenHeight - 16, 800));
 
-    public SkinWindow()
+    // Opens the window with this machine, or with all machines.
+    internal static void Open(MachineLookDef machine = null)
+    {
+        Find.WindowStack.TryRemove(typeof(SkinWindow), false);
+        Find.WindowStack.Add(new SkinWindow(machine));
+    }
+
+    private SkinWindow(MachineLookDef machine)
     {
         doCloseX = true;
         draggable = true;
-        // The settings are open below. The map stays visible around this window.
+        // The map stays visible around this window.
         preventCameraMotion = false;
         SkinManager.Watch();
         Measure();
         Filter();
+        selected = machine;
+        if (machine != null) scroll.y = Top(machine) - Heading;
+    }
+
+    // The place of a machine in the list without a search.
+    private float Top(MachineLookDef machine)
+    {
+        float y = AllHeight + Gap;
+        foreach (var group in groups)
+        {
+            y += Heading;
+            int i = group.ToList().IndexOf(machine);
+            if (i >= 0) return y + i / Columns * (CardHeight + Gap);
+            y += Rows(group) * (CardHeight + Gap);
+        }
+        return 0;
     }
 
     private void Measure()

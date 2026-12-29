@@ -76,7 +76,7 @@ The game does not load `Skin` itself, so a pack takes no video memory until the 
 - **New packs.** [PackMaker](../../../Core/Graphics/Code/Skins/PackMaker.cs) writes the mod folder. The original pictures go to a folder beside the saves, because Steam uploads everything in a mod and the license does not allow unchanged copies.
 - **Published packs.** The game reads [the catalog](../../../RetexturePacks/README.md) from the `main` branch when the player opens it. A new pack needs no release of the mod.
 
-While **Machine looks** is open, packs in the `Mods` folder are checked once a second, and a saved picture appears at once.
+The palette button in the panel of a machine ([LookButton](../../../Core/Graphics/Code/Skins/LookButton.cs)) and the mod settings open **Machine looks**. While it is open, packs in the `Mods` folder are checked once a second, and a saved picture appears at once.
 
 An original without its own PNG file cannot be restored, so such a picture is not replaced.
 

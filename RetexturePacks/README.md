@@ -4,7 +4,7 @@ A retexture pack is a separate mod that changes the look of machines in RimFacto
 
 ## Make a pack
 
-1. Open the mod settings of RimFactory Evolved and select **Machine looks** > **Create a pack**.
+1. Select a machine in the game, open **Machine looks** with the palette button in its panel, and select **Create a pack**. The mod settings open the same window.
 2. Enter a name and an author, and select the machines.
 3. Draw over the samples and save the pictures in the folder of the pack. The [guide](Guide.md) explains the files, and how to add moving layers and texts without a shader.
 4. Enable the pack, restart the game and select it in **Machine looks**. A picture that you save while this window is open appears on the map.
