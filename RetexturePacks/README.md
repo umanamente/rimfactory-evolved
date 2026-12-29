@@ -1,0 +1,42 @@
+# Retexture packs
+
+A retexture pack is a separate mod that changes the look of machines in RimFactory Evolved. The game shows the packs of this folder in **Machine looks** > **Find packs**.
+
+## Make a pack
+
+1. Open the mod settings of RimFactory Evolved and select **Machine looks** > **Create a pack**.
+2. Enter a name and an author, and select the machines.
+3. Draw over the samples and save the pictures in the folder of the pack.
+4. Enable the pack, restart the game and select it in **Machine looks**. A picture that you save while this window is open appears on the map.
+5. Publish the pack in the Steam Workshop from the mod list of the game.
+
+A pack may contain changed versions of our pictures and shaders. It may not contain unchanged ones. [Section 2.1 of the license](../LICENSE) lists the conditions.
+
+## Add a pack to the list
+
+Open a pull request that adds one picture to this folder and one entry to [catalog.json](catalog.json). If you do not use Git, [open an issue](https://github.com/umanamente/rimfactory-evolved/issues/new) with the link to the pack and the picture.
+
+```json
+{
+  "name": "Copper Works",
+  "author": "Your name",
+  "description": "Every drill in old copper.",
+  "machines": 5,
+  "packageId": "yourname.rfe.copperworks",
+  "steam": "1234567890",
+  "page": "https://example.com/copper-works",
+  "picture": "copper-works.jpg"
+}
+```
+
+| Field | Rule |
+|---|---|
+| `name`, `author` | Up to 60 characters |
+| `description` | One sentence in English, up to 160 characters |
+| `machines` | The number that **Machine looks** shows for the pack |
+| `packageId` | The ID from `About.xml` of the pack |
+| `steam` | The number at the end of the Workshop link. Leave it out if the pack is not on Steam |
+| `page` | An HTTPS link. Required only without `steam` |
+| `picture` | A PNG or JPG file in this folder, about 850 × 225 pixels and up to 300 KB. It shows machines of the pack in the game |
+
+The author can ask us to remove a pack at any time.

@@ -614,4 +614,35 @@
   <RFE.Looks.Group.Food>음식</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>드론</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>조명 및 연구</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>팩 찾기</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>텍스처 팩 찾기</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>팩 만들기</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>텍스처 팩 만들기</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>팩 목록을 불러오는 중…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>팩 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 이 창을 다시 여세요.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>아직 목록에 팩이 없습니다.</RFE.Looks.Empty>
+  <RFE.Looks.By>제작자: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>기계 {0}개</RFE.Looks.Machines>
+  <RFE.Looks.Installed>설치됨</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>구독함, Steam에서 다운로드 중</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Steam에서 설치</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>페이지 열기</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>내 팩을 목록에 추가</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Steam에서 팩을 다운로드하면 모드 목록에서 활성화하고 게임을 다시 시작하세요.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>팩 이름</RFE.Looks.PackName>
+  <RFE.Looks.Author>제작자</RFE.Looks.Author>
+  <RFE.Looks.Redraw>다시 그릴 기계: {0}개</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>모두 선택</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>선택 해제</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>이름과 제작자를 입력하고 기계를 하나 이상 선택하세요.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>게임이 그림을 제외한 모든 것이 들어 있는 모드 폴더를 만듭니다.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>이 폴더가 이미 있습니다: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>팩을 만들지 못했습니다. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>{0} 팩에 그림을 넣을 준비가 되었습니다.</RFE.Looks.Done>
+  <RFE.Looks.Step1>샘플 위에 그림을 그리고 각 그림을 팩 안의 해당 기계 폴더에 저장하세요. 파일 이름은 그대로 두세요. 어떤 기계든 빼도 됩니다.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>모드 목록에서 팩을 활성화하고 게임을 다시 시작하세요.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>기계 외형 창에서 팩을 선택하세요. 창이 열려 있는 동안 저장한 그림이 지도에 나타납니다.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>팩 폴더 열기</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>샘플 열기</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>샘플은 원본 그림입니다. 라이선스에 따라 수정하지 않은 원본은 배포할 수 없으므로 팩 밖에 보관됩니다.</RFE.Looks.SamplesNote>
 </LanguageData>

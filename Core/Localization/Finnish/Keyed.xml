@@ -557,4 +557,35 @@
   <RFE.Looks.Group.Food>Ruoka</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>Droonit</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>Valaistus ja tutkimus</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Etsi paketteja</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Etsi tekstuuripaketteja</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Luo paketti</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Luo tekstuuripaketti</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>Ladataan pakettiluetteloa…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>Pakettiluetteloa ei voitu ladata. Tarkista internetyhteys ja avaa tämä ikkuna uudelleen.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>Luettelossa ei ole vielä yhtään pakettia.</RFE.Looks.Empty>
+  <RFE.Looks.By>tekijä: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} konetta</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Asennettu</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Tilattu, Steam lataa pakettia</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Asenna Steamista</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Avaa sivu</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Lisää oma pakettisi luetteloon</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Kun Steam on ladannut paketin, ota se käyttöön modiluettelossa ja käynnistä peli uudelleen.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Paketin nimi</RFE.Looks.PackName>
+  <RFE.Looks.Author>Tekijä</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Koneet, jotka haluat piirtää uudelleen: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Valitse kaikki</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Poista valinnat</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Anna nimi ja tekijä ja valitse vähintään yksi kone.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Peli luo modikansion, josta puuttuvat vain omat kuvasi.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Tämä kansio on jo olemassa: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Pakettia ei voitu luoda. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Paketti {0} on valmis kuvillesi.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Piirrä mallien päälle ja tallenna jokainen kuva koneensa kansioon paketissa. Säilytä tiedoston nimi. Voit jättää minkä tahansa koneen pois.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Ota paketti käyttöön modiluettelossa ja käynnistä peli uudelleen.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Valitse pakettisi koneiden ulkoasun ikkunassa. Kun ikkuna on auki, jokainen tallentamasi kuva ilmestyy kartalle.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Avaa paketin kansio</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Avaa mallit</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Mallit ovat alkuperäisiä kuvia. Ne säilytetään paketin ulkopuolella, koska lisenssi ei salli niiden julkaisemista muuttamattomina.</RFE.Looks.SamplesNote>
 </LanguageData>

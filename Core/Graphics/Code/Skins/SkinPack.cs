@@ -17,12 +17,15 @@ internal sealed class SkinPack
 {
     private const int Format = 1;
     internal readonly string Id, Name;
+    // The files of a pack in the Mods folder may change while its author draws.
+    internal readonly bool Local;
     private readonly string folder;
 
     private SkinPack(ModContentPack mod, string folder)
     {
         Id = mod.PackageIdPlayerFacing;
         Name = mod.Name;
+        Local = mod.ModMetaData?.Source == ContentSource.ModsFolder;
         this.folder = folder;
     }
 
@@ -36,6 +39,13 @@ internal sealed class SkinPack
         Find(machine, Path.GetFileName(contentPath) + ".png");
 
     internal string Shader(MachineLookDef machine, string shader) => Find(machine, shader + ".frag.glsl");
+
+    // Changes when a file of the machine is added, saved or removed.
+    internal int Stamp(MachineLookDef machine)
+    {
+        var files = new DirectoryInfo(Path.Combine(folder, "Machines", machine.defName));
+        return files.Exists ? files.GetFiles().Aggregate(1, (sum, f) => System.HashCode.Combine(sum, f.Name, f.LastWriteTimeUtc, f.Length)) : 0;
+    }
 
     internal bool Has(MachineLookDef machine) => machine.textures.Any(t => Texture(machine, t) != null)
         || machine.shaders.Any(s => Shader(machine, s) != null);

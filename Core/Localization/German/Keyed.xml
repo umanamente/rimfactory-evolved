@@ -557,4 +557,35 @@
   <RFE.Looks.Group.Food>Nahrung</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>Drohnen</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>Beleuchtung und Forschung</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Pakete finden</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Texturpakete finden</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Paket erstellen</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Texturpaket erstellen</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>Die Paketliste wird geladen…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>Die Paketliste konnte nicht geladen werden. Prüfe deine Internetverbindung und öffne dieses Fenster erneut.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>Die Liste enthält noch keine Pakete.</RFE.Looks.Empty>
+  <RFE.Looks.By>von {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} Maschinen</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Installiert</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Abonniert, Steam lädt es herunter</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Aus Steam installieren</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Seite öffnen</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Eigenes Paket zur Liste hinzufügen</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Wenn Steam das Paket heruntergeladen hat, aktiviere es in der Modliste und starte das Spiel neu.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Name des Pakets</RFE.Looks.PackName>
+  <RFE.Looks.Author>Autor</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Maschinen, die du neu zeichnen willst: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Alle auswählen</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Auswahl aufheben</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Gib einen Namen und einen Autor ein und wähle mindestens eine Maschine.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Das Spiel erstellt einen Modordner, in dem nur noch deine Bilder fehlen.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Dieser Ordner existiert bereits: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Das Paket konnte nicht erstellt werden. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Das Paket {0} ist bereit für deine Bilder.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Zeichne über die Vorlagen und speichere jedes Bild im Ordner seiner Maschine im Paket. Behalte den Dateinamen bei. Du kannst jede Maschine auslassen.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Aktiviere das Paket in der Modliste und starte das Spiel neu.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Wähle dein Paket im Fenster für das Aussehen der Maschinen. Solange das Fenster geöffnet ist, erscheint jedes gespeicherte Bild auf der Karte.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Paketordner öffnen</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Vorlagen öffnen</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Die Vorlagen sind die Originalbilder. Sie liegen außerhalb des Pakets, weil die Lizenz ihre unveränderte Veröffentlichung nicht erlaubt.</RFE.Looks.SamplesNote>
 </LanguageData>

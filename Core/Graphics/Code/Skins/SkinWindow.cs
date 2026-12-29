@@ -16,21 +16,20 @@ internal sealed class SkinWindow : Window
     private const float Header = 48, Gap = 8, AllHeight = 84, Heading = 30, Picture = 88, CardHeight = 194;
     private const float Panel = 332, OptionPicture = 112, OptionHeight = 192;
     private const int Columns = 6;
-    private static readonly Color Note = new(.74f, .76f, .78f), Chosen = new(.94f, .78f, .42f),
+    internal static readonly Color Note = new(.74f, .76f, .78f), Chosen = new(.94f, .78f, .42f),
         Back = new(.15f, .18f, .2f), Raised = new(.23f, .26f, .3f), Edge = new(.27f, .31f, .35f);
 
     private readonly SkinPreviews previews = new();
     private readonly QuickSearchWidget search = new();
-    private readonly Dictionary<SkinPack, HashSet<MachineLookDef>> covered =
-        SkinManager.Packs.ToDictionary(p => p, p => SkinCatalog.Machines.Where(p.Has).ToHashSet());
+    private Dictionary<SkinPack, HashSet<MachineLookDef>> covered;
     // For the card of all machines. The first ones are of different groups.
     private readonly List<MachineLookDef> samples = Samples(SkinCatalog.Machines);
-    private readonly Dictionary<SkinPack, List<MachineLookDef>> packSamples;
+    private Dictionary<SkinPack, List<MachineLookDef>> packSamples;
     private List<IGrouping<LookGroup, MachineLookDef>> groups;
     // Null for all machines.
     private MachineLookDef selected;
     private Vector2 scroll, panelScroll;
-    private float panelHeight;
+    private float panelHeight, nextWatch;
 
     public override Vector2 InitialSize => new(Mathf.Min(UI.screenWidth - 16, 1220), Mathf.Min(UI.screenHeight - 16, 800));
 
@@ -40,8 +39,25 @@ internal sealed class SkinWindow : Window
         draggable = true;
         // The settings are open below. The map stays visible around this window.
         preventCameraMotion = false;
-        packSamples = covered.ToDictionary(c => c.Key, c => Samples(c.Value).Take(4).ToList());
+        SkinManager.Watch();
+        Measure();
         Filter();
+    }
+
+    private void Measure()
+    {
+        covered = SkinManager.Packs.ToDictionary(p => p, p => SkinCatalog.Machines.Where(p.Has).ToHashSet());
+        packSamples = covered.ToDictionary(c => c.Key, c => Samples(c.Value).Take(4).ToList());
+    }
+
+    public override void WindowUpdate()
+    {
+        base.WindowUpdate();
+        if (Time.realtimeSinceStartup < nextWatch) return;
+        nextWatch = Time.realtimeSinceStartup + 1;
+        if (!SkinManager.Watch()) return;
+        previews.Clear();
+        Measure();
     }
 
     private static List<MachineLookDef> Samples(IEnumerable<MachineLookDef> machines) =>
@@ -69,12 +85,23 @@ internal sealed class SkinWindow : Window
         Widgets.Label(new Rect(0, 0, inRect.width * .5f, 36), "RFE.Looks.Title".Translate());
         Text.Font = GameFont.Small;
         search.OnGUI(new Rect(inRect.width - 250, 4, 210, 28), Filter, Filter);
+        float x = inRect.width - 262;
+        if (Button(ref x, "RFE.Looks.Create")) Find.WindowStack.Add(new NewPackWindow(selected));
+        if (Button(ref x, "RFE.Looks.Find")) Find.WindowStack.Add(new FindPacksWindow());
         var body = new Rect(0, Header, inRect.width, inRect.height - Header);
         Machines(new Rect(0, body.y, body.width - Panel - 16, body.height));
         Looks(new Rect(body.width - Panel, body.y, Panel, body.height));
         Text.Anchor = TextAnchor.UpperLeft;
         Text.Font = GameFont.Small;
         GUI.color = Color.white;
+    }
+
+    private static bool Button(ref float right, string key)
+    {
+        string text = key.Translate();
+        float width = Text.CalcSize(text).x + 28;
+        right -= width + 10;
+        return Widgets.ButtonText(new Rect(right, 0, width, 34), text);
     }
 
     private void Machines(Rect rect)
@@ -153,7 +180,7 @@ internal sealed class SkinWindow : Window
     }
 
     // The picture in use. Its texture already holds the pixels of the chosen pack.
-    private static Texture Current(MachineLookDef machine) =>
+    internal static Texture Current(MachineLookDef machine) =>
         machine.Picture == "" ? BaseContent.ClearTex : ContentFinder<Texture2D>.Get(machine.Picture);
 
     private void Looks(Rect rect)
@@ -237,7 +264,7 @@ internal sealed class SkinWindow : Window
         panelScroll = Vector2.zero;
     }
 
-    private static bool Card(Rect rect, bool chosen)
+    internal static bool Card(Rect rect, bool chosen)
     {
         Widgets.DrawBoxSolid(rect, chosen || Mouse.IsOver(rect) ? Raised : Back);
         GUI.color = chosen ? Chosen : Edge;
@@ -248,7 +275,7 @@ internal sealed class SkinWindow : Window
         return true;
     }
 
-    private static void Draw(Rect rect, MachineLookDef machine, Func<MachineLookDef, Texture> picture) =>
+    internal static void Draw(Rect rect, MachineLookDef machine, Func<MachineLookDef, Texture> picture) =>
         Tiles(rect, machine.ShownBy, picture);
 
     // One picture, or up to four small ones.
@@ -265,7 +292,7 @@ internal sealed class SkinWindow : Window
                 picture(machines[i]), ScaleMode.ScaleToFit);
     }
 
-    private static void Paragraph(ref float y, float width, string text, Color color)
+    internal static void Paragraph(ref float y, float width, string text, Color color)
     {
         float height = Text.CalcHeight(text, width);
         GUI.color = color;

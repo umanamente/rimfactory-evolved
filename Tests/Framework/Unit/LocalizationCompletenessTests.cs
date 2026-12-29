@@ -123,7 +123,7 @@ public sealed class LocalizationCompletenessTests
                     "RFE_Ports_Count", "RFE_Ports_High", "RFE_Ports_Low", "RFE_Ports_Port",
                     "RFE_Ports_Ports", "RFE_RotorIce", "RFE_Stock_Kinds", "RFE_Stock_Total",
                     "RFE_WagonDrones", "RFE_WagonGrade3", "RFE_WagonMax", "RFE_WagonMin", "SmartHopper_MaximumKeyword",
-                    "SmartHopper_MinimumKeyword", "RFE.Looks.Group.Production", "RFE.Looks.Group.Agriculture", "RFE.Looks.Group.Drones"
+                    "SmartHopper_MinimumKeyword", "RFE.Looks.Group.Production", "RFE.Looks.Group.Agriculture", "RFE.Looks.Group.Drones", "RFE.Looks.Machines"
                 ],
                 "German" =>
                 [

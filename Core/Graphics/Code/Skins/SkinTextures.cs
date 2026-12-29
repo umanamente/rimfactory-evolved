@@ -41,8 +41,9 @@ internal static class SkinTextures
     internal static void Replace(Texture2D texture, string file)
     {
         Patch();
-        Load(texture, file);
+        // First, so that a failed load can be undone.
         OutsideAtlas.Add(texture);
+        Load(texture, file);
     }
 
     internal static void Restore(Texture2D texture)

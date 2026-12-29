@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Reflection;
 using Verse;
@@ -11,6 +12,15 @@ namespace ProjectRimFactory.Skins;
 internal static class SkinShaders
 {
     private static readonly HashSet<string> Replaced = new();
+
+    // The fragment file that the mod ships for the shader.
+    internal static string SourceOf(ShaderDef def)
+    {
+        string file = def.shaderProgram.fragmentShaderFileName;
+        if (Path.IsPathRooted(file)) return File.Exists(file) ? file : null;
+        string folder = Path.Combine(def.modContentPack.RootDir, "Shaders");
+        return Directory.EnumerateFiles(folder, Path.GetFileName(file), SearchOption.AllDirectories).FirstOrDefault();
+    }
 
     // Returns the compiler message if the file cannot be used. An unusable program would be drawn in magenta.
     internal static string Problem(ShaderDef def, string file)

@@ -557,4 +557,35 @@
   <RFE.Looks.Group.Food>Comida</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>Iluminación e investigación</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Buscar paquetes</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Buscar paquetes de texturas</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Crear un paquete</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Crear un paquete de texturas</RFE.Looks.CreateTitle>
+  <RFE.Looks.Loading>Cargando la lista de paquetes…</RFE.Looks.Loading>
+  <RFE.Looks.LoadFailed>No se pudo cargar la lista de paquetes. Comprueba la conexión a internet y vuelve a abrir esta ventana.</RFE.Looks.LoadFailed>
+  <RFE.Looks.Empty>Todavía no hay paquetes en la lista.</RFE.Looks.Empty>
+  <RFE.Looks.By>de {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} máquinas</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Instalado</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Suscrito, Steam lo está descargando</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Instalar desde Steam</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Abrir página</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Añadir tu paquete a la lista</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Cuando Steam haya descargado el paquete, actívalo en la lista de mods y reinicia el juego.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Nombre del paquete</RFE.Looks.PackName>
+  <RFE.Looks.Author>Autor</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Máquinas que quieres redibujar: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Seleccionar todas</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Quitar selección</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Escribe un nombre y un autor, y selecciona al menos una máquina.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>El juego crea una carpeta de mod con todo excepto tus imágenes.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Esta carpeta ya existe: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>No se pudo crear el paquete. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>El paquete {0} está listo para tus imágenes.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Dibuja sobre las muestras y guarda cada imagen en la carpeta de su máquina dentro del paquete. Conserva el nombre del archivo. Puedes omitir cualquier máquina.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Activa el paquete en la lista de mods y reinicia el juego.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Elige tu paquete en la ventana de aspecto de las máquinas. Mientras esté abierta, cada imagen que guardes aparecerá en el mapa.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Abrir la carpeta del paquete</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Abrir las muestras</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Las muestras son las imágenes originales. Se guardan fuera del paquete, porque la licencia no permite publicarlas sin cambios.</RFE.Looks.SamplesNote>
 </LanguageData>

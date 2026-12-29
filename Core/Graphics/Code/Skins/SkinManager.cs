@@ -80,17 +80,44 @@ internal static class SkinManager
             map.mapDrawer.WholeMapChanged((ulong)MapMeshFlagDefOf.Things | (ulong)MapMeshFlagDefOf.Buildings);
     }
 
+    private static readonly Dictionary<(SkinPack, MachineLookDef), int> Stamps = new();
+
+    // Shows the pictures that the author of a local pack has saved since the last call. True if there are any.
+    internal static bool Watch()
+    {
+        bool changed = false;
+        foreach (var pack in Packs.Where(p => p.Local))
+            foreach (var machine in SkinCatalog.Machines)
+            {
+                int stamp = pack.Stamp(machine);
+                bool known = Stamps.TryGetValue((pack, machine), out int old);
+                Stamps[(pack, machine)] = stamp;
+                if (!known || old == stamp) continue;
+                changed = true;
+                // A pack that no longer has the machine is still found here, and the refresh restores the original.
+                if (Shown.TryGetValue(machine.defName, out var shown) && shown == pack && PackFor(machine) == pack)
+                    Shown.Remove(machine.defName);
+            }
+        if (changed) Refresh();
+        return changed;
+    }
+
     private static bool ApplyTextures(MachineLookDef machine, SkinPack pack)
     {
         foreach (var set in LookSides.Sets(machine.textures))
         {
-            bool use = Usable(machine, pack, set);
-            foreach (string path in set)
+            var textures = set.Select(path => (Path: path, Texture: ContentFinder<Texture2D>.Get(path))).ToArray();
+            try
             {
-                var texture = ContentFinder<Texture2D>.Get(path);
-                if (use) SkinTextures.Replace(texture, pack.Texture(machine, path));
-                else SkinTextures.Restore(texture);
+                if (Usable(machine, pack, set))
+                {
+                    foreach (var (path, texture) in textures) SkinTextures.Replace(texture, pack.Texture(machine, path));
+                    continue;
+                }
             }
+            // A damaged file, or one that the drawing program is still writing.
+            catch (Exception e) { Report(pack, machine, $"{set[0]} is not used, {e.Message}"); }
+            foreach (var (_, texture) in textures) SkinTextures.Restore(texture);
         }
         return machine.textures.Count > 0;
     }

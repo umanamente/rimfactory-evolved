@@ -51,6 +51,8 @@
     <Compile Include="../../../Modules/Storage/Ports/Code/Logic/PortMotion.cs" Link="PortMotion.cs" />
     <Compile Include="../../../Core/Graphics/Code/SpriteRows.cs" Link="SpriteRows.cs" />
     <Compile Include="../../../Core/Graphics/Code/Skins/LookSides.cs" Link="LookSides.cs" />
+    <Compile Include="../../../Core/Graphics/Code/Skins/PackMaker.cs" Link="PackMaker.cs" />
+    <Compile Include="../../../Core/Graphics/Code/Skins/PackCatalog.cs" Link="PackCatalog.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Code/Logic/StorageIOMode.cs" Link="StorageIOMode.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Code/UI/PortOptions.cs" Link="PortOptions.cs" />
     <Compile Include="../../../Modules/Drones/Code/Flight/DroneFlight.cs" Link="DroneFlight.cs" />
@@ -139,6 +141,7 @@
     <Compile Include="../../Framework/Unit/MachineRestartTests.cs" />
     <Compile Include="../../Framework/Unit/MachineRunnerTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/MachineLookTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/RetexturePackTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/MachineSignalTests.cs" />
     <Compile Include="../../../Modules/Production/RoboticMachining/Tests/Unit/MachiningDisplayTests.cs" />
     <Compile Include="../../../Modules/Logistics/Hoppers/Tests/Unit/MagneticHopperTests.cs" />
