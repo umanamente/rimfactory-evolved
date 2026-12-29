@@ -10,6 +10,14 @@
       <li>Industry/aquaT1</li>
       <li>Industry/AquaIcon1</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -22,6 +30,14 @@
       <li>Industry/aquaT2</li>
       <li>Industry/AquaIcon2</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

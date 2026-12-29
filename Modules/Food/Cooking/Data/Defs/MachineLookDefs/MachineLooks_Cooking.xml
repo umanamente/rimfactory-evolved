@@ -9,6 +9,14 @@
     <textures>
       <li>SAL3/cooker1</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -20,6 +28,14 @@
     <textures>
       <li>SAL3/cooker2</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -31,6 +47,14 @@
     <textures>
       <li>SAL3/SpacerCooker</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

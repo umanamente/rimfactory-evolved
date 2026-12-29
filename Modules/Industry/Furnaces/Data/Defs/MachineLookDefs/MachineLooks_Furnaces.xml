@@ -11,6 +11,14 @@
       <li>Industry/smelter_t0off_m</li>
       <li>Industry/Furnace/Icon</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -23,6 +31,14 @@
       <li>Industry/smelter_t1off</li>
       <li>Industry/smelter_t1</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>
@@ -35,6 +51,14 @@
       <li>Industry/smelter_t2off</li>
       <li>Industry/smelter_t2</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 
   <ProjectRimFactory.Skins.MachineLookDef>

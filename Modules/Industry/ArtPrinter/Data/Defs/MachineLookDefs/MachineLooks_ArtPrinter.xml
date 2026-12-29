@@ -21,5 +21,13 @@
     <shaders>
       <li>RFE_Carriage</li>
     </shaders>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 </Defs>

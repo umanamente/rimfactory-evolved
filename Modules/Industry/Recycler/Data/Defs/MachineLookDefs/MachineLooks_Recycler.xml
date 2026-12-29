@@ -13,5 +13,13 @@
       <li>Industry/Machines/Rotors</li>
       <li>Industry/Machines/Sparks</li>
     </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
   </ProjectRimFactory.Skins.MachineLookDef>
 </Defs>
