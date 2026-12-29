@@ -65,6 +65,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 [release-pr.yml](../../../.github/workflows/release-pr.yml) runs after every change of `develop` or `main` and after the workflows that the summary describes. [release_pr.py](../../../Build/Release/release_pr.py) does the work:
 
 - **Brings `main` into `develop`.** This is a fast-forward when `develop` has no commits of its own, and a merge commit otherwise. It never forces a push. When both branches changed the same lines, `develop` stays as it is, the run fails, and the summary names the files. Merge `main` into `develop` by hand then.
+- **Moves the saved release notes** in `develop` to the new folder when the next version gets another number, such as 1.4.0 instead of 1.3.1. While "Release notes" or a release is running, it waits for the end of that run.
 - **Opens a draft from `develop` to `main`** as soon as `develop` has a change to release. Saved release notes alone open nothing. A pull request that was closed without a merge is opened again after the next change.
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
 - **Renews the summary**: the state of the release notes and the translations with links to the files, the build and the website. Text above or below the summary stays.
@@ -112,7 +113,7 @@ These steps are optional. The release writes whatever is missing and saves it in
 |---|---|
 | New features or fixes came after the text | The model sees only them and the finished text. It adds what is new, and every changed sentence of the old text is sent back to it once |
 | The history of `develop` was rewritten | The commits are compared by their titles |
-| The next version got another number | The folder of the draft is renamed |
+| The next version got another number | The folder of the texts is renamed, see [Release pull request](#release-pull-request) |
 | The English text changed after the translation | Every translation holds a fingerprint of its English text. The outdated ones are made again, with the earlier translation as a base |
 | Only notes for developers changed | The translations stay |
 | You want a completely new text | Select "Write anew". Your corrections are lost |
