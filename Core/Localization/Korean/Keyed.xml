@@ -601,7 +601,12 @@
   <RFE.Looks.NotInCommon>공통 팩에 이 기계의 외형이 없어 원래 외형을 유지합니다.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>따로 선택하지 않은 모든 기계에 적용</RFE.Looks.AllNote>
   <RFE.Looks.Original>원래 외형</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>모두 이 외형 사용 (개별 선택: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>기계 1종에 개별 외형이 있습니다</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>기계 {0}종에 개별 외형이 있습니다</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>공통 외형으로 되돌리기</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>{0}종 모두 공통 외형으로 되돌리기</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>공통 외형으로 되돌렸습니다</RFE.Looks.Returned>
+  <RFE.Looks.Undo>실행 취소</RFE.Looks.Undo>
   <RFE.Looks.Count>기계 {1}개 중 {0}개</RFE.Looks.Count>
   <RFE.Looks.NoMatch>이 이름의 기계가 없습니다.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>이 기계를 바꾸는 활성 팩이 없습니다.</RFE.Looks.NoPack>

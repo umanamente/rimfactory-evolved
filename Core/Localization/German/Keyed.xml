@@ -544,7 +544,12 @@
   <RFE.Looks.NotInCommon>Das gemeinsame Paket enthält kein Aussehen für diese Maschine, daher behält sie das ursprüngliche.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Für alle Maschinen ohne eigene Auswahl</RFE.Looks.AllNote>
   <RFE.Looks.Original>Original</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Überall verwenden (eigene Auswahl: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 Maschine hat ein eigenes Aussehen</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} Maschinen haben ein eigenes Aussehen</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Zum gemeinsamen Aussehen zurück</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Alle {0} zum gemeinsamen Aussehen zurück</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Gemeinsames Aussehen wiederhergestellt</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Rückgängig</RFE.Looks.Undo>
   <RFE.Looks.Count>{0} von {1} Maschinen</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Keine Maschine hat diesen Namen.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Kein aktives Paket verändert diese Maschine.</RFE.Looks.NoPack>

@@ -544,7 +544,12 @@
   <RFE.Looks.NotInCommon>Il pacchetto comune non ha un aspetto per questa macchina, quindi mantiene quello originale.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Per tutte le macchine senza una scelta propria</RFE.Looks.AllNote>
   <RFE.Looks.Original>Originale</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Usa ovunque (scelte separate: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 macchina ha un aspetto proprio</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} macchine hanno un aspetto proprio</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Ripristina l’aspetto comune</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Ripristina l’aspetto comune per tutte e {0}</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Aspetto comune ripristinato</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Annulla</RFE.Looks.Undo>
   <RFE.Looks.Count>{0} macchine su {1}</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Nessuna macchina ha questo nome.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Nessun pacchetto attivo modifica questa macchina.</RFE.Looks.NoPack>

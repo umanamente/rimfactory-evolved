@@ -544,7 +544,12 @@
   <RFE.Looks.NotInCommon>У спільному наборі немає вигляду для цієї машини, тому вона зберігає початковий.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Для всіх машин без окремого вибору</RFE.Looks.AllNote>
   <RFE.Looks.Original>Початковий вигляд</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Цей вигляд для всіх (окремо вибрано: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 машина з власним виглядом</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>Машини з власним виглядом: {0}</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Повернути до спільного вигляду</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Повернути всі до спільного вигляду ({0})</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Повернено до спільного вигляду</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Скасувати</RFE.Looks.Undo>
   <RFE.Looks.Count>Машин: {0} з {1}</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Машин із такою назвою немає.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Жоден підключений набір не змінює цю машину.</RFE.Looks.NoPack>

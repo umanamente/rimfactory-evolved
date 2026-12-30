@@ -544,7 +544,12 @@
   <RFE.Looks.NotInCommon>Yhteisessä paketissa ei ole ulkoasua tälle koneelle, joten se säilyttää alkuperäisen.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Kaikille koneille, joilla ei ole omaa valintaa</RFE.Looks.AllNote>
   <RFE.Looks.Original>Alkuperäinen</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Käytä kaikissa (omia valintoja: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 koneella on oma ulkoasu</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} koneella on oma ulkoasu</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Palauta yhteinen ulkoasu</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Palauta yhteinen ulkoasu kaikille ({0})</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Yhteinen ulkoasu palautettu</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Kumoa</RFE.Looks.Undo>
   <RFE.Looks.Count>{0}/{1} konetta</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Tämännimistä konetta ei ole.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Mikään käytössä oleva paketti ei muuta tätä konetta.</RFE.Looks.NoPack>
