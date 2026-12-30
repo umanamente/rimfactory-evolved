@@ -7,7 +7,8 @@ Retexture packs can now give your machines a new look. Choose one pack for the w
 ### Highlights
 
 **A look for each machine**\
-Open "Machine looks" in the mod settings and choose a retexture pack for all machines or for each type. Such a pack is a separate mod with new pictures, which you first enable in the mod list. A drill can use a pack while your belts keep the original look, and you need no restart to switch.
+![Two looks of the same machines](https://umanamente.github.io/rfe/releases/1.4.0/looks.jpg)\
+Click the palette button in the panel of a machine and choose a retexture pack for this type or for all machines. Such a pack is a separate mod with new pictures, which you first enable in the mod list. A drill can use a pack while your belts keep the original look, and you need no restart to switch.
 
 > A `SkinPackDef` with format 1 marks a mod as a pack. `MachineLookDef` lists the pictures and shaders that a pack may replace. The choices are in the mod settings under `RFE_MachineLooks`, not in saves. A faulty file keeps the original, and the log names it. 2fe756d
 
@@ -18,15 +19,18 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 
 ### Also new
 
-- **The palette button** in the panel of a machine opens "Machine looks" with that machine selected.
+- **The palette button** in the panel of a machine opens "Machine looks" with that machine selected. You also find this window in the mod settings.\
+  ![The palette button](https://umanamente.github.io/rfe/releases/1.4.0/palette.jpg)
 
   > `LookButton` patches `MainTabWindow_Inspect.DoInspectPaneButtons` with low priority, so that it runs after `ReportButton`. It shows when one object is selected and `SkinCatalog.LookOf` finds a `MachineLookDef` for it. 6514bcd
 
-- **Machines with their own look** are listed under "All machines". There you can return one or all of them to the look you chose for all machines. "Undo" takes this back.
+- **Machines with their own look** are listed under "All machines". There you can return one or all of them to the look you chose for all machines. "Undo" takes this back.\
+  ![Machines with their own look](https://umanamente.github.io/rfe/releases/1.4.0/window.jpg)
 
   > `SkinManager.Choose` takes several choices at once and refreshes the pictures only once. A machine without a saved choice follows the common pack. 0877516
 
-- **Published packs** appear under "Find packs", where you can install them from Steam. The first one is Classic Look, which draws the machines like Project RimFactory Revived.
+- **Published packs** appear under "Find packs", where you can install them from Steam. The first one is Classic Look, which draws the machines like Project RimFactory Revived.\
+  ![Classic Look](https://umanamente.github.io/rfe/releases/1.4.0/classic.jpg)
 
   > The list is `RetexturePacks/catalog.json` in the mod, and the game loads nothing from the internet for it. To add a pack from the Steam Workshop, open a pull request with an entry and a picture. It appears with the next update of the mod. 2fe756d
 
@@ -43,6 +47,10 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 - **Fish farms** show their status text over the water of the tank. It used to appear below the building.
 
   > `Building_ProgrammableAssembler` placed the text of buildings with `CompFishTank` below the case, as it does for furnaces. The last line now ends at the lower edge of the water. Furnaces are unchanged. 93bc133
+
+- **Crates and colonists** in front of a milker, a shearer or a blast furnace are no longer partly hidden behind it. The tops of crates and drone columns now also cover the belts and ports behind them.
+
+  > These machines were in the altitude layers `Projectile` and `Gas` and are now in `Building`. `CompTallTop` prints the part of a tall sprite behind its building again, above belts, ports and displays. The fermenting tank raises only its hatch. 62806f1
 
 ### Good to know
 

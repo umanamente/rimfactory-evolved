@@ -1,4 +1,4 @@
-The text knows the commits from v1.3.0 to 0877516187.
+The text knows the commits from v1.3.0 to 62806f1270.
 Written by claude-opus-5-6, profile claude-api, 2026-12-29.
 Completed by claude-opus-5-6, profile claude-api, 2026-12-30.
 
@@ -17,6 +17,7 @@ Completed by claude-opus-5-6, profile claude-api, 2026-12-30.
 - Search less often for machines that wait for power (#73) 74fee95
 - Keep the status of a fish farm inside its pool 93bc133
 - Ship the list of retexture packs with the mod d590333
+- Draw a crate in front of the machine behind it 62806f1
 
 ### Not noticeable for players
 
