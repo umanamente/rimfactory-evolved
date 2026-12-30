@@ -54,11 +54,12 @@ public class FermenterTests
             .Elements("ThingDef").Single(d => (string)d.Element("defName") == "PRF_FermentingBarrel");
 
     [Fact]
-    public void RaisedHatchDrawsInFrontOfWortAndTheNextTank()
+    public void OnlyTheHatchIsRaisedAboveTheLayerOfMachines()
     {
+        // A raised housing would cut off the top of a crate in front of the tank.
         var tank = LoadTank();
-        Assert.Equal("ItemImportant", (string)tank.Element("altitudeLayer"));
-        Assert.True((bool?)tank.Element("graphicData").Element("addTopAltitudeBias"));
+        Assert.Equal("Building", (string)tank.Element("altitudeLayer"));
+        Assert.Null(tank.Element("graphicData").Element("addTopAltitudeBias"));
     }
 
     [Fact]

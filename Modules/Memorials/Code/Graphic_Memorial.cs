@@ -78,6 +78,7 @@ public sealed class Graphic_Memorial : Graphic_Single
     {
         base.Print(layer, thing, extraRotation);
         if (layer is not SectionLayer_ThingsGeneral || thing is not Building || !thing.Spawned) return;
+        TallTop.Print(layer, thing, this);
 
         Vector3 origin = thing.TrueCenter() + DrawOffset(thing.Rotation);
         if (design > 0) PrintDust(layer, origin);
@@ -113,7 +114,7 @@ public sealed class Graphic_Memorial : Graphic_Single
             dustCorners = [new(-drawSize.x, -drawSize.y), new(-drawSize.x, drawSize.y),
                            new(drawSize.x, drawSize.y), new(drawSize.x, -drawSize.y)];
         }
-        origin.y += .02f;
+        origin.y = TallTop.Altitude + .02f;
         for (int i = 0; i < 12; i++)
             Printer_Plane.PrintPlane(layer, origin, drawSize, dust, uvs: dustCorners,
                 topVerticesAltitudeBias: 0f, uvzPayload: design * 32 + i);

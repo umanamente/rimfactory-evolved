@@ -141,7 +141,8 @@ internal sealed class DroneDockDisplay(Map map, ThingDef model, DroneDockKind ki
                 uploaded = snapshot;
             }
 
-            position.y = AltitudeLayer.LayingPawn.AltitudeFor();
+            // The hatch stays behind the top of a building in front. The column's own top is one of those.
+            position.y = TallTop.Altitude + (kind == DroneDockKind.Column ? .01f : -.01f);
             var transform = Matrix4x4.TRS(position, Quaternion.identity, new Vector3(4f, 1f, 4f));
             Graphics.DrawMesh(MeshPool.plane10, transform, material, 0, null, 0, properties);
             return true;
