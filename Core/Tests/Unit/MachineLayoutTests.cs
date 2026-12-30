@@ -112,6 +112,20 @@ public class MachineLayoutTests
     }
 
     [Fact]
+    public void AnItemIsShownWithoutItsEmptyEdge()
+    {
+        byte[] alpha =
+        [
+            0, 0, 0, 0,
+            0, 9, 255, 0,
+            0, 200, 0, 0
+        ];
+        Assert.Equal((1, 1, 2, 2), OpaqueArea.Of(alpha, 4, 3));
+        Assert.Null(OpaqueArea.Of(new byte[12], 4, 3));
+        Assert.Null(OpaqueArea.Of([255, 255], 2, 1));
+    }
+
+    [Fact]
     public void APackPlacesTheSockets()
     {
         Assert.Null(Read(Format1).Sockets);

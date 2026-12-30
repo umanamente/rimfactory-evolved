@@ -81,7 +81,7 @@ The first layer is at the bottom. Up to 10 layers can show at the same time.
 | `text` | text |  | The text. It may hold up to two values, for example {progress}%. |
 | `area` | picture, text | `0 0 100 100` | Position and size in percent of the machine picture. Values are possible, for example 20 80 {progress}*0.6 5. |
 | `rotate` | picture, text | `0` | Clockwise turn in degrees around the middle of the area. |
-| `fit` | picture | `contain` | How the picture fills the area: contain keeps its proportions, stretch does not. |
+| `fit` | picture | `contain` | How the picture fills the area: contain keeps its proportions, stretch does not. trim is contain without the empty edge of the picture of an item. |
 | `visible` | picture | `0 0 100 100` | The visible part of the area in percent. 0 0 {progress} 100 makes a bar that grows to the right. |
 | `mask` | picture |  | A PNG file in shades of gray for a shape that fills up. Dark parts appear first, white parts last. |
 | `reveal` | picture | `100` | How much of the mask is shown, 0 to 100, for example {progress}. |
