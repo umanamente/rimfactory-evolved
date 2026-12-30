@@ -5,6 +5,7 @@ A pack can be one picture. Everything after the first section is optional.
 - [Replace a picture](#replace-a-picture)
 - [Add layers without a shader](#add-layers-without-a-shader)
 - [Hide parts of a machine](#hide-parts-of-a-machine)
+- [Move the arms of an animal station](#move-the-arms-of-an-animal-station)
 - [Draw a wagon with sides](#draw-a-wagon-with-sides)
 - [Use other fonts](#use-other-fonts)
 - [Replace a shader](#replace-a-shader)
@@ -131,6 +132,18 @@ Two examples from our own pack:
 | `model` | Courier, caravan and construction wagon | The 3D model. Your flat picture drives instead |
 
 If a machine does not have a part, the log lists the parts that it has.
+
+## Move the arms of an animal station
+
+The milker, the shearer and the animal harvesters send arms to the animals. If your picture has the openings in other places, write where the arms leave the case:
+
+```xml
+<Machine>
+  <sockets>95 50 70</sockets>
+</Machine>
+```
+
+The numbers are percent of the picture: the distance of the right openings from the left edge, then the heights of the upper and the lower openings from the top. The left side mirrors the right side. The arms lie above the picture, so end them at the edge of the case and paint the openings there.
 
 ## Draw a wagon with sides
 

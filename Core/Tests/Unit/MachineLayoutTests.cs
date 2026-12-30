@@ -87,6 +87,9 @@ public class MachineLayoutTests
     [Theory]
     [InlineData("<Machine><sound>x</sound></Machine>", "<sound> is not known", 0)]
     [InlineData("<Machine><hide>door</hide></Machine>", "no part \"door\"", 0)]
+    [InlineData("<Machine><sockets>95 50</sockets></Machine>", "<sockets> needs 3 numbers", 0)]
+    [InlineData("<Machine><sockets>95 50 170</sockets></Machine>", "<sockets> needs 3 numbers", 0)]
+    [InlineData("<Machine><sockets>95 50 {progress}</sockets></Machine>", "<sockets> needs 3 numbers", 0)]
     [InlineData("<Machine><layers><movie/></layers></Machine>", "not a kind of layer", 0)]
     [InlineData("<Machine><layers><picture><sparkle>1</sparkle></picture></layers></Machine>", "<sparkle> is not known", 1)]
     [InlineData("<Machine><layers><picture><source>{charge}</source></picture></layers></Machine>", "{charge} cannot be used", 0)]
@@ -106,6 +109,15 @@ public class MachineLayoutTests
         var layout = Read(xml);
         Assert.Contains(layout.Problems, p => p.Contains(message));
         Assert.Equal(layers, layout.Layers.Count);
+    }
+
+    [Fact]
+    public void APackPlacesTheSockets()
+    {
+        Assert.Null(Read(Format1).Sockets);
+        var layout = Read("<Machine><sockets>95 50 69.5</sockets></Machine>");
+        Assert.Empty(layout.Problems);
+        Assert.Equal((95, 50, 69.5f), layout.Sockets);
     }
 
     [Fact]
