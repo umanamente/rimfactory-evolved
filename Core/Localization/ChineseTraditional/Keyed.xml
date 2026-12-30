@@ -545,7 +545,8 @@
   <RFE.Looks.Missing>{0}（未啟用）</RFE.Looks.Missing>
   <RFE.Looks.Faulty>此材質包的部分檔案有錯誤，因此改用原始外觀。遊戲日誌中列出了這些檔案。</RFE.Looks.Faulty>
   <RFE.Looks.None>沒有啟用的材質包。將材質包加入模組清單後，即可在此選擇每台機器的外觀。</RFE.Looks.None>
-  <RFE.Looks.Choose>選擇外觀</RFE.Looks.Choose>
+  <RFE.Looks.Own>此機器的單獨外觀</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>通用材質包中沒有此機器的外觀，因此保留原始外觀。</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>用於所有未單獨選擇的機器</RFE.Looks.AllNote>
   <RFE.Looks.Original>原始外觀</RFE.Looks.Original>
   <RFE.Looks.Everywhere>全部使用此外觀（單獨選擇：{0}）</RFE.Looks.Everywhere>

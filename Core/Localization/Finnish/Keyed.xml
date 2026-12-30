@@ -540,7 +540,8 @@
   <RFE.Looks.Missing>{0} (ei käytössä)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Joissakin tämän paketin tiedostoissa on virheitä, joten niiden tilalla käytetään alkuperäistä ulkoasua. Tiedostot on nimetty pelin lokissa.</RFE.Looks.Faulty>
   <RFE.Looks.None>Yhtään tekstuuripakettia ei ole käytössä. Lisää paketti modiluetteloon, niin voit valita tässä kunkin koneen ulkoasun.</RFE.Looks.None>
-  <RFE.Looks.Choose>Valitse ulkoasu</RFE.Looks.Choose>
+  <RFE.Looks.Own>Tämän koneen oma ulkoasu</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Yhteisessä paketissa ei ole ulkoasua tälle koneelle, joten se säilyttää alkuperäisen.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Kaikille koneille, joilla ei ole omaa valintaa</RFE.Looks.AllNote>
   <RFE.Looks.Original>Alkuperäinen</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Käytä kaikissa (omia valintoja: {0})</RFE.Looks.Everywhere>

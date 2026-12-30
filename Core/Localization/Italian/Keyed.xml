@@ -540,7 +540,8 @@
   <RFE.Looks.Missing>{0} (non attivo)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Alcuni file di questo pacchetto contengono errori, quindi al loro posto si usa l’aspetto originale. Il registro del gioco indica i file.</RFE.Looks.Faulty>
   <RFE.Looks.None>Nessun pacchetto di texture è attivo. Aggiungi un pacchetto alla lista delle mod per scegliere qui l’aspetto di ogni macchina.</RFE.Looks.None>
-  <RFE.Looks.Choose>Scegli un aspetto</RFE.Looks.Choose>
+  <RFE.Looks.Own>Aspetto proprio di questa macchina</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Il pacchetto comune non ha un aspetto per questa macchina, quindi mantiene quello originale.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Per tutte le macchine senza una scelta propria</RFE.Looks.AllNote>
   <RFE.Looks.Original>Originale</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Usa ovunque (scelte separate: {0})</RFE.Looks.Everywhere>

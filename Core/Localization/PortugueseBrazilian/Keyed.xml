@@ -580,7 +580,8 @@
   <RFE.Looks.Missing>{0} (inativo)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Alguns arquivos deste pacote têm erros, por isso a aparência original é usada no lugar deles. O registro do jogo informa os arquivos.</RFE.Looks.Faulty>
   <RFE.Looks.None>Nenhum pacote de texturas está ativo. Adicione um pacote à lista de mods para escolher aqui a aparência de cada máquina.</RFE.Looks.None>
-  <RFE.Looks.Choose>Escolha uma aparência</RFE.Looks.Choose>
+  <RFE.Looks.Own>Aparência própria desta máquina</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>O pacote comum não tem uma aparência para esta máquina, então ela mantém a original.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Para todas as máquinas sem escolha própria</RFE.Looks.AllNote>
   <RFE.Looks.Original>Original</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Usar em todas (escolhas próprias: {0})</RFE.Looks.Everywhere>

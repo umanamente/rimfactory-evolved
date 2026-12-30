@@ -17,7 +17,7 @@ internal sealed class SkinWindow : Window
     private const float Panel = 332, OptionPicture = 112, OptionHeight = 192;
     private const int Columns = 6;
     internal static readonly Color Note = new(.74f, .76f, .78f), Chosen = new(.94f, .78f, .42f),
-        Back = new(.15f, .18f, .2f), Raised = new(.23f, .26f, .3f), Edge = new(.27f, .31f, .35f);
+        Back = new(.15f, .18f, .2f), Raised = new(.23f, .26f, .3f), Edge = new(.27f, .31f, .35f), Used = new(.5f, .54f, .58f);
 
     private readonly SkinPreviews previews = new();
     private readonly QuickSearchWidget search = new();
@@ -214,9 +214,18 @@ internal sealed class SkinWindow : Window
         float y = 0;
         Text.Anchor = TextAnchor.UpperLeft;
         Paragraph(ref y, view.width, selected?.Title ?? "RFE.Looks.All".Translate(), Color.white);
-        Paragraph(ref y, view.width, (selected == null ? "RFE.Looks.AllNote" : "RFE.Looks.Choose").Translate(), Note);
+        if (selected == null) Paragraph(ref y, view.width, "RFE.Looks.AllNote".Translate(), Note);
         if (selected != null && SkinManager.Faulty.Contains(selected.defName))
             Paragraph(ref y, view.width, "RFE.Looks.Faulty".Translate(), ColorLibrary.RedReadable);
+        bool lacks = selected != null && SkinManager.Packs.Any(p => p.Id == SkinManager.Choice(SkinManager.Default) && !p.Has(selected));
+        if (selected != null)
+        {
+            y += 4;
+            CommonLook(ref y, view.width);
+            if (lacks) Paragraph(ref y, view.width, "RFE.Looks.NotInCommon".Translate(), Note);
+            y += 8;
+            Paragraph(ref y, view.width, "RFE.Looks.Own".Translate(), Note);
+        }
         y += 6;
         float width = (view.width - Gap) / 2;
         int i = 0;
@@ -228,7 +237,7 @@ internal sealed class SkinWindow : Window
         y += (i + 1) / 2 * (OptionHeight + Gap);
         Text.Anchor = TextAnchor.UpperLeft;
         if (SkinManager.Packs.Count == 0) Paragraph(ref y, view.width, "RFE.Looks.None".Translate(), Note);
-        else if (selected != null && !covered.Values.Any(c => c.Contains(selected)))
+        else if (selected != null && !lacks && !covered.Values.Any(c => c.Contains(selected)))
             Paragraph(ref y, view.width, "RFE.Looks.NoPack".Translate(), Note);
         if (selected == null && SkinManager.OwnChoices > 0)
         {
@@ -246,11 +255,6 @@ internal sealed class SkinWindow : Window
     private IEnumerable<Look> Options()
     {
         string choice = SkinManager.Choice(selected?.defName ?? SkinManager.Default);
-        if (selected != null)
-        {
-            var common = SkinManager.CommonPackFor(selected);
-            yield return new("RFE.Looks.Default".Translate(), common?.Name ?? Mod, null, common);
-        }
         yield return new(Mod, "RFE.Looks.Original".Translate(), selected == null ? null : SkinManager.Original, null);
         foreach (var pack in SkinManager.Packs)
             if (selected == null)
@@ -261,16 +265,41 @@ internal sealed class SkinWindow : Window
             yield return new(NameOf(choice), "", choice, null);
     }
 
+    // The row of a machine without a choice of its own.
+    private void CommonLook(ref float y, float width)
+    {
+        string text = "RFE.Looks.Default".Translate();
+        const float left = 60;
+        float space = width - left - 32, height = Text.CalcHeight(text, space);
+        var rect = new Rect(0, y, width, Mathf.Max(58, height + 36));
+        var common = SkinManager.CommonPackFor(selected);
+        bool chosen = SkinManager.Choice(selected.defName) == null;
+        if (Card(rect, chosen)) SkinManager.Choose(selected.defName, null);
+        if (chosen) Tick(rect);
+        Draw(new Rect(10, y + (rect.height - 40) / 2, 40, 40), selected, m => previews.Get(m, common));
+        Widgets.Label(new Rect(left, y + 8, space, height), text);
+        Text.Font = GameFont.Tiny;
+        GUI.color = Note;
+        Widgets.Label(new Rect(left, y + height + 10, width - left - 8, 20), (common?.Name ?? Mod).Truncate(width - left - 8));
+        GUI.color = Color.white;
+        Text.Font = GameFont.Small;
+        y += rect.height + Gap;
+    }
+
+    private static void Tick(Rect rect) => GUI.DrawTexture(new Rect(rect.xMax - 28, rect.y + 4, 24, 24), Widgets.CheckboxOnTex);
+
     private void Option(Rect rect, Look look)
     {
         string key = selected?.defName ?? SkinManager.Default;
         bool chosen = SkinManager.Choice(key) == look.Id;
-        if (Card(rect, chosen)) SkinManager.Choose(key, look.Id);
+        // The machine shows this look because all machines have it.
+        bool used = selected != null && SkinManager.Choice(key) == null && SkinManager.CommonPackFor(selected) == look.Pack;
+        if (Card(rect, chosen, used)) SkinManager.Choose(key, look.Id);
         var picture = new Rect(rect.x + (rect.width - OptionPicture) / 2, rect.y + 10, OptionPicture, OptionPicture);
         if (selected != null) Draw(picture, selected, m => previews.Get(m, look.Pack));
         else Tiles(picture, look.Pack == null ? samples.GetRange(0, Mathf.Min(4, samples.Count)) : packSamples[look.Pack],
             m => previews.Get(m, look.Pack));
-        if (chosen) GUI.DrawTexture(new Rect(rect.xMax - 28, rect.y + 4, 24, 24), Widgets.CheckboxOnTex);
+        if (chosen) Tick(rect);
         Text.Anchor = TextAnchor.UpperCenter;
         var name = new Rect(rect.x + 4, picture.yMax + 6, rect.width - 8, 44);
         Widgets.Label(name, look.Name);
@@ -287,11 +316,11 @@ internal sealed class SkinWindow : Window
         panelScroll = Vector2.zero;
     }
 
-    internal static bool Card(Rect rect, bool chosen)
+    internal static bool Card(Rect rect, bool chosen, bool used = false)
     {
         Widgets.DrawBoxSolid(rect, chosen || Mouse.IsOver(rect) ? Raised : Back);
-        GUI.color = chosen ? Chosen : Edge;
-        Widgets.DrawBox(rect, chosen ? 2 : 1);
+        GUI.color = chosen ? Chosen : used ? Used : Edge;
+        Widgets.DrawBox(rect, chosen || used ? 2 : 1);
         GUI.color = Color.white;
         if (!Widgets.ButtonInvisible(rect)) return false;
         SoundDefOf.Click.PlayOneShotOnCamera();
