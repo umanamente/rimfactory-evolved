@@ -1,8 +1,11 @@
 - "retexture pack": A separate mod that changes only the pictures of machines, not how they work.
 - "a different one for each type of machine": "One" is a pack. The choice applies to all machines of a type, not to a single machine on the map.
 - "copies the original pictures as samples": The game copies the mod's own pictures into a separate folder. The author of a pack uses them as a base to draw over.
-- "the list is still empty": The list of published packs in the "Find packs" window. No pack has been added to it yet.
+- "The palette button": A small button with the picture of a painter's palette. The button shows no name, only this picture.
+- "the panel of a machine": The information panel that RimWorld shows on the screen when a machine is selected, not a part of the machine.
+- "return one or all of them": The machines get the look chosen for all machines again. They are not moved or given back to anyone.
 - "machines with bills": Machines that make goods from production orders. A bill is RimWorld's word for such an order, not an invoice.
 - "search all machines for them": "Them" are the machines that are switched on but have no power and wait to start again.
 - "Now it usually stops at the seventh.": "It" is the game. It stops searching when it has found seven waiting machines. The machines themselves do not stop.
+- "status text": The short text that the game draws on the map at a fish farm, such as the name of the current bill.
 - "Free retexture packs": "Free" means that the pack costs nothing.

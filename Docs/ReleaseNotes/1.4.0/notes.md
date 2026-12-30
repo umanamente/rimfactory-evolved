@@ -18,6 +18,14 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 
 ### Also new
 
+- **The palette button** in the panel of a machine opens "Machine looks" with that machine selected.
+
+  > `LookButton` patches `MainTabWindow_Inspect.DoInspectPaneButtons` with low priority, so that it runs after `ReportButton`. It shows when one object is selected and `SkinCatalog.LookOf` finds a `MachineLookDef` for it. 6514bcd
+
+- **Machines with their own look** are listed under "All machines". There you can return one or all of them to the look you chose for all machines. "Undo" takes this back.
+
+  > `SkinManager.Choose` takes several choices at once and refreshes the pictures only once. A machine without a saved choice follows the common pack. 0877516
+
 - **Published packs** appear under "Find packs", where you can install them from Steam. The first one is Classic Look, which draws the machines like Project RimFactory Revived.
 
   > The list is `RetexturePacks/catalog.json` in the mod, and the game loads nothing from the internet for it. To add a pack from the Steam Workshop, open a pull request with an entry and a picture. It appears with the next update of the mod. 2fe756d
@@ -31,6 +39,10 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 - **Large bases** slow the game down less while many machines wait for power. The game used to search all machines for them all the time. Now it usually stops at the seventh.
 
   > A transpiler on `PowerNet.PowerNetTick` ends the search at seven waiting consumers, except in every 30th tick, when the game uses the full list. Machines restart as before. If the game method looks different, it stays unchanged and the log has a warning. 74fee95
+
+- **Fish farms** show their status text over the water of the tank. It used to appear below the building.
+
+  > `Building_ProgrammableAssembler` placed the text of buildings with `CompFishTank` below the case, as it does for furnaces. The last line now ends at the lower edge of the water. Furnaces are unchanged. 93bc133
 
 ### Good to know
 
@@ -49,3 +61,7 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 - Packs can replace the fragment stage of a shader. A file that does not compile or fit the vertex stage is not used, and the log names the reason. 2fe756d
 
 - The offline tests can measure code coverage with `--coverage`. 8429f78
+
+- A pack can set where the arms of the milker, the shearer and the animal harvesters leave the case. `<sockets>` in `Machine.xml` takes three percentages of the picture: right, upper and lower. The left side mirrors the right one. be24743
+
+- The layer property `fit` has the new value `trim`. It works like `contain`, but first cuts off the empty edge around the picture of an item. 233c3ad
