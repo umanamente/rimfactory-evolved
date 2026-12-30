@@ -8,7 +8,8 @@ A retexture pack is a separate mod that changes the look of machines in RimFacto
 2. Enter a name and an author, and select the machines.
 3. Draw over the samples and save the pictures in the folder of the pack. The [guide](Guide.md) explains the files, and how to add moving layers and texts without a shader.
 4. Enable the pack, restart the game and select it in **Machine looks**. A picture that you save while this window is open appears on the map.
-5. Publish the pack in the Steam Workshop from the mod list of the game.
+5. Add an [icon](Guide.md#add-an-icon).
+6. Publish the pack in the Steam Workshop from the mod list of the game.
 
 To keep a pack on GitHub and check it after every change, start with the [template](https://github.com/umanamente/rfe-pack-template) instead.
 
@@ -16,7 +17,7 @@ A free pack may contain our pictures, models and shaders, changed or not, but no
 
 ## Add a pack to the list
 
-The pack must be in the Steam Workshop. Open a pull request that adds one picture to this folder and one entry to [catalog.json](catalog.json). If you do not use Git, [open an issue](https://github.com/umanamente/rimfactory-evolved/issues/new) with the link to the pack and the picture.
+The pack must be in the Steam Workshop and have an [icon](Guide.md#add-an-icon). Open a pull request that adds one picture to this folder and one entry to [catalog.json](catalog.json). If you do not use Git, [open an issue](https://github.com/umanamente/rimfactory-evolved/issues/new) with the link to the pack and the picture.
 
 ```json
 {

@@ -1,8 +1,9 @@
 # Guide for retexture packs
 
-A pack can be one picture. Everything after the first section is optional.
+A pack can be one picture. Every pack needs an icon, and all sections after that are optional.
 
 - [Replace a picture](#replace-a-picture)
+- [Add an icon](#add-an-icon)
 - [Add layers without a shader](#add-layers-without-a-shader)
 - [Hide parts of a machine](#hide-parts-of-a-machine)
 - [Move the arms of an animal station](#move-the-arms-of-an-animal-station)
@@ -18,6 +19,7 @@ A pack can be one picture. Everything after the first section is optional.
 ```text
 MyPack/
   About/About.xml
+  About/ModIcon.png        the icon of the pack
   Defs/Pack.xml
   Skin/
     Fonts/                 your own fonts
@@ -34,6 +36,10 @@ Save your picture under the name of the sample. These rules apply:
 - If a machine has pictures that end in `_north`, `_east`, `_south` and `_west`, draw all of them. They change only together.
 - Draw the light from the north west and a dark outline to match the game.
 - A folder whose name ends in `Parts` holds pictures that several machines share.
+
+## Add an icon
+
+The icon shows your pack in the mod list of the game and on our website. Save it as `About/ModIcon.png`: a PNG picture of 128 × 128 pixels, best with a transparent ground. It is often shown only 32 pixels wide, so choose a simple picture. The [Pack Studio](https://github.com/umanamente/rfe-pack-studio) makes the file from any picture: open the pack and select **Add an icon**.
 
 ## Add layers without a shader
 
