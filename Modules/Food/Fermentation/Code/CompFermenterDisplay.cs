@@ -1,3 +1,4 @@
+using ProjectRimFactory.Common;
 using UnityEngine;
 using Verse;
 
@@ -35,6 +36,20 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
             return FermenterState.Read(power, progress, waiting, queued, !tank.AllowProductionThingQueue);
         }
 
+        public override void PostSpawnSetup(bool respawningAfterLoad)
+        {
+            base.PostSpawnSetup(respawningAfterLoad);
+            ((Building_ProgrammableAssembler)parent).LayerLift = FermenterGraphics.HatchLift;
+        }
+
+        // Unlike the display, the hatch also belongs to a retexture pack that hides the animation.
+        public override void PostDraw()
+        {
+            base.PostDraw();
+            if (parent.Spawned)
+                FermenterGraphics.DrawHatch(parent.DrawPos, parent.def.graphicData.drawSize, parent.Graphic.MatAt(parent.Rotation, parent));
+        }
+
         public override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             if (!parent.Spawned) return;
@@ -53,18 +68,47 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
         };
         private static readonly int State = Shader.PropertyToID("_TankState");
         private static readonly MaterialPropertyBlock Data = new();
-        // Match Graphic.DrawWorker's addTopAltitudeBias. One row separates the housings
-        // by sin(2°) in depth, so the rear tap must stay closer than that to its tank.
-        private static readonly Quaternion Tilt = Quaternion.Euler(Vector3.left * 2f);
         private const float DisplayLift = .01f;
+        // The tank fills one cell. The rest of the sprite stands in front of the cell behind it, with its wort or another tank.
+        private const float BackEdge = .5f - TallTop.Seam;
+        private static Mesh hatch, hatchDisplay;
+
+        internal static float HatchLift => AltitudeLayer.ItemImportant.AltitudeFor() - AltitudeLayer.Building.AltitudeFor();
+
+        internal static void DrawHatch(Vector3 position, Vector2 size, Material material)
+        {
+            position.y = AltitudeLayer.ItemImportant.AltitudeFor();
+            Graphics.DrawMesh(hatch ??= Top(0, size.y), Matrix4x4.TRS(position, Quaternion.identity, new Vector3(size.x, 1, size.y)),
+                material, 0);
+        }
+
+        // The part of a unit plane behind the back edge, for a plane of this height with this offset from the tank.
+        private static Mesh Top(float offset, float height)
+        {
+            float from = (BackEdge - offset) / height;
+            var mesh = new Mesh
+            {
+                name = "RFE tank hatch",
+                vertices = [new(-.5f, 0, from), new(-.5f, 0, .5f), new(.5f, 0, .5f), new(.5f, 0, from)],
+                uv = [new(0, from + .5f), new(0, 1), new(1, 1), new(1, from + .5f)],
+                triangles = [0, 1, 2, 0, 2, 3]
+            };
+            mesh.RecalculateNormals();
+            mesh.RecalculateBounds();
+            return mesh;
+        }
 
         internal static void Draw(Vector3 position, Vector2 size, FermenterState state)
         {
             Data.SetVector(State, new Vector4(state.Level, (float)state.Lamp, (float)state.Tap, state.Powered ? 1f : 0f));
             // Bound the overlay to the hatch, indicators and faucet on the 1254 px canvas.
-            position += Tilt * new Vector3(-61f / 1254 * size.x, DisplayLift, 159f / 1254 * size.y);
+            float up = 159f / 1254 * size.y;
+            position += new Vector3(-61f / 1254 * size.x, DisplayLift, up);
             var scale = new Vector3(400f / 1254 * size.x, 1, 832f / 1254 * size.y);
-            Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(position, Tilt, scale),
+            Graphics.DrawMesh(MeshPool.plane10, Matrix4x4.TRS(position, Quaternion.identity, scale),
+                Overlay, 0, null, 0, Data);
+            position.y = AltitudeLayer.ItemImportant.AltitudeFor() + DisplayLift;
+            Graphics.DrawMesh(hatchDisplay ??= Top(up, scale.z), Matrix4x4.TRS(position, Quaternion.identity, scale),
                 Overlay, 0, null, 0, Data);
         }
     }

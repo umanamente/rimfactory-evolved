@@ -11,6 +11,12 @@
 
 Static bodies cost almost nothing per frame because they are part of the section mesh. After a visible state change, mark that section dirty. Do not redraw a static body every frame to animate one small part.
 
+### Overlap
+
+What stands closer to the player covers what stands behind it. Keep a machine in the `Building` layer, where the game already draws the southern neighbor in front. A machine in a higher layer cuts off the top of a crate in front of it.
+
+A sprite that reaches past the back edge of its building needs [CompTallTop](../../../Core/Framework/Components/CompTallTop.cs). It prints that top again above belts, ports and displays, and below items and pawns.
+
 ## Belts and arms
 
 [SectionLayer_Transit](../../../Modules/Logistics/Shared/Code/Rendering/SectionLayer_Transit.cs) owns the drawing of one map section.
