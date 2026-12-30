@@ -585,5 +585,5 @@
   <RFE.Looks.Step3>Elige tu paquete en la ventana de aspecto de las máquinas. Mientras esté abierta, cada imagen que guardes aparecerá en el mapa.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Abrir la carpeta del paquete</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Abrir las muestras</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Las muestras son las imágenes originales. Se guardan fuera del paquete, porque la licencia no permite publicarlas sin cambios.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Las muestras son las imágenes originales. Se guardan fuera del paquete, para que este contenga solo los archivos que modifiques.</RFE.Looks.SamplesNote>
 </LanguageData>

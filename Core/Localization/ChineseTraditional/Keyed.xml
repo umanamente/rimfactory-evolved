@@ -590,5 +590,5 @@
   <RFE.Looks.Step3>在機器外觀視窗中選擇你的材質包。視窗開啟時，你儲存的每張圖片都會顯示在地圖上。</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>開啟材質包資料夾</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>開啟樣本</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>樣本是原始圖片。授權條款不允許未經修改就發布它們，因此樣本存放在材質包之外。</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>樣本是原始圖片。樣本存放在材質包之外，這樣包裡只有你修改過的檔案。</RFE.Looks.SamplesNote>
 </LanguageData>

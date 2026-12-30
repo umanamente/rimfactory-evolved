@@ -587,5 +587,5 @@
   <RFE.Looks.Step3>Выберите свой набор в окне внешнего вида машин. Пока это окно открыто, каждая сохранённая картинка появляется на карте.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Открыть папку набора</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Открыть образцы</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Образцы это исходные картинки. Они лежат отдельно от набора, потому что лицензия не разрешает публиковать их без изменений.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Образцы это исходные картинки. Они лежат отдельно от набора, чтобы в наборе были только изменённые вами файлы.</RFE.Looks.SamplesNote>
 </LanguageData>

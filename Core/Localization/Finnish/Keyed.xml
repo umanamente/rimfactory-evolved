@@ -585,5 +585,5 @@
   <RFE.Looks.Step3>Valitse pakettisi koneiden ulkoasun ikkunassa. Kun ikkuna on auki, jokainen tallentamasi kuva ilmestyy kartalle.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Avaa paketin kansio</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Avaa mallit</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Mallit ovat alkuperäisiä kuvia. Ne säilytetään paketin ulkopuolella, koska lisenssi ei salli niiden julkaisemista muuttamattomina.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Mallit ovat alkuperäisiä kuvia. Ne säilytetään paketin ulkopuolella, jotta paketissa on vain muuttamasi tiedostot.</RFE.Looks.SamplesNote>
 </LanguageData>

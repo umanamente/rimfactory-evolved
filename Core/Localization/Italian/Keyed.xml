@@ -585,5 +585,5 @@
   <RFE.Looks.Step3>Scegli il tuo pacchetto nella finestra dell’aspetto delle macchine. Finché è aperta, ogni immagine salvata compare sulla mappa.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Apri la cartella del pacchetto</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Apri i campioni</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>I campioni sono le immagini originali. Restano fuori dal pacchetto, perché la licenza non permette di pubblicarle senza modifiche.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>I campioni sono le immagini originali. Restano fuori dal pacchetto, così il pacchetto contiene solo i file che modifichi.</RFE.Looks.SamplesNote>
 </LanguageData>

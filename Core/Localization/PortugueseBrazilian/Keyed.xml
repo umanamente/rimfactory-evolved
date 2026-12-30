@@ -625,5 +625,5 @@
   <RFE.Looks.Step3>Escolha seu pacote na janela de aparência das máquinas. Enquanto ela estiver aberta, cada imagem salva aparece no mapa.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Abrir a pasta do pacote</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Abrir os modelos</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Os modelos são as imagens originais. Eles ficam fora do pacote, porque a licença não permite publicá-los sem alterações.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Os modelos são as imagens originais. Eles ficam fora do pacote, para que ele contenha só os arquivos que você alterar.</RFE.Looks.SamplesNote>
 </LanguageData>

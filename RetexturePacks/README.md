@@ -12,7 +12,7 @@ A retexture pack is a separate mod that changes the look of machines in RimFacto
 
 To keep a pack on GitHub and check it after every change, start with the [template](https://github.com/umanamente/rfe-pack-template) instead.
 
-A pack may contain changed versions of our pictures and shaders. It may not contain unchanged ones. [Section 2.1 of the license](../LICENSE) lists the conditions.
+A free pack may contain our pictures, models and shaders, changed or not, but not the logo. You may not use them in other mods or projects. [Section 2.1 of the license](../LICENSE) lists the conditions.
 
 ## Add a pack to the list
 
