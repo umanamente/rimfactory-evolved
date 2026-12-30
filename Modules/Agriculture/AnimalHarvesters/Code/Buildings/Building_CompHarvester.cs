@@ -47,9 +47,9 @@ namespace ProjectRimFactory.AnimalStation
             // Route each actual yield separately, including animals with multiple resources.
             // Other gatherable components keep their normal collection behavior.
             var tick = Find.TickManager.TicksGame;
-            var port = UpperSocket;
+            var (right, upper, lower) = Skins.SkinLayers.Of(def)?.Sockets ?? (UpperSocket.x, UpperSocket.y, -.40f);
             var delta = pawn.Position.ToVector3Shifted() - DrawPos;
-            var socket = new Vector3(delta.x < 0 ? -port.x : port.x, 0, delta.z < 0 ? -.40f : port.y);
+            var socket = new Vector3(delta.x < 0 ? -right : right, 0, delta.z < 0 ? lower : upper);
             HarvestTool tool = comp switch
             {
                 CompShearable => new ShearArm(this, pawn, tick, socket),

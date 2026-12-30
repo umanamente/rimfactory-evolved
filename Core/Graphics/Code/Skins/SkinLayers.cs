@@ -51,6 +51,11 @@ internal sealed class SkinLayers
 
     internal bool Hides(string part) => layout.Hidden.Contains(part);
 
+    // The places of the arms in cells from the middle of the machine: right, upper and lower.
+    internal (float Right, float Upper, float Lower)? Sockets => layout.Sockets is not { } s ? null
+        : ((s.Right / 100 - .5f) * machine.graphicData.drawSize.x, (.5f - s.Upper / 100) * machine.graphicData.drawSize.y,
+            (.5f - s.Lower / 100) * machine.graphicData.drawSize.y);
+
     // True if the machine on the map must be drawn again.
     internal static bool Apply(MachineLookDef look, SkinPack pack)
     {

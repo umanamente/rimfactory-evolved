@@ -49,6 +49,8 @@ internal sealed class MachineLayout
     internal readonly HashSet<string> Hidden = new();
     internal readonly List<Layer> Layers = new();
     internal readonly List<string> Problems = new();
+    // Where the arms of an animal station leave the case, in percent of the picture. Null keeps the places of the mod.
+    internal (float Right, float Upper, float Lower)? Sockets { get; private set; }
 
     private readonly IReadOnlyCollection<string> values;
 
@@ -74,6 +76,10 @@ internal sealed class MachineLayout
                         if (parts.Contains(name)) Hidden.Add(name);
                         else Problem(element, $"this machine has no part \"{name}\" to hide{Known(parts)}");
                     break;
+                case "sockets":
+                    if (ReadSockets(element.Value) is { } sockets) Sockets = sockets;
+                    else Problem(element, "<sockets> needs 3 numbers from 0 to 100: right upper lower");
+                    break;
                 case "layers":
                     foreach (var layer in element.Elements()) Read(layer);
                     break;
@@ -81,6 +87,17 @@ internal sealed class MachineLayout
                     Problem(element, $"<{element.Name.LocalName}> is not known");
                     break;
             }
+    }
+
+    private static (float, float, float)? ReadSockets(string text)
+    {
+        try
+        {
+            var numbers = Numbers(text);
+            return numbers.Length == 3 && numbers.All(n => n.Value == null && n.Base is >= 0 and <= 100)
+                ? (numbers[0].Base, numbers[1].Base, numbers[2].Base) : null;
+        }
+        catch (FormatException) { return null; }
     }
 
     private void Read(XElement element)
