@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>StorageUnit</defName>
+    <group>Storage</group>
+    <machines>
+      <li>PRF_DigitalStorageUnit_I</li>
+    </machines>
+    <textures>
+      <li>Storage/CargoPlatform</li>
+      <li>Storage/CargoPlatform_Antenna</li>
+      <li>Storage/CargoPlatform_Body</li>
+      <li>Storage/DigitalIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>StorageArchive</defName>
+    <group>Storage</group>
+    <machines>
+      <li>PRF_ColdStorageUnit_I</li>
+    </machines>
+    <textures>
+      <li>Storage/ColdStorageUnit</li>
+      <li>Storage/ColdStorageUnit_Antenna</li>
+      <li>Storage/ColdStorageUnit_Body</li>
+      <li>Storage/ArchiveIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>StorageFridge</defName>
+    <group>Storage</group>
+    <machines>
+      <li>PRFCoolDSU</li>
+    </machines>
+    <textures>
+      <li>Storage/CoolDSU</li>
+      <li>Storage/CoolDSU_Antenna</li>
+      <li>Storage/CoolDSU_Body</li>
+      <li>Storage/RefrigeratedIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>StorageParts</defName>
+    <group>Storage</group>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_DigitalStorageUnit_I</li>
+      <li>PRF_ColdStorageUnit_I</li>
+      <li>PRFCoolDSU</li>
+    </machines>
+    <textures>
+      <li>Storage/StorageDisplay</li>
+    </textures>
+    <shaders>
+      <li>RFE_StorageDisplay</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

@@ -1,6 +1,6 @@
 # Architecture decision records
 
-The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists the 90 reviewed articles.
+The illustrated articles record the decisions made during the development of RimFactory Evolved, the prototypes considered and the reasons for the final designs. This index lists 91 articles.
 
 [Project history](../History/README.md) · [Illustrated website source](https://github.com/umanamente/rfe)
 
@@ -131,6 +131,7 @@ The illustrated articles record the decisions made during the development of Rim
 | ---: | --- | --- |
 | 76 | [Why we started RimFactory Evolved](why-we-started.md) | 25 December |
 | 77 | [How we reorganised the factory without breaking existing saves](reorganising-the-factory.md) | 25 December |
+| 91 | [Where the CPU puts the steel and where the GPU draws it](where-the-steel-is.md) | 16–22 December |
 
 ### Saves and compatibility
 

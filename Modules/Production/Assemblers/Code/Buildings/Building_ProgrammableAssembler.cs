@@ -16,7 +16,7 @@ using Verse.Sound;
 
 namespace ProjectRimFactory.SAL3.Things.Assemblers
 {
-    public abstract class Building_ProgrammableAssembler : Building_DynamicBillGiver, IPowerSupplyMachineHolder, IAssemblerQueue
+    public abstract partial class Building_ProgrammableAssembler : Building_DynamicBillGiver, IPowerSupplyMachineHolder, IAssemblerQueue
     {
         protected internal class BillReport : IExposable
         {
@@ -88,7 +88,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
         private CompOutputAdjustable compOutputAdjustable;
         private CompCookerDisplay cookerDisplay;
         private CompGrinderDisplay grinderDisplay;
-        private bool statusBelowBuilding;
+        private bool statusInPool;
         private CompFurnaceDisplay furnaceDisplay;
         private CompIndustrialDisplay industrialDisplay;
         private CompAssemblerDisplay assemblerDisplay;
@@ -313,7 +313,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
             cookerDisplay = GetComp<CompCookerDisplay>();
             grinderDisplay = GetComp<CompGrinderDisplay>();
             furnaceDisplay = GetComp<CompFurnaceDisplay>();
-            statusBelowBuilding = furnaceDisplay != null || GetComp<Industry.Aquaculture.CompFishTank>() != null;
+            statusInPool = GetComp<Industry.Aquaculture.CompFishTank>() != null;
             industrialDisplay = GetComp<CompIndustrialDisplay>();
             assemblerDisplay = GetComp<CompAssemblerDisplay>();
             MapManager = map.GetComponent<MapTickManager>();
@@ -816,7 +816,13 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                 label2 = "SAL3_Products".Translate(ThingQueue.Count, MaxThingQueueCount);
             }
             var vectorPos = GenMapUI.LabelDrawPosFor(this, 0f);
-            if (statusBelowBuilding)
+            if (statusInPool)
+            {
+                // The last line ends at the lower edge of the water, above the lamps and the feed box.
+                int lines = (label != string.Empty ? 1 : 0) + (label2 != string.Empty ? 1 : 0);
+                vectorPos.y += Find.CameraDriver.CellSizePixels * 1.4f - Text.CalcSize("0").y * lines;
+            }
+            else if (furnaceDisplay != null)
                 vectorPos.y += Find.CameraDriver.CellSizePixels * (def.size.z * .5f + .45f);
             else if (grinderDisplay != null)
                 vectorPos.y += Find.CameraDriver.CellSizePixels * 1.1f;
@@ -827,7 +833,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                 GenMapUI.DrawThingLabel(vectorPos, label, Color.white);
             }
 
-            vectorPos.y += Text.CalcSize(label).y;
+            if (label != string.Empty || !statusInPool) vectorPos.y += Text.CalcSize(label).y;
 
             //Don't show an Empty Line
             if (label2 != string.Empty)

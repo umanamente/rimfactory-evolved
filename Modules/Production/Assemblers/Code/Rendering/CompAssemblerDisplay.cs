@@ -1,5 +1,6 @@
 using System;
 using ProjectRimFactory.SAL3.Things.Assemblers.Special;
+using ProjectRimFactory.Skins;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -127,6 +128,8 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                     }
                 }
                 ResetDisplay();
+                SkinLayers.Of(parent.def)?.Draw(drawLoc, parent.Rotation,
+                    parent.IsBrokenDown() ? "broken" : machine.DisplayPowered ? "idle" : "off");
             }
             catch (Exception e)
             {
@@ -145,9 +148,16 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                 signal = default;
             }
             var model = Model;
-            AssemblerGraphics.DrawScreen(origin, parent.Rotation, model, icon, progress);
+            var skin = SkinLayers.Of(parent.def);
+            if (skin != null)
+            {
+                float speed = parent is Building_ProgrammableAssembler machine ? machine.EffectiveSpeed : 0;
+                skin.Draw(origin, parent.Rotation, "working", progress, speed > 0 ? totalWork / speed / GenTicks.TicksPerRealSecond : 0, icon.mainTexture);
+            }
+            if (skin?.Hides("screen") != true)
+                AssemblerGraphics.DrawScreen(origin, parent.Rotation, model, icon, progress);
             signal.Update(model, reading, tick);
-            if (signal.Level > 0)
+            if (signal.Level > 0 && skin?.Hides("signal") != true)
                 AssemblerGraphics.DrawSignal(origin, model, signal.Level, signal.Sweep(tick));
         }
     }

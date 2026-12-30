@@ -1555,4 +1555,184 @@
   <RFE_Report_AnswerSent>Thank you! Your answer was sent.</RFE_Report_AnswerSent>
   <!-- Translators: Shown if the answer of the player could not be sent. Reference: Core/Reports/Code. -->
   <RFE_Report_AnswerFailed>The answer could not be sent. Please try again later.</RFE_Report_AnswerFailed>
+  <!-- Translators: Button in the mod settings and title of the window where the player chooses a retexture pack for each machine.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Title>Machine looks</RFE.Looks.Title>
+  <!-- Translators: First card in the window. The choice applies to every machine without a choice of its own.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.All>All machines</RFE.Looks.All>
+  <!-- Translators: Wide row above the looks of a machine. It has no choice of its own and follows the card All machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Default>Same as all machines</RFE.Looks.Default>
+  <!-- Translators: Row for several similar machines. {0} is the name of the first machine, {1} the number of the others.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Several>{0} and {1} more</RFE.Looks.Several>
+  <!-- Translators: Row for screens, lights and moving parts that several machines use together. {0} is the text of RFE.Looks.Several.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Shared>Shared parts: {0}</RFE.Looks.Shared>
+  <!-- Translators: {0} is the ID of a chosen pack that is not active in the mod list.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Missing>{0} (not active)</RFE.Looks.Missing>
+  <!-- Translators: Shown for a machine whose chosen pack has errors.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Faulty>Some files of this pack have errors, so the original look is used instead. The game log names the files.</RFE.Looks.Faulty>
+  <!-- Translators: Shown beside the machines when no retexture pack is active.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.None>There are no active retexture packs. Add a pack to the mod list, and you can choose the look of each machine here.</RFE.Looks.None>
+  <!-- Translators: Above the pictures of the looks that the player can choose for the selected machine only.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Own>Own look of this machine</RFE.Looks.Own>
+  <!-- Translators: Under the row RFE.Looks.Default if the pack chosen for all machines does not change this machine.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NotInCommon>The common pack has no look for this machine, so it keeps the original one.</RFE.Looks.NotInCommon>
+  <!-- Translators: Under the title All machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.AllNote>For every machine without its own choice</RFE.Looks.AllNote>
+  <!-- Translators: Under the name RimFactory Evolved, which is the option without a pack.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Original>Original</RFE.Looks.Original>
+  <!-- Translators: Above the list of machines with their own look, if there is only one.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.OneOwn>1 machine has its own look</RFE.Looks.OneOwn>
+  <!-- Translators: Above the list of machines with their own look. {0} is their number, at least 2.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.SeveralOwn>{0} machines have their own look</RFE.Looks.SeveralOwn>
+  <!-- Translators: Button and tooltip. The machine then has the look that is chosen for all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.ReturnOne>Return it to the common look</RFE.Looks.ReturnOne>
+  <!-- Translators: Button. {0} is the number of machines, at least 2. They then have the look that is chosen for all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.ReturnAll>Return all {0} to the common look</RFE.Looks.ReturnAll>
+  <!-- Translators: Shown beside the button RFE.Looks.Undo after machines have returned to the common look.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Returned>Returned to the common look</RFE.Looks.Returned>
+  <!-- Translators: Button beside RFE.Looks.Returned.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Undo>Undo</RFE.Looks.Undo>
+  <!-- Translators: {0} is the number of machines that a pack changes, {1} the number of all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Count>{0} of {1} machines</RFE.Looks.Count>
+  <!-- Translators: Shown when the search finds nothing.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NoMatch>No machine has this name.</RFE.Looks.NoMatch>
+  <!-- Translators: Shown for a machine that no active pack changes.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NoPack>No active pack changes this machine.</RFE.Looks.NoPack>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Production>Production</RFE.Looks.Group.Production>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Industry>Industry</RFE.Looks.Group.Industry>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Mining>Mining</RFE.Looks.Group.Mining>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Logistics>Logistics</RFE.Looks.Group.Logistics>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Storage>Storage</RFE.Looks.Group.Storage>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Power>Power</RFE.Looks.Group.Power>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Agriculture>Agriculture</RFE.Looks.Group.Agriculture>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Food>Food</RFE.Looks.Group.Food>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
+  <!-- Translators: Heading of a group of machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Infrastructure>Lighting and research</RFE.Looks.Group.Infrastructure>
+  <!-- Translators: Button that opens the list of published retexture packs.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Find>Find packs</RFE.Looks.Find>
+  <!-- Translators: Title of that list.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.FindTitle>Find retexture packs</RFE.Looks.FindTitle>
+  <!-- Translators: Button that opens the form for a new pack, and the button that creates it.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Create>Create a pack</RFE.Looks.Create>
+  <!-- Translators: Title of that form.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.CreateTitle>Create a retexture pack</RFE.Looks.CreateTitle>
+  <!-- Translators: When the list has no packs yet.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.Empty>No pack has been added to the list yet.</RFE.Looks.Empty>
+  <!-- Translators: {0} is the author of a pack.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.By>by {0}</RFE.Looks.By>
+  <!-- Translators: {0} is the number of machines that a pack changes.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.Machines>{0} machines</RFE.Looks.Machines>
+  <!-- Translators: In place of the install button when the pack is on this computer.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.Installed>Installed</RFE.Looks.Installed>
+  <!-- Translators: In place of the install button when Steam is downloading the pack.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.Subscribed>Subscribed, Steam is downloading it</RFE.Looks.Subscribed>
+  <!-- Translators: Button.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.Install>Install from Steam</RFE.Looks.Install>
+  <!-- Translators: Button that opens the web page of a pack.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.OpenPage>Open page</RFE.Looks.OpenPage>
+  <!-- Translators: Button that opens the instructions on GitHub.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.AddYours>Add your pack to this list</RFE.Looks.AddYours>
+  <!-- Translators: Below the list after the player installed a pack.
+       Reference: FindPacksWindow.cs. -->
+  <RFE.Looks.AfterInstall>When Steam has downloaded the pack, enable it in the mod list and restart the game.</RFE.Looks.AfterInstall>
+  <!-- Translators: Label of a text field.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.PackName>Pack name</RFE.Looks.PackName>
+  <!-- Translators: Label of a text field.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Author>Author</RFE.Looks.Author>
+  <!-- Translators: {0} is the number of selected machines.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Redraw>Machines you want to redraw: {0}</RFE.Looks.Redraw>
+  <!-- Translators: Button that selects every machine.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.SelectAll>Select all</RFE.Looks.SelectAll>
+  <!-- Translators: Button that clears the selection.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.SelectNone>Clear</RFE.Looks.SelectNone>
+  <!-- Translators: Beside the button when something is missing.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.CreateNeeds>Enter a name and an author, and select at least one machine.</RFE.Looks.CreateNeeds>
+  <!-- Translators: Beside the button when the pack can be created.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.CreateNote>The game makes a mod folder with everything except your pictures.</RFE.Looks.CreateNote>
+  <!-- Translators: {0} is a folder.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Exists>This folder already exists: {0}</RFE.Looks.Exists>
+  <!-- Translators: {0} is the error from the system.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.CreateFailed>The pack could not be created. {0}</RFE.Looks.CreateFailed>
+  <!-- Translators: {0} is the name of the pack.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Done>The pack {0} is ready for your pictures.</RFE.Looks.Done>
+  <!-- Translators: First step for the author of a pack. The buttons RFE.Looks.OpenPack and RFE.Looks.OpenSamples are below.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Step1>Draw over the samples and save each picture in the folder of its machine in the pack. Keep the file name. You can leave out any machine.</RFE.Looks.Step1>
+  <!-- Translators: Second step.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Step2>Enable the pack in the mod list and restart the game.</RFE.Looks.Step2>
+  <!-- Translators: Third step.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.Step3>Choose your pack in the machine looks window. While that window is open, each picture you save appears on the map.</RFE.Looks.Step3>
+  <!-- Translators: Button.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.OpenPack>Open the pack folder</RFE.Looks.OpenPack>
+  <!-- Translators: Button.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.OpenSamples>Open the samples</RFE.Looks.OpenSamples>
+  <!-- Translators: Below the steps.
+       Reference: NewPackWindow.cs. -->
+  <RFE.Looks.SamplesNote>The samples are the original pictures. They are kept outside the pack, so that the pack holds only the files that you change.</RFE.Looks.SamplesNote>
 </LanguageData>

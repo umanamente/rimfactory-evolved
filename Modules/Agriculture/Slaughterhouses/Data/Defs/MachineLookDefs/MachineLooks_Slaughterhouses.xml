@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SlaughterhouseI</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Slaughterhouse</li>
+    </machines>
+    <textures>
+      <li>Farm/Slaughter</li>
+      <li>Farm/SlaughterIcon</li>
+      <li>Farm/SlaughterScorched</li>
+      <li>Farm/SlaughterLeft</li>
+      <li>Farm/SlaughterRight</li>
+      <li>Farm/SlaughterOpen</li>
+      <li>Farm/SlaughterFinger</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SlaughterhouseII</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_Slaughterhouse_II</li>
+    </machines>
+    <textures>
+      <li>Farm/Bolt</li>
+      <li>Farm/BoltBar</li>
+      <li>Farm/BoltBlast</li>
+      <li>Farm/BoltGas</li>
+      <li>Farm/BoltIcon</li>
+      <li>Farm/BoltLeft</li>
+      <li>Farm/BoltOpen</li>
+      <li>Farm/BoltRight</li>
+      <li>Farm/BoltSpots</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SlaughterhouseParts</defName>
+    <group>Agriculture</group>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_Slaughterhouse</li>
+      <li>PRF_Slaughterhouse_II</li>
+    </machines>
+    <textures>
+      <li>Farm/SlaughterGrip</li>
+    </textures>
+    <shaders>
+      <li>RFE_StationParts</li>
+      <li>RFE_StationSpray</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

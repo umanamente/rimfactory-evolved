@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>DroneStation</defName>
+    <group>Drones</group>
+    <machines>
+      <li>PRF_MiniDroneColumn</li>
+    </machines>
+    <textures>
+      <li>Drones/DroneColumn</li>
+      <li>Drones/DroneColumn_m</li>
+      <li>Drones/DroneColumnIcon</li>
+    </textures>
+    <shaders>
+      <li>RFE_Dock</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MiniHelper</defName>
+    <group>Drones</group>
+    <machines>
+      <li>PRF_MiniHelper</li>
+    </machines>
+    <textures>
+      <li>Drones/MiniDroneStation</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MiniHelperAtomic</defName>
+    <group>Drones</group>
+    <machines>
+      <li>PRF_MiniHelperAtomic</li>
+    </machines>
+    <textures>
+      <li>Drones/MiniDroneStationAtomic</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MiniHelperFishing</defName>
+    <group>Drones</group>
+    <machines>
+      <li>PRF_MiniHelperFishing</li>
+    </machines>
+    <textures>
+      <li>Drones/MiniDroneStationFishing</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MiniHelperParts</defName>
+    <group>Drones</group>
+    <shared>true</shared>
+    <machines>
+      <li>PRF_MiniHelper</li>
+      <li>PRF_MiniHelperAtomic</li>
+      <li>PRF_MiniHelperFishing</li>
+    </machines>
+    <shaders>
+      <li>RFE_MiniDock</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Drone</defName>
+    <group>Drones</group>
+    <machines>
+      <li>PRFDrone</li>
+    </machines>
+    <textures>
+      <li>Common/DroneModule</li>
+    </textures>
+    <shaders>
+      <li>RFE_DroneFlight</li>
+    </shaders>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

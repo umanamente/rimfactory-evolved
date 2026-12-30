@@ -65,6 +65,7 @@ To see the version and the change notes without GitHub, run `python -B Build/Rel
 [release-pr.yml](../../../.github/workflows/release-pr.yml) runs after every change of `develop` or `main` and after the workflows that the summary describes. [release_pr.py](../../../Build/Release/release_pr.py) does the work:
 
 - **Brings `main` into `develop`.** This is a fast-forward when `develop` has no commits of its own, and a merge commit otherwise. It never forces a push. When both branches changed the same lines, `develop` stays as it is, the run fails, and the summary names the files. Merge `main` into `develop` by hand then.
+- **Moves the saved release notes** in `develop` to the new folder when the next version gets another number, such as 1.4.0 instead of 1.3.1. While "Release notes" or a release is running, it waits for the end of that run.
 - **Opens a draft from `develop` to `main`** as soon as `develop` has a change to release. Saved release notes alone open nothing. A pull request that was closed without a merge is opened again after the next change.
 - **Renews the title**, such as "Release 1.4.0 — Belts turn corners". The version follows the [commit titles](#versions), and the words after it are the heading of `notes.md`. A title that you changed by hand stays.
 - **Renews the summary**: the state of the release notes and the translations with links to the files, the build and the website. Text above or below the summary stays.
@@ -112,7 +113,7 @@ These steps are optional. The release writes whatever is missing and saves it in
 |---|---|
 | New features or fixes came after the text | The model sees only them and the finished text. It adds what is new, and every changed sentence of the old text is sent back to it once |
 | The history of `develop` was rewritten | The commits are compared by their titles |
-| The next version got another number | The folder of the draft is renamed |
+| The next version got another number | The folder of the texts is renamed, see [Release pull request](#release-pull-request) |
 | The English text changed after the translation | Every translation holds a fingerprint of its English text. The outdated ones are made again, with the earlier translation as a base |
 | Only notes for developers changed | The translations stay |
 | You want a completely new text | Select "Write anew". Your corrections are lost |
@@ -167,7 +168,7 @@ The form of the **Release notes** workflow has the field for the model. [note_wr
 | GLM 5.3, free | `glm` | The other free models | `OPENROUTER_API_KEY` |
 | INTELLECT-4, free | `intellect` | The other free models | `OPENROUTER_API_KEY` |
 
-"Default order" and every release use `claude-subscription`. The repository variable `NOTE_WRITERS` can name another mode for them. The page of the run says which model wrote each text.
+"Default order" and every release use the mode in the repository variable `NOTE_WRITERS`, now `claude-api`. Without the variable it is `claude-subscription`. The page of the run says which model wrote each text.
 
 A finished text is kept, whatever model you choose. To let another model write it anew, use its draft, or also select "Write anew".
 
@@ -181,6 +182,8 @@ How long the program waits for a busy model:
 While the models work, the line "Release notes" among the checks of the release pull request says what they do, such as "Gemini 3.8 Flash is busy, retry in 4 min, 52 min left". The log of the running step shows the same lines. GitHub shows the summary of a run only at its end.
 
 A model without its secret is left out. The paid ones have a limit for each release, `max_cost` in dollars. When their credits run out, the next model takes over.
+
+Claude Max includes monthly [credits for the Claude API](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans). They end with each billing month, and the limits of the subscription stay untouched. The English text of 1.3.0 cost $2.34 with them, a release with one small fix $0.36.
 
 ChatGPT Pro and Business include monthly [credits for the OpenAI API](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), which end with each billing month. Keep Auto Recharge off, so nothing is charged to a card. The limits and credits of Codex itself cannot be used here.
 

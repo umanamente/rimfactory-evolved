@@ -1,0 +1,13 @@
+{
+  "packs": [
+    {
+      "name": "Classic Look",
+      "author": "umanamente",
+      "description": "The machines in the look of Project RimFactory Revived, drawn again in a higher resolution.",
+      "machines": 84,
+      "packageId": "umanamente.rfe.classic",
+      "steam": "3866131066",
+      "picture": "classic-look.png"
+    }
+  ]
+}

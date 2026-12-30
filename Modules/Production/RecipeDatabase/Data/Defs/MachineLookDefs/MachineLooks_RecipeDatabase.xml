@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>RecipeDatabase</defName>
+    <group>Production</group>
+    <machines>
+      <li>PRF_RecipeDatabase</li>
+    </machines>
+    <textures>
+      <li>SAL3/DISK_HARDWARE4_east</li>
+      <li>SAL3/DISK_HARDWARE4_north</li>
+      <li>SAL3/DISK_HARDWARE4_south</li>
+      <li>SAL3/Displays/DatabaseIcon</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

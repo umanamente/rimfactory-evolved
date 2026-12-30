@@ -11,6 +11,12 @@
 
 Static bodies cost almost nothing per frame because they are part of the section mesh. After a visible state change, mark that section dirty. Do not redraw a static body every frame to animate one small part.
 
+### Overlap
+
+What stands closer to the player covers what stands behind it. Keep a machine in the `Building` layer, where the game already draws the southern neighbor in front. A machine in a higher layer cuts off the top of a crate in front of it.
+
+A sprite that reaches past the back edge of its building needs [CompTallTop](../../../Core/Framework/Components/CompTallTop.cs). It prints that top again above belts, ports and displays, and below items and pawns.
+
 ## Belts and arms
 
 [SectionLayer_Transit](../../../Modules/Logistics/Shared/Code/Rendering/SectionLayer_Transit.cs) owns the drawing of one map section.
@@ -52,6 +58,33 @@ Fold large tick numbers before they reach a shader. A float loses single ticks a
 Edit the file in `Graphics/Art/Sources` and run its exporter. The exported PNG in `Graphics/Textures` is what the game loads. The [module guide](../Modules/README.md#graphics) lists the exporters with a check mode. Record new sources, authors and licenses in [the credits](../../../CREDITS.md) and [notices](../../../THIRD_PARTY_NOTICES.md).
 
 The list of views to inspect after a change is in the [agent guide](../../AI/GraphicsAndShaders.md#when-the-appearance-changes) and applies to people as well.
+
+## Retexture packs
+
+A pack is a separate mod with a `SkinPackDef` and this folder:
+
+```text
+Skin/Machines/<look>/<picture>.png
+Skin/Machines/<look>/<ShaderDef>.frag.glsl
+Skin/Machines/<look>/Machine.xml
+Skin/Fonts/<font>.rfefont
+```
+
+The game does not load `Skin` itself, so a pack takes no video memory until the player selects it. [SkinManager](../../../Core/Graphics/Code/Skins/SkinManager.cs) applies the choice from the mod settings. The change is visible at once, also on a running map.
+
+- **Pictures.** [SkinTextures](../../../Core/Graphics/Code/Skins/SkinTextures.cs) writes the new pixels into the loaded texture. Materials, icons and static fields keep their reference. `Texture2D.Compress` would store the pixels in the disk cache of the original, so the code compresses in place.
+- **Atlases.** The game copies small building pictures into an atlas at startup. Packs are applied after that, and a replaced picture is drawn from its own texture.
+- **Shaders.** [SkinShaders](../../../Core/Graphics/Code/Skins/SkinShaders.cs) gives the engine another fragment file and requests a shader reload. The vertex stage holds the motion and cannot change.
+- **Errors.** The sides of a machine change only together. A picture must keep its proportions, and a shader must compile and match the vertex stage. A file that fails keeps the original, and the log names the pack and the file.
+- **Layers.** `Machine.xml` adds pictures and texts and hides parts of the machine. [SkinLayers](../../../Core/Graphics/Code/Skins/SkinLayers.cs) sets the uniforms once, and one shader computes the bars, digits and motions from the job and the clock. [LayerProperties](../../../Core/Graphics/Code/Skins/Layout/LayerProperties.cs) is the only description of the format, and a test compares it with the [guide for authors](../../../RetexturePacks/Guide.md).
+- **Wagon pictures.** A pack that hides `model` shows the wagon as a flat picture. `RFE_WagonPicture` finds its sides in a second picture with heights. The model stays in the window of the wagon.
+- **3D models.** The subfolder `Skin/Machines/<look>/Model` is reserved for a model that mods with a 3D view can show in place of ours. Nothing reads it yet, and this mod ignores subfolders. A separate mod will draw the models and hold the code for each 3D mod, so a pack never contains code.
+- **New packs.** [PackMaker](../../../Core/Graphics/Code/Skins/PackMaker.cs) writes the mod folder. The original pictures go to a folder beside the saves, because Steam uploads everything in a mod and a pack needs only the files that it changes.
+- **Published packs.** [The catalog](../../../RetexturePacks/README.md) and its pictures ship with the mod. The game reads nothing from the internet, so a new pack appears with the next release.
+
+The palette button in the panel of a machine ([LookButton](../../../Core/Graphics/Code/Skins/LookButton.cs)) and the mod settings open **Machine looks**. While it is open, packs in the `Mods` folder are checked once a second, and a saved picture appears at once.
+
+An original without its own PNG file cannot be restored, so such a picture is not replaced.
 
 ## Reuse outside the game
 

@@ -107,7 +107,7 @@ The mod includes English, Russian, Simplified Chinese, Traditional Chinese, Kore
 
 ## Credits and licenses
 
-RimFactory Evolved is source-available under the [RimFactory Evolved License](LICENSE). It is not open source. You may read the code, play with the mod, change it for yourself, propose changes and publish add-ons that contain no project code or artwork. You may not publish forks or reuse the artwork. If a new RimWorld version breaks the mod and it gets no update for a year, the license allows unofficial forks on the conditions it lists. By submitting a change, you accept section 6 of the license.
+RimFactory Evolved is source-available under the [RimFactory Evolved License](LICENSE). It is not open source. You may read the code, play with the mod, change it for yourself, propose changes and publish add-ons that contain no project code or artwork. Free retexture packs that require the mod may include its textures, models and shaders, changed or not, and free tools for making such packs may include what they need. Otherwise you may not publish forks or reuse the artwork. If a new RimWorld version breaks the mod and it gets no update for a year, the license allows unofficial forks on the conditions it lists. By submitting a change, you accept section 6 of the license.
 
 The original Project RimFactory was created by spdskatr. Project RimFactory Revived was developed by zymex22, Sn1p3rr3c0n and contributors. Their work is acknowledged in [Credits](CREDITS.md), the original [MIT licenses](THIRD_PARTY_NOTICES.md#mit-components) and [third-party notices](THIRD_PARTY_NOTICES.md). The original maintainers have no responsibility for this edition.
 

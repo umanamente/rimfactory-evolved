@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>Recycler</defName>
+    <group>Industry</group>
+    <machines>
+      <li>PRF_Recycler</li>
+    </machines>
+    <textures>
+      <li>Industry/Machines/Recycle</li>
+      <li>Industry/Machines/RecyclerIcon</li>
+      <li>Industry/smart_recycler</li>
+      <li>Industry/Machines/Rotors</li>
+      <li>Industry/Machines/Sparks</li>
+    </textures>
+    <parts>
+      <li>animation</li>
+    </parts>
+    <values>
+      <li>progress</li>
+      <li>timeleft</li>
+      <li>product</li>
+    </values>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

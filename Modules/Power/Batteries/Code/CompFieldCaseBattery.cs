@@ -1,6 +1,7 @@
 using System;
 using System.Globalization;
 using ProjectRimFactory.Common;
+using ProjectRimFactory.Skins;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -241,9 +242,11 @@ namespace ProjectRimFactory.Archo.Things
 
         public override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
+            var skin = SkinLayers.Of(parent.def);
+            skin?.Draw(drawLoc, parent.Rotation, Broken ? "broken" : Charge > 0f ? "working" : "idle", Charge);
             if (Broken) return;
             FieldCaseBatteryLayout layout = Props.LayoutFor(parent.Rotation);
-            if (parent.Spawned && Find.CameraDriver.CurrentZoom < Props.hideReadoutAtZoom)
+            if (parent.Spawned && skin?.Hides("readout") != true && Find.CameraDriver.CurrentZoom < Props.hideReadoutAtZoom)
                 DrawReadout(drawLoc, layout);
             float charge = Charge;
             if (!(charge > 0f))
@@ -262,9 +265,12 @@ namespace ProjectRimFactory.Archo.Things
                 drawProperties.SetFloat(PulseSeedProperty, parent.thingIDNumber & 0xFFFFFF);
             }
             drawProperties.SetFloat(ChargeProperty, charge);
-            Matrix4x4 meter = Matrix4x4.TRS(drawLoc + layout.MeterOffset, Quaternion.identity, layout.MeterScale);
-            Graphics.DrawMesh(MeshPool.plane10, meter, Props.MeterMaterialFor(layout), 0, null, 0, drawProperties);
-            if (full)
+            if (skin?.Hides("meter") != true)
+            {
+                Matrix4x4 meter = Matrix4x4.TRS(drawLoc + layout.MeterOffset, Quaternion.identity, layout.MeterScale);
+                Graphics.DrawMesh(MeshPool.plane10, meter, Props.MeterMaterialFor(layout), 0, null, 0, drawProperties);
+            }
+            if (full && skin?.Hides("glow") != true)
             {
                 Matrix4x4 glow = Matrix4x4.TRS(drawLoc + Vector3.up * layout.MeterOffset.y, Quaternion.identity, layout.GlowScale);
                 Graphics.DrawMesh(MeshPool.plane10, glow, Props.GlowMaterialFor(layout), 0, null, 0, drawProperties);

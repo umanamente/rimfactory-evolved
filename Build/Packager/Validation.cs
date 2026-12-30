@@ -33,7 +33,7 @@ sealed partial class ProjectLayout
     private static string RuntimeCategory(string path)
     {
         var parts = RuntimeParts(path);
-        if (parts.Length < 2 || parts[0] is not ("Defs" or "Patches" or "Settings" or "Textures" or "Shaders" or "Languages"))
+        if (parts.Length < 2 || parts[0] is not ("Defs" or "Patches" or "Settings" or "Textures" or "Shaders" or "Languages" or "Fonts"))
             throw new InvalidDataException($"Invalid runtime asset path: {path}");
         return parts[0];
     }
@@ -47,6 +47,7 @@ sealed partial class ProjectLayout
             "Settings" => extension is ".xml" or ".txt",
             "Textures" => extension == ".png",
             "Shaders" => extension == ".glsl",
+            "Fonts" => extension == ".rfefont",
             _ => false
         };
         if (!valid) throw new InvalidDataException($"Invalid extension for {category}: {path}");

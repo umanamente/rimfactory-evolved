@@ -98,7 +98,16 @@ internal static class FeedRack
 internal static class FeedRackOverlay
 {
     // The rack already displays the food held in these storage cells.
-    private static bool Prefix(Thing __instance) =>
-        __instance.def.stackLimit <= 1 || !FeedRack.IsFeed(__instance.def) ||
-        __instance.GetSlotGroup()?.parent is not Building_CompHarvester;
+    private static bool Prefix(Thing __instance) => Shows(__instance);
+
+    internal static bool Shows(Thing item) =>
+        item.def.stackLimit <= 1 || !FeedRack.IsFeed(item.def) ||
+        item.GetSlotGroup()?.parent is not Building_CompHarvester;
+}
+
+[HarmonyPatch(typeof(Thing), nameof(Thing.Print))]
+internal static class FeedRackStacks
+{
+    // The station is drawn below items like any machine, so the stacks would lie on its roof.
+    private static bool Prefix(Thing __instance) => FeedRackOverlay.Shows(__instance);
 }

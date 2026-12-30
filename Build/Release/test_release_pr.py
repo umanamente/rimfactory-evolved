@@ -58,7 +58,10 @@ class Branches(unittest.TestCase):
 
     def refresh(self):
         self.calls = []
+        release.git("reset", "-q", "--hard")  # Every run of the workflow starts with a fresh copy.
+        release.git("clean", "-fdq")
         reason = release_pr.sync()
+        release_pr.move_notes(self.api)
         return release_pr.update(reason, self.api)
 
     def test_develop_without_own_commits_is_fast_forwarded(self):
@@ -135,11 +138,33 @@ class Branches(unittest.TestCase):
         self.refresh()
         self.assertEqual(self.open[0]["title"], "Release 2.0.0 — Arms, belts and storage")
 
+    def test_saved_notes_follow_the_number_of_the_version(self):
+        files = lambda: release.git("ls-tree", "-r", "--name-only", self.tip("develop"), "Docs/ReleaseNotes").split()
+        self.commit("develop", "fix: bug", "C.cs", push=True)
+        self.commit("develop", "## Better arms\n\nArms do more.\n", "Docs/ReleaseNotes/1.0.1/notes.md", push=True)
+        self.commit("develop", "feat: new", "D.cs", push=True)
+        run = {"event": "workflow_dispatch", "status": "in_progress", "conclusion": None, "html_url": "run", "head_branch": "main", "head_sha": self.tip("main")}
+        before = self.tip("develop")
+        for path in (release_pr.NOTES, release_pr.BUILD):
+            self.runs = [run | {"path": path}]
+            self.refresh()
+            self.assertEqual(self.tip("develop"), before)
+        self.assertIn("/1.0.1/notes.md", self.open[0]["body"])
+        self.runs = [run | {"path": release_pr.NOTES, "status": "completed"}, run | {"path": release_pr.BUILD, "head_branch": "develop"}]
+        self.refresh()
+        self.assertEqual(files(), ["Docs/ReleaseNotes/1.1.0/notes.md"])
+        self.assertEqual(release.git("log", "-1", "--format=%s|%an", self.tip("develop")).strip(), "docs(release): move the notes of 1.0.1 to 1.1.0|github-actions[bot]")
+        self.assertIn("/1.1.0/notes.md", self.open[0]["body"])
+        self.assertNotIn("1.0.1", self.open[0]["body"])
+        after = self.tip("develop")
+        self.refresh()
+        self.assertEqual((self.tip("develop"), self.calls), (after, []))
+
     def test_words_of_people_stay(self):
         self.commit("develop", "feat: new", "C.cs", push=True)
         self.refresh()
         self.open[0]["body"] = "Before\r\n" + self.open[0]["body"] + "\r\nAfter"
-        self.runs = [{"event": "push", "status": "completed", "conclusion": "success", "html_url": "https://run", "path": ".github/workflows/build.yml"}]
+        self.runs = [{"event": "push", "status": "completed", "conclusion": "success", "html_url": "https://run", "path": release_pr.BUILD, "head_branch": "develop"}]
         self.refresh()
         body = self.open[0]["body"]
         self.assertTrue(body.startswith("Before\n<!--") and body.endswith("-->\nAfter"))
@@ -148,7 +173,7 @@ class Branches(unittest.TestCase):
     def test_the_website_is_checked_before_the_release(self):
         self.commit("develop", "feat: new", "Core/C.cs", push=True)
         run = lambda sha: {"id": 5, "event": "push", "status": "in_progress", "conclusion": None, "html_url": "run", "head_sha": sha, "path": release_pr.SITE}
-        build = run("0" * 40) | {"path": ".github/workflows/build.yml"}
+        build = run("0" * 40) | {"path": release_pr.BUILD}
         job = lambda conclusion: {"name": "site / build", "status": "completed" if conclusion else "in_progress", "conclusion": conclusion}
         row = lambda *jobs: release_pr.site_state([build, run(checked)], lambda number: [{"name": "version", "status": "completed", "conclusion": "success"}, *jobs])
         checked = release.git("rev-parse", "HEAD").strip()

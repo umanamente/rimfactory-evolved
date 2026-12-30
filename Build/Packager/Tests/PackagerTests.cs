@@ -51,6 +51,9 @@ public sealed class PackagerTests
             Add("LICENSE", "License");
             Add("CREDITS.md", "Credits");
             Add("THIRD_PARTY_NOTICES.md", "Notices");
+            Add("RetexturePacks/README.md", "For authors");
+            Add("RetexturePacks/catalog.json", "{}");
+            Add("RetexturePacks/copper.jpg", "picture");
         }
     }
 
@@ -79,6 +82,7 @@ public sealed class PackagerTests
         Assert.Equal("image", File.ReadAllText(Path.Combine(package, "Textures/Transit/Belt.png")));
         Assert.False(Directory.Exists(Path.Combine(package, "Graphics")));
         Assert.False(Directory.Exists(Path.Combine(package, "Tests")));
+        Assert.Equal(["catalog.json", "copper.jpg"], Directory.GetFiles(Path.Combine(package, "RetexturePacks")).Select(Path.GetFileName).Order());
     }
 
     [Theory]

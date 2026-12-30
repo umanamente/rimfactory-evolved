@@ -532,4 +532,64 @@
   <RFE_Report_SendAnswer>Надіслати відповідь</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Дякуємо! Вашу відповідь надіслано.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Відповідь надіслати не вдалося. Спробуйте пізніше.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Зовнішній вигляд машин</RFE.Looks.Title>
+  <RFE.Looks.All>Усі машини</RFE.Looks.All>
+  <RFE.Looks.Default>Як в усіх машин</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} і ще {1}</RFE.Looks.Several>
+  <RFE.Looks.Shared>Спільні деталі: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (не підключено)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Деякі файли цього набору містять помилки, замість них використовується початковий вигляд. Файли названо в журналі гри.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Немає підключених наборів текстур. Додайте набір до списку модів, і тут можна буде вибрати вигляд кожної машини.</RFE.Looks.None>
+  <RFE.Looks.Own>Власний вигляд цієї машини</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>У спільному наборі немає вигляду для цієї машини, тому вона зберігає початковий.</RFE.Looks.NotInCommon>
+  <RFE.Looks.AllNote>Для всіх машин без окремого вибору</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Початковий вигляд</RFE.Looks.Original>
+  <RFE.Looks.OneOwn>1 машина з власним виглядом</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>Машини з власним виглядом: {0}</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Повернути до спільного вигляду</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Повернути всі до спільного вигляду ({0})</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Повернено до спільного вигляду</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Скасувати</RFE.Looks.Undo>
+  <RFE.Looks.Count>Машин: {0} з {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Машин із такою назвою немає.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Жоден підключений набір не змінює цю машину.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Виробництво</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Промисловість</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Видобуток</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Логістика</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Склади</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Енергія</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Сільське господарство</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Їжа</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Дрони</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Освітлення та дослідження</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Знайти набори</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Пошук наборів текстур</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Створити набір</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Створення набору текстур</RFE.Looks.CreateTitle>
+  <RFE.Looks.Empty>У списку ще немає жодного набору.</RFE.Looks.Empty>
+  <RFE.Looks.By>Автор: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>Машин: {0}</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Установлено</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Підписку оформлено, Steam завантажує набір</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Установити зі Steam</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Відкрити сторінку</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Додати свій набір до списку</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Коли Steam завантажить набір, увімкніть його в списку модів і перезапустіть гру.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Назва набору</RFE.Looks.PackName>
+  <RFE.Looks.Author>Автор</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Машини, які ви хочете перемалювати: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Вибрати всі</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Зняти вибір</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Введіть назву й автора та виберіть хоча б одну машину.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Гра створить теку мода, у якій буде все, крім ваших картинок.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Ця тека вже існує: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Не вдалося створити набір. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Набір {0} готовий, залишилося додати картинки.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Малюйте поверх зразків і зберігайте кожну картинку в теку її машини в наборі. Не змінюйте назву файлу. Будь-яку машину можна пропустити.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Увімкніть набір у списку модів і перезапустіть гру.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Виберіть свій набір у вікні зовнішнього вигляду машин. Поки це вікно відкрите, кожна збережена картинка з’являється на карті.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Відкрити теку набору</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Відкрити зразки</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Зразки це початкові картинки. Вони лежать окремо від набору, щоб у наборі були лише змінені вами файли.</RFE.Looks.SamplesNote>
 </LanguageData>

@@ -26,6 +26,15 @@ The original Revived signs we used for comparison drew on third-party artwork. T
 
 These listings describe the terms displayed by Flaticon. We have no record of the license obtained by the original downloader. We could not verify the individual authors or licenses of the other 17 embedded images. The current signs are new drawings and contain none of these images. Neither the project license nor the MIT licenses above grant rights to redistribute the original stock artwork. See [floor sign credits](CREDITS.md#floor-signs).
 
+## Fonts
+
+Texts of retexture packs use letters made from these fonts under the SIL Open Font License 1.1:
+
+- Rubik. [License and notice](LICENSES/Rubik-OFL.txt).
+- Oswald. [License and notice](LICENSES/Oswald-OFL.txt).
+- JetBrains Mono. [License and notice](LICENSES/JetBrainsMono-OFL.txt).
+- VT323. [License and notice](LICENSES/VT323-OFL.txt).
+
 ## Other components
 
 Nobo (nullre) released the original NR_AutoMachineTool project under CC0. The project acknowledges his work and the developers who adapted it. Harmony is an external runtime dependency. Do not ship the game, its expansions, game reference assemblies or Harmony binaries with this mod.

@@ -532,4 +532,64 @@
   <RFE_Report_SendAnswer>Lähetä vastaus</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Kiitos! Vastauksesi on lähetetty.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Vastausta ei voitu lähettää. Yritä myöhemmin uudelleen.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Koneiden ulkoasu</RFE.Looks.Title>
+  <RFE.Looks.All>Kaikki koneet</RFE.Looks.All>
+  <RFE.Looks.Default>Kuten kaikki koneet</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} ja {1} muuta</RFE.Looks.Several>
+  <RFE.Looks.Shared>Yhteiset osat: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (ei käytössä)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Joissakin tämän paketin tiedostoissa on virheitä, joten niiden tilalla käytetään alkuperäistä ulkoasua. Tiedostot on nimetty pelin lokissa.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Yhtään tekstuuripakettia ei ole käytössä. Lisää paketti modiluetteloon, niin voit valita tässä kunkin koneen ulkoasun.</RFE.Looks.None>
+  <RFE.Looks.Own>Tämän koneen oma ulkoasu</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Yhteisessä paketissa ei ole ulkoasua tälle koneelle, joten se säilyttää alkuperäisen.</RFE.Looks.NotInCommon>
+  <RFE.Looks.AllNote>Kaikille koneille, joilla ei ole omaa valintaa</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Alkuperäinen</RFE.Looks.Original>
+  <RFE.Looks.OneOwn>1 koneella on oma ulkoasu</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} koneella on oma ulkoasu</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Palauta yhteinen ulkoasu</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Palauta yhteinen ulkoasu kaikille ({0})</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Yhteinen ulkoasu palautettu</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Kumoa</RFE.Looks.Undo>
+  <RFE.Looks.Count>{0}/{1} konetta</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Tämännimistä konetta ei ole.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Mikään käytössä oleva paketti ei muuta tätä konetta.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Tuotanto</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Teollisuus</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Kaivostoiminta</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logistiikka</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Varastointi</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Energia</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Maatalous</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Ruoka</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Droonit</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Valaistus ja tutkimus</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Etsi paketteja</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Etsi tekstuuripaketteja</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Luo paketti</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Luo tekstuuripaketti</RFE.Looks.CreateTitle>
+  <RFE.Looks.Empty>Luettelossa ei ole vielä yhtään pakettia.</RFE.Looks.Empty>
+  <RFE.Looks.By>tekijä: {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} konetta</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Asennettu</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Tilattu, Steam lataa pakettia</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Asenna Steamista</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Avaa sivu</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Lisää oma pakettisi luetteloon</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Kun Steam on ladannut paketin, ota se käyttöön modiluettelossa ja käynnistä peli uudelleen.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Paketin nimi</RFE.Looks.PackName>
+  <RFE.Looks.Author>Tekijä</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Koneet, jotka haluat piirtää uudelleen: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Valitse kaikki</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Poista valinnat</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Anna nimi ja tekijä ja valitse vähintään yksi kone.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Peli luo modikansion, josta puuttuvat vain omat kuvasi.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Tämä kansio on jo olemassa: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Pakettia ei voitu luoda. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Paketti {0} on valmis kuvillesi.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Piirrä mallien päälle ja tallenna jokainen kuva koneensa kansioon paketissa. Säilytä tiedoston nimi. Voit jättää minkä tahansa koneen pois.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Ota paketti käyttöön modiluettelossa ja käynnistä peli uudelleen.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Valitse pakettisi koneiden ulkoasun ikkunassa. Kun ikkuna on auki, jokainen tallentamasi kuva ilmestyy kartalle.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Avaa paketin kansio</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Avaa mallit</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Mallit ovat alkuperäisiä kuvia. Ne säilytetään paketin ulkopuolella, jotta paketissa on vain muuttamasi tiedostot.</RFE.Looks.SamplesNote>
 </LanguageData>

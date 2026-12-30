@@ -15,4 +15,19 @@
     <defName>RFE_Wagon</defName>
     <shaderPath>Map/RFE_Wagon</shaderPath>
   </ShaderTypeDef>
+  <ShaderDef>
+    <defName>RFE_WagonPicture</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RFE_WagonPicture.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RFE_WagonPicture.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <cullMode>None</cullMode>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2980</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RFE_WagonPicture</defName>
+    <shaderPath>Map/RFE_WagonPicture</shaderPath>
+  </ShaderTypeDef>
 </Defs>

@@ -43,6 +43,9 @@
         </filter>
       </defaultStorageSettings>
     </building>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompTallTop</compClass></li>
+    </comps>
     <size>(2,1)</size>
     <rotatable>true</rotatable>
     <costList>
@@ -103,6 +106,9 @@
         </filter>
       </defaultStorageSettings>
     </building>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompTallTop</compClass></li>
+    </comps>
     <size>(2,2)</size>
     <costList>
       <WoodLog>80</WoodLog>
@@ -166,6 +172,9 @@
         </filter>
       </defaultStorageSettings>
     </building>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompTallTop</compClass></li>
+    </comps>
     <size>(2,1)</size>
     <rotatable>true</rotatable>
     <costList>
@@ -227,6 +236,9 @@
         </filter>
       </defaultStorageSettings>
     </building>
+    <comps>
+      <li><compClass>ProjectRimFactory.Common.CompTallTop</compClass></li>
+    </comps>
     <size>(2,2)</size>
     <costList>
       <Steel>120</Steel>

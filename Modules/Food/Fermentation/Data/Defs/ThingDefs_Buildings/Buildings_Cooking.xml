@@ -12,12 +12,10 @@
     <graphicData>
       <texPath>SAL3/brewer</texPath>
       <drawSize>(1.8,1.8)</drawSize>
-      <!-- Lift the hatch above the feet of another tank directly to the north. -->
-      <addTopAltitudeBias>true</addTopAltitudeBias>
     </graphicData>
     <size>(1,1)</size>
-    <!-- Keep the housing and its display in front of wort stacked behind the tank. -->
-    <altitudeLayer>ItemImportant</altitudeLayer>
+    <!-- The display draws the hatch a second time in front of whatever stands behind the tank. -->
+    <altitudeLayer>Building</altitudeLayer>
     <fillPercent>1.0</fillPercent>
     <blockWeather>true</blockWeather>
     <pathCost>60</pathCost>

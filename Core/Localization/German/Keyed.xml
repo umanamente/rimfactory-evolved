@@ -532,4 +532,64 @@
   <RFE_Report_SendAnswer>Antwort senden</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Danke! Deine Antwort wurde gesendet.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Die Antwort konnte nicht gesendet werden. Bitte versuche es später erneut.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Aussehen der Maschinen</RFE.Looks.Title>
+  <RFE.Looks.All>Alle Maschinen</RFE.Looks.All>
+  <RFE.Looks.Default>Wie alle Maschinen</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} und {1} weitere</RFE.Looks.Several>
+  <RFE.Looks.Shared>Gemeinsame Teile: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (nicht aktiv)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Einige Dateien dieses Pakets sind fehlerhaft, deshalb wird dort das ursprüngliche Aussehen verwendet. Das Spielprotokoll nennt die Dateien.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Es ist kein Texturpaket aktiv. Füge der Modliste ein Paket hinzu, dann kannst du hier das Aussehen jeder Maschine wählen.</RFE.Looks.None>
+  <RFE.Looks.Own>Eigenes Aussehen dieser Maschine</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Das gemeinsame Paket enthält kein Aussehen für diese Maschine, daher behält sie das ursprüngliche.</RFE.Looks.NotInCommon>
+  <RFE.Looks.AllNote>Für alle Maschinen ohne eigene Auswahl</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Original</RFE.Looks.Original>
+  <RFE.Looks.OneOwn>1 Maschine hat ein eigenes Aussehen</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} Maschinen haben ein eigenes Aussehen</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Zum gemeinsamen Aussehen zurück</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Alle {0} zum gemeinsamen Aussehen zurück</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Gemeinsames Aussehen wiederhergestellt</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Rückgängig</RFE.Looks.Undo>
+  <RFE.Looks.Count>{0} von {1} Maschinen</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Keine Maschine hat diesen Namen.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Kein aktives Paket verändert diese Maschine.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Produktion</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Industrie</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Bergbau</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logistik</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Lager</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Energie</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Landwirtschaft</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Nahrung</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Drohnen</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Beleuchtung und Forschung</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Pakete finden</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Texturpakete finden</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Paket erstellen</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Texturpaket erstellen</RFE.Looks.CreateTitle>
+  <RFE.Looks.Empty>Die Liste enthält noch keine Pakete.</RFE.Looks.Empty>
+  <RFE.Looks.By>von {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} Maschinen</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Installiert</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Abonniert, Steam lädt es herunter</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Aus Steam installieren</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Seite öffnen</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Eigenes Paket zur Liste hinzufügen</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Wenn Steam das Paket heruntergeladen hat, aktiviere es in der Modliste und starte das Spiel neu.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Name des Pakets</RFE.Looks.PackName>
+  <RFE.Looks.Author>Autor</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Maschinen, die du neu zeichnen willst: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Alle auswählen</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Auswahl aufheben</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Gib einen Namen und einen Autor ein und wähle mindestens eine Maschine.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Das Spiel erstellt einen Modordner, in dem nur noch deine Bilder fehlen.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Dieser Ordner existiert bereits: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Das Paket konnte nicht erstellt werden. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Das Paket {0} ist bereit für deine Bilder.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Zeichne über die Vorlagen und speichere jedes Bild im Ordner seiner Maschine im Paket. Behalte den Dateinamen bei. Du kannst jede Maschine auslassen.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Aktiviere das Paket in der Modliste und starte das Spiel neu.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Wähle dein Paket im Fenster für das Aussehen der Maschinen. Solange das Fenster geöffnet ist, erscheint jedes gespeicherte Bild auf der Karte.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Paketordner öffnen</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Vorlagen öffnen</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>Die Vorlagen sind die Originalbilder. Sie liegen außerhalb des Pakets, damit das Paket nur die Dateien enthält, die du änderst.</RFE.Looks.SamplesNote>
 </LanguageData>

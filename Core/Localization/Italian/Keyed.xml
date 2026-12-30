@@ -532,4 +532,64 @@
   <RFE_Report_SendAnswer>Invia la risposta</RFE_Report_SendAnswer>
   <RFE_Report_AnswerSent>Grazie! La tua risposta è stata inviata.</RFE_Report_AnswerSent>
   <RFE_Report_AnswerFailed>Impossibile inviare la risposta. Riprova più tardi.</RFE_Report_AnswerFailed>
+  <RFE.Looks.Title>Aspetto delle macchine</RFE.Looks.Title>
+  <RFE.Looks.All>Tutte le macchine</RFE.Looks.All>
+  <RFE.Looks.Default>Come tutte le macchine</RFE.Looks.Default>
+  <RFE.Looks.Several>{0} e altri {1}</RFE.Looks.Several>
+  <RFE.Looks.Shared>Parti comuni: {0}</RFE.Looks.Shared>
+  <RFE.Looks.Missing>{0} (non attivo)</RFE.Looks.Missing>
+  <RFE.Looks.Faulty>Alcuni file di questo pacchetto contengono errori, quindi al loro posto si usa l’aspetto originale. Il registro del gioco indica i file.</RFE.Looks.Faulty>
+  <RFE.Looks.None>Nessun pacchetto di texture è attivo. Aggiungi un pacchetto alla lista delle mod per scegliere qui l’aspetto di ogni macchina.</RFE.Looks.None>
+  <RFE.Looks.Own>Aspetto proprio di questa macchina</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Il pacchetto comune non ha un aspetto per questa macchina, quindi mantiene quello originale.</RFE.Looks.NotInCommon>
+  <RFE.Looks.AllNote>Per tutte le macchine senza una scelta propria</RFE.Looks.AllNote>
+  <RFE.Looks.Original>Originale</RFE.Looks.Original>
+  <RFE.Looks.OneOwn>1 macchina ha un aspetto proprio</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} macchine hanno un aspetto proprio</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Ripristina l’aspetto comune</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Ripristina l’aspetto comune per tutte e {0}</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Aspetto comune ripristinato</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Annulla</RFE.Looks.Undo>
+  <RFE.Looks.Count>{0} macchine su {1}</RFE.Looks.Count>
+  <RFE.Looks.NoMatch>Nessuna macchina ha questo nome.</RFE.Looks.NoMatch>
+  <RFE.Looks.NoPack>Nessun pacchetto attivo modifica questa macchina.</RFE.Looks.NoPack>
+  <RFE.Looks.Group.Production>Produzione</RFE.Looks.Group.Production>
+  <RFE.Looks.Group.Industry>Industria</RFE.Looks.Group.Industry>
+  <RFE.Looks.Group.Mining>Estrazione</RFE.Looks.Group.Mining>
+  <RFE.Looks.Group.Logistics>Logistica</RFE.Looks.Group.Logistics>
+  <RFE.Looks.Group.Storage>Stoccaggio</RFE.Looks.Group.Storage>
+  <RFE.Looks.Group.Power>Energia</RFE.Looks.Group.Power>
+  <RFE.Looks.Group.Agriculture>Agricoltura</RFE.Looks.Group.Agriculture>
+  <RFE.Looks.Group.Food>Cibo</RFE.Looks.Group.Food>
+  <RFE.Looks.Group.Drones>Droni</RFE.Looks.Group.Drones>
+  <RFE.Looks.Group.Infrastructure>Illuminazione e ricerca</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Find>Trova pacchetti</RFE.Looks.Find>
+  <RFE.Looks.FindTitle>Trova pacchetti di texture</RFE.Looks.FindTitle>
+  <RFE.Looks.Create>Crea un pacchetto</RFE.Looks.Create>
+  <RFE.Looks.CreateTitle>Crea un pacchetto di texture</RFE.Looks.CreateTitle>
+  <RFE.Looks.Empty>L’elenco non contiene ancora pacchetti.</RFE.Looks.Empty>
+  <RFE.Looks.By>di {0}</RFE.Looks.By>
+  <RFE.Looks.Machines>{0} macchine</RFE.Looks.Machines>
+  <RFE.Looks.Installed>Installato</RFE.Looks.Installed>
+  <RFE.Looks.Subscribed>Iscritto, Steam lo sta scaricando</RFE.Looks.Subscribed>
+  <RFE.Looks.Install>Installa da Steam</RFE.Looks.Install>
+  <RFE.Looks.OpenPage>Apri la pagina</RFE.Looks.OpenPage>
+  <RFE.Looks.AddYours>Aggiungi il tuo pacchetto all’elenco</RFE.Looks.AddYours>
+  <RFE.Looks.AfterInstall>Quando Steam ha scaricato il pacchetto, attivalo nella lista delle mod e riavvia il gioco.</RFE.Looks.AfterInstall>
+  <RFE.Looks.PackName>Nome del pacchetto</RFE.Looks.PackName>
+  <RFE.Looks.Author>Autore</RFE.Looks.Author>
+  <RFE.Looks.Redraw>Macchine che vuoi ridisegnare: {0}</RFE.Looks.Redraw>
+  <RFE.Looks.SelectAll>Seleziona tutte</RFE.Looks.SelectAll>
+  <RFE.Looks.SelectNone>Deseleziona tutte</RFE.Looks.SelectNone>
+  <RFE.Looks.CreateNeeds>Inserisci un nome e un autore e seleziona almeno una macchina.</RFE.Looks.CreateNeeds>
+  <RFE.Looks.CreateNote>Il gioco crea una cartella mod con tutto tranne le tue immagini.</RFE.Looks.CreateNote>
+  <RFE.Looks.Exists>Questa cartella esiste già: {0}</RFE.Looks.Exists>
+  <RFE.Looks.CreateFailed>Impossibile creare il pacchetto. {0}</RFE.Looks.CreateFailed>
+  <RFE.Looks.Done>Il pacchetto {0} è pronto per le tue immagini.</RFE.Looks.Done>
+  <RFE.Looks.Step1>Disegna sopra i campioni e salva ogni immagine nella cartella della sua macchina nel pacchetto. Mantieni il nome del file. Puoi tralasciare qualsiasi macchina.</RFE.Looks.Step1>
+  <RFE.Looks.Step2>Attiva il pacchetto nella lista delle mod e riavvia il gioco.</RFE.Looks.Step2>
+  <RFE.Looks.Step3>Scegli il tuo pacchetto nella finestra dell’aspetto delle macchine. Finché è aperta, ogni immagine salvata compare sulla mappa.</RFE.Looks.Step3>
+  <RFE.Looks.OpenPack>Apri la cartella del pacchetto</RFE.Looks.OpenPack>
+  <RFE.Looks.OpenSamples>Apri i campioni</RFE.Looks.OpenSamples>
+  <RFE.Looks.SamplesNote>I campioni sono le immagini originali. Restano fuori dal pacchetto, così il pacchetto contiene solo i file che modifichi.</RFE.Looks.SamplesNote>
 </LanguageData>
