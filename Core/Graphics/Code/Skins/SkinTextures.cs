@@ -68,6 +68,32 @@ internal static class SkinTextures
         return texture;
     }
 
+    private static readonly Dictionary<Texture, Texture> Trims = new();
+
+    // The picture of an item without its empty edge. A few items are ever shown, so the copies are kept.
+    internal static Texture Trimmed(Texture item)
+    {
+        if (Trims.TryGetValue(item, out var known) && known != null) return known;
+        int width = item.width, height = item.height;
+        var target = RenderTexture.GetTemporary(width, height);
+        var before = RenderTexture.active;
+        Graphics.Blit(item, target);
+        RenderTexture.active = target;
+        var all = new Texture2D(width, height, TextureFormat.RGBA32, false);
+        all.ReadPixels(new Rect(0, 0, width, height), 0, 0);
+        RenderTexture.active = before;
+        RenderTexture.ReleaseTemporary(target);
+        var pixels = all.GetPixels32();
+        UnityEngine.Object.Destroy(all);
+        if (OpaqueArea.Of(Array.ConvertAll(pixels, p => p.a), width, height) is not var (left, low, wide, high)) return Trims[item] = item;
+        var part = new Color32[wide * high];
+        for (int y = 0; y < high; y++) Array.Copy(pixels, (low + y) * width + left, part, y * wide, wide);
+        var trimmed = new Texture2D(wide, high, TextureFormat.RGBA32, true) { wrapMode = TextureWrapMode.Clamp };
+        trimmed.SetPixels32(part);
+        trimmed.Apply(true);
+        return Trims[item] = trimmed;
+    }
+
     private static void Load(Texture2D texture, string file)
     {
         var picture = Decode(file);

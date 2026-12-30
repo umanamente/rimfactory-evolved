@@ -186,6 +186,7 @@ internal sealed class SkinLayers
     private Material Create(int index, int place, int side, Texture product, bool direct)
     {
         var layer = layout.Layers[index];
+        if (product != null && layer["fit"] == "trim") product = SkinTextures.Trimmed(product);
         bool isText = texts.TryGetValue(layer, out var text);
         Texture source = isText ? text.Strip : product ?? (layer["source"] == "" ? Texture2D.whiteTexture : pictures[layer["source"]]);
         var material = new Material(DefDatabase<ShaderTypeDef>.GetNamed("RFE_PackLayer").Shader)

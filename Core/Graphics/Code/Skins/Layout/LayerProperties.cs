@@ -53,8 +53,8 @@ internal static class LayerProperties
             { Parts = ["left", "top", "width", "height"], Min = -100, Max = 200 },
         new("rotate", LayerKind.Any, PropertyKind.Numbers, "0", "Clockwise turn in degrees around the middle of the area.")
             { Min = -36000, Max = 36000 },
-        new("fit", LayerKind.Picture, PropertyKind.Choice, "contain", "How the picture fills the area: contain keeps its proportions, stretch does not.")
-            { Choices = ["contain", "stretch"] },
+        new("fit", LayerKind.Picture, PropertyKind.Choice, "contain", "How the picture fills the area: contain keeps its proportions, stretch does not. trim is contain without the empty edge of the picture of an item.")
+            { Choices = ["contain", "stretch", "trim"] },
         new("visible", LayerKind.Picture, PropertyKind.Numbers, "0 0 100 100",
             "The visible part of the area in percent. 0 0 {progress} 100 makes a bar that grows to the right.")
             { Parts = ["left", "top", "width", "height"], Min = -100, Max = 200 },

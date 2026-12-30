@@ -23,7 +23,7 @@ internal static class LayerUniforms
         {
             foreach (var pair in Pair("_Visible", layer.Numbers("visible"))) yield return pair;
             foreach (var pair in Pair("_Look", [rotate, opacity, layer.Numbers("reveal")[0], default])) yield return pair;
-            yield return ("_Fit", new Vector4(aspect, layer["fit"] == "contain" && layer["source"] != "" ? 1 : 0, 0, 0));
+            yield return ("_Fit", new Vector4(aspect, layer["fit"] != "stretch" && layer["source"] != "" ? 1 : 0, 0, 0));
             yield break;
         }
         foreach (var pair in Pair("_Look", [rotate, opacity, default, default])) yield return pair;
