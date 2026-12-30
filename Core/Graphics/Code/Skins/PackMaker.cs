@@ -16,8 +16,8 @@ internal static class PackMaker
     // The original files of one machine, each with its name in the pack.
     internal sealed record Machine(string Look, IReadOnlyDictionary<string, string> Files);
 
-    // The samples are unchanged pictures, which a pack must not publish. Steam uploads the whole folder of a mod,
-    // so they are kept in another one.
+    // Steam uploads the whole folder of a mod, so the samples are kept in another one.
+    // A pack holds only the files that its author changes.
     internal static void Create(string pack, string samples, string name, string author, string gameVersion,
         IReadOnlyCollection<Machine> machines)
     {

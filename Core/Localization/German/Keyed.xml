@@ -585,5 +585,5 @@
   <RFE.Looks.Step3>Wähle dein Paket im Fenster für das Aussehen der Maschinen. Solange das Fenster geöffnet ist, erscheint jedes gespeicherte Bild auf der Karte.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Paketordner öffnen</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Vorlagen öffnen</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Die Vorlagen sind die Originalbilder. Sie liegen außerhalb des Pakets, weil die Lizenz ihre unveränderte Veröffentlichung nicht erlaubt.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Die Vorlagen sind die Originalbilder. Sie liegen außerhalb des Pakets, damit das Paket nur die Dateien enthält, die du änderst.</RFE.Looks.SamplesNote>
 </LanguageData>

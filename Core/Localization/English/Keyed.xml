@@ -1716,5 +1716,5 @@
   <RFE.Looks.OpenSamples>Open the samples</RFE.Looks.OpenSamples>
   <!-- Translators: Below the steps.
        Reference: NewPackWindow.cs. -->
-  <RFE.Looks.SamplesNote>The samples are the original pictures. They are kept outside the pack, because the license does not allow publishing them unchanged.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>The samples are the original pictures. They are kept outside the pack, so that the pack holds only the files that you change.</RFE.Looks.SamplesNote>
 </LanguageData>

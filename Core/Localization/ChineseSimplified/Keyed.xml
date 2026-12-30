@@ -649,5 +649,5 @@
   <RFE.Looks.Step3>在机器外观窗口中选择你的材质包。窗口打开时，你保存的每张图片都会显示在地图上。</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>打开材质包文件夹</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>打开样本</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>样本是原始图片。许可证不允许未经修改就发布它们，因此样本存放在材质包之外。</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>样本是原始图片。样本存放在材质包之外，这样包里只有你修改过的文件。</RFE.Looks.SamplesNote>
 </LanguageData>

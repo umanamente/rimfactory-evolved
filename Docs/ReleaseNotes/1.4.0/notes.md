@@ -14,11 +14,11 @@ Open "Machine looks" in the mod settings and choose a retexture pack for all mac
 **Draw your own pack**\
 Use "Create a pack" in "Machine looks", and the game makes a mod folder and copies the original pictures as samples. Draw over them, save them in the pack folder, enable the pack and restart the game. Then choose your pack, and each picture you save appears on the map while "Machine looks" is open.
 
-> `PackMaker` writes the pack to the Mods folder. The samples go beside the saves, because a pack must not publish unchanged pictures. Only packs in the Mods folder update while the window is open. `RetexturePacks/Guide.md` links the Pack Studio, a preview without the game. 2fe756d
+> `PackMaker` writes the pack to the Mods folder. The samples go beside the saves, so that the pack holds only the pictures that you change. Only packs in the Mods folder update while the window is open. `RetexturePacks/Guide.md` links the Pack Studio, a preview without the game. 2fe756d
 
 ### Also new
 
-- **Published packs** appear under "Find packs", where you can install them from Steam. The mod brings no pack of its own, and the list is still empty.
+- **Published packs** appear under "Find packs", where you can install them from Steam. The first one is Classic Look, which draws the machines like Project RimFactory Revived.
 
   > The list is `RetexturePacks/catalog.json` in the mod, and the game loads nothing from the internet for it. To add a pack from the Steam Workshop, open a pull request with an entry and a picture. It appears with the next update of the mod. 2fe756d
 
@@ -36,9 +36,9 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
 
 - **Chosen looks** apply to all your saves, not only to the current one.
 
-- **Free retexture packs** may now contain changed versions of the mod's pictures. Unchanged copies are still not allowed.
+- **Free retexture packs** may now contain the mod's pictures, changed or not. You may not use them in other mods or projects.
 
-  > Section 2.1 of the license lists all conditions. They also cover shaders, the logo and the required link to the mod. The owner may list a published pack in the catalog and removes it if its author asks. 2fe756d
+  > Section 2.1 of the license lists all conditions. They also cover models, shaders, the logo and the required link to the mod. Section 2.2 allows free tools for making packs to include the parts of the mod that they need. The owner may list a published pack in the catalog and removes it if its author asks. 2fe756d
 
 ### Only for developers
 

@@ -585,5 +585,5 @@
   <RFE.Looks.Step3>Choisissez votre pack dans la fenêtre d’apparence des machines. Tant qu’elle est ouverte, chaque image enregistrée apparaît sur la carte.</RFE.Looks.Step3>
   <RFE.Looks.OpenPack>Ouvrir le dossier du pack</RFE.Looks.OpenPack>
   <RFE.Looks.OpenSamples>Ouvrir les modèles</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Les modèles sont les images d’origine. Ils restent hors du pack, car la licence ne permet pas de les publier sans modification.</RFE.Looks.SamplesNote>
+  <RFE.Looks.SamplesNote>Les modèles sont les images d’origine. Ils restent hors du pack, pour que celui-ci ne contienne que les fichiers que vous modifiez.</RFE.Looks.SamplesNote>
 </LanguageData>
