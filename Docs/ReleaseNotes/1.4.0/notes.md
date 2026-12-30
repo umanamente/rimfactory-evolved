@@ -7,7 +7,7 @@ Retexture packs can now give your machines a new look. Choose one pack for the w
 ### Highlights
 
 **A look for each machine**\
-![Two looks of the same machines](https://umanamente.github.io/rfe/releases/1.4.0/looks.jpg)\
+![A look for each machine](https://umanamente.github.io/rfe/releases/1.4.0/looks.jpg)\
 Click the palette button in the panel of a machine and choose a retexture pack for this type or for all machines. Such a pack is a separate mod with new pictures, which you first enable in the mod list. A drill can use a pack while your belts keep the original look, and you need no restart to switch.
 
 > A `SkinPackDef` with format 1 marks a mod as a pack. `MachineLookDef` lists the pictures and shaders that a pack may replace. The choices are in the mod settings under `RFE_MachineLooks`, not in saves. A faulty file keeps the original, and the log names it. 2fe756d
@@ -30,7 +30,7 @@ Use "Create a pack" in "Machine looks", and the game makes a mod folder and copi
   > `SkinManager.Choose` takes several choices at once and refreshes the pictures only once. A machine without a saved choice follows the common pack. 0877516
 
 - **Published packs** appear under "Find packs", where you can install them from Steam. The first one is Classic Look, which draws the machines like Project RimFactory Revived.\
-  ![Classic Look](https://umanamente.github.io/rfe/releases/1.4.0/classic.jpg)
+  ![Published packs](https://umanamente.github.io/rfe/releases/1.4.0/classic.jpg)
 
   > The list is `RetexturePacks/catalog.json` in the mod, and the game loads nothing from the internet for it. To add a pack from the Steam Workshop, open a pull request with an entry and a picture. It appears with the next update of the mod. 2fe756d
 
