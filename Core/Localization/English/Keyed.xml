@@ -1591,9 +1591,24 @@
   <!-- Translators: Under the name RimFactory Evolved, which is the option without a pack.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Original>Original</RFE.Looks.Original>
-  <!-- Translators: Button that removes the choices made for single machines. {0} is their number.
+  <!-- Translators: Above the list of machines with their own look, if there is only one.
        Reference: SkinWindow.cs. -->
-  <RFE.Looks.Everywhere>Use this look everywhere (separate choices: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 machine has its own look</RFE.Looks.OneOwn>
+  <!-- Translators: Above the list of machines with their own look. {0} is their number, at least 2.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.SeveralOwn>{0} machines have their own look</RFE.Looks.SeveralOwn>
+  <!-- Translators: Button and tooltip. The machine then has the look that is chosen for all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.ReturnOne>Return it to the common look</RFE.Looks.ReturnOne>
+  <!-- Translators: Button. {0} is the number of machines, at least 2. They then have the look that is chosen for all machines.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.ReturnAll>Return all {0} to the common look</RFE.Looks.ReturnAll>
+  <!-- Translators: Shown beside the button RFE.Looks.Undo after machines have returned to the common look.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Returned>Returned to the common look</RFE.Looks.Returned>
+  <!-- Translators: Button beside RFE.Looks.Returned.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Undo>Undo</RFE.Looks.Undo>
   <!-- Translators: {0} is the number of machines that a pack changes, {1} the number of all machines.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Count>{0} of {1} machines</RFE.Looks.Count>

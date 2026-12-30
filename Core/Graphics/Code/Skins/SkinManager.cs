@@ -27,21 +27,19 @@ internal static class SkinManager
 
     internal static string Choice(string key) => Choices.TryGetValue(key, out var id) ? id : null;
 
-    internal static int OwnChoices => Choices.Count(c => c.Key != Default);
-
-    internal static void ForgetOwnChoices()
-    {
-        Choices.RemoveAll(c => c.Key != Default);
-        LongEventHandler.QueueLongEvent(Refresh, "LoadingLongEvent", false, null);
-    }
-
     internal static void Choose(string key, string id)
     {
-        if (Choice(key) == id) return;
-        if (id == null) Choices.Remove(key);
-        else Choices[key] = id;
+        if (Choice(key) != id) Choose(new() { [key] = id });
+    }
+
+    // Without an ID a machine follows the common pack.
+    internal static void Choose(Dictionary<string, string> choices)
+    {
+        foreach (var (key, id) in choices)
+            if (id == null) Choices.Remove(key);
+            else Choices[key] = id;
         // A pack for every machine takes several seconds. Tell the player that the game is busy.
-        if (key == Default) LongEventHandler.QueueLongEvent(Refresh, "LoadingLongEvent", false, null);
+        if (choices.Count > 1 || choices.ContainsKey(Default)) LongEventHandler.QueueLongEvent(Refresh, "LoadingLongEvent", false, null);
         else Refresh();
     }
 

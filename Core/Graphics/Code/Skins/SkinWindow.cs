@@ -30,6 +30,8 @@ internal sealed class SkinWindow : Window
     private MachineLookDef selected;
     private Vector2 scroll, panelScroll;
     private float panelHeight, nextWatch;
+    // The own choices that the player removed last.
+    private Dictionary<string, string> returned;
 
     public override Vector2 InitialSize => new(Mathf.Min(UI.screenWidth - 16, 1220), Mathf.Min(UI.screenHeight - 16, 800));
 
@@ -239,15 +241,68 @@ internal sealed class SkinWindow : Window
         if (SkinManager.Packs.Count == 0) Paragraph(ref y, view.width, "RFE.Looks.None".Translate(), Note);
         else if (selected != null && !lacks && !covered.Values.Any(c => c.Contains(selected)))
             Paragraph(ref y, view.width, "RFE.Looks.NoPack".Translate(), Note);
-        if (selected == null && SkinManager.OwnChoices > 0)
-        {
-            string text = "RFE.Looks.Everywhere".Translate(SkinManager.OwnChoices);
-            float height = Text.CalcHeight(text, view.width - 20) + 14;
-            if (Widgets.ButtonText(new Rect(0, y, view.width, height), text)) SkinManager.ForgetOwnChoices();
-            y += height;
-        }
+        if (selected == null) OwnLooks(ref y, view.width);
         panelHeight = y;
         Widgets.EndScrollView();
+    }
+
+    // The machines that do not follow the common pack.
+    private void OwnLooks(ref float y, float width)
+    {
+        var machines = SkinCatalog.Machines.Where(m => SkinManager.Choice(m.defName) != null).ToList();
+        if (machines.Count > 0)
+        {
+            bool one = machines.Count == 1;
+            y += 6;
+            Paragraph(ref y, width, one ? "RFE.Looks.OneOwn".Translate() : "RFE.Looks.SeveralOwn".Translate(machines.Count), Note);
+            y += 4;
+            string text = one ? "RFE.Looks.ReturnOne".Translate() : "RFE.Looks.ReturnAll".Translate(machines.Count);
+            float height = Text.CalcHeight(text, width - 20) + 14;
+            if (Widgets.ButtonText(new Rect(0, y, width, height), text)) Return(machines);
+            y += height + Gap;
+            foreach (var machine in machines)
+            {
+                if (OwnLook(new Rect(0, y, width, 44), machine)) Return([machine]);
+                y += 48;
+            }
+        }
+        if (returned == null) return;
+        string undo = "RFE.Looks.Undo".Translate();
+        float button = Text.CalcSize(undo).x + 28;
+        Text.Anchor = TextAnchor.MiddleLeft;
+        GUI.color = Note;
+        Widgets.Label(new Rect(0, y, width - button - Gap, 44), "RFE.Looks.Returned".Translate());
+        GUI.color = Color.white;
+        Text.Anchor = TextAnchor.UpperLeft;
+        if (Widgets.ButtonText(new Rect(width - button, y + 5, button, 34), undo))
+        {
+            SkinManager.Choose(returned.Where(r => SkinManager.Choice(r.Key) == null).ToDictionary(r => r.Key, r => r.Value));
+            returned = null;
+        }
+        y += 48;
+    }
+
+    private void Return(List<MachineLookDef> machines)
+    {
+        returned = machines.ToDictionary(m => m.defName, m => SkinManager.Choice(m.defName));
+        SkinManager.Choose(machines.ToDictionary(m => m.defName, _ => (string)null));
+    }
+
+    // True if the player returns the machine to the common look.
+    private static bool OwnLook(Rect rect, MachineLookDef machine)
+    {
+        Widgets.DrawBoxSolidWithOutline(rect, Back, Edge);
+        Draw(new Rect(rect.x + 4, rect.y + 4, 36, 36), machine, Current);
+        float width = rect.width - 88;
+        Widgets.Label(new Rect(rect.x + 48, rect.y + 3, width, 24), machine.Title.Truncate(width));
+        Text.Font = GameFont.Tiny;
+        GUI.color = Chosen;
+        Widgets.Label(new Rect(rect.x + 48, rect.y + 23, width, 20), NameOf(SkinManager.Choice(machine.defName)).Truncate(width));
+        GUI.color = Color.white;
+        Text.Font = GameFont.Small;
+        var cross = new Rect(rect.xMax - 34, rect.y + 8, 28, 28);
+        TooltipHandler.TipRegion(cross, () => "RFE.Looks.ReturnOne".Translate(), machine.shortHash + 2);
+        return Widgets.ButtonImage(cross.ContractedBy(5), TexButton.CloseXSmall);
     }
 
     private readonly record struct Look(string Name, string Note, string Id, SkinPack Pack);
@@ -294,7 +349,11 @@ internal sealed class SkinWindow : Window
         bool chosen = SkinManager.Choice(key) == look.Id;
         // The machine shows this look because all machines have it.
         bool used = selected != null && SkinManager.Choice(key) == null && SkinManager.CommonPackFor(selected) == look.Pack;
-        if (Card(rect, chosen, used)) SkinManager.Choose(key, look.Id);
+        if (Card(rect, chosen, used))
+        {
+            SkinManager.Choose(key, look.Id);
+            if (selected == null) returned = null;
+        }
         var picture = new Rect(rect.x + (rect.width - OptionPicture) / 2, rect.y + 10, OptionPicture, OptionPicture);
         if (selected != null) Draw(picture, selected, m => previews.Get(m, look.Pack));
         else Tiles(picture, look.Pack == null ? samples.GetRange(0, Mathf.Min(4, samples.Count)) : packSamples[look.Pack],

@@ -549,7 +549,12 @@
   <RFE.Looks.NotInCommon>通用材質包中沒有此機器的外觀，因此保留原始外觀。</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>用於所有未單獨選擇的機器</RFE.Looks.AllNote>
   <RFE.Looks.Original>原始外觀</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>全部使用此外觀（單獨選擇：{0}）</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 種機器有單獨外觀</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} 種機器有單獨外觀</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>恢復為通用外觀</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>將 {0} 種全部恢復為通用外觀</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>已恢復為通用外觀</RFE.Looks.Returned>
+  <RFE.Looks.Undo>復原</RFE.Looks.Undo>
   <RFE.Looks.Count>{1} 台機器中的 {0} 台</RFE.Looks.Count>
   <RFE.Looks.NoMatch>沒有這個名稱的機器。</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>沒有啟用的材質包更改此機器。</RFE.Looks.NoPack>

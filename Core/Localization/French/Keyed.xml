@@ -544,7 +544,12 @@
   <RFE.Looks.NotInCommon>Le pack commun n'a pas d'apparence pour cette machine, elle garde donc celle d'origine.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Pour toutes les machines sans choix propre</RFE.Looks.AllNote>
   <RFE.Looks.Original>Origine</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Utiliser partout (choix séparés : {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 machine a sa propre apparence</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} machines ont leur propre apparence</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Rétablir l’apparence commune</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Rétablir l’apparence commune pour les {0}</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Apparence commune rétablie</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Annuler</RFE.Looks.Undo>
   <RFE.Looks.Count>{0} machines sur {1}</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Aucune machine ne porte ce nom.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Aucun pack actif ne modifie cette machine.</RFE.Looks.NoPack>

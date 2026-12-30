@@ -546,7 +546,12 @@
   <RFE.Looks.NotInCommon>В общем паке нет вида для этой машины, поэтому у неё остаётся исходный.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Для всех машин без отдельного выбора</RFE.Looks.AllNote>
   <RFE.Looks.Original>Исходный вид</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>Этот вид для всех (отдельно выбрано: {0})</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 машина со своим видом</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>Машины со своим видом: {0}</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>Вернуть к общему виду</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>Вернуть все к общему виду ({0})</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>Возвращено к общему виду</RFE.Looks.Returned>
+  <RFE.Looks.Undo>Отменить</RFE.Looks.Undo>
   <RFE.Looks.Count>Машин: {0} из {1}</RFE.Looks.Count>
   <RFE.Looks.NoMatch>Машин с таким названием нет.</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>Ни один подключённый набор не меняет эту машину.</RFE.Looks.NoPack>

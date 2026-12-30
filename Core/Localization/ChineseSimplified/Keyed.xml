@@ -608,7 +608,12 @@
   <RFE.Looks.NotInCommon>通用材质包中没有此机器的外观，因此保留原始外观。</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>用于所有未单独选择的机器</RFE.Looks.AllNote>
   <RFE.Looks.Original>原始外观</RFE.Looks.Original>
-  <RFE.Looks.Everywhere>全部使用此外观（单独选择：{0}）</RFE.Looks.Everywhere>
+  <RFE.Looks.OneOwn>1 种机器有单独外观</RFE.Looks.OneOwn>
+  <RFE.Looks.SeveralOwn>{0} 种机器有单独外观</RFE.Looks.SeveralOwn>
+  <RFE.Looks.ReturnOne>恢复为通用外观</RFE.Looks.ReturnOne>
+  <RFE.Looks.ReturnAll>将 {0} 种全部恢复为通用外观</RFE.Looks.ReturnAll>
+  <RFE.Looks.Returned>已恢复为通用外观</RFE.Looks.Returned>
+  <RFE.Looks.Undo>撤销</RFE.Looks.Undo>
   <RFE.Looks.Count>{1} 台机器中的 {0} 台</RFE.Looks.Count>
   <RFE.Looks.NoMatch>没有这个名称的机器。</RFE.Looks.NoMatch>
   <RFE.Looks.NoPack>没有启用的材质包更改此机器。</RFE.Looks.NoPack>
