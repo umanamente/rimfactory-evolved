@@ -1561,9 +1561,9 @@
   <!-- Translators: First card in the window. The choice applies to every machine without a choice of its own.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.All>All machines</RFE.Looks.All>
-  <!-- Translators: Option of a machine that has no choice of its own and follows the card All machines.
+  <!-- Translators: Wide row above the looks of a machine. It has no choice of its own and follows the card All machines.
        Reference: SkinWindow.cs. -->
-  <RFE.Looks.Default>As for all machines</RFE.Looks.Default>
+  <RFE.Looks.Default>Same as all machines</RFE.Looks.Default>
   <!-- Translators: Row for several similar machines. {0} is the name of the first machine, {1} the number of the others.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Several>{0} and {1} more</RFE.Looks.Several>
@@ -1579,9 +1579,12 @@
   <!-- Translators: Shown beside the machines when no retexture pack is active.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.None>There are no active retexture packs. Add a pack to the mod list, and you can choose the look of each machine here.</RFE.Looks.None>
-  <!-- Translators: Above the pictures of the available looks of the selected machine.
+  <!-- Translators: Above the pictures of the looks that the player can choose for the selected machine only.
        Reference: SkinWindow.cs. -->
-  <RFE.Looks.Choose>Choose a look</RFE.Looks.Choose>
+  <RFE.Looks.Own>Own look of this machine</RFE.Looks.Own>
+  <!-- Translators: Under the row RFE.Looks.Default if the pack chosen for all machines does not change this machine.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.NotInCommon>The common pack has no look for this machine, so it keeps the original one.</RFE.Looks.NotInCommon>
   <!-- Translators: Under the title All machines.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.AllNote>For every machine without its own choice</RFE.Looks.AllNote>

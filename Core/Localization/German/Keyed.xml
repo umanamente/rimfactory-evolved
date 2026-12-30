@@ -540,7 +540,8 @@
   <RFE.Looks.Missing>{0} (nicht aktiv)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Einige Dateien dieses Pakets sind fehlerhaft, deshalb wird dort das ursprüngliche Aussehen verwendet. Das Spielprotokoll nennt die Dateien.</RFE.Looks.Faulty>
   <RFE.Looks.None>Es ist kein Texturpaket aktiv. Füge der Modliste ein Paket hinzu, dann kannst du hier das Aussehen jeder Maschine wählen.</RFE.Looks.None>
-  <RFE.Looks.Choose>Aussehen wählen</RFE.Looks.Choose>
+  <RFE.Looks.Own>Eigenes Aussehen dieser Maschine</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>Das gemeinsame Paket enthält kein Aussehen für diese Maschine, daher behält sie das ursprüngliche.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Für alle Maschinen ohne eigene Auswahl</RFE.Looks.AllNote>
   <RFE.Looks.Original>Original</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Überall verwenden (eigene Auswahl: {0})</RFE.Looks.Everywhere>

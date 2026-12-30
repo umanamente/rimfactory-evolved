@@ -542,7 +542,8 @@
   <RFE.Looks.Missing>{0} (не подключён)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>В некоторых файлах этого набора есть ошибки, вместо них используется исходный вид. Файлы названы в журнале игры.</RFE.Looks.Faulty>
   <RFE.Looks.None>Нет подключённых наборов текстур. Добавьте набор в список модов, и здесь можно будет выбрать вид каждой машины.</RFE.Looks.None>
-  <RFE.Looks.Choose>Выберите вид</RFE.Looks.Choose>
+  <RFE.Looks.Own>Свой вид этой машины</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>В общем паке нет вида для этой машины, поэтому у неё остаётся исходный.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Для всех машин без отдельного выбора</RFE.Looks.AllNote>
   <RFE.Looks.Original>Исходный вид</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Этот вид для всех (отдельно выбрано: {0})</RFE.Looks.Everywhere>

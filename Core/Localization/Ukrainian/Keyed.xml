@@ -540,7 +540,8 @@
   <RFE.Looks.Missing>{0} (не підключено)</RFE.Looks.Missing>
   <RFE.Looks.Faulty>Деякі файли цього набору містять помилки, замість них використовується початковий вигляд. Файли названо в журналі гри.</RFE.Looks.Faulty>
   <RFE.Looks.None>Немає підключених наборів текстур. Додайте набір до списку модів, і тут можна буде вибрати вигляд кожної машини.</RFE.Looks.None>
-  <RFE.Looks.Choose>Виберіть вигляд</RFE.Looks.Choose>
+  <RFE.Looks.Own>Власний вигляд цієї машини</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>У спільному наборі немає вигляду для цієї машини, тому вона зберігає початковий.</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>Для всіх машин без окремого вибору</RFE.Looks.AllNote>
   <RFE.Looks.Original>Початковий вигляд</RFE.Looks.Original>
   <RFE.Looks.Everywhere>Цей вигляд для всіх (окремо вибрано: {0})</RFE.Looks.Everywhere>

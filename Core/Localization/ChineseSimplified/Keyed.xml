@@ -604,7 +604,8 @@
   <RFE.Looks.Missing>{0}（未启用）</RFE.Looks.Missing>
   <RFE.Looks.Faulty>此材质包的部分文件有错误，因此改用原始外观。游戏日志中列出了这些文件。</RFE.Looks.Faulty>
   <RFE.Looks.None>没有启用的材质包。将材质包加入模组列表后，即可在此选择每台机器的外观。</RFE.Looks.None>
-  <RFE.Looks.Choose>选择外观</RFE.Looks.Choose>
+  <RFE.Looks.Own>此机器的单独外观</RFE.Looks.Own>
+  <RFE.Looks.NotInCommon>通用材质包中没有此机器的外观，因此保留原始外观。</RFE.Looks.NotInCommon>
   <RFE.Looks.AllNote>用于所有未单独选择的机器</RFE.Looks.AllNote>
   <RFE.Looks.Original>原始外观</RFE.Looks.Original>
   <RFE.Looks.Everywhere>全部使用此外观（单独选择：{0}）</RFE.Looks.Everywhere>
