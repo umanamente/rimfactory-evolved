@@ -73,6 +73,7 @@ Skin/Fonts/<font>.rfefont
 The game does not load `Skin` itself, so a pack takes no video memory until the player selects it. [SkinManager](../../../Core/Graphics/Code/Skins/SkinManager.cs) applies the choice from the mod settings. The change is visible at once, also on a running map.
 
 - **Pictures.** [SkinTextures](../../../Core/Graphics/Code/Skins/SkinTextures.cs) writes the new pixels into the loaded texture. Materials, icons and static fields keep their reference. `Texture2D.Compress` would store the pixels in the disk cache of the original, so the code compresses in place.
+- **Items.** A `MachineLookDef` can also name an item, such as a machine frame. The group `Parts` holds the items that machines are built from.
 - **Atlases.** The game copies small building pictures into an atlas at startup. Packs are applied after that, and a replaced picture is drawn from its own texture.
 - **Shaders.** [SkinShaders](../../../Core/Graphics/Code/Skins/SkinShaders.cs) gives the engine another fragment file and requests a shader reload. The vertex stage holds the motion and cannot change.
 - **Errors.** The sides of a machine change only together. A picture must keep its proportions, and a shader must compile and match the vertex stage. A file that fails keeps the original, and the log names the pack and the file.

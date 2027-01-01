@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- TablePart is the picture on the display of the robotic machining table. -->
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>RoboticArm</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_RoboticArm</li>
+    </machines>
+    <textures>
+      <li>Common/RoboticArm</li>
+      <li>Common/TablePart_PRF_RoboticArm</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>BasicChip</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_ElectronicChip_I</li>
+    </machines>
+    <textures>
+      <li>Common/WeakAICore</li>
+      <li>Common/TablePart_PRF_ElectronicChip_I</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>AdvancedCore</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_ElectronicChip_II</li>
+    </machines>
+    <textures>
+      <li>Common/AdvancedAICore</li>
+      <li>Common/TablePart_PRF_ElectronicChip_II</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>QubitProcessor</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_ElectronicChip_III</li>
+    </machines>
+    <textures>
+      <li>Common/UltraAiCore</li>
+      <li>Common/TablePart_PRF_ElectronicChip_III</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>SmallFrame</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_MachineFrame_I</li>
+    </machines>
+    <textures>
+      <li>Common/MachineFrameSmall</li>
+      <li>Common/TablePart_PRF_MachineFrame_I</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>MediumFrame</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_MachineFrame_II</li>
+    </machines>
+    <textures>
+      <li>Common/MachineFrame</li>
+      <li>Common/TablePart_PRF_MachineFrame_II</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>AdvancedFrame</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_MachineFrame_III</li>
+    </machines>
+    <textures>
+      <li>Common/MachineFrameLarge</li>
+      <li>Common/TablePart_PRF_MachineFrame_III</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>PackedDrone</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_DroneModule</li>
+    </machines>
+    <textures>
+      <li>Common/RFE_PackedDrone</li>
+      <li>Common/TablePart_PRF_DroneModule</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>TapeReel</defName>
+    <group>Parts</group>
+    <machines>
+      <li>PRF_DataDisk</li>
+    </machines>
+    <textures>
+      <li>SAL3/datadisk</li>
+      <li>SAL3/datadisk_m</li>
+      <li>Common/TablePart_PRF_DataDisk</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
+</Defs>

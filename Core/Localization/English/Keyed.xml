@@ -1648,6 +1648,9 @@
   <!-- Translators: Heading of a group of machines.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Group.Infrastructure>Lighting and research</RFE.Looks.Group.Infrastructure>
+  <!-- Translators: Heading of the items that machines are built from, such as frames and chips.
+       Reference: SkinWindow.cs. -->
+  <RFE.Looks.Group.Parts>Parts</RFE.Looks.Group.Parts>
   <!-- Translators: Button that opens the list of published retexture packs.
        Reference: SkinWindow.cs. -->
   <RFE.Looks.Find>Find packs</RFE.Looks.Find>

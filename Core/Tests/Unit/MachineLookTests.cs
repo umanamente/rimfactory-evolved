@@ -12,15 +12,15 @@ namespace ProjectRimFactory.Tests;
 public class MachineLookTests
 {
     private static readonly string[] OtherModules =
-        ["Core", "Modules/Components", "Modules/Infrastructure/FloorSigns", "Modules/Infrastructure/Floors", "Modules/Memorials"];
+        ["Core", "Modules/Infrastructure/FloorSigns", "Modules/Infrastructure/Floors", "Modules/Memorials"];
 
-    // Buttons, window icons and items.
+    // Buttons and window icons.
     private static readonly string[] OtherPictures =
     [
-        "Common/RFE_PackedDrone", "Drones/Control", "Drones/LaunchControl", "Drones/RecallControl",
+        "Drones/Control", "Drones/LaunchControl", "Drones/RecallControl",
         "PRFUi/HarvesterModeBoth", "PRFUi/HarvesterModeMilking", "PRFUi/HarvesterModeShearing", "PRFUi/IoIcon",
         "PRFUi/Lamp", "PRFUi/LampMagenta", "PRFUi/LampMixed", "PRFUi/StorageCommand", "PRFUi/dsu", "PRFUi/dsuBlocked",
-        "Resources/PRF_FishFood", "SAL3/datadisk", "SAL3/datadisk_m", "Storage/Appearance", "Transit/BatchCollect",
+        "Storage/Appearance", "Transit/BatchCollect",
         "Transit/BatchCommand", "Transit/BatchFill", "Transit/BatchPass", "Transit/ExtractionCommand",
         "Transit/ExtractionWork", "Transit/JobBatches", "Transit/JobEverything", "Transit/JobKeep", "Wagons/BarIcon",
         "Wagons/MarkAdd", "Wagons/MarkArrow", "Wagons/MarkCheck", "Wagons/MarkCross", "Wagons/MarkNext", "Wagons/MarkUp",
@@ -32,9 +32,6 @@ public class MachineLookTests
 
     // Drawn in the wagon window.
     private static readonly string[] OtherShaders = ["RFE_WagonPreview", "RFE_WagonStage"];
-
-    // The item is also the picture of a flying drone.
-    private const string Drone = "Common/DroneModule";
 
     private static readonly XElement[] Looks = SourceFiles("*.xml")
         .Where(f => f.Contains("/Data/Defs/MachineLookDefs/")).SelectMany(f => Load(f).Elements()).ToArray();
@@ -77,7 +74,7 @@ public class MachineLookTests
     [Fact]
     public void EveryMachinePictureBelongsToOneLook()
     {
-        var expected = Pictures().Where(p => p.Key == Drone || !OtherModules.Contains(p.Value)).Select(p => p.Key).Except(OtherPictures);
+        var expected = Pictures().Where(p => !OtherModules.Contains(p.Value)).Select(p => p.Key).Except(OtherPictures);
         AssertSame(expected.ToArray(), List("textures"));
         Assert.Empty(OtherPictures.Except(Pictures().Keys));
     }
