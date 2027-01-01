@@ -568,8 +568,6 @@
   <RFE.Looks.Group.Parts>Детали</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>Найти наборы</RFE.Looks.Find>
   <RFE.Looks.FindTitle>Поиск наборов текстур</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>Создать набор</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>Создание набора текстур</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>В списке пока нет ни одного набора.</RFE.Looks.Empty>
   <RFE.Looks.By>Автор: {0}</RFE.Looks.By>
   <RFE.Looks.Machines>Машин: {0}</RFE.Looks.Machines>
@@ -579,20 +577,4 @@
   <RFE.Looks.OpenPage>Открыть страницу</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>Добавить свой набор в список</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Когда Steam загрузит набор, включите его в списке модов и перезапустите игру.</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>Название набора</RFE.Looks.PackName>
-  <RFE.Looks.Author>Автор</RFE.Looks.Author>
-  <RFE.Looks.Redraw>Машины, которые вы хотите перерисовать: {0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>Выбрать все</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>Снять выбор</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>Введите название и автора и выберите хотя бы одну машину.</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>Игра создаст папку мода, в которой будет всё, кроме ваших картинок.</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>Эта папка уже существует: {0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>Не удалось создать набор. {0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>Набор {0} готов, осталось добавить картинки.</RFE.Looks.Done>
-  <RFE.Looks.Step1>Рисуйте поверх образцов и сохраняйте каждую картинку в папку её машины в наборе. Имя файла не меняйте. Любую машину можно пропустить.</RFE.Looks.Step1>
-  <RFE.Looks.Step2>Включите набор в списке модов и перезапустите игру.</RFE.Looks.Step2>
-  <RFE.Looks.Step3>Выберите свой набор в окне внешнего вида машин. Пока это окно открыто, каждая сохранённая картинка появляется на карте.</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>Открыть папку набора</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>Открыть образцы</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Образцы это исходные картинки. Они лежат отдельно от набора, чтобы в наборе были только изменённые вами файлы.</RFE.Looks.SamplesNote>
 </LanguageData>

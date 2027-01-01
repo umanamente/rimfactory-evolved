@@ -8,7 +8,7 @@ using System.Xml.Linq;
 
 namespace ProjectRimFactory.Skins;
 
-// Writes the folder of a new retexture pack. It does not use the game, so it also works in tests and tools.
+// Writes the folder of a new retexture pack. Only Pack Studio and the tests use it, the game has no button for it.
 internal static class PackMaker
 {
     private const string Mod = "umanamente.rimfactoryevolved";
