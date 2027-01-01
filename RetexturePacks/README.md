@@ -1,6 +1,6 @@
 # Retexture packs
 
-A retexture pack is a separate mod that changes the look of machines in RimFactory Evolved. The list of packs in this folder comes with the mod, and the game shows it in **Machine looks** > **Find packs**. A new pack appears there with the next update of the mod.
+A retexture pack is a separate mod that changes the look of machines and their parts in RimFactory Evolved. The list of packs in this folder comes with the mod, and the game shows it in **Machine looks** > **Find packs**. A new pack appears there with the next update of the mod.
 
 ## Make a pack
 

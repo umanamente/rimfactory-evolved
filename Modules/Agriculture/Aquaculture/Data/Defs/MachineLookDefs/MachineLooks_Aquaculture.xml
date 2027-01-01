@@ -55,4 +55,15 @@
       <li>RFE_Aquaculture</li>
     </shaders>
   </ProjectRimFactory.Skins.MachineLookDef>
+
+  <ProjectRimFactory.Skins.MachineLookDef>
+    <defName>FishFood</defName>
+    <group>Agriculture</group>
+    <machines>
+      <li>PRF_FishFood</li>
+    </machines>
+    <textures>
+      <li>Resources/PRF_FishFood</li>
+    </textures>
+  </ProjectRimFactory.Skins.MachineLookDef>
 </Defs>

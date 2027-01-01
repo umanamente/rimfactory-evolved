@@ -36,6 +36,7 @@ Save your picture under the name of the sample. These rules apply:
 - If a machine has pictures that end in `_north`, `_east`, `_south` and `_west`, draw all of them. They change only together.
 - Draw the light from the north west and a dark outline to match the game.
 - A folder whose name ends in `Parts` holds pictures that several machines share.
+- The items that machines are built from, such as the robotic arm, and fish food have folders too. Layers do not work on them. `TablePart_*.png` shows the same item on the display of the robotic machining table, which is dark, so give it a light edge.
 
 ## Add an icon
 
