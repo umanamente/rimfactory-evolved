@@ -29,6 +29,7 @@ internal static class DocsAudit
         var devices = DeviceCatalog.Read(root);
         if (write)
         {
+            Save(root, TestedMods.Guide, TestedMods.Render(root));
             Save(root, Data, DeviceCatalog.Serialize(devices));
             Save(root, Index, BuildIndex(devices, ReadArticles(root, [])));
         }
@@ -81,6 +82,7 @@ internal static class DocsAudit
         }
         var covered = articles.Select(a => a.Fields.GetValueOrDefault("defName")).ToHashSet();
         foreach (var device in devices.Where(d => !covered.Contains(d.DefName))) errors.Add($"{device.DefName}: no device article.");
+        CheckGenerated(root, TestedMods.Guide, TestedMods.Render(root), errors);
         CheckGenerated(root, Data, DeviceCatalog.Serialize(devices), errors);
         CheckGenerated(root, Index, BuildIndex(devices, articles), errors);
         return errors;

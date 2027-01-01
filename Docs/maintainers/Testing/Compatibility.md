@@ -16,6 +16,16 @@ Each variable represents the path to **one trusted runtime mod folder** containi
 
 The runner stages one private game per invocation. Each trial uses a fresh data folder and a new headless process, except that a requested switch reuses the same data folder in a second process. Installed inactive providers remain visible to the manager. The game saves and reloads only generated test colonies. Game copies are disposable. All evidence stays under `artifacts/machine-tests/<run-id>/`.
 
+## Update the tested mods list
+
+Edit [mods.json](../../Gamers/Compatibility/mods.json) against [its schema](../../Gamers/Compatibility/mods.schema.json). Keep one entry per Steam Workshop ID. Copy the exact package ID and Steam URL. Both category and relationship are optional. Category describes the part of the game. For relationship, use `addon` for extra content, `integration` for a bridge to another mod, `patch` for a behavior fix, `retexture` for a visual replacement and `independent` for a standalone mod. Omit a field when its value is uncertain.
+
+Append test results in UTC date order. Keep older entries, including failures. The last run wins on the same date. An empty history means untested. Record the exact game build, Evolved version and Workshop manifest ID as strings. Use `null` for an unknown mod version. Only set `latestManifestId` when a separate Workshop check identifies the latest build. A newer build calls for a retest.
+
+Record the load order used, DLC, dependencies, method, features exercised and limits of the result. Mark a mod compatible only after exercising its main feature in the game and reloading the save. Use `limited` for partial support, `patch_required` for a known fix that is still needed and `incompatible` when the mod cannot be used. Set `featureIncluded` separately if Evolved already covers its purpose.
+
+Run `dotnet run --project Tests/Runner -c Release -- --docs --write` and then `--docs`. Commit the data and the generated [table](../../Gamers/Compatibility.md) together. Review any guidance around the table when updating the results. The website uses the same data for search and history.
+
 ## Profiles
 
 | Names | Checks |

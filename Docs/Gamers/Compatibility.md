@@ -2,6 +2,32 @@
 
 RimFactory Evolved runs on RimWorld 1.7. It does not replace a complete compatibility test of your own mod list.
 
+## Tested mods
+
+Each row shows the latest check for that mod. We ran the following tests with Core, Harmony and Evolved, without Revived or DLC. We started a new game, saved and loaded it in a second game process. Load Evolved before these add-ons.
+
+<!-- tested-mods:start -->
+
+| Mod on Steam | Result | Mod version | Evolved | RimWorld | Tested (UTC) |
+|---|---|---|---|---|---|
+| [Project RimFactory - Drones](https://steamcommunity.com/sharedfiles/filedetails/?id=2037491557) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Insanity](https://steamcommunity.com/sharedfiles/filedetails/?id=2037492036) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Materials](https://steamcommunity.com/sharedfiles/filedetails/?id=2340181629) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [PRF 物品合计](https://steamcommunity.com/sharedfiles/filedetails/?id=3856715370) | Compatible | 1.0.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [RimFactory Neceros Patch (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2862241497) | Compatible | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory Revived Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2883894160) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Compact](https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536) | Patch required | 1.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [RimFactory MULTIPLAYER RADMIKO Compatibility \[Experimental\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912) | Patch required | 1.0.1 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [PRF - Repairs in Place / 제자리 정비](https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624) | Incompatible (feature included) | 0.1.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+
+<!-- tested-mods:end -->
+
+“Unlisted” means the author supplied no version. The [test history](Compatibility/mods.json) records exact Steam builds, tested features and limitations. We checked texture assignments for Retextured and the totals on two storage tabs for Item Totals. We did not inspect every building or screen.
+
+- **Compact** can leave items on the belt at a wall port.
+- **RADMIKO Compatibility** fails while setting up storage commands. We did not test a two-player session.
+- **Repairs in Place** disables itself. Leave it off. Colonists can already repair a workbench with S.A.L. in place.
+
 ## Mods that cannot run together
 
 Project RimFactory Revived and Project RimFactory Lite contain the same devices. Disable both. See [how to switch](Migration.md).

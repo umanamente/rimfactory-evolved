@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RimFactory Evolved mod compatibility",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "mods"],
+  "properties": {
+    "$schema": { "const": "./mods.schema.json" },
+    "schemaVersion": { "const": 1 },
+    "mods": { "type": "array", "items": { "$ref": "#/$defs/mod" } }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "id": { "type": "string", "pattern": "^[1-9][0-9]*$" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://[^\\s]+$" },
+    "steam": { "type": "string", "pattern": "^https://steamcommunity\\.com/sharedfiles/filedetails/\\?id=[1-9][0-9]*$" },
+    "list": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+    "version": { "oneOf": [{ "$ref": "#/$defs/text" }, { "type": "null" }] },
+    "mod": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "packageId", "workshopId", "steamUrl", "tests"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text" },
+        "packageId": { "$ref": "#/$defs/text" },
+        "workshopId": { "$ref": "#/$defs/id" },
+        "steamUrl": { "$ref": "#/$defs/steam" },
+        "author": { "$ref": "#/$defs/text" },
+        "category": {
+          "enum": ["addons", "automation", "storage", "production", "combat", "power", "agriculture", "interface", "graphics", "multiplayer", "performance", "frameworks", "other"]
+        },
+        "relationship": { "enum": ["addon", "integration", "patch", "retexture", "independent"] },
+        "sourceUrl": { "$ref": "#/$defs/url" },
+        "description": { "$ref": "#/$defs/text" },
+        "latestManifestId": { "$ref": "#/$defs/id", "description": "Most recent Workshop build observed separately from testing." },
+        "tests": {
+          "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/test" },
+          "description": "Append runs in UTC date order. The last entry is the latest result. Empty means untested."
+        }
+      }
+    },
+    "dependency": {
+      "type": "object", "additionalProperties": false, "required": ["name", "version"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text" },
+        "version": { "$ref": "#/$defs/version" },
+        "steamUrl": { "$ref": "#/$defs/steam" },
+        "workshopManifestId": { "$ref": "#/$defs/id" }
+      }
+    },
+    "patch": {
+      "type": "object", "additionalProperties": false, "required": ["description"],
+      "properties": {
+        "description": { "$ref": "#/$defs/text" },
+        "url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "test": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["testedAt", "rimWorldVersion", "rfeVersion", "modVersion", "workshopManifestId", "status", "testedFeatures", "dlcs", "testMethod"],
+      "properties": {
+        "testedAt": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "rimWorldVersion": { "$ref": "#/$defs/text" },
+        "rfeVersion": { "$ref": "#/$defs/text" },
+        "modVersion": { "$ref": "#/$defs/version", "description": "Use null when the author supplies no version." },
+        "workshopManifestId": { "$ref": "#/$defs/id" },
+        "status": { "enum": ["compatible", "limited", "patch_required", "incompatible"] },
+        "testMethod": { "enum": ["automated", "manual", "mixed"] },
+        "testedFeatures": { "$ref": "#/$defs/list", "minItems": 1 },
+        "dlcs": { "$ref": "#/$defs/list" },
+        "loadOrder": { "enum": ["before_rfe", "after_rfe"] },
+        "dependencies": { "type": "array", "items": { "$ref": "#/$defs/dependency" } },
+        "limitations": { "$ref": "#/$defs/list" },
+        "patch": { "oneOf": [{ "$ref": "#/$defs/patch" }, { "type": "null" }] },
+        "featureIncluded": { "type": "boolean" },
+        "issueUrl": { "$ref": "#/$defs/url" },
+        "notes": { "$ref": "#/$defs/text" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "patch_required" } } },
+          "then": { "required": ["patch"], "properties": { "patch": { "$ref": "#/$defs/patch" } } }
+        },
+        {
+          "if": { "properties": { "status": { "enum": ["limited", "incompatible"] } } },
+          "then": { "required": ["limitations"], "properties": { "limitations": { "minItems": 1 } } }
+        }
+      ]
+    }
+  }
+}
