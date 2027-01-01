@@ -566,8 +566,6 @@
   <RFE.Looks.Group.Parts>Pièces</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>Trouver des packs</RFE.Looks.Find>
   <RFE.Looks.FindTitle>Trouver des packs de textures</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>Créer un pack</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>Créer un pack de textures</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>La liste ne contient encore aucun pack.</RFE.Looks.Empty>
   <RFE.Looks.By>par {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} machines</RFE.Looks.Machines>
@@ -577,20 +575,4 @@
   <RFE.Looks.OpenPage>Ouvrir la page</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>Ajouter votre pack à la liste</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Quand Steam a téléchargé le pack, activez-le dans la liste des mods et redémarrez le jeu.</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>Nom du pack</RFE.Looks.PackName>
-  <RFE.Looks.Author>Auteur</RFE.Looks.Author>
-  <RFE.Looks.Redraw>Machines à redessiner : {0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>Tout sélectionner</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>Tout désélectionner</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>Saisissez un nom et un auteur, et sélectionnez au moins une machine.</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>Le jeu crée un dossier de mod avec tout, sauf vos images.</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>Ce dossier existe déjà : {0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>Le pack n’a pas pu être créé. {0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>Le pack {0} est prêt pour vos images.</RFE.Looks.Done>
-  <RFE.Looks.Step1>Dessinez sur les modèles et enregistrez chaque image dans le dossier de sa machine, dans le pack. Gardez le nom du fichier. Vous pouvez omettre n’importe quelle machine.</RFE.Looks.Step1>
-  <RFE.Looks.Step2>Activez le pack dans la liste des mods et redémarrez le jeu.</RFE.Looks.Step2>
-  <RFE.Looks.Step3>Choisissez votre pack dans la fenêtre d’apparence des machines. Tant qu’elle est ouverte, chaque image enregistrée apparaît sur la carte.</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>Ouvrir le dossier du pack</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>Ouvrir les modèles</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Les modèles sont les images d’origine. Ils restent hors du pack, pour que celui-ci ne contienne que les fichiers que vous modifiez.</RFE.Looks.SamplesNote>
 </LanguageData>

@@ -630,8 +630,6 @@
   <RFE.Looks.Group.Parts>零件</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>查找材质包</RFE.Looks.Find>
   <RFE.Looks.FindTitle>查找材质包</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>创建材质包</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>创建材质包</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>列表中还没有材质包。</RFE.Looks.Empty>
   <RFE.Looks.By>作者：{0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} 台机器</RFE.Looks.Machines>
@@ -641,20 +639,4 @@
   <RFE.Looks.OpenPage>打开页面</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>将你的材质包加入列表</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Steam 下载完成后，请在模组列表中启用材质包并重新启动游戏。</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>材质包名称</RFE.Looks.PackName>
-  <RFE.Looks.Author>作者</RFE.Looks.Author>
-  <RFE.Looks.Redraw>要重绘的机器：{0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>全选</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>清除选择</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>请输入名称和作者，并至少选择一台机器。</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>游戏会创建一个模组文件夹，其中只缺少你的图片。</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>此文件夹已存在：{0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>无法创建材质包。{0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>材质包 {0} 已准备好，可以加入你的图片。</RFE.Looks.Done>
-  <RFE.Looks.Step1>在样本上绘制，并将每张图片保存到材质包中对应机器的文件夹。请保留文件名。任何机器都可以省略。</RFE.Looks.Step1>
-  <RFE.Looks.Step2>在模组列表中启用材质包并重新启动游戏。</RFE.Looks.Step2>
-  <RFE.Looks.Step3>在机器外观窗口中选择你的材质包。窗口打开时，你保存的每张图片都会显示在地图上。</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>打开材质包文件夹</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>打开样本</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>样本是原始图片。样本存放在材质包之外，这样包里只有你修改过的文件。</RFE.Looks.SamplesNote>
 </LanguageData>

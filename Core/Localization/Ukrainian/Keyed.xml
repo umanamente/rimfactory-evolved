@@ -566,8 +566,6 @@
   <RFE.Looks.Group.Parts>Деталі</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>Знайти набори</RFE.Looks.Find>
   <RFE.Looks.FindTitle>Пошук наборів текстур</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>Створити набір</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>Створення набору текстур</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>У списку ще немає жодного набору.</RFE.Looks.Empty>
   <RFE.Looks.By>Автор: {0}</RFE.Looks.By>
   <RFE.Looks.Machines>Машин: {0}</RFE.Looks.Machines>
@@ -577,20 +575,4 @@
   <RFE.Looks.OpenPage>Відкрити сторінку</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>Додати свій набір до списку</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Коли Steam завантажить набір, увімкніть його в списку модів і перезапустіть гру.</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>Назва набору</RFE.Looks.PackName>
-  <RFE.Looks.Author>Автор</RFE.Looks.Author>
-  <RFE.Looks.Redraw>Машини, які ви хочете перемалювати: {0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>Вибрати всі</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>Зняти вибір</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>Введіть назву й автора та виберіть хоча б одну машину.</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>Гра створить теку мода, у якій буде все, крім ваших картинок.</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>Ця тека вже існує: {0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>Не вдалося створити набір. {0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>Набір {0} готовий, залишилося додати картинки.</RFE.Looks.Done>
-  <RFE.Looks.Step1>Малюйте поверх зразків і зберігайте кожну картинку в теку її машини в наборі. Не змінюйте назву файлу. Будь-яку машину можна пропустити.</RFE.Looks.Step1>
-  <RFE.Looks.Step2>Увімкніть набір у списку модів і перезапустіть гру.</RFE.Looks.Step2>
-  <RFE.Looks.Step3>Виберіть свій набір у вікні зовнішнього вигляду машин. Поки це вікно відкрите, кожна збережена картинка з’являється на карті.</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>Відкрити теку набору</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>Відкрити зразки</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Зразки це початкові картинки. Вони лежать окремо від набору, щоб у наборі були лише змінені вами файли.</RFE.Looks.SamplesNote>
 </LanguageData>

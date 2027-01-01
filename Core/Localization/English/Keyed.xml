@@ -1657,12 +1657,6 @@
   <!-- Translators: Title of that list.
        Reference: FindPacksWindow.cs. -->
   <RFE.Looks.FindTitle>Find retexture packs</RFE.Looks.FindTitle>
-  <!-- Translators: Button that opens the form for a new pack, and the button that creates it.
-       Reference: SkinWindow.cs. -->
-  <RFE.Looks.Create>Create a pack</RFE.Looks.Create>
-  <!-- Translators: Title of that form.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.CreateTitle>Create a retexture pack</RFE.Looks.CreateTitle>
   <!-- Translators: When the list has no packs yet.
        Reference: FindPacksWindow.cs. -->
   <RFE.Looks.Empty>No pack has been added to the list yet.</RFE.Looks.Empty>
@@ -1690,52 +1684,4 @@
   <!-- Translators: Below the list after the player installed a pack.
        Reference: FindPacksWindow.cs. -->
   <RFE.Looks.AfterInstall>When Steam has downloaded the pack, enable it in the mod list and restart the game.</RFE.Looks.AfterInstall>
-  <!-- Translators: Label of a text field.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.PackName>Pack name</RFE.Looks.PackName>
-  <!-- Translators: Label of a text field.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Author>Author</RFE.Looks.Author>
-  <!-- Translators: {0} is the number of selected machines.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Redraw>Machines you want to redraw: {0}</RFE.Looks.Redraw>
-  <!-- Translators: Button that selects every machine.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.SelectAll>Select all</RFE.Looks.SelectAll>
-  <!-- Translators: Button that clears the selection.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.SelectNone>Clear</RFE.Looks.SelectNone>
-  <!-- Translators: Beside the button when something is missing.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.CreateNeeds>Enter a name and an author, and select at least one machine.</RFE.Looks.CreateNeeds>
-  <!-- Translators: Beside the button when the pack can be created.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.CreateNote>The game makes a mod folder with everything except your pictures.</RFE.Looks.CreateNote>
-  <!-- Translators: {0} is a folder.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Exists>This folder already exists: {0}</RFE.Looks.Exists>
-  <!-- Translators: {0} is the error from the system.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.CreateFailed>The pack could not be created. {0}</RFE.Looks.CreateFailed>
-  <!-- Translators: {0} is the name of the pack.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Done>The pack {0} is ready for your pictures.</RFE.Looks.Done>
-  <!-- Translators: First step for the author of a pack. The buttons RFE.Looks.OpenPack and RFE.Looks.OpenSamples are below.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Step1>Draw over the samples and save each picture in the folder of its machine in the pack. Keep the file name. You can leave out any machine.</RFE.Looks.Step1>
-  <!-- Translators: Second step.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Step2>Enable the pack in the mod list and restart the game.</RFE.Looks.Step2>
-  <!-- Translators: Third step.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.Step3>Choose your pack in the machine looks window. While that window is open, each picture you save appears on the map.</RFE.Looks.Step3>
-  <!-- Translators: Button.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.OpenPack>Open the pack folder</RFE.Looks.OpenPack>
-  <!-- Translators: Button.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.OpenSamples>Open the samples</RFE.Looks.OpenSamples>
-  <!-- Translators: Below the steps.
-       Reference: NewPackWindow.cs. -->
-  <RFE.Looks.SamplesNote>The samples are the original pictures. They are kept outside the pack, so that the pack holds only the files that you change.</RFE.Looks.SamplesNote>
 </LanguageData>

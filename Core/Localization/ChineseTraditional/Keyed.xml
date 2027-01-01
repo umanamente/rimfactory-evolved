@@ -571,8 +571,6 @@
   <RFE.Looks.Group.Parts>零件</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>尋找材質包</RFE.Looks.Find>
   <RFE.Looks.FindTitle>尋找材質包</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>建立材質包</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>建立材質包</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>清單中還沒有材質包。</RFE.Looks.Empty>
   <RFE.Looks.By>作者：{0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} 台機器</RFE.Looks.Machines>
@@ -582,20 +580,4 @@
   <RFE.Looks.OpenPage>開啟頁面</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>將你的材質包加入清單</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Steam 下載完成後，請在模組清單中啟用材質包並重新啟動遊戲。</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>材質包名稱</RFE.Looks.PackName>
-  <RFE.Looks.Author>作者</RFE.Looks.Author>
-  <RFE.Looks.Redraw>要重繪的機器：{0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>全選</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>清除選取</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>請輸入名稱和作者，並至少選擇一台機器。</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>遊戲會建立一個模組資料夾，其中只缺少你的圖片。</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>此資料夾已存在：{0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>無法建立材質包。{0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>材質包 {0} 已準備好，可以加入你的圖片。</RFE.Looks.Done>
-  <RFE.Looks.Step1>在樣本上繪製，並將每張圖片儲存到材質包中對應機器的資料夾。請保留檔名。任何機器都可以省略。</RFE.Looks.Step1>
-  <RFE.Looks.Step2>在模組清單中啟用材質包並重新啟動遊戲。</RFE.Looks.Step2>
-  <RFE.Looks.Step3>在機器外觀視窗中選擇你的材質包。視窗開啟時，你儲存的每張圖片都會顯示在地圖上。</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>開啟材質包資料夾</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>開啟樣本</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>樣本是原始圖片。樣本存放在材質包之外，這樣包裡只有你修改過的檔案。</RFE.Looks.SamplesNote>
 </LanguageData>

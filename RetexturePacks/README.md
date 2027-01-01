@@ -4,14 +4,14 @@ A retexture pack is a separate mod that changes the look of machines and their p
 
 ## Make a pack
 
-1. Select a machine in the game, open **Machine looks** with the palette button in its panel, and select **Create a pack**. The mod settings open the same window.
-2. Enter a name and an author, and select the machines.
-3. Draw over the samples and save the pictures in the folder of the pack. The [guide](Guide.md) explains the files, and how to add moving layers and texts without a shader.
-4. Enable the pack, restart the game and select it in **Machine looks**. A picture that you save while this window is open appears on the map.
+1. Download [Pack Studio](https://github.com/umanamente/rfe-pack-studio) and create a pack. It runs on your computer and shows the machines at work without the game.
+2. Enter a name and an author, and select the machines. They start with the pictures of [Classic Look](https://github.com/umanamente/rfe-classic-look).
+3. Change the pictures. The [guide](Guide.md) explains the files, and how to add moving layers and texts without a shader.
+4. Put the pack in the `Mods` folder of the game, enable it and restart the game. Open **Machine looks** with the palette button in the panel of a machine or in the mod settings, and select the pack. A picture that you save while this window is open appears on the map.
 5. Add an [icon](Guide.md#add-an-icon).
 6. Publish the pack in the Steam Workshop from the mod list of the game.
 
-To keep a pack on GitHub and check it after every change, start with the [template](https://github.com/umanamente/rfe-pack-template) instead.
+Without Pack Studio, start with the [template](https://github.com/umanamente/rfe-pack-template).
 
 A free pack may contain our pictures, models and shaders, changed or not, but not the logo. You may not use them in other mods or projects. [Section 2.1 of the license](../LICENSE) lists the conditions.
 
