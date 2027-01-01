@@ -31,6 +31,7 @@
     <Compile Include="../../../Core/Framework/Utilities/MachineNumbers.cs" Link="MachineNumbers.cs" />
     <Compile Include="../../../Core/Reports/Code/ReportStatus.cs" Link="ReportStatus.cs" />
     <Compile Include="../../../Core/Reports/Code/ReportText.cs" Link="ReportText.cs" />
+    <Compile Include="../../Runner/TestedMods.cs" Link="TestedMods.cs" />
     <Compile Include="../../Runner/DocsAudit.cs" Link="DocsAudit.cs" />
     <Compile Include="../../Runner/CoverageReport.cs" Link="CoverageReport.cs" />
     <Compile Include="../../Runner/UiRegressions.cs" Link="UiRegressions.cs" />

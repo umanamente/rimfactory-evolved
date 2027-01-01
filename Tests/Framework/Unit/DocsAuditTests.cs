@@ -33,7 +33,7 @@ public sealed class DocsAuditTests : IDisposable
               <ThingDef><defName>Hidden</defName></ThingDef>
             </Defs>
             """);
-        Write("Docs/README.md", "[Devices](Gamers/Devices/README.md)");
+        Write("Docs/README.md", "[Devices](Gamers/Devices/README.md) [Compatibility](Gamers/Compatibility.md)");
         Write("Docs/Gamers/README.md", "[Index](../README.md)");
         Write(Article, """
             ---
@@ -54,6 +54,8 @@ public sealed class DocsAuditTests : IDisposable
             ## Related devices
             ## Technical details
             """);
+        Write(TestedMods.Guide, $"# Compatibility\n{TestedMods.Start}\n{TestedMods.End}\nAfter\n");
+        Write(TestedMods.Data, """{"schemaVersion":1,"mods":[]}""");
         DocsAudit.Run(root, true);
     }
 
@@ -138,6 +140,39 @@ public sealed class DocsAuditTests : IDisposable
         Write("Docs/maintainers/ADR/README.md", "# Index");
         Write("Docs/maintainers/ADR/belts.md", text);
         Assert.Equal(expected, Errors().Count(e => e.Contains("summary", StringComparison.Ordinal)));
+    }
+
+    private const string Tested = """
+        {"schemaVersion":1,"mods":[{"name":"One","workshopId":"42","packageId":"test.one",
+        "steamUrl":"https://steamcommunity.com/sharedfiles/filedetails/?id=42","tests":[
+          {"testedAt":"2026-12-01","modVersion":"2","rimWorldVersion":"1.7","rfeVersion":"1.3.0",
+           "testMethod":"manual","dlcs":[],"status":"compatible","workshopManifestId":"21","testedFeatures":["Old"]},
+          {"testedAt":"2027-01-01","modVersion":null,"rimWorldVersion":"1.7","rfeVersion":"1.4.0",
+           "testMethod":"manual","dlcs":[],"status":"incompatible","workshopManifestId":"22","testedFeatures":["New"],
+           "limitations":["Disabled"],"featureIncluded":true}]}]}
+        """;
+
+    [Fact]
+    public void LatestCheckNeedsNeitherCategoryNorRelationship()
+    {
+        Write(TestedMods.Data, Tested);
+        Assert.Contains(Errors(), error => error.Contains(TestedMods.Guide, StringComparison.Ordinal));
+        var page = TestedMods.Render(root);
+        Assert.Contains("Incompatible (feature included) | Unlisted | 1.4.0 | 1.7 | 2027-01-01", page);
+        Assert.DoesNotContain("1.3.0", page);
+        Assert.EndsWith("After\n", page);
+        Write(TestedMods.Guide, page);
+        Assert.Empty(Errors());
+    }
+
+    [Theory]
+    [InlineData("id=42", "id=41")]
+    [InlineData("2027-01-01", "2026-11-01")]
+    [InlineData("2027-01-01", "2027-02-30")]
+    public void RejectInvalidHistory(string original, string replacement)
+    {
+        Write(TestedMods.Data, Tested.Replace(original, replacement));
+        Assert.Throws<InvalidDataException>(() => TestedMods.Render(root));
     }
 
     private List<string> Errors() => DocsAudit.Check(root, DeviceCatalog.Read(root));

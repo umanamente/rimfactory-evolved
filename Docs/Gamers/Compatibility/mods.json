@@ -1,0 +1,319 @@
+{
+  "$schema": "./mods.schema.json",
+  "schemaVersion": 1,
+  "mods": [
+    {
+      "name": "Project RimFactory - Drones",
+      "packageId": "spdskatr.projectrimfactory.drones",
+      "workshopId": "2037491557",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2037491557",
+      "category": "automation",
+      "relationship": "addon",
+      "description": "Adds drone stations for colony work.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "187717460234626403",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Drones cleaned dirt, mined steel, cut an oak and hauled 8 gold after reloading.",
+            "Each of the four stations had one fuel component."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Insanity",
+      "packageId": "com.spdskatr.projectrimfactory.insanity",
+      "workshopId": "2037492036",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2037492036",
+      "category": "production",
+      "relationship": "addon",
+      "description": "Adds advanced materials and production recipes.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "6994089114060273174",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "After Vanometrics research, S.A.L. completed a job at the robotic machining table.",
+            "10 X-composite, 10 Y-composite and one volatite chunk yielded 40 Z-composite."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Materials",
+      "packageId": "PRF.Materials",
+      "workshopId": "2340181629",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2340181629",
+      "category": "production",
+      "relationship": "addon",
+      "description": "Adds materials and recipes for factory production.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "755245089483905288",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "11 oil yielded 10 mixed plastic. One granite chunk yielded 5 sand.",
+            "The glass wall and lamp changes loaded."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PRF 物品合计",
+      "packageId": "cherryclaw.prfstoragetotals",
+      "workshopId": "3856715370",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856715370",
+      "category": "interface",
+      "relationship": "addon",
+      "description": "Item Totals groups stored items by type.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.0.0",
+          "workshopManifestId": "4979491380301298127",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The totals tab was available in both digital and cold storage.",
+            "It counted stacks of 75 and 10 steel as 85 steel and listed 7 gold separately after reloading."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RimFactory Neceros Patch (Continued)",
+      "packageId": "Mlie.RimFactoryNecerosPatch",
+      "workshopId": "2862241497",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2862241497",
+      "category": "storage",
+      "relationship": "addon",
+      "description": "Adds two underground storage vaults.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.0",
+          "workshopManifestId": "6988652232802173187",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The small and large vaults held up to 512 and 1,024 stacks respectively.",
+            "Both kept 25 steel and 7 gold through a restart. Removing the gold updated the stock counts."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory Revived Retextured",
+      "packageId": "Aranmaho.PRF.Retexture",
+      "workshopId": "2883894160",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2883894160",
+      "category": "graphics",
+      "relationship": "retexture",
+      "description": "Changes the appearance of factory buildings.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "1224743545746649038",
+          "status": "compatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game selected the add-on textures at all 189 supplied paths.",
+            "The furnace and all four research terminal directions used the replacement textures."
+          ],
+          "limitations": [
+            "We checked texture assignments in the game. We did not visually inspect every building."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Compact",
+      "packageId": "minhquantran.projectrimfactorycompact",
+      "workshopId": "3860199536",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536",
+      "category": "storage",
+      "relationship": "addon",
+      "description": "Adds compact storage, modules and wall ports.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.0",
+          "workshopManifestId": "4968155755527514471",
+          "status": "patch_required",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The compact unit had 384 stack slots. A power module connected and a port accepted 19 gold from the floor.",
+            "On a powered grid, all 21 silver stayed on the incoming belt after a restart."
+          ],
+          "limitations": [
+            "The wall port patch fails at startup. Avoid feeding wall ports from belts."
+          ],
+          "patch": {
+            "description": "Adapt the belt input patch to the current port implementation and check both transfer directions."
+          }
+        }
+      ]
+    },
+    {
+      "name": "RimFactory MULTIPLAYER RADMIKO Compatibility [Experimental]",
+      "packageId": "radmiko.rimfactory.mpcompat",
+      "workshopId": "3828786912",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912",
+      "category": "multiplayer",
+      "relationship": "integration",
+      "description": "Connects RimFactory commands to RADMIKO Multiplayer.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.1",
+          "workshopManifestId": "5194907122957963890",
+          "status": "patch_required",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "RADMIKO MULTIPLAYER",
+              "version": "0.11.5.53",
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806845986",
+              "workshopManifestId": "1995834035113204465"
+            }
+          ],
+          "testedFeatures": [
+            "The adapter failed at startup and when opening the digital storage commands.",
+            "The same startup error did not occur with RADMIKO Multiplayer alone."
+          ],
+          "limitations": [
+            "The adapter targets a missing storage command and declares an invalid multiplayer dependency. Two-client play remains untested."
+          ],
+          "patch": {
+            "description": "Update the storage command hook and the multiplayer package ID, then test with two clients."
+          }
+        }
+      ]
+    },
+    {
+      "name": "PRF - Repairs in Place / 제자리 정비",
+      "packageId": "tlswo.prf.repairsinplace",
+      "workshopId": "3859771624",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624",
+      "category": "production",
+      "relationship": "patch",
+      "description": "Lets colonists repair workbenches with S.A.L. in place.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "0.1.0",
+          "workshopManifestId": "6675268742958448052",
+          "status": "incompatible",
+          "testMethod": "automated",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The add-on disabled its patches at startup.",
+            "With Evolved alone, a colonist finished a repair after reloading, used one component and left the bench available to S.A.L. again."
+          ],
+          "limitations": [
+            "Leave this add-on disabled. Evolved already handles this repair."
+          ],
+          "featureIncluded": true
+        }
+      ]
+    }
+  ]
+}
