@@ -1,0 +1,12 @@
+- "must": A noun: pressed grape juice that ferments into wine. It is an item of the mod Medieval 2, not the verb "must".
+- "Medieval 2": Short name of the mod Vanilla Factions Expanded - Medieval 2. Keep the names of mods in English.
+- "the original FishIndustry": The older mod named FishIndustry. FishIndustry (Continued) is a different mod that replaces it. Keep both names in English.
+- "Replace it with FishIndustry (Continued)": "It" is the original FishIndustry mod, not the fish farm. The player changes the mod list.
+- "Fermenting tanks": A machine of this mod that ferments drinks without a colonist. Use its name from the game.
+- "the meat of its fish": "Its" refers to the mod FishIndustry (Continued). The farms give fish meat, not whole fish.
+- "Breakers": Electrical circuit breakers that protect a power grid from short circuits.
+- "In a row, the front one now covers the one behind it.": This is about how the pictures overlap on the map. The front one is closer to the bottom of the screen.
+- "Wall ports": Storage ports built into a wall. They come from the add-on Compact, not from this mod.
+- "Compact": Short name of the add-on Project RimFactory - Compact. Keep it in English, it is not an adjective here.
+- "Retexture packs": Separate mods that replace the pictures of machines.
+- "growzone pullers": Machines that collect items lying in a growing zone and move them to one output cell. Use the name from the game.
