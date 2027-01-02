@@ -47,12 +47,14 @@ Each row shows the latest check for that mod. We ran the following tests with Co
 | [Vanilla Iron and Steel (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2644227855) | Compatible | Load and save | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
 | [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) | Compatible | Load and save | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
 | [BuyAnything](https://steamcommunity.com/sharedfiles/filedetails/?id=3779413983) | Partially compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
 
 <!-- tested-mods:end -->
 
 “Scenario” means that a test used the features of the mod in the game. “Load and save” means only that a colony with the mod started, was saved and loaded without errors, next to a working test factory. “Unlisted” means the author supplied no version. The [test history](Compatibility/mods.json) records exact Steam builds, tested features and limitations. We checked texture assignments for Retextured and the totals on two storage tabs for Item Totals. We did not inspect every building or screen.
 
-- **Compact** can leave items on the belt at a wall port.
+- **Compact** leaves items on the belt at a wall port with Evolved 1.4.0 and earlier. Later versions take them in.
 - **RADMIKO Compatibility** fails while setting up storage commands. We did not test a two-player session.
 - **Repairs in Place** disables itself. Leave it off. Colonists can already repair a workbench with S.A.L. in place.
 
@@ -76,6 +78,10 @@ The catalog lists the exact mod for each device.
 Many machines import recipes from ordinary workbenches. Recipes that another mod adds to those benches usually appear without a patch. [Assemblers](Devices/Production/Assemblers/PRF_TypeOneAssembler_I.md) can learn recipes through a [portable recipe database](Devices/Production/PRF_RecipeDatabase.md).
 
 The mod also contains adjustments for selected stone, seed, cooking and brewing mods. They load only when the other mod is active.
+
+- With FishIndustry (Continued) and without Odyssey, the [freshwater](Devices/AnimalHandling/PRF_T1_Aquaculture.md) and [saltwater](Devices/AnimalHandling/PRF_T2_Aquaculture.md) fish farms give the meat of its fish, and oysters. With Odyssey they give the fish of the game.
+- With Vanilla Iron and Steel (Continued), the furnaces forge its iron into steel. That mod needs another mod that adds coal. Without one, the recipe cannot be made.
+- With Vanilla Factions Expanded - Medieval 2, the fermenting barrel makes wine from must and mead from honey. The fridge I/O port takes must.
 
 With Simple Utilities: Fridge or RimFridge, the fridge mod cools the [refrigerated digital storage unit](Devices/Storage/PRFCoolDSU.md) and the [fridge I/O port](Devices/Storage/Ports/PRF_IOPort_IFridge.md). Without them, both devices cool by themselves.
 
