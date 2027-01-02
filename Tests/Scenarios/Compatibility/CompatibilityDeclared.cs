@@ -347,7 +347,9 @@ public sealed partial class MachineTests
             addons.Add(() =>
             {
                 if (!probe.loaded) return;
-                var caught = fresh.Select(Count).ToArray();
+                // The second of two different catches would wait in the machine for a free output cell.
+                var waiting = (IEnumerable<Thing>)AccessTools.Field(typeof(Building_ProgrammableAssembler), "ThingQueue").GetValue(farm);
+                var caught = fresh.Select(id => Count(id) + waiting.Where(t => t.def.defName == id).Sum(t => t.stackCount)).ToArray();
                 Check(caught.Order().SequenceEqual([0, 10]), $"The freshwater farm gave {caught[0]} seasnake and {caught[1]} blueblade meat");
             });
         }
