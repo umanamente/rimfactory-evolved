@@ -4,6 +4,7 @@ using RimWorld;
 using Verse;
 using Verse.AI;
 using Arm = ProjectRimFactory.AutoMachineTool.Building_ItemPuller;
+using Port = ProjectRimFactory.Storage.Building_AdvancedStorageUnitIOPort;
 
 namespace RimFactory.MachineTests;
 
@@ -23,6 +24,11 @@ public sealed partial class MachineTests
             var jade = Supply("Jade", 8, Cell(-9, -8));
             var uranium = Supply("Uranium", 9, Cell(9, 8));
             var loads = new[] { jade, uranium };
+            if (Pockets)
+            {
+                InventoryHauls(port, loads);
+                return;
+            }
             Until(() => loads.All(t => people.Any(p => AutoCarry(p, t) && Via(p, t, port))),
                 2000, "two simultaneous autonomous port routes");
             var hauls = loads.Select(t =>
@@ -52,6 +58,34 @@ public sealed partial class MachineTests
             Mark("restored", transfers.Count(t => t.Incoming && t.Def == "Silver") == 1 && Stored("Silver") == 5,
                 "Restored port accepted 5 silver from a new automatic job exactly once");
         }
+
+        // Pick Up And Haul unloads at the storage itself, so its loads have no route through a port to change.
+        private void InventoryHauls(Port port, Thing[] loads)
+        {
+            bool Empty() => people.All(p => Carried(p).Count == 0);
+            var taken = new HashSet<Thing>();
+            Until(() =>
+            {
+                taken.UnionWith(loads.Where(t => people.Any(p => Took(p, t))));
+                return taken.Count == loads.Length;
+            }, 2000, "two autonomous inventory loads");
+            Mark("two-jobs", loads.All(t => people.Any(p => Carried(p).Contains(t))), "AI carries both loads in inventories");
+            port.BoundStorageUnit = null;
+            Note("Disconnect while both loads are in inventories");
+            Until(() => Stored("Jade") == 8 && Stored("Uranium") == 9, 3000, "two inventory loads unloaded");
+            Mark("rerouted", transfers.Count == 0, "Both loads reached the DSU without the port");
+            Until(Empty, 600, "empty inventories");
+            Mark("arrived", loads.All(t => !Map.reservationManager.IsReserved(t)), "8 jade and 9 uranium stored, claims released");
+            port.BoundStorageUnit = store;
+            var silver = Supply("Silver", 5, Cell(-7, 3));
+            Until(() => people.Any(p => Took(p, silver)), 2000, "AI takes silver after reconnect");
+            Until(() => Stored("Silver") == 5 && Empty(), 2000, "silver stored");
+            Mark("restored", Stored("Jade") == 8 && Stored("Uranium") == 9, "5 silver stored after reconnect, earlier loads intact");
+        }
+
+        private static readonly bool Pockets = AccessTools.TypeByName("PickUpAndHaul.WorkGiver_HaulToInventory") != null;
+
+        private static List<Thing> Carried(Pawn p) => [.. p.carryTracker.innerContainer, .. p.inventory.innerContainer];
 
         // Pick Up And Haul carries the load in the inventory under its own job.
         private static bool Took(Pawn p, Thing item) => AutoCarry(p, item) ||
@@ -137,10 +171,11 @@ public sealed partial class MachineTests
             {
                 var item = Supply("RawRice", amount, from);
                 int start = Age;
-                Until(() => people.Any(p => AutoCarry(p, item)), 2000, "autonomous rice pickup");
-                var carrier = people.Single(p => AutoCarry(p, item));
-                Until(() => transfers.Any(t => t.Actor == carrier && t.Incoming && t.Def == "RawRice" && t.Tick > start),
-                    2000 - (Age - start), "rice delivery via port");
+                Until(() => people.Any(p => Took(p, item)), 2000, "autonomous rice pickup");
+                var carrier = people.Single(p => Took(p, item));
+                Until(() => Pockets ? Carried(carrier).All(t => t.def != rice) :
+                        transfers.Any(t => t.Actor == carrier && t.Incoming && t.Def == "RawRice" && t.Tick > start),
+                    2000 - (Age - start), "rice delivery");
                 Note($"Delivered {amount} rice by {carrier.ThingID}");
             }
             Deliver(6, Cell(-6, -6));
@@ -157,8 +192,7 @@ public sealed partial class MachineTests
             float work = ReadMember<float>(Order, "WorkLeft");
             probe.Check(speed > 0 && work > 0, $"Recipe work {work}, speed {speed} per tick");
             Until(() => converted, (int)Math.Ceiling(work / speed) + 300, "recipe completed");
-            Until(() => people.Any(p => p.carryTracker.CarriedThing?.def == meal &&
-                AutoCarry(p, p.carryTracker.CarriedThing)), 2000, $"AI picked up meal from {output}");
+            Until(() => people.Any(p => Carried(p).Any(t => t.def == meal && Took(p, t))), 2000, $"AI picked up meal from {output}");
             Until(() => AtCell(sink, "MealSimple") == 1, 2000, "meal delivered");
             Mark("delivered", bill.repeatCount == 0 && Order == null && cooker.GetThingQueue().Count == 0,
                 "One completed order and one meal delivered by autonomous hauling");
