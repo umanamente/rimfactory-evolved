@@ -1,5 +1,6 @@
 using System.Collections;
 using HarmonyLib;
+using ProjectRimFactory.AutoMachineTool;
 using ProjectRimFactory.Storage;
 using RimWorld;
 using UnityEngine;
@@ -20,6 +21,7 @@ public sealed partial class MachineTests
             if (Has(Vaults)) NecerosVaults();
             if (Has(Totals)) TotalsTab();
             if (Has(Retexture)) Retextured();
+            if (Has(Compact)) WallPort();
         }
 
         private static Thing Stack(ThingDef def, int count)
@@ -83,6 +85,26 @@ public sealed partial class MachineTests
                     Find.Selector.ClearSelection();
                 });
             }
+        }
+
+        // A belt that ends at the wall feeds the port of Compact on its last cell.
+        private void WallPort()
+        {
+            var store = Building<Building_MassStorageUnit>("PRF_DigitalStorageUnit_I", -18, 24);
+            Building<Building>("Wall", 0, 25);
+            var belt = Building<Building_BeltConveyor>("PRF_Conveyor_Simple_I", 0, 24);
+            var port = Building<Building_StorageUnitIOBase>("PRFC_WallIOPort_I", 0, 24);
+            if (!probe.loaded)
+            {
+                port.BoundStorageUnit = store;
+                port.IOMode = StorageIOMode.Input;
+                Require(belt.AcceptsThing(Stack(ThingDefOf.Silver, 21)), "The belt took 21 silver");
+            }
+            addons.Add(() =>
+            {
+                int Silver() => store.StoredItems.Where(t => t.def == ThingDefOf.Silver).Sum(t => t.stackCount);
+                if (probe.loaded) Check(Silver() == 21, $"The wall port stored {Silver()} of 21 silver, on the belt {belt.GetDirectlyHeldThings().Sum(t => t.stackCount)}");
+            });
         }
 
         private void Retextured()

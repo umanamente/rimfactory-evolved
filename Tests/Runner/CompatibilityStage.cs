@@ -20,6 +20,18 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
     private static Dictionary<string, string> Tree(string path) => Directory.EnumerateFiles(path, "*", SearchOption.AllDirectories)
         .ToDictionary(file => Path.GetRelativePath(path, file).Replace('\\', '/'), Hash);
 
+    // Vehicle Framework shows its update notes once, before there is a world, and records that in its own folder.
+    // Mark them as read in the copy, as in the game of a player who closed them.
+    private static void ReadUpdateNotes(string path)
+    {
+        string file = Path.Combine(path, "Updates/UpdateLog.xml");
+        if (!File.Exists(file)) return;
+        var notes = XDocument.Load(file);
+        if (notes.Root.Element("update") is not { } unread) return;
+        unread.Value = "false";
+        notes.Save(file);
+    }
+
     private void Register(string path, bool synthetic = false)
     {
         path = Path.GetFullPath(path);
@@ -114,6 +126,7 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
             if (!needed.Contains(id) && id is not (Revived or Lite)) continue;
             var dest = Path.Combine(fixture.Game, "Mods", id);
             Fixture.CopyTree(source, dest);
+            ReadUpdateNotes(dest);
             Register(dest);
         }
         if (needed.Contains(Lite) && !packages.ContainsKey(Lite) && selected.Any(r => r.Simulation && r.Extra.Contains(Lite)))
