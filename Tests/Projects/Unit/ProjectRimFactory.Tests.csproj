@@ -161,6 +161,8 @@
     <Compile Include="../../../Modules/Drones/Tests/Unit/MiniDockTests.cs" />
     <Compile Include="../../../Modules/Memorials/Tests/Unit/OrdoTextTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/OutputEdgeTests.cs" />
+    <Compile Include="../../../Core/Tests/Unit/OverlapTests.cs" />
+    <Compile Include="../../../Core/Framework/Components/TallTopShare.cs" Link="TallTopShare.cs" />
     <Compile Include="../../../Core/Tests/Unit/PickupMessageTests.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortCoolingTests.cs" />
     <Compile Include="../../../Modules/Storage/Ports/Tests/Unit/PortDisplayTests.cs" />
@@ -179,6 +181,8 @@
     <Compile Include="../../../Modules/Storage/Shared/Tests/Unit/StockLayoutTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/ReportTextTests.cs" />
     <Compile Include="../../../Core/Tests/Unit/StockReservationTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Tests/Unit/StorageCoolingTests.cs" />
+    <Compile Include="../../../Modules/Storage/Shared/Code/Logic/StorageCooling.cs" Link="StorageCooling.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageAppearanceTests.cs" />
     <Compile Include="../../../Modules/Storage/StorageUnits/Tests/Unit/StorageConstructionTests.cs" />
     <Compile Include="../../../Compatibility/Mods/VanillaCookingExpandedSushi/Tests/Unit/SushiPatchTests.cs" />

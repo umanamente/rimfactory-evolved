@@ -13,6 +13,7 @@
     <graphicData>
       <texPath>SAL3/smart_butcher</texPath>
       <drawSize>(2.1,2.1)</drawSize>
+      <addTopAltitudeBias>true</addTopAltitudeBias>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
