@@ -8,21 +8,21 @@ Each row shows the latest check for that mod. We ran the following tests with Co
 
 <!-- tested-mods:start -->
 
-| Mod on Steam | Result | Mod version | Evolved | RimWorld | Tested (UTC) |
-|---|---|---|---|---|---|
-| [Project RimFactory - Drones](https://steamcommunity.com/sharedfiles/filedetails/?id=2037491557) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [Project RimFactory - Insanity](https://steamcommunity.com/sharedfiles/filedetails/?id=2037492036) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [Project RimFactory - Materials](https://steamcommunity.com/sharedfiles/filedetails/?id=2340181629) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [PRF 物品合计](https://steamcommunity.com/sharedfiles/filedetails/?id=3856715370) | Compatible | 1.0.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [RimFactory Neceros Patch (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2862241497) | Compatible | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [Project RimFactory Revived Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2883894160) | Compatible | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [Project RimFactory - Compact](https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536) | Patch required | 1.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [RimFactory MULTIPLAYER RADMIKO Compatibility \[Experimental\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912) | Patch required | 1.0.1 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
-| [PRF - Repairs in Place / 제자리 정비](https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624) | Incompatible (feature included) | 0.1.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| Mod on Steam | Result | Checked by | Mod version | Evolved | RimWorld | Tested (UTC) |
+|---|---|---|---|---|---|---|
+| [Project RimFactory - Drones](https://steamcommunity.com/sharedfiles/filedetails/?id=2037491557) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Insanity](https://steamcommunity.com/sharedfiles/filedetails/?id=2037492036) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Materials](https://steamcommunity.com/sharedfiles/filedetails/?id=2340181629) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [PRF 物品合计](https://steamcommunity.com/sharedfiles/filedetails/?id=3856715370) | Compatible | Scenario | 1.0.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [RimFactory Neceros Patch (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2862241497) | Compatible | Scenario | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory Revived Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2883894160) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Project RimFactory - Compact](https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536) | Patch required | Scenario | 1.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [RimFactory MULTIPLAYER RADMIKO Compatibility \[Experimental\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912) | Patch required | Scenario | 1.0.1 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [PRF - Repairs in Place / 제자리 정비](https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624) | Incompatible (feature included) | Scenario | 0.1.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
 
 <!-- tested-mods:end -->
 
-“Unlisted” means the author supplied no version. The [test history](Compatibility/mods.json) records exact Steam builds, tested features and limitations. We checked texture assignments for Retextured and the totals on two storage tabs for Item Totals. We did not inspect every building or screen.
+“Scenario” means that a test used the features of the mod in the game. “Load and save” means only that a colony with the mod started, was saved and loaded without errors, next to a working test factory. “Unlisted” means the author supplied no version. The [test history](Compatibility/mods.json) records exact Steam builds, tested features and limitations. We checked texture assignments for Retextured and the totals on two storage tabs for Item Totals. We did not inspect every building or screen.
 
 - **Compact** can leave items on the belt at a wall port.
 - **RADMIKO Compatibility** fails while setting up storage commands. We did not test a two-player session.

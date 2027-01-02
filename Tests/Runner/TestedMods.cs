@@ -30,8 +30,8 @@ internal static class TestedMods
             throw new InvalidDataException($"{Data} has an unsupported schema version.");
         var ids = new HashSet<string>();
         var table = new StringBuilder(guide[..(begin + Start.Length)]).Append("\n\n")
-            .Append("| Mod on Steam | Result | Mod version | Evolved | RimWorld | Tested (UTC) |\n")
-            .Append("|---|---|---|---|---|---|\n");
+            .Append("| Mod on Steam | Result | Checked by | Mod version | Evolved | RimWorld | Tested (UTC) |\n")
+            .Append("|---|---|---|---|---|---|---|\n");
         foreach (var mod in data.RootElement.GetProperty("mods").EnumerateArray())
         {
             var id = Text(mod, "workshopId");
@@ -45,7 +45,7 @@ internal static class TestedMods
             var tests = mod.GetProperty("tests");
             if (tests.GetArrayLength() == 0)
             {
-                table.Append("Not tested | — | — | — | — |\n");
+                table.Append("Not tested | — | — | — | — | — |\n");
                 continue;
             }
             var previous = DateOnly.MinValue;
@@ -59,6 +59,7 @@ internal static class TestedMods
                     throw new InvalidDataException($"{Data} needs a Workshop manifest ID for {id}.");
                 if (run.GetProperty("testedFeatures").GetArrayLength() == 0)
                     throw new InvalidDataException($"{Data} needs test coverage for {id}.");
+                Check(run, id);
             }
 
             var last = tests[tests.GetArrayLength() - 1];
@@ -73,10 +74,19 @@ internal static class TestedMods
             if (last.TryGetProperty("featureIncluded", out var included) && included.GetBoolean())
                 status += " (feature included)";
             var version = last.GetProperty("modVersion").ValueKind == JsonValueKind.Null ? "Unlisted" : Text(last, "modVersion");
-            table.Append($"{status} | {version} | {Text(last, "rfeVersion")} | {Text(last, "rimWorldVersion")} | {Text(last, "testedAt")} |\n");
+            table.Append($"{status} | {Check(last, id)} | {version} | {Text(last, "rfeVersion")} | {Text(last, "rimWorldVersion")} | {Text(last, "testedAt")} |\n");
         }
         return table.Append('\n').Append(guide[end..]).ToString();
     }
+
+    // A scenario exercises the features of the mod. The general check only starts, saves and loads a colony with it.
+    private static string Check(JsonElement run, string id) =>
+        (run.TryGetProperty("coverage", out var kind) ? kind.GetString() : "feature") switch
+        {
+            "feature" => "Scenario",
+            "smoke" => "Load and save",
+            _ => throw new InvalidDataException($"{Data} has an unknown kind of check for {id}.")
+        };
 
     private static string Text(JsonElement entry, string key)
     {

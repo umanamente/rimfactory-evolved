@@ -230,7 +230,7 @@ public sealed partial class MachineTests
 
         private void Composite()
         {
-            Research("PRF_MagneticTape");
+            Research("PRF_MagneticTape", "PRFVanometrics");
             var bench = Building<Building_WorkTable>("TableRoboticMachining", 12, -8);
             var offset = bench.InteractionCell - Map.Center;
             var sal = Building<Building>("PRF_AutoCrafter", offset.x, offset.z);

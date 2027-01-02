@@ -45,6 +45,29 @@ public sealed class CompatibilityTests
     }
 
     [Fact]
+    public void ASuppliedModGetsItsOwnProfileAfterTheModsItRequires()
+    {
+        var root = Directory.CreateTempSubdirectory().FullName;
+        try
+        {
+            string Mod(string id, params string[] needs)
+            {
+                var about = Directory.CreateDirectory(Path.Combine(root, id, "About")).FullName;
+                new XElement("ModMetaData", new XElement("packageId", id), new XElement("modDependencies",
+                    needs.Select(n => new XElement("li", new XElement("packageId", n))))).Save(Path.Combine(about, "About.xml"));
+                return Path.Combine(root, id);
+            }
+            var rows = Matrix.Supplied([Mod("Author.Bridge", "author.base", Revived, "absent.mod"), Mod("Author.Base"),
+                Mod(Revived), Mod(Packages.Drones), Mod(Evolved)]);
+            Assert.Equal(["mod-author.bridge", "mod-author.base", "mod-" + Packages.Drones], rows.Select(r => r.Name));
+            Assert.All(rows, r => Assert.Equal("map", r.Action));
+            Assert.Equal([Evolved, "author.base", "author.bridge"], rows[0].Order()[2..]);
+            Assert.Equal([Evolved, "author.base"], rows[1].Order()[2..]);
+        }
+        finally { Directory.Delete(root, true); }
+    }
+
+    [Fact]
     public void WrongProviderOrAdditionalEvolvedContentCannotPassAConflict()
     {
         var e = new PackageState(Evolved, "", ["Conflict"], [new("RimFactoryEvolved.Conflict.dll", "")], true, 0, []);
