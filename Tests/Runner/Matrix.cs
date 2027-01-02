@@ -46,6 +46,7 @@ internal static class Matrix
         new("rimatomics", "map", Atomic), new("rtfuse", "map", Fuse),
         new("nutrient-paste", "map", ExpandedFramework, Paste), new("bill-tab", "map", NiceBills),
         new("combat-extended", "map", Combat),
+        new("neceros-vaults", "map", Vaults), new("item-totals", "map", Totals), new("retextured", "map", Retexture),
         new("haul-guard", "logistics", "local.rimworld.haulloopguard"),
         new("construction", "logistics", "dhultgren.smarterconstruction"),
         new("construction-fridge", "logistics", "dhultgren.smarterconstruction", Fridge),
@@ -56,6 +57,21 @@ internal static class Matrix
         new("migrate-insanity", "migration", Revived, Insanity)
     ];
     internal static IEnumerable<string> Names => Rows.Select(r => r.Name);
+
+    // Every supplied mod also gets the factory trial next to Evolved under its own name: a new map, a save and a reload.
+    // The mods that it requires go before it when their folders are supplied too.
+    internal static Row[] Supplied(IEnumerable<string> folders)
+    {
+        var found = folders.Select(f => XDocument.Load(Path.Combine(f, "About/About.xml")).Root)
+            .ToDictionary(m => m.Element("packageId").Value.ToLowerInvariant());
+        foreach (string id in new[] { Revived, Lite, Evolved, "brrainz.harmony" }) found.Remove(id);
+        IEnumerable<string> Needs(string id) => new[] { found[id].Element("modDependencies"),
+                found[id].Element("modDependenciesByVersion")?.Element("v1.7") }
+            .SelectMany(list => list?.Elements("li") ?? []).Select(d => d.Element("packageId")?.Value.ToLowerInvariant())
+            .Where(d => d != null && found.ContainsKey(d));
+        string[] With(string id, HashSet<string> seen) => seen.Add(id) ? [.. Needs(id).SelectMany(d => With(d, seen)), id] : [];
+        return found.Keys.Select(id => new Row("mod-" + id, "map", With(id, []))).ToArray();
+    }
 
     internal static bool Applies(XElement rule, string[] order)
     {

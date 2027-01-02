@@ -8,6 +8,7 @@ internal static class Packages
         Menu = "umanamente.rfe.compatibilitytests", Fridge = "rimfridge.kv.rw", Atomic = "dubwise.rimatomics",
         Fuse = "ratys.rtfuse", Pickup = "mehni.pickupandhaul", Paste = "vanillaexpanded.vnutriente",
         NiceBills = "andromeda.nicebilltab", Combat = "ceteam.combatextended",
+        Vaults = "mlie.rimfactorynecerospatch", Totals = "cherryclaw.prfstoragetotals", Retexture = "aranmaho.prf.retexture",
         ExpandedFramework = "oskarpotocki.vanillafactionsexpanded.core", Core = "ludeon.rimworld",
         Royalty = Core + ".royalty", Ideology = Core + ".ideology", Biotech = Core + ".biotech",
         Odyssey = Core + ".odyssey", Anomaly = Core + ".anomaly";

@@ -82,7 +82,7 @@ internal sealed record Options
                 case "--screen" when DisplayPlan.All.Any(p => p.Name == value): Screens.Add(value); break;
                 case "--compat-language" when DisplayPlan.All.Any(p => p.Language == value): CompatibilityLanguage = value; break;
                 case "--mod-dir": Packages.Add(Path.GetFullPath(value)); break;
-                case "--profile" when Matrix.Names.Contains(value): Profiles.Add(value); break;
+                case "--profile" when Matrix.Names.Contains(value) || value.StartsWith("mod-"): Profiles.Add(value); break;
                 case "--harmony": Harmony = Path.GetFullPath(value); break;
                 case "--package": Package = Path.GetFullPath(value); break;
                 case "--migration": Revived = Path.GetFullPath(value); break;
@@ -158,6 +158,7 @@ internal static class Program
                 "[--case D-MIG-01|D-MIG-02|D-MIG-03|D-MIG-04|combined|D-MIG-03-stone] [--baseline RUN_ID] [--gold-stockpile]\n" +
                 "dotnet run --project Tests/Runner -c Release -- --compatibility [--mod-dir DIR]... [--profile NAME]... [--compat-language LANGUAGE]\n" +
                 "Profiles: " + string.Join(", ", Matrix.Names) + "\n" +
+                "  Every mod folder also gets the profile mod-PACKAGE_ID: the test factory next to that mod and the mods it requires.\n" +
                 "dotnet run --project Tests/Runner -c Release -- --interface [--screen NAME]...\n" +
                 "Screens: " + string.Join(", ", DisplayPlan.All.Select(p => p.Name)) + "\n" +
                 "dotnet run --project Tests/Runner -c Release -- --catalogs [--package DIR_OR_ZIP]\n" +

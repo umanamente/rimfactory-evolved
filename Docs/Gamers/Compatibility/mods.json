@@ -10,6 +10,7 @@
       "category": "automation",
       "relationship": "addon",
       "description": "Adds drone stations for colony work.",
+      "testProfile": "drones",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -19,6 +20,7 @@
           "workshopManifestId": "187717460234626403",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -42,6 +44,7 @@
       "category": "production",
       "relationship": "addon",
       "description": "Adds advanced materials and production recipes.",
+      "testProfile": "insanity",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -51,6 +54,7 @@
           "workshopManifestId": "6994089114060273174",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -74,6 +78,7 @@
       "category": "production",
       "relationship": "addon",
       "description": "Adds materials and recipes for factory production.",
+      "testProfile": "materials",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -83,6 +88,7 @@
           "workshopManifestId": "755245089483905288",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -106,6 +112,7 @@
       "category": "interface",
       "relationship": "addon",
       "description": "Item Totals groups stored items by type.",
+      "testProfile": "item-totals",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -115,6 +122,7 @@
           "workshopManifestId": "4979491380301298127",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -138,6 +146,7 @@
       "category": "storage",
       "relationship": "addon",
       "description": "Adds two underground storage vaults.",
+      "testProfile": "neceros-vaults",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -147,6 +156,7 @@
           "workshopManifestId": "6988652232802173187",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -170,6 +180,7 @@
       "category": "graphics",
       "relationship": "retexture",
       "description": "Changes the appearance of factory buildings.",
+      "testProfile": "retextured",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -179,6 +190,7 @@
           "workshopManifestId": "1224743545746649038",
           "status": "compatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -214,6 +226,7 @@
           "workshopManifestId": "4968155755527514471",
           "status": "patch_required",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -252,6 +265,7 @@
           "workshopManifestId": "5194907122957963890",
           "status": "patch_required",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [
@@ -296,6 +310,7 @@
           "workshopManifestId": "6675268742958448052",
           "status": "incompatible",
           "testMethod": "automated",
+          "coverage": "feature",
           "dlcs": [],
           "loadOrder": "after_rfe",
           "dependencies": [

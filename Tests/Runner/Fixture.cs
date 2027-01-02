@@ -57,6 +57,9 @@ internal sealed class Fixture(string root, string folder, Options options, strin
             foreach (string dir in new[] { "1.7", "About", "Compatibility", "Conflict", "Defs", "Languages",
                                            "Patches", "Settings", "Shaders", "Textures", "LICENSES" })
                 CopyTree(Path.Combine(source, dir), Path.Combine(Mod, dir), skipAssemblies: true);
+            // Newer packages also carry these two. A package of an older release has neither.
+            foreach (string dir in new[] { "Fonts", "RetexturePacks" })
+                if (Directory.Exists(Path.Combine(source, dir))) CopyTree(Path.Combine(source, dir), Path.Combine(Mod, dir));
             foreach (string name in new[] { "LoadFolders.xml", "LICENSE", "CREDITS.md", "THIRD_PARTY_NOTICES.md" })
                 File.Copy(Path.Combine(source, name), Path.Combine(Mod, name));
             var main = InstallDll("ProjectRimFactory.dll", "Assemblies");
@@ -74,7 +77,8 @@ internal sealed class Fixture(string root, string folder, Options options, strin
         if (options.Promo) CopyTree(Path.GetFullPath(Path.Combine(game, "../../workshop/content/294100/2898411376")), Path.Combine(Game, "Mods", "RimFridge"));
         if (Directory.Exists(Path.Combine(game, "vulkan")))
             CopyTree(Path.Combine(game, "vulkan"), Path.Combine(Game, "vulkan"));
-        foreach (var file in Directory.EnumerateFiles(game))
+        // Without steam_appid.txt the copy does not ask Steam, so the mods that the player subscribed to stay out of it.
+        foreach (var file in Directory.EnumerateFiles(game).Where(f => Path.GetFileName(f) != "steam_appid.txt"))
             File.Copy(file, Path.Combine(Game, Path.GetFileName(file)));
 
         var request = new RunRequest(Path.GetFileName(folder), options.InitialIssues, version, Profile, dll, hash, Hash(helper),

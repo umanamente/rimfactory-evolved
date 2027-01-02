@@ -109,7 +109,7 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
         foreach (string source in options.Packages)
         {
             var id = XDocument.Load(Path.Combine(source, "About/About.xml")).Root.Element("packageId").Value.ToLowerInvariant();
-            if (!Matrix.Rows.Any(r => r.Extra.Contains(id)) || id.StartsWith(Core) || id == Xml || !supplied.Add(id))
+            if (!rows.Any(r => r.Extra.Contains(id)) || id.StartsWith(Core) || id == Xml || !supplied.Add(id))
                 throw new InvalidDataException("Unexpected or duplicate mod: " + id);
             if (!needed.Contains(id) && id is not (Revived or Lite)) continue;
             var dest = Path.Combine(fixture.Game, "Mods", id);

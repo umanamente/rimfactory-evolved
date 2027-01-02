@@ -32,6 +32,7 @@
         "relationship": { "enum": ["addon", "integration", "patch", "retexture", "independent"] },
         "sourceUrl": { "$ref": "#/$defs/url" },
         "description": { "$ref": "#/$defs/text" },
+        "testProfile": { "$ref": "#/$defs/text", "description": "Profile of the compatibility matrix that exercises the features of this mod. Without it the retest script runs the general check." },
         "tests": {
           "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/test" },
           "description": "Append runs in UTC date order. The last entry is the latest result. Empty means untested."
@@ -66,6 +67,7 @@
         "workshopManifestId": { "$ref": "#/$defs/id" },
         "status": { "enum": ["compatible", "limited", "patch_required", "incompatible"] },
         "testMethod": { "enum": ["automated", "manual", "mixed"] },
+        "coverage": { "enum": ["feature", "smoke"], "description": "feature: the features of the mod were exercised. smoke: a colony with the mod started, was saved and loaded without errors. Absent means feature." },
         "testedFeatures": { "$ref": "#/$defs/list", "minItems": 1 },
         "dlcs": { "$ref": "#/$defs/list" },
         "loadOrder": { "enum": ["before_rfe", "after_rfe"] },

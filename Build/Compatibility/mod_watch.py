@@ -86,7 +86,7 @@ def body(rows, now):
         name = row["name"].replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
         lines.append(f"| [{name}]({row['url']}) | {state} | {row['testedAt']} | Evolved {row['rfeVersion']} | {RESULTS.get(row['status'], row['status'])} |")
     lines += ["",
-              f"Test each mod again and add the result to the list, as [Update the tested mods list]({PAGE}/blob/develop/{GUIDE}#update-the-tested-mods-list) describes. "
+              f"Test them again with `python Build/Compatibility/retest.py` on a computer with the game, as [Test the changed mods again]({PAGE}/blob/develop/{GUIDE}#test-the-changed-mods-again) describes. "
               "A mod leaves this table when the list names a test of its present build. The issue closes itself when the table is empty.",
               "",
               f"Last check: {now:%Y-%m-%d %H:%M} UTC. [Workflow]({PAGE}/actions/workflows/compat-watch.yml)",

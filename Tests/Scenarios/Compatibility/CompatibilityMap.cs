@@ -87,6 +87,7 @@ public sealed partial class MachineTests
                     if (Has(Combat)) Loaded();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
                 }
+                foreach (var check in addons) check();
             }
             catch (Exception e) { failures.Add(e.ToString()); }
             Runtime.Write("factory", new FactoryResult(entry, exit, jobs.ToArray(), passed.ToArray(),
@@ -203,6 +204,7 @@ public sealed partial class MachineTests
             if (Has(NiceBills)) Learners();
             if (Has(Combat)) Ammunition();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
+            WorkshopAddons();
         }
 
         private void MaterialsLine()
@@ -230,7 +232,7 @@ public sealed partial class MachineTests
 
         private void Composite()
         {
-            Research("PRF_MagneticTape");
+            Research("PRF_MagneticTape", "PRFVanometrics");
             var bench = Building<Building_WorkTable>("TableRoboticMachining", 12, -8);
             var offset = bench.InteractionCell - Map.Center;
             var sal = Building<Building>("PRF_AutoCrafter", offset.x, offset.z);

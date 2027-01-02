@@ -38,6 +38,26 @@ The date of a Workshop page also moves when the author edits the description. On
 
 To check less often, set the repository variable `COMPAT_CHECK_DAYS` to the number of days. A run from the **Run workflow** button always checks. `python3 Build/Compatibility/mod_watch.py show` prints the table and changes nothing.
 
+## Test the changed mods again
+
+[retest.py](../../../Build/Compatibility/retest.py) does the whole retest on a computer with RimWorld 1.7, [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD), dotnet and git. Name steamcmd with `--steamcmd` or the variable `STEAMCMD`. It needs no Steam account.
+
+```powershell
+python Build/Compatibility/retest.py                # the mods whose build on Steam differs from their last test
+python Build/Compatibility/retest.py --all          # every mod, after a release of Evolved or an update of RimWorld
+python Build/Compatibility/retest.py 2037491557     # these mods
+python Build/Compatibility/retest.py --add 1234567  # a mod that the list does not have yet
+```
+
+1. steamcmd downloads the present builds of the mods, of the mods they require, of Harmony and of the released Evolved into `artifacts/compat-retest/`. `--checkout` tests the checkout instead of the release and records nothing.
+2. The runner tests each mod in private copies of the game. A mod with a `testProfile` in the list runs that profile of the matrix, and its entry has `"coverage": "feature"`. Every other mod runs the profile `mod-PACKAGE_ID`: the test factory of Evolved next to the mod, a new colony, a save and a load of it in a second process, with no error in the log. Its entry has `"coverage": "smoke"`. The table of the guide shows the two kinds as “Scenario” and “Load and save”.
+3. A mod that passes gets a new entry at the end of its `tests`. A profile repeats the `testedFeatures` of the last entry that a scenario made, because it checks the same things. The table of the guide is written again.
+4. The script prints the results and asks. After `y` it commits the two files on a branch `compat/retest-…`, pushes it and opens a pull request to `develop` with `gh`. It merges nothing. Without a signed in `gh` it prints the link that opens the pull request. It only offers this from a clean checkout at the tip of `develop`. Otherwise the two files stay changed in the working tree.
+
+The script records nothing for a mod that fails, that lost a required mod, or whose last result is `patch_required` or `incompatible`. It names the reason and the folder of the run. Read the log and write that entry by hand, as the section above describes. A mod that does not name RimWorld 1.7 among its supported versions gets `limited`.
+
+To give a mod a scenario, add a profile that exercises its features to the matrix and name it in `testProfile`. Write the first entry with its `testedFeatures` by hand.
+
 ## Profiles
 
 | Names | Checks |
@@ -55,7 +75,11 @@ To check less often, set the repository variable `COMPAT_CHECK_DAYS` to the numb
 | `nutrient-paste` | Vanilla Nutrient Paste Expanded with Vanilla Expanded Framework. Four paste grinders stand next to a vanilla hopper, a smart hopper, an I/O port and a fridge I/O port in output mode. Each must turn its food into the same number of meals, on a new map and after reload. A vanilla dispenser takes food from a smart hopper. |
 | `bill-tab` | Nice Bill Tab. An assembler learns one stonecutting recipe from its database, and the tab must list exactly this recipe after reload. A second assembler without a database shows none, and the stonecutter keeps its own list. The menus that paste a bill use the recipes of the machine too. |
 | `combat-extended` | Combat Extended. Dispensers load two turrets, a mortar, a mortar that a colonist mans and a turret that takes its rounds one by one and an automatic loader, and the number of rounds around them is compared. One turret starts with another kind of ammunition. S.A.L. makes a batch at the ammunition bench, an assembler makes one that it learned there, a drone reloads a turret, and a colonist takes ammunition of their loadout from a digital storage unit. The profile checks the drone and the recycler recipe too. It replaces the measuring of animal pictures, because a headless game has no graphics card. |
+| `neceros-vaults` | RimFactory Neceros Patch (Continued). The small and the large vault have 512 and 1,024 stack slots and keep 25 steel and 7 gold through the reload. Taking the gold out leaves one counted stack. |
+| `item-totals` | PRF 物品合计. A cold and a digital storage unit each get stacks of 75 and 10 steel and 7 gold. Each has one totals tab, which lists 85 and 7 on the new map and after reload. |
+| `retextured` | Project RimFactory Revived Retextured. The game must choose the texture of the add-on at every path that the add-on supplies. A furnace and the four sides of a research terminal are drawn with them. |
 | `fridge-pickup`, `work-fridge`, `construction-fridge`, `recipes-fridge` | Pair the relevant mod with RimFridge and repeat logistics and the cold start. |
+| `mod-PACKAGE_ID` | Any other supplied mod, under its package ID in lower case, after the supplied mods that it requires. The test factory must work on a new map and after reload with no error in the log. It does not use the features of the mod. [retest.py](#test-the-changed-mods-again) runs it for a mod without a profile of its own. |
 
 The [profile table](../../../Tests/Runner/Matrix.cs) contains the exact package IDs. A passing presence check only establishes the tested behavior. The production fixture uses unlimited power, pre-completed research and a fixed quick-test setup. S.A.L. must turn one granite chunk into 20 granite blocks after reload. The deadline is 4,000 ticks, 6,000 with drones, 8,000 with Combat Extended or 14,000 with Insanity. S01–S04 run on a separate map with their own power network, actual haulers, reservation checks and resource accounting including carried items and inventory. Their vanilla job expectations can flag a changed driver. Inspect the trace before attributing that change to lost cargo.
 
