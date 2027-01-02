@@ -141,6 +141,7 @@ public class BreakerDisplayTests
         CheckPng(model + "_north", 130, 234);
         CheckPng(model + "_east", 234, 130);
         CheckPng(model + "Motion", 8 * 256, 5 * 152);
+        CheckPng(model + "MotionVertical", 8 * 152, 5 * 256);
         CheckPng("Industry/Breakers/ContactSparks", BreakerMotion.SparkFrames * 128, BreakerMotion.SparkVariants * 112);
 
         void CheckPng(string path, int width, int height)

@@ -35,11 +35,12 @@ void main() {
     } else if (mode == 6) {
         float a = state.x*1.570796327;
         pos = mat2(cos(a),-sin(a),sin(a),cos(a))*pos;
-    } else if (mode == 10) {
+    } else if (mode == 10 || mode == 12) {
         int step = int(state.x);
         int frame = state.y > 0. ? 17+step : step < 15 ? (state.y < 0. ? step : 17+(15-step)*20/15) :
                     state.z == 0. || step%5 < 3 ? 15 : 16;
-        sampleUv = tile(frame,8,5,vec2(11./256.,11./152.));
+        // Mode 12 is the sheet of the vertical breaker.
+        sampleUv = tile(frame,8,5,mode == 10 ? vec2(11./256.,11./152.) : vec2(11./152.,11./256.));
     } else if (mode == 11) {
         int frame = breakerSpark(int(state.x),int(state.y),int(state.z));
         if (frame < 0) {
