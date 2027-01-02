@@ -158,7 +158,7 @@ public sealed class DocsAuditTests : IDisposable
         Write(TestedMods.Data, Tested);
         Assert.Contains(Errors(), error => error.Contains(TestedMods.Guide, StringComparison.Ordinal));
         var page = TestedMods.Render(root);
-        Assert.Contains("Incompatible (feature included) | Unlisted | 1.4.0 | 1.7 | 2027-01-01", page);
+        Assert.Contains("Incompatible (feature included) | Scenario | Unlisted | 1.4.0 | 1.7 | 2027-01-01", page);
         Assert.DoesNotContain("1.3.0", page);
         Assert.EndsWith("After\n", page);
         Write(TestedMods.Guide, page);
