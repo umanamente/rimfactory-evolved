@@ -78,7 +78,8 @@ public sealed partial class MachineTests
                 armLoads.Contains((arms[1].thingIDNumber, "WoodLog", 18)),
                 "Both arms delivered while silver was in transit and components still reserved");
             // A colonist who finished an order may pick up a delivered stack on the way and bring it back to the storage.
-            foreach (string id in new[] { "Steel", "WoodLog" }) store.GetStoreSettings().filter.SetAllow(ThingDef.Named(id), false);
+            foreach (string id in new[] { "Steel", "WoodLog", "Silver", "ComponentIndustrial" })
+                store.GetStoreSettings().filter.SetAllow(ThingDef.Named(id), false);
             foreach (var tick in WaitFor(() => AtCell(Cell(-15, -7), "Silver") == 5 && AtCell(Cell(5, -7), "ComponentIndustrial") == 5 &&
                 !Hauling(c) && !Hauling(d), 520 - (Age - start), "four deliveries")) yield return tick;
             Mark("delivered", store.StoredItemsCount == 0 && !Map.reservationManager.IsReserved(silver) &&

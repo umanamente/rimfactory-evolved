@@ -13,6 +13,11 @@ internal static class CompatibilityMap
 {
     static CompatibilityMap()
     {
+        // This assembly is built against Evolved. Revived has no wagons, so the game cannot read the types of their fields here.
+        if (AccessTools.TypeByName("ProjectRimFactory.Wagons.Wagon") == null)
+            new Harmony("umanamente.rfe.compatibility.revived").Patch(
+                AccessTools.Method(typeof(StaticConstructorOnStartupUtility), nameof(StaticConstructorOnStartupUtility.ReportProbablyMissingAttributes)),
+                prefix: new HarmonyMethod(typeof(CompatibilityMap), nameof(Skip)));
         if (!GenCommandLine.TryGetCommandLineArg("rfe-compat", out _) ||
             !GenCommandLine.CommandLineArgPassed("quicktest")) return;
         new Harmony("umanamente.rfe.compatibility.map").Patch(
@@ -21,6 +26,7 @@ internal static class CompatibilityMap
             postfix: new HarmonyMethod(typeof(CompatibilityMap), nameof(Resize)));
     }
 
+    private static bool Skip() => false;
     private static void Seed() => Rand.PushState(3005041);
     private static void Resize() { Find.GameInitData.mapSize = 101; Rand.PopState(); }
 }
