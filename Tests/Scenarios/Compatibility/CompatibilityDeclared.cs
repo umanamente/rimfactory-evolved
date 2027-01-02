@@ -27,6 +27,7 @@ public sealed partial class MachineTests
             if (Has(Social)) HiddenWorker();
             if (Has(Iso)) ClosedStorage();
             if (Has(Trade)) WagonService();
+            if (Has(Ship)) Vacuum();
             if (Has(Powl)) TreeLayout("ModSupport_ReserchPowl", "ModSupport_ReserchPowl_ResetLayout", "ResearchPowl");
             if (Has(Packages.Tree)) TreeLayout("ModSupport_ResearchTreeContinued", "ModSupport_ResearchTreeContinued_ResetLayout", "Research Tree");
             if (Has(ExpandedFramework))
@@ -38,6 +39,9 @@ public sealed partial class MachineTests
             if (Has(Sushi)) SushiLine();
             if (Has(Recycling)) ColdCategory("VRecyclingE_SpecializedPacks");
             if (Has(Brewing)) Barrel();
+            if (Has(FishIndustry)) FishFarms();
+            if (Has(Steelmaking)) Steelworks();
+            if (Has(Medieval)) Cellar();
         }
 
         private static bool Patched(MethodBase target, string type) => target != null && Harmony.GetPatchInfo(target) is { } info &&
@@ -230,6 +234,19 @@ public sealed partial class MachineTests
             Check(!Sold(ThingDef.Named("RFE_WagonService")) && Sold(ThingDefOf.Steel), $"Buy Anything sells steel={Sold(ThingDefOf.Steel)}, wagon service={Sold(ThingDef.Named("RFE_WagonService"))}");
         });
 
+        // Save Our Ship 2: drones work in vacuum, and Evolved reads whether a ship is moving.
+        private void Vacuum() => addons.Add(() =>
+        {
+            float Stat(string name) => ThingDef.Named("PRFDrone").statBases.FirstOrDefault(s => s.stat.defName == name)?.value ?? -1;
+            Check(Stat("HypoxiaResistance") == 1 && Stat("DecompressionResistance") == 1 && Stat("VacuumSpeedMultiplier") == 3,
+                $"Drone in vacuum: hypoxia {Stat("HypoxiaResistance")}, decompression {Stat("DecompressionResistance")}, speed {Stat("VacuumSpeedMultiplier")}");
+            var moving = AccessTools.Field(typeof(ProjectRimFactory_ModComponent), "ModSupport_SOS2_MoveShipFlagGetter").GetValue(null);
+            Check(moving != null && !ProjectRimFactory_ModComponent.ModSupport_SOS2_MoveShip, "Evolved reads the ship movement flag of Save Our Ship 2");
+            if (!probe.loaded) return;
+            ShipStorage.Transfer(Map);
+            Check(true, "A ship took an archive, a digital storage and a crate to orbit with everything in them");
+        });
+
         private void TreeLayout(string flag, string method, string name) => addons.Add(() =>
         {
             var type = typeof(ProjectRimFactory_ModComponent);
@@ -309,6 +326,61 @@ public sealed partial class MachineTests
             var things = category?.DescendantThingDefs.ToArray() ?? [];
             Check(things.Length > 0 && things.All(filter.Allows), $"The cold port takes {things.Count(filter.Allows)} of {things.Length} things of {name}");
         });
+
+        // FishIndustry keeps its own fish only without Odyssey. They are animals, so the farms give their meat.
+        private void FishFarms()
+        {
+            string[] fresh = ["Meat_Seasnake", "Meat_Blueblade"], salt = ["Meat_Sduiggles", "Meat_Mashgon", "Meat_Tailteeth", "Oyster"];
+            if (Has(Odyssey))
+            {
+                addons.Add(() => Check(Bonus("PRF_T1_Aquaculture").Concat(Bonus("PRF_T2_Aquaculture")).All(f => f.StartsWith("Fish_")),
+                    "With Odyssey the farms give only the fish of the game"));
+                return;
+            }
+            Yields("FishIndustry", fresh, salt);
+            Research("PRF_AnimalStationsII");
+            var farm = Building<Building_DynamicBillGiver>("PRF_T1_Aquaculture", -24, 18);
+            Order(farm.BillStack, "PRF_FreshwaterFish");
+            if (!probe.loaded)
+                Item("PRF_FishFood", 10, farm.IngredientStackCells.First(p => p.Standable(Map) && p.GetEdifice(Map) == null));
+            expected["PRF_FishFood"] = 0;
+            addons.Add(() =>
+            {
+                if (!probe.loaded) return;
+                var caught = fresh.Select(Count).ToArray();
+                Check(caught.Order().SequenceEqual([0, 10]), $"The freshwater farm gave {caught[0]} seasnake and {caught[1]} blueblade meat");
+            });
+        }
+
+        // The recipes need coal from another mod, as Vanilla Iron and Steel itself says.
+        private void Steelworks()
+        {
+            Require(Offers("PRF_FurnaceII", "NECForgeSteelBulk") && Offers("PRF_FurnaceIII", "NECForgeSteelBulk"), "Bulk steel in the larger furnaces");
+            Craft("PRF_FurnaceI", -24, 18, "NECForgeSteel");
+            if (!probe.loaded) buildings.Last().TryGetComp<CompRefuelable>().Refuel(50);
+            Require(bills.Last().recipe.ingredients.All(i => i.filter.AllowedThingDefs.Any()) && expected["Steel"] == 10, "Coal and iron become ten steel");
+        }
+
+        // Wine takes the barrel fifteen days and mead three. The trial shortens the work and keeps the rest of the recipes.
+        private void Cellar()
+        {
+            void Ferment(int x, string id, string input, int count, string output)
+            {
+                DefDatabase<RecipeDef>.GetNamed(id).workAmount = 500;
+                Craft("PRF_FermentingBarrel", x, 18, id);
+                var recipe = bills.Last().recipe;
+                Require(expected[input] == 0 && expected[output] == 10 && recipe.ingredients.Single().GetBaseCount() == count, $"{count} {input} make 10 {output}");
+            }
+            Ferment(-24, "Brew_VFEM_Wine", "VFEM2_Must", 10, "VFEM2_Wine");
+            Ferment(-14, "Brew_VFEV_Mead", "VFEM2_Honey", 30, "VFEM2_Mead");
+            addons.Add(() =>
+            {
+                Check(ThingDef.Named("PRF_IOPort_IFridge").building.fixedStorageSettings.filter.Allows(ThingDef.Named("VFEM2_Must")), "The cold port takes must");
+                if (!probe.loaded) return;
+                var wine = Map.listerThings.ThingsOfDef(ThingDef.Named("VFEM2_Wine"));
+                Check(wine.Count > 0 && wine.All(w => w.TryGetQuality(out _)), "The wine has a quality");
+            });
+        }
 
         private void Barrel()
         {

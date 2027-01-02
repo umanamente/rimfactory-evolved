@@ -66,7 +66,7 @@ public sealed partial class MachineTests
                 }
                 else
                 {
-                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : Has(Combat) ? 8000 : 4000;
+                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : Has(Combat) || Has(Steelmaking) ? 8000 : 4000;
                     for (int i = 0; i < ticks; i++)
                     {
                         Advance(1);
@@ -183,7 +183,7 @@ public sealed partial class MachineTests
             {
                 void Conditional(string name, bool active) =>
                     Require((DefDatabase<ThingDef>.GetNamedSilentFail(name) != null) == active, $"{name} enabled={active}");
-                Conditional("PRF_T1_Aquaculture", Has(Odyssey) || Has(Fishing));
+                Conditional("PRF_T1_Aquaculture", Has(Odyssey) || Has(Fishing) || Has(FishIndustry));
                 Conditional("PRF_IOPort_IFridge", true);
                 Conditional("PRF_MiniHelperAtomic", Has(Atomic));
                 Conditional("PRF_GlassWall", Has(Materials));
