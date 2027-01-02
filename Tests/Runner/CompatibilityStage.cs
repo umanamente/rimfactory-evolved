@@ -153,8 +153,9 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
                 // The same goes for a system library that the game ships itself.
                 if (Path.GetFileName(module.Path).StartsWith("System.") && Path.GetDirectoryName(Path.GetFullPath(module.Path))
                     .Equals(Path.GetFullPath(fixture.Game), StringComparison.OrdinalIgnoreCase)) continue;
-                if (!Path.GetFullPath(module.Path).StartsWith(dir + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) ||
-                    files.GetValueOrDefault(module.Path) != module.Hash)
+                // A library that two mods bundle resolves to the copy of the mod that loaded first.
+                if (!packages.Values.Any(p => Path.GetFullPath(module.Path).StartsWith(p.Directory + Path.DirectorySeparatorChar,
+                        StringComparison.OrdinalIgnoreCase)) || files.GetValueOrDefault(module.Path) != module.Hash)
                     throw new InvalidDataException("Unexpected loaded DLL " + module.Path);
             }
         }

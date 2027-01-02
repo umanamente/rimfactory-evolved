@@ -79,6 +79,21 @@ To give a mod a scenario, add a profile that exercises its features to the matri
 | `item-totals` | PRF 物品合计. A cold and a digital storage unit each get stacks of 75 and 10 steel and 7 gold. Each has one totals tab, which lists 85 and 7 on the new map and after reload. |
 | `retextured` | Project RimFactory Revived Retextured. The game must choose the texture of the add-on at every path that the add-on supplies. A furnace and the four sides of a research terminal are drawn with them. |
 | `fridge-pickup`, `work-fridge`, `construction-fridge`, `recipes-fridge` | Pair the relevant mod with RimFridge and repeat logistics and the cold start. |
+| `mint-menus` | Dubs Mint Menus. Its bill list must show the one recipe that an assembler learned from its database, nothing for an assembler without a database, and the usual recipes of a stonecutter. |
+| `lights-out` | LightsOut. An idle electric stove goes to standby, and an idle automatic cooker keeps its full power draw. |
+| `adaptive-storage` | Adaptive Storage Framework. For two crates and a digital storage unit it must report the number of stack slots that Evolved gives them. Each keeps 225 steel through the reload. |
+| `quality-builder` | QualityBuilder. It reads construction skill 20 from a drone after the three drone projects, lets the drone build to a quality while construction is on, and refuses it when construction is off. |
+| `social-interactions` | Vanilla Social Interactions Expanded. A colonist who loses a parent gets a new trait and a letter. The hidden worker of the machines keeps the memory and gets neither. |
+| `isorim` | IsoRim Waylith. The prefix of Evolved runs before the one of IsoRim when a thing is drawn. Three stacks in a closed crate stay hidden, and gold on a shelf is drawn. |
+| `buy-anything` | BuyAnything with Adaptive Storage Framework. Its catalog sells steel and does not sell the service item of a wagon. |
+| `research-powl`, `research-tree` | ResearchPowl and Research Tree (Continued). Evolved finds the method that rebuilds the tree. |
+| `jewelry` | Jewelry. The four miners leave sapphire, ruby and diamond out of the usual ores and give them as a bonus. |
+| `fishing`, `fishing-odyssey` | Vanilla Fishing Expanded without and with Odyssey. The two fish farms give its fish as a bonus. Without Odyssey the mini fishing station is built too. |
+| `alpha-biomes` | Alpha Biomes. The third deep quarry leaves its chunks out. |
+| `cooking` | Vanilla Cooking Expanded. The food prepper and the third cooker take the recipes of its tables, and a built cooker offers every grill recipe. |
+| `sushi` | Vanilla Cooking Expanded - Sushi. The cookers and the food prepper have its recipes, and the second cooker makes one order of simple sushi. |
+| `recycling` | Vanilla Recycling Expanded with Biotech. The cold port takes its specialized packs. |
+| `brewing` | Vanilla Brewing Expanded. A built fermenting barrel offers eleven of its drinks, and the cold port takes its musts. |
 | `mod-PACKAGE_ID` | Any other supplied mod, under its package ID in lower case, after the supplied mods that it requires. The test factory must work on a new map and after reload with no error in the log. It does not use the features of the mod. [retest.py](#test-the-changed-mods-again) runs it for a mod without a profile of its own. |
 
 The [profile table](../../../Tests/Runner/Matrix.cs) contains the exact package IDs. A passing presence check only establishes the tested behavior. The production fixture uses unlimited power, pre-completed research and a fixed quick-test setup. S.A.L. must turn one granite chunk into 20 granite blocks after reload. The deadline is 4,000 ticks, 6,000 with drones, 8,000 with Combat Extended or 14,000 with Insanity. S01–S04 run on a separate map with their own power network, actual haulers, reservation checks and resource accounting including carried items and inventory. Their vanilla job expectations can flag a changed driver. Inspect the trace before attributing that change to lost cargo.
