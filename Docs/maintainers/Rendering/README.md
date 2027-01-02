@@ -15,6 +15,8 @@ Static bodies cost almost nothing per frame because they are part of the section
 
 What stands closer to the player covers what stands behind it. Keep a machine in the `Building` layer, where the game already draws the southern neighbor in front. A machine in a higher layer cuts off the top of a crate in front of it.
 
+The game sorts only printed buildings this way. A `RealtimeOnly` building whose sprite hangs over its footprint needs `addTopAltitudeBias` in its `graphicData`, and its moving parts need the same slope.
+
 A sprite that reaches past the back edge of its building needs [CompTallTop](../../../Core/Framework/Components/CompTallTop.cs). It prints that top again above belts, ports and displays, and below items and pawns.
 
 ## Belts and arms

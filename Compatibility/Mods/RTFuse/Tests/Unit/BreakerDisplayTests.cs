@@ -126,6 +126,8 @@ public class BreakerDisplayTests
         Assert.Equal("(1, 2)", def.Element("size").Value);
         Assert.Equal("(1.25, 2.25)", def.Element("graphicData").Element("drawSize").Value);
         Assert.Equal("RealtimeOnly", def.Element("drawerType").Value);
+        // Without the bias, adjacent breakers cover each other in the order of their construction.
+        Assert.True((bool)def.Element("graphicData").Element("addTopAltitudeBias"));
         var comps = def.Element("comps").Elements("li");
         var display = Assert.Single(comps, c => (string)c.Attribute("Class") == "ProjectRimFactory.Industry.Machines.CompProperties_BreakerDisplay");
         Assert.Equal(size == "300k", (bool?)display.Element("doubleBlade") ?? false);
