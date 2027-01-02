@@ -109,6 +109,7 @@
       <texPath>Belts/Growzone</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(1.1,1.1)</drawSize>
+      <addTopAltitudeBias>true</addTopAltitudeBias>
     </graphicData>
     <comps Inherit="false">
       <li><compClass>ProjectRimFactory.Common.CompSignalCallout</compClass></li>
@@ -161,6 +162,7 @@
               <texPath>Belts/GrowzoneWorking</texPath>
               <graphicClass>Graphic_Multi</graphicClass>
               <drawSize>(1.1,1.1)</drawSize>
+              <addTopAltitudeBias>true</addTopAltitudeBias>
             </graphicData>
           </Working>
         </graphicDataList>
