@@ -46,6 +46,7 @@ internal static class Matrix
         new("rimatomics", "map", Atomic), new("rtfuse", "map", Fuse),
         new("nutrient-paste", "map", ExpandedFramework, Paste), new("bill-tab", "map", NiceBills),
         new("combat-extended", "map", Combat),
+        new("neceros-vaults", "map", Vaults), new("item-totals", "map", Totals), new("retextured", "map", Retexture),
         new("haul-guard", "logistics", "local.rimworld.haulloopguard"),
         new("construction", "logistics", "dhultgren.smarterconstruction"),
         new("construction-fridge", "logistics", "dhultgren.smarterconstruction", Fridge),

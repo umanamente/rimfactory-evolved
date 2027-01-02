@@ -308,7 +308,10 @@ def main(arguments=None, ask=input, show=print):
             command += ["--profile", name]
         show("Starting the game tests. Each mod takes about a minute.")
         folder = game(command, show)
-        outcomes = {row["Name"]: row for row in json.loads((folder / "result.json").read_text(encoding="utf-8-sig"))["Profiles"]}
+        result = json.loads((folder / "result.json").read_text(encoding="utf-8-sig"))
+        if "Profiles" not in result:
+            raise Stop(f"The test runner stopped before the game started. See {folder / 'summary.md'}")
+        outcomes = {row["Name"]: row for row in result["Profiles"]}
         packages = {key.lower(): value for key, value in json.loads((folder / "manifest.json").read_text(encoding="utf-8-sig"))["Packages"].items()}
 
     done, now = [], datetime.datetime.now(datetime.timezone.utc)

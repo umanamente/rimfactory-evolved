@@ -112,6 +112,7 @@
       "category": "interface",
       "relationship": "addon",
       "description": "Item Totals groups stored items by type.",
+      "testProfile": "item-totals",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -145,6 +146,7 @@
       "category": "storage",
       "relationship": "addon",
       "description": "Adds two underground storage vaults.",
+      "testProfile": "neceros-vaults",
       "tests": [
         {
           "testedAt": "2027-01-01",
@@ -178,6 +180,7 @@
       "category": "graphics",
       "relationship": "retexture",
       "description": "Changes the appearance of factory buildings.",
+      "testProfile": "retextured",
       "tests": [
         {
           "testedAt": "2027-01-01",
