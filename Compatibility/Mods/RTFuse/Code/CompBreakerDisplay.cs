@@ -59,7 +59,7 @@ namespace ProjectRimFactory.Industry.Machines
                 ? display.Atlas ??= MachineGraphics.Get(ContentFinder<Texture2D>.Get(texture))
                 : (display.VerticalAtlas ??= MachineGraphics.Get(ContentFinder<Texture2D>.Get(texture + "Vertical")));
 
-            var canvas = new MachineGraphics.Canvas(drawLoc, 234 / parent.def.graphicData.drawSize.y);
+            var canvas = MachineGraphics.Canvas.Biased(drawLoc, 234 / parent.def.graphicData.drawSize.y);
             var state = new Vector4(step, flick.SwitchIsOn ? 1 : tripped ? -1 : 0, flick.WantsFlick() ? 1 : 0, horizontal ? 10 : 12);
             if (horizontal) canvas.Draw(atlas, 33, 85, 234, 130, 0, surface: state);
             else canvas.Draw(atlas, 85, 33, 130, 234, 0, surface: state);

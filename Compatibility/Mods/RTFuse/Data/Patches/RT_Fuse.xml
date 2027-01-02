@@ -36,6 +36,8 @@
 								<graphicClass>Graphic_Multi</graphicClass>
 								<allowFlip>false</allowFlip>
 								<drawSize>(1.25, 2.25)</drawSize>
+								<!-- The sprite hangs over the footprint. The bias puts the breaker in front over the one behind it. -->
+								<addTopAltitudeBias>true</addTopAltitudeBias>
 								<damageData>
 									<rect>(0, 0, 1, 2)</rect>
 								</damageData>
@@ -113,6 +115,8 @@
 								<graphicClass>Graphic_Multi</graphicClass>
 								<allowFlip>false</allowFlip>
 								<drawSize>(1.25, 2.25)</drawSize>
+								<!-- The sprite hangs over the footprint. The bias puts the breaker in front over the one behind it. -->
+								<addTopAltitudeBias>true</addTopAltitudeBias>
 								<damageData>
 									<rect>(0, 0, 1, 2)</rect>
 								</damageData>
