@@ -71,7 +71,7 @@ public class OverlapTests
     [InlineData(.5f, 2f, 1f, .4f)]
     [InlineData(1f, 1f, 1f, .8f)]
     public void TopIsThePartBehindTheBackEdge(float center, float height, float edge, float share) =>
-        Assert.Equal(share, TallTop.Share(center, height, edge), 5);
+        Assert.Equal(share, SpriteRows.Share(center, height, edge), 5);
 
     private static XElement[] Machine(string defName)
     {

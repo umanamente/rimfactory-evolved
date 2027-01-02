@@ -14,8 +14,9 @@ public sealed class CompTallTop : ThingComp
     public override void PostPrintOnto(SectionLayer layer) => TallTop.Print(layer, parent, parent.Graphic);
 }
 
-internal static partial class TallTop
+internal static class TallTop
 {
+    internal const float Seam = SpriteRows.Seam;
     internal static float Altitude => AltitudeLayer.Item.AltitudeFor(-1f);
 
     internal static void Print(SectionLayer layer, Thing thing, Graphic graphic)
@@ -26,7 +27,7 @@ internal static partial class TallTop
 
         var size = side.IsHorizontal ? graphic.drawSize.Rotated() : graphic.drawSize;
         var center = thing.TrueCenter() + graphic.DrawOffset(side);
-        float share = Share(center.z, size.y, thing.OccupiedRect().maxZ + 1);
+        float share = SpriteRows.Share(center.z, size.y, thing.OccupiedRect().maxZ + 1);
         if (share <= 0) return;
 
         bool flip = side == Rot4.West && graphic.WestFlipped || side == Rot4.East && graphic.EastFlipped;
