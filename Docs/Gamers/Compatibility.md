@@ -19,6 +19,34 @@ Each row shows the latest check for that mod. We ran the following tests with Co
 | [Project RimFactory - Compact](https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536) | Patch required | Scenario | 1.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
 | [RimFactory MULTIPLAYER RADMIKO Compatibility \[Experimental\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912) | Patch required | Scenario | 1.0.1 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
 | [PRF - Repairs in Place / 제자리 정비](https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624) | Incompatible (feature included) | Scenario | 0.1.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-01 |
+| [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | Compatible | Scenario | 1.3.1704 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [LightsOut](https://steamcommunity.com/sharedfiles/filedetails/?id=2584269293) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Adaptive Storage Framework — 1.7 (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854181992) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [QualityBuilder Unofficial 1.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087) | Compatible | Scenario | 1.6.013 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [IsoRim Waylith](https://steamcommunity.com/sharedfiles/filedetails/?id=3819577715) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [ResearchPowl](https://steamcommunity.com/sharedfiles/filedetails/?id=3236264529) | Compatible | Scenario | 1.10.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Research Tree (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3030499331) | Compatible | Scenario | 1.7.2 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Jewelry](https://steamcommunity.com/sharedfiles/filedetails/?id=3203280763) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Cooking Expanded - Sushi](https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Recycling Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3155781848) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Brewing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Dubs Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465) | Compatible | Scenario | 1.7.3986 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [RT Fuse](https://steamcommunity.com/sharedfiles/filedetails/?id=728314182) | Partially compatible | Scenario | 1.8.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671) | Compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044) | Compatible | Scenario | 17.8.0.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Furniture Expanded - Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415) | Compatible | Load and save | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [综合无人机基站 · Integrated Drone Station](https://steamcommunity.com/sharedfiles/filedetails/?id=3856071696) | Compatible | Load and save | 2026.12.23.1 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Autocleaner \[Continued\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3859600148) | Compatible | Load and save | 1.0.3 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [FishIndustry (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3456386887) | Compatible | Load and save | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Factions Expanded - Medieval 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874) | Compatible | Load and save | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Vanilla Iron and Steel (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2644227855) | Compatible | Load and save | 1.7.0 | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) | Compatible | Load and save | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
+| [BuyAnything](https://steamcommunity.com/sharedfiles/filedetails/?id=3779413983) | Partially compatible | Scenario | Unlisted | 1.4.0 | 1.7.5041 rev1065 | 2027-01-02 |
 
 <!-- tested-mods:end -->
 
