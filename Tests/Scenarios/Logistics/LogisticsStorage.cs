@@ -47,6 +47,8 @@ public sealed partial class MachineTests
             probe.Check(capacity >= steel.stackCount, $"Hauler capacity {capacity} for {steel.stackCount} steel");
             Withdraw(other, steel, target, steel.stackCount);
             Until(() => steel.Spawned && steel.Position == target && !Hauling(other), 650, "full stack withdrawn");
+            // A colonist who finished an order may take the stack back to the storage and fill the last slot.
+            steel.SetForbidden(true, false);
             Mark("withdraw", store.StoredItemsCount == 767 && steel.stackCount == steel.def.stackLimit &&
                 !Map.reservationManager.IsReserved(steel), "Full stack delivered via port, 767 stacks, claim released");
             var final = Intake(retry, loser).targetB.Cell;
