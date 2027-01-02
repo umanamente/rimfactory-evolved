@@ -1349,6 +1349,82 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Smarter Construction",
+      "packageId": "dhultgren.smarterconstruction",
+      "workshopId": "2202185773",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Smarter Construction lets colonists build in an order that does not wall them in.",
+      "testProfile": "construction",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3355610644864053477",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Colonists, belts and arms moved goods through storage ports in the same way as without the mod.",
+            "No goods were lost or counted twice, and a colony was saved and loaded with the mod."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Save Our Ship 2",
+      "packageId": "kentington.saveourship2",
+      "workshopId": "1909914131",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Save Our Ship 2 adds spaceships to build, fly and fight with.",
+      "testProfile": "save-our-ship",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3281175402203447764",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [
+            "Ideology"
+          ],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vehicle Framework",
+              "version": "1.7.2537 rev31438",
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404",
+              "workshopManifestId": "5400164109345354887"
+            }
+          ],
+          "testedFeatures": [
+            "A ship took an archive, a digital storage unit and a crate to orbit with everything in them.",
+            "Drones had the vacuum stats that Evolved gives them for this mod."
+          ]
+        }
+      ]
     }
   ]
 }
