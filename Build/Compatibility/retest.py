@@ -70,7 +70,7 @@ def about(folder):
         if package and package not in PROVIDED and not package.startswith("ludeon.rimworld") and package not in [need["package"] for need in needs]:
             link = re.search(r"(?:[?&]id=|CommunityFilePage/)(\d+)", (item.findtext("steamWorkshopUrl") or "") + (item.findtext("downloadUrl") or ""))
             needs.append({"package": package, "name": (item.findtext("displayName") or package).strip(), "id": link[1] if link else None})
-    return {"package": root.findtext("packageId").strip(), "version": (version or "").strip() or None, "needs": needs}
+    return {"package": (root.findtext("packageId") or "").strip(), "version": (version or "").strip() or None, "needs": needs}
 
 
 def builds(text):
@@ -93,7 +93,7 @@ def download(ids, steamcmd, cache, run=run):
 def fetch(ids, steamcmd, cache, download=download):
     """Downloads the mods and, level by level, the mods that they require. Returns the downloads, and for each
     asked mod either the list of the Workshop IDs it requires or the text of what is missing."""
-    have, needs, wanted = {}, {}, list(ids)
+    have, needs, asked, wanted = {}, {}, {}, list(ids)
     while wanted:
         have.update(download(wanted, steamcmd, cache))
         following = []
@@ -101,10 +101,22 @@ def fetch(ids, steamcmd, cache, download=download):
             if mod not in have:
                 needs[mod] = "Steam did not give the mod to steamcmd without an account"
                 continue
-            missing = [need["name"] for need in about(have[mod][0])["needs"] if not need["id"]]
-            needs[mod] = f"It requires {', '.join(missing)}, and gives no Workshop link for it" if missing else [need["id"] for need in about(have[mod][0])["needs"]]
+            asked[mod] = about(have[mod][0])["needs"]
+            missing = [need["name"] for need in asked[mod] if not need["id"]]
+            needs[mod] = f"It requires {', '.join(missing)}, and gives no Workshop link for it" if missing else [need["id"] for need in asked[mod]]
             following += [need for need in needs[mod] if need not in have and need not in following] if not missing else []
         wanted = following
+
+    # An old link can lead to another mod. A downloaded mod with the required package ID takes its place.
+    packages = {about(folder)["package"].lower(): mod for mod, (folder, _) in have.items()}
+    for mod, found in asked.items():
+        for place, need in enumerate(found if isinstance(needs[mod], list) else []):
+            linked = needs[mod][place]
+            if linked in have and about(have[linked][0])["package"].lower() != need["package"]:
+                if need["package"] not in packages:
+                    needs[mod] = f"It requires {need['name']}, and its Workshop link leads to another mod"
+                    break
+                needs[mod][place] = packages[need["package"]]
 
     def closure(mod, seen):
         if isinstance(needs[mod], str):
@@ -316,8 +328,8 @@ def main(arguments=None, ask=input, show=print):
 
     done, now = [], datetime.datetime.now(datetime.timezone.utc)
     for mod, info in runs.items():
-        named = {need["id"]: need for item in [*needs[mod], mod] for need in about(have[item][0])["needs"]}
-        required = [{**named[item], "build": have[item][1]} for item in needs[mod]]
+        named = {need["package"]: need for item in [*needs[mod], mod] for need in about(have[item][0])["needs"]}
+        required = [{**named[about(have[item][0])["package"].lower()], "id": item, "build": have[item][1]} for item in needs[mod]]
         test = entry(known[mod], outcomes[profile(known[mod], info["package"])], packages, have[mod][1], info, required, now.date().isoformat())
         if isinstance(test, str):
             failed.append((known[mod]["name"], test))

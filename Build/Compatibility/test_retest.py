@@ -89,6 +89,20 @@ class Files(unittest.TestCase):
             self.assertEqual(have["13"][1], "913")
 
 
+    def test_an_old_link_gives_way_to_a_download_with_the_required_package(self):
+        with tempfile.TemporaryDirectory() as root:
+            store = {"21": mod(root, "21", "a.paste", needs=need("A.Core", "https://x/?id=22")),
+                     "22": mod(root, "22", "a.old"),
+                     "23": mod(root, "23", "a.core"),
+                     "24": mod(root, "24", "a.other", needs=need("a.core", "https://x/?id=23")),
+                     "25": mod(root, "25", "a.stray", needs=need("a.none", "https://x/?id=22"))}
+            (store["22"] / "About/About.xml").write_text("<ModMetaData><name>Old</name></ModMetaData>", encoding="utf-8")
+            have, needs = retest.fetch(["21", "24", "25"], "steamcmd", Path(root), lambda ids, steamcmd, cache: {item: (store[item], "9") for item in ids})
+            self.assertEqual(needs["21"], ["23"])
+            self.assertEqual(needs["24"], ["23"])
+            self.assertIn("leads to another mod", needs["25"])
+
+
 class Entries(unittest.TestCase):
     def entry(self, mod, status="PASS", build="801", needs=(), failures=()):
         return retest.entry(mod, {"Status": status, "Failures": list(failures)}, PACKAGES, build, {"version": "2.0"}, list(needs), "2027-02-03")

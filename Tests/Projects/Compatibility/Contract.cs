@@ -9,6 +9,13 @@ internal static class Packages
         Fuse = "ratys.rtfuse", Pickup = "mehni.pickupandhaul", Paste = "vanillaexpanded.vnutriente",
         NiceBills = "andromeda.nicebilltab", Combat = "ceteam.combatextended",
         Vaults = "mlie.rimfactorynecerospatch", Totals = "cherryclaw.prfstoragetotals", Retexture = "aranmaho.prf.retexture",
+        Mint = "dubwise.dubsmintmenus", Lights = "juanlopez2008.lightsout", Adaptive = "adaptive.storage.framework",
+        Quality = "hatti.qualitybuilder", Social = "vanillaexpanded.vanillasocialinteractionsexpanded", Iso = "peren.isorim17",
+        Trade = "drake.buyanything",
+        Powl = "owlchemist.researchpowl", Tree = "mlie.researchtree", Jewelry = "kikohi.jewelry",
+        Fishing = "vanillaexpanded.vcef", AlphaBiomes = "sarg.alphabiomes",
+        Cooking = "vanillaexpanded.vcooke", Sushi = "vanillaexpanded.vcookesushi",
+        Recycling = "vanillaexpanded.recycling", Brewing = "vanillaexpanded.vbrewe",
         ExpandedFramework = "oskarpotocki.vanillafactionsexpanded.core", Core = "ludeon.rimworld",
         Royalty = Core + ".royalty", Ideology = Core + ".ideology", Biotech = Core + ".biotech",
         Odyssey = Core + ".odyssey", Anomaly = Core + ".anomaly";

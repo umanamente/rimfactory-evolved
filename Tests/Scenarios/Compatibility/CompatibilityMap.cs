@@ -183,7 +183,7 @@ public sealed partial class MachineTests
             {
                 void Conditional(string name, bool active) =>
                     Require((DefDatabase<ThingDef>.GetNamedSilentFail(name) != null) == active, $"{name} enabled={active}");
-                Conditional("PRF_T1_Aquaculture", Has(Odyssey));
+                Conditional("PRF_T1_Aquaculture", Has(Odyssey) || Has(Fishing));
                 Conditional("PRF_IOPort_IFridge", true);
                 Conditional("PRF_MiniHelperAtomic", Has(Atomic));
                 Conditional("PRF_GlassWall", Has(Materials));
@@ -201,10 +201,11 @@ public sealed partial class MachineTests
             if (Has(Evolved)) Refrigerate();
             if (Has(Odyssey)) Move();
             if (Has(Paste)) Grinders();
-            if (Has(NiceBills)) Learners();
+            if (Has(NiceBills) || Has(Mint)) Learners();
             if (Has(Combat)) Ammunition();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
             WorkshopAddons();
+            DeclaredMods();
         }
 
         private void MaterialsLine()
