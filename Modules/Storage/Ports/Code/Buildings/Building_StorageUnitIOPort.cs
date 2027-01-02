@@ -13,6 +13,9 @@ namespace ProjectRimFactory.Storage
         // Use the same live stock checks and vanilla stack operations as the pusher.
         protected override bool IsAdvancedPort => false;
 
+        // Add-ons patch the intake of this port alone, as Compact does for its wall ports. Harmony needs the method here.
+        protected override void RefreshInput() => base.RefreshInput();
+
         public override IEnumerable<Gizmo> GetGizmos()
         {
             foreach (Gizmo g in base.GetGizmos()) yield return g;
