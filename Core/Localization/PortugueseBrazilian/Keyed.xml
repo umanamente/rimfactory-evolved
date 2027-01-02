@@ -603,10 +603,9 @@
   <RFE.Looks.Group.Food>Comida</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>Drones</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>Iluminação e pesquisa</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Group.Parts>Peças</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>Encontrar pacotes</RFE.Looks.Find>
   <RFE.Looks.FindTitle>Encontrar pacotes de texturas</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>Criar um pacote</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>Criar um pacote de texturas</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>Ainda não há pacotes na lista.</RFE.Looks.Empty>
   <RFE.Looks.By>de {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} máquinas</RFE.Looks.Machines>
@@ -616,20 +615,4 @@
   <RFE.Looks.OpenPage>Abrir página</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>Adicionar seu pacote à lista</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Quando o Steam terminar de baixar o pacote, ative-o na lista de mods e reinicie o jogo.</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>Nome do pacote</RFE.Looks.PackName>
-  <RFE.Looks.Author>Autor</RFE.Looks.Author>
-  <RFE.Looks.Redraw>Máquinas que você quer redesenhar: {0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>Selecionar todas</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>Limpar seleção</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>Digite um nome e um autor e selecione pelo menos uma máquina.</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>O jogo cria uma pasta de mod com tudo, exceto suas imagens.</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>Esta pasta já existe: {0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>Não foi possível criar o pacote. {0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>O pacote {0} está pronto para suas imagens.</RFE.Looks.Done>
-  <RFE.Looks.Step1>Desenhe sobre os modelos e salve cada imagem na pasta da máquina dentro do pacote. Mantenha o nome do arquivo. Você pode deixar qualquer máquina de fora.</RFE.Looks.Step1>
-  <RFE.Looks.Step2>Ative o pacote na lista de mods e reinicie o jogo.</RFE.Looks.Step2>
-  <RFE.Looks.Step3>Escolha seu pacote na janela de aparência das máquinas. Enquanto ela estiver aberta, cada imagem salva aparece no mapa.</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>Abrir a pasta do pacote</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>Abrir os modelos</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>Os modelos são as imagens originais. Eles ficam fora do pacote, para que ele contenha só os arquivos que você alterar.</RFE.Looks.SamplesNote>
 </LanguageData>

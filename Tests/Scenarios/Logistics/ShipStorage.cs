@@ -49,7 +49,7 @@ public sealed class ShipStorage : GameComponent
         return building;
     }
 
-    private static void Transfer(Map ground)
+    internal static void Transfer(Map ground)
     {
         // Keep the optional ship mod out of the normal test build.
         var sos = AccessTools.TypeByName("SaveOurShip2.ShipInteriorMod2")

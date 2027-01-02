@@ -24,8 +24,12 @@ namespace ProjectRimFactory.Industry.Machines
             Materials.GetValue(texture, static key => new Material(Program) { mainTexture = key });
 
         // Each model uses a 300-unit square, independent of its map footprint.
-        internal readonly struct Canvas(Vector3 center, float unitsPerCell)
+        internal readonly struct Canvas(Vector3 center, float unitsPerCell, float tilt = 0)
         {
+            // The same slope as GraphicData.addTopAltitudeBias: a model covers the lower edge of the one behind it.
+            internal static Canvas Biased(Vector3 center, float unitsPerCell) =>
+                new(center + Vector3.down * .034f, unitsPerCell, 2);
+
             internal Matrix4x4 Model => Matrix4x4.TRS(center + Vector3.up * .036f, Quaternion.identity,
                 new Vector3(1 / unitsPerCell, 1, 1 / unitsPerCell));
 
@@ -38,6 +42,12 @@ namespace ProjectRimFactory.Industry.Machines
                 if (width <= 0 || height <= 0 || mat == null) return;
                 Vector3 pos = Position(new Vector2(x + width * .5f, y + height * .5f), layer);
                 var rotation = angle == 0 ? Quaternion.identity : Quaternion.AngleAxis(angle, Vector3.up);
+                if (tilt != 0)
+                {
+                    var slope = Quaternion.AngleAxis(-tilt, Vector3.right);
+                    pos = center + slope * (pos - center);
+                    rotation = slope * rotation;
+                }
                 var matrix = Matrix4x4.TRS(pos, rotation, new Vector3(width / unitsPerCell, 1, height / unitsPerCell));
                 Data.SetVector(Region, region ?? new Vector4(0, 0, 1, 1));
                 Data.SetVector(Tint, tint ?? Color.white);

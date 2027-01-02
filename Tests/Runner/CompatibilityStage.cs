@@ -20,6 +20,18 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
     private static Dictionary<string, string> Tree(string path) => Directory.EnumerateFiles(path, "*", SearchOption.AllDirectories)
         .ToDictionary(file => Path.GetRelativePath(path, file).Replace('\\', '/'), Hash);
 
+    // Vehicle Framework shows its update notes once, before there is a world, and records that in its own folder.
+    // Mark them as read in the copy, as in the game of a player who closed them.
+    private static void ReadUpdateNotes(string path)
+    {
+        string file = Path.Combine(path, "Updates/UpdateLog.xml");
+        if (!File.Exists(file)) return;
+        var notes = XDocument.Load(file);
+        if (notes.Root.Element("update") is not { } unread) return;
+        unread.Value = "false";
+        notes.Save(file);
+    }
+
     private void Register(string path, bool synthetic = false)
     {
         path = Path.GetFullPath(path);
@@ -109,11 +121,12 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
         foreach (string source in options.Packages)
         {
             var id = XDocument.Load(Path.Combine(source, "About/About.xml")).Root.Element("packageId").Value.ToLowerInvariant();
-            if (!Matrix.Rows.Any(r => r.Extra.Contains(id)) || id.StartsWith(Core) || id == Xml || !supplied.Add(id))
+            if (!rows.Any(r => r.Extra.Contains(id)) || id.StartsWith(Core) || id == Xml || !supplied.Add(id))
                 throw new InvalidDataException("Unexpected or duplicate mod: " + id);
             if (!needed.Contains(id) && id is not (Revived or Lite)) continue;
             var dest = Path.Combine(fixture.Game, "Mods", id);
             Fixture.CopyTree(source, dest);
+            ReadUpdateNotes(dest);
             Register(dest);
         }
         if (needed.Contains(Lite) && !packages.ContainsKey(Lite) && selected.Any(r => r.Simulation && r.Extra.Contains(Lite)))
@@ -153,8 +166,9 @@ internal sealed partial class CompatibilityRunner(string root, string folder, Op
                 // The same goes for a system library that the game ships itself.
                 if (Path.GetFileName(module.Path).StartsWith("System.") && Path.GetDirectoryName(Path.GetFullPath(module.Path))
                     .Equals(Path.GetFullPath(fixture.Game), StringComparison.OrdinalIgnoreCase)) continue;
-                if (!Path.GetFullPath(module.Path).StartsWith(dir + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) ||
-                    files.GetValueOrDefault(module.Path) != module.Hash)
+                // A library that two mods bundle resolves to the copy of the mod that loaded first.
+                if (!packages.Values.Any(p => Path.GetFullPath(module.Path).StartsWith(p.Directory + Path.DirectorySeparatorChar,
+                        StringComparison.OrdinalIgnoreCase)) || files.GetValueOrDefault(module.Path) != module.Hash)
                     throw new InvalidDataException("Unexpected loaded DLL " + module.Path);
             }
         }

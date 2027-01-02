@@ -1,0 +1,31 @@
+name: Watch the tested mods
+
+# Asks Steam once a day whether a mod of Docs/Gamers/Compatibility/mods.json has got a new build since its last test,
+# and keeps one issue with the mods to test again. It changes no file. The tests need the game and run on a computer.
+on:
+  schedule:
+    # GitHub starts schedules late at the full hour. To check less often, set the repository variable COMPAT_CHECK_DAYS.
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: compat-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      COMPAT_CHECK_DAYS: ${{ vars.COMPAT_CHECK_DAYS }}
+    steps:
+      # New tests reach develop first. A schedule runs the workflow of main, so the branch is named here.
+      - uses: actions/checkout@v7
+        with: { ref: develop, persist-credentials: false }
+      - name: Compare the builds
+        run: python3 -B Build/Compatibility/mod_watch.py update | tee -a "$GITHUB_STEP_SUMMARY"

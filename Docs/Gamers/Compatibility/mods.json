@@ -1,0 +1,1430 @@
+{
+  "$schema": "./mods.schema.json",
+  "schemaVersion": 1,
+  "mods": [
+    {
+      "name": "Project RimFactory - Drones",
+      "packageId": "spdskatr.projectrimfactory.drones",
+      "workshopId": "2037491557",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2037491557",
+      "category": "automation",
+      "relationship": "addon",
+      "description": "Adds drone stations for colony work.",
+      "testProfile": "drones",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "187717460234626403",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Drones cleaned dirt, mined steel, cut an oak and hauled 8 gold after reloading.",
+            "Each of the four stations had one fuel component."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Insanity",
+      "packageId": "com.spdskatr.projectrimfactory.insanity",
+      "workshopId": "2037492036",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2037492036",
+      "category": "production",
+      "relationship": "addon",
+      "description": "Adds advanced materials and production recipes.",
+      "testProfile": "insanity",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "6994089114060273174",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "After Vanometrics research, S.A.L. completed a job at the robotic machining table.",
+            "10 X-composite, 10 Y-composite and one volatite chunk yielded 40 Z-composite."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Materials",
+      "packageId": "PRF.Materials",
+      "workshopId": "2340181629",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2340181629",
+      "category": "production",
+      "relationship": "addon",
+      "description": "Adds materials and recipes for factory production.",
+      "testProfile": "materials",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "755245089483905288",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "11 oil yielded 10 mixed plastic. One granite chunk yielded 5 sand.",
+            "The glass wall and lamp changes loaded."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PRF 物品合计",
+      "packageId": "cherryclaw.prfstoragetotals",
+      "workshopId": "3856715370",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856715370",
+      "category": "interface",
+      "relationship": "addon",
+      "description": "Item Totals groups stored items by type.",
+      "testProfile": "item-totals",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.0.0",
+          "workshopManifestId": "4979491380301298127",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The totals tab was available in both digital and cold storage.",
+            "It counted stacks of 75 and 10 steel as 85 steel and listed 7 gold separately after reloading."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RimFactory Neceros Patch (Continued)",
+      "packageId": "Mlie.RimFactoryNecerosPatch",
+      "workshopId": "2862241497",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2862241497",
+      "category": "storage",
+      "relationship": "addon",
+      "description": "Adds two underground storage vaults.",
+      "testProfile": "neceros-vaults",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.0",
+          "workshopManifestId": "6988652232802173187",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The small and large vaults held up to 512 and 1,024 stacks respectively.",
+            "Both kept 25 steel and 7 gold through a restart. Removing the gold updated the stock counts."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory Revived Retextured",
+      "packageId": "Aranmaho.PRF.Retexture",
+      "workshopId": "2883894160",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2883894160",
+      "category": "graphics",
+      "relationship": "retexture",
+      "description": "Changes the appearance of factory buildings.",
+      "testProfile": "retextured",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "1224743545746649038",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game selected the add-on textures at all 189 supplied paths.",
+            "The furnace and all four research terminal directions used the replacement textures."
+          ],
+          "limitations": [
+            "We checked texture assignments in the game. We did not visually inspect every building."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project RimFactory - Compact",
+      "packageId": "minhquantran.projectrimfactorycompact",
+      "workshopId": "3860199536",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860199536",
+      "category": "storage",
+      "relationship": "addon",
+      "description": "Adds compact storage, modules and wall ports.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.0",
+          "workshopManifestId": "4968155755527514471",
+          "status": "patch_required",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The compact unit had 384 stack slots. A power module connected and a port accepted 19 gold from the floor.",
+            "On a powered grid, all 21 silver stayed on the incoming belt after a restart."
+          ],
+          "limitations": [
+            "The wall port patch fails at startup. Avoid feeding wall ports from belts."
+          ],
+          "patch": {
+            "description": "Adapt the belt input patch to the current port implementation and check both transfer directions."
+          }
+        }
+      ]
+    },
+    {
+      "name": "RimFactory MULTIPLAYER RADMIKO Compatibility [Experimental]",
+      "packageId": "radmiko.rimfactory.mpcompat",
+      "workshopId": "3828786912",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828786912",
+      "category": "multiplayer",
+      "relationship": "integration",
+      "description": "Connects RimFactory commands to RADMIKO Multiplayer.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.1",
+          "workshopManifestId": "5194907122957963890",
+          "status": "patch_required",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "RADMIKO MULTIPLAYER",
+              "version": "0.11.5.53",
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806845986",
+              "workshopManifestId": "1995834035113204465"
+            }
+          ],
+          "testedFeatures": [
+            "The adapter failed at startup and when opening the digital storage commands.",
+            "The same startup error did not occur with RADMIKO Multiplayer alone."
+          ],
+          "limitations": [
+            "The adapter targets a missing storage command and declares an invalid multiplayer dependency. Two-client play remains untested."
+          ],
+          "patch": {
+            "description": "Update the storage command hook and the multiplayer package ID, then test with two clients."
+          }
+        }
+      ]
+    },
+    {
+      "name": "PRF - Repairs in Place / 제자리 정비",
+      "packageId": "tlswo.prf.repairsinplace",
+      "workshopId": "3859771624",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859771624",
+      "category": "production",
+      "relationship": "patch",
+      "description": "Lets colonists repair workbenches with S.A.L. in place.",
+      "tests": [
+        {
+          "testedAt": "2027-01-01",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "0.1.0",
+          "workshopManifestId": "6675268742958448052",
+          "status": "incompatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The add-on disabled its patches at startup.",
+            "With Evolved alone, a colonist finished a repair after reloading, used one component and left the bench available to S.A.L. again."
+          ],
+          "limitations": [
+            "Leave this add-on disabled. Evolved already handles this repair."
+          ],
+          "featureIncluded": true
+        }
+      ]
+    },
+    {
+      "name": "Dubs Mint Menus",
+      "packageId": "Dubwise.DubsMintMenus",
+      "workshopId": "1446523594",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594",
+      "category": "interface",
+      "relationship": "integration",
+      "description": "Dubs Mint Menus replaces the bill menu and other menus with searchable lists.",
+      "testProfile": "mint-menus",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.3.1704",
+          "workshopManifestId": "4473351283410350201",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The bill list showed the one recipe that an assembler had learned from its recipe database.",
+            "An assembler without a database showed no recipes, and a stonecutter kept its own list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LightsOut",
+      "packageId": "juanlopez2008.LightsOut",
+      "workshopId": "2584269293",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2584269293",
+      "category": "power",
+      "relationship": "integration",
+      "description": "LightsOut turns lights off in empty rooms and puts idle worktables on standby.",
+      "testProfile": "lights-out",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "4098078126807112118",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "An idle automatic cooker kept its full power draw, so it can start an order at any time.",
+            "An idle electric stove still went to standby."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Adaptive Storage Framework — 1.7 (Unofficial)",
+      "packageId": "adaptive.storage.framework",
+      "workshopId": "3854181992",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854181992",
+      "category": "storage",
+      "relationship": "integration",
+      "description": "Adaptive Storage Framework draws the contents of storage buildings and shows how many stacks they hold.",
+      "testProfile": "adaptive-storage",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "1448367278614790226",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "It reported the number of stack slots that Evolved gives two crates and a digital storage unit.",
+            "Each of them kept 225 steel through a reload."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "QualityBuilder Unofficial 1.7",
+      "packageId": "hatti.qualitybuilder",
+      "workshopId": "3512466087",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087",
+      "category": "other",
+      "relationship": "integration",
+      "description": "QualityBuilder lets only the best builders finish things that have a quality.",
+      "testProfile": "quality-builder",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.6.013",
+          "workshopManifestId": "3503433164910148992",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "It read construction skill 20 from a drone after the three drone research projects.",
+            "The drone could build to a quality while construction was on, and could not while it was off."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Social Interactions Expanded",
+      "packageId": "VanillaExpanded.VanillaSocialInteractionsExpanded",
+      "workshopId": "2439736083",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Vanilla Social Interactions Expanded adds social events, and colonists develop new traits from them.",
+      "testProfile": "social-interactions",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "6092229121307475430",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "A colonist who lost a parent got a new trait and a letter.",
+            "The hidden worker that runs the machines kept the memory and got neither."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IsoRim Waylith",
+      "packageId": "Peren.IsoRim17",
+      "workshopId": "3819577715",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3819577715",
+      "category": "graphics",
+      "relationship": "integration",
+      "description": "IsoRim Waylith draws the colony in 3D.",
+      "testProfile": "isorim",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3891546057080539818",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Evolved answered before IsoRim when the game drew a thing.",
+            "Three stacks in a closed crate stayed hidden, and gold on an ordinary shelf was drawn."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ResearchPowl",
+      "packageId": "Owlchemist.ResearchPowl",
+      "workshopId": "3236264529",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3236264529",
+      "category": "interface",
+      "relationship": "integration",
+      "description": "ResearchPowl replaces the research screen with a tree and a queue.",
+      "testProfile": "research-powl",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.10.0",
+          "workshopManifestId": "6720684444520474447",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Evolved found the method of the mod that rebuilds the research tree."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Research Tree (Continued)",
+      "packageId": "Mlie.ResearchTree",
+      "workshopId": "3030499331",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3030499331",
+      "category": "interface",
+      "relationship": "integration",
+      "description": "Research Tree (Continued) replaces the research screen with a tree and a queue.",
+      "testProfile": "research-tree",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.2",
+          "workshopManifestId": "6559345665836573243",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Evolved found the method of the mod that rebuilds the research tree."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "packageId": "kikohi.jewelry",
+      "workshopId": "3203280763",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3203280763",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Jewelry adds gems and the jewelry made from them.",
+      "testProfile": "jewelry",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "8613057584834624845",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The three deep quarries and the drill left sapphire, ruby and diamond out of their usual ores.",
+            "They gave the three gems as a bonus."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Fishing Expanded",
+      "packageId": "VanillaExpanded.VCEF",
+      "workshopId": "1914064942",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942",
+      "category": "agriculture",
+      "relationship": "integration",
+      "description": "Vanilla Fishing Expanded adds fishing zones and many kinds of fish.",
+      "testProfile": "fishing",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "5844092683294531878",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "Both fish farms gave the fish of the mod as a bonus.",
+            "The mini fishing station was built and kept through a reload."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alpha Biomes",
+      "packageId": "sarg.alphabiomes",
+      "workshopId": "1841354677",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Alpha Biomes adds new biomes with their own rocks, plants and animals.",
+      "testProfile": "alpha-biomes",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3504038161516125313",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "The third deep quarry left the chunks of Alpha Biomes out of its ores."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Cooking Expanded",
+      "packageId": "VanillaExpanded.VCookE",
+      "workshopId": "2134308519",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Vanilla Cooking Expanded adds condiments, grilled and fried meals and new cooking tables.",
+      "testProfile": "cooking",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "5244440867983482848",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "The food prepper and the third cooker took the recipes of the condiment table, the grill and the deep fryer.",
+            "A built cooker offered all grill recipes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Cooking Expanded - Sushi",
+      "packageId": "VanillaExpanded.VCookESushi",
+      "workshopId": "2158539170",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Vanilla Cooking Expanded - Sushi adds sushi made from rice and fish.",
+      "testProfile": "sushi",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "484668961084156100",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Cooking Expanded",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519",
+              "workshopManifestId": "5244440867983482848"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            },
+            {
+              "name": "Vanilla Fishing Expanded",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942",
+              "workshopManifestId": "5844092683294531878"
+            }
+          ],
+          "testedFeatures": [
+            "The cookers had the sushi recipes and the food prepper had surimi.",
+            "The second cooker made one order of simple sushi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Recycling Expanded",
+      "packageId": "VanillaExpanded.Recycling",
+      "workshopId": "3155781848",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3155781848",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Vanilla Recycling Expanded turns waste into useful materials.",
+      "testProfile": "recycling",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "4359570922284147934",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [
+            "Biotech"
+          ],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "The cold port accepted the specialized packs of the mod."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Brewing Expanded",
+      "packageId": "VanillaExpanded.VBrewE",
+      "workshopId": "2186560858",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Vanilla Brewing Expanded adds many new drinks and the musts they ferment from.",
+      "testProfile": "brewing",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "5024009116945677856",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "A built fermenting barrel offered eleven drinks of the mod.",
+            "The cold port accepted its musts."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dubs Rimatomics",
+      "packageId": "Dubwise.Rimatomics",
+      "workshopId": "1127530465",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465",
+      "category": "power",
+      "relationship": "integration",
+      "description": "Dubs Rimatomics adds nuclear power and the work around it.",
+      "testProfile": "rimatomics",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.3986",
+          "workshopManifestId": "6459323706136136871",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The Rimatomics helper station was built and had the nuclear work type.",
+            "Its drone hauled within the default radius on its own."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RT Fuse",
+      "packageId": "ratys.rtfuse",
+      "workshopId": "728314182",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=728314182",
+      "category": "power",
+      "relationship": "integration",
+      "description": "RT Fuse adds fuses that take the discharge of a short circuit.",
+      "testProfile": "rtfuse",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.8.0.0",
+          "workshopManifestId": "7640016089778416521",
+          "status": "limited",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The circuit breaker of RT Fuse was built and kept through a reload.",
+            "The spark shader of Evolved for it was loaded."
+          ],
+          "limitations": [
+            "The mod does not name RimWorld 1.7 among its supported versions."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Nutrient Paste Expanded",
+      "packageId": "VanillaExpanded.VNutrientE",
+      "workshopId": "2920385763",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763",
+      "category": "production",
+      "relationship": "integration",
+      "description": "Vanilla Nutrient Paste Expanded adds paste grinders, vats and pipes.",
+      "testProfile": "nutrient-paste",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "6976108757145696070",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "Four paste grinders next to a vanilla hopper, a smart hopper, an I/O port and a fridge I/O port made the same number of meals.",
+            "A vanilla dispenser took food from a smart hopper."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nice Bill Tab",
+      "packageId": "Andromeda.NiceBillTab",
+      "workshopId": "3520130671",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671",
+      "category": "interface",
+      "relationship": "integration",
+      "description": "Nice Bill Tab replaces the bill tab with a searchable list.",
+      "testProfile": "bill-tab",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "8747170358935443164",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The tab listed exactly the one recipe that an assembler had learned from its database.",
+            "An assembler without a database showed none, and the stonecutter kept its own list."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Combat Extended",
+      "packageId": "CETeam.CombatExtended",
+      "workshopId": "2890901044",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044",
+      "category": "combat",
+      "relationship": "integration",
+      "description": "Combat Extended overhauls combat with ammunition, loadouts and new turrets.",
+      "testProfile": "combat-extended",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "17.8.0.0",
+          "workshopManifestId": "399720842670100330",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Ammunition dispensers loaded turrets and mortars, and the number of rounds matched.",
+            "S.A.L. and an assembler made ammunition, a drone reloaded a turret, and a colonist took loadout ammunition from a digital storage unit."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Furniture Expanded - Factory",
+      "packageId": "VanillaExpanded.VFEFactory",
+      "workshopId": "3686924415",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415",
+      "category": "production",
+      "relationship": "independent",
+      "description": "Vanilla Furniture Expanded - Factory adds conveyors, hoppers and factory machines of its own.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "494749393084405544",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "综合无人机基站 · Integrated Drone Station",
+      "packageId": "yukikaze.integrateddrones",
+      "workshopId": "3856071696",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856071696",
+      "category": "automation",
+      "relationship": "independent",
+      "description": "Integrated Drone Station adds drone stations of its own.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "2026.12.23.1",
+          "workshopManifestId": "2513483519055199186",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autocleaner [Continued]",
+      "packageId": "Reizov.Autocleaner.Continued",
+      "workshopId": "3859600148",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859600148",
+      "category": "automation",
+      "relationship": "independent",
+      "description": "Autocleaner adds a robot vacuum that cleans its area.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.0.3",
+          "workshopManifestId": "6914367421433417543",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FishIndustry (Continued)",
+      "packageId": "Mlie.FishIndustry",
+      "workshopId": "3456386887",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3456386887",
+      "category": "agriculture",
+      "relationship": "independent",
+      "description": "FishIndustry (Continued) adds fishing piers, fish and aquaculture.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.0",
+          "workshopManifestId": "9044493099595729855",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Factions Expanded - Medieval 2",
+      "packageId": "OskarPotocki.VFE.Medieval2",
+      "workshopId": "3444347874",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874",
+      "category": "other",
+      "relationship": "independent",
+      "description": "Vanilla Factions Expanded - Medieval 2 adds medieval factions, wine and new buildings.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3082095528978261408",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vanilla Expanded Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013",
+              "workshopManifestId": "8504234514368186877"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Iron and Steel (Continued)",
+      "packageId": "Mlie.VanillaIronandSteel",
+      "workshopId": "2644227855",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2644227855",
+      "category": "production",
+      "relationship": "independent",
+      "description": "Vanilla Iron and Steel (Continued) adds iron ore that is forged into steel.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": "1.7.0",
+          "workshopManifestId": "6425806433389162800",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pick Up And Haul - Continued",
+      "packageId": "Memegoddess.PickUpAndHaul",
+      "workshopId": "3526273433",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433",
+      "category": "other",
+      "relationship": "independent",
+      "description": "Pick Up And Haul - Continued lets colonists carry several things in one trip.",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "436349342652536463",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "smoke",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "The game started a new colony with the mod, saved it and loaded the save with no error in the log.",
+            "A test factory of Evolved kept working next to the mod after the load."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BuyAnything",
+      "packageId": "drake.buyanything",
+      "workshopId": "3779413983",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779413983",
+      "category": "other",
+      "relationship": "integration",
+      "description": "BuyAnything sells almost any item through a merchant catalog.",
+      "testProfile": "buy-anything",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "4477883475789109548",
+          "status": "limited",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Adaptive Storage Framework",
+              "version": null,
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359",
+              "workshopManifestId": "4737209113095032827"
+            }
+          ],
+          "testedFeatures": [
+            "Its catalog offered steel and did not offer the internal service item of a wagon."
+          ],
+          "limitations": [
+            "Adaptive Storage Framework, which it requires, does not name RimWorld 1.7 among its supported versions."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smarter Construction",
+      "packageId": "dhultgren.smarterconstruction",
+      "workshopId": "2202185773",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Smarter Construction lets colonists build in an order that does not wall them in.",
+      "testProfile": "construction",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3355610644864053477",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            }
+          ],
+          "testedFeatures": [
+            "Colonists, belts and arms moved goods through storage ports in the same way as without the mod.",
+            "No goods were lost or counted twice, and a colony was saved and loaded with the mod."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Save Our Ship 2",
+      "packageId": "kentington.saveourship2",
+      "workshopId": "1909914131",
+      "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131",
+      "category": "other",
+      "relationship": "integration",
+      "description": "Save Our Ship 2 adds spaceships to build, fly and fight with.",
+      "testProfile": "save-our-ship",
+      "tests": [
+        {
+          "testedAt": "2027-01-02",
+          "rimWorldVersion": "1.7.5041 rev1065",
+          "rfeVersion": "1.4.0",
+          "modVersion": null,
+          "workshopManifestId": "3281175402203447764",
+          "status": "compatible",
+          "testMethod": "automated",
+          "coverage": "feature",
+          "dlcs": [
+            "Ideology"
+          ],
+          "loadOrder": "after_rfe",
+          "dependencies": [
+            {
+              "name": "Harmony",
+              "version": "3.0.5.0"
+            },
+            {
+              "name": "Vehicle Framework",
+              "version": "1.7.2537 rev31438",
+              "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404",
+              "workshopManifestId": "5400164109345354887"
+            }
+          ],
+          "testedFeatures": [
+            "A ship took an archive, a digital storage unit and a crate to orbit with everything in them.",
+            "Drones had the vacuum stats that Evolved gives them for this mod."
+          ]
+        }
+      ]
+    }
+  ]
+}

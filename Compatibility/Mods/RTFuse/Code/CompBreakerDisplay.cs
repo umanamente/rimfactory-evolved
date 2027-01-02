@@ -8,7 +8,7 @@ namespace ProjectRimFactory.Industry.Machines
     {
         public CompProperties_BreakerDisplay() => compClass = typeof(CompBreakerDisplay);
         public bool doubleBlade;
-        internal Material Atlas;
+        internal Material Atlas, VerticalAtlas;
         internal Material Sparks;
     }
 
@@ -53,24 +53,27 @@ namespace ProjectRimFactory.Industry.Machines
             }
 
             var display = (CompProperties_BreakerDisplay)props;
-            display.Atlas ??= MachineGraphics.Get(ContentFinder<Texture2D>.Get(parent.def.graphicData.texPath + "Motion"));
-
-            var canvas = new MachineGraphics.Canvas(drawLoc, 234 / parent.def.graphicData.drawSize.y);
             bool horizontal = parent.Rotation.IsHorizontal;
-            float angle = horizontal ? 0 : 90;
-            var state = new Vector4(step, flick.SwitchIsOn ? 1 : tripped ? -1 : 0, flick.WantsFlick() ? 1 : 0, 10);
-            canvas.Draw(display.Atlas, 33, 85, 234, 130, 0, surface: state, angle: angle);
+            string texture = parent.def.graphicData.texPath + "Motion";
+            var atlas = horizontal
+                ? display.Atlas ??= MachineGraphics.Get(ContentFinder<Texture2D>.Get(texture))
+                : (display.VerticalAtlas ??= MachineGraphics.Get(ContentFinder<Texture2D>.Get(texture + "Vertical")));
+
+            var canvas = MachineGraphics.Canvas.Biased(drawLoc, 234 / parent.def.graphicData.drawSize.y);
+            var state = new Vector4(step, flick.SwitchIsOn ? 1 : tripped ? -1 : 0, flick.WantsFlick() ? 1 : 0, horizontal ? 10 : 12);
+            if (horizontal) canvas.Draw(atlas, 33, 85, 234, 130, 0, surface: state);
+            else canvas.Draw(atlas, 85, 33, 130, 234, 0, surface: state);
             if (!BreakerMotion.OpenAt(flick.SwitchIsOn, step)) return;
 
             display.Sparks ??= MaterialPool.MatFrom(ContentFinder<Texture2D>.Get("Industry/Breakers/ContactSparks"),
                 DefDatabase<ShaderTypeDef>.GetNamed("RFE_ContactSparks").Shader, Color.white);
             for (int blade = 0; blade < (display.doubleBlade ? 2 : 1); blade++)
             {
-                // Gap centers measured from the sprite center. Rotate the offsets with the blades.
-                float x = 27, y = display.doubleBlade ? -42 + blade * 38 : -27;
-                if (!horizontal) (x, y) = (-y, x);
+                // Gap centers measured from the sprite center. The vertical gap is shorter and runs straight down.
+                float x = 27, y = display.doubleBlade ? -42 + blade * 38 : -27, scale = 1, angle = 0;
+                if (!horizontal) (x, y, scale, angle) = (display.doubleBlade ? -21 + blade * 42 : 0, 16, .84f, 56);
                 var spark = new Vector4(step - BreakerMotion.Warning, parent.thingIDNumber & 7, blade, 11);
-                canvas.Draw(display.Sparks, 150 + x - 56, 150 + y - 48, 112, 96, 1 + blade,
+                canvas.Draw(display.Sparks, 150 + x - 56 * scale, 150 + y - 48 * scale, 112 * scale, 96 * scale, 1 + blade,
                     surface: spark, angle: angle);
             }
         }

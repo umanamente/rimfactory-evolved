@@ -4,7 +4,7 @@ defName: PRF_T1_Aquaculture
 category: AnimalHandling
 family: fish-farm
 related: [PRF_T2_Aquaculture, PRF_SelfCookerII]
-requires: [FishIndustry, Fishing Nets, [RF] Fishing, Thanks For All The Fish, Vanilla Fishing Expanded, Odyssey]
+requires: [FishIndustry (Continued), Fishing Nets, [RF] Fishing, Thanks For All The Fish, Vanilla Fishing Expanded, Odyssey]
 scene: scene/aquaculture
 language: en
 ---
@@ -16,7 +16,7 @@ Produces freshwater fish from bills without water nearby or a colonist.
 
 ## How to build
 
-Open the **Industrial** menu and choose the device from its group. It requires **animal stations II** research. The device appears only with one of these: FishIndustry, Fishing Nets, [RF] Fishing, Thanks For All The Fish, Vanilla Fishing Expanded, Odyssey.
+Open the **Industrial** menu and choose the device from its group. It requires **animal stations II** research. The device appears only with one of these: FishIndustry (Continued), Fishing Nets, [RF] Fishing, Thanks For All The Fish, Vanilla Fishing Expanded, Odyssey.
 
 It occupies a large square. Leave space for the output.
 

@@ -17,6 +17,8 @@
     <Compile Include="../../../Modules/Production/Assemblers/Tests/Integration/AssemblerStyles.cs" />
     <Compile Include="../../Scenarios/Compatibility/CompatibilityMap.cs" />
     <Compile Include="../../Scenarios/Compatibility/CompatibilityWork.cs" />
+    <Compile Include="../../Scenarios/Compatibility/CompatibilityAddons.cs" />
+    <Compile Include="../../Scenarios/Compatibility/CompatibilityDeclared.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/ConveyorTiming.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltSpeeds.cs" />
     <Compile Include="../../../Modules/Logistics/Conveyors/Tests/Integration/BeltObstacles.cs" />

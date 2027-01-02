@@ -111,7 +111,6 @@ internal sealed class SkinWindow : Window
         Text.Font = GameFont.Small;
         search.OnGUI(new Rect(inRect.width - 250, 4, 210, 28), Filter, Filter);
         float x = inRect.width - 262;
-        if (Button(ref x, "RFE.Looks.Create")) Find.WindowStack.Add(new NewPackWindow(selected));
         if (Button(ref x, "RFE.Looks.Find")) Find.WindowStack.Add(new FindPacksWindow());
         var body = new Rect(0, Header, inRect.width, inRect.height - Header);
         Machines(new Rect(0, body.y, body.width - Panel - 16, body.height));

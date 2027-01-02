@@ -6,7 +6,7 @@ const path = require('node:path');
 const output = path.resolve(__dirname, '../../Textures');
 const {sin,cos,PI,min,max,pow,exp,round} = Math;
 const K=1.5;
-const canvas=createCanvas(1440*K,660*K);
+const canvas=createCanvas(1440*K,760*K);
 const g=canvas.getContext('2d');
 g.scale(K,K);g.lineJoin="round";g.lineCap="round";
 const clamp = x=>max(0,min(x,1)), smooth = t=>(t=clamp(t),t*t*(3-2*t)), mix=(a,b,x)=>a+(b-a)*x;
@@ -52,6 +52,15 @@ const B={
  bed:'M802 287 C802 245 841 208 901 208 Q944 208 962 230 Q968 236 978 236 H1172 Q1183 236 1188 230 Q1213 208 1249 208 C1307 208 1348 241 1348 287 Q1348 320 1329 338 Q1321 346 1328 355 C1341 370 1348 385 1348 400 C1348 443 1309 466 1247 466 Q1206 466 1181 443 Q1175 437 1164 437 H986 Q975 437 969 443 Q947 466 903 466 C844 466 802 443 802 400 C802 385 809 370 822 355 Q829 346 821 338 Q802 320 802 287 Z',
  face:[769,1380,476],name:'Breaker300k',cx:1075
 };
+// The same breakers with their long side towards the camera. The front face stays below.
+const VA={xs:[204.5],top:200,bottom:482,r:44,h:33,d:24,led:[88,672],
+ body:'M50 150 C50 108 84 82 122 82 H287 C325 82 359 108 359 150 V232 C359 262 333 278 333 302 V398 C333 422 359 438 359 468 V684 Q359 714 331 714 H78 Q50 714 50 684 V468 C50 438 76 422 76 398 V302 C76 278 50 262 50 232 Z',
+ name:'Breaker30k',
+ bed:'M204 112 C264 112 312 156 312 214 C312 258 290 276 274 296 Q270 302 270 312 V396 Q270 406 274 412 C296 432 312 456 312 502 C312 566 264 612 204 612 C145 612 97 566 97 502 C97 456 113 432 135 412 Q139 406 139 396 V312 Q139 302 135 296 C119 276 97 258 97 214 C97 156 145 112 204 112 Z'};
+const VB={xs:[139,270],top:186,bottom:486,r:34,h:27,d:21,led:[88,672],
+ body:'M50 128 C50 98 74 78 102 78 Q122 78 138 90 H271 Q287 78 307 78 C335 78 359 98 359 128 Q359 150 345 166 V560 Q359 576 359 596 V684 Q359 714 331 714 H78 Q50 714 50 684 V596 Q50 576 64 560 V166 Q50 150 50 128 Z',
+ name:'Breaker300k',
+ bed:'M139 112 Q172 112 190 128 Q204 140 219 128 Q237 112 270 112 C312 112 332 144 332 196 C332 246 318 262 306 282 Q300 292 300 304 V400 Q300 412 306 422 C318 440 332 462 332 510 C332 566 312 600 270 600 Q237 600 219 584 Q204 572 190 584 Q172 600 139 600 C97 600 77 566 77 510 C77 462 91 440 103 422 Q109 412 109 400 V304 Q109 292 103 282 C91 262 77 246 77 196 C77 144 97 112 139 112 Z'};
 function housing(m){
   const [x,x2,front]=m.face;
   const shell=new Path2D(m.body), bed=new Path2D(m.bed);
@@ -63,6 +72,17 @@ function housing(m){
   g.save();g.translate(0,3);draw(bed,'#e9eaef');g.restore();
   draw(bed,vertical(205,247,'#85878c','#797b80','#9d9ea3'));
   g.save();g.clip(bed);g.translate(0,23);draw(bed,vertical(240,210,'#97999e','#86888e','#a4a6ab'));g.restore();
+  g.restore();draw(shell,null,'#090c11',6.3);
+}
+function uprightHousing(m){
+  const shell=new Path2D(m.body),bed=new Path2D(m.bed);
+  g.save();g.clip(shell);
+  draw(shell,vertical(600,114,'#94969a','#838488','#797a7d'));
+  draw('M40 60 H369 V621 Q369 651 329 651 H80 Q40 651 40 621 Z',gradient(50,82,359,651,'#c8c9ce','#d2d3d8','#c5c6cc'));
+  g.save();g.translate(0,6);draw(shell,null,'#ffffff6b',5);g.restore();
+  g.save();g.translate(0,3);draw(bed,'#e9eaef');g.restore();
+  draw(bed,vertical(112,500,'#85878c','#797b80','#9d9ea3'));
+  g.save();g.clip(bed);g.translate(0,23);draw(bed,vertical(140,480,'#97999e','#86888e','#a4a6ab'));g.restore();
   g.restore();draw(shell,null,'#090c11',6.3);
 }
 function stand(x,y,r,double) {
@@ -152,10 +172,41 @@ function projectedBar(m,s){
   g.restore();
   return m.ys.map(y=>pt(len,y,0));
 }
+// The pin is at the north end, so the free end rises towards the camera in the south.
+// At the full angle only a stub would be visible.
+function uprightBar(m,s){
+  const a=s.angle*.62,c=cos(a),si=sin(a),len=m.bottom-m.top-m.r*.19,v=m.h/2,h=m.d/2;
+  const pt=(x,u,z)=>[x,m.top+(u*c-z*si)-(u*si+z*c)*zProjection];
+  const arms=m.xs.map(x=>[x-v,x+v,0,len]),center=(m.bottom-m.top)*.5;
+  if(m===VB)arms.unshift([m.xs[0],m.xs[1],center-18,center+18]);
+  g.save();g.clip(new Path2D(m.bed));
+  g.filter='blur('+((3.1+si*7)*K)+'px)';
+  g.globalAlpha=.42-.1*si;
+  for(const [l,r,b,f] of arms){
+    const p=(x,u)=>[x+10+u*si*.1,m.top+u*c+30];
+    poly([p(l,b),p(r,b),p(r,f),p(l,f)],'#141825');
+  }
+  g.restore();
+  const outline='#371f12';
+  const items=arms.map(([l,r,b,f],i)=>({brace:m===VB&&i===0,
+    top:[pt(l,b,h),pt(r,b,h),pt(r,f,h),pt(l,f,h)],end:[pt(l,f,h),pt(r,f,h),pt(r,f,-h),pt(l,f,-h)]}));
+  g.save();g.lineJoin='round';
+  for(const b of items)for(const face of [b.top,b.end])poly(face,outline,outline,6);
+  for(const b of items){
+    const [p,q,r,t]=b.top;
+    poly(b.end,vertical(t[1],max(8,b.end[2][1]-t[1]),blend('a56438','c98049',si),blend('874725','a05a30',si)));
+    poly(b.top,b.brace?gradient(0,p[1],0,t[1],'#ffcb93','#f6a768'):gradient(p[0],0,q[0],0,'#ffcb93','#ffbb7b','#f0a064'));
+    if(!b.brace){
+      line([[p[0]+1.4,p[1]],[t[0]+1.4,t[1]-1]],'#ffdcacb5',1.8);
+      line([t,r],'#ffe0b8b0',1.6);
+    }
+  }
+  g.restore();
+  return m.xs.map(x=>pt(x,len,0));
+}
 function rand(k){let t=sin(14.92*k+31.345)*11438.96;return t-Math.floor(t)}
-function trip(m,y,tip,s,seed) {
+function trip(x,cy,tip,s,seed) {
   let d=s.d;if(d<0||d>.55)return;
-  const x=m.end-9,cy=y-m.r*.23;
   const peak=exp(-pow((d-.075)/.066,2)),strength=(1-smooth((d-.12)/.13))*smooth(d/.04);
   g.save();
   g.globalCompositeOperation='screen';
@@ -211,21 +262,38 @@ function pose(frame){
   return {angle:.935*(1-u*u*(2.15-1.15*u)),power:smooth((t-.68)/.09),
       pulse:.57*exp(-pow((t-.77)/.07,2)),d:-1,on:t>.685};
 }
-function tile(m,frame,verticalView){
+function tile(m,frame){
   const s=pose(frame);
-  g.clearRect(0,0,1440,660);
+  g.clearRect(0,0,1440,760);
   housing(m);
   for(const y of m.ys)for(const x of [m.x,m.end])stand(x,y,m.r,m===B);
   const tips=projectedBar(m,s);
   for(const y of m.ys)for(const x of [m.x,m.end])cap(x,y,m.r,s.power,s.pulse);
   lights(m,s.on,s.alarm);
-  m.ys.forEach((y,i)=>trip(m,y,tips[i],s,m===A?1:i+2));
-  const sprite=createCanvas(verticalView?130:234,verticalView?234:130);
+  m.ys.forEach((y,i)=>trip(m.end-9,y-m.r*.23,tips[i],s,m===A?1:i+2));
+  const sprite=createCanvas(234,130);
   const ctx=sprite.getContext('2d');
   ctx.imageSmoothingQuality='high';
   ctx.translate(sprite.width/2,sprite.height/2);
-  if(verticalView)ctx.rotate(PI/2);
   ctx.drawImage(canvas,(m.cx-368)*K,112*K,736*K,434*K,-117,-65,234,130);
+  return sprite;
+}
+function uprightTile(m,frame){
+  const s=pose(frame),closed=s.angle<.02;
+  const caps=y=>{for(const x of m.xs)cap(x,y,m.r,s.power,s.pulse)};
+  g.clearRect(0,0,1440,760);
+  uprightHousing(m);
+  for(const y of [m.top,m.bottom])for(const x of m.xs)stand(x,y,m.r,m===VB);
+  // The raised blade is in front of the contacts.
+  if(!closed)caps(m.bottom);
+  const tips=uprightBar(m,s);
+  caps(m.top);
+  if(closed)caps(m.bottom);
+  lights(m,s.on,s.alarm);
+  m.xs.forEach((x,i)=>trip(x,m.bottom-m.r*.23,tips[i],s,m===VA?1:i+2));
+  const sprite=createCanvas(130,234),ctx=sprite.getContext('2d');
+  ctx.imageSmoothingQuality='high';
+  ctx.drawImage(canvas,0,0,409*K,736*K,0,0,130,234);
   return sprite;
 }
 function corona(pts,e){
@@ -332,27 +400,23 @@ function save(name,image){
 }
 fs.mkdirSync(output,{recursive:true});
 save('ContactSparks',sparkSheet());
+// The transparent gutters isolate mip levels from adjacent frames.
+function motion(m,draw){
+  const cols=8,rows=5,{width,height}=draw(m,0),w=width+22,h=height+22;
+  const sheet=createCanvas(w*cols,h*rows),ctx=sheet.getContext('2d');
+  for(let i=0;i<40;i++)ctx.drawImage(draw(m,i),(i%cols)*w+11,Math.floor(i/cols)*h+11);
+  return sheet;
+}
 for(const m of [A,B]){
-  for(const verticalView of [false,true]){
-    const side=verticalView?'north':'east';
-    const sprite=tile(m,-1,verticalView);
-    save(m.name+'_'+side,sprite);
-    if(!verticalView){
-      const icon=createCanvas(216,216);
-      // ThingIconWorker refits the square icon to the north-facing 1.25:2.25
-      // proportions. Compensate here and leave room for two lines of text.
-      icon.getContext('2d').drawImage(sprite,-9,50,234,72);
-      save(m.name+'Icon',icon);
-    }
-    // The map renderer rotates this single atlas for north and south.
-    if(verticalView)continue;
-    // The transparent gutters isolate mip levels from adjacent frames.
-    const cols=8,rows=5;
-    const w=sprite.width+22,h=sprite.height+22;
-    const sheet=createCanvas(w*cols,h*rows),ctx=sheet.getContext('2d');
-    for(let i=0;i<40;i++){
-      ctx.drawImage(tile(m,i,verticalView),(i%cols)*w+11,Math.floor(i/cols)*h+11);
-    }
-    save(m.name+'Motion',sheet);
-  }
+  const sprite=tile(m,-1),icon=createCanvas(216,216);
+  save(m.name+'_east',sprite);
+  // ThingIconWorker refits the square icon to the north-facing 1.25:2.25
+  // proportions. Compensate here and leave room for two lines of text.
+  icon.getContext('2d').drawImage(sprite,-9,50,234,72);
+  save(m.name+'Icon',icon);
+  save(m.name+'Motion',motion(m,tile));
+}
+for(const m of [VA,VB]){
+  save(m.name+'_north',uprightTile(m,-1));
+  save(m.name+'MotionVertical',motion(m,uprightTile));
 }

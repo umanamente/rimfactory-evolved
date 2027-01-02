@@ -387,6 +387,104 @@
     </match>
   </Operation>
 
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs</xpath>
+          <value>
+            <RecipeDef>
+              <defName>Brew_VFEM_Wine</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of wine, shown on the bill and in
+                   the recipe list. -->
+              <label>brew wine x10</label>
+              <!-- Translators: Description indicating the recipe creates ten wine portions; shown under the
+                   recipe in the bill editor. -->
+              <description>Brew wine x10.</description>
+              <!-- Translators: Job string displayed while a pawn is brewing wine, used in the work progress UI. -->
+              <jobString>Brewing wine.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>900000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VFEM2_Must</li>
+                    </thingDefs>
+                  </filter>
+                  <count>10</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VFEM2_Must</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VFEM2_Wine>10</VFEM2_Wine>
+              </products>
+            </RecipeDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs</xpath>
+          <value>
+            <RecipeDef>
+              <defName>Brew_VFEV_Mead</defName>
+              <!-- Translators: Label for a recipe that produces ten servings of mead, shown on the bill and in
+                   the recipe list. -->
+              <label>brew mead x10</label>
+              <!-- Translators: Description explaining the recipe makes ten mead portions; appears under the
+                   recipe in the bill editor. -->
+              <description>Brew mead x10.</description>
+              <!-- Translators: Job string shown during the brewing of mead, displayed in the work progress UI. -->
+              <jobString>Brewing mead.</jobString>
+              <effectWorking>Cook</effectWorking>
+              <workSkill>Cooking</workSkill>
+              <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+              <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+              <workAmount>180000</workAmount>
+              <ingredients>
+                <li>
+                  <filter>
+                    <thingDefs>
+                      <li>VFEM2_Honey</li>
+                    </thingDefs>
+                  </filter>
+                  <count>30</count>
+                </li>
+              </ingredients>
+              <fixedIngredientFilter>
+                <thingDefs>
+                  <li>VFEM2_Honey</li>
+                </thingDefs>
+              </fixedIngredientFilter>
+              <products>
+                <VFEM2_Mead>10</VFEM2_Mead>
+              </products>
+            </RecipeDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 
 </Patch>

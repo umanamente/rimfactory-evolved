@@ -32,6 +32,7 @@ internal sealed partial class CompatibilityRunner
     private readonly List<Result> results = [];
     private Result current;
     private Row row;
+    private Row[] rows;
     private string dir;
     private string[] order;
     private string original;
@@ -40,7 +41,10 @@ internal sealed partial class CompatibilityRunner
 
     internal async Task<int> Run(DateTime start, string zip)
     {
-        var selected = Matrix.Rows.Where(r => options.Profiles.Count == 0 || options.Profiles.Contains(r.Name)).ToArray();
+        rows = [.. Matrix.Rows, .. Matrix.Supplied(options.Packages)];
+        var selected = rows.Where(r => options.Profiles.Count == 0 || options.Profiles.Contains(r.Name)).ToArray();
+        var absent = options.Profiles.Except(rows.Select(r => r.Name)).ToArray();
+        if (absent.Length > 0) throw new ArgumentException("No mod folder for " + string.Join(", ", absent));
         await Prepare(selected);
         if (zip != null && Hash(options.Package) != zip) throw new IOException("Package changed during staging.");
         Console.WriteLine($"RimWorld {request.Version}, DLL {request.DllSha256}");

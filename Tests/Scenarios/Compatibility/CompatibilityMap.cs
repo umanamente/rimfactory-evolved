@@ -13,6 +13,11 @@ internal static class CompatibilityMap
 {
     static CompatibilityMap()
     {
+        // This assembly is built against Evolved. Revived has no wagons, so the game cannot read the types of their fields here.
+        if (AccessTools.TypeByName("ProjectRimFactory.Wagons.Wagon") == null)
+            new Harmony("umanamente.rfe.compatibility.revived").Patch(
+                AccessTools.Method(typeof(StaticConstructorOnStartupUtility), nameof(StaticConstructorOnStartupUtility.ReportProbablyMissingAttributes)),
+                prefix: new HarmonyMethod(typeof(CompatibilityMap), nameof(Skip)));
         if (!GenCommandLine.TryGetCommandLineArg("rfe-compat", out _) ||
             !GenCommandLine.CommandLineArgPassed("quicktest")) return;
         new Harmony("umanamente.rfe.compatibility.map").Patch(
@@ -21,6 +26,7 @@ internal static class CompatibilityMap
             postfix: new HarmonyMethod(typeof(CompatibilityMap), nameof(Resize)));
     }
 
+    private static bool Skip() => false;
     private static void Seed() => Rand.PushState(3005041);
     private static void Resize() { Find.GameInitData.mapSize = 101; Rand.PopState(); }
 }
@@ -66,7 +72,7 @@ public sealed partial class MachineTests
                 }
                 else
                 {
-                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : Has(Combat) ? 8000 : 4000;
+                    int ticks = Has(Insanity) ? 14000 : Has(Drones) || Has(Atomic) ? 6000 : Has(Combat) || Has(Steelmaking) ? 8000 : 4000;
                     for (int i = 0; i < ticks; i++)
                     {
                         Advance(1);
@@ -87,6 +93,7 @@ public sealed partial class MachineTests
                     if (Has(Combat)) Loaded();
                     if (Has(Biotech)) Check(P(-16, -8).IsPolluted(Map), "Pollution persisted under production line");
                 }
+                foreach (var check in addons) check();
             }
             catch (Exception e) { failures.Add(e.ToString()); }
             Runtime.Write("factory", new FactoryResult(entry, exit, jobs.ToArray(), passed.ToArray(),
@@ -182,7 +189,7 @@ public sealed partial class MachineTests
             {
                 void Conditional(string name, bool active) =>
                     Require((DefDatabase<ThingDef>.GetNamedSilentFail(name) != null) == active, $"{name} enabled={active}");
-                Conditional("PRF_T1_Aquaculture", Has(Odyssey));
+                Conditional("PRF_T1_Aquaculture", Has(Odyssey) || Has(Fishing) || Has(FishIndustry));
                 Conditional("PRF_IOPort_IFridge", true);
                 Conditional("PRF_MiniHelperAtomic", Has(Atomic));
                 Conditional("PRF_GlassWall", Has(Materials));
@@ -200,9 +207,11 @@ public sealed partial class MachineTests
             if (Has(Evolved)) Refrigerate();
             if (Has(Odyssey)) Move();
             if (Has(Paste)) Grinders();
-            if (Has(NiceBills)) Learners();
+            if (Has(NiceBills) || Has(Mint)) Learners();
             if (Has(Combat)) Ammunition();
             if (Has(Fuse)) Building<Building>("Building_RTCircuitBreaker", 0, 12);
+            WorkshopAddons();
+            DeclaredMods();
         }
 
         private void MaterialsLine()
@@ -230,7 +239,7 @@ public sealed partial class MachineTests
 
         private void Composite()
         {
-            Research("PRF_MagneticTape");
+            Research("PRF_MagneticTape", "PRFVanometrics");
             var bench = Building<Building_WorkTable>("TableRoboticMachining", 12, -8);
             var offset = bench.InteractionCell - Map.Center;
             var sal = Building<Building>("PRF_AutoCrafter", offset.x, offset.z);

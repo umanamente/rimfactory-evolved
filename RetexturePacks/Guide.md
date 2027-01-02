@@ -14,7 +14,7 @@ A pack can be one picture. Every pack needs an icon, and all sections after that
 
 ## Replace a picture
 
-[Create the pack in the game](README.md#make-a-pack). The game writes the original pictures to a folder with samples and makes one empty folder per machine in the pack:
+[Create the pack](README.md#make-a-pack) with [Pack Studio](https://github.com/umanamente/rfe-pack-studio). A pack has one folder per machine, with only the files that you change:
 
 ```text
 MyPack/
@@ -30,12 +30,13 @@ MyPack/
         Machine.xml        layers and hidden parts
 ```
 
-Save your picture under the name of the sample. These rules apply:
+The original pictures are in the folder `Textures` of the mod. Save your picture under the same name. These rules apply:
 
 - Keep the proportions. The size may be different, for example twice as large.
 - If a machine has pictures that end in `_north`, `_east`, `_south` and `_west`, draw all of them. They change only together.
 - Draw the light from the north west and a dark outline to match the game.
 - A folder whose name ends in `Parts` holds pictures that several machines share.
+- The items that machines are built from, such as the robotic arm, and fish food have folders too. Layers do not work on them. `TablePart_*.png` shows the same item on the display of the robotic machining table, which is dark, so give it a light edge.
 
 ## Add an icon
 
@@ -168,7 +169,7 @@ The mod supplies `Rubik`, `Oswald`, `JetBrainsMono` and `VT323`. `VT323` has no 
 
 ## Replace a shader
 
-A pack can replace the fragment stage of a shader. The samples contain the originals, for example `RFE_Furnace.frag.glsl`. Save the changed file under the same name.
+A pack can replace the fragment stage of a shader. The originals are in the folder `Shaders` of the mod, for example `RFE_Furnace.frag.glsl`. Save the changed file under the same name.
 
 - Keep the inputs and uniforms. The vertex stage holds the motion and cannot change.
 - `#include` finds the shared files of the mod.

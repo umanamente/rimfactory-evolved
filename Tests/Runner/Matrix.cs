@@ -46,6 +46,19 @@ internal static class Matrix
         new("rimatomics", "map", Atomic), new("rtfuse", "map", Fuse),
         new("nutrient-paste", "map", ExpandedFramework, Paste), new("bill-tab", "map", NiceBills),
         new("combat-extended", "map", Combat),
+        new("neceros-vaults", "map", Vaults), new("item-totals", "map", Totals), new("retextured", "map", Retexture),
+        new("mint-menus", "map", Mint), new("lights-out", "map", Lights), new("adaptive-storage", "map", Adaptive),
+        new("quality-builder", "map", Quality), new("social-interactions", "map", Social),
+        new("isorim", "map", Iso), new("buy-anything", "map", Adaptive, Trade),
+        new("research-powl", "map", Powl), new("research-tree", "map", Tree), new("jewelry", "map", Jewelry),
+        new("fishing", "map", ExpandedFramework, Fishing),
+        new("fishing-odyssey", "map", Odyssey, ExpandedFramework, Fishing),
+        new("alpha-biomes", "map", ExpandedFramework, AlphaBiomes),
+        new("cooking", "map", ExpandedFramework, Cooking), new("sushi", "map", ExpandedFramework, Cooking, Fishing, Sushi),
+        new("recycling", "map", Biotech, ExpandedFramework, Recycling), new("brewing", "map", ExpandedFramework, Brewing),
+        new("fish-industry", "map", FishIndustry), new("fish-industry-odyssey", "map", Odyssey, FishIndustry),
+        new("steelmaking", "map", Coal, Steelmaking), new("medieval", "map", ExpandedFramework, Medieval),
+        new("compact", "map", Compact), new("save-our-ship", "map", Ideology, Vehicles, Ship),
         new("haul-guard", "logistics", "local.rimworld.haulloopguard"),
         new("construction", "logistics", "dhultgren.smarterconstruction"),
         new("construction-fridge", "logistics", "dhultgren.smarterconstruction", Fridge),
@@ -56,6 +69,21 @@ internal static class Matrix
         new("migrate-insanity", "migration", Revived, Insanity)
     ];
     internal static IEnumerable<string> Names => Rows.Select(r => r.Name);
+
+    // Every supplied mod also gets the factory trial next to Evolved under its own name: a new map, a save and a reload.
+    // The mods that it requires go before it when their folders are supplied too.
+    internal static Row[] Supplied(IEnumerable<string> folders)
+    {
+        var found = folders.Select(f => XDocument.Load(Path.Combine(f, "About/About.xml")).Root)
+            .ToDictionary(m => m.Element("packageId").Value.ToLowerInvariant());
+        foreach (string id in new[] { Revived, Lite, Evolved, "brrainz.harmony" }) found.Remove(id);
+        IEnumerable<string> Needs(string id) => new[] { found[id].Element("modDependencies"),
+                found[id].Element("modDependenciesByVersion")?.Element("v1.7") }
+            .SelectMany(list => list?.Elements("li") ?? []).Select(d => d.Element("packageId")?.Value.ToLowerInvariant())
+            .Where(d => d != null && found.ContainsKey(d));
+        string[] With(string id, HashSet<string> seen) => seen.Add(id) ? [.. Needs(id).SelectMany(d => With(d, seen)), id] : [];
+        return found.Keys.Select(id => new Row("mod-" + id, "map", With(id, []))).ToArray();
+    }
 
     internal static bool Applies(XElement rule, string[] order)
     {

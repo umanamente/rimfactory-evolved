@@ -643,11 +643,11 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                     CurrentBillReport.Selected, 
                     ProjectSal_Utilities.CalculateDominantIngredient(CurrentBillReport.Bill.recipe, CurrentBillReport.Selected),
                     this, bill.precept, style, index).ToList();
-                
-                
-                // TODO I hope that works
-                def.GetModExtension<ModExtension_ModifyProduct>()?.ProcessProducts(products, this, this, CurrentBillReport.Bill.recipe);
-                
+
+                // GenRecipe has already added the bonus, unless the extension leaves that to the machine.
+                if (def.GetModExtension<ModExtension_ModifyProduct>() is { autoModify: false } modifier)
+                    modifier.ProcessProducts(products, this, this, CurrentBillReport.Bill.recipe);
+
                 foreach (var thing in products)
                 {
                     // GenRecipe applies the bill's ordinary style after generating the art.

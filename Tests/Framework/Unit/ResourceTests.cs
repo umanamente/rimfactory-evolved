@@ -26,6 +26,17 @@ public class ResourceTests
     }
 
     [Fact]
+    public void ProjectListsEveryUnitTest()
+    {
+        // A file that is missing from the list compiles nowhere, so its tests never run.
+        string project = File.ReadAllText(Path.Combine(TestPaths.SourceRoot, "Tests/Projects/Unit/ProjectRimFactory.Tests.csproj"));
+        Assert.Empty(new[] { "Core", "Modules", "Compatibility", "Tests/Framework" }
+            .SelectMany(folder => Files(Path.Combine(TestPaths.SourceRoot, folder), "*Tests.cs"))
+            .Select(path => path.Replace('\\', '/')).Where(path => path.Contains("/Unit/"))
+            .Select(Path.GetFileName).Where(name => !project.Contains("/" + name + "\"")));
+    }
+
+    [Fact]
     public void TexturePathsResolveWithoutAssetsFromUnrelatedAddons()
     {
         string version = XDocument.Load(Path.Combine(Root, "About", "About.xml"))

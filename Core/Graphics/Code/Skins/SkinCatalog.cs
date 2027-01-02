@@ -6,9 +6,9 @@ using Verse;
 namespace ProjectRimFactory.Skins;
 
 // The groups of the player's window, in their order there.
-public enum LookGroup { Production, Industry, Mining, Logistics, Storage, Power, Agriculture, Food, Drones, Infrastructure }
+public enum LookGroup { Production, Industry, Mining, Logistics, Storage, Power, Agriculture, Food, Drones, Infrastructure, Parts }
 
-// What a retexture pack may replace for one machine in the player's window.
+// What a retexture pack may replace for one machine, or one item, in the player's window.
 // The defName is the folder name in the packs, so it must not change.
 public sealed class MachineLookDef : Def
 {

@@ -563,10 +563,9 @@
   <RFE.Looks.Group.Food>Cibo</RFE.Looks.Group.Food>
   <RFE.Looks.Group.Drones>Droni</RFE.Looks.Group.Drones>
   <RFE.Looks.Group.Infrastructure>Illuminazione e ricerca</RFE.Looks.Group.Infrastructure>
+  <RFE.Looks.Group.Parts>Componenti</RFE.Looks.Group.Parts>
   <RFE.Looks.Find>Trova pacchetti</RFE.Looks.Find>
   <RFE.Looks.FindTitle>Trova pacchetti di texture</RFE.Looks.FindTitle>
-  <RFE.Looks.Create>Crea un pacchetto</RFE.Looks.Create>
-  <RFE.Looks.CreateTitle>Crea un pacchetto di texture</RFE.Looks.CreateTitle>
   <RFE.Looks.Empty>L’elenco non contiene ancora pacchetti.</RFE.Looks.Empty>
   <RFE.Looks.By>di {0}</RFE.Looks.By>
   <RFE.Looks.Machines>{0} macchine</RFE.Looks.Machines>
@@ -576,20 +575,4 @@
   <RFE.Looks.OpenPage>Apri la pagina</RFE.Looks.OpenPage>
   <RFE.Looks.AddYours>Aggiungi il tuo pacchetto all’elenco</RFE.Looks.AddYours>
   <RFE.Looks.AfterInstall>Quando Steam ha scaricato il pacchetto, attivalo nella lista delle mod e riavvia il gioco.</RFE.Looks.AfterInstall>
-  <RFE.Looks.PackName>Nome del pacchetto</RFE.Looks.PackName>
-  <RFE.Looks.Author>Autore</RFE.Looks.Author>
-  <RFE.Looks.Redraw>Macchine che vuoi ridisegnare: {0}</RFE.Looks.Redraw>
-  <RFE.Looks.SelectAll>Seleziona tutte</RFE.Looks.SelectAll>
-  <RFE.Looks.SelectNone>Deseleziona tutte</RFE.Looks.SelectNone>
-  <RFE.Looks.CreateNeeds>Inserisci un nome e un autore e seleziona almeno una macchina.</RFE.Looks.CreateNeeds>
-  <RFE.Looks.CreateNote>Il gioco crea una cartella mod con tutto tranne le tue immagini.</RFE.Looks.CreateNote>
-  <RFE.Looks.Exists>Questa cartella esiste già: {0}</RFE.Looks.Exists>
-  <RFE.Looks.CreateFailed>Impossibile creare il pacchetto. {0}</RFE.Looks.CreateFailed>
-  <RFE.Looks.Done>Il pacchetto {0} è pronto per le tue immagini.</RFE.Looks.Done>
-  <RFE.Looks.Step1>Disegna sopra i campioni e salva ogni immagine nella cartella della sua macchina nel pacchetto. Mantieni il nome del file. Puoi tralasciare qualsiasi macchina.</RFE.Looks.Step1>
-  <RFE.Looks.Step2>Attiva il pacchetto nella lista delle mod e riavvia il gioco.</RFE.Looks.Step2>
-  <RFE.Looks.Step3>Scegli il tuo pacchetto nella finestra dell’aspetto delle macchine. Finché è aperta, ogni immagine salvata compare sulla mappa.</RFE.Looks.Step3>
-  <RFE.Looks.OpenPack>Apri la cartella del pacchetto</RFE.Looks.OpenPack>
-  <RFE.Looks.OpenSamples>Apri i campioni</RFE.Looks.OpenSamples>
-  <RFE.Looks.SamplesNote>I campioni sono le immagini originali. Restano fuori dal pacchetto, così il pacchetto contiene solo i file che modifichi.</RFE.Looks.SamplesNote>
 </LanguageData>

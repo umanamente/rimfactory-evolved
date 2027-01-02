@@ -16,9 +16,7 @@ public sealed class CompTallTop : ThingComp
 
 internal static class TallTop
 {
-    // The sprite of the building behind may hang this far over the common edge.
-    internal const float Seam = .3f;
-
+    internal const float Seam = SpriteRows.Seam;
     internal static float Altitude => AltitudeLayer.Item.AltitudeFor(-1f);
 
     internal static void Print(SectionLayer layer, Thing thing, Graphic graphic)
@@ -29,7 +27,7 @@ internal static class TallTop
 
         var size = side.IsHorizontal ? graphic.drawSize.Rotated() : graphic.drawSize;
         var center = thing.TrueCenter() + graphic.DrawOffset(side);
-        float share = Share(center.z, size.y, thing.OccupiedRect().maxZ + 1);
+        float share = SpriteRows.Share(center.z, size.y, thing.OccupiedRect().maxZ + 1);
         if (share <= 0) return;
 
         bool flip = side == Rot4.West && graphic.WestFlipped || side == Rot4.East && graphic.EastFlipped;
@@ -44,8 +42,4 @@ internal static class TallTop
         Printer_Plane.PrintPlane(layer, center, new Vector2(size.x, size.y * share), material, uvs: top,
             colors: [color, color, color, color], topVerticesAltitudeBias: 0f);
     }
-
-    // The part of the sprite that lies behind the back edge of the building, with the seam.
-    internal static float Share(float center, float height, float edge) =>
-        center + height / 2 <= edge ? 0 : Mathf.Clamp01((center + height / 2 - edge + Seam) / height);
 }

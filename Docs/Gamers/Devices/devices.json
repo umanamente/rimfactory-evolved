@@ -3323,7 +3323,7 @@
     "menu": "Industrial",
     "group": "PRF_AnimalStationsGroup",
     "requires": [
-      "FishIndustry",
+      "FishIndustry (Continued)",
       "Fishing Nets",
       "[RF] Fishing",
       "Thanks For All The Fish",
@@ -3363,7 +3363,7 @@
     "menu": "Industrial",
     "group": "PRF_AnimalStationsGroup",
     "requires": [
-      "FishIndustry",
+      "FishIndustry (Continued)",
       "Fishing Nets",
       "[RF] Fishing",
       "Thanks For All The Fish",
