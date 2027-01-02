@@ -32,7 +32,6 @@
         "relationship": { "enum": ["addon", "integration", "patch", "retexture", "independent"] },
         "sourceUrl": { "$ref": "#/$defs/url" },
         "description": { "$ref": "#/$defs/text" },
-        "latestManifestId": { "$ref": "#/$defs/id", "description": "Most recent Workshop build observed separately from testing." },
         "tests": {
           "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/test" },
           "description": "Append runs in UTC date order. The last entry is the latest result. Empty means untested."

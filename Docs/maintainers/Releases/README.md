@@ -41,6 +41,7 @@ The source keeps version 0.0.0. The number is written into `About.xml`, `Manifes
 | [nexus.yml](../../../.github/workflows/nexus.yml) | Sends the same package to [Nexus Mods](#nexus-mods) and adds the changelog as plain text |
 | [tell-site.yml](../../../.github/workflows/tell-site.yml) | Reports the release to the website, which then publishes itself with the new version |
 | [claude-token.yml](../../../.github/workflows/claude-token.yml) | Reminds the owner to renew the Claude token |
+| [compat-watch.yml](../../../.github/workflows/compat-watch.yml) | Asks Steam once a day whether a [tested mod](../Testing/Compatibility.md#mods-that-changed-after-their-test) has a new build, and keeps an issue with the mods to test again |
 
 A failed test stops the release. GitHub cannot run the tests inside the game, so run them before pushing a risky change.
 

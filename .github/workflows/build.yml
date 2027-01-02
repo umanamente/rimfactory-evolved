@@ -45,6 +45,9 @@ jobs:
       - name: Test the release script
         run: python3 -B -m unittest discover -s Build/Release
 
+      - name: Test the watch of the tested mods
+        run: python3 -B -m unittest discover -s Build/Compatibility
+
       - name: Choose the version
         id: plan
         env:

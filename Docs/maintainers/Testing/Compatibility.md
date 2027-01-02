@@ -20,11 +20,23 @@ The runner stages one private game per invocation. Each trial uses a fresh data 
 
 Edit [mods.json](../../Gamers/Compatibility/mods.json) against [its schema](../../Gamers/Compatibility/mods.schema.json). Keep one entry per Steam Workshop ID. Copy the exact package ID and Steam URL. Both category and relationship are optional. Category describes the part of the game. For relationship, use `addon` for extra content, `integration` for a bridge to another mod, `patch` for a behavior fix, `retexture` for a visual replacement and `independent` for a standalone mod. Omit a field when its value is uncertain.
 
-Append test results in UTC date order. Keep older entries, including failures. The last run wins on the same date. An empty history means untested. Record the exact game build, Evolved version and Workshop manifest ID as strings. Use `null` for an unknown mod version. Only set `latestManifestId` when a separate Workshop check identifies the latest build. A newer build calls for a retest.
+Append test results in UTC date order. Keep older entries, including failures. The last run wins on the same date. An empty history means untested. Record the exact game build, Evolved version and Workshop manifest ID as strings. Use `null` for an unknown mod version. A newer build on Steam calls for a retest.
 
 Record the load order used, DLC, dependencies, method, features exercised and limits of the result. Mark a mod compatible only after exercising its main feature in the game and reloading the save. Use `limited` for partial support, `patch_required` for a known fix that is still needed and `incompatible` when the mod cannot be used. Set `featureIncluded` separately if Evolved already covers its purpose.
 
 Run `dotnet run --project Tests/Runner -c Release -- --docs --write` and then `--docs`. Commit the data and the generated [table](../../Gamers/Compatibility.md) together. Review any guidance around the table when updating the results. The website uses the same data for search and history.
+
+## Mods that changed after their test
+
+[compat-watch.yml](../../../.github/workflows/compat-watch.yml) asks Steam once a day for the present build of every tested mod. [mod_watch.py](../../../Build/Compatibility/mod_watch.py) compares it with the `workshopManifestId` of the last test. It saves nothing in the repository.
+
+- When a build differs, or a mod is hidden or removed, the workflow opens one issue with the label `compat-retest`. The issue lists these mods in a table.
+- Each later run renews the table and the time of the last check. A comment announces every further mod or build once, so GitHub sends one mail for it.
+- A mod leaves the table when `develop` has a test of its present build. The workflow closes the issue when the table is empty.
+
+The date of a Workshop page also moves when the author edits the description. Only the build counts.
+
+To check less often, set the repository variable `COMPAT_CHECK_DAYS` to the number of days. A run from the **Run workflow** button always checks. `python3 Build/Compatibility/mod_watch.py show` prints the table and changes nothing.
 
 ## Profiles
 
