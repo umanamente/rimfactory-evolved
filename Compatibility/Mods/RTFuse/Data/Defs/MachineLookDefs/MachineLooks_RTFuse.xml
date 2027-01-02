@@ -9,6 +9,7 @@
     <textures>
       <li>Industry/Breakers/Breaker30kIcon</li>
       <li>Industry/Breakers/Breaker30kMotion</li>
+      <li>Industry/Breakers/Breaker30kMotionVertical</li>
       <li>Industry/Breakers/Breaker30k_east</li>
       <li>Industry/Breakers/Breaker30k_north</li>
     </textures>
@@ -23,6 +24,7 @@
     <textures>
       <li>Industry/Breakers/Breaker300kIcon</li>
       <li>Industry/Breakers/Breaker300kMotion</li>
+      <li>Industry/Breakers/Breaker300kMotionVertical</li>
       <li>Industry/Breakers/Breaker300k_east</li>
       <li>Industry/Breakers/Breaker300k_north</li>
     </textures>
